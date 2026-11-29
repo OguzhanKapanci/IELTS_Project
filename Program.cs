@@ -1,18 +1,19 @@
 using IELTS_Project.Data;
 using IELTS_Project.Models;
+using IELTS_Project.Services;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// 1. SQL Server ve DbContext Ayar�
+// 1. SQL Server ve DbContext ayarı
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
-// 2. Identity Kullan�c� Y�netimi Ayarlar�
+// 2. Identity kullanıcı yönetimi ayarları
 builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
 {
-    // �ifre kurallar�
+    // Şifre kuralları
     options.Password.RequireDigit = false;
     options.Password.RequiredLength = 6;
     options.Password.RequireNonAlphanumeric = false;
@@ -24,9 +25,29 @@ builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
 .AddEntityFrameworkStores<AppDbContext>()
 .AddDefaultTokenProviders();
 
+// Giriş yapmamış kullanıcı korumalı sayfaya girerse buraya yönlendirilir
+builder.Services.ConfigureApplicationCookie(options =>
+{
+    options.LoginPath = "/Account/Login";
+});
+
+// 3. Sınav içeriğini JSON dosyalarından veritabanına aktaran servis
+builder.Services.AddScoped<ExamImportService>();
+
 builder.Services.AddControllersWithViews();
 
 var app = builder.Build();
+
+// 4. Uygulama açılırken: bekleyen migration'ları uygula, SeedData'daki sınavları yükle.
+//    SeedData klasörü wwwroot dışında, çünkü içinde cevap anahtarları var (tarayıcıdan erişilmemeli).
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+    await db.Database.MigrateAsync();
+
+    var importer = scope.ServiceProvider.GetRequiredService<ExamImportService>();
+    await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Reading"));
+}
 
 if (!app.Environment.IsDevelopment())
 {
@@ -39,13 +60,12 @@ app.UseStaticFiles();
 
 app.UseRouting();
 
-// 3. Kimlik Do�rulama Middleware (S�ralama �nemli!)
+// 5. Kimlik doğrulama middleware (sıralama önemli: önce Authentication, sonra Authorization)
 app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}");
-
 
 app.Run();

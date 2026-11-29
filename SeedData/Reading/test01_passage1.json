@@ -1,0 +1,72 @@
+{
+  "test": {
+    "title": "Academic Reading Test 1",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "The Rise of Rooftop Beekeeping",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      { "label": "A", "text": "Over the past two decades, beehives have appeared on the roofs of hotels, office towers and even opera houses in cities across Europe and North America. In London alone, the number of registered hives roughly doubled between 2008 and 2013. Much of this enthusiasm was driven by alarming reports of declining bee populations in the countryside, and many new beekeepers believed that by keeping a colony on their roof they were helping to rescue a species in trouble." },
+      { "label": "B", "text": "The honeybee, however, is not the species most at risk. It is a managed animal, kept by humans for thousands of years, and its numbers worldwide have in fact risen since the 1960s, largely because of commercial demand for honey and for pollination services. The pollinators that are genuinely declining are wild bees: the solitary mining bees, mason bees and bumblebees, of which there are more than two hundred species in Britain alone. Unlike honeybees, most of these insects do not live in large colonies, produce no honey and attract little public attention." },
+      { "label": "C", "text": "This distinction matters because honeybees and wild bees feed on the same thing: the pollen and nectar of flowering plants. A single honeybee colony at the height of summer may contain 50,000 workers, which together can collect several kilograms of pollen in a season. Researchers who compared the number of hives in London with the quantity of flowers available concluded that in parts of the city there were already more colonies than local plants could support. Where food is scarce, wild bees, which typically forage within a few hundred metres of their nests, are likely to lose out to honeybees, which can fly several kilometres." },
+      { "label": "D", "text": "There is also the question of disease. Honeybees can carry viruses and parasites, such as deformed wing virus, which may pass to wild bees when the insects visit the same flowers. Although the extent of this transmission is still being studied, some scientists argue that densely packed urban hives could act as reservoirs of infection." },
+      { "label": "E", "text": "None of this means that urban beekeeping is without value. Hives on public buildings have proved an effective way of teaching people about where food comes from, and many schools now use them in science lessons. City honey, often produced from lime trees, garden plants and parks, can be surprisingly varied in flavour, and some beekeepers report that their urban colonies are healthier than rural ones, possibly because cities contain fewer agricultural pesticides." },
+      { "label": "F", "text": "Conservation groups increasingly suggest that people who want to help bees should begin not with a hive but with plants. Growing flowers that bloom at different times of year, leaving areas of grass uncut and providing bare soil or hollow stems for nesting can benefit dozens of wild species at once. As one ecologist put it, keeping honeybees to save bees is rather like keeping chickens to save wild birds." }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [ "TRUE", "FALSE", "NOT GIVEN" ],
+      "wordLimit": null,
+      "questions": [
+        { "number": 1, "text": "The number of registered hives in London also increased in the decade before 2008.", "answer": "NOT GIVEN" },
+        { "number": 2, "text": "Many people took up urban beekeeping because they wanted to help bees.", "answer": "TRUE" },
+        { "number": 3, "text": "The global population of honeybees has fallen since the 1960s.", "answer": "FALSE" },
+        { "number": 4, "text": "Most wild bee species in Britain live in large colonies.", "answer": "FALSE" },
+        { "number": 5, "text": "Honeybees can travel further than most wild bees in search of food.", "answer": "TRUE" },
+        { "number": 6, "text": "Deformed wing virus was first identified in urban hives.", "answer": "NOT GIVEN" }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 7,
+      "endNumber": 10,
+      "instructions": "Reading Passage 1 has six paragraphs, A-F. Which paragraph contains the following information? Write the correct letter, A-F. You may use any letter more than once.",
+      "options": [ "A", "B", "C", "D", "E", "F" ],
+      "wordLimit": null,
+      "questions": [
+        { "number": 7, "text": "a comparison intended to show a common misunderstanding", "answer": "F" },
+        { "number": 8, "text": "the educational value of keeping hives", "answer": "E" },
+        { "number": 9, "text": "a reference to an area where research is not yet complete", "answer": "D" },
+        { "number": 10, "text": "the quantity of food a honeybee colony can gather", "answer": "C" }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 11,
+      "endNumber": 13,
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        { "number": 11, "text": "Urban bee colonies may be healthier because cities contain fewer agricultural ________.", "answer": "pesticides" },
+        { "number": 12, "text": "City honey is often made from the flowers of ________ trees.", "answer": "lime" },
+        { "number": 13, "text": "To help wild bees nest, people can provide bare soil or hollow ________.", "answer": "stems" }
+      ]
+    }
+  ]
+}
