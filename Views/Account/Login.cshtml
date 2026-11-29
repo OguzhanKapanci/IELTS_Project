@@ -1,0 +1,52 @@
+﻿@model IELTS_Project.Models.LoginViewModel
+
+@{
+    ViewData["Title"] = "Giriş Yap";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card bg-dark text-white border-secondary shadow-lg rounded-4 p-4">
+                <div class="card-body">
+                    <div class="text-center mb-4">
+                        <h2 class="fw-bold text-primary">Tekrar Hoş Geldin!</h2>
+                        <p class="text-white-50">IELTS hazırlığına kaldığın yerden devam et.</p>
+                    </div>
+
+                    <form asp-action="Login" asp-route-returnurl="@ViewData["ReturnUrl"]" method="post">
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                        <div class="mb-3">
+                            <label asp-for="Email" class="form-label text-light">E-posta Adresi</label>
+                            <input asp-for="Email" class="form-control bg-secondary text-white border-0 py-2" placeholder="ornek@email.com" />
+                            <span asp-validation-for="Email" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Password" class="form-label text-light">Şifre</label>
+                            <input asp-for="Password" class="form-control bg-secondary text-white border-0 py-2" placeholder="••••••••" />
+                            <span asp-validation-for="Password" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-3 form-check">
+                            <input asp-for="RememberMe" class="form-check-input" />
+                            <label asp-for="RememberMe" class="form-check-label text-light">Beni Hatırla</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold rounded-3 mb-3">Giriş Yap</button>
+                    </form>
+
+                    <div class="text-center mt-3 pt-2 border-top border-secondary">
+                        <span class="text-white-50">Hesabın yok mu?</span>
+                        <a asp-action="Register" class="text-primary text-decoration-none fw-semibold ms-1">Kayıt Ol</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

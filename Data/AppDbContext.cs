@@ -1,0 +1,55 @@
+﻿using IELTS_Project.Models;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
+
+namespace IELTS_Project.Data
+{
+    public class AppDbContext : IdentityDbContext<ApplicationUser>
+    {
+        public AppDbContext(DbContextOptions<AppDbContext> options) : base(options)
+        {
+        }
+
+        public DbSet<ExamTest> ExamTests => Set<ExamTest>();
+        public DbSet<ExamPassage> ExamPassages => Set<ExamPassage>();
+        public DbSet<QuestionGroup> QuestionGroups => Set<QuestionGroup>();
+        public DbSet<Question> Questions => Set<Question>();
+        public DbSet<TestAttempt> TestAttempts => Set<TestAttempt>();
+        public DbSet<AttemptAnswer> AttemptAnswers => Set<AttemptAnswer>();
+
+        protected override void OnModelCreating(ModelBuilder builder)
+        {
+            base.OnModelCreating(builder);
+
+            // Enum'lar veritabanında okunabilir metin olarak saklansın
+            builder.Entity<ExamTest>().Property(t => t.Skill).HasConversion<string>().HasMaxLength(20);
+            builder.Entity<QuestionGroup>().Property(g => g.Type).HasConversion<string>().HasMaxLength(40);
+
+            // Aynı başlıkla iki test olmasın (import tekrar çalışınca çift kayıt oluşmasın)
+            builder.Entity<ExamTest>().HasIndex(t => t.Title).IsUnique();
+
+            // Bir testte aynı sıra numaralı iki passage olmasın
+            builder.Entity<ExamPassage>().HasIndex(p => new { p.ExamTestId, p.Order }).IsUnique();
+
+            // Bir grupta aynı numaralı iki soru olmasın
+            builder.Entity<Question>().HasIndex(q => new { q.QuestionGroupId, q.Number }).IsUnique();
+
+            // Bir denemede aynı soruya iki cevap kaydı olmasın
+            builder.Entity<AttemptAnswer>().HasIndex(a => new { a.TestAttemptId, a.QuestionId }).IsUnique();
+
+            // SQL Server'da "multiple cascade paths" hatasını önlemek için:
+            // Soru silinirse geçmiş cevaplar otomatik silinmesin, test silinirse denemeler otomatik silinmesin.
+            builder.Entity<AttemptAnswer>()
+                .HasOne(a => a.Question)
+                .WithMany()
+                .HasForeignKey(a => a.QuestionId)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            builder.Entity<TestAttempt>()
+                .HasOne(a => a.ExamTest)
+                .WithMany()
+                .HasForeignKey(a => a.ExamTestId)
+                .OnDelete(DeleteBehavior.Restrict);
+        }
+    }
+}

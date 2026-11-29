@@ -1,0 +1,16 @@
+# Visual Studio'nun kendi dosyaları (her bilgisayarda farklı)
+.vs/
+*.user
+*.suo
+
+# Derleme çıktıları (her build'de yeniden oluşur)
+bin/
+obj/
+
+# Gizli bilgiler: API anahtarları buraya yazılacak, asla commit'lenmez
+appsettings.Local.json
+*.env
+.env
+
+# Kullanıcıların yüklediği/üretilen dosyalar
+wwwroot/uploads/

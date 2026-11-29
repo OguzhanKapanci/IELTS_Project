@@ -1,0 +1,89 @@
+/* --- Base & Responsive Typography --- */
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+/* --- Focus Outline Adjustments --- */
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+/* --- Theme Variables --- */
+:root {
+    --bg-dark: #0f172a;
+    --bg-card: #1e293b;
+    --bg-card-hover: #334155;
+    --border-color: #334155;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --accent-primary: #6366f1; /* Indigo */
+    --accent-speaking: #ec4899; /* Pink/Red */
+    --accent-listening: #f59e0b; /* Amber */
+    --accent-reading: #10b981; /* Emerald */
+    --accent-writing: #3b82f6; /* Blue */
+}
+
+/* --- Global Body Styling --- */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    margin: 0;
+}
+
+/* --- Layout Components --- */
+.navbar-custom {
+    background-color: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.brand-logo {
+    font-weight: 800;
+    background: linear-gradient(135deg, #a855f7, #6366f1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 1.4rem;
+}
+
+.nav-link-custom {
+    color: var(--text-muted);
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+    .nav-link-custom:hover {
+        color: var(--text-main);
+    }
+
+.btn-gradient-primary {
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    color: white;
+    border: none;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+    .btn-gradient-primary:hover {
+        opacity: 0.9;
+        transform: translateY(-1px);
+        color: white;
+    }
+
+.footer-custom {
+    border-top: 1px solid var(--border-color);
+    background-color: #0b0f19;
+    color: var(--text-muted);
+}

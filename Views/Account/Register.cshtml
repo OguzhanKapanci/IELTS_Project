@@ -1,0 +1,84 @@
+﻿@model IELTS_Project.Models.RegisterViewModel
+
+@{
+    ViewData["Title"] = "Kayıt Ol";
+}
+
+<style>
+    /* İstenen özel renk (#451445) ve hover durumları */
+    .btn-custom-purple {
+        background-color: #451445;
+        border-color: #451445;
+        color: #ffffff;
+    }
+
+        .btn-custom-purple:hover {
+            background-color: #5c1b5c;
+            border-color: #5c1b5c;
+            color: #ffffff;
+        }
+
+    .text-custom-purple {
+        color: #b152b1 !important; /* Koyu arka planda linklerin belirgin görünmesi için tatlı bir mor tonu */
+    }
+
+        .text-custom-purple:hover {
+            color: #d870d8 !important;
+        }
+</style>
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card bg-dark text-white border-secondary shadow-lg rounded-4 p-4">
+                <div class="card-body">
+                    <div class="text-center mb-4">
+                        <h2 class="fw-bold" style="color: #7b057d;">Aramıza Katıl!</h2>
+                        <p class="text-white-50">IELTS hedefine giden yolda ilk adımını at.</p>
+                    </div>
+
+                    <form asp-action="Register" method="post">
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                        <div class="mb-3">
+                            <label asp-for="FullName" class="form-label text-light">Ad Soyad</label>
+                            <input asp-for="FullName" class="form-control bg-secondary text-white border-0 py-2" placeholder="Burak Yılmaz" />
+                            <span asp-validation-for="FullName" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Email" class="form-label text-light">E-posta Adresi</label>
+                            <input asp-for="Email" class="form-control bg-secondary text-white border-0 py-2" placeholder="ornek@email.com" />
+                            <span asp-validation-for="Email" class="text-danger small"></span>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="Password" class="form-label text-light">Şifre</label>
+                                <input asp-for="Password" class="form-control bg-secondary text-white border-0 py-2" placeholder="••••••••" />
+                                <span asp-validation-for="Password" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="ConfirmPassword" class="form-label text-light">Şifre Tekrarı</label>
+                                <input asp-for="ConfirmPassword" class="form-control bg-secondary text-white border-0 py-2" placeholder="••••••••" />
+                                <span asp-validation-for="ConfirmPassword" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-custom-purple w-100 py-2 fw-semibold rounded-3 mb-3">Kayıt İşlemini Tamamla</button>
+                    </form>
+
+                    <div class="text-center mt-3 pt-2 border-top border-secondary">
+                        <span class="text-white-50">Zaten bir hesabın var mı?</span>
+                        <a asp-action="Login" class="text-custom-purple text-decoration-none fw-semibold ms-1">Giriş Yap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
