@@ -1,0 +1,14 @@
+# Visual Studio ve diğer editörler bu ayarları okur.
+root = true
+
+[*]
+# Türkçe karakterler bozulmasın: her dosya UTF-8 kaydedilsin
+charset = utf-8
+indent_style = space
+insert_final_newline = true
+
+[*.{cs,cshtml}]
+indent_size = 4
+
+[*.{json,css,js}]
+indent_size = 4

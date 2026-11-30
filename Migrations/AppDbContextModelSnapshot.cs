@@ -226,6 +226,9 @@ namespace IELTS_Project.Migrations
                     b.Property<int>("Number")
                         .HasColumnType("int");
 
+                    b.Property<string>("OptionsJson")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<int>("QuestionGroupId")
                         .HasColumnType("int");
 
@@ -257,6 +260,9 @@ namespace IELTS_Project.Migrations
 
                     b.Property<string>("Instructions")
                         .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("OptionListJson")
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("OptionsJson")

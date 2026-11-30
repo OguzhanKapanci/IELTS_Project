@@ -1,0 +1,107 @@
+@model List<GroupVm>
+@using System.Text.RegularExpressions
+@*
+    Bir bölümün soru gruplarını çizer. Reading ve Listening ortak kullanır.
+    Her cevap alanı name="answers[soruId]" ve data-number="soruNo" taşır; exam.js bunlara göre çalışır.
+*@
+@{
+    // Soru metnindeki "________" boşluğunu input'un yerleşeceği yer olarak ayırır
+    string[] SplitBlank(string text) => Regex.Split(text, "_{3,}", RegexOptions.None, TimeSpan.FromSeconds(1));
+
+    bool IsChoiceList(QuestionType t) => t is QuestionType.TrueFalseNotGiven or QuestionType.YesNoNotGiven;
+}
+
+@foreach (var g in Model)
+{
+    <div class="q-group">
+        <h2 class="q-group-title">Questions @g.StartNumber–@g.EndNumber</h2>
+        <p class="q-instr">@g.Instructions</p>
+
+        @* Eşleştirme: seçenekler bir kez kutuda listelenir, her soruda sadece harf seçilir *@
+        @if (g.OptionList.Count > 0)
+        {
+            <dl class="q-box">
+                @foreach (var o in g.OptionList)
+                {
+                    <div class="q-box-row">
+                        <dt>@o.Key</dt>
+                        <dd>@o.Text</dd>
+                    </div>
+                }
+            </dl>
+        }
+
+        @foreach (var q in g.Questions)
+        {
+            var name = $"answers[{q.Id}]";
+            var inputId = $"q{q.Number}";
+
+            <div class="q" id="q-@q.Number" data-number="@q.Number">
+                <span class="q-num">@q.Number</span>
+
+                @if (q.Options is { Count: > 0 })
+                {
+                    @* Çoktan seçmeli: bu soruya özel A/B/C şıkları *@
+                    <div class="q-body">
+                        <p class="q-text">@q.Text</p>
+                        <div class="q-mc" role="radiogroup" aria-label="Question @q.Number">
+                            @foreach (var o in q.Options)
+                            {
+                                <label class="q-mc-option">
+                                    <input type="radio" name="@name" value="@o.Key" data-number="@q.Number" />
+                                    <span class="q-mc-key">@o.Key</span>
+                                    <span class="q-mc-text">@o.Text</span>
+                                </label>
+                            }
+                        </div>
+                    </div>
+                }
+                else if (IsChoiceList(g.Type))
+                {
+                    <div class="q-body">
+                        <p class="q-text">@q.Text</p>
+                        <div class="q-choices" role="radiogroup" aria-label="Question @q.Number">
+                            @foreach (var opt in g.Options)
+                            {
+                                <label class="q-choice">
+                                    <input type="radio" name="@name" value="@opt" data-number="@q.Number" />
+                                    <span>@opt</span>
+                                </label>
+                            }
+                        </div>
+                    </div>
+                }
+                else if (g.Options.Count > 0)
+                {
+                    <div class="q-body q-body-inline">
+                        <label class="q-text" for="@inputId">@q.Text</label>
+                        <select id="@inputId" name="@name" class="q-select" data-number="@q.Number">
+                            <option value=""></option>
+                            @foreach (var opt in g.Options)
+                            {
+                                <option value="@opt">@opt</option>
+                            }
+                        </select>
+                    </div>
+                }
+                else
+                {
+                    var parts = SplitBlank(q.Text);
+                    var input = $"<input type=\"text\" id=\"{inputId}\" name=\"{name}\" class=\"q-input\" data-number=\"{q.Number}\" maxlength=\"60\" spellcheck=\"false\" aria-label=\"Question {q.Number}\" />";
+
+                    <div class="q-body">
+                        @if (parts.Length == 2)
+                        {
+                            <p class="q-text">@parts[0]@Html.Raw(input)@parts[1]</p>
+                        }
+                        else
+                        {
+                            <p class="q-text">@q.Text</p>
+                            @Html.Raw(input)
+                        }
+                    </div>
+                }
+            </div>
+        }
+    </div>
+}

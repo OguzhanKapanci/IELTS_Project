@@ -1,0 +1,101 @@
+{
+  "test": {
+    "title": "Listening Test 1",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 22,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "Volunteering at a community garden",
+    "estimatedMinutes": 7,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test01/part2.mp3"
+  },
+  "speakers": {
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "ruth": { "name": "Ruth", "voice": "bf_isabella", "lang": "en-gb" }
+  },
+  "script": [
+    { "narrator": "Part 2. You will hear a volunteer coordinator talking to a group of new volunteers at a community garden. First, you have some time to look at questions 11 to 15." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 11 to 15." },
+    { "pause": 1.5 },
+
+    { "s": "ruth", "text": "Good morning, everyone, and welcome to Millbrook Community Garden. My name's Ruth, and I coordinate the volunteers here. Thank you all for coming along. I'm going to tell you a little about the garden, and then explain how things work day to day." },
+    { "s": "ruth", "text": "Let me start with some history. Most visitors assume that the site was once a car park, probably because of the old tarmac you can still see near the main gate. In fact, it was part of a railway yard until the nineteen seventies, when the branch line closed and the tracks were taken up. The land was then left empty for nearly thirty years. These days, the primary school next door uses part of the garden for outdoor lessons, which we're very happy about.", "q": [11] },
+    { "s": "ruth", "text": "So, what do we actually do here? Well, we run regular workshops on gardening skills, and lots of local people come in simply to sit and enjoy the peace and quiet. But our main purpose has always been to grow fresh vegetables for families in the area who find it hard to afford them. Everything we harvest goes to them, through the food bank on Station Street.", "q": [12] },
+    { "s": "ruth", "text": "Now, some practical points. Our volunteer sessions officially start at nine o'clock. However, we ask everyone to arrive about half an hour earlier, at half past eight, so that we can give out the jobs for the day and nobody is left standing around. We stop for a tea break at half past ten.", "q": [13] },
+    { "s": "ruth", "text": "You don't need to bring any tools with you. We have plenty, and they're kept in the blue shed beside the compost bins. Some people think they're stored in the greenhouse, but that's only for seedlings. The one rule we're very strict about is that every tool must be cleaned before it goes back in the shed. Muddy tools get rusty very quickly.", "q": [14] },
+    { "s": "ruth", "text": "You may also notice that the pond area is closed off at the moment. We were planning to make the pond a little bigger this winter, and the fence around it does need some work. But the reason it's closed right now is that the frogs are laying their eggs, and we don't want them to be disturbed. It should open again in about six weeks.", "q": [15] },
+
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 16 to 20." },
+    { "pause": 1.5 },
+
+    { "s": "ruth", "text": "Right, let me tell you about the main jobs for this month. First of all, we'll be planting potatoes in the raised beds along the back wall. That's quite heavy work, so we'll share it out.", "q": [16] },
+    { "s": "ruth", "text": "Secondly, we need people to collect coffee grounds from two cafés on the high street. The owners save them for us in buckets, and they make an excellent addition to the compost.", "q": [17] },
+    { "s": "ruth", "text": "We'd also like to get the benches near the entrance painted before the spring. The wood is starting to crack, so a fresh coat will really help.", "q": [18] },
+    { "s": "ruth", "text": "As for clothing, please wear strong boots. Trainers really aren't suitable, especially when the ground is wet. And do bring gloves if you have them, although we keep a few spare pairs.", "q": [19] },
+    { "s": "ruth", "text": "Finally, food. On weekdays, please bring your own lunch. But on Saturdays we have a shared lunch, cooked with vegetables from the garden, and that's completely free for volunteers. It's a lovely way to get to know everyone.", "q": [20] },
+    { "s": "ruth", "text": "OK, that's everything from me. If you'd like to follow me, I'll show you around." },
+
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2." },
+    { "pause": 30 }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 15,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 11, "text": "Before it became a garden, the site was used as",
+          "options": [ { "key": "A", "text": "a car park." }, { "key": "B", "text": "a railway yard." }, { "key": "C", "text": "a school playing field." } ],
+          "answer": "B"
+        },
+        {
+          "number": 12, "text": "What is the main aim of the garden today?",
+          "options": [ { "key": "A", "text": "to grow food for local families" }, { "key": "B", "text": "to teach people gardening skills" }, { "key": "C", "text": "to provide a quiet place for residents" } ],
+          "answer": "A"
+        },
+        {
+          "number": 13, "text": "Volunteers are asked to arrive at",
+          "options": [ { "key": "A", "text": "8.30." }, { "key": "B", "text": "9.00." }, { "key": "C", "text": "10.30." } ],
+          "answer": "A"
+        },
+        {
+          "number": 14, "text": "What does Ruth say about tools?",
+          "options": [ { "key": "A", "text": "Volunteers should bring their own." }, { "key": "B", "text": "They must be cleaned after use." }, { "key": "C", "text": "They are kept in the greenhouse." } ],
+          "answer": "B"
+        },
+        {
+          "number": 15, "text": "Why is the pond area closed at the moment?",
+          "options": [ { "key": "A", "text": "The pond is being made bigger." }, { "key": "B", "text": "Frogs are laying eggs there." }, { "key": "C", "text": "The fence is being repaired." } ],
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 16,
+      "endNumber": 20,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "questions": [
+        { "number": 16, "text": "Planting ________ in the raised beds", "answer": "potatoes" },
+        { "number": 17, "text": "Collecting coffee ________ from two cafés", "answer": "grounds" },
+        { "number": 18, "text": "Painting the ________ near the entrance", "answer": "benches" },
+        { "number": 19, "text": "Volunteers should wear strong ________", "answer": "boots" },
+        { "number": 20, "text": "A free shared lunch is provided on ________", "answer": "Saturdays", "acceptedAnswers": [ "Saturdays", "Saturday" ] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+@model TakeVm
+@* Alt soru gezgini ve "Testi bitir" onay penceresi. Reading ve Listening ortak kullanır. *@
+
+<nav class="exam-nav" aria-label="Sorular">
+    <div class="exam-bar exam-nav-bar">
+        <div class="nav-parts">
+            @foreach (var p in Model.Passages)
+            {
+                <div class="nav-part" data-part="@p.Order">
+                    <button type="button" class="nav-part-btn" data-part="@p.Order">
+                        Part @p.Order <span class="nav-count" data-part-count="@p.Order"></span>
+                    </button>
+                    <div class="nav-nums">
+                        @for (var n = p.FirstNumber; n <= p.LastNumber; n++)
+                        {
+                            <button type="button" class="nav-q" data-q="@n" data-part="@p.Order" aria-label="Soru @n">@n</button>
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+        <div class="nav-arrows">
+            <button type="button" class="nav-arrow" id="prevQ" aria-label="Önceki soru">&larr;</button>
+            <button type="button" class="nav-arrow" id="nextQ" aria-label="Sonraki soru">&rarr;</button>
+        </div>
+    </div>
+</nav>
+
+<dialog id="submitDialog" class="exam-dialog">
+    <h2>Testi bitirmek istiyor musun?</h2>
+    <p id="submitSummary"></p>
+    <p class="exam-dialog-note">Gönderdikten sonra cevaplarını değiştiremezsin.</p>
+    <div class="exam-dialog-actions">
+        <button type="button" class="exam-btn exam-btn-ghost" id="cancelSubmit">Teste dön</button>
+        <button type="submit" class="exam-btn" id="confirmSubmit">Gönder</button>
+    </div>
+</dialog>

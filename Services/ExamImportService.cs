@@ -6,12 +6,23 @@ using Microsoft.EntityFrameworkCore;
 namespace IELTS_Project.Services
 {
     // JSON dosyalarındaki şema
-    public record ImportFileDto(TestDto Test, PassageDto Passage, List<GroupDto> QuestionGroups);
+    // Listening dosyalarında ayrıca "speakers" ve "script" var; konuşmanın metni (transcript) bunlardan çıkarılır.
+    public record ImportFileDto(TestDto Test, PassageDto Passage, List<GroupDto> QuestionGroups,
+                                Dictionary<string, SpeakerDto>? Speakers = null, List<ScriptItemDto>? Script = null);
     public record TestDto(string Title, string? Skill, string? Module, int TotalMinutes, int TotalQuestions);
-    public record PassageDto(int Order, string Title, int EstimatedMinutes, bool IsApproved, JsonElement Paragraphs, string? AudioPath);
+    public record PassageDto(int Order, string Title, int EstimatedMinutes, bool IsApproved, JsonElement? Paragraphs, string? AudioPath);
     public record GroupDto(int Order, string Type, int StartNumber, int EndNumber, string Instructions,
-                           List<string>? Options, int? WordLimit, List<QuestionDto> Questions);
-    public record QuestionDto(int Number, string Text, string Answer, List<string>? AcceptedAnswers);
+                           List<string>? Options, int? WordLimit, List<QuestionDto> Questions,
+                           List<OptionDto>? OptionList = null);
+    public record QuestionDto(int Number, string Text, string Answer, List<string>? AcceptedAnswers,
+                              List<OptionDto>? Options = null);
+    public record OptionDto(string Key, string Text);
+    public record SpeakerDto(string Name, string? Voice, string? Lang);
+    // Script öğesi: { "s": "rec", "text": "...", "q": [1] }  |  { "narrator": "..." }  |  { "pause": 30 }
+    public record ScriptItemDto(string? S, string? Text, List<int>? Q, string? Narrator, double? Pause);
+
+    // Sonuç sayfasında gösterilen transcript satırı
+    public record TranscriptLineDto(string Speaker, string Text, List<int>? Q);
 
     public class ExamImportService
     {
@@ -89,12 +100,15 @@ namespace IELTS_Project.Services
                 EstimatedMinutes = dto.Passage.EstimatedMinutes,
                 IsApproved = dto.Passage.IsApproved,
                 AudioPath = dto.Passage.AudioPath,
-                ContentJson = dto.Passage.Paragraphs.GetRawText()
+                ContentJson = BuildContentJson(dto)
             };
 
             foreach (var g in dto.QuestionGroups.OrderBy(g => g.Order))
             {
                 TryParseType(g.Type, out var type);
+
+                // Kutuda listelenen seçenekler varsa, cevap anahtarı kontrolü için harfleri de Options olarak sakla
+                var optionKeys = g.OptionList?.Select(o => o.Key).ToList() ?? g.Options;
 
                 var group = new QuestionGroup
                 {
@@ -104,7 +118,8 @@ namespace IELTS_Project.Services
                     EndNumber = g.EndNumber,
                     Instructions = g.Instructions,
                     WordLimit = g.WordLimit,
-                    OptionsJson = g.Options == null ? null : JsonSerializer.Serialize(g.Options)
+                    OptionsJson = optionKeys == null ? null : JsonSerializer.Serialize(optionKeys),
+                    OptionListJson = g.OptionList == null ? null : JsonSerializer.Serialize(g.OptionList, CamelCase)
                 };
 
                 foreach (var q in g.Questions)
@@ -114,6 +129,7 @@ namespace IELTS_Project.Services
                         Number = q.Number,
                         Text = q.Text,
                         Answer = q.Answer,
+                        OptionsJson = q.Options == null ? null : JsonSerializer.Serialize(q.Options, CamelCase),
                         AcceptedAnswersJson = JsonSerializer.Serialize(q.AcceptedAnswers ?? new List<string> { q.Answer })
                     });
                 }
@@ -144,16 +160,50 @@ namespace IELTS_Project.Services
                     if (q.Number < g.StartNumber || q.Number > g.EndNumber)
                         throw new InvalidDataException($"Soru {q.Number}, grup aralığının ({g.StartNumber}-{g.EndNumber}) dışında.");
 
-                    if (g.Options is { Count: > 0 } &&
-                        !g.Options.Contains(q.Answer, StringComparer.OrdinalIgnoreCase))
+                    // Cevap, geçerli seçeneklerden biri olmalı: önce soruya özel şıklar, sonra grubun seçenekleri
+                    var keys = q.Options?.Select(o => o.Key).ToList()
+                               ?? g.OptionList?.Select(o => o.Key).ToList()
+                               ?? g.Options;
+
+                    if (keys is { Count: > 0 } && !keys.Contains(q.Answer, StringComparer.OrdinalIgnoreCase))
                         throw new InvalidDataException($"Soru {q.Number}: cevap '{q.Answer}' seçenekler arasında yok.");
                 }
+            }
+
+            if (dto.Passage.Paragraphs is not { ValueKind: JsonValueKind.Array } && dto.Script == null)
+                throw new InvalidDataException("Dosyada ne 'paragraphs' ne de 'script' var.");
+
+            foreach (var item in dto.Script ?? new())
+            {
+                if (item.S != null && (dto.Speakers == null || !dto.Speakers.ContainsKey(item.S)))
+                    throw new InvalidDataException($"Script'te tanımsız konuşmacı: '{item.S}'.");
             }
 
             var numbers = dto.QuestionGroups.SelectMany(g => g.Questions.Select(q => q.Number)).ToList();
             if (numbers.Distinct().Count() != numbers.Count)
                 throw new InvalidDataException("Aynı soru numarası birden fazla kez kullanılmış.");
         }
+
+        // Reading: paragraflar olduğu gibi saklanır.
+        // Listening: script'teki konuşma satırları transcript olarak saklanır (anlatıcı ve sessizlikler hariç).
+        private static string BuildContentJson(ImportFileDto dto)
+        {
+            if (dto.Passage.Paragraphs is { ValueKind: JsonValueKind.Array } paragraphs)
+                return paragraphs.GetRawText();
+
+            var lines = dto.Script!
+                .Where(i => i.S != null && i.Text != null)
+                .Select(i => new TranscriptLineDto(dto.Speakers![i.S!].Name, i.Text!, i.Q))
+                .ToList();
+
+            return JsonSerializer.Serialize(lines, CamelCase);
+        }
+
+        private static readonly JsonSerializerOptions CamelCase = new()
+        {
+            PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
+            Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping
+        };
 
         // "TRUE_FALSE_NOT_GIVEN" -> QuestionType.TrueFalseNotGiven
         private static bool TryParseType(string value, out QuestionType type)

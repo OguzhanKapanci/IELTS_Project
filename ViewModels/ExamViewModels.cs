@@ -2,15 +2,23 @@ using IELTS_Project.Models;
 
 namespace IELTS_Project.ViewModels
 {
-    // ---- Liste sayfası ----
-    public class ReadingListItemVm
+    // ---- Liste sayfası (Reading, Listening ortak) ----
+    public class SkillIndexVm
+    {
+        public ExamSkill Skill { get; set; }
+        public string Kicker { get; set; } = string.Empty;       // "Bölüm I"
+        public string Description { get; set; } = string.Empty;
+        public List<TestListItemVm> Tests { get; set; } = new();
+    }
+
+    public class TestListItemVm
     {
         public int TestId { get; set; }
         public string Title { get; set; } = string.Empty;
         public string Module { get; set; } = string.Empty;
         public int TotalMinutes { get; set; }
         public int TotalQuestions { get; set; }
-        public int PassageCount { get; set; }
+        public int PartCount { get; set; }
 
         // Giriş yapmış kullanıcı için
         public int AttemptCount { get; set; }
@@ -20,8 +28,8 @@ namespace IELTS_Project.ViewModels
     }
 
     // ---- Çözme ekranı ----
-    // DİKKAT: Bu modellerde cevap anahtarı YOK. Tarayıcıya giden HTML'de doğru cevaplar görünmemeli.
-    public class ReadingTakeVm
+    // DİKKAT: Bu modellerde cevap anahtarı ve Listening transcript'i YOK. Tarayıcıya giden HTML'de görünmemeli.
+    public class TakeVm
     {
         public int AttemptId { get; set; }
         public string Title { get; set; } = string.Empty;
@@ -34,7 +42,8 @@ namespace IELTS_Project.ViewModels
     {
         public int Order { get; set; }
         public string Title { get; set; } = string.Empty;
-        public List<ParagraphVm> Paragraphs { get; set; } = new();
+        public List<ParagraphVm> Paragraphs { get; set; } = new();   // sadece Reading
+        public string? AudioPath { get; set; }                       // sadece Listening
         public List<GroupVm> Groups { get; set; } = new();
 
         public int FirstNumber => Groups.Count == 0 ? 0 : Groups.Min(g => g.StartNumber);
@@ -43,22 +52,27 @@ namespace IELTS_Project.ViewModels
 
     public record ParagraphVm(string Label, string Text);
 
+    public record OptionVm(string Key, string Text);
+
     public class GroupVm
     {
         public QuestionType Type { get; set; }
         public int StartNumber { get; set; }
         public int EndNumber { get; set; }
         public string Instructions { get; set; } = string.Empty;
-        public List<string> Options { get; set; } = new();
+        public List<string> Options { get; set; } = new();          // TRUE/FALSE/NOT GIVEN, A-F gibi kısa seçenekler
+        public List<OptionVm> OptionList { get; set; } = new();     // eşleştirme kutusundaki açıklamalı seçenekler
         public int? WordLimit { get; set; }
         public List<QuestionVm> Questions { get; set; } = new();
     }
 
-    public record QuestionVm(int Id, int Number, string Text);
+    // Options: sadece bu soruya özel şıklar (çoktan seçmeli)
+    public record QuestionVm(int Id, int Number, string Text, List<OptionVm>? Options);
 
     // ---- Sonuç sayfası ----
-    public class ReadingResultVm
+    public class ResultVm
     {
+        public ExamSkill Skill { get; set; }
         public int AttemptId { get; set; }
         public int TestId { get; set; }
         public string Title { get; set; } = string.Empty;
@@ -75,8 +89,11 @@ namespace IELTS_Project.ViewModels
         public int Order { get; set; }
         public string Title { get; set; } = string.Empty;
         public List<ResultRowVm> Rows { get; set; } = new();
+        public List<TranscriptLineVm> Transcript { get; set; } = new();   // sadece Listening
         public int Correct => Rows.Count(r => r.IsCorrect);
     }
 
     public record ResultRowVm(int Number, string Question, string? UserAnswer, string CorrectAnswer, bool IsCorrect);
+
+    public record TranscriptLineVm(string Speaker, string Text, List<int>? Q);
 }

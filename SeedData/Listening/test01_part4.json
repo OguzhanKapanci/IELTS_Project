@@ -1,0 +1,64 @@
+{
+  "test": {
+    "title": "Listening Test 1",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 22,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 4,
+    "title": "Lecture: urban heat islands",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test01/part4.mp3"
+  },
+  "speakers": {
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "lec": { "name": "Lecturer", "voice": "bf_alice", "lang": "en-gb" }
+  },
+  "script": [
+    { "narrator": "Part 4. You will hear part of a lecture about urban heat islands. First, you have some time to look at questions 31 to 40." },
+    { "pause": 45 },
+    { "narrator": "Now listen carefully and answer questions 31 to 40." },
+    { "pause": 1.5 },
+
+    { "s": "lec", "text": "Good afternoon. Today I'm going to talk about a problem that affects almost every large city in the world: the urban heat island. Put simply, this is the tendency for cities to be noticeably warmer than the countryside around them, sometimes by several degrees, and especially at night." },
+    { "s": "lec", "text": "Let's begin with the causes. The first is the materials that cities are built from. Dark surfaces, such as roads and roofs, absorb a great deal of energy from the sun during the day, and then release it slowly as heat after the sun has gone down.", "q": [31] },
+    { "s": "lec", "text": "The second cause is the lack of vegetation. In the countryside, plants release water into the air, and this process of evaporation has a natural cooling effect. In cities, where there are far fewer trees, this cooling largely disappears.", "q": [32] },
+    { "s": "lec", "text": "The third cause is the heat that human activity produces directly. Vehicles, air conditioners and factories all release heat into the surrounding air. In the centre of a busy city, this can make a surprisingly large contribution.", "q": [33] },
+    { "s": "lec", "text": "So, why does this matter? One obvious effect is on energy use. In hot weather, people rely more heavily on fans and air conditioning, so the demand for electricity rises sharply in summer, which puts pressure on power networks.", "q": [34] },
+    { "s": "lec", "text": "There are also serious consequences for health. During heatwaves, cities record more heat-related illnesses than rural areas. Those at greatest risk are the elderly and the very young, whose bodies are less able to control their temperature.", "q": [35] },
+    { "s": "lec", "text": "Fortunately, there are a number of solutions, and many of them are relatively simple. One of the most effective is the so-called cool roof. This simply means painting roofs white, so that they reflect sunlight rather than absorbing it. On a hot day, a white roof can be more than thirty degrees cooler than a dark one.", "q": [36] },
+    { "s": "lec", "text": "Another approach is the green roof, where the roof is covered with soil and plants. As well as keeping buildings cool, green roofs provide valuable habitats for insects, including bees, which are often scarce in city centres.", "q": [37] },
+    { "s": "lec", "text": "Planting trees is also extremely important. Studies have shown that tree-lined streets can be several degrees cooler than similar streets without trees, partly because of the shade the trees provide.", "q": [38] },
+    { "s": "lec", "text": "And when new developments are built, engineers can choose lighter-coloured materials. Pavements, for example, can be made from paler stone or concrete, which stays cooler than traditional dark surfaces.", "q": [39] },
+    { "s": "lec", "text": "However, I want to finish by stressing that none of these measures works well on its own. The cities that have been most successful in reducing their temperatures are those that have combined several approaches. And above all, what they have in common is careful long-term planning. Without that, individual projects tend to have only a limited effect.", "q": [40] },
+    { "s": "lec", "text": "Next week, we'll look at some specific cities in more detail. Thank you." },
+
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers." }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "questions": [
+        { "number": 31, "text": "Causes: dark surfaces such as roads and ________ absorb heat", "answer": "roofs" },
+        { "number": 32, "text": "Causes: fewer ________ means less cooling from evaporation", "answer": "trees" },
+        { "number": 33, "text": "Causes: heat from vehicles, air conditioners and ________", "answer": "factories" },
+        { "number": 34, "text": "Effects: higher demand for ________ in summer", "answer": "electricity" },
+        { "number": 35, "text": "Effects: greater risk to the ________ and the very young", "answer": "elderly" },
+        { "number": 36, "text": "Solutions: \"cool roofs\" are painted ________", "answer": "white" },
+        { "number": 37, "text": "Solutions: green roofs provide habitats for ________", "answer": "insects" },
+        { "number": 38, "text": "Solutions: tree-lined ________ can be several degrees cooler", "answer": "streets" },
+        { "number": 39, "text": "Solutions: lighter materials can be used for ________", "answer": "pavements", "acceptedAnswers": [ "pavements", "pavement", "sidewalks" ] },
+        { "number": 40, "text": "Most important factor: careful long-term ________", "answer": "planning" }
+      ]
+    }
+  ]
+}

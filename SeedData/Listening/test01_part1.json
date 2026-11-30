@@ -1,0 +1,108 @@
+{
+  "test": {
+    "title": "Listening Test 1",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 22,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Joining a sports centre",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test01/part1.mp3"
+  },
+  "speakers": {
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "rec": { "name": "Receptionist", "voice": "bf_emma", "lang": "en-gb" },
+    "dan": { "name": "Daniel", "voice": "bm_george", "lang": "en-gb" }
+  },
+  "script": [
+    { "narrator": "Part 1. You will hear a telephone conversation between a receptionist at a sports centre and a man who wants to become a member. First, you have some time to look at questions 1 to 5." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 1 to 5." },
+    { "pause": 1.5 },
+
+    { "s": "rec", "text": "Good morning, Riverside Sports Centre, Emma speaking. How can I help you?" },
+    { "s": "dan", "text": "Hi. I'm thinking of joining the centre, and I'd also like to ask about the swimming club." },
+    { "s": "rec", "text": "Lovely. I can take your details now and set up the membership over the phone, if that suits you." },
+    { "s": "dan", "text": "Yes, that would be great." },
+    { "s": "rec", "text": "Right. Can I have your full name, please?" },
+    { "s": "dan", "text": "It's Daniel Harper. That's H, A, R, P, E, R." },
+    { "s": "rec", "text": "Thank you, Mr Harper. And your address?" },
+    { "s": "dan", "text": "It's twenty-seven Fenwick Road, in Kingsbridge." },
+    { "s": "rec", "text": "Could you spell the name of the road for me?" },
+    { "s": "dan", "text": "Sure. F, E, N, W, I, C, K.", "q": [1] },
+    { "s": "rec", "text": "Fenwick Road. Lovely. And what's the postcode?" },
+    { "s": "dan", "text": "It's K, B, four. Then seven, T, L.", "q": [2] },
+    { "s": "rec", "text": "K B four, seven T L. And a contact number?" },
+    { "s": "dan", "text": "My mobile is oh seven seven double oh, nine double oh, four one two." },
+    { "s": "rec", "text": "Thanks. Now, we have three types of membership. There's the standard membership, which lets you use everything at any time. Then there's a family membership, and finally an off-peak option." },
+    { "s": "dan", "text": "What does off-peak mean, exactly?" },
+    { "s": "rec", "text": "It means you can use the centre on weekdays before four in the afternoon, and at any time over the weekend." },
+    { "s": "dan", "text": "Hmm. I work shifts at the hospital, so I'm usually free during the day. I think off-peak would suit me better than standard.", "q": [3] },
+    { "s": "rec", "text": "Good choice. The standard membership is thirty-eight pounds a month, but off-peak is only twenty-six." , "q": [4] },
+    { "s": "dan", "text": "Twenty-six pounds. That's fine." },
+    { "s": "rec", "text": "Now, you mentioned the swimming club." },
+    { "s": "dan", "text": "Yes. I used to swim competitively at university, and I'd really like to get back into it." },
+    { "s": "rec", "text": "Well, the club used to meet on Tuesday evenings, but we've just moved it to Thursdays, because the pool is a lot quieter then.", "q": [5] },
+    { "s": "dan", "text": "Thursday is perfect, actually." },
+
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 6 to 10." },
+    { "pause": 1.5 },
+
+    { "s": "rec", "text": "Before you can join the club, you'll need to do a short assessment in the pool. It's nothing difficult. The coach just wants to see which group to put you in.", "q": [6] },
+    { "s": "dan", "text": "That's fine. Who's the coach?" },
+    { "s": "rec", "text": "His name is Mr Brennan. That's B, R, E, double N, A, N. He's been with us for about ten years.", "q": [7] },
+    { "s": "dan", "text": "Great. Is there anything else I should know?" },
+    { "s": "rec", "text": "Well, all members get ten per cent off in the café. And in your first month, you also get free parking. After that, it's two pounds a day.", "q": [8] },
+    { "s": "dan", "text": "Oh, that's useful. I'll be driving in." },
+    { "s": "rec", "text": "And when you come in for the first time, please bring a passport-sized photo for your membership card. You won't need any identification, because we've already got your details.", "q": [9] },
+    { "s": "dan", "text": "OK. So when could I come in?" },
+    { "s": "rec", "text": "The next assessment session is on the seventh of March, but I'm afraid that one's already full. Would the fourteenth suit you?" },
+    { "s": "dan", "text": "The fourteenth of March. Yes, I'm not working that day.", "q": [10] },
+    { "s": "rec", "text": "Perfect. I'll book you in for the fourteenth, then, at six o'clock." },
+    { "s": "dan", "text": "Thanks very much for your help." },
+    { "s": "rec", "text": "You're welcome, Mr Harper. See you then." },
+
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1." },
+    { "pause": 30 }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 5,
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "questions": [
+        { "number": 1, "text": "Address: 27 ________ Road, Kingsbridge", "answer": "Fenwick" },
+        { "number": 2, "text": "Postcode: ________", "answer": "KB4 7TL", "acceptedAnswers": [ "KB4 7TL", "KB47TL" ] },
+        { "number": 3, "text": "Type of membership: ________", "answer": "off-peak", "acceptedAnswers": [ "off-peak", "off peak", "offpeak" ] },
+        { "number": 4, "text": "Monthly fee: £________", "answer": "26", "acceptedAnswers": [ "26", "26.00", "£26", "twenty-six", "twenty six" ] },
+        { "number": 5, "text": "Swimming club meets on ________ evenings", "answer": "Thursday", "acceptedAnswers": [ "Thursday", "Thursdays" ] }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 6,
+      "endNumber": 10,
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "questions": [
+        { "number": 6, "text": "Must first do a short swimming ________", "answer": "assessment" },
+        { "number": 7, "text": "Coach's name: Mr ________", "answer": "Brennan" },
+        { "number": 8, "text": "Free ________ during the first month", "answer": "parking" },
+        { "number": 9, "text": "Bring a passport-sized ________", "answer": "photo", "acceptedAnswers": [ "photo", "photograph" ] },
+        { "number": 10, "text": "Date of first visit: ________ March", "answer": "14", "acceptedAnswers": [ "14", "14th", "fourteenth" ] }
+      ]
+    }
+  ]
+}

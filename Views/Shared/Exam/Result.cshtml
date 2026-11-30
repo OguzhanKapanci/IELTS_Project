@@ -1,11 +1,16 @@
-@model ReadingResultVm
+@model ResultVm
 @{
+    var skillName = Model.Skill.ToString();
+    var isListening = Model.Skill == ExamSkill.Listening;
     ViewData["Title"] = "Sonuç - " + Model.Title;
     string FormatDuration(TimeSpan? d) => d == null ? "-" : $"{(int)d.Value.TotalMinutes} dk {d.Value.Seconds} sn";
+
+    // Transcript'te cevap satırlarını doğru/yanlış rengiyle işaretlemek için
+    var correctNumbers = Model.Parts.SelectMany(p => p.Rows).Where(r => r.IsCorrect).Select(r => r.Number).ToHashSet();
 }
 
 <div class="container py-5 rd-page">
-    <a asp-action="Index" class="rd-back">&larr; Reading testleri</a>
+    <a asp-action="Index" class="rd-back">&larr; @skillName testleri</a>
 
     <header class="rd-result-head">
         <div>
@@ -29,14 +34,19 @@
     </header>
 
     <p class="rd-note">
-        Band puanı, Academic Reading için yaygın kullanılan dönüşüm tablosuna göre hesaplanır. Gerçek sınavda tablo testten teste biraz değişebilir.
+        Band puanı, @(isListening ? "Listening" : "Academic Reading") için yaygın kullanılan dönüşüm tablosuna göre hesaplanır.
+        Gerçek sınavda tablo testten teste biraz değişebilir.
+        @if (isListening)
+        {
+            <text>Her bölümün altında konuşmanın metnini açıp cevapların geçtiği yerleri görebilirsin.</text>
+        }
     </p>
 
     @foreach (var part in Model.Parts)
     {
         <section class="rd-part">
             <h2>
-                Passage @part.Order: @part.Title
+                @(isListening ? "Part" : "Passage") @part.Order: @part.Title
                 <span>@part.Correct / @part.Rows.Count</span>
             </h2>
 
@@ -71,6 +81,32 @@
                     }
                 </tbody>
             </table>
+
+            @if (part.Transcript.Count > 0)
+            {
+                <details class="transcript">
+                    <summary>Konuşma metnini göster</summary>
+                    <div class="transcript-body">
+                        @foreach (var line in part.Transcript)
+                        {
+                            var hasAnswer = line.Q is { Count: > 0 };
+                            <p class="transcript-line @(hasAnswer ? "has-answer" : "")">
+                                <span class="transcript-speaker">@line.Speaker</span>
+                                <span class="transcript-text">
+                                    @line.Text
+                                    @if (hasAnswer)
+                                    {
+                                        foreach (var n in line.Q!)
+                                        {
+                                            <span class="q-tag @(correctNumbers.Contains(n) ? "is-correct" : "is-wrong")" title="Soru @n'in cevabı bu cümlede">@n</span>
+                                        }
+                                    }
+                                </span>
+                            </p>
+                        }
+                    </div>
+                </details>
+            }
         </section>
     }
 
@@ -83,5 +119,5 @@
 </div>
 
 @section Styles {
-    <link rel="stylesheet" href="~/css/reading.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
 }

@@ -1,33 +1,32 @@
-@model List<ReadingListItemVm>
+@model SkillIndexVm
 @{
-    ViewData["Title"] = "Reading";
+    var skillName = Model.Skill.ToString();
+    ViewData["Title"] = skillName;
     var signedIn = User.Identity?.IsAuthenticated == true;
+    var partWord = Model.Skill == ExamSkill.Reading ? "passage" : "bölüm";
 }
 
 <div class="container py-5 rd-page">
     <header class="rd-head">
-        <p class="kicker">Bölüm I</p>
-        <h1>Reading</h1>
-        <p>
-            Her test 3 passage ve 40 sorudan oluşur, süre 60 dakikadır. Metin solda, sorular sağda.
-            Süre dolduğunda cevapların otomatik olarak gönderilir.
-        </p>
+        <p class="kicker">@Model.Kicker</p>
+        <h1>@skillName</h1>
+        <p>@Model.Description</p>
     </header>
 
-    @if (Model.Count == 0)
+    @if (Model.Tests.Count == 0)
     {
-        <p class="rd-empty">Henüz yayınlanmış bir Reading testi yok.</p>
+        <p class="rd-empty">Henüz yayınlanmış bir @skillName testi yok.</p>
     }
     else
     {
         <ul class="rd-list">
-            @foreach (var t in Model)
+            @foreach (var t in Model.Tests)
             {
                 <li class="rd-item">
                     <div class="rd-item-main">
                         <h2>@t.Title</h2>
                         <p class="rd-meta">
-                            @t.Module · @t.PassageCount passage · @t.TotalQuestions soru · @t.TotalMinutes dakika
+                            @t.Module · @t.PartCount @partWord · @t.TotalQuestions soru · @t.TotalMinutes dakika
                         </p>
                     </div>
 
@@ -64,5 +63,5 @@
 </div>
 
 @section Styles {
-    <link rel="stylesheet" href="~/css/reading.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
 }

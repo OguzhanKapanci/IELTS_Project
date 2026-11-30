@@ -1,0 +1,77 @@
+@model TakeVm
+@{
+    Layout = "_ExamLayout";
+    ViewData["Title"] = Model.Title;
+}
+
+<form id="examForm" method="post" asp-action="Submit" asp-route-id="@Model.AttemptId"
+      data-attempt="@Model.AttemptId" data-total="@Model.TotalQuestions" autocomplete="off">
+
+    <header class="exam-top">
+        <div class="exam-bar">
+            <div class="exam-title">
+                <span class="exam-brand">IELTS <em>Practice</em></span>
+                <span class="exam-test">@Model.Title</span>
+            </div>
+
+            <!-- Ses durumu: hangi bölüm çalıyor, testin bitmesine ne kadar var -->
+            <div class="exam-timer exam-audio" id="audioStatus" aria-live="polite">
+                <span class="exam-timer-label" id="audioLabel">Başlamaya hazır</span>
+                <span class="exam-timer-value" id="audioTime">--:--</span>
+                <span class="audio-progress" aria-hidden="true"><span id="audioBar"></span></span>
+            </div>
+
+            <div class="exam-actions">
+                <label class="volume" title="Ses seviyesi">
+                    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                        <path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                        <path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                    </svg>
+                    <input type="range" id="volume" min="0" max="1" step="0.05" value="1" aria-label="Ses seviyesi" />
+                </label>
+                <partial name="_ThemeToggle" />
+                <button type="button" class="exam-btn" id="openSubmit">Testi bitir</button>
+            </div>
+        </div>
+    </header>
+
+    @foreach (var p in Model.Passages)
+    {
+        <section class="exam-part exam-part-single" id="part-@p.Order" data-part="@p.Order" hidden="@(p != Model.Passages[0])">
+            <div class="pane pane-questions">
+                <div class="listen-head">
+                    <p class="part-label">Part @p.Order</p>
+                    <h1 class="listen-title">Questions @p.FirstNumber–@p.LastNumber</h1>
+                    <p class="part-hint">Listen and answer questions @p.FirstNumber–@p.LastNumber.</p>
+                </div>
+                <partial name="Exam/_QuestionGroups" model="p.Groups" />
+            </div>
+
+            @* Ses dosyası: kontrolsüz (controls yok), sadece listening-audio.js yönetir *@
+            <audio class="part-audio" data-part="@p.Order" src="@p.AudioPath" preload="auto"></audio>
+        </section>
+    }
+
+    <partial name="Exam/_ExamNav" model="Model" />
+
+    <!-- Başlangıç ekranı: tarayıcılar sesi kullanıcı tıklamadan başlatmaya izin vermez -->
+    <div class="audio-gate" id="audioGate">
+        <div class="audio-gate-card">
+            <p class="part-label">Listening</p>
+            <h2 id="gateTitle">Başlamadan önce</h2>
+            <ul class="audio-gate-list" id="gateRules">
+                <li>Kayıt <strong>yalnızca bir kez</strong> çalınır; durdurulamaz ve geri sarılamaz.</li>
+                <li>Her bölümün başında soruları okuman için süre verilir.</li>
+                <li>Kayıt bitince cevaplarını kontrol etmek için <strong>2 dakikan</strong> olur, sonra test otomatik gönderilir.</li>
+                <li>Kulaklık takıp ses seviyesini sağ üstten ayarlayabilirsin.</li>
+            </ul>
+            <p class="audio-gate-resume" id="gateResume" hidden>Sayfa yenilendi. Kayıt kaldığı yerden devam edecek.</p>
+            <button type="button" class="exam-btn audio-gate-btn" id="gateStart">Kaydı başlat</button>
+        </div>
+    </div>
+</form>
+
+@section Scripts {
+    <script src="~/js/exam.js" asp-append-version="true"></script>
+    <script src="~/js/listening-audio.js" asp-append-version="true"></script>
+}

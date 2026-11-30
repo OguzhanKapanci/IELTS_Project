@@ -47,6 +47,7 @@ using (var scope = app.Services.CreateScope())
 
     var importer = scope.ServiceProvider.GetRequiredService<ExamImportService>();
     await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Reading"));
+    await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Listening"));
 }
 
 if (!app.Environment.IsDevelopment())

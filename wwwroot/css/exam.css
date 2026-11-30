@@ -684,3 +684,244 @@ button {
 .theme-toggle .icon-sun { display: none; }
 [data-theme="dark"] .theme-toggle .icon-sun { display: block; }
 [data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+
+/* =========================================================
+   Ortak soru tipleri: çoktan seçmeli (soruya özel şıklar) ve eşleştirme kutusu
+   ========================================================= */
+.q-mc {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.q-mc-option {
+    display: flex;
+    align-items: center;
+    gap: .875rem;
+    padding: .625rem 1rem;
+    border: 1px solid var(--ex-sand);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color .15s, border-color .15s;
+}
+
+.q-mc-option:hover {
+    border-color: var(--ex-accent);
+}
+
+.q-mc-option input {
+    /* görsel olarak harf rozeti seçimi gösteriyor; radio erişilebilirlik için yerinde */
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.q-mc-key {
+    flex: none;
+    width: 2rem;
+    height: 2rem;
+    display: grid;
+    place-items: center;
+    border: 1.5px solid var(--ex-sand);
+    border-radius: 50%;
+    font-family: var(--ex-display);
+    font-weight: 600;
+}
+
+.q-mc-text {
+    font-size: 1.0625rem;
+    line-height: 1.45;
+}
+
+.q-mc-option:has(input:checked) {
+    border-color: var(--ex-text);
+    background: var(--ex-accent-soft);
+}
+
+.q-mc-option:has(input:checked) .q-mc-key {
+    background: var(--ex-text);
+    border-color: var(--ex-text);
+    color: var(--ex-bg);
+}
+
+.q-mc-option:has(input:focus-visible) {
+    outline: 2px solid var(--ex-accent);
+    outline-offset: 2px;
+}
+
+.q-box {
+    margin: 0 0 1.25rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--ex-sand);
+    border-radius: 10px;
+    background: var(--ex-paper);
+}
+
+.q-box-row {
+    display: flex;
+    gap: 1rem;
+    padding: .3rem 0;
+}
+
+.q-box dt {
+    flex: none;
+    width: 1.5rem;
+    font-family: var(--ex-display);
+    font-weight: 600;
+    color: var(--ex-accent-text);
+}
+
+.q-box dd {
+    margin: 0;
+    font-size: 1.0625rem;
+}
+
+/* =========================================================
+   Listening: tek sütun, ortalanmış sorular
+   ========================================================= */
+.exam-part-single {
+    grid-template-columns: 1fr;
+}
+
+.exam-part-single .pane-questions {
+    width: 100%;
+    max-width: 880px;
+    margin: 0 auto;
+    padding-top: 2.5rem;
+}
+
+.listen-head {
+    margin-bottom: 2rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--ex-line);
+}
+
+.listen-title {
+    font-family: var(--ex-display);
+    font-size: 2rem;
+    font-weight: 500;
+    margin: 0 0 .25rem;
+}
+
+.listen-head .part-hint {
+    margin: 0;
+}
+
+/* Ses durumu göstergesi (üst ortadaki kutu) */
+.exam-audio {
+    min-width: 14rem;
+    gap: .125rem;
+}
+
+.audio-progress {
+    display: block;
+    width: 100%;
+    height: 4px;
+    margin-top: .375rem;
+    border-radius: 999px;
+    background: var(--ex-line);
+    overflow: hidden;
+}
+
+.audio-progress span {
+    display: block;
+    height: 100%;
+    width: 0;
+    background: var(--ex-accent);
+    transition: width .9s linear;
+}
+
+.exam-audio.is-review .exam-timer-label {
+    color: var(--ex-accent-text);
+    font-weight: 600;
+}
+
+.exam-audio.is-low {
+    border-color: var(--ex-warn);
+}
+
+.exam-audio.is-low .exam-timer-value {
+    color: var(--ex-warn);
+}
+
+/* Ses seviyesi */
+.volume {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    padding: 0 .75rem;
+    height: 3rem;
+    border: 1px solid var(--ex-sand);
+    border-radius: 999px;
+    color: var(--ex-text);
+}
+
+.volume input {
+    width: 5.5rem;
+    accent-color: var(--ex-accent);
+}
+
+/* Başlangıç ekranı */
+.audio-gate {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: grid;
+    place-items: center;
+    padding: 1.5rem;
+    background: rgba(30, 24, 13, .45);
+}
+
+.audio-gate[hidden] {
+    display: none;
+}
+
+.audio-gate-card {
+    width: 100%;
+    max-width: 34rem;
+    padding: 2.25rem 2.5rem;
+    border: 1px solid var(--ex-sand);
+    border-radius: 16px;
+    background: var(--ex-bg);
+    color: var(--ex-text);
+}
+
+.audio-gate-card h2 {
+    font-family: var(--ex-display);
+    font-size: 2rem;
+    font-weight: 500;
+    margin: 0 0 1rem;
+}
+
+.audio-gate-list {
+    margin: 0 0 1.5rem;
+    padding-left: 1.1rem;
+    line-height: 1.6;
+    font-size: 1.0625rem;
+}
+
+.audio-gate-list li {
+    margin-bottom: .375rem;
+}
+
+.audio-gate-resume {
+    margin: 0 0 1.25rem;
+    color: var(--ex-accent-text);
+}
+
+.audio-gate-btn {
+    width: 100%;
+    justify-content: center;
+    padding: .9rem 1.5rem;
+    font-size: 1.125rem;
+}
+
+@media (max-width: 860px) {
+    .volume input {
+        width: 4rem;
+    }
+
+    .exam-audio {
+        min-width: 0;
+    }
+}

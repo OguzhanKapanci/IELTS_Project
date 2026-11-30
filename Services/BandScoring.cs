@@ -1,25 +1,34 @@
 using System.Text.Json;
 using System.Text.RegularExpressions;
+using IELTS_Project.Models;
 
 namespace IELTS_Project.Services
 {
-    public static class ReadingScoring
+    public static class BandScoring
     {
-        // Academic Reading: 40 soruda doğru sayısı -> band puanı (yaygın kullanılan resmi olmayan tablo)
-        private static readonly (int MinCorrect, double Band)[] AcademicTable =
+        // 40 soruda doğru sayısı -> band puanı (yaygın kullanılan, resmi olmayan dönüşüm tabloları)
+        private static readonly (int MinCorrect, double Band)[] AcademicReading =
         {
             (39, 9.0), (37, 8.5), (35, 8.0), (33, 7.5), (30, 7.0), (27, 6.5),
             (23, 6.0), (19, 5.5), (15, 5.0), (13, 4.5), (10, 4.0), (8, 3.5),
             (6, 3.0), (4, 2.5), (3, 2.0), (2, 1.5), (1, 1.0)
         };
 
-        public static double ToBand(int correct, int totalQuestions)
+        private static readonly (int MinCorrect, double Band)[] Listening =
+        {
+            (39, 9.0), (37, 8.5), (35, 8.0), (32, 7.5), (30, 7.0), (26, 6.5),
+            (23, 6.0), (18, 5.5), (16, 5.0), (13, 4.5), (10, 4.0), (8, 3.5),
+            (6, 3.0), (4, 2.5), (3, 2.0), (2, 1.5), (1, 1.0)
+        };
+
+        public static double ToBand(ExamSkill skill, int correct, int totalQuestions)
         {
             // Test 40 sorudan farklıysa doğru sayısını 40'a ölçekle
             if (totalQuestions > 0 && totalQuestions != 40)
                 correct = (int)Math.Round(correct * 40.0 / totalQuestions);
 
-            foreach (var (min, band) in AcademicTable)
+            var table = skill == ExamSkill.Listening ? Listening : AcademicReading;
+            foreach (var (min, band) in table)
                 if (correct >= min) return band;
             return 0;
         }

@@ -87,6 +87,9 @@ namespace IELTS_Project.Models
         // Seçenekler JSON dizisi: ["TRUE","FALSE","NOT GIVEN"] gibi. Yoksa null.
         public string? OptionsJson { get; set; }
 
+        // Eşleştirme sorularında kutuda gösterilen seçenekler: [{ "key": "A", "text": "It is the fastest." }, ...]
+        public string? OptionListJson { get; set; }
+
         // Cümle/özet tamamlamada kelime sınırı
         public int? WordLimit { get; set; }
 
@@ -104,6 +107,9 @@ namespace IELTS_Project.Models
 
         [Required]
         public string Text { get; set; } = string.Empty;
+
+        // Çoktan seçmeli sorularda bu soruya özel şıklar: [{ "key": "A", "text": "..." }, ...]. Yoksa null.
+        public string? OptionsJson { get; set; }
 
         [Required, MaxLength(200)]
         public string Answer { get; set; } = string.Empty;

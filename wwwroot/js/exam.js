@@ -1,4 +1,6 @@
-// Reading sınav ekranı: sayaç, part geçişi, soru gezgini, otomatik kaydetme
+// Ortak sınav ekranı (Reading, Listening): part geçişi, soru gezgini, otomatik kaydetme, gönderme.
+// Sayaç sadece sayfada #timer[data-seconds] varsa çalışır (Reading). Listening'in süresini oynatıcı yönetir.
+// Diğer scriptler için window.ExamUI üzerinden showPart / goTo / submitNow sunulur.
 (function () {
     'use strict';
 
@@ -7,7 +9,7 @@
 
     const attemptId = form.dataset.attempt;
     const total = Number(form.dataset.total);
-    const storageKey = 'reading-attempt-' + attemptId;
+    const storageKey = 'attempt-' + attemptId;
     let submitting = false;
 
     const parts = Array.from(document.querySelectorAll('.exam-part'));
@@ -158,31 +160,43 @@
         if (!submitting) e.preventDefault();
     });
 
-    // ---------- Sayaç ----------
-    const timerEl = document.getElementById('timer');
-    const timerText = document.getElementById('timerText');
-    const endsAt = Date.now() + Number(timerEl.dataset.seconds) * 1000;
-
-    function tick() {
-        const left = Math.max(0, Math.round((endsAt - Date.now()) / 1000));
-        const m = Math.floor(left / 60);
-        const s = left % 60;
-        timerText.textContent = String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
-        timerEl.classList.toggle('is-low', left <= 300);
-
-        if (left === 0) {
-            clearInterval(timerId);
-            submitting = true;
-            localStorage.removeItem(storageKey);
-            form.submit(); // süre doldu: onay sormadan gönder
-        }
+    function submitNow() {
+        submitting = true;
+        localStorage.removeItem(storageKey);
+        form.submit(); // onay sormadan gönder (süre doldu)
     }
 
-    const timerId = setInterval(tick, 1000);
+    // ---------- Sayaç (sadece Reading) ----------
+    const timerEl = document.getElementById('timer');
+    if (timerEl && timerEl.dataset.seconds) {
+        const timerText = document.getElementById('timerText');
+        const endsAt = Date.now() + Number(timerEl.dataset.seconds) * 1000;
+        let timerId = 0;
+
+        const tick = () => {
+            const left = Math.max(0, Math.round((endsAt - Date.now()) / 1000));
+            timerText.textContent = formatTime(left);
+            timerEl.classList.toggle('is-low', left <= 300);
+            if (left === 0) {
+                clearInterval(timerId);
+                submitNow();
+            }
+        };
+
+        timerId = setInterval(tick, 1000);
+        tick();
+    }
+
+    function formatTime(totalSeconds) {
+        const m = Math.floor(totalSeconds / 60);
+        const s = totalSeconds % 60;
+        return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+    }
 
     // ---------- Başlangıç ----------
     restore();
     refreshNav();
     goTo(numbers[0], false);
-    tick();
+
+    window.ExamUI = { showPart, goTo, submitNow, formatTime, attemptId };
 })();
