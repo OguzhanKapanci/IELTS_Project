@@ -14,12 +14,22 @@
       data-attempt="@Model.AttemptId" data-total="@Model.TotalQuestions" autocomplete="off">
 
     <header class="exam-top">
-        <div class="exam-title">@Model.Title</div>
-        <div class="exam-timer" id="timer" data-seconds="@Model.RemainingSeconds" aria-live="off">
-            <span id="timerText">--:--</span>
-            <span class="exam-timer-label">kaldı</span>
+        <div class="exam-bar">
+            <div class="exam-title">
+                <span class="exam-brand">IELTS <em>Practice</em></span>
+                <span class="exam-test">@Model.Title</span>
+            </div>
+
+            <div class="exam-timer" id="timer" data-seconds="@Model.RemainingSeconds" aria-live="off">
+                <span class="exam-timer-label">Kalan süre</span>
+                <span class="exam-timer-value" id="timerText">--:--</span>
+            </div>
+
+            <div class="exam-actions">
+                <partial name="_ThemeToggle" />
+                <button type="button" class="exam-btn" id="openSubmit">Testi bitir</button>
+            </div>
         </div>
-        <button type="button" class="exam-btn" id="openSubmit">Testi bitir</button>
     </header>
 
     @foreach (var p in Model.Passages)
@@ -115,23 +125,27 @@
     }
 
     <nav class="exam-nav" aria-label="Sorular">
-        @foreach (var p in Model.Passages)
-        {
-            <div class="nav-part" data-part="@p.Order">
-                <button type="button" class="nav-part-btn" data-part="@p.Order">
-                    Part @p.Order <span class="nav-count" data-part-count="@p.Order"></span>
-                </button>
-                <div class="nav-nums">
-                    @for (var n = p.FirstNumber; n <= p.LastNumber; n++)
-                    {
-                        <button type="button" class="nav-q" data-q="@n" data-part="@p.Order">@n</button>
-                    }
-                </div>
+        <div class="exam-bar exam-nav-bar">
+            <div class="nav-parts">
+                @foreach (var p in Model.Passages)
+                {
+                    <div class="nav-part" data-part="@p.Order">
+                        <button type="button" class="nav-part-btn" data-part="@p.Order">
+                            Part @p.Order <span class="nav-count" data-part-count="@p.Order"></span>
+                        </button>
+                        <div class="nav-nums">
+                            @for (var n = p.FirstNumber; n <= p.LastNumber; n++)
+                            {
+                                <button type="button" class="nav-q" data-q="@n" data-part="@p.Order" aria-label="Soru @n">@n</button>
+                            }
+                        </div>
+                    </div>
+                }
             </div>
-        }
-        <div class="nav-arrows">
-            <button type="button" class="nav-arrow" id="prevQ" aria-label="Önceki soru">&larr;</button>
-            <button type="button" class="nav-arrow" id="nextQ" aria-label="Sonraki soru">&rarr;</button>
+            <div class="nav-arrows">
+                <button type="button" class="nav-arrow" id="prevQ" aria-label="Önceki soru">&larr;</button>
+                <button type="button" class="nav-arrow" id="nextQ" aria-label="Sonraki soru">&rarr;</button>
+            </div>
         </div>
     </nav>
 

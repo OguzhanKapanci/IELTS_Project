@@ -1,89 +1,548 @@
-/* --- Base & Responsive Typography --- */
-html {
-    font-size: 14px;
-    position: relative;
-    min-height: 100%;
-}
+/* =========================================================
+   Site teması: sıcak, vintage, sade
+   Palet: #fffcf8 kağıt · #1e180d mürekkep · #bd8274 kil · #dfbd9c kum · #fbf4e0 krem
+   ========================================================= */
 
-@media (min-width: 768px) {
-    html {
-        font-size: 16px;
-    }
-}
-
-/* --- Focus Outline Adjustments --- */
-.btn:focus,
-.btn:active:focus,
-.btn-link.nav-link:focus,
-.form-control:focus,
-.form-check-input:focus {
-    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-/* --- Theme Variables --- */
 :root {
-    --bg-dark: #0f172a;
-    --bg-card: #1e293b;
-    --bg-card-hover: #334155;
-    --border-color: #334155;
-    --text-main: #f8fafc;
-    --text-muted: #94a3b8;
-    --accent-primary: #6366f1; /* Indigo */
-    --accent-speaking: #ec4899; /* Pink/Red */
-    --accent-listening: #f59e0b; /* Amber */
-    --accent-reading: #10b981; /* Emerald */
-    --accent-writing: #3b82f6; /* Blue */
+    --paper: #fffcf8;
+    --cream: #fbf4e0;
+    --ink: #1e180d;
+    --ink-soft: #5e5245;   /* ikincil yazı (kağıt üstünde okunaklı) */
+    --line: #eadcc6;       /* ince ayırıcı çizgiler */
+    --sand: #dfbd9c;
+    --clay: #bd8274;
+    --clay-deep: #8f5a4c;  /* kil renginin yazı için yeterince koyu hali */
+
+    --surface: #ffffff;    /* kartlar, form alanları */
+    --rule: #1e180d;       /* menünün altındaki kalın çizgi */
+    --frame: rgba(189, 130, 116, .35);
+    --btn-hover: #3a2f1f;
+    --clay-hover: #c9948a;
+    --focus-ring: rgba(189, 130, 116, .2);
+    --error: #9b2c1f;
+    --ok: #3f7a4a;
+    --bad: #a4372a;
+    --wrong-bg: #fdf6f3;
+    --leaf-opacity: .55;
+
+    --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+    --font-body: 'Work Sans', system-ui, sans-serif;
+
+    --radius: 10px;
 }
 
-/* --- Global Body Styling --- */
+/* Gece modu: göz yormayan, saf siyah olmayan sıcak siyah.
+   Değişkenlerin adı aynı kalıyor, sadece değerleri değişiyor; böylece tüm sayfalar kendiliğinden uyuyor. */
+[data-theme="dark"] {
+    --paper: #121110;
+    --cream: #1b1a17;
+    --ink: #ece5d8;
+    --ink-soft: #a89f91;
+    --line: #2a2824;
+    --sand: #3f3a32;
+    --clay: #c99385;
+    --clay-deep: #dfbd9c;
+    --surface: #1b1a17;
+    --rule: #dfbd9c;
+    --frame: rgba(223, 189, 156, .25);
+    --btn-hover: #ffffff;
+    --clay-hover: #d6a497;
+    --focus-ring: rgba(223, 189, 156, .2);
+    --error: #f0a090;
+    --ok: #8cc79a;
+    --bad: #f0a090;
+    --wrong-bg: #1f1715;
+    --leaf-opacity: .3;
+    color-scheme: dark;
+}
+
+html {
+    font-size: 16px;
+}
+
 body {
-    font-family: 'Inter', sans-serif;
-    background-color: var(--bg-dark);
-    color: var(--text-main);
+    font-family: var(--font-body);
+    background: var(--paper);
+    color: var(--ink);
     margin: 0;
+    -webkit-font-smoothing: antialiased;
+    /* footer her zaman sayfanın altında kalsın */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
-/* --- Layout Components --- */
-.navbar-custom {
-    background-color: rgba(15, 23, 42, 0.85);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid var(--border-color);
+.site-main {
+    flex: 1;
 }
 
-.brand-logo {
-    font-weight: 800;
-    background: linear-gradient(135deg, #a855f7, #6366f1);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    font-size: 1.4rem;
-}
-
-.nav-link-custom {
-    color: var(--text-muted);
+h1, h2, h3, h4 {
+    font-family: var(--font-display);
     font-weight: 500;
-    transition: all 0.2s;
+    letter-spacing: -0.01em;
+    color: var(--ink);
 }
 
-    .nav-link-custom:hover {
-        color: var(--text-main);
-    }
+a {
+    color: var(--clay-deep);
+}
 
-.btn-gradient-primary {
-    background: linear-gradient(135deg, #6366f1, #4f46e5);
-    color: white;
-    border: none;
+a:hover {
+    color: var(--ink);
+}
+
+::selection {
+    background: var(--sand);
+    color: var(--ink);
+}
+
+:focus-visible {
+    outline: 2px solid var(--clay);
+    outline-offset: 2px;
+}
+
+/* ---------- Menü ---------- */
+.site-header {
+    background: var(--paper);
+    /* kalın çift çizgi: eski gazete mastheadi gibi, menüyü sayfadan net ayırır */
+    border-bottom: 4px double var(--rule);
+    position: relative;
+    z-index: 2;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    min-height: 76px;
+}
+
+.brand {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
     font-weight: 600;
-    transition: all 0.3s;
+    color: var(--ink);
+    text-decoration: none;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
 }
 
-    .btn-gradient-primary:hover {
-        opacity: 0.9;
-        transform: translateY(-1px);
-        color: white;
+.brand em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--clay-deep);
+}
+
+.brand:hover {
+    color: var(--ink);
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.75rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+    color: var(--ink-soft);
+    text-decoration: none;
+    padding: .25rem 0;
+    border-bottom: 1px solid transparent;
+    transition: color .15s, border-color .15s;
+}
+
+.nav-links a:hover,
+.nav-links a.is-active {
+    color: var(--ink);
+    border-bottom-color: var(--clay);
+}
+
+.nav-user {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-hello {
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--clay-deep);
+    font-size: 1.125rem;
+}
+
+.btn-logout {
+    color: var(--clay-deep);
+    border-color: var(--clay);
+    font-size: .9375rem;
+    padding: .5rem 1.15rem;
+}
+
+.btn-logout:hover {
+    background: var(--clay);
+    color: #1e180d;
+}
+
+/* Gece/gündüz düğmesi: sadece ikon */
+.theme-toggle {
+    display: inline-grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    border: 1px solid var(--sand);
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+    transition: background-color .15s, border-color .15s;
+}
+
+.theme-toggle:hover {
+    background: var(--cream);
+    border-color: var(--clay);
+}
+
+.theme-toggle svg {
+    width: 1.15rem;
+    height: 1.15rem;
+}
+
+/* Gündüzde ay (geceye geç), gecede güneş (gündüze geç) görünür */
+.theme-toggle .icon-sun { display: none; }
+[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+
+.nav-toggle {
+    display: none;
+    margin-left: auto;
+    background: none;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: .375rem .75rem;
+    font-family: var(--font-display);
+    color: var(--ink);
+}
+
+@media (max-width: 860px) {
+    .site-nav {
+        flex-wrap: wrap;
+        gap: 0;
+        padding: .75rem 0;
     }
 
-.footer-custom {
-    border-top: 1px solid var(--border-color);
-    background-color: #0b0f19;
-    color: var(--text-muted);
+    .nav-toggle {
+        display: block;
+    }
+
+    .nav-collapse {
+        display: none;
+        width: 100%;
+        padding-top: 1rem;
+    }
+
+    .nav-collapse.is-open {
+        display: block;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: .75rem;
+        margin-bottom: 1rem;
+    }
+
+    .nav-user {
+        margin-left: 0;
+        flex-wrap: wrap;
+    }
+}
+
+@media (min-width: 861px) {
+    .nav-collapse {
+        display: flex !important;
+        align-items: center;
+        gap: 2rem;
+        flex: 1;
+    }
+}
+
+/* ---------- Butonlar ---------- */
+.btn-ink,
+.btn-line,
+.btn-clay {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 1rem;
+    padding: .7rem 1.4rem;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color .15s, color .15s, border-color .15s;
+}
+
+.btn-ink {
+    background: var(--ink);
+    color: var(--paper);
+}
+
+.btn-ink:hover {
+    background: var(--btn-hover);
+    color: var(--paper);
+}
+
+.btn-line {
+    background: transparent;
+    color: var(--ink);
+    border-color: var(--sand);
+}
+
+.btn-line:hover {
+    background: var(--cream);
+    color: var(--ink);
+}
+
+.btn-clay {
+    background: var(--clay);
+    color: #1e180d; /* her iki temada da koyu yazı: kil zemin üstünde okunaklı */
+    font-weight: 600;
+}
+
+.btn-clay:hover {
+    background: var(--clay-hover);
+    color: var(--ink);
+}
+
+.btn-sm {
+    font-size: .875rem;
+    padding: .45rem 1rem;
+}
+
+/* ---------- Ortak parçalar ---------- */
+.kicker {
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--clay-deep);
+    font-size: 1.0625rem;
+    margin-bottom: .75rem;
+}
+
+.muted {
+    color: var(--ink-soft);
+}
+
+.rule {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 0;
+    opacity: 1;
+}
+
+/* ---------- Form alanları ---------- */
+.field {
+    margin-bottom: 1.1rem;
+}
+
+.field label {
+    display: block;
+    font-size: .9375rem;
+    font-weight: 500;
+    margin-bottom: .375rem;
+}
+
+.field input[type=text],
+.field input[type=email],
+.field input[type=password] {
+    width: 100%;
+    font: inherit;
+    font-size: 1rem;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+    padding: .65rem .85rem;
+}
+
+.field input:focus {
+    outline: none;
+    border-color: var(--clay);
+    box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.field-error,
+.validation-summary-errors {
+    color: var(--error);
+    font-size: .875rem;
+}
+
+.validation-summary-errors ul {
+    margin: 0 0 1rem;
+    padding-left: 1.1rem;
+}
+
+.validation-summary-valid {
+    display: none;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+    border-top: 1px solid var(--line);
+    padding: 2rem 0;
+    color: var(--ink-soft);
+    font-size: .875rem;
+}
+
+.site-footer .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.footer-brand {
+    font-family: var(--font-display);
+    color: var(--ink);
+}
+
+/* ---------- Giriş / kayıt ---------- */
+.auth {
+    display: flex;
+    justify-content: center;
+    padding: 4.5rem 1rem 5rem;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 30rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 2.5rem 2.5rem 2rem;
+}
+
+.auth-card h1 {
+    font-size: 2.25rem;
+    margin-bottom: .25rem;
+}
+
+.auth-card .kicker {
+    margin-bottom: .25rem;
+}
+
+.auth-lead {
+    margin-bottom: 2rem;
+}
+
+.field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.field-hint {
+    font-size: .8125rem;
+    color: var(--ink-soft);
+    margin: -.5rem 0 1.25rem;
+}
+
+.auth-check {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-size: .9375rem;
+    margin-bottom: 1.5rem;
+    cursor: pointer;
+}
+
+.auth-check input {
+    accent-color: var(--ink);
+    width: 1rem;
+    height: 1rem;
+}
+
+.auth-submit {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.auth-switch {
+    text-align: center;
+    margin: 1.5rem 0 0;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: .9375rem;
+}
+
+@media (max-width: 520px) {
+    .auth-card {
+        padding: 2rem 1.25rem;
+    }
+
+    .field-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
+
+/* ---------- Sonbahar yaprakları (arka plan süsü) ---------- */
+.leaves {
+    position: fixed;
+    inset: 0;
+    z-index: -1;          /* içeriğin arkasında, sayfa zemininin önünde */
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.leaf {
+    position: absolute;
+    opacity: var(--leaf-opacity);
+    transform-origin: 50% 10%;
+}
+
+.leaf-1 { width: 76px; height: 76px; top: 15%; right: 3%;  color: var(--clay); rotate: 18deg;  animation: leaf-sway 7s ease-in-out infinite alternate; }
+.leaf-2 { width: 50px; height: 50px; top: 64%; right: 6%;  color: #c9a15a;     rotate: -32deg; animation: leaf-sway 9s ease-in-out infinite alternate-reverse; }
+.leaf-3 { width: 60px; height: 60px; top: 40%; left: -18px; color: #a8624f;     rotate: 38deg;  animation: leaf-sway 8s ease-in-out infinite alternate; }
+.leaf-4 { width: 46px; height: 46px; bottom: 7%; left: -8px; color: var(--sand); rotate: -14deg; animation: leaf-sway 10s ease-in-out infinite alternate; }
+.leaf-5 { width: 34px; height: 34px; top: 8%; left: 38%;   color: var(--sand); rotate: 70deg;  animation: leaf-sway 6s ease-in-out infinite alternate-reverse; }
+
+@keyframes leaf-sway {
+    from { transform: rotate(-6deg) translateY(0); }
+    to   { transform: rotate(6deg) translateY(6px); }
+}
+
+/* Düşen yapraklar: ekranın kenarlarından, çok yavaş */
+.leaf-fall {
+    top: -80px;
+    opacity: 0;
+    animation: leaf-fall linear infinite;
+}
+
+.leaf-fall-1 { width: 38px; height: 38px; left: 1.5%; color: var(--clay); animation-duration: 26s; animation-delay: 2s; }
+.leaf-fall-2 { width: 44px; height: 44px; right: 2%;  color: #a8624f;    animation-duration: 32s; animation-delay: 14s; }
+
+@keyframes leaf-fall {
+    0%   { transform: translate(0, 0) rotate(0deg);        opacity: 0; }
+    8%   { opacity: var(--leaf-opacity); }
+    50%  { transform: translate(40px, 55vh) rotate(160deg); }
+    92%  { opacity: var(--leaf-opacity); }
+    100% { transform: translate(-20px, 110vh) rotate(320deg); opacity: 0; }
+}
+
+/* Hareket hassasiyeti olanlar için animasyonları kapat */
+@media (prefers-reduced-motion: reduce) {
+    .leaf { animation: none !important; }
+    .leaf-fall { display: none; }
+}
+
+/* Telefonda daha az yaprak */
+@media (max-width: 640px) {
+    .leaf-3, .leaf-5, .leaf-fall-2 { display: none; }
 }

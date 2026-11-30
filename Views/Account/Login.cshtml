@@ -1,49 +1,40 @@
-﻿@model IELTS_Project.Models.LoginViewModel
-
+@model LoginViewModel
 @{
     ViewData["Title"] = "Giriş Yap";
 }
 
-<div class="container py-5">
-    <div class="row justify-content-center">
-        <div class="col-md-5">
-            <div class="card bg-dark text-white border-secondary shadow-lg rounded-4 p-4">
-                <div class="card-body">
-                    <div class="text-center mb-4">
-                        <h2 class="fw-bold text-primary">Tekrar Hoş Geldin!</h2>
-                        <p class="text-white-50">IELTS hazırlığına kaldığın yerden devam et.</p>
-                    </div>
+<div class="auth">
+    <div class="auth-card">
+        <p class="kicker">Tekrar hoş geldin</p>
+        <h1>Giriş yap</h1>
+        <p class="muted auth-lead">Kaldığın yerden devam et.</p>
 
-                    <form asp-action="Login" asp-route-returnurl="@ViewData["ReturnUrl"]" method="post">
-                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+        <form asp-action="Login" asp-route-returnurl="@ViewData["ReturnUrl"]" method="post" novalidate>
+            <div asp-validation-summary="ModelOnly"></div>
 
-                        <div class="mb-3">
-                            <label asp-for="Email" class="form-label text-light">E-posta Adresi</label>
-                            <input asp-for="Email" class="form-control bg-secondary text-white border-0 py-2" placeholder="ornek@email.com" />
-                            <span asp-validation-for="Email" class="text-danger small"></span>
-                        </div>
-
-                        <div class="mb-3">
-                            <label asp-for="Password" class="form-label text-light">Şifre</label>
-                            <input asp-for="Password" class="form-control bg-secondary text-white border-0 py-2" placeholder="••••••••" />
-                            <span asp-validation-for="Password" class="text-danger small"></span>
-                        </div>
-
-                        <div class="mb-3 form-check">
-                            <input asp-for="RememberMe" class="form-check-input" />
-                            <label asp-for="RememberMe" class="form-check-label text-light">Beni Hatırla</label>
-                        </div>
-
-                        <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold rounded-3 mb-3">Giriş Yap</button>
-                    </form>
-
-                    <div class="text-center mt-3 pt-2 border-top border-secondary">
-                        <span class="text-white-50">Hesabın yok mu?</span>
-                        <a asp-action="Register" class="text-primary text-decoration-none fw-semibold ms-1">Kayıt Ol</a>
-                    </div>
-                </div>
+            <div class="field">
+                <label asp-for="Email">E-posta</label>
+                <input asp-for="Email" autocomplete="email" placeholder="ornek@email.com" />
+                <span asp-validation-for="Email" class="field-error"></span>
             </div>
-        </div>
+
+            <div class="field">
+                <label asp-for="Password">Şifre</label>
+                <input asp-for="Password" autocomplete="current-password" />
+                <span asp-validation-for="Password" class="field-error"></span>
+            </div>
+
+            <label class="auth-check">
+                <input asp-for="RememberMe" />
+                <span>Beni hatırla</span>
+            </label>
+
+            <button type="submit" class="btn-ink auth-submit">Giriş yap</button>
+        </form>
+
+        <p class="auth-switch">
+            Hesabın yok mu? <a asp-action="Register">Kayıt ol</a>
+        </p>
     </div>
 </div>
 

@@ -1,25 +1,34 @@
-/* Reading liste ve sonuç sayfaları (sitenin mevcut koyu temasına uyumlu, sade) */
+/* Reading liste ve sonuç sayfaları */
 
 .rd-page {
     max-width: 960px;
 }
 
-.rd-head h1,
-.rd-result-head h1 {
-    font-size: 2rem;
-    font-weight: 700;
-    margin-bottom: .5rem;
+.rd-head {
+    margin-bottom: 2.5rem;
 }
 
-.rd-head p {
-    color: var(--text-muted);
-    max-width: 60ch;
-    margin-bottom: 2rem;
+.rd-head .kicker {
+    margin-bottom: .25rem;
+}
+
+.rd-head h1,
+.rd-result-head h1 {
+    font-size: 2.75rem;
+    margin-bottom: .75rem;
+}
+
+.rd-head p:not(.kicker) {
+    color: var(--ink-soft);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    max-width: 38rem;
+    margin: 0;
 }
 
 .rd-empty,
 .rd-muted {
-    color: var(--text-muted);
+    color: var(--ink-soft);
 }
 
 /* ---- Test listesi ---- */
@@ -27,27 +36,26 @@
     list-style: none;
     padding: 0;
     margin: 0;
-    border-top: 1px solid var(--border-color);
+    border-top: 1px solid var(--ink);
 }
 
 .rd-item {
     display: grid;
     grid-template-columns: 1fr auto auto;
     align-items: center;
-    gap: 1.5rem;
-    padding: 1.25rem 0;
-    border-bottom: 1px solid var(--border-color);
+    gap: 2rem;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--line);
 }
 
 .rd-item h2 {
-    font-size: 1.125rem;
-    font-weight: 600;
+    font-size: 1.5rem;
     margin: 0 0 .25rem;
 }
 
 .rd-meta {
-    color: var(--text-muted);
-    font-size: .875rem;
+    color: var(--ink-soft);
+    font-size: .9375rem;
     margin: 0;
 }
 
@@ -55,165 +63,161 @@
     display: flex;
     flex-direction: column;
     align-items: flex-end;
-    font-size: .875rem;
     gap: .125rem;
+    font-size: .9375rem;
 }
 
 .rd-band strong {
-    font-size: 1rem;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 500;
 }
 
 .rd-link,
 .rd-back {
-    color: var(--text-muted);
-    text-decoration: none;
-    font-size: .875rem;
+    color: var(--clay-deep);
+    font-size: .9375rem;
 }
 
-.rd-link:hover,
+.rd-back {
+    display: inline-block;
+    margin-bottom: 2rem;
+    text-decoration: none;
+}
+
 .rd-back:hover {
-    color: var(--text-main);
     text-decoration: underline;
 }
 
-/* ---- Butonlar ---- */
-.rd-btn {
-    display: inline-block;
-    background: var(--text-main);
-    color: var(--bg-dark);
-    border: 1px solid var(--text-main);
-    border-radius: 6px;
-    padding: .5rem 1.1rem;
-    font-weight: 600;
-    font-size: .9375rem;
-    text-decoration: none;
-    cursor: pointer;
-}
-
-.rd-btn:hover {
-    background: #e2e8f0;
-    color: var(--bg-dark);
-}
-
-.rd-btn-ghost {
-    background: transparent;
-    color: var(--text-main);
-    border-color: var(--border-color);
-}
-
-.rd-btn-ghost:hover {
-    background: var(--bg-card);
-    color: var(--text-main);
-}
-
 /* ---- Sonuç sayfası ---- */
-.rd-back {
-    display: inline-block;
-    margin-bottom: 1.5rem;
-}
-
 .rd-result-head {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
     gap: 2rem;
     flex-wrap: wrap;
-    padding-bottom: 1.5rem;
-    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--ink);
 }
 
 .rd-kicker {
-    color: var(--text-muted);
-    font-size: .875rem;
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--clay-deep);
+    font-size: 1.0625rem;
     margin: 0 0 .25rem;
 }
 
 .rd-score {
     display: flex;
-    gap: 2.5rem;
+    gap: 1rem;
     margin: 0;
+}
+
+.rd-score > div {
+    background: var(--cream);
+    border: 1px solid var(--sand);
+    border-radius: var(--radius);
+    padding: 1rem 1.5rem;
+    min-width: 8.5rem;
+    text-align: center;
 }
 
 .rd-score dt {
-    color: var(--text-muted);
-    font-size: .8125rem;
+    color: var(--ink-soft);
+    font-size: .875rem;
     font-weight: 500;
+    margin-bottom: .25rem;
 }
 
 .rd-score dd {
-    font-size: 2.25rem;
-    font-weight: 700;
+    font-family: var(--font-display);
+    font-size: 2.75rem;
+    font-weight: 500;
     margin: 0;
-    line-height: 1.1;
+    line-height: 1;
     font-variant-numeric: tabular-nums;
 }
 
+.rd-score .rd-score-band {
+    color: var(--clay-deep);
+}
+
 .rd-score dd span {
-    font-size: 1.125rem;
-    color: var(--text-muted);
-    font-weight: 500;
+    font-size: 1.25rem;
+    color: var(--ink-soft);
 }
 
 .rd-note {
-    color: var(--text-muted);
-    font-size: .8125rem;
-    margin: 1rem 0 2.5rem;
+    color: var(--ink-soft);
+    font-size: .875rem;
+    margin: 1rem 0 3rem;
 }
 
 .rd-part {
-    margin-bottom: 2.5rem;
+    margin-bottom: 3rem;
 }
 
 .rd-part h2 {
     display: flex;
     justify-content: space-between;
-    font-size: 1.0625rem;
-    font-weight: 600;
-    margin-bottom: .75rem;
+    align-items: baseline;
+    gap: 1rem;
+    font-size: 1.375rem;
+    margin-bottom: 1rem;
 }
 
 .rd-part h2 span {
-    color: var(--text-muted);
-    font-weight: 500;
+    font-family: var(--font-body);
+    color: var(--ink-soft);
+    font-size: 1rem;
+    white-space: nowrap;
 }
 
 .rd-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: .875rem;
+    font-size: .9375rem;
 }
 
 .rd-table th {
     text-align: left;
-    color: var(--text-muted);
+    color: var(--ink-soft);
     font-weight: 500;
+    font-size: .8125rem;
     padding: .5rem .75rem;
-    border-bottom: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--sand);
 }
 
 .rd-table td {
-    padding: .625rem .75rem;
-    border-bottom: 1px solid var(--border-color);
+    padding: .75rem;
+    border-bottom: 1px solid var(--line);
     vertical-align: top;
+    line-height: 1.5;
+}
+
+.rd-table tr.is-wrong td {
+    background: var(--wrong-bg);
 }
 
 .rd-col-num {
-    width: 2.5rem;
-    color: var(--text-muted);
+    width: 2.75rem;
+    color: var(--ink-soft);
     font-variant-numeric: tabular-nums;
 }
 
 .rd-mark {
     margin-left: .375rem;
-    font-weight: 700;
+    font-weight: 600;
 }
 
-.is-correct .rd-mark { color: #4ade80; }
-.is-wrong .rd-mark { color: #f87171; }
+.is-correct .rd-mark { color: var(--ok); }
+.is-wrong .rd-mark { color: var(--bad); }
 
 .rd-actions {
     display: flex;
     gap: .75rem;
+    flex-wrap: wrap;
 }
 
 @media (max-width: 640px) {
@@ -225,4 +229,22 @@
     .rd-item-stats {
         align-items: flex-start;
     }
+
+    .rd-table th:nth-child(2),
+    .rd-table td:nth-child(2) {
+        display: none;
+    }
+}
+
+/* Sonuç sayfasının alt butonları: daha büyük ve kolay tıklanır */
+.rd-actions {
+    margin-top: 1rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--line);
+}
+
+.rd-actions .btn-ink,
+.rd-actions .btn-line {
+    font-size: 1.125rem;
+    padding: .95rem 2rem;
 }

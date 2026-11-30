@@ -1,0 +1,28 @@
+@* Arka planda birkaç sonbahar yaprağı. Sadece süs: ekran okuyucular görmez, tıklamaları engellemez.
+   Sınav sayfaları ayrı layout kullandığı için orada görünmez. *@
+<div class="leaves" aria-hidden="true">
+    <svg width="0" height="0" style="position:absolute">
+        <defs>
+            <!-- Akçaağaç yaprağı -->
+            <symbol id="leaf-maple" viewBox="0 0 64 64">
+                <path d="M32 3l4.5 13 9-6.5-2.5 14.5 14-2.5-9.5 11.5 8 6.5-15.5 1.5 2 12.5-9-7.5L32 60l-1-14.5-9 7.5 2-12.5L8.5 39l8-6.5L7 21l14 2.5L18.5 9l9 6.5z" fill="currentColor" />
+                <path d="M32 60V18M32 40l-11-9M32 40l11-9M32 30l-6-8M32 30l6-8" stroke="rgba(30,24,13,.25)" stroke-width="1.2" fill="none" stroke-linecap="round" />
+            </symbol>
+            <!-- Kayın / karaağaç yaprağı -->
+            <symbol id="leaf-elm" viewBox="0 0 64 64">
+                <path d="M32 4C18 16 12 30 15.5 43.5 18.5 54 26.5 58 32 60.5 37.5 58 45.5 54 48.5 43.5 52 30 46 16 32 4z" fill="currentColor" />
+                <path d="M32 9v54M32 22l-8-6M32 22l8-6M32 33l-11-7M32 33l11-7M32 44l-12-6M32 44l12-6" stroke="rgba(30,24,13,.25)" stroke-width="1.2" fill="none" stroke-linecap="round" />
+            </symbol>
+        </defs>
+    </svg>
+
+    <svg class="leaf leaf-1"><use href="#leaf-maple" /></svg>
+    <svg class="leaf leaf-2"><use href="#leaf-elm" /></svg>
+    <svg class="leaf leaf-3"><use href="#leaf-elm" /></svg>
+    <svg class="leaf leaf-4"><use href="#leaf-maple" /></svg>
+    <svg class="leaf leaf-5"><use href="#leaf-elm" /></svg>
+
+    <!-- Yavaşça düşen iki yaprak -->
+    <svg class="leaf leaf-fall leaf-fall-1"><use href="#leaf-elm" /></svg>
+    <svg class="leaf leaf-fall leaf-fall-2"><use href="#leaf-maple" /></svg>
+</div>

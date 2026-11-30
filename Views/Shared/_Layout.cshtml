@@ -1,117 +1,95 @@
-﻿@using Microsoft.AspNetCore.Identity
-@using IELTS_Project.Models
+@using Microsoft.AspNetCore.Identity
 @inject SignInManager<ApplicationUser> SignInManager
-@inject UserManager<IELTS_Project.Models.ApplicationUser> UserManager
-
+@inject UserManager<ApplicationUser> UserManager
+@{
+    // Menüde bulunduğumuz sayfanın altını çizmek için
+    var controller = ViewContext.RouteData.Values["controller"]?.ToString();
+    string Active(string name) => string.Equals(controller, name, StringComparison.OrdinalIgnoreCase) ? "is-active" : "";
+}
 <!DOCTYPE html>
 <html lang="tr">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - IELTS Practice Portal</title>
+    <title>@ViewData["Title"] · IELTS Practice</title>
 
-    <!-- Google Fonts: Inter -->
+    <!-- Gece modu tercihini sayfa çizilmeden önce uygula (beyaz yanıp sönmesin) -->
+    <script>
+        try { if (localStorage.getItem('site-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) { }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <!-- Bootstrap 5 & Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-
-    <!-- Global Layout CSS -->
+    <!-- Bootstrap sadece ızgara (container/row/col) için -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap-grid.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
 
     @await RenderSectionAsync("Styles", required: false)
 </head>
+<body>
+    <partial name="_Leaves" />
 
-<body class="d-flex flex-column min-vh-100">
-
-    <!-- Header / Navbar -->
-    <nav class="navbar navbar-expand-lg sticky-top navbar-custom py-3">
+    <header class="site-header">
         <div class="container">
-            <a class="navbar-brand d-flex align-items-center gap-2" asp-controller="Home" asp-action="Index">
-                <i class="bi bi-cpu-fill text-primary fs-3"></i>
-                <span class="brand-logo">IELTS PRAC</span>
-            </a>
+            <nav class="site-nav" aria-label="Ana menü">
+                <a class="brand" asp-controller="Home" asp-action="Index">IELTS <em>Practice</em></a>
 
-            <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <i class="bi bi-list fs-2"></i>
-            </button>
+                <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navCollapse"
+                        onclick="var c=document.getElementById('navCollapse');var o=c.classList.toggle('is-open');this.setAttribute('aria-expanded',o)">
+                    Menü
+                </button>
 
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav me-auto ms-lg-4 gap-lg-2">
-                    <li class="nav-item">
-                        <a class="nav-link nav-link-custom" asp-controller="Home" asp-action="Index">Ana Sayfa</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link nav-link-custom" asp-controller="Listening" asp-action="Index">Listening</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link nav-link-custom" asp-controller="Reading" asp-action="Index">Reading</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link nav-link-custom" asp-controller="Writing" asp-action="Index">Writing</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link nav-link-custom" asp-controller="Speaking" asp-action="Index">Speaking</a>
-                    </li>
-                </ul>
+                <div class="nav-collapse" id="navCollapse">
+                    <ul class="nav-links">
+                        <li><a class="@Active("Listening")" asp-controller="Listening" asp-action="Index">Listening</a></li>
+                        <li><a class="@Active("Reading")" asp-controller="Reading" asp-action="Index">Reading</a></li>
+                        <li><a class="@Active("Writing")" asp-controller="Writing" asp-action="Index">Writing</a></li>
+                        <li><a class="@Active("Speaking")" asp-controller="Speaking" asp-action="Index">Speaking</a></li>
+                    </ul>
 
-                <ul class="navbar-nav ms-auto align-items-center gap-2">
-                    @if (SignInManager.IsSignedIn(User))
-                    {
-                        @* Admin Kontrolü - Sadece Admin veya ozihank@gmail için görünür *@
-                        @if (User.IsInRole("Admin") || User.Identity?.Name == "ozihank@gmail")
+                    <div class="nav-user">
+                        @if (SignInManager.IsSignedIn(User))
                         {
-                            <li class="nav-item me-2">
-                                <a class="nav-link text-warning fw-bold px-2 py-1 rounded bg-dark border border-warning-subtle" asp-controller="Admin" asp-action="Index">
-                                    <i class="bi bi-speedometer2 me-1"></i> Admin Panel
-                                </a>
-                            </li>
-                        }
-
-                        <li class="nav-item">
-                            @{
-                                var currentUser = await UserManager.GetUserAsync(User);
-                                var displayName = currentUser?.FullName ?? User.Identity?.Name;
+                            @if (User.IsInRole("Admin"))
+                            {
+                                <a class="btn-line btn-sm" asp-controller="Admin" asp-action="Index">Yönetim</a>
                             }
-                            <span class="text-light fw-semibold me-2">Merhaba, @displayName</span>
-                        </li>
 
-                        <li class="nav-item">
-                            <form asp-controller="Account" asp-action="Logout" method="post" class="d-inline m-0">
-                                <button type="submit" class="btn btn-outline-danger btn-sm rounded-2">Çıkış Yap</button>
+                            var currentUser = await UserManager.GetUserAsync(User);
+                            var displayName = string.IsNullOrWhiteSpace(currentUser?.FullName) ? User.Identity?.Name : currentUser!.FullName;
+                            <span class="nav-hello">Merhaba, @displayName</span>
+
+                            <form asp-controller="Account" asp-action="Logout" method="post">
+                                <button type="submit" class="btn-line btn-logout">Çıkış yap</button>
                             </form>
-                        </li>
-                    }
-                    else
-                    {
-                        <li class="nav-item">
-                            <a class="nav-link nav-link-custom px-3" asp-controller="Account" asp-action="Login">Giriş Yap</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="btn btn-primary btn-sm px-3 rounded-2 fw-semibold" asp-controller="Account" asp-action="Register">Kayıt Ol</a>
-                        </li>
-                    }
-                </ul>
-            </div>
+                        }
+                        else
+                        {
+                            <a class="btn-line btn-sm" asp-controller="Account" asp-action="Login">Giriş yap</a>
+                            <a class="btn-ink btn-sm" asp-controller="Account" asp-action="Register">Kayıt ol</a>
+                        }
+                        <partial name="_ThemeToggle" />
+                    </div>
+                </div>
+            </nav>
         </div>
-    </nav>
+    </header>
 
-    <!-- Content -->
-    <main class="flex-grow-1">
+    <main class="site-main">
         @RenderBody()
     </main>
 
-    <!-- Footer -->
-    <footer class="footer-custom py-4 mt-auto text-center small">
+    <footer class="site-footer">
         <div class="container">
-            &copy; @DateTime.Now.Year IELTS.AI Practice Portal — AI Powered IELTS Preparation
+            <span><span class="footer-brand">IELTS Practice</span> · Academic ve General Training hazırlık</span>
+            <span>&copy; @DateTime.Now.Year</span>
         </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/theme.js" asp-append-version="true"></script>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
     @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>

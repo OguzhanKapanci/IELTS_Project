@@ -1,152 +1,140 @@
-﻿@{
+@{
     ViewData["Title"] = "Ana Sayfa";
 }
 
-
-<div class="container py-5">
-
-    <!-- Hero Banner -->
-    <div class="hero-section mb-5">
-        <div class="row align-items-center">
-            <div class="col-lg-8">
-                <span class="badge bg-primary bg-opacity-20 text-info border border-info border-opacity-30 px-3 py-2 rounded-pill mb-3 fs-6 fw-semibold">
-                    <i class="bi bi-stars me-1 text-warning"></i> LLM & OpenAI Realtime Destekli
-                </span>
-                <h1 class="display-4 fw-extrabold mb-3 text-white">
-                    IELTS'e Yapay Zeka Gücüyle Hazırlan.
-                </h1>
-                <p class="fs-5 text-secondary mb-4">
-                    Cambridge içerikleri, canlı sesli mülakat yapabilen AI Examiner ve anlık detaylı feedback raporlarıyla Band 8.0+ hedefine ulaş.
+<!-- Giriş -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-grid">
+            <div class="hero-text">
+                <p class="kicker">IELTS hazırlığı, sınavın kendi formatında</p>
+                <h1>Sınava, sınavın<br />kendisi gibi hazırlan.</h1>
+                <p class="hero-lead">
+                    Gerçek süre ve soru tipleriyle Reading, Listening, Writing ve Speaking testleri çöz.
+                    Cevapların kontrol edilir, band puanın hemen hesaplanır.
                 </p>
-            </div>
-            <div class="col-lg-4 text-center">
-                <div class="p-4 rounded-4 bg-dark bg-opacity-50 border border-secondary border-opacity-25">
-                    <i class="bi bi-trophy-fill text-warning display-4 mb-2"></i>
-                    <h5 class="fw-bold text-white mb-1">Hedef Puanın</h5>
-                    <div class="display-6 fw-bold text-primary mb-2">Band 7.5</div>
-                    <small class="text-muted">Anlık gelişim analizlerin profilinde saklanır.</small>
+                <div class="hero-actions">
+                    <a class="btn-ink" asp-controller="Reading" asp-action="Index">Reading testine başla</a>
+                    <a class="btn-line" href="#nasil">Nasıl çalışır?</a>
                 </div>
             </div>
+
+            <!-- Sınav tarifesi: IELTS'in dört bölümünü bir bakışta gösterir -->
+            <aside class="timetable" aria-label="IELTS sınav bölümleri">
+                <p class="timetable-title">Sınav günü</p>
+                <ol class="timetable-list">
+                    <li>
+                        <span class="tt-name">Listening</span>
+                        <span class="tt-dots" aria-hidden="true"></span>
+                        <span class="tt-time">30 dk</span>
+                    </li>
+                    <li>
+                        <span class="tt-name">Reading</span>
+                        <span class="tt-dots" aria-hidden="true"></span>
+                        <span class="tt-time">60 dk</span>
+                    </li>
+                    <li>
+                        <span class="tt-name">Writing</span>
+                        <span class="tt-dots" aria-hidden="true"></span>
+                        <span class="tt-time">60 dk</span>
+                    </li>
+                    <li>
+                        <span class="tt-name">Speaking</span>
+                        <span class="tt-dots" aria-hidden="true"></span>
+                        <span class="tt-time">11–14 dk</span>
+                    </li>
+                </ol>
+                <p class="timetable-foot">Toplam yaklaşık 2 saat 45 dakika</p>
+            </aside>
         </div>
     </div>
+</section>
 
-    <!-- Modüller Başlık -->
-    <div class="d-flex justify-content-between align-items-center mb-4">
-        <h3 class="fw-bold text-white mb-0">Çalışma Modülleri</h3>
-    </div>
+<!-- Bölümler -->
+<section class="sections">
+    <div class="container">
+        <header class="section-head">
+            <h2>Bugün hangi bölümü çalışalım?</h2>
+            <p class="muted">Her bölüm gerçek sınavdaki süre ve soru tipleriyle hazırlandı. Birini seç, saati başlat.</p>
+        </header>
 
-    <!-- 4 Ana Modül Kartları -->
-    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mb-5">
+        <div class="skill-grid">
+            <article class="skill">
+                <span class="skill-num">I</span>
+                <h3>Reading</h3>
+                <p>Üç akademik metin, 40 soru. Metin solda, sorular sağda; gerçek bilgisayar sınavındaki gibi.</p>
+                <p class="skill-meta">60 dakika · 40 soru</p>
+                <a class="btn-clay skill-btn" asp-controller="Reading" asp-action="Index">Teste başla <span aria-hidden="true">→</span></a>
+            </article>
 
-        <div class="col">
-            <div class="module-card h-100 p-4 d-flex flex-column justify-content-between">
-                <div>
-                    <div class="d-flex justify-content-between align-items-center mb-3">
-                        <div class="icon-box icon-listening">
-                            <i class="bi bi-headphones"></i>
-                        </div>
-                        <span class="text-light opacity-75 small fw-medium">4 Part / 40 Soru</span>
-                    </div>
-                    <h4 class="fw-bold text-white mb-2">Listening</h4>
-                    <p class="text-light opacity-75 small mb-4">
-                        Orijinal Cambridge ses kayıtları, zaman ayarlı sorular ve otomatik cevap kontrolü.
-                    </p>
-                </div>
-                <a asp-controller="Listening" asp-action="Index" class="btn btn-outline-warning w-100 rounded-pill fw-semibold">
-                    Listening Başlat
-                </a>
-            </div>
-        </div>
+            <article class="skill">
+                <span class="skill-num">II</span>
+                <h3>Listening</h3>
+                <p>Dört bölüm kayıt, her biri yalnızca bir kez çalar. Dinlerken cevaplarını yazarsın.</p>
+                <p class="skill-meta">30 dakika · 40 soru</p>
+                <span class="skill-soon">Hazırlanıyor</span>
+            </article>
 
-        <!-- Reading -->
-        <div class="col">
-            <div class="module-card h-100 p-4 d-flex flex-column justify-content-between">
-                <div>
-                    <div class="d-flex justify-content-between align-items-center mb-3">
-                        <div class="icon-box icon-reading">
-                            <i class="bi bi-book"></i>
-                        </div>
-                        <span class="text-light opacity-75 small fw-medium">3 Bölüm / 60 Dakika</span>
-                    </div>
-                    <h4 class="fw-bold text-white mb-2">Reading</h4>
-                    <p class="text-light opacity-75 small mb-4">
-                        Akademik ve Genel metinler, split-screen (bölünmüş ekran) okuma modülü.
-                    </p>
-                </div>
-                <a asp-controller="Reading" asp-action="Index" class="btn btn-outline-success w-100 rounded-pill fw-semibold">
-                    Reading Başlat
-                </a>
-            </div>
-        </div>
+            <article class="skill">
+                <span class="skill-num">III</span>
+                <h3>Writing</h3>
+                <p>Task 1 ve Task 2. Yazın dört resmi kritere göre değerlendirilir ve sana geri bildirim verilir.</p>
+                <p class="skill-meta">60 dakika · 2 görev</p>
+                <span class="skill-soon">Hazırlanıyor</span>
+            </article>
 
-        <!-- Writing -->
-        <div class="col">
-            <div class="module-card h-100 p-4 d-flex flex-column justify-content-between">
-                <div>
-                    <div class="d-flex justify-content-between align-items-center mb-3">
-                        <div class="icon-box icon-writing">
-                            <i class="bi bi-pencil-square"></i>
-                        </div>
-                        <span class="badge-ai">GPT-4o Feedback</span>
-                    </div>
-                    <h4 class="fw-bold text-white mb-2">Writing</h4>
-                    <p class="text-light opacity-75 small mb-4">
-                        Task 1 & 2 metin analizi, gramer hataları düzeltimi ve band puanı raporu.
-                    </p>
-                </div>
-                <a asp-controller="Writing" asp-action="Index" class="btn btn-outline-primary w-100 rounded-pill fw-semibold">
-                    Writing Başlat
-                </a>
-            </div>
-        </div>
-
-        <!-- Speaking -->
-        <div class="col">
-            <div class="module-card h-100 p-4 d-flex flex-column justify-content-between">
-                <div>
-                    <div class="d-flex justify-content-between align-items-center mb-3">
-                        <div class="icon-box icon-speaking">
-                            <i class="bi bi-mic"></i>
-                        </div>
-                        <span class="badge-ai">Live Voice Chat</span>
-                    </div>
-                    <h4 class="fw-bold text-white mb-2">Speaking</h4>
-                    <p class="text-light opacity-75 small mb-4">
-                        OpenAI Realtime kiti ile karşılıklı canlı sesli sınav ve detaylı aksan/akıcılık analizi.
-                    </p>
-                </div>
-                <a asp-controller="Speaking" asp-action="Index" class="btn btn-outline-danger w-100 rounded-pill fw-semibold">
-                    Speaking Başlat
-                </a>
-            </div>
-        </div>
-
-    </div>
-
-    <!-- Full Mock Exam Banner -->
-    <div class="mock-banner p-4 p-md-5 text-white shadow-lg">
-        <div class="row align-items-center gap-4 gap-md-0">
-            <div class="col-md-8">
-                <div class="d-flex align-items-center gap-2 mb-2">
-                    <span class="badge bg-danger">Gerçek Sınav Modu</span>
-                    <span class="text-secondary small">• 2 Saat 44 Dakika</span>
-                </div>
-                <h3 class="fw-bold mb-2">Tam IELTS Simülasyonu (Full Mock)</h3>
-                <p class="text-secondary mb-0">
-                    Sırasıyla Listening, Reading, Writing ve Speaking bölümlerini kesintisiz, sınav kurallarına tam uygun olarak deneyimle.
-                </p>
-            </div>
-            <div class="col-md-4 text-md-end">
-                <a asp-controller="MockExam" asp-action="Start" class="btn btn-gradient-primary btn-lg px-4 rounded-pill fw-bold">
-                    Sınavı Başlat <i class="bi bi-arrow-right ms-2"></i>
-                </a>
-            </div>
+            <article class="skill">
+                <span class="skill-num">IV</span>
+                <h3>Speaking</h3>
+                <p>Sesli, karşılıklı bir sınav görüşmesi: tanışma, konu kartı ve tartışma bölümleri.</p>
+                <p class="skill-meta">11–14 dakika · 3 bölüm</p>
+                <span class="skill-soon">Hazırlanıyor</span>
+            </article>
         </div>
     </div>
+</section>
 
+<!-- Nasıl çalışır -->
+<section class="how" id="nasil">
+    <div class="container">
+        <header class="section-head">
+            <h2>Nasıl çalışır?</h2>
+        </header>
 
-</div>
+        <ol class="steps">
+            <li>
+                <span class="step-num">1</span>
+                <h3>Bir test seç</h3>
+                <p>Çalışmak istediğin bölümü ve testi seç. Ücretsiz bir hesapla tüm denemelerin kaydedilir.</p>
+            </li>
+            <li>
+                <span class="step-num">2</span>
+                <h3>Süreyle çöz</h3>
+                <p>Sayaç gerçek sınav süresiyle işler. Sayfa yenilense bile cevapların kaybolmaz.</p>
+            </li>
+            <li>
+                <span class="step-num">3</span>
+                <h3>Sonucunu incele</h3>
+                <p>Band puanını, hangi soruyu neden kaçırdığını ve doğru cevapları gör.</p>
+            </li>
+        </ol>
+    </div>
+</section>
+
+<!-- Tam deneme -->
+<section class="mock">
+    <div class="container">
+        <div class="mock-card">
+            <div>
+                <p class="kicker">Yakında</p>
+                <h2>Tam deneme sınavı</h2>
+                <p class="muted">Dört bölümü sınav günündeki sırayla, ara vermeden çöz ve genel band puanını öğren.</p>
+            </div>
+            <a class="btn-line" asp-controller="Reading" asp-action="Index">Şimdilik Reading ile başla</a>
+        </div>
+    </div>
+</section>
 
 @section Styles {
-    <link rel="stylesheet" href="~/css/home.css" />
+    <link rel="stylesheet" href="~/css/home.css" asp-append-version="true" />
 }

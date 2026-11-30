@@ -6,6 +6,7 @@
 
 <div class="container py-5 rd-page">
     <header class="rd-head">
+        <p class="kicker">Bölüm I</p>
         <h1>Reading</h1>
         <p>
             Her test 3 passage ve 40 sorudan oluşur, süre 60 dakikadır. Metin solda, sorular sağda.
@@ -46,14 +47,14 @@
                         @if (signedIn)
                         {
                             <form asp-action="Start" asp-route-id="@t.TestId" method="post">
-                                <button type="submit" class="rd-btn">
+                                <button type="submit" class="btn-ink">
                                     @(t.HasUnfinished ? "Devam et" : t.AttemptCount > 0 ? "Tekrar çöz" : "Başla")
                                 </button>
                             </form>
                         }
                         else
                         {
-                            <a asp-controller="Account" asp-action="Login" class="rd-btn rd-btn-ghost">Başlamak için giriş yap</a>
+                            <a asp-controller="Account" asp-action="Login" class="btn-line">Başlamak için giriş yap</a>
                         }
                     </div>
                 </li>
