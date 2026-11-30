@@ -536,3 +536,22 @@
         grid-template-columns: 1fr;
     }
 }
+
+/* ---- Speaking sonuç: konuşma dökümü ---- */
+.sp-transcript {
+    max-height: none;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+}
+
+.sp-transcript-part {
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--clay-deep);
+    margin: 1rem 0 .25rem;
+}
+
+.sp-transcript-part:first-child {
+    margin-top: 0;
+}

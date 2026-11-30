@@ -40,6 +40,13 @@ namespace IELTS_Project.Services
         public static double WritingTaskBand(double task, double coherence, double lexical, double grammar)
             => RoundHalf((task + coherence + lexical + grammar) / 4);
 
+        // Genel Speaking bandı. Resmi IELTS'te dört kriter eşit ağırlıklıdır; biz telaffuzu yarım ağırlıkla sayıyoruz,
+        // çünkü sesi değil yazıya dökülmüş metni değerlendiriyoruz ve telaffuz puanı sadece tahmindir.
+        public const double PronunciationWeight = 0.5;
+
+        public static double SpeakingOverall(double fluency, double lexical, double grammar, double pronunciation)
+            => RoundHalf((fluency + lexical + grammar + PronunciationWeight * pronunciation) / (3 + PronunciationWeight));
+
         // Genel Writing bandı: Task 2 iki kat ağırlıklı
         public static double WritingOverall(double task1, double task2) => RoundHalf((task1 + 2 * task2) / 3);
 

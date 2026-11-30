@@ -1,0 +1,283 @@
+using System.Security.Claims;
+using System.Text.Json;
+using IELTS_Project.Data;
+using IELTS_Project.Models;
+using IELTS_Project.Services;
+using IELTS_Project.ViewModels;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+
+namespace IELTS_Project.Controllers
+{
+    // Speaking: tarayıcı OpenAI Realtime ile canlı konuşur (sınav görevlisi yapay zekâ).
+    // Sunucu sadece kısa ömürlü bir geçici anahtar verir; asıl API anahtarı tarayıcıya hiç gitmez.
+    // Sınav bitince konuşma dökümü buraya gönderilir ve arka planda puanlanır.
+    [Authorize]
+    public class SpeakingController : Controller
+    {
+        private static readonly TimeSpan GracePeriod = TimeSpan.FromMinutes(2);
+        private const int MaxSessionsPerAttempt = 3;   // bağlantı koparsa birkaç kez yeniden bağlanabilsin, fazlası değil
+        private const int MaxTestSeconds = 18 * 60;    // masraf güvenliği: oturum en fazla 18 dakika
+
+        private static readonly JsonSerializerOptions JsonOptions = new()
+        {
+            PropertyNameCaseInsensitive = true,
+            PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
+            Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping
+        };
+
+        private readonly AppDbContext _db;
+        private readonly GradingQueue _queue;
+        private readonly OpenAIClient _openAI;
+        private readonly IConfiguration _config;
+        private readonly ILogger<SpeakingController> _logger;
+
+        public SpeakingController(AppDbContext db, GradingQueue queue, OpenAIClient openAI, IConfiguration config, ILogger<SpeakingController> logger)
+        {
+            _db = db;
+            _queue = queue;
+            _openAI = openAI;
+            _config = config;
+            _logger = logger;
+        }
+
+        private string UserId => User.FindFirstValue(ClaimTypes.NameIdentifier)!;
+
+        // GET /Speaking
+        [AllowAnonymous]
+        public async Task<IActionResult> Index()
+        {
+            var tests = await _db.ExamTests
+                .Where(t => t.Skill == ExamSkill.Speaking && t.Passages.Any() && t.Passages.All(p => p.IsApproved))
+                .OrderBy(t => t.Title)
+                .Select(t => new TestListItemVm
+                {
+                    TestId = t.Id,
+                    Title = t.Title,
+                    Module = t.Module,
+                    TotalMinutes = 14,
+                    TotalQuestions = 3,
+                    PartCount = 3
+                })
+                .ToListAsync();
+
+            if (User.Identity?.IsAuthenticated == true)
+            {
+                var testIds = tests.Select(t => t.TestId).ToList();
+                var attempts = await _db.TestAttempts
+                    .Where(a => a.UserId == UserId && testIds.Contains(a.ExamTestId))
+                    .Select(a => new { a.Id, a.ExamTestId, a.Band, a.SubmittedAt })
+                    .ToListAsync();
+
+                foreach (var t in tests)
+                {
+                    var done = attempts.Where(a => a.ExamTestId == t.TestId && a.SubmittedAt != null).ToList();
+                    t.AttemptCount = done.Count;
+                    t.BestBand = done.Where(a => a.Band != null).Select(a => a.Band).DefaultIfEmpty(null).Max();
+                    t.LastAttemptId = done.OrderByDescending(a => a.SubmittedAt).FirstOrDefault()?.Id;
+                    // Canlı sınav yarıda bırakılınca devam edilemez; her seferinde yeni sınav başlar
+                    t.HasUnfinished = false;
+                }
+            }
+
+            var vm = new SkillIndexVm
+            {
+                Skill = ExamSkill.Speaking,
+                Kicker = "Bölüm IV",
+                Description = "Yapay zekâ sınav görevlisiyle sesli, canlı bir sınav: üç bölüm, yaklaşık 11–14 dakika. " +
+                              "Mikrofon ve kulaklık gerekir. Konuşman yazıya dökülür ve IELTS'in dört resmi kriterine göre değerlendirilir:",
+                Criteria =
+                {
+                    ("Fluency and Coherence", "Akıcılık ve Tutarlılık"),
+                    ("Lexical Resource", "Kelime Bilgisi"),
+                    ("Grammatical Range and Accuracy", "Dil Bilgisi Çeşitliliği ve Doğruluğu"),
+                    ("Pronunciation", "Telaffuz")
+                },
+                Tests = tests
+            };
+            return View("~/Views/Shared/Exam/Index.cshtml", vm);
+        }
+
+        // POST /Speaking/Start/5  -> her seferinde yeni deneme (canlı sınav yarıdan devam ettirilemez)
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Start(int id)
+        {
+            var test = await _db.ExamTests.Include(t => t.Passages)
+                .FirstOrDefaultAsync(t => t.Id == id && t.Skill == ExamSkill.Speaking);
+            if (test == null || test.Passages.Count == 0 || test.Passages.Any(p => !p.IsApproved))
+                return NotFound();
+
+            var attempt = new TestAttempt { UserId = UserId, ExamTestId = id, StartedAt = DateTime.UtcNow, TotalQuestions = 3 };
+            _db.TestAttempts.Add(attempt);
+            await _db.SaveChangesAsync();
+
+            return RedirectToAction(nameof(Take), new { id = attempt.Id });
+        }
+
+        // GET /Speaking/Take/12
+        public async Task<IActionResult> Take(int id)
+        {
+            var attempt = await LoadOpenAttemptAsync(id);
+            if (attempt == null) return NotFound();
+            if (attempt.SubmittedAt != null) return RedirectToAction(nameof(Result), new { id });
+
+            var passage = await _db.ExamPassages.AsNoTracking().FirstAsync(p => p.ExamTestId == attempt.ExamTestId);
+
+            var def = ParseTask(passage.ContentJson);
+            return View(new SpeakingTakeVm
+            {
+                AttemptId = attempt.Id,
+                Title = attempt.ExamTest.Title,
+                Def = def,
+                Script = SpeakingSessionBuilder.Script(def),
+                MaxSeconds = MaxTestSeconds
+            });
+        }
+
+        // POST /Speaking/Session/12  -> canlı oturum için kısa ömürlü anahtar (JSON)
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Session(int id, CancellationToken ct)
+        {
+            var attempt = await LoadOpenAttemptAsync(id);
+            if (attempt == null || attempt.SubmittedAt != null) return NotFound();
+
+            if (attempt.StartedAt.AddMinutes(attempt.ExamTest.TotalMinutes) + GracePeriod < DateTime.UtcNow)
+                return BadRequest(new { error = "Bu sınavın süresi doldu. Yeni bir sınav başlat." });
+
+            if (attempt.RealtimeSessions >= MaxSessionsPerAttempt)
+                return BadRequest(new { error = "Bu sınav için bağlantı hakkın doldu. Yeni bir sınav başlat." });
+
+            var passage = await _db.ExamPassages.AsNoTracking().FirstAsync(p => p.ExamTestId == attempt.ExamTestId, ct);
+            var session = SpeakingSessionBuilder.Build(ParseTask(passage.ContentJson), _config);
+
+            try
+            {
+                // Anahtar sadece bağlantıyı kurmak için gerekli; 2 dakika yeter
+                var secret = await _openAI.CreateRealtimeSecretAsync(session, 120, ct);
+                attempt.RealtimeSessions++;
+                await _db.SaveChangesAsync(ct);
+                return Json(new { value = secret.Value, expiresAt = secret.ExpiresAt });
+            }
+            catch (GradingException ex)
+            {
+                _logger.LogWarning("Realtime oturumu açılamadı: {Message}", ex.Message);
+                return StatusCode(502, new { error = "Sınav görevlisine bağlanılamadı: " + ex.Message });
+            }
+        }
+
+        // POST /Speaking/Submit/12   form alanları: transcriptJson, durationSeconds
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Submit(int id, string? transcriptJson, int durationSeconds)
+        {
+            var attempt = await LoadOpenAttemptAsync(id);
+            if (attempt == null) return NotFound();
+            if (attempt.SubmittedAt != null) return RedirectToAction(nameof(Result), new { id });
+
+            var transcript = CleanTranscript(transcriptJson);
+
+            var sub = new SpeakingSubmission
+            {
+                TestAttemptId = attempt.Id,
+                TranscriptJson = JsonSerializer.Serialize(transcript, JsonOptions),
+                DurationSeconds = Math.Clamp(durationSeconds, 0, MaxTestSeconds + 120),
+                CandidateWordCount = transcript.Where(e => e.Role == "candidate").Sum(e => WritingController.CountWords(e.Text)),
+                Status = GradingStatus.Pending
+            };
+            _db.SpeakingSubmissions.Add(sub);
+            attempt.SubmittedAt = DateTime.UtcNow;
+            await _db.SaveChangesAsync();
+
+            _queue.Enqueue(GradingJob.Speaking(sub.Id));
+            return RedirectToAction(nameof(Result), new { id });
+        }
+
+        // GET /Speaking/Result/12
+        public async Task<IActionResult> Result(int id)
+        {
+            var attempt = await _db.TestAttempts
+                .Include(a => a.ExamTest)
+                .Include(a => a.SpeakingSubmission)
+                .AsNoTracking()
+                .FirstOrDefaultAsync(a => a.Id == id && a.UserId == UserId && a.ExamTest.Skill == ExamSkill.Speaking);
+            if (attempt == null) return NotFound();
+            if (attempt.SubmittedAt == null || attempt.SpeakingSubmission == null) return RedirectToAction(nameof(Take), new { id });
+
+            var s = attempt.SpeakingSubmission;
+            return View(new SpeakingResultVm
+            {
+                AttemptId = attempt.Id,
+                TestId = attempt.ExamTestId,
+                Title = attempt.ExamTest.Title,
+                SubmittedAt = attempt.SubmittedAt.Value,
+                DurationSeconds = s.DurationSeconds,
+                CandidateWordCount = s.CandidateWordCount,
+                Status = s.Status,
+                Band = s.Band,
+                Feedback = s.FeedbackJson == null ? null : JsonSerializer.Deserialize<SpeakingFeedback>(s.FeedbackJson, JsonOptions),
+                Transcript = JsonSerializer.Deserialize<List<TranscriptEntry>>(s.TranscriptJson, JsonOptions) ?? new(),
+                Error = s.Error
+            });
+        }
+
+        // GET /Speaking/Status/12
+        [HttpGet]
+        public async Task<IActionResult> Status(int id)
+        {
+            var status = await _db.SpeakingSubmissions
+                .Where(s => s.TestAttemptId == id && s.TestAttempt.UserId == UserId)
+                .Select(s => (GradingStatus?)s.Status)
+                .FirstOrDefaultAsync();
+            if (status == null) return NotFound();
+            return Json(new { done = status != GradingStatus.Pending });
+        }
+
+        // POST /Speaking/Retry/12
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Retry(int id)
+        {
+            var sub = await _db.SpeakingSubmissions
+                .FirstOrDefaultAsync(s => s.TestAttemptId == id && s.TestAttempt.UserId == UserId && s.Status == GradingStatus.Failed);
+            if (sub != null)
+            {
+                sub.Status = GradingStatus.Pending;
+                sub.GradingTries = 0;
+                sub.Error = null;
+                await _db.SaveChangesAsync();
+                _queue.Enqueue(GradingJob.Speaking(sub.Id));
+            }
+            return RedirectToAction(nameof(Result), new { id });
+        }
+
+        private Task<TestAttempt?> LoadOpenAttemptAsync(int id) =>
+            _db.TestAttempts.Include(a => a.ExamTest)
+                .FirstOrDefaultAsync(a => a.Id == id && a.UserId == UserId && a.ExamTest.Skill == ExamSkill.Speaking);
+
+        private static SpeakingTaskDef ParseTask(string json)
+            => JsonSerializer.Deserialize<SpeakingTaskDef>(json, JsonOptions)
+               ?? throw new InvalidDataException("Speaking testi okunamadı.");
+
+        // Tarayıcıdan gelen dökümü doğrula ve sınırla (bozuk veya aşırı büyük veri kaydedilmesin)
+        private static List<TranscriptEntry> CleanTranscript(string? json)
+        {
+            if (string.IsNullOrWhiteSpace(json) || json.Length > 200_000) return new();
+            try
+            {
+                var items = JsonSerializer.Deserialize<List<TranscriptEntry>>(json, JsonOptions) ?? new();
+                return items
+                    .Where(e => (e.Role == "examiner" || e.Role == "candidate") && !string.IsNullOrWhiteSpace(e.Text))
+                    .Take(400)
+                    .Select(e => new TranscriptEntry(e.Role, Math.Clamp(e.Part, 1, 3), e.Text.Trim().Length > 4000 ? e.Text.Trim()[..4000] : e.Text.Trim()))
+                    .ToList();
+            }
+            catch (JsonException)
+            {
+                return new();
+            }
+        }
+    }
+}

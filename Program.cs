@@ -34,14 +34,17 @@ builder.Services.ConfigureApplicationCookie(options =>
 // 3. Sınav içeriğini JSON dosyalarından veritabanına aktaran servis
 builder.Services.AddScoped<ExamImportService>();
 
-// 4. Writing: OpenAI ile değerlendirme (anahtar user-secrets'ta) ve arka planda çalışan değerlendirme kuyruğu
-builder.Services.AddHttpClient<WritingGrader>(client =>
+// 4. OpenAI (anahtar user-secrets'ta): Writing/Speaking puanlaması, Speaking canlı oturumu
+//    ve puanlamayı arka planda yapan kuyruk
+builder.Services.AddHttpClient<OpenAIClient>(client =>
 {
     client.BaseAddress = new Uri("https://api.openai.com/");
     client.Timeout = TimeSpan.FromMinutes(3);
 });
-builder.Services.AddSingleton<WritingGradingQueue>();
-builder.Services.AddHostedService<WritingGradingWorker>();
+builder.Services.AddScoped<WritingGrader>();
+builder.Services.AddScoped<SpeakingGrader>();
+builder.Services.AddSingleton<GradingQueue>();
+builder.Services.AddHostedService<GradingWorker>();
 
 builder.Services.AddControllersWithViews();
 
@@ -58,6 +61,7 @@ using (var scope = app.Services.CreateScope())
     await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Reading"));
     await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Listening"));
     await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Writing"));
+    await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Speaking"));
 }
 
 if (!app.Environment.IsDevelopment())

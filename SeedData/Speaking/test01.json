@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 1",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 1",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Emma",
+    "part1": {
+      "topics": [
+        {
+          "name": "Your home town",
+          "intro": "Let's talk about your home town.",
+          "questions": [
+            "Where are you from?",
+            "What do you like most about your home town?",
+            "Has your home town changed much in recent years?",
+            "Would you like to live there in the future? Why or why not?"
+          ]
+        },
+        {
+          "name": "Weather",
+          "intro": "Now let's talk about the weather.",
+          "questions": [
+            "What kind of weather do you like best?",
+            "Does the weather ever affect your mood?",
+            "Is there a season you don't enjoy? Why?"
+          ]
+        },
+        {
+          "name": "Free time",
+          "intro": "Let's move on to talk about your free time.",
+          "questions": [
+            "What do you usually do in your free time?",
+            "Do you prefer spending your free time alone or with other people?",
+            "Is there a new hobby you would like to try?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a skill you learned that you found difficult at first.",
+      "points": [
+        "what the skill was",
+        "when and how you learned it",
+        "why you found it difficult"
+      ],
+      "ending": "and explain how you feel about this skill now.",
+      "roundingOff": "Do you still use this skill today?"
+    },
+    "part3": {
+      "theme": "learning new skills",
+      "questions": [
+        "Which skills do you think are most important for young people to learn today?",
+        "Is it better to learn a new skill from a teacher or by yourself, for example online?",
+        "Why do some people stop learning new things as they get older?",
+        "Should schools teach more practical skills, such as cooking or managing money?",
+        "Do you think employers value practical skills more than university degrees?",
+        "How has technology changed the way people learn new skills?",
+        "Is it more useful to be very good at one skill or fairly good at many different skills?",
+        "How might the skills people need change over the next twenty years?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

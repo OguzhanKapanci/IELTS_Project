@@ -1,0 +1,183 @@
+@model SpeakingResultVm
+@using System.Globalization
+@{
+    ViewData["Title"] = "Sonuç - " + Model.Title;
+    string B(double? b) => b == null ? "–" : b.Value.ToString("0.0", CultureInfo.InvariantCulture);
+    var f = Model.Feedback;
+    var criteria = f == null ? new List<(string, string, CriterionFeedback)>() : new List<(string, string, CriterionFeedback)>
+    {
+        ("Fluency and Coherence", "Akıcılık ve Tutarlılık", f.Fluency),
+        ("Lexical Resource", "Kelime Bilgisi", f.Lexical),
+        ("Grammatical Range and Accuracy", "Dil Bilgisi", f.Grammar),
+        ("Pronunciation", "Telaffuz (tahmini)", f.Pronunciation)
+    };
+}
+
+<div class="container py-5 rd-page">
+    <a asp-action="Index" class="rd-back">&larr; Speaking testleri</a>
+
+    <header class="rd-result-head">
+        <div>
+            <p class="rd-kicker">@Model.Title</p>
+            <h1>Sonucun</h1>
+            <p class="rd-meta">
+                @Model.SubmittedAt.ToLocalTime().ToString("d MMMM yyyy, HH:mm") · Süre: @(Model.DurationSeconds / 60) dk @(Model.DurationSeconds % 60) sn
+                · Yaklaşık @Model.CandidateWordCount kelime konuştun
+            </p>
+        </div>
+
+        <dl class="rd-score">
+            <div>
+                <dt>Speaking band</dt>
+                <dd class="rd-score-band">@B(Model.Band)</dd>
+            </div>
+        </dl>
+    </header>
+
+    @if (Model.Status == GradingStatus.Pending)
+    {
+        <div class="w-notice" id="pendingNotice" role="status" data-status-url="@Url.Action("Status", new { id = Model.AttemptId })">
+            <span class="w-spinner" aria-hidden="true"></span>
+            <div>
+                <strong>Konuşman değerlendiriliyor.</strong>
+                <span class="muted">Bu genellikle bir dakikadan kısa sürer; sayfa hazır olunca kendiliğinden yenilenecek.</span>
+            </div>
+        </div>
+    }
+    else if (Model.Status == GradingStatus.Failed)
+    {
+        <div class="w-notice is-error" role="alert">
+            <div>
+                <strong>Değerlendirme yapılamadı.</strong>
+                <span class="muted">@Model.Error</span>
+            </div>
+            <form asp-action="Retry" asp-route-id="@Model.AttemptId" method="post">
+                <button type="submit" class="btn-ink btn-sm">Tekrar dene</button>
+            </form>
+        </div>
+    }
+
+    <p class="rd-note">
+        Bandlar, konuşmanın yazıya dökülmüş hali üzerinden yapay zekâ ile hesaplanır ve tahminidir; resmi IELTS puanı değildir.
+        Telaffuz kaydın kendisinden değil metinden tahmin edildiği için en az güvenilir olan puandır;
+        bu yüzden genel bandı hesaplarken telaffuzu diğer kriterlerin yarı ağırlığıyla sayıyoruz (resmi sınavda dört kriter eşit ağırlıklıdır).
+    </p>
+
+    @if (f != null)
+    {
+        <section class="rd-part w-task">
+            <h2>Değerlendirme <span>Band @B(Model.Band)</span></h2>
+            <p class="w-summary">@f.Summary</p>
+
+            <div class="w-criteria">
+                @foreach (var (en, tr, c) in criteria)
+                {
+                    <article class="w-criterion">
+                        <header>
+                            <h3>@en <span class="muted" style="font-family: var(--font-body); font-size: .8125rem;">(@tr)</span></h3>
+                            <span class="w-criterion-band">@B(c.Band)</span>
+                        </header>
+                        <p>@c.Comment</p>
+                    </article>
+                }
+            </div>
+
+            <div class="w-lists">
+                @if (f.Strengths.Count > 0)
+                {
+                    <div>
+                        <h3>Güçlü yönlerin</h3>
+                        <ul>
+                            @foreach (var s in f.Strengths)
+                            {
+                                <li>@s</li>
+                            }
+                        </ul>
+                    </div>
+                }
+                @if (f.Improvements.Count > 0)
+                {
+                    <div>
+                        <h3>Geliştirmen gerekenler</h3>
+                        <ul>
+                            @foreach (var s in f.Improvements)
+                            {
+                                <li>@s</li>
+                            }
+                        </ul>
+                    </div>
+                }
+            </div>
+
+            @if (f.Corrections.Count > 0)
+            {
+                <h3 class="w-subhead">Düzeltmeler</h3>
+                <ul class="w-corrections">
+                    @foreach (var c in f.Corrections)
+                    {
+                        <li>
+                            <p class="w-original"><span class="visually-hidden">Senin söylediğin: </span>@c.Original</p>
+                            <p class="w-corrected"><span class="visually-hidden">Düzeltilmiş: </span>@c.Corrected</p>
+                            <p class="w-explain">@c.Explanation</p>
+                        </li>
+                    }
+                </ul>
+            }
+        </section>
+    }
+
+    <section class="rd-part">
+        <h2>Konuşmanın dökümü <span>@Model.Transcript.Count satır</span></h2>
+        @if (Model.Transcript.Count == 0)
+        {
+            <p class="muted">Konuşmadan yazıya dökülen bir şey yok. Mikrofonunun açık olduğundan emin ol.</p>
+        }
+        else
+        {
+            <div class="transcript-body sp-transcript">
+                @{ var lastPart = 0; }
+                @foreach (var e in Model.Transcript)
+                {
+                    if (e.Part != lastPart)
+                    {
+                        lastPart = e.Part;
+                        <p class="sp-transcript-part">Part @e.Part</p>
+                    }
+                    <p class="transcript-line @(e.Role == "candidate" ? "has-answer" : "")">
+                        <span class="transcript-speaker">@(e.Role == "candidate" ? "Sen" : "Görevli")</span>
+                        <span class="transcript-text">@e.Text</span>
+                    </p>
+                }
+            </div>
+        }
+    </section>
+
+    <div class="rd-actions">
+        <form asp-action="Start" asp-route-id="@Model.TestId" method="post">
+            <button type="submit" class="btn-ink">Yeni sınav başlat</button>
+        </form>
+        <a asp-action="Index" class="btn-line">Speaking testleri</a>
+    </div>
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script>
+        (function () {
+            const notice = document.getElementById('pendingNotice');
+            if (!notice) return;
+            const url = notice.dataset.statusUrl;
+            const poll = async () => {
+                try {
+                    const res = await fetch(url, { headers: { 'Accept': 'application/json' } });
+                    if (res.ok && (await res.json()).done) { location.reload(); return; }
+                } catch (e) { }
+                setTimeout(poll, 4000);
+            };
+            setTimeout(poll, 4000);
+        })();
+    </script>
+}

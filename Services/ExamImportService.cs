@@ -92,8 +92,21 @@ namespace IELTS_Project.Services
                 _db.ExamTests.Add(test);
             }
 
-            if (test.Passages.Any(p => p.Order == dto.Passage.Order))
+            var existing = test.Passages.FirstOrDefault(p => p.Order == dto.Passage.Order);
+            if (existing != null)
+            {
+                // Soru grubu olmayan bölümlerde (Writing görevi, Speaking testi) dosya değiştiyse içeriği güncelle.
+                // Sorulu bölümlere dokunulmaz: geçmiş denemelerin cevapları o sorulara bağlı.
+                var content = BuildContentJson(dto);
+                if (dto.QuestionGroups.Count == 0 && existing.ContentJson != content)
+                {
+                    existing.ContentJson = content;
+                    existing.Title = dto.Passage.Title;
+                    await _db.SaveChangesAsync();
+                    return true;
+                }
                 return false;
+            }
 
             var passage = new ExamPassage
             {

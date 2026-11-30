@@ -289,6 +289,71 @@ namespace IELTS_Project.Migrations
                     b.ToTable("QuestionGroups");
                 });
 
+            modelBuilder.Entity("IELTS_Project.Models.SpeakingSubmission", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<double?>("Band")
+                        .HasColumnType("float");
+
+                    b.Property<int>("CandidateWordCount")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<int>("DurationSeconds")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Error")
+                        .HasMaxLength(500)
+                        .HasColumnType("nvarchar(500)");
+
+                    b.Property<string>("FeedbackJson")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<double?>("FluencyBand")
+                        .HasColumnType("float");
+
+                    b.Property<DateTime?>("GradedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<int>("GradingTries")
+                        .HasColumnType("int");
+
+                    b.Property<double?>("GrammarBand")
+                        .HasColumnType("float");
+
+                    b.Property<double?>("LexicalBand")
+                        .HasColumnType("float");
+
+                    b.Property<double?>("PronunciationBand")
+                        .HasColumnType("float");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<int>("TestAttemptId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("TranscriptJson")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("TestAttemptId")
+                        .IsUnique();
+
+                    b.ToTable("SpeakingSubmissions");
+                });
+
             modelBuilder.Entity("IELTS_Project.Models.TestAttempt", b =>
                 {
                     b.Property<int>("Id")
@@ -301,6 +366,9 @@ namespace IELTS_Project.Migrations
                         .HasColumnType("float");
 
                     b.Property<int>("ExamTestId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("RealtimeSessions")
                         .HasColumnType("int");
 
                     b.Property<int?>("Score")
@@ -580,6 +648,17 @@ namespace IELTS_Project.Migrations
                     b.Navigation("ExamPassage");
                 });
 
+            modelBuilder.Entity("IELTS_Project.Models.SpeakingSubmission", b =>
+                {
+                    b.HasOne("IELTS_Project.Models.TestAttempt", "TestAttempt")
+                        .WithOne("SpeakingSubmission")
+                        .HasForeignKey("IELTS_Project.Models.SpeakingSubmission", "TestAttemptId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("TestAttempt");
+                });
+
             modelBuilder.Entity("IELTS_Project.Models.TestAttempt", b =>
                 {
                     b.HasOne("IELTS_Project.Models.ExamTest", "ExamTest")
@@ -687,6 +766,8 @@ namespace IELTS_Project.Migrations
             modelBuilder.Entity("IELTS_Project.Models.TestAttempt", b =>
                 {
                     b.Navigation("Answers");
+
+                    b.Navigation("SpeakingSubmission");
 
                     b.Navigation("WritingSubmissions");
                 });

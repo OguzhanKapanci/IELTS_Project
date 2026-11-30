@@ -1,0 +1,174 @@
+using System.Net;
+using System.Text;
+using System.Text.Json;
+
+namespace IELTS_Project.Services
+{
+    // OpenAI ile konuşan tek yer. API anahtarı: dotnet user-secrets -> "OpenAI:ApiKey" (asla tarayıcıya gitmez).
+    // - CreateStructuredAsync: Responses API, JSON şemasına uyan cevap (Writing ve Speaking puanlaması)
+    // - CreateRealtimeSecretAsync: tarayıcının canlı ses oturumu açabilmesi için kısa ömürlü geçici anahtar
+    public class OpenAIClient
+    {
+        private readonly HttpClient _http;
+        private readonly IConfiguration _config;
+
+        public OpenAIClient(HttpClient http, IConfiguration config)
+        {
+            _http = http;
+            _config = config;
+        }
+
+        private string ApiKey
+        {
+            get
+            {
+                var key = _config["OpenAI:ApiKey"];
+                if (string.IsNullOrWhiteSpace(key))
+                    throw new GradingException("OpenAI API anahtarı bulunamadı. 'dotnet user-secrets set \"OpenAI:ApiKey\" ...' ile ekleyin.", retryable: false);
+                return key;
+            }
+        }
+
+        // ---------- Responses API ----------
+        public async Task<string> CreateStructuredAsync(string developer, string user, string schemaName, object schema, CancellationToken ct)
+        {
+            var body = new Dictionary<string, object?>
+            {
+                ["model"] = _config["OpenAI:Model"] ?? "gpt-6.2-sol",
+                ["reasoning"] = new Dictionary<string, object> { ["effort"] = _config["OpenAI:ReasoningEffort"] ?? "medium" },
+                ["max_output_tokens"] = 16000,
+                ["input"] = new object[]
+                {
+                    new Dictionary<string, string> { ["role"] = "developer", ["content"] = developer },
+                    new Dictionary<string, string> { ["role"] = "user", ["content"] = user }
+                },
+                ["text"] = new Dictionary<string, object>
+                {
+                    ["format"] = new Dictionary<string, object>
+                    {
+                        ["type"] = "json_schema",
+                        ["name"] = schemaName,
+                        ["strict"] = true,
+                        ["schema"] = schema
+                    }
+                }
+            };
+
+            var json = await PostJsonAsync("v1/responses", body, ct);
+            return ReadOutputText(json);
+        }
+
+        // Ham /v1/responses yanıtında metin: output[] -> type "message" -> content[] -> type "output_text" -> text
+        private static string ReadOutputText(string json)
+        {
+            using var doc = JsonDocument.Parse(json);
+            var root = doc.RootElement;
+
+            var status = root.TryGetProperty("status", out var s) ? s.GetString() : null;
+            if (status != "completed")
+            {
+                var reason = root.TryGetProperty("incomplete_details", out var d) && d.ValueKind == JsonValueKind.Object
+                             && d.TryGetProperty("reason", out var r) ? r.GetString() : status;
+                throw new GradingException($"Değerlendirme tamamlanamadı ({reason}).", retryable: reason == "max_output_tokens");
+            }
+
+            var text = new StringBuilder();
+            foreach (var item in root.GetProperty("output").EnumerateArray())
+            {
+                if (item.GetProperty("type").GetString() != "message") continue;
+
+                foreach (var part in item.GetProperty("content").EnumerateArray())
+                {
+                    var type = part.GetProperty("type").GetString();
+                    if (type == "refusal")
+                        throw new GradingException("Model bu metni değerlendirmeyi reddetti.", retryable: false);
+                    if (type == "output_text")
+                        text.Append(part.GetProperty("text").GetString());
+                }
+            }
+
+            if (text.Length == 0)
+                throw new GradingException("Modelden boş yanıt geldi.", retryable: true);
+
+            return text.ToString();
+        }
+
+        // ---------- Realtime: geçici anahtar ----------
+        public async Task<RealtimeSecret> CreateRealtimeSecretAsync(object session, int expiresInSeconds, CancellationToken ct)
+        {
+            var body = new Dictionary<string, object>
+            {
+                ["expires_after"] = new Dictionary<string, object> { ["anchor"] = "created_at", ["seconds"] = expiresInSeconds },
+                ["session"] = session
+            };
+
+            var json = await PostJsonAsync("v1/realtime/client_secrets", body, ct);
+            using var doc = JsonDocument.Parse(json);
+            var root = doc.RootElement;
+            return new RealtimeSecret(
+                root.GetProperty("value").GetString()!,
+                root.TryGetProperty("expires_at", out var e) ? e.GetInt64() : 0);
+        }
+
+        // ---------- Ortak HTTP ----------
+        private async Task<string> PostJsonAsync(string path, object body, CancellationToken ct)
+        {
+            using var request = new HttpRequestMessage(HttpMethod.Post, path)
+            {
+                Content = new StringContent(JsonSerializer.Serialize(body), Encoding.UTF8, "application/json")
+            };
+            request.Headers.Authorization = new("Bearer", ApiKey);
+
+            HttpResponseMessage response;
+            try
+            {
+                response = await _http.SendAsync(request, ct);
+            }
+            catch (HttpRequestException ex)
+            {
+                throw new GradingException("OpenAI'ye bağlanılamadı: " + ex.Message, retryable: true);
+            }
+            catch (TaskCanceledException) when (!ct.IsCancellationRequested)
+            {
+                throw new GradingException("OpenAI zamanında yanıt vermedi.", retryable: true);
+            }
+
+            using (response)
+            {
+                var json = await response.Content.ReadAsStringAsync(ct);
+                if (!response.IsSuccessStatusCode)
+                {
+                    var status = (int)response.StatusCode;
+                    var retryable = response.StatusCode == HttpStatusCode.TooManyRequests || status >= 500;
+                    throw new GradingException($"OpenAI hata döndürdü ({status}): {ErrorMessage(json)}", retryable);
+                }
+                return json;
+            }
+        }
+
+        private static string ErrorMessage(string json)
+        {
+            try
+            {
+                using var doc = JsonDocument.Parse(json);
+                if (doc.RootElement.TryGetProperty("error", out var e) && e.TryGetProperty("message", out var m))
+                    return m.GetString() ?? "bilinmeyen hata";
+            }
+            catch (JsonException) { }
+            return json.Length > 200 ? json[..200] : json;
+        }
+    }
+
+    public record RealtimeSecret(string Value, long ExpiresAt);
+
+    // OpenAI çağrısı başarısız olduğunda. Retryable: kısa bir beklemeden sonra tekrar denemeye değer mi?
+    public class GradingException : Exception
+    {
+        public bool Retryable { get; }
+
+        public GradingException(string message, bool retryable) : base(message)
+        {
+            Retryable = retryable;
+        }
+    }
+}

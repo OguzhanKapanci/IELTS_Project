@@ -1,0 +1,130 @@
+@model SpeakingTakeVm
+@{
+    Layout = "_ExamLayout";
+    ViewData["Title"] = Model.Title;
+    var p2 = Model.Def.Part2;
+}
+
+<div id="speakingApp" class="sp-app"
+     data-session-url="@Url.Action("Session", new { id = Model.AttemptId })"
+     data-max-seconds="@Model.MaxSeconds"
+     data-script="@System.Text.Json.JsonSerializer.Serialize(Model.Script, new System.Text.Json.JsonSerializerOptions(System.Text.Json.JsonSerializerDefaults.Web))">
+
+    <header class="exam-top">
+        <div class="exam-bar">
+            <div class="exam-title">
+                <span class="exam-brand">IELTS <em>Practice</em></span>
+                <span class="exam-test">@Model.Title</span>
+            </div>
+
+            <div class="exam-timer" id="phaseBox" aria-live="polite">
+                <span class="exam-timer-label" id="phaseLabel">Başlamaya hazır</span>
+                <span class="exam-timer-value" id="phaseTime">--:--</span>
+            </div>
+
+            <div class="exam-actions">
+                <partial name="_ThemeToggle" />
+                <button type="button" class="exam-btn" id="finishBtn" disabled>Sınavı bitir</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="sp-main">
+        <!-- Bölüm göstergesi -->
+        <ol class="sp-steps" aria-label="Bölümler">
+            <li data-step="1">Part 1 <span>Sorular</span></li>
+            <li data-step="2">Part 2 <span>Konu kartı</span></li>
+            <li data-step="3">Part 3 <span>Tartışma</span></li>
+        </ol>
+
+        <!-- Part 2 konu kartı (Part 2 boyunca en üstte görünür) -->
+        <section class="sp-card" id="cueCard" hidden>
+            <p class="sp-card-label">Part 2 · Konu kartı</p>
+            <h2>@p2.Topic</h2>
+            <p>You should say:</p>
+            <ul>
+                @foreach (var point in p2.Points)
+                {
+                    <li>@point</li>
+                }
+            </ul>
+            <p>@p2.Ending</p>
+            <p class="sp-card-status" id="cardStatus"></p>
+        </section>
+
+        <!-- Sınav görevlisi -->
+        <section class="sp-examiner" id="examinerCard" data-state="idle">
+            <div class="sp-avatar" aria-hidden="true">
+                <span>@Model.Def.ExaminerName[0]</span>
+            </div>
+            <div class="sp-examiner-text">
+                <p class="sp-name">@Model.Def.ExaminerName <span>· sınav görevlisi</span></p>
+                <p class="sp-state" id="examinerState">Bağlantı bekleniyor</p>
+            </div>
+        </section>
+
+        <!-- Aday: mikrofon seviyesi ve cevap süresi -->
+        <section class="sp-candidate">
+            <div class="sp-mic">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                    <rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                </svg>
+                <span class="sp-meter" aria-hidden="true"><span id="micLevel"></span></span>
+            </div>
+            <p class="sp-answer" id="answerInfo" hidden>
+                Cevap süresi <strong id="answerTime">0:00</strong> / <span id="answerCap">0:35</span>
+            </p>
+        </section>
+
+        <!-- Aday cevabını bitirince beklemeden geçebilsin -->
+        <div class="sp-next">
+            <button type="button" class="exam-btn exam-btn-ghost" id="doneBtn" hidden>Cevabım bitti &rarr;</button>
+        </div>
+
+        <p class="sp-hint" id="hint">Sınav görevlisi bir soru sorduğunda cevabını sesli olarak ver. Cevabını bitirdiğinde sıradaki soruya geçilir.</p>
+    </main>
+
+    <!-- Başlangıç ekranı -->
+    <div class="audio-gate" id="gate">
+        <div class="audio-gate-card">
+            <p class="part-label">Speaking</p>
+            <h2>Başlamadan önce</h2>
+            <ul class="audio-gate-list">
+                <li>Sınav yaklaşık <strong>11–14 dakika</strong> sürer; sınav görevlisi yapay zekâdır ve seninle İngilizce konuşur.</li>
+                <li>Part 1'de her cevap için yaklaşık <strong>30 saniye</strong>, Part 3'te yaklaşık <strong>45 saniye</strong> konuşman beklenir; çok uzatırsan (35 / 50 saniyede) görevli kibarca sözünü keser.</li>
+                <li>Cevabını bitirince beklemek istemezsen <strong>"Cevabım bitti"</strong> düğmesine basabilirsin.</li>
+                <li>Part 2'de <strong>1 dakika hazırlanır</strong>, sonra <strong>2 dakikaya kadar</strong> konuşursun.</li>
+                <li>Sessiz bir ortamda ve <strong>kulaklıkla</strong> girmeni öneririz (yankı, cevaplarının yanlış algılanmasına yol açabilir).</li>
+            </ul>
+            <div class="sp-check">
+                <span>Mikrofon testi</span>
+                <span class="sp-meter" aria-hidden="true"><span id="checkLevel"></span></span>
+            </div>
+            <p class="sp-error" id="gateError" role="alert" hidden></p>
+            <button type="button" class="exam-btn audio-gate-btn" id="startBtn">Mikrofona izin ver ve başla</button>
+        </div>
+    </div>
+
+    <!-- Bitiş onayı -->
+    <dialog id="finishDialog" class="exam-dialog">
+        <h2>Sınavı bitirmek istiyor musun?</h2>
+        <p>Konuşman şimdiye kadarki kısmıyla değerlendirilecek. Erken bitirmek puanını düşürebilir.</p>
+        <div class="exam-dialog-actions">
+            <button type="button" class="exam-btn exam-btn-ghost" id="cancelFinish">Sınava dön</button>
+            <button type="button" class="exam-btn" id="confirmFinish">Bitir</button>
+        </div>
+    </dialog>
+
+    <!-- Bitince döküm buradan gönderilir -->
+    <form id="submitForm" method="post" asp-action="Submit" asp-route-id="@Model.AttemptId">
+        <input type="hidden" name="transcriptJson" id="transcriptJson" />
+        <input type="hidden" name="durationSeconds" id="durationSeconds" />
+    </form>
+
+    <audio id="examinerAudio" autoplay></audio>
+</div>
+
+@section Scripts {
+    <script src="~/js/speaking-exam.js" asp-append-version="true"></script>
+}

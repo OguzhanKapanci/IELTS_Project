@@ -135,11 +135,46 @@ namespace IELTS_Project.Models
         public int? Score { get; set; }
         public int TotalQuestions { get; set; }
 
-        // Writing: iki görevin ağırlıklı ortalaması (Task 2 iki kat). Değerlendirme bitince dolar.
+        // Writing / Speaking: yapay zekâ değerlendirmesi bitince dolan genel band
         public double? Band { get; set; }
+
+        // Speaking: bu deneme için açılan canlı oturum sayısı (kötüye kullanımı ve masrafı sınırlamak için)
+        public int RealtimeSessions { get; set; }
 
         public List<AttemptAnswer> Answers { get; set; } = new();
         public List<WritingSubmission> WritingSubmissions { get; set; } = new();
+        public SpeakingSubmission? SpeakingSubmission { get; set; }
+    }
+
+    // Speaking: canlı sınavın yazıya dökülmüş hali ve yapay zekâ değerlendirmesi
+    public class SpeakingSubmission
+    {
+        public int Id { get; set; }
+
+        public int TestAttemptId { get; set; }
+        public TestAttempt TestAttempt { get; set; } = null!;
+
+        // [{ "role": "examiner"|"candidate", "part": 1, "text": "..." }, ...]
+        public string TranscriptJson { get; set; } = "[]";
+        public int DurationSeconds { get; set; }
+        public int CandidateWordCount { get; set; }
+
+        public GradingStatus Status { get; set; } = GradingStatus.Pending;
+        public int GradingTries { get; set; }
+
+        public double? FluencyBand { get; set; }
+        public double? LexicalBand { get; set; }
+        public double? GrammarBand { get; set; }
+        public double? PronunciationBand { get; set; }
+        public double? Band { get; set; }
+
+        public string? FeedbackJson { get; set; }
+
+        [MaxLength(500)]
+        public string? Error { get; set; }
+
+        public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+        public DateTime? GradedAt { get; set; }
     }
 
     public enum GradingStatus

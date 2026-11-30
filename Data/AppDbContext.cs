@@ -17,10 +17,18 @@ namespace IELTS_Project.Data
         public DbSet<TestAttempt> TestAttempts => Set<TestAttempt>();
         public DbSet<AttemptAnswer> AttemptAnswers => Set<AttemptAnswer>();
         public DbSet<WritingSubmission> WritingSubmissions => Set<WritingSubmission>();
+        public DbSet<SpeakingSubmission> SpeakingSubmissions => Set<SpeakingSubmission>();
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
             base.OnModelCreating(builder);
+
+            // Speaking: bir denemede tek bir konuşma kaydı
+            builder.Entity<SpeakingSubmission>().Property(s => s.Status).HasConversion<string>().HasMaxLength(20);
+            builder.Entity<SpeakingSubmission>()
+                .HasOne(s => s.TestAttempt)
+                .WithOne(a => a.SpeakingSubmission)
+                .HasForeignKey<SpeakingSubmission>(s => s.TestAttemptId);
 
             // Writing: bir denemede her görev için tek bir metin
             builder.Entity<WritingSubmission>().Property(w => w.Status).HasConversion<string>().HasMaxLength(20);

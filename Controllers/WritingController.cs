@@ -22,9 +22,9 @@ namespace IELTS_Project.Controllers
         private static readonly JsonSerializerOptions JsonOptions = new() { PropertyNameCaseInsensitive = true };
 
         private readonly AppDbContext _db;
-        private readonly WritingGradingQueue _queue;
+        private readonly GradingQueue _queue;
 
-        public WritingController(AppDbContext db, WritingGradingQueue queue)
+        public WritingController(AppDbContext db, GradingQueue queue)
         {
             _db = db;
             _queue = queue;
@@ -173,7 +173,7 @@ namespace IELTS_Project.Controllers
             attempt.SubmittedAt = DateTime.UtcNow;
             await _db.SaveChangesAsync();
 
-            foreach (var s in attempt.WritingSubmissions) _queue.Enqueue(s.Id);
+            foreach (var s in attempt.WritingSubmissions) _queue.Enqueue(GradingJob.Writing(s.Id));
 
             return RedirectToAction(nameof(Result), new { id });
         }
@@ -243,7 +243,7 @@ namespace IELTS_Project.Controllers
                 w.Error = null;
             }
             await _db.SaveChangesAsync();
-            failed.ForEach(w => _queue.Enqueue(w.Id));
+            failed.ForEach(w => _queue.Enqueue(GradingJob.Writing(w.Id)));
 
             return RedirectToAction(nameof(Result), new { id });
         }

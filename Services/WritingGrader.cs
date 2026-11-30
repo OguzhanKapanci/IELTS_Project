@@ -1,149 +1,37 @@
-using System.Net;
 using System.Text;
 using System.Text.Json;
 using IELTS_Project.ViewModels;
 
 namespace IELTS_Project.Services
 {
-    // OpenAI Responses API ile bir Writing görevini IELTS kriterlerine göre değerlendirir.
-    // Anahtar: dotnet user-secrets -> "OpenAI:ApiKey". Model ve düşünme seviyesi appsettings.json'da.
+    // Bir Writing görevini IELTS'in dört kriterine göre değerlendirir (OpenAI isteğini OpenAIClient yapar).
     public class WritingGrader
     {
-        private readonly HttpClient _http;
-        private readonly IConfiguration _config;
+        private readonly OpenAIClient _openAI;
         private readonly ILogger<WritingGrader> _logger;
 
         private static readonly JsonSerializerOptions ReadOptions = new() { PropertyNameCaseInsensitive = true };
 
-        public WritingGrader(HttpClient http, IConfiguration config, ILogger<WritingGrader> logger)
+        public WritingGrader(OpenAIClient openAI, ILogger<WritingGrader> logger)
         {
-            _http = http;
-            _config = config;
+            _openAI = openAI;
             _logger = logger;
         }
 
         public async Task<WritingFeedback> GradeAsync(int taskNumber, WritingTaskDef task, string text, int wordCount, CancellationToken ct)
         {
-            var apiKey = _config["OpenAI:ApiKey"];
-            if (string.IsNullOrWhiteSpace(apiKey))
-                throw new WritingGradingException("OpenAI API anahtarı bulunamadı. 'dotnet user-secrets set \"OpenAI:ApiKey\" ...' ile ekleyin.", retryable: false);
-
-            var model = _config["OpenAI:Model"] ?? "gpt-6.2-sol";
-            var effort = _config["OpenAI:ReasoningEffort"] ?? "medium";
-
-            var body = new Dictionary<string, object?>
-            {
-                ["model"] = model,
-                ["reasoning"] = new Dictionary<string, object> { ["effort"] = effort },
-                ["max_output_tokens"] = 16000,
-                ["input"] = new object[]
-                {
-                    new Dictionary<string, string> { ["role"] = "developer", ["content"] = Instructions(taskNumber) },
-                    new Dictionary<string, string> { ["role"] = "user", ["content"] = UserMessage(taskNumber, task, text, wordCount) }
-                },
-                ["text"] = new Dictionary<string, object>
-                {
-                    ["format"] = new Dictionary<string, object>
-                    {
-                        ["type"] = "json_schema",
-                        ["name"] = "ielts_writing_feedback",
-                        ["strict"] = true,
-                        ["schema"] = Schema
-                    }
-                }
-            };
-
-            using var request = new HttpRequestMessage(HttpMethod.Post, "v1/responses")
-            {
-                Content = new StringContent(JsonSerializer.Serialize(body), Encoding.UTF8, "application/json")
-            };
-            request.Headers.Authorization = new("Bearer", apiKey);
-
-            HttpResponseMessage response;
+            var json = await _openAI.CreateStructuredAsync(Instructions(taskNumber), UserMessage(taskNumber, task, text, wordCount),
+                "ielts_writing_feedback", Schema, ct);
             try
             {
-                response = await _http.SendAsync(request, ct);
-            }
-            catch (HttpRequestException ex)
-            {
-                throw new WritingGradingException("OpenAI'ye bağlanılamadı: " + ex.Message, retryable: true);
-            }
-            catch (TaskCanceledException) when (!ct.IsCancellationRequested)
-            {
-                throw new WritingGradingException("OpenAI zamanında yanıt vermedi.", retryable: true);
-            }
-
-            using (response)
-            {
-                var json = await response.Content.ReadAsStringAsync(ct);
-
-                if (!response.IsSuccessStatusCode)
-                {
-                    var status = (int)response.StatusCode;
-                    var retryable = response.StatusCode == HttpStatusCode.TooManyRequests || status >= 500;
-                    throw new WritingGradingException($"OpenAI hata döndürdü ({status}): {ErrorMessage(json)}", retryable);
-                }
-
-                var feedback = ParseFeedback(json);
+                var feedback = JsonSerializer.Deserialize<WritingFeedback>(json, ReadOptions) ?? throw new JsonException("null");
                 return Normalize(feedback);
-            }
-        }
-
-        // ---------- Yanıtı okuma ----------
-        // Ham /v1/responses yanıtında metin: output[] -> type "message" -> content[] -> type "output_text" -> text
-        private WritingFeedback ParseFeedback(string json)
-        {
-            using var doc = JsonDocument.Parse(json);
-            var root = doc.RootElement;
-
-            var status = root.TryGetProperty("status", out var s) ? s.GetString() : null;
-            if (status != "completed")
-            {
-                var reason = root.TryGetProperty("incomplete_details", out var d) && d.ValueKind == JsonValueKind.Object
-                             && d.TryGetProperty("reason", out var r) ? r.GetString() : status;
-                throw new WritingGradingException($"Değerlendirme tamamlanamadı ({reason}).", retryable: reason == "max_output_tokens");
-            }
-
-            var textBuilder = new StringBuilder();
-            foreach (var item in root.GetProperty("output").EnumerateArray())
-            {
-                if (item.GetProperty("type").GetString() != "message") continue;
-
-                foreach (var part in item.GetProperty("content").EnumerateArray())
-                {
-                    var type = part.GetProperty("type").GetString();
-                    if (type == "refusal")
-                        throw new WritingGradingException("Model bu metni değerlendirmeyi reddetti.", retryable: false);
-                    if (type == "output_text")
-                        textBuilder.Append(part.GetProperty("text").GetString());
-                }
-            }
-
-            if (textBuilder.Length == 0)
-                throw new WritingGradingException("Modelden boş yanıt geldi.", retryable: true);
-
-            try
-            {
-                return JsonSerializer.Deserialize<WritingFeedback>(textBuilder.ToString(), ReadOptions)
-                       ?? throw new JsonException("null");
             }
             catch (JsonException ex)
             {
                 _logger.LogWarning(ex, "Writing değerlendirmesi JSON olarak okunamadı");
-                throw new WritingGradingException("Modelin yanıtı okunamadı.", retryable: true);
+                throw new GradingException("Modelin yanıtı okunamadı.", retryable: true);
             }
-        }
-
-        private static string ErrorMessage(string json)
-        {
-            try
-            {
-                using var doc = JsonDocument.Parse(json);
-                if (doc.RootElement.TryGetProperty("error", out var e) && e.TryGetProperty("message", out var m))
-                    return m.GetString() ?? "bilinmeyen hata";
-            }
-            catch (JsonException) { }
-            return json.Length > 200 ? json[..200] : json;
         }
 
         // Bandları 0–9 aralığında ve 0,5 adımlarında tut (model ara değer verse bile)
@@ -273,15 +161,5 @@ namespace IELTS_Project.Services
                 }
             }
         };
-    }
-
-    public class WritingGradingException : Exception
-    {
-        public bool Retryable { get; }
-
-        public WritingGradingException(string message, bool retryable) : base(message)
-        {
-            Retryable = retryable;
-        }
     }
 }
