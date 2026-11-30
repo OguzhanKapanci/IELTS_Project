@@ -33,6 +33,16 @@ namespace IELTS_Project.Services
             return 0;
         }
 
+        // IELTS yuvarlaması: en yakın yarım banda (6.25 -> 6.5, 6.75 -> 7.0, 6.1 -> 6.0)
+        public static double RoundHalf(double value) => Math.Floor(value * 2 + 0.5) / 2;
+
+        // Bir Writing görevinin bandı: dört kriterin ortalaması
+        public static double WritingTaskBand(double task, double coherence, double lexical, double grammar)
+            => RoundHalf((task + coherence + lexical + grammar) / 4);
+
+        // Genel Writing bandı: Task 2 iki kat ağırlıklı
+        public static double WritingOverall(double task1, double task2) => RoundHalf((task1 + 2 * task2) / 3);
+
         // Kullanıcının cevabını doğru cevap(lar)la karşılaştırır.
         // Büyük/küçük harf, baştaki/sondaki boşluk ve noktalama farkı önemsenmez.
         public static bool IsCorrect(string? userAnswer, string answer, string acceptedAnswersJson)

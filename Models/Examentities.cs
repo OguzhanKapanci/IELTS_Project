@@ -135,7 +135,53 @@ namespace IELTS_Project.Models
         public int? Score { get; set; }
         public int TotalQuestions { get; set; }
 
+        // Writing: iki görevin ağırlıklı ortalaması (Task 2 iki kat). Değerlendirme bitince dolar.
+        public double? Band { get; set; }
+
         public List<AttemptAnswer> Answers { get; set; } = new();
+        public List<WritingSubmission> WritingSubmissions { get; set; } = new();
+    }
+
+    public enum GradingStatus
+    {
+        Pending,   // sırada, yapay zekâ henüz değerlendirmedi
+        Graded,
+        Failed
+    }
+
+    // Writing'de bir görev için kullanıcının yazdığı metin ve yapay zekâ değerlendirmesi
+    public class WritingSubmission
+    {
+        public int Id { get; set; }
+
+        public int TestAttemptId { get; set; }
+        public TestAttempt TestAttempt { get; set; } = null!;
+
+        // Hangi görev (Task 1 / Task 2). Görevler ExamPassage olarak saklanır.
+        public int ExamPassageId { get; set; }
+        public ExamPassage ExamPassage { get; set; } = null!;
+
+        public string Text { get; set; } = string.Empty;
+        public int WordCount { get; set; }
+
+        public GradingStatus Status { get; set; } = GradingStatus.Pending;
+        public int GradingTries { get; set; }
+
+        // Dört resmi kriterin bandları ve görev bandı
+        public double? TaskBand { get; set; }        // Task Achievement (T1) / Task Response (T2)
+        public double? CoherenceBand { get; set; }
+        public double? LexicalBand { get; set; }
+        public double? GrammarBand { get; set; }
+        public double? Band { get; set; }
+
+        // Yorumlar, güçlü yönler, öneriler, düzeltmeler (JSON)
+        public string? FeedbackJson { get; set; }
+
+        [MaxLength(500)]
+        public string? Error { get; set; }
+
+        public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+        public DateTime? GradedAt { get; set; }
     }
 
     public class AttemptAnswer

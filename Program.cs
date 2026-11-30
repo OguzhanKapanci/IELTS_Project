@@ -34,6 +34,15 @@ builder.Services.ConfigureApplicationCookie(options =>
 // 3. Sınav içeriğini JSON dosyalarından veritabanına aktaran servis
 builder.Services.AddScoped<ExamImportService>();
 
+// 4. Writing: OpenAI ile değerlendirme (anahtar user-secrets'ta) ve arka planda çalışan değerlendirme kuyruğu
+builder.Services.AddHttpClient<WritingGrader>(client =>
+{
+    client.BaseAddress = new Uri("https://api.openai.com/");
+    client.Timeout = TimeSpan.FromMinutes(3);
+});
+builder.Services.AddSingleton<WritingGradingQueue>();
+builder.Services.AddHostedService<WritingGradingWorker>();
+
 builder.Services.AddControllersWithViews();
 
 var app = builder.Build();
@@ -48,6 +57,7 @@ using (var scope = app.Services.CreateScope())
     var importer = scope.ServiceProvider.GetRequiredService<ExamImportService>();
     await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Reading"));
     await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Listening"));
+    await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Writing"));
 }
 
 if (!app.Environment.IsDevelopment())

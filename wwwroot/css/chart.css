@@ -1,0 +1,66 @@
+/* Writing Task 1 grafikleri (sınav ekranı ve sonuç sayfası ortak) */
+
+.chart {
+    --c-1: #bd8274;
+    --c-2: #1e180d;
+    --c-3: #dfbd9c;
+    --c-4: #8f5a4c;
+    --c-text: #5e5245;
+    --c-grid: #eadcc6;
+    --c-axis: #1e180d;
+    margin: 1.5rem 0;
+    padding: 1.25rem 1rem .75rem;
+    border: 1px solid var(--c-grid);
+    border-radius: 10px;
+    background: #fff;
+}
+
+[data-theme="dark"] .chart {
+    --c-1: #c99385;
+    --c-2: #ece5d8;
+    --c-3: #7d6a52;
+    --c-4: #dfbd9c;
+    --c-text: #a89f91;
+    --c-grid: #2a2824;
+    --c-axis: #a89f91;
+    background: #1b1a17;
+}
+
+.chart-title {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 1.0625rem;
+    text-align: center;
+    margin-bottom: .75rem;
+    color: inherit;
+}
+
+.chart svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.chart-grid { stroke: var(--c-grid); stroke-width: 1; }
+.chart-axis { stroke: var(--c-axis); stroke-width: 1.2; }
+
+.chart-text {
+    fill: var(--c-text);
+    font-family: 'Work Sans', system-ui, sans-serif;
+    font-size: 12px;
+}
+
+.chart-legend { font-size: 12.5px; }
+
+.chart-bar.s0 { fill: var(--c-1); }
+.chart-bar.s1 { fill: var(--c-2); }
+.chart-bar.s2 { fill: var(--c-3); }
+.chart-bar.s3 { fill: var(--c-4); }
+
+.visually-hidden {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}

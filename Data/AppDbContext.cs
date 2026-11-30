@@ -16,10 +16,20 @@ namespace IELTS_Project.Data
         public DbSet<Question> Questions => Set<Question>();
         public DbSet<TestAttempt> TestAttempts => Set<TestAttempt>();
         public DbSet<AttemptAnswer> AttemptAnswers => Set<AttemptAnswer>();
+        public DbSet<WritingSubmission> WritingSubmissions => Set<WritingSubmission>();
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
             base.OnModelCreating(builder);
+
+            // Writing: bir denemede her görev için tek bir metin
+            builder.Entity<WritingSubmission>().Property(w => w.Status).HasConversion<string>().HasMaxLength(20);
+            builder.Entity<WritingSubmission>().HasIndex(w => new { w.TestAttemptId, w.ExamPassageId }).IsUnique();
+            builder.Entity<WritingSubmission>()
+                .HasOne(w => w.ExamPassage)
+                .WithMany()
+                .HasForeignKey(w => w.ExamPassageId)
+                .OnDelete(DeleteBehavior.Restrict); // görev silinirse geçmiş yazılar otomatik silinmesin
 
             // Enum'lar veritabanında okunabilir metin olarak saklansın
             builder.Entity<ExamTest>().Property(t => t.Skill).HasConversion<string>().HasMaxLength(20);

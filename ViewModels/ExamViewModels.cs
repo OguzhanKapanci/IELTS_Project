@@ -8,6 +8,10 @@ namespace IELTS_Project.ViewModels
         public ExamSkill Skill { get; set; }
         public string Kicker { get; set; } = string.Empty;       // "Bölüm I"
         public string Description { get; set; } = string.Empty;
+
+        // Writing'de açıklamanın altında listelenen değerlendirme kriterleri: (İngilizce adı, Türkçesi)
+        public List<(string English, string Turkish)> Criteria { get; set; } = new();
+
         public List<TestListItemVm> Tests { get; set; } = new();
     }
 

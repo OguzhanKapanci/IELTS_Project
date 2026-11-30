@@ -1,0 +1,98 @@
+@model WritingTakeVm
+@{
+    Layout = "_ExamLayout";
+    ViewData["Title"] = Model.Title;
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/chart.css" asp-append-version="true" />
+}
+
+<form id="writingForm" method="post" asp-action="Submit" asp-route-id="@Model.AttemptId"
+      data-attempt="@Model.AttemptId" autocomplete="off">
+
+    <header class="exam-top">
+        <div class="exam-bar">
+            <div class="exam-title">
+                <span class="exam-brand">IELTS <em>Practice</em></span>
+                <span class="exam-test">@Model.Title</span>
+            </div>
+
+            <div class="exam-timer" id="timer" data-seconds="@Model.RemainingSeconds" aria-live="off">
+                <span class="exam-timer-label">Kalan süre</span>
+                <span class="exam-timer-value" id="timerText">--:--</span>
+            </div>
+
+            <div class="exam-actions">
+                <partial name="_ThemeToggle" />
+                <button type="button" class="exam-btn" id="openSubmit">Testi bitir</button>
+            </div>
+        </div>
+    </header>
+
+    @foreach (var t in Model.Tasks)
+    {
+        <section class="exam-part" id="task-@t.Order" data-task="@t.Order" hidden="@(t != Model.Tasks[0])">
+            <article class="pane pane-passage">
+                <p class="part-label">Writing Task @t.Order</p>
+                <p class="part-hint">You should spend about @t.Def.SuggestedMinutes minutes on this task.</p>
+
+                <div class="w-prompt">
+                    @foreach (var p in t.Def.Prompt)
+                    {
+                        <p>@p</p>
+                    }
+                </div>
+
+                @if (t.Def.Chart != null)
+                {
+                    <partial name="Exam/_Chart" model="t.Def.Chart" />
+                }
+
+                <p class="w-minwords">Write at least @t.Def.MinWords words.</p>
+            </article>
+
+            <div class="pane-divider" aria-hidden="true"></div>
+
+            <div class="pane pane-questions w-pane">
+                <label class="visually-hidden" for="text-@t.Order">Task @t.Order yanıtın</label>
+                <textarea id="text-@t.Order" name="texts[@t.Order]" class="w-editor" data-task="@t.Order"
+                          data-min="@t.Def.MinWords" spellcheck="false" autocorrect="off" autocapitalize="sentences"
+                          placeholder="Yanıtını buraya yaz..."></textarea>
+                <div class="w-footer">
+                    <span class="w-count" data-count-for="@t.Order">0 kelime</span>
+                    <span class="w-min">En az @t.Def.MinWords kelime</span>
+                </div>
+            </div>
+        </section>
+    }
+
+    <nav class="exam-nav" aria-label="Görevler">
+        <div class="exam-bar exam-nav-bar">
+            <div class="nav-parts">
+                @foreach (var t in Model.Tasks)
+                {
+                    <div class="nav-part" data-task="@t.Order">
+                        <button type="button" class="nav-part-btn" data-task="@t.Order">
+                            Task @t.Order <span class="nav-count" data-nav-count="@t.Order">0 kelime</span>
+                        </button>
+                    </div>
+                }
+            </div>
+        </div>
+    </nav>
+
+    <dialog id="submitDialog" class="exam-dialog">
+        <h2>Testi bitirmek istiyor musun?</h2>
+        <p id="submitSummary"></p>
+        <p class="exam-dialog-note">Gönderdikten sonra yazılarını değiştiremezsin. Değerlendirme yaklaşık bir dakika sürer.</p>
+        <div class="exam-dialog-actions">
+            <button type="button" class="exam-btn exam-btn-ghost" id="cancelSubmit">Teste dön</button>
+            <button type="submit" class="exam-btn" id="confirmSubmit">Gönder</button>
+        </div>
+    </dialog>
+</form>
+
+@section Scripts {
+    <script src="~/js/writing-exam.js" asp-append-version="true"></script>
+}

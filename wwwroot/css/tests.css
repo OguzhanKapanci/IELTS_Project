@@ -18,13 +18,51 @@
     margin-bottom: .75rem;
 }
 
+/* Açıklama sayfa genişliği boyunca (alttaki listenin sağ kenarına kadar) uzar; dışarı taşmaz */
 .rd-head p:not(.kicker) {
     color: var(--ink-soft);
     font-size: 1.0625rem;
     line-height: 1.6;
-    max-width: 38rem;
+    max-width: 100%;
     margin: 0;
 }
+
+/* Writing'in dört değerlendirme kriteri: her biri tek satırda, sağa doğru uzanır */
+.rd-criteria {
+    list-style: none;
+    margin: 1rem 0 0;
+    padding: 0;
+    display: grid;
+    gap: .4rem;
+}
+
+.rd-criteria li {
+    position: relative;
+    padding-left: 1.1rem;
+    line-height: 1.5;
+}
+
+.rd-criteria li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .6em;
+    width: .4rem;
+    height: .4rem;
+    border-radius: 50%;
+    background: var(--clay);
+}
+
+.rd-criteria-en {
+    font-weight: 500;
+    color: var(--ink);
+}
+
+.rd-criteria-tr {
+    color: var(--ink-soft);
+}
+
+
 
 .rd-empty,
 .rd-muted {
@@ -318,5 +356,183 @@
     .transcript-line {
         grid-template-columns: 1fr;
         gap: .125rem;
+    }
+}
+
+/* ---- Writing sonuç ---- */
+.w-notice {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 1.5rem 0 0;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--sand);
+    border-radius: var(--radius);
+    background: var(--cream);
+}
+
+.w-notice > div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: .125rem;
+}
+
+.w-notice.is-error {
+    border-color: var(--bad);
+}
+
+.w-spinner {
+    flex: none;
+    width: 1.5rem;
+    height: 1.5rem;
+    border: 2.5px solid var(--sand);
+    border-top-color: var(--clay);
+    border-radius: 50%;
+    animation: w-spin .9s linear infinite;
+}
+
+@keyframes w-spin {
+    to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .w-spinner { animation-duration: 3s; }
+}
+
+.w-task {
+    padding-top: 1rem;
+    border-top: 1px solid var(--ink);
+}
+
+.w-summary {
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    margin-bottom: 1.5rem;
+}
+
+.w-criteria {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.w-criterion {
+    padding: 1.1rem 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+}
+
+.w-criterion header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: .5rem;
+}
+
+.w-criterion h3 {
+    font-size: 1.0625rem;
+    margin: 0;
+}
+
+.w-criterion-band {
+    font-family: var(--font-display);
+    font-size: 1.625rem;
+    color: var(--clay-deep);
+    font-variant-numeric: tabular-nums;
+}
+
+.w-criterion p {
+    margin: 0;
+    color: var(--ink-soft);
+    line-height: 1.6;
+    font-size: .9375rem;
+}
+
+.w-lists {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.w-lists h3,
+.w-subhead {
+    font-size: 1.1875rem;
+    margin-bottom: .75rem;
+}
+
+.w-lists ul {
+    margin: 0;
+    padding-left: 1.1rem;
+    line-height: 1.6;
+}
+
+.w-lists li {
+    margin-bottom: .4rem;
+}
+
+.w-corrections {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem;
+    display: grid;
+    gap: .75rem;
+}
+
+.w-corrections li {
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+}
+
+.w-corrections p {
+    margin: 0 0 .35rem;
+    line-height: 1.55;
+}
+
+.w-original {
+    text-decoration: line-through;
+    text-decoration-color: var(--bad);
+    color: var(--ink-soft);
+}
+
+.w-corrected {
+    font-weight: 500;
+}
+
+.w-corrected::before {
+    content: "→ ";
+    color: var(--ok);
+}
+
+.w-explain {
+    font-size: .875rem;
+    color: var(--ink-soft);
+}
+
+.w-text {
+    white-space: pre-wrap;
+    font-family: 'Source Serif 4', Georgia, serif;
+    line-height: 1.7;
+}
+
+.visually-hidden {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+    .w-criteria,
+    .w-lists {
+        grid-template-columns: 1fr;
     }
 }

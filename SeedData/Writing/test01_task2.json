@@ -1,0 +1,27 @@
+{
+  "test": {
+    "title": "Writing Test 1",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 2,
+    "title": "Writing Task 2",
+    "estimatedMinutes": 40,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 250,
+    "suggestedMinutes": 40,
+    "prompt": [
+      "In many cities, public money is spent on restoring and preserving historic buildings. Some people think this is a good use of public funds, while others believe the money should be spent on modern housing and transport instead.",
+      "Discuss both these views and give your own opinion.",
+      "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+    ],
+    "chart": null
+  },
+  "questionGroups": []
+}

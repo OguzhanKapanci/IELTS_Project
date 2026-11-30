@@ -3,7 +3,13 @@
     var skillName = Model.Skill.ToString();
     ViewData["Title"] = skillName;
     var signedIn = User.Identity?.IsAuthenticated == true;
-    var partWord = Model.Skill == ExamSkill.Reading ? "passage" : "bölüm";
+    var partWord = Model.Skill switch
+    {
+        ExamSkill.Reading => "passage",
+        ExamSkill.Writing => "görev",
+        _ => "bölüm"
+    };
+    var showQuestions = Model.Skill != ExamSkill.Writing;
 }
 
 <div class="container py-5 rd-page">
@@ -11,6 +17,16 @@
         <p class="kicker">@Model.Kicker</p>
         <h1>@skillName</h1>
         <p>@Model.Description</p>
+
+        @if (Model.Criteria.Count > 0)
+        {
+            <ul class="rd-criteria">
+                @foreach (var (en, tr) in Model.Criteria)
+                {
+                    <li><span class="rd-criteria-en">@en</span> <span class="rd-criteria-tr">(@tr)</span></li>
+                }
+            </ul>
+        }
     </header>
 
     @if (Model.Tests.Count == 0)
@@ -26,7 +42,7 @@
                     <div class="rd-item-main">
                         <h2>@t.Title</h2>
                         <p class="rd-meta">
-                            @t.Module · @t.PartCount @partWord · @t.TotalQuestions soru · @t.TotalMinutes dakika
+                            @t.Module · @t.PartCount @partWord@(showQuestions ? $" · {t.TotalQuestions} soru" : "") · @t.TotalMinutes dakika
                         </p>
                     </div>
 

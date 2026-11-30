@@ -297,6 +297,9 @@ namespace IELTS_Project.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
+                    b.Property<double?>("Band")
+                        .HasColumnType("float");
+
                     b.Property<int>("ExamTestId")
                         .HasColumnType("int");
 
@@ -323,6 +326,73 @@ namespace IELTS_Project.Migrations
                     b.HasIndex("UserId");
 
                     b.ToTable("TestAttempts");
+                });
+
+            modelBuilder.Entity("IELTS_Project.Models.WritingSubmission", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<double?>("Band")
+                        .HasColumnType("float");
+
+                    b.Property<double?>("CoherenceBand")
+                        .HasColumnType("float");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Error")
+                        .HasMaxLength(500)
+                        .HasColumnType("nvarchar(500)");
+
+                    b.Property<int>("ExamPassageId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("FeedbackJson")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime?>("GradedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<int>("GradingTries")
+                        .HasColumnType("int");
+
+                    b.Property<double?>("GrammarBand")
+                        .HasColumnType("float");
+
+                    b.Property<double?>("LexicalBand")
+                        .HasColumnType("float");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<double?>("TaskBand")
+                        .HasColumnType("float");
+
+                    b.Property<int>("TestAttemptId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Text")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("WordCount")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ExamPassageId");
+
+                    b.HasIndex("TestAttemptId", "ExamPassageId")
+                        .IsUnique();
+
+                    b.ToTable("WritingSubmissions");
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>
@@ -529,6 +599,25 @@ namespace IELTS_Project.Migrations
                     b.Navigation("User");
                 });
 
+            modelBuilder.Entity("IELTS_Project.Models.WritingSubmission", b =>
+                {
+                    b.HasOne("IELTS_Project.Models.ExamPassage", "ExamPassage")
+                        .WithMany()
+                        .HasForeignKey("ExamPassageId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("IELTS_Project.Models.TestAttempt", "TestAttempt")
+                        .WithMany("WritingSubmissions")
+                        .HasForeignKey("TestAttemptId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("ExamPassage");
+
+                    b.Navigation("TestAttempt");
+                });
+
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRoleClaim<string>", b =>
                 {
                     b.HasOne("Microsoft.AspNetCore.Identity.IdentityRole", null)
@@ -598,6 +687,8 @@ namespace IELTS_Project.Migrations
             modelBuilder.Entity("IELTS_Project.Models.TestAttempt", b =>
                 {
                     b.Navigation("Answers");
+
+                    b.Navigation("WritingSubmissions");
                 });
 #pragma warning restore 612, 618
         }

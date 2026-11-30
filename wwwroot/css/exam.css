@@ -66,7 +66,8 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
-#examForm {
+#examForm,
+#writingForm {
     height: 100vh;
     display: grid;
     grid-template-rows: auto 1fr auto;
@@ -594,7 +595,8 @@ button {
 
 /* ---------- Dar ekranlar: alt alta ---------- */
 @media (max-width: 860px) {
-    #examForm {
+    #examForm,
+    #writingForm {
         height: auto;
         min-height: 100vh;
     }
@@ -923,5 +925,110 @@ button {
 
     .exam-audio {
         min-width: 0;
+    }
+}
+
+/* =========================================================
+   Writing: görev metni ve yazı alanı
+   ========================================================= */
+.w-prompt {
+    padding: 1.25rem 1.5rem;
+    border: 1px solid var(--ex-sand);
+    border-radius: 10px;
+    background: var(--ex-bg);
+    max-width: 68ch;
+}
+
+.w-prompt p {
+    font-family: var(--ex-reading);
+    font-size: 1.125rem;
+    line-height: 1.65;
+    margin: 0 0 .75em;
+}
+
+.w-prompt p:last-child {
+    margin-bottom: 0;
+}
+
+.w-minwords {
+    font-weight: 600;
+    margin: 1.25rem 0 0;
+}
+
+.w-pane {
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+}
+
+.w-editor {
+    flex: 1;
+    min-height: 20rem;
+    width: 100%;
+    resize: none;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid var(--ex-sand);
+    border-radius: 10px;
+    background: var(--ex-input-bg);
+    color: var(--ex-text);
+    font-family: var(--ex-reading);
+    font-size: 1.125rem;
+    line-height: 1.75;
+}
+
+.w-editor:focus {
+    outline: none;
+    border-color: var(--ex-accent);
+    box-shadow: 0 0 0 3px var(--ex-accent-soft);
+}
+
+.w-editor::placeholder {
+    color: var(--ex-muted);
+    opacity: .7;
+}
+
+.w-footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: .9375rem;
+    color: var(--ex-muted);
+}
+
+.w-count {
+    font-weight: 600;
+    color: var(--ex-warn);
+}
+
+.w-count.is-enough,
+.nav-count.is-enough {
+    color: var(--ex-text);
+}
+
+/* Writing'de gezgin sadece iki görev düğmesi: numaralar gizli değil, sayaç görünsün */
+#writingForm .nav-part {
+    padding: .5rem 1rem;
+}
+
+#writingForm .exam-nav-bar {
+    grid-template-columns: 1fr;
+    justify-items: center;
+}
+
+#writingForm .nav-parts {
+    grid-column: 1;
+}
+
+.visually-hidden {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+@media (max-width: 860px) {
+    .w-editor {
+        min-height: 16rem;
     }
 }

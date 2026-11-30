@@ -1,0 +1,204 @@
+@model WritingResultVm
+@using System.Globalization
+@{
+    ViewData["Title"] = "Sonuç - " + Model.Title;
+    string FormatDuration(TimeSpan? d) => d == null ? "-" : $"{(int)d.Value.TotalMinutes} dk {d.Value.Seconds} sn";
+    string B(double? b) => b == null ? "–" : b.Value.ToString("0.0", CultureInfo.InvariantCulture);
+    var anyFailed = Model.Tasks.Any(t => t.Status == GradingStatus.Failed);
+}
+
+<div class="container py-5 rd-page">
+    <a asp-action="Index" class="rd-back">&larr; Writing testleri</a>
+
+    <header class="rd-result-head">
+        <div>
+            <p class="rd-kicker">@Model.Title</p>
+            <h1>Sonucun</h1>
+            <p class="rd-meta">
+                @Model.SubmittedAt.ToLocalTime().ToString("d MMMM yyyy, HH:mm") · Süre: @FormatDuration(Model.Duration)
+            </p>
+        </div>
+
+        <dl class="rd-score">
+            <div>
+                <dt>Writing band</dt>
+                <dd class="rd-score-band">@B(Model.Band)</dd>
+            </div>
+            @foreach (var t in Model.Tasks)
+            {
+                <div>
+                    <dt>Task @t.Order</dt>
+                    <dd>@B(t.Band)</dd>
+                </div>
+            }
+        </dl>
+    </header>
+
+    @if (Model.IsPending)
+    {
+        <div class="w-notice" id="pendingNotice" role="status" data-status-url="@Url.Action("Status", new { id = Model.AttemptId })">
+            <span class="w-spinner" aria-hidden="true"></span>
+            <div>
+                <strong>Yazıların değerlendiriliyor.</strong>
+                <span class="muted">Bu genellikle bir dakikadan kısa sürer; sayfa hazır olunca kendiliğinden yenilenecek.</span>
+            </div>
+        </div>
+    }
+    else if (anyFailed)
+    {
+        <div class="w-notice is-error" role="alert">
+            <div>
+                <strong>Değerlendirme yapılamadı.</strong>
+                <span class="muted">Yazıların kaydedildi; değerlendirmeyi tekrar deneyebilirsin.</span>
+            </div>
+            <form asp-action="Retry" asp-route-id="@Model.AttemptId" method="post">
+                <button type="submit" class="btn-ink btn-sm">Tekrar dene</button>
+            </form>
+        </div>
+    }
+
+    <p class="rd-note">
+        Bandlar, yazılarının IELTS'in dört resmi kriterine göre yapay zekâ ile değerlendirilmesiyle hesaplanır ve tahminidir; resmi IELTS puanı değildir.
+        Genel Writing bandında Task 2 iki kat ağırlıklı sayılır.
+    </p>
+
+    @foreach (var t in Model.Tasks)
+    {
+        var f = t.Feedback;
+        var criteria = f == null ? new List<(string, CriterionFeedback)>() : new List<(string, CriterionFeedback)>
+        {
+            (t.Order == 1 ? "Task Achievement" : "Task Response", f.Task),
+            ("Coherence & Cohesion", f.Coherence),
+            ("Lexical Resource", f.Lexical),
+            ("Grammatical Range & Accuracy", f.Grammar)
+        };
+
+        <section class="rd-part w-task">
+            <h2>
+                Writing Task @t.Order
+                <span>Band @B(t.Band) · @t.WordCount kelime</span>
+            </h2>
+
+            @if (t.Status == GradingStatus.Pending)
+            {
+                <p class="muted">Değerlendiriliyor…</p>
+            }
+            else if (t.Status == GradingStatus.Failed)
+            {
+                <p class="muted">Bu görev değerlendirilemedi: @t.Error</p>
+            }
+            else if (f != null)
+            {
+                <p class="w-summary">@f.Summary</p>
+
+                <div class="w-criteria">
+                    @foreach (var (name, c) in criteria)
+                    {
+                        <article class="w-criterion">
+                            <header>
+                                <h3>@name</h3>
+                                <span class="w-criterion-band">@B(c.Band)</span>
+                            </header>
+                            <p>@c.Comment</p>
+                        </article>
+                    }
+                </div>
+
+                <div class="w-lists">
+                    @if (f.Strengths.Count > 0)
+                    {
+                        <div>
+                            <h3>Güçlü yönlerin</h3>
+                            <ul>
+                                @foreach (var s in f.Strengths)
+                                {
+                                    <li>@s</li>
+                                }
+                            </ul>
+                        </div>
+                    }
+                    @if (f.Improvements.Count > 0)
+                    {
+                        <div>
+                            <h3>Geliştirmen gerekenler</h3>
+                            <ul>
+                                @foreach (var s in f.Improvements)
+                                {
+                                    <li>@s</li>
+                                }
+                            </ul>
+                        </div>
+                    }
+                </div>
+
+                @if (f.Corrections.Count > 0)
+                {
+                    <h3 class="w-subhead">Düzeltmeler</h3>
+                    <ul class="w-corrections">
+                        @foreach (var c in f.Corrections)
+                        {
+                            <li>
+                                <p class="w-original"><span class="visually-hidden">Senin yazdığın: </span>@c.Original</p>
+                                <p class="w-corrected"><span class="visually-hidden">Düzeltilmiş: </span>@c.Corrected</p>
+                                <p class="w-explain">@c.Explanation</p>
+                            </li>
+                        }
+                    </ul>
+                }
+            }
+
+            <details class="transcript">
+                <summary>Yazdığın metin</summary>
+                <div class="transcript-body w-text">@(string.IsNullOrWhiteSpace(t.Text) ? "(boş)" : t.Text)</div>
+            </details>
+
+            <details class="transcript">
+                <summary>Görev</summary>
+                <div class="transcript-body">
+                    @foreach (var p in t.Def.Prompt)
+                    {
+                        <p>@p</p>
+                    }
+                    @if (t.Def.Chart != null)
+                    {
+                        <partial name="Exam/_Chart" model="t.Def.Chart" />
+                    }
+                </div>
+            </details>
+        </section>
+    }
+
+    <div class="rd-actions">
+        <form asp-action="Start" asp-route-id="@Model.TestId" method="post">
+            <button type="submit" class="btn-ink">Testi tekrar çöz</button>
+        </form>
+        <a asp-action="Index" class="btn-line">Diğer testler</a>
+    </div>
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/chart.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script>
+        // Gönderim başarılı: sınav ekranında saklanan taslağı sil
+        try { localStorage.removeItem('writing-@Model.AttemptId'); } catch (e) { }
+
+        // Değerlendirme sürüyorsa birkaç saniyede bir sor, bitince sayfayı yenile
+        (function () {
+            const notice = document.getElementById('pendingNotice');
+            if (!notice) return;
+            const url = notice.dataset.statusUrl;
+            const poll = async () => {
+                try {
+                    const res = await fetch(url, { headers: { 'Accept': 'application/json' } });
+                    if (res.ok && (await res.json()).done) { location.reload(); return; }
+                } catch (e) { /* ağ hatası: tekrar dene */ }
+                setTimeout(poll, 4000);
+            };
+            setTimeout(poll, 4000);
+        })();
+    </script>
+}

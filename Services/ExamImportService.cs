@@ -7,8 +7,10 @@ namespace IELTS_Project.Services
 {
     // JSON dosyalarındaki şema
     // Listening dosyalarında ayrıca "speakers" ve "script" var; konuşmanın metni (transcript) bunlardan çıkarılır.
+    // Writing dosyalarında "task" var (görev metni, kelime sınırı, varsa grafik verisi); soru grubu yok.
     public record ImportFileDto(TestDto Test, PassageDto Passage, List<GroupDto> QuestionGroups,
-                                Dictionary<string, SpeakerDto>? Speakers = null, List<ScriptItemDto>? Script = null);
+                                Dictionary<string, SpeakerDto>? Speakers = null, List<ScriptItemDto>? Script = null,
+                                JsonElement? Task = null);
     public record TestDto(string Title, string? Skill, string? Module, int TotalMinutes, int TotalQuestions);
     public record PassageDto(int Order, string Title, int EstimatedMinutes, bool IsApproved, JsonElement? Paragraphs, string? AudioPath);
     public record GroupDto(int Order, string Type, int StartNumber, int EndNumber, string Instructions,
@@ -170,8 +172,9 @@ namespace IELTS_Project.Services
                 }
             }
 
-            if (dto.Passage.Paragraphs is not { ValueKind: JsonValueKind.Array } && dto.Script == null)
-                throw new InvalidDataException("Dosyada ne 'paragraphs' ne de 'script' var.");
+            if (dto.Passage.Paragraphs is not { ValueKind: JsonValueKind.Array } && dto.Script == null
+                && dto.Task is not { ValueKind: JsonValueKind.Object })
+                throw new InvalidDataException("Dosyada 'paragraphs', 'script' ya da 'task' yok.");
 
             foreach (var item in dto.Script ?? new())
             {
@@ -190,6 +193,10 @@ namespace IELTS_Project.Services
         {
             if (dto.Passage.Paragraphs is { ValueKind: JsonValueKind.Array } paragraphs)
                 return paragraphs.GetRawText();
+
+            // Writing: görev tanımı olduğu gibi saklanır
+            if (dto.Task is { ValueKind: JsonValueKind.Object } task)
+                return task.GetRawText();
 
             var lines = dto.Script!
                 .Where(i => i.S != null && i.Text != null)
