@@ -1,0 +1,188 @@
+// Reading sınav ekranı: sayaç, part geçişi, soru gezgini, otomatik kaydetme
+(function () {
+    'use strict';
+
+    const form = document.getElementById('examForm');
+    if (!form) return;
+
+    const attemptId = form.dataset.attempt;
+    const total = Number(form.dataset.total);
+    const storageKey = 'reading-attempt-' + attemptId;
+    let submitting = false;
+
+    const parts = Array.from(document.querySelectorAll('.exam-part'));
+    const navParts = Array.from(document.querySelectorAll('.nav-part'));
+    const navButtons = Array.from(document.querySelectorAll('.nav-q'));
+    const numbers = navButtons.map(b => Number(b.dataset.q));
+    let currentNumber = numbers[0];
+
+    // ---------- Cevaplar ----------
+    function fieldsFor(number) {
+        // Sadece cevap alanları: soru kutusunun (div.q) da data-number'ı var, onu dahil etme
+        return form.querySelectorAll('input[data-number="' + number + '"], select[data-number="' + number + '"]');
+    }
+
+    function valueOf(number) {
+        const fields = fieldsFor(number);
+        for (const f of fields) {
+            if (f.type === 'radio') {
+                if (f.checked) return f.value;
+            } else if (f.value.trim() !== '') {
+                return f.value.trim();
+            }
+        }
+        return '';
+    }
+
+    function collect() {
+        const data = {};
+        for (const n of numbers) {
+            const v = valueOf(n);
+            if (v) data[n] = v;
+        }
+        return data;
+    }
+
+    function restore() {
+        let saved;
+        try { saved = JSON.parse(localStorage.getItem(storageKey) || '{}'); } catch { saved = {}; }
+        for (const [n, v] of Object.entries(saved)) {
+            for (const f of fieldsFor(n)) {
+                if (f.type === 'radio') f.checked = f.value === v;
+                else f.value = v;
+            }
+        }
+    }
+
+    function save() {
+        try { localStorage.setItem(storageKey, JSON.stringify(collect())); } catch { /* depolama dolu/kapalı */ }
+    }
+
+    function refreshNav() {
+        let answered = 0;
+        const perPart = {};
+        for (const btn of navButtons) {
+            const has = valueOf(btn.dataset.q) !== '';
+            btn.classList.toggle('is-answered', has);
+            if (has) {
+                answered++;
+                perPart[btn.dataset.part] = (perPart[btn.dataset.part] || 0) + 1;
+            }
+        }
+        for (const el of document.querySelectorAll('[data-part-count]')) {
+            const p = el.dataset.partCount;
+            const count = navButtons.filter(b => b.dataset.part === p).length;
+            el.textContent = (perPart[p] || 0) + '/' + count;
+        }
+        return answered;
+    }
+
+    form.addEventListener('input', () => { save(); refreshNav(); });
+    form.addEventListener('change', () => { save(); refreshNav(); });
+
+    // ---------- Part ve soru geçişi ----------
+    function showPart(order) {
+        for (const p of parts) p.hidden = p.dataset.part !== String(order);
+        for (const np of navParts) np.classList.toggle('is-active', np.dataset.part === String(order));
+    }
+
+    function goTo(number, focus) {
+        const btn = navButtons.find(b => b.dataset.q === String(number));
+        if (!btn) return;
+        currentNumber = Number(number);
+        showPart(btn.dataset.part);
+
+        for (const b of navButtons) b.classList.toggle('is-current', b === btn);
+        for (const q of document.querySelectorAll('.q.is-current')) q.classList.remove('is-current');
+
+        const q = document.getElementById('q-' + number);
+        if (q) {
+            q.classList.add('is-current');
+            q.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+            if (focus) {
+                const field = q.querySelector('input:not([type=radio]), select, input[type=radio]:checked, input[type=radio]');
+                if (field) field.focus({ preventScroll: true });
+            }
+        }
+    }
+
+    for (const b of navButtons) b.addEventListener('click', () => goTo(b.dataset.q, true));
+
+    for (const b of document.querySelectorAll('.nav-part-btn')) {
+        b.addEventListener('click', () => {
+            const first = navButtons.find(n => n.dataset.part === b.dataset.part);
+            if (first) goTo(first.dataset.q, false);
+        });
+    }
+
+    document.getElementById('prevQ').addEventListener('click', () => {
+        const i = numbers.indexOf(currentNumber);
+        if (i > 0) goTo(numbers[i - 1], true);
+    });
+    document.getElementById('nextQ').addEventListener('click', () => {
+        const i = numbers.indexOf(currentNumber);
+        if (i < numbers.length - 1) goTo(numbers[i + 1], true);
+    });
+
+    // Bir soruya tıklanınca/odaklanınca gezginde de seçili olsun
+    form.addEventListener('focusin', e => {
+        const q = e.target.closest('.q');
+        if (q && Number(q.dataset.number) !== currentNumber) {
+            currentNumber = Number(q.dataset.number);
+            for (const b of navButtons) b.classList.toggle('is-current', b.dataset.q === q.dataset.number);
+            for (const el of document.querySelectorAll('.q.is-current')) el.classList.remove('is-current');
+            q.classList.add('is-current');
+        }
+    });
+
+    // ---------- Gönderme ----------
+    const dialog = document.getElementById('submitDialog');
+
+    document.getElementById('openSubmit').addEventListener('click', () => {
+        const answered = refreshNav();
+        const empty = total - answered;
+        document.getElementById('submitSummary').textContent =
+            total + ' sorudan ' + answered + ' tanesini cevapladın.' +
+            (empty > 0 ? ' ' + empty + ' soru boş.' : '');
+        dialog.showModal();
+    });
+
+    document.getElementById('cancelSubmit').addEventListener('click', () => dialog.close());
+
+    form.addEventListener('submit', () => {
+        submitting = true;
+        localStorage.removeItem(storageKey);
+    });
+
+    window.addEventListener('beforeunload', e => {
+        if (!submitting) e.preventDefault();
+    });
+
+    // ---------- Sayaç ----------
+    const timerEl = document.getElementById('timer');
+    const timerText = document.getElementById('timerText');
+    const endsAt = Date.now() + Number(timerEl.dataset.seconds) * 1000;
+
+    function tick() {
+        const left = Math.max(0, Math.round((endsAt - Date.now()) / 1000));
+        const m = Math.floor(left / 60);
+        const s = left % 60;
+        timerText.textContent = String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+        timerEl.classList.toggle('is-low', left <= 300);
+
+        if (left === 0) {
+            clearInterval(timerId);
+            submitting = true;
+            localStorage.removeItem(storageKey);
+            form.submit(); // süre doldu: onay sormadan gönder
+        }
+    }
+
+    const timerId = setInterval(tick, 1000);
+
+    // ---------- Başlangıç ----------
+    restore();
+    refreshNav();
+    goTo(numbers[0], false);
+    tick();
+})();

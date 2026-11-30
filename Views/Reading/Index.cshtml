@@ -1,0 +1,67 @@
+@model List<ReadingListItemVm>
+@{
+    ViewData["Title"] = "Reading";
+    var signedIn = User.Identity?.IsAuthenticated == true;
+}
+
+<div class="container py-5 rd-page">
+    <header class="rd-head">
+        <h1>Reading</h1>
+        <p>
+            Her test 3 passage ve 40 sorudan oluşur, süre 60 dakikadır. Metin solda, sorular sağda.
+            Süre dolduğunda cevapların otomatik olarak gönderilir.
+        </p>
+    </header>
+
+    @if (Model.Count == 0)
+    {
+        <p class="rd-empty">Henüz yayınlanmış bir Reading testi yok.</p>
+    }
+    else
+    {
+        <ul class="rd-list">
+            @foreach (var t in Model)
+            {
+                <li class="rd-item">
+                    <div class="rd-item-main">
+                        <h2>@t.Title</h2>
+                        <p class="rd-meta">
+                            @t.Module · @t.PassageCount passage · @t.TotalQuestions soru · @t.TotalMinutes dakika
+                        </p>
+                    </div>
+
+                    <div class="rd-item-stats">
+                        @if (t.BestBand != null)
+                        {
+                            <span class="rd-band">En iyi: <strong>@t.BestBand.Value.ToString("0.0", System.Globalization.CultureInfo.InvariantCulture)</strong></span>
+                            <a asp-action="Result" asp-route-id="@t.LastAttemptId" class="rd-link">Son sonuç</a>
+                        }
+                        else if (signedIn)
+                        {
+                            <span class="rd-muted">Henüz çözülmedi</span>
+                        }
+                    </div>
+
+                    <div class="rd-item-action">
+                        @if (signedIn)
+                        {
+                            <form asp-action="Start" asp-route-id="@t.TestId" method="post">
+                                <button type="submit" class="rd-btn">
+                                    @(t.HasUnfinished ? "Devam et" : t.AttemptCount > 0 ? "Tekrar çöz" : "Başla")
+                                </button>
+                            </form>
+                        }
+                        else
+                        {
+                            <a asp-controller="Account" asp-action="Login" class="rd-btn rd-btn-ghost">Başlamak için giriş yap</a>
+                        }
+                    </div>
+                </li>
+            }
+        </ul>
+    }
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/reading.css" asp-append-version="true" />
+}

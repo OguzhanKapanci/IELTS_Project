@@ -14,3 +14,6 @@ appsettings.Local.json
 
 # Kullanıcıların yüklediği/üretilen dosyalar
 wwwroot/uploads/
+
+# Yerel test kullanıcısı bilgileri
+SeedData/dev-test-user.txt

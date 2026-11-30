@@ -1,0 +1,87 @@
+@model ReadingResultVm
+@{
+    ViewData["Title"] = "Sonuç - " + Model.Title;
+    string FormatDuration(TimeSpan? d) => d == null ? "-" : $"{(int)d.Value.TotalMinutes} dk {d.Value.Seconds} sn";
+}
+
+<div class="container py-5 rd-page">
+    <a asp-action="Index" class="rd-back">&larr; Reading testleri</a>
+
+    <header class="rd-result-head">
+        <div>
+            <p class="rd-kicker">@Model.Title</p>
+            <h1>Sonucun</h1>
+            <p class="rd-meta">
+                @Model.SubmittedAt.ToLocalTime().ToString("d MMMM yyyy, HH:mm") · Süre: @FormatDuration(Model.Duration)
+            </p>
+        </div>
+
+        <dl class="rd-score">
+            <div>
+                <dt>Band</dt>
+                <dd class="rd-score-band">@Model.Band.ToString("0.0", System.Globalization.CultureInfo.InvariantCulture)</dd>
+            </div>
+            <div>
+                <dt>Doğru</dt>
+                <dd>@Model.Score<span>/@Model.TotalQuestions</span></dd>
+            </div>
+        </dl>
+    </header>
+
+    <p class="rd-note">
+        Band puanı, Academic Reading için yaygın kullanılan dönüşüm tablosuna göre hesaplanır. Gerçek sınavda tablo testten teste biraz değişebilir.
+    </p>
+
+    @foreach (var part in Model.Parts)
+    {
+        <section class="rd-part">
+            <h2>
+                Passage @part.Order: @part.Title
+                <span>@part.Correct / @part.Rows.Count</span>
+            </h2>
+
+            <table class="rd-table">
+                <thead>
+                    <tr>
+                        <th class="rd-col-num">#</th>
+                        <th>Soru</th>
+                        <th>Senin cevabın</th>
+                        <th>Doğru cevap</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var r in part.Rows)
+                    {
+                        <tr class="@(r.IsCorrect ? "is-correct" : "is-wrong")">
+                            <td class="rd-col-num">@r.Number</td>
+                            <td>@r.Question</td>
+                            <td>
+                                @if (r.UserAnswer == null)
+                                {
+                                    <span class="rd-muted">Boş</span>
+                                }
+                                else
+                                {
+                                    @r.UserAnswer
+                                }
+                                <span class="rd-mark" aria-label="@(r.IsCorrect ? "Doğru" : "Yanlış")">@(r.IsCorrect ? "✓" : "✗")</span>
+                            </td>
+                            <td>@r.CorrectAnswer</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </section>
+    }
+
+    <div class="rd-actions">
+        <form asp-action="Start" asp-route-id="@Model.TestId" method="post">
+            <button type="submit" class="rd-btn">Testi tekrar çöz</button>
+        </form>
+        <a asp-action="Index" class="rd-btn rd-btn-ghost">Diğer testler</a>
+    </div>
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/reading.css" asp-append-version="true" />
+}

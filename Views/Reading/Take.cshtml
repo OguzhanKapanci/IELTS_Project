@@ -1,0 +1,151 @@
+@model ReadingTakeVm
+@using System.Text.RegularExpressions
+@{
+    Layout = "_ExamLayout";
+    ViewData["Title"] = Model.Title;
+
+    // Soru metnindeki "________" boşluğunu input'un yerleşeceği yer olarak ayırır
+    string[] SplitBlank(string text) => Regex.Split(text, "_{3,}", RegexOptions.None, TimeSpan.FromSeconds(1));
+
+    bool IsChoiceList(QuestionType t) => t is QuestionType.TrueFalseNotGiven or QuestionType.YesNoNotGiven;
+}
+
+<form id="examForm" method="post" asp-action="Submit" asp-route-id="@Model.AttemptId"
+      data-attempt="@Model.AttemptId" data-total="@Model.TotalQuestions" autocomplete="off">
+
+    <header class="exam-top">
+        <div class="exam-title">@Model.Title</div>
+        <div class="exam-timer" id="timer" data-seconds="@Model.RemainingSeconds" aria-live="off">
+            <span id="timerText">--:--</span>
+            <span class="exam-timer-label">kaldı</span>
+        </div>
+        <button type="button" class="exam-btn" id="openSubmit">Testi bitir</button>
+    </header>
+
+    @foreach (var p in Model.Passages)
+    {
+        <section class="exam-part" id="part-@p.Order" data-part="@p.Order" hidden="@(p != Model.Passages[0])">
+            <article class="pane pane-passage">
+                <p class="part-label">Reading Passage @p.Order</p>
+                <p class="part-hint">
+                    You should spend about 20 minutes on Questions @p.FirstNumber–@p.LastNumber,
+                    which are based on Reading Passage @p.Order below.
+                </p>
+                <h1 class="passage-title">@p.Title</h1>
+                @foreach (var para in p.Paragraphs)
+                {
+                    <p class="passage-para">
+                        @if (!string.IsNullOrEmpty(para.Label))
+                        {
+                            <span class="para-label">@para.Label</span>
+                        }
+                        @para.Text
+                    </p>
+                }
+            </article>
+
+            <div class="pane-divider" aria-hidden="true"></div>
+
+            <div class="pane pane-questions">
+                @foreach (var g in p.Groups)
+                {
+                    <div class="q-group">
+                        <h2 class="q-group-title">Questions @g.StartNumber–@g.EndNumber</h2>
+                        <p class="q-instr">@g.Instructions</p>
+
+                        @foreach (var q in g.Questions)
+                        {
+                            var name = $"answers[{q.Id}]";
+                            var inputId = $"q{q.Number}";
+
+                            <div class="q" id="q-@q.Number" data-number="@q.Number">
+                                <span class="q-num">@q.Number</span>
+
+                                @if (IsChoiceList(g.Type))
+                                {
+                                    <div class="q-body">
+                                        <p class="q-text">@q.Text</p>
+                                        <div class="q-choices" role="radiogroup" aria-label="Question @q.Number">
+                                            @foreach (var opt in g.Options)
+                                            {
+                                                <label class="q-choice">
+                                                    <input type="radio" name="@name" value="@opt" data-number="@q.Number" />
+                                                    <span>@opt</span>
+                                                </label>
+                                            }
+                                        </div>
+                                    </div>
+                                }
+                                else if (g.Options.Count > 0)
+                                {
+                                    <div class="q-body q-body-inline">
+                                        <label class="q-text" for="@inputId">@q.Text</label>
+                                        <select id="@inputId" name="@name" class="q-select" data-number="@q.Number">
+                                            <option value=""></option>
+                                            @foreach (var opt in g.Options)
+                                            {
+                                                <option value="@opt">@opt</option>
+                                            }
+                                        </select>
+                                    </div>
+                                }
+                                else
+                                {
+                                    var parts = SplitBlank(q.Text);
+                                    var input = $"<input type=\"text\" id=\"{inputId}\" name=\"{name}\" class=\"q-input\" data-number=\"{q.Number}\" maxlength=\"60\" spellcheck=\"false\" aria-label=\"Question {q.Number}\" />";
+
+                                    <div class="q-body">
+                                        @if (parts.Length == 2)
+                                        {
+                                            <p class="q-text">@parts[0]@Html.Raw(input)@parts[1]</p>
+                                        }
+                                        else
+                                        {
+                                            <p class="q-text">@q.Text</p>
+                                            @Html.Raw(input)
+                                        }
+                                    </div>
+                                }
+                            </div>
+                        }
+                    </div>
+                }
+            </div>
+        </section>
+    }
+
+    <nav class="exam-nav" aria-label="Sorular">
+        @foreach (var p in Model.Passages)
+        {
+            <div class="nav-part" data-part="@p.Order">
+                <button type="button" class="nav-part-btn" data-part="@p.Order">
+                    Part @p.Order <span class="nav-count" data-part-count="@p.Order"></span>
+                </button>
+                <div class="nav-nums">
+                    @for (var n = p.FirstNumber; n <= p.LastNumber; n++)
+                    {
+                        <button type="button" class="nav-q" data-q="@n" data-part="@p.Order">@n</button>
+                    }
+                </div>
+            </div>
+        }
+        <div class="nav-arrows">
+            <button type="button" class="nav-arrow" id="prevQ" aria-label="Önceki soru">&larr;</button>
+            <button type="button" class="nav-arrow" id="nextQ" aria-label="Sonraki soru">&rarr;</button>
+        </div>
+    </nav>
+
+    <dialog id="submitDialog" class="exam-dialog">
+        <h2>Testi bitirmek istiyor musun?</h2>
+        <p id="submitSummary"></p>
+        <p class="exam-dialog-note">Gönderdikten sonra cevaplarını değiştiremezsin.</p>
+        <div class="exam-dialog-actions">
+            <button type="button" class="exam-btn exam-btn-ghost" id="cancelSubmit">Teste dön</button>
+            <button type="submit" class="exam-btn" id="confirmSubmit">Gönder</button>
+        </div>
+    </dialog>
+</form>
+
+@section Scripts {
+    <script src="~/js/reading-exam.js" asp-append-version="true"></script>
+}

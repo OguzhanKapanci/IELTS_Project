@@ -1,0 +1,447 @@
+/* Sınav ekranı: bilgisayar tabanlı IELTS'e benzer, sade ve dikkat dağıtmayan tasarım */
+
+:root {
+    --ex-bg: #ffffff;
+    --ex-soft: #f6f6f4;
+    --ex-text: #1c1c1a;
+    --ex-muted: #6b6b66;
+    --ex-line: #e3e3df;
+    --ex-accent: #1f4e79;
+    --ex-accent-soft: #e8eef5;
+    --ex-warn: #b42318;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+.exam-body {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 15px;
+    color: var(--ex-text);
+    background: var(--ex-bg);
+}
+
+#examForm {
+    height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+button {
+    font: inherit;
+}
+
+/* ---- Üst bar ---- */
+.exam-top {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: .625rem 1.25rem;
+    border-bottom: 1px solid var(--ex-line);
+}
+
+.exam-title {
+    font-weight: 600;
+    font-size: .9375rem;
+}
+
+.exam-timer {
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    font-size: 1.0625rem;
+    display: flex;
+    align-items: baseline;
+    gap: .375rem;
+}
+
+.exam-timer-label {
+    font-size: .8125rem;
+    font-weight: 400;
+    color: var(--ex-muted);
+}
+
+.exam-timer.is-low {
+    color: var(--ex-warn);
+}
+
+.exam-top .exam-btn {
+    justify-self: end;
+}
+
+.exam-btn {
+    background: var(--ex-accent);
+    color: #fff;
+    border: 1px solid var(--ex-accent);
+    border-radius: 6px;
+    padding: .4375rem 1rem;
+    font-weight: 600;
+    font-size: .875rem;
+    cursor: pointer;
+}
+
+.exam-btn:hover {
+    background: #173d60;
+}
+
+.exam-btn-ghost {
+    background: transparent;
+    color: var(--ex-text);
+    border-color: var(--ex-line);
+}
+
+.exam-btn-ghost:hover {
+    background: var(--ex-soft);
+}
+
+/* ---- Bölünmüş ekran ---- */
+.exam-part {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    min-height: 0; /* panellerin kendi içinde kaymasını sağlar */
+}
+
+.exam-part[hidden] {
+    display: none;
+}
+
+.pane {
+    overflow-y: auto;
+    padding: 1.75rem 2rem 3rem;
+}
+
+.pane-divider {
+    background: var(--ex-line);
+}
+
+/* Passage */
+.pane-passage {
+    background: var(--ex-soft);
+}
+
+.part-label {
+    font-weight: 600;
+    margin: 0 0 .25rem;
+}
+
+.part-hint {
+    color: var(--ex-muted);
+    font-size: .875rem;
+    margin: 0 0 1.5rem;
+    max-width: 62ch;
+}
+
+.passage-title {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 1.625rem;
+    font-weight: 600;
+    line-height: 1.25;
+    margin: 0 0 1.25rem;
+}
+
+.passage-para {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    max-width: 68ch;
+    margin: 0 0 1.1em;
+}
+
+.para-label {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: .875rem;
+    margin-right: .5rem;
+}
+
+/* Sorular */
+.q-group {
+    margin-bottom: 2.25rem;
+}
+
+.q-group-title {
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0 0 .375rem;
+}
+
+.q-instr {
+    color: var(--ex-muted);
+    font-size: .875rem;
+    line-height: 1.5;
+    margin: 0 0 1rem;
+}
+
+.q {
+    display: flex;
+    gap: .75rem;
+    padding: .75rem .5rem;
+    border-radius: 6px;
+    scroll-margin: 1rem;
+}
+
+.q.is-current {
+    background: var(--ex-accent-soft);
+}
+
+.q-num {
+    flex: none;
+    width: 1.75rem;
+    height: 1.75rem;
+    border: 1px solid var(--ex-text);
+    border-radius: 4px;
+    display: grid;
+    place-items: center;
+    font-weight: 600;
+    font-size: .8125rem;
+}
+
+.q-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.q-body-inline {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.q-text {
+    margin: .2rem 0 .5rem;
+    line-height: 1.55;
+}
+
+.q-body-inline .q-text {
+    margin: 0;
+}
+
+.q-choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.q-choice {
+    display: inline-flex;
+    align-items: center;
+    gap: .375rem;
+    border: 1px solid var(--ex-line);
+    border-radius: 6px;
+    padding: .3125rem .75rem;
+    font-size: .8125rem;
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+}
+
+.q-choice:hover {
+    border-color: #b9b9b3;
+}
+
+.q-choice input {
+    margin: 0;
+    accent-color: var(--ex-accent);
+}
+
+.q-choice:has(input:checked) {
+    border-color: var(--ex-accent);
+    background: var(--ex-accent-soft);
+}
+
+.q-input,
+.q-select {
+    font: inherit;
+    font-size: .9375rem;
+    border: 1px solid #b9b9b3;
+    border-radius: 4px;
+    padding: .25rem .5rem;
+    background: #fff;
+    color: var(--ex-text);
+}
+
+.q-input {
+    width: 9rem;
+    margin: 0 .25rem;
+}
+
+.q-select {
+    min-width: 4.5rem;
+    flex: none;
+}
+
+.q-input:focus,
+.q-select:focus {
+    outline: 2px solid var(--ex-accent);
+    outline-offset: 1px;
+    border-color: var(--ex-accent);
+}
+
+/* ---- Alt soru gezgini ---- */
+.exam-nav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: .5rem 1.25rem;
+    border-top: 1px solid var(--ex-line);
+    overflow-x: auto;
+}
+
+.nav-part {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    padding-right: 1rem;
+    border-right: 1px solid var(--ex-line);
+}
+
+.nav-part-btn {
+    background: none;
+    border: 0;
+    padding: .25rem .25rem;
+    font-weight: 600;
+    font-size: .875rem;
+    white-space: nowrap;
+    cursor: pointer;
+    color: var(--ex-muted);
+}
+
+.nav-part.is-active .nav-part-btn {
+    color: var(--ex-text);
+}
+
+.nav-count {
+    font-weight: 400;
+    color: var(--ex-muted);
+    margin-left: .25rem;
+}
+
+/* Aktif olmayan part'ın numaraları gizli, sadece özet sayı görünür */
+.nav-nums {
+    display: none;
+    gap: .25rem;
+}
+
+.nav-part.is-active .nav-nums {
+    display: flex;
+}
+
+.nav-q {
+    width: 1.875rem;
+    height: 1.875rem;
+    border: 1px solid var(--ex-line);
+    background: #fff;
+    border-radius: 4px;
+    font-size: .8125rem;
+    font-variant-numeric: tabular-nums;
+    cursor: pointer;
+    color: var(--ex-text);
+}
+
+.nav-q.is-answered {
+    background: var(--ex-text);
+    border-color: var(--ex-text);
+    color: #fff;
+}
+
+.nav-q.is-current {
+    outline: 2px solid var(--ex-accent);
+    outline-offset: 1px;
+}
+
+.nav-arrows {
+    margin-left: auto;
+    display: flex;
+    gap: .375rem;
+}
+
+.nav-arrow {
+    width: 2.25rem;
+    height: 2rem;
+    border: 1px solid var(--ex-line);
+    background: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.nav-arrow:hover,
+.nav-q:hover {
+    border-color: #b9b9b3;
+}
+
+/* ---- Gönder penceresi ---- */
+.exam-dialog {
+    border: 1px solid var(--ex-line);
+    border-radius: 10px;
+    padding: 1.5rem 1.75rem;
+    max-width: 26rem;
+    color: var(--ex-text);
+}
+
+.exam-dialog::backdrop {
+    background: rgba(20, 20, 18, .35);
+}
+
+.exam-dialog h2 {
+    font-size: 1.125rem;
+    margin: 0 0 .5rem;
+}
+
+.exam-dialog p {
+    margin: 0 0 .5rem;
+}
+
+.exam-dialog-note {
+    color: var(--ex-muted);
+    font-size: .875rem;
+}
+
+.exam-dialog-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: .5rem;
+    margin-top: 1.25rem;
+}
+
+/* ---- Dar ekranlar: alt alta ---- */
+@media (max-width: 860px) {
+    #examForm {
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .exam-part {
+        grid-template-columns: 1fr;
+    }
+
+    .pane {
+        overflow: visible;
+        padding: 1.25rem 1rem 2rem;
+    }
+
+    .pane-divider {
+        height: 1px;
+    }
+
+    .exam-nav {
+        position: sticky;
+        bottom: 0;
+        background: #fff;
+    }
+
+    .exam-top {
+        position: sticky;
+        top: 0;
+        background: #fff;
+        z-index: 2;
+    }
+}
