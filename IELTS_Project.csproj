@@ -22,4 +22,12 @@
     <Folder Include="ViewModels\" />
   </ItemGroup>
 
+  <!-- Listening ses dosyaları (MB'larca mp3): derleme her build'de wwwroot'taki dosyaların parmak izini hesaplar;
+       bu sırada başka bir işlem (ör. virüs taraması) dosyayı açarsa build "file is being used" hatasıyla durur.
+       Sesler derlemeye katılmaz; uygulama onları yine wwwroot'tan sunar, yayınlarken de kopyalanır. -->
+  <ItemGroup>
+    <Content Remove="wwwroot\audio\**" />
+    <None Include="wwwroot\audio\**" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
 </Project>
