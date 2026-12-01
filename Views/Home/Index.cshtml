@@ -92,6 +92,8 @@
                     }
                 </dl>
 
+                <partial name="~/Views/Vocabulary/_VocabStrip.cshtml" model="Model" />
+
                 <div class="dash-coach">
                     <p class="dash-coach-label">Dijital koçun</p>
 
@@ -165,6 +167,51 @@
                 <p class="skill-meta">11–14 dakika · 3 bölüm</p>
                 <a class="btn-clay skill-btn" asp-controller="Speaking" asp-action="Index">Teste başla <span aria-hidden="true">→</span></a>
             </article>
+        </div>
+    </div>
+</section>
+
+<!-- Kelime defteri: tam deneme şeridiyle aynı tasarım, küçük -->
+<section class="mock vocab-home" aria-labelledby="vocabTitle">
+    <div class="container">
+        <div class="mock-card">
+            <div>
+                <p class="kicker">Kelime defteri</p>
+                @if (Model == null)
+                {
+                    <h2 id="vocabTitle">Bilmediğin kelimeler kaybolmasın</h2>
+                    <p class="muted">Testte bir kelimeyi seç ve "Deftere ekle" de. Kelime geçtiği cümleyle kaydedilir; Türkçe anlamı ve örnek cümlesiyle kısa kartlarla tekrar edersin.</p>
+                }
+                else if (Model.VocabTotal == 0)
+                {
+                    <h2 id="vocabTitle">Kelimelerim</h2>
+                    <p class="muted">Reading ya da Listening testinde bilmediğin bir kelimeyi seç ve "Deftere ekle" de. Defterin burada dolmaya başlar.</p>
+                }
+                else
+                {
+                    <h2 id="vocabTitle">Kelimelerim</h2>
+                    <p class="muted">@Model.VocabTotal kelime · @Model.VocabLearned öğrenildi · @Model.VocabDue çalışmayı bekliyor</p>
+                    <ul class="vocab-chips" aria-label="Son eklenen kelimeler">
+                        @foreach (var w in Model.VocabRecent)
+                        {
+                            <li>@w</li>
+                        }
+                    </ul>
+                }
+            </div>
+
+            @if (Model == null)
+            {
+                <a class="btn-line" asp-controller="Account" asp-action="Register">Ücretsiz hesap aç</a>
+            }
+            else if (Model.VocabDue > 0)
+            {
+                <a class="btn-ink" asp-controller="Vocabulary" asp-action="Review">Kelimelerimi çalış</a>
+            }
+            else
+            {
+                <a class="btn-line" asp-controller="Vocabulary" asp-action="Index">Kelimelerim</a>
+            }
         </div>
     </div>
 </section>
@@ -309,5 +356,6 @@
     {
         <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
         <link rel="stylesheet" href="~/css/progress.css" asp-append-version="true" />
+        <link rel="stylesheet" href="~/css/vocab.css" asp-append-version="true" />
     }
 }

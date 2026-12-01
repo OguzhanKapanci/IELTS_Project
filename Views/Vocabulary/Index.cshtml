@@ -1,0 +1,163 @@
+@model VocabularyIndexVm
+@{
+    ViewData["Title"] = "Kelime defterim";
+    string Tab(string f) => Model.Filter == f ? "is-active" : "";
+}
+
+<div class="container py-5 vc-page">
+    <header class="vc-head">
+        <div>
+            <p class="kicker">Kelime defterim</p>
+            <h1>Kelimelerim</h1>
+            <p class="muted">Testlerde seçip deftere eklediğin kelimeler. Anlamlarını öğren, kartlarla tekrar et.</p>
+        </div>
+
+        <dl class="vc-stats">
+            <div><dt>Toplam</dt><dd>@Model.Total</dd></div>
+            <div><dt>Öğrenilen</dt><dd>@Model.Learned</dd></div>
+            <div><dt>Tekrar bekleyen</dt><dd>@Model.Due</dd></div>
+        </dl>
+    </header>
+
+    @if (TempData["VocabMessage"] is string msg)
+    {
+        <div class="w-notice" role="status"><div><strong>@msg</strong></div></div>
+    }
+    @if (TempData["VocabError"] is string err)
+    {
+        <div class="w-notice is-error" role="alert"><div><strong>@err</strong></div></div>
+    }
+
+    @if (Model.Total == 0)
+    {
+        <section class="vc-empty">
+            <h2>Defterin henüz boş</h2>
+            <ol>
+                <li>Bir Reading ya da Listening testinde bilmediğin bir kelimeyi fareyle ya da parmağınla seç.</li>
+                <li>Açılan küçük menüden <strong>"Deftere ekle"</strong>ye bas. Kelime, geçtiği cümleyle birlikte kaydedilir.</li>
+                <li>Test bitince buraya gel, <strong>"Anlamlarını getir"</strong> de ve kartlarla tekrar et.</li>
+            </ol>
+            <a asp-controller="Reading" asp-action="Index" class="btn-ink">Reading testlerine git</a>
+        </section>
+    }
+    else
+    {
+        <div class="vc-actions">
+            @if (Model.Due > 0)
+            {
+                <a asp-action="Review" class="btn-ink">Tekrar et (@Model.Due kelime)</a>
+            }
+            else
+            {
+                <span class="btn-ink is-disabled" aria-disabled="true">Şu an tekrar bekleyen kelime yok</span>
+            }
+
+            @if (Model.MissingMeaning > 0)
+            {
+                <form asp-action="Meanings" method="post" id="meaningsForm">
+                    <button type="submit" class="btn-line">Anlamlarını getir (@Math.Min(Model.MissingMeaning, IELTS_Project.Services.VocabularyService.MaxMeaningsPerRequest) kelime)</button>
+                </form>
+                <p class="pg-note">Anlamı olmayan kelimelerin Türkçe anlamı, türü, tanımı ve örnek cümlesi yapay zekâyla tek seferde eklenir. Sadece sen bastığında çalışır.</p>
+            }
+        </div>
+
+        <nav class="vc-tabs" aria-label="Filtre">
+            <a asp-action="Index" class="@Tab("all")">Tümü</a>
+            <a asp-action="Index" asp-route-filter="learning" class="@Tab("learning")">Öğreniliyor</a>
+            <a asp-action="Index" asp-route-filter="learned" class="@Tab("learned")">Öğrenildi</a>
+        </nav>
+
+        @if (Model.Entries.Count == 0)
+        {
+            <p class="rd-empty">Bu filtrede kelime yok.</p>
+        }
+
+        <ul class="vc-list">
+            @foreach (var e in Model.Entries)
+            {
+                <li class="vc-item">
+                    <div class="vc-item-main">
+                        <h2 class="vc-word">
+                            @e.Term
+                            @if (e.PartOfSpeech != null)
+                            {
+                                <span class="pg-tag">@e.PartOfSpeech</span>
+                            }
+                        </h2>
+
+                        @if (e.Meaning != null)
+                        {
+                            <p class="vc-meaning">@e.Meaning</p>
+                        }
+                        else
+                        {
+                            <p class="vc-meaning is-missing">Anlamı henüz eklenmedi</p>
+                        }
+
+                        <partial name="_Context" model="(e.Term, e.Context)" />
+
+                        @if (e.Definition != null || e.Example != null)
+                        {
+                            <p class="vc-extra">
+                                @if (e.Definition != null)
+                                {
+                                    <span><em>Definition:</em> @e.Definition</span>
+                                }
+                                @if (e.Example != null)
+                                {
+                                    <span><em>Example:</em> @e.Example</span>
+                                }
+                            </p>
+                        }
+                    </div>
+
+                    <div class="vc-item-side">
+                        <div class="vc-boxes" title="Öğrenme durumu: @e.Box / 4">
+                            @for (var i = 1; i <= IELTS_Project.Services.VocabularyService.LearnedBox; i++)
+                            {
+                                <span class="@(i <= e.Box ? "is-on" : "")"></span>
+                            }
+                        </div>
+                        <p class="vc-source">
+                            @(e.SourceTitle ?? "Kaynak yok")
+                            @if (e.IsDue)
+                            {
+                                <span class="vc-due">tekrar zamanı</span>
+                            }
+                        </p>
+
+                        <details class="vc-edit">
+                            <summary>Düzenle</summary>
+                            <form asp-action="Edit" asp-route-id="@e.Id" asp-route-filter="@Model.Filter" method="post">
+                                <label for="m-@e.Id">Türkçe anlam</label>
+                                <input id="m-@e.Id" name="meaning" value="@e.Meaning" maxlength="200" />
+                                <button type="submit" class="btn-line btn-sm">Kaydet</button>
+                            </form>
+                            <form asp-action="Delete" asp-route-id="@e.Id" asp-route-filter="@Model.Filter" method="post"
+                                  onsubmit="return confirm('Bu kelime defterinden silinsin mi?')">
+                                <button type="submit" class="vc-delete">Defterden sil</button>
+                            </form>
+                        </details>
+                    </div>
+                </li>
+            }
+        </ul>
+    }
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/progress.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/vocab.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script>
+        // Anlamlar getirilirken düğme tekrar basılamasın
+        document.getElementById('meaningsForm')?.addEventListener('submit', e => {
+            const btn = e.target.querySelector('button');
+            btn.disabled = true;
+            btn.textContent = 'Anlamlar getiriliyor…';
+        });
+    </script>
+}

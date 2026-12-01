@@ -1,3 +1,10 @@
+/* Genişliğe iç boşluk ve kenarlık dahil olsun (yoksa %100 genişlikteki kutular telefonda ekrandan taşıyordu) */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 /* =========================================================
    Site teması: sıcak, vintage, sade
    Palet: #fffcf8 kağıt · #1e180d mürekkep · #bd8274 kil · #dfbd9c kum · #fbf4e0 krem
@@ -227,7 +234,25 @@ a:hover {
     color: var(--ink);
 }
 
-@media (max-width: 860px) {
+/* Menü yazıları ikiye bölünmesin */
+.nav-links a,
+.nav-hello,
+.nav-user .btn-sm,
+.btn-logout {
+    white-space: nowrap;
+}
+
+/* Bağlantı sayısı arttı (İlerlemem, Kelimelerim): orta genişlikte menüyü sıkılaştır */
+@media (min-width: 1101px) and (max-width: 1399px) {
+    .site-nav { gap: 1.5rem; }
+    .nav-collapse { gap: 1.25rem !important; }
+    .nav-links { gap: 1.1rem; }
+    .nav-links a { font-size: 1rem; }
+    .nav-hello { display: none; }
+}
+
+/* Dar ekran (tablet dikey, telefon): menü "Menü" düğmesiyle açılır */
+@media (max-width: 1100px) {
     .site-nav {
         flex-wrap: wrap;
         gap: 0;
@@ -260,7 +285,13 @@ a:hover {
     }
 }
 
-@media (min-width: 861px) {
+@media (min-width: 1101px) {
+    /* Selamlama ve hesap düğmeleri, menü bağlantılarından ince bir çizgiyle ayrılsın */
+    .nav-user {
+        padding-left: 1.5rem;
+        border-left: 1px solid var(--line);
+    }
+
     .nav-collapse {
         display: flex !important;
         align-items: center;

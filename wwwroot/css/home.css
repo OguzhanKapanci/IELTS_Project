@@ -484,6 +484,38 @@
     max-width: 36rem;
 }
 
+/* ---------- Kelime defteri (ana sayfa) ---------- */
+.vocab-home {
+    padding: 0 0 4rem;
+}
+
+.vocab-home .mock-card {
+    padding: 1.75rem 0;
+}
+
+.vocab-home .mock-card h2 {
+    font-size: 1.625rem;
+}
+
+.vocab-chips {
+    list-style: none;
+    padding: 0;
+    margin: .875rem 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .375rem;
+}
+
+.vocab-chips li {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: .9375rem;
+    padding: .2rem .7rem;
+    border: 1px solid var(--sand);
+    border-radius: 999px;
+    background: var(--cream);
+}
+
 /* ---------- Dar ekranlar ---------- */
 @media (max-width: 992px) {
     .hero-grid {

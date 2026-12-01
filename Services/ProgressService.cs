@@ -147,6 +147,14 @@ namespace IELTS_Project.Services
             }
             ApplyPlanRule(vm, last);
 
+            // ---- Kelime defteri özeti ----
+            var now = DateTime.UtcNow;
+            vm.VocabTotal = await _db.VocabularyEntries.CountAsync(v => v.UserId == userId);
+            vm.VocabDue = await _db.VocabularyEntries.CountAsync(v => v.UserId == userId && v.Meaning != null && v.NextReviewAt <= now);
+            vm.VocabLearned = await _db.VocabularyEntries.CountAsync(v => v.UserId == userId && v.Box >= VocabularyService.LearnedBox);
+            vm.VocabRecent = await _db.VocabularyEntries.Where(v => v.UserId == userId)
+                .OrderByDescending(v => v.CreatedAt).Take(6).Select(v => v.Term).ToListAsync();
+
             // ---- Son denemeler ----
             vm.Recent = attempts
                 .OrderByDescending(a => a.SubmittedAt)

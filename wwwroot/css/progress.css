@@ -431,9 +431,18 @@
 }
 
 @media (max-width: 640px) {
-    .pg-summary { grid-template-columns: 1fr; }
-    .pg-summary > div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
-    .pg-skills { grid-template-columns: 1fr; }
+    /* Özet rakamlar telefonda da yan yana kalsın (alt alta tüm ekranı kaplıyordu) */
+    .pg-summary > div { padding: 1rem .5rem 1rem 0; }
+    .pg-summary > div + div { padding-left: .5rem; }
+    .pg-summary dt { font-size: .75rem; }
+    .pg-big { font-size: 2rem; }
+    .pg-summary .pg-note { font-size: .75rem; }
+    .pg-skills { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .625rem; }
+    .pg-skill { padding: .875rem .875rem .75rem; }
+    .pg-skill header { flex-wrap: wrap; }
+    .pg-skill h2 { font-size: 1.0625rem; }
+    .pg-skill-band { font-size: 1.875rem; }
+    .pg-checklist { gap: .5rem; }
     .pg-plan { padding: 1.5rem 1.25rem; }
     .pg-week li { grid-template-columns: 1fr; gap: .25rem; }
 }

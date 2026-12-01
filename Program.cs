@@ -65,6 +65,7 @@ builder.Services.AddScoped<WritingGrader>();
 builder.Services.AddScoped<SpeakingGrader>();
 builder.Services.AddScoped<ProgressService>();     // İlerleme paneli
 builder.Services.AddScoped<StudyPlanGenerator>();  // yapay zekâ çalışma planı
+builder.Services.AddScoped<VocabularyService>();   // kelime defteri
 builder.Services.AddSingleton<GradingQueue>();
 builder.Services.AddHostedService<GradingWorker>();
 

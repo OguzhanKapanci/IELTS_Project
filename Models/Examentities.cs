@@ -161,6 +161,48 @@ namespace IELTS_Project.Models
         public SpeakingSubmission? SpeakingSubmission { get; set; }
     }
 
+    // Kelime defteri: sınavda seçilip "Deftere ekle" denen kelime/ifade, anlamı ve aralıklı tekrar durumu
+    public class VocabularyEntry
+    {
+        public int Id { get; set; }
+
+        public string UserId { get; set; } = string.Empty;
+        public ApplicationUser User { get; set; } = null!;
+
+        [Required, MaxLength(80)]
+        public string Term { get; set; } = string.Empty;
+
+        // Aynı kelimenin iki kez eklenmesini önlemek için küçük harfli hali
+        [Required, MaxLength(80)]
+        public string TermKey { get; set; } = string.Empty;
+
+        // Kelimenin geçtiği cümle
+        [MaxLength(400)]
+        public string? Context { get; set; }
+
+        // Hangi testten eklendi
+        [MaxLength(200)]
+        public string? SourceTitle { get; set; }
+        public ExamSkill? SourceSkill { get; set; }
+
+        // Anlam bilgileri (yapay zekâ doldurur ya da kullanıcı yazar)
+        [MaxLength(200)]
+        public string? Meaning { get; set; }          // Türkçe anlam
+        [MaxLength(40)]
+        public string? PartOfSpeech { get; set; }     // Türkçe kelime türü: isim, fiil...
+        [MaxLength(300)]
+        public string? Definition { get; set; }       // basit İngilizce tanım
+        [MaxLength(300)]
+        public string? Example { get; set; }          // yeni bir örnek cümle
+
+        // Aralıklı tekrar (Leitner kutuları): 0 yeni/unutulmuş … 4 öğrenildi
+        public int Box { get; set; }
+        public DateTime NextReviewAt { get; set; } = DateTime.UtcNow;
+        public DateTime? LastReviewedAt { get; set; }
+
+        public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+    }
+
     // İlerleme panelindeki yapay zekâ çalışma planı. Yeni test çözülmeden yeniden oluşturulamaz (masraf kontrolü).
     public class StudyPlan
     {

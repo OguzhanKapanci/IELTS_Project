@@ -1,0 +1,101 @@
+@model VocabularyReviewVm
+@{
+    ViewData["Title"] = "Kelime tekrarı";
+}
+
+<div class="container py-5 vc-page vc-review-page">
+    <a asp-action="Index" class="rd-back">&larr; Kelime defterim</a>
+
+    @if (Model.Cards.Count == 0)
+    {
+        <section class="vc-empty">
+            @if (Model.Total == 0)
+            {
+                <h2>Defterinde henüz kelime yok</h2>
+                <p class="muted">Bir Reading ya da Listening testinde kelime seçip "Deftere ekle" dediğinde burada tekrar edebilirsin.</p>
+            }
+            else if (Model.MissingMeaning > 0)
+            {
+                <h2>Önce anlamları getir</h2>
+                <p class="muted">Tekrar kartları için kelimelerin anlamı gerekiyor. Defterine dönüp "Anlamlarını getir" de.</p>
+                <a asp-action="Index" class="btn-ink">Defterime git</a>
+            }
+            else
+            {
+                <h2>Bugünlük bu kadar</h2>
+                <p class="muted">Tekrar zamanı gelen kelimen kalmadı. Bildiğin kelimeler 1, 3, 7 ve 21 gün arayla yeniden karşına çıkacak.</p>
+                <a asp-action="Index" class="btn-line">Defterime dön</a>
+            }
+        </section>
+    }
+    else
+    {
+        <form id="reviewToken" asp-action="Answer" method="post" hidden></form>
+
+        <section class="vc-review" id="review" data-answer-url="@Url.Action("Answer")">
+            <p class="vc-progress"><span id="vcCount">1</span> / <span id="vcTotal">@Model.Cards.Count</span></p>
+
+            @foreach (var c in Model.Cards)
+            {
+                <article class="vc-card" data-id="@c.Id" data-new="@(c.IsNew ? "true" : "false")" hidden>
+                    <div class="vc-front">
+                        @if (c.IsNew)
+                        {
+                            <p class="vc-card-label"><span class="vc-new">Yeni kelime</span> Anlamını oku, cümle içinde nasıl kullanıldığına bak.</p>
+                        }
+                        else
+                        {
+                            <p class="vc-card-label">Bu kelimenin anlamını hatırlıyor musun?</p>
+                        }
+                        <h1 class="vc-card-word">@c.Term</h1>
+                        <partial name="_Context" model="(c.Term, c.Context)" />
+                    </div>
+                    <div class="vc-back" hidden>
+                        <p class="vc-card-meaning">
+                            @c.Meaning
+                            @if (c.PartOfSpeech != null)
+                            {
+                                <span class="pg-tag">@c.PartOfSpeech</span>
+                            }
+                        </p>
+                        @if (c.Definition != null)
+                        {
+                            <p class="vc-extra"><em>Definition:</em> @c.Definition</p>
+                        }
+                        @if (c.Example != null)
+                        {
+                            <p class="vc-extra"><em>Example:</em> @c.Example</p>
+                        }
+                    </div>
+                </article>
+            }
+
+            <div class="vc-buttons">
+                <button type="button" class="btn-ink" id="vcLearn" hidden>Öğrendim, sonra sor <kbd>boşluk</kbd></button>
+                <button type="button" class="btn-ink" id="vcShow" hidden>Anlamı göster <kbd>boşluk</kbd></button>
+                <button type="button" class="btn-line" id="vcNo" hidden>Hatırlayamadım <kbd>1</kbd></button>
+                <button type="button" class="btn-ink" id="vcYes" hidden>Hatırladım <kbd>2</kbd></button>
+            </div>
+            <p class="pg-note vc-hint" id="vcHint"></p>
+        </section>
+
+        <section class="vc-empty" id="vcDone" hidden>
+            <h2>Tekrar tamamlandı</h2>
+            <p class="muted" id="vcSummary"></p>
+            <div class="pg-actions">
+                <a asp-action="Index" class="btn-ink">Defterime dön</a>
+                <a asp-controller="Progress" asp-action="Index" class="btn-line">İlerlemem</a>
+            </div>
+        </section>
+    }
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/progress.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/vocab.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script src="~/js/vocab-review.js" asp-append-version="true"></script>
+}

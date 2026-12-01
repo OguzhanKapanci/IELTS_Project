@@ -31,6 +31,12 @@ namespace IELTS_Project.ViewModels
 
         // Son plandan sonra çözülen test sayısı
         public int NewTestsSincePlan { get; set; }
+
+        // Kelime defteri özeti
+        public int VocabTotal { get; set; }
+        public int VocabDue { get; set; }
+        public int VocabLearned { get; set; }
+        public List<string> VocabRecent { get; set; } = new();
     }
 
     public class SkillProgressVm

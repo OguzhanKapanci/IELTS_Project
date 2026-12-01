@@ -1,0 +1,13 @@
+@model (string Term, string? Context)
+@using System.Text.RegularExpressions
+@*
+    Kelimenin geçtiği cümle; kelimenin kendisi vurgulu. Metin önce HTML-güvenli hale getirilir, sonra kelime sarılır.
+*@
+@if (!string.IsNullOrWhiteSpace(Model.Context))
+{
+    var safe = System.Net.WebUtility.HtmlEncode(Model.Context);
+    var term = System.Net.WebUtility.HtmlEncode(Model.Term);
+    var marked = Regex.Replace(safe, Regex.Escape(term), m => $"<mark class=\"vc-term\">{m.Value}</mark>",
+        RegexOptions.IgnoreCase, TimeSpan.FromMilliseconds(200));
+    <p class="vc-context">@Html.Raw(marked)</p>
+}

@@ -2,6 +2,7 @@
 
 .chart {
     position: relative; /* görünmez veri tablosu bu kutunun içinde kalsın (yoksa sayfa uzayıp kayıyordu) */
+    overflow: hidden;   /* görünmez tablo telefonda yana da taşmasın */
     --c-1: #bd8274;
     --c-2: #1e180d;
     --c-3: #dfbd9c;

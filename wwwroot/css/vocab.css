@@ -1,0 +1,413 @@
+/* Kelime defteri ve tekrar kartları */
+
+.vc-page {
+    max-width: 1000px;
+}
+
+.vc-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.vc-head h1 {
+    font-size: clamp(2.25rem, 4vw, 3rem);
+    margin-bottom: .5rem;
+}
+
+.vc-head p.muted {
+    margin: 0;
+}
+
+.vc-stats {
+    display: flex;
+    margin: 0;
+}
+
+.vc-stats > div {
+    padding: 0 1.25rem;
+    text-align: center;
+}
+
+.vc-stats > div + div {
+    border-left: 1px solid var(--line);
+}
+
+.vc-stats dt {
+    font-size: .8125rem;
+    color: var(--ink-soft);
+}
+
+.vc-stats dd {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.vc-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .75rem 1rem;
+    margin: 1.5rem 0;
+}
+
+.vc-actions form {
+    margin: 0;
+}
+
+.vc-actions .pg-note {
+    flex-basis: 100%;
+    margin: 0;
+}
+
+.btn-ink.is-disabled {
+    opacity: .5;
+    cursor: default;
+}
+
+/* Filtre sekmeleri */
+.vc-tabs {
+    display: flex;
+    gap: 1.5rem;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: .5rem;
+}
+
+.vc-tabs a {
+    padding: .6rem 0;
+    color: var(--ink-soft);
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+}
+
+.vc-tabs a.is-active {
+    color: var(--ink);
+    font-weight: 600;
+    border-bottom-color: var(--clay);
+}
+
+/* Liste */
+.vc-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.vc-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 15rem;
+    gap: 2rem;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.vc-word {
+    font-size: 1.5rem;
+    margin: 0 0 .25rem;
+}
+
+.vc-meaning {
+    font-size: 1.0625rem;
+    font-weight: 500;
+    color: var(--clay-deep);
+    margin: 0 0 .625rem;
+}
+
+.vc-meaning.is-missing {
+    font-weight: 400;
+    font-style: italic;
+    color: var(--ink-soft);
+}
+
+.vc-context {
+    font-family: var(--font-display);
+    font-style: italic;
+    line-height: 1.6;
+    color: var(--ink-soft);
+    margin: 0 0 .5rem;
+}
+
+.vc-context .vc-term {
+    background: #f6e2a6;
+    color: var(--ink);
+    font-style: normal;
+    padding: 0 .15em;
+    border-radius: 2px;
+}
+
+[data-theme="dark"] .vc-context .vc-term {
+    background: rgba(223, 189, 156, .32);
+}
+
+.vc-extra {
+    display: flex;
+    flex-direction: column;
+    gap: .2rem;
+    font-size: .9375rem;
+    color: var(--ink-soft);
+    margin: 0;
+}
+
+.vc-extra em {
+    font-style: normal;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.vc-item-side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: .5rem;
+    text-align: right;
+}
+
+/* Öğrenme durumu: 4 küçük kutu */
+.vc-boxes {
+    display: flex;
+    gap: 4px;
+}
+
+.vc-boxes span {
+    width: 1.1rem;
+    height: .45rem;
+    border-radius: 999px;
+    background: var(--line);
+}
+
+.vc-boxes span.is-on {
+    background: var(--ok);
+}
+
+.vc-source {
+    font-size: .8125rem;
+    color: var(--ink-soft);
+    margin: 0;
+}
+
+.vc-due {
+    display: block;
+    color: var(--clay-deep);
+    font-weight: 600;
+}
+
+.vc-edit summary {
+    cursor: pointer;
+    font-size: .875rem;
+    color: var(--clay-deep);
+}
+
+.vc-edit form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: .375rem;
+    margin-top: .5rem;
+}
+
+.vc-edit label {
+    font-size: .8125rem;
+    color: var(--ink-soft);
+}
+
+.vc-edit input {
+    font: inherit;
+    width: 14rem;
+    padding: .4rem .6rem;
+    border: 1px solid var(--sand);
+    border-radius: 6px;
+    background: var(--surface);
+    color: var(--ink);
+    box-sizing: border-box;
+}
+
+.vc-delete {
+    border: 0;
+    background: none;
+    padding: 0;
+    font: inherit;
+    font-size: .8125rem;
+    color: var(--bad);
+    cursor: pointer;
+}
+
+/* Boş durum */
+.vc-empty {
+    padding: 2.5rem;
+    background: var(--cream);
+    border: 1px solid var(--sand);
+    border-radius: var(--radius);
+}
+
+.vc-empty h2 {
+    font-size: 1.75rem;
+    margin-bottom: .75rem;
+}
+
+.vc-empty ol {
+    padding-left: 1.25rem;
+    margin: 0 0 1.5rem;
+    line-height: 1.7;
+}
+
+/* Tekrar kartları */
+.vc-review-page {
+    max-width: 720px;
+}
+
+.vc-review {
+    text-align: center;
+}
+
+.vc-progress {
+    font-size: .875rem;
+    color: var(--ink-soft);
+    margin-bottom: 1rem;
+}
+
+.vc-card {
+    padding: 2.5rem 2rem;
+    background: var(--surface);
+    border: 1px solid var(--sand);
+    border-radius: var(--radius);
+    box-shadow: 0 8px 28px rgba(30, 24, 13, .06);
+    margin-bottom: 1.5rem;
+}
+
+.vc-card-label {
+    font-size: .875rem;
+    color: var(--ink-soft);
+    margin: 0 0 .5rem;
+}
+
+.vc-card-word {
+    font-size: clamp(2.25rem, 6vw, 3.25rem);
+    margin: 0 0 1rem;
+}
+
+.vc-card .vc-context {
+    font-size: 1.0625rem;
+}
+
+.vc-back {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px dashed var(--sand);
+}
+
+.vc-card-meaning {
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+    color: var(--clay-deep);
+    margin: 0 0 .75rem;
+}
+
+.vc-card .vc-extra {
+    align-items: center;
+    margin-bottom: .25rem;
+}
+
+.vc-buttons {
+    display: flex;
+    justify-content: center;
+    gap: .75rem;
+}
+
+.vc-buttons button {
+    font-size: 1.0625rem;
+    padding: .85rem 1.75rem;
+}
+
+.vc-buttons kbd {
+    font-family: var(--font-body);
+    font-size: .75rem;
+    opacity: .6;
+    margin-left: .375rem;
+}
+
+@media (max-width: 720px) {
+    .vc-item {
+        grid-template-columns: 1fr;
+        gap: .75rem;
+    }
+
+    .vc-item-side {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .vc-edit form {
+        align-items: flex-start;
+    }
+
+    .vc-buttons kbd {
+        display: none;
+    }
+}
+
+/* Kelime defteri özeti (ana sayfa paneli, İlerlemem) */
+.vc-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--surface);
+}
+
+.vc-strip-label {
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--clay-deep);
+    margin: 0 0 .125rem;
+}
+
+.vc-strip-text {
+    margin: 0;
+    color: var(--ink-soft);
+}
+
+.vc-strip-text strong {
+    color: var(--ink);
+}
+
+.pg-page .vc-strip {
+    margin-bottom: 3rem;
+}
+
+/* Düğme stilleri (display) "hidden" özelliğini ezmesin */
+.vc-buttons button[hidden],
+.vc-review[hidden],
+.vc-empty[hidden] {
+    display: none;
+}
+
+/* Tekrar: yeni kelime etiketi ve alt not */
+.vc-new {
+    display: inline-block;
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    padding: .1rem .55rem;
+    margin-right: .375rem;
+    border-radius: 999px;
+    background: var(--clay);
+    color: #fff;
+    vertical-align: 1px;
+}
+
+.vc-hint {
+    margin-top: 1rem;
+    text-align: center;
+}

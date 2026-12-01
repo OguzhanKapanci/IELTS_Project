@@ -598,13 +598,15 @@ button {
     }
 
     .exam-nav-bar {
-        grid-template-columns: 1fr auto;
+        grid-template-columns: minmax(0, 1fr) auto;
     }
 
     .nav-parts {
         grid-column: 1;
         justify-self: center;
         overflow-x: auto;
+        min-width: 0;      /* soru düğmeleri kendi içinde kaysın, sayfayı genişletmesin (telefonda sayfa 602 px oluyordu) */
+        max-width: 100%;
     }
 
     .nav-arrows {
@@ -1487,4 +1489,29 @@ mark.hl-note {
 .hl-pop-close {
     background: var(--ex-btn-bg);
     color: var(--ex-btn-text);
+}
+
+/* Kısa bildirim: "deftere eklendi" vb. (exam-marks.js) */
+.hl-toast {
+    position: fixed;
+    left: 50%;
+    bottom: 6.5rem;
+    transform: translateX(-50%);
+    z-index: 1100;
+    max-width: min(28rem, calc(100% - 2rem));
+    padding: .65rem 1.1rem;
+    border-radius: 8px;
+    background: var(--ex-btn-bg);
+    color: var(--ex-btn-text);
+    font-family: var(--ex-ui);
+    font-size: .9375rem;
+    box-shadow: 0 6px 24px rgba(30, 24, 13, .25);
+}
+
+.hl-toast[hidden] {
+    display: none;
+}
+
+.hl-menu button[hidden] {
+    display: none;
 }

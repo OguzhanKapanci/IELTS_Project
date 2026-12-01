@@ -51,6 +51,7 @@
                         @if (SignInManager.IsSignedIn(User))
                         {
                             <li><a class="@Active("Progress")" asp-controller="Progress" asp-action="Index">İlerlemem</a></li>
+                            <li><a class="@Active("Vocabulary")" asp-controller="Vocabulary" asp-action="Index">Kelimelerim</a></li>
                         }
                     </ul>
 

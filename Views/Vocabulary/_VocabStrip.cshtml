@@ -1,0 +1,25 @@
+@model ProgressVm
+@* Kelime defteri özeti: ana sayfadaki panel ve İlerlemem sayfası ortak kullanır *@
+<div class="vc-strip">
+    <div>
+        <p class="vc-strip-label">Kelime defterin</p>
+        <p class="vc-strip-text">
+            @if (Model.VocabTotal == 0)
+            {
+                <text>Reading ya da Listening testinde bir kelime seçip <strong>"Deftere ekle"</strong> de; bilmediğin kelimeler burada birikir.</text>
+            }
+            else
+            {
+                <text><strong>@Model.VocabTotal</strong> kelime · <strong>@Model.VocabLearned</strong> öğrenildi · <strong>@Model.VocabDue</strong> tekrar bekliyor</text>
+            }
+        </p>
+    </div>
+    @if (Model.VocabDue > 0)
+    {
+        <a asp-controller="Vocabulary" asp-action="Review" class="btn-ink btn-sm">Tekrar et</a>
+    }
+    else
+    {
+        <a asp-controller="Vocabulary" asp-action="Index" class="rd-link">Kelimelerim &rarr;</a>
+    }
+</div>

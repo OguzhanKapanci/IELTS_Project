@@ -6,7 +6,7 @@
 
 <form id="examForm" method="post" asp-action="Submit" asp-route-id="@Model.AttemptId"
       data-attempt="@Model.AttemptId" data-total="@Model.TotalQuestions" autocomplete="off"
-      data-save-url="@Url.Action("Save", new { id = Model.AttemptId })" data-draft="@Model.DraftJson">
+      data-save-url="@Url.Action("Save", new { id = Model.AttemptId })" data-vocab-url="@Url.Action("Add", "Vocabulary")" data-draft="@Model.DraftJson">
 
     <header class="exam-top">
         <div class="exam-bar">

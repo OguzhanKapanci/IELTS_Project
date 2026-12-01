@@ -20,10 +20,16 @@ namespace IELTS_Project.Data
         public DbSet<SpeakingSubmission> SpeakingSubmissions => Set<SpeakingSubmission>();
         public DbSet<MockExam> MockExams => Set<MockExam>();
         public DbSet<StudyPlan> StudyPlans => Set<StudyPlan>();
+        public DbSet<VocabularyEntry> VocabularyEntries => Set<VocabularyEntry>();
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
             base.OnModelCreating(builder);
+
+            // Kelime defteri: bir kullanıcının defterinde aynı kelime bir kez
+            builder.Entity<VocabularyEntry>().HasIndex(v => new { v.UserId, v.TermKey }).IsUnique();
+            builder.Entity<VocabularyEntry>().HasIndex(v => new { v.UserId, v.NextReviewAt });
+            builder.Entity<VocabularyEntry>().Property(v => v.SourceSkill).HasConversion<string>().HasMaxLength(20);
 
             // Tam deneme: kullanıcı silinince denemeleri zaten siliniyor; ikinci bir silme yolu açmamak için Restrict
             builder.Entity<TestAttempt>()

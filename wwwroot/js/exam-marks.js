@@ -2,6 +2,8 @@
 // - Metni fareyle ya da parmakla/kalemle seç: küçük bir menü açılır ("Vurgula", "Not ekle").
 //   Fareyle seçip sağ tıklamak da aynı menüyü açar.
 // - Vurgulu yere tıkla/dokun: notu yaz ya da vurguyu kaldır.
+// - Kısa bir seçimde (en fazla 6 kelime) "Deftere ekle": kelime, geçtiği cümleyle kelime defterine kaydedilir.
+//   Sınav sırasında anlam gösterilmez; anlamlar sonra defter sayfasında getirilir.
 // - Vurgular ve notlar cevaplarla birlikte saklanır (sayfa yenilense de, başka cihazdan girilse de kalır).
 //
 // Nasıl saklanır? Her vurgu, bulunduğu alanın ([data-hl-root]) düz metnindeki başlangıç ve bitiş
@@ -103,8 +105,24 @@
     menu.hidden = true;
     menu.innerHTML =
         '<button type="button" data-act="highlight">Vurgula</button>' +
-        '<button type="button" data-act="note">Not ekle</button>';
+        '<button type="button" data-act="note">Not ekle</button>' +
+        '<button type="button" data-act="vocab">Deftere ekle</button>';
     document.body.appendChild(menu);
+    const vocabBtn = menu.querySelector('[data-act="vocab"]');
+
+    // Kısa bildirim (ör. "deftere eklendi")
+    const toast = document.createElement('div');
+    toast.className = 'hl-toast';
+    toast.setAttribute('role', 'status');
+    toast.hidden = true;
+    document.body.appendChild(toast);
+    let toastTimer = 0;
+    function showToast(text) {
+        toast.textContent = text;
+        toast.hidden = false;
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => { toast.hidden = true; }, 2600);
+    }
 
     let pending = null; // { root, start, end } — menü açıkken seçili aralık
 
@@ -121,14 +139,30 @@
         const start = offsetOf(rootA, range.startContainer, range.startOffset);
         const end = offsetOf(rootA, range.endContainer, range.endOffset);
         if (end - start < 1) return null;
-        return { root: rootA.dataset.hlRoot, start, end, rect: range.getBoundingClientRect() };
+        const text = sel.toString().replace(/\s+/g, ' ').trim();
+        return { root: rootA.dataset.hlRoot, start, end, rect: range.getBoundingClientRect(), text, block: a };
     }
+
+    // Kelime defteri için: seçimin geçtiği cümle (paragraf etiketi, soru numarası, kutular hariç)
+    function contextOf(blockStart, term) {
+        const block = blockStart.closest('.passage-para, .q-text, .q-body, .q-box-row, li, p') || blockStart;
+        const clone = block.cloneNode(true);
+        clone.querySelectorAll('.para-label, .q-num, select, input, button').forEach(n => n.remove());
+        const text = clone.textContent.replace(/\s+/g, ' ').trim();
+        const sentences = text.match(/[^.!?]+[.!?]*/g) || [text];
+        const lower = term.toLowerCase();
+        const hit = sentences.find(x => x.toLowerCase().includes(lower)) || text;
+        return hit.trim().slice(0, 300);
+    }
+
+    const isShortTerm = t => t.length > 0 && t.length <= 60 && t.split(' ').length <= 6 && /\p{L}/u.test(t);
 
     function placeNear(el, rect, below) {
         el.hidden = false;
         const w = el.offsetWidth, h = el.offsetHeight;
         let left = rect.left + rect.width / 2 - w / 2;
-        left = Math.max(8, Math.min(left, window.innerWidth - w - 8));
+        const vw = document.documentElement.clientWidth || window.innerWidth;
+        left = Math.max(8, Math.min(left, vw - w - 8));
         let top = below ? rect.bottom + 10 : rect.top - h - 10;
         if (top < 8) top = rect.bottom + 10;
         if (top + h > window.innerHeight - 8) top = Math.max(8, rect.top - h - 10);
@@ -150,8 +184,26 @@
             return;
         }
         pending = s;
+        vocabBtn.hidden = !vocabUrl || !isShortTerm(s.text);
         // Dokunmatik ekranda telefonun kendi menüsü seçimin üstünde çıkar; bizimki altta dursun
         placeNear(menu, s.rect, touchLike());
+    }
+
+    // ---------- Kelime defterine ekleme ----------
+    const examForm = document.getElementById('examForm');
+    const vocabUrl = examForm?.dataset.vocabUrl;
+    const tokenInput = examForm?.querySelector('input[name="__RequestVerificationToken"]');
+
+    async function addToVocabulary(sel) {
+        const body = new URLSearchParams({ term: sel.text, context: contextOf(sel.block, sel.text), attemptId: String(ui.attemptId) });
+        if (tokenInput) body.append('__RequestVerificationToken', tokenInput.value);
+        try {
+            const res = await fetch(vocabUrl, { method: 'POST', body, credentials: 'same-origin' });
+            const data = res.ok ? await res.json() : null;
+            showToast(data?.message || 'Deftere eklenemedi. Tekrar dene.');
+        } catch {
+            showToast('Bağlantı yok; kelime deftere eklenemedi.');
+        }
     }
 
     function hideMenu() {
@@ -166,6 +218,13 @@
     menu.addEventListener('click', e => {
         const act = e.target.closest('button')?.dataset.act;
         if (!act || !pending) return;
+        if (act === 'vocab') {
+            const sel = pending;
+            window.getSelection().removeAllRanges();
+            hideMenu();
+            addToVocabulary(sel);
+            return;
+        }
         const mark = { id: nextId++, root: pending.root, start: pending.start, end: pending.end, note: '' };
         marks.push(mark);
         paint(mark);
@@ -200,6 +259,7 @@
         if (!s) return;
         e.preventDefault();
         pending = s;
+        vocabBtn.hidden = !vocabUrl || !isShortTerm(s.text);
         placeNear(menu, s.rect, false);
     });
 
