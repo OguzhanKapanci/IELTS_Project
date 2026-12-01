@@ -36,4 +36,32 @@ namespace IELTS_Project.Models
         [DataType(DataType.Password)]
         public string ConfirmPassword { get; set; } = string.Empty;
     }
+
+    public class ForgotPasswordViewModel
+    {
+        [Required(ErrorMessage = "E-posta adresi zorunludur.")]
+        [EmailAddress(ErrorMessage = "Geçerli bir e-posta adresi giriniz.")]
+        public string Email { get; set; } = string.Empty;
+    }
+
+    public class ResetPasswordViewModel
+    {
+        // E-postadaki bağlantıdan gelir (gizli alanlar)
+        [Required]
+        public string Email { get; set; } = string.Empty;
+
+        [Required]
+        public string Token { get; set; } = string.Empty;
+
+        [Required(ErrorMessage = "Yeni şifre zorunludur.")]
+        [MinLength(Services.PasswordRules.MinLength, ErrorMessage = "Şifre en az 8 karakter olmalıdır.")]
+        [RegularExpression(Services.PasswordRules.ClientPattern, ErrorMessage = "Şifre en az bir harf içermelidir.")]
+        [DataType(DataType.Password)]
+        public string Password { get; set; } = string.Empty;
+
+        [Required(ErrorMessage = "Şifre tekrarı zorunludur.")]
+        [Compare("Password", ErrorMessage = "Şifreler birbiriyle eşleşmiyor.")]
+        [DataType(DataType.Password)]
+        public string ConfirmPassword { get; set; } = string.Empty;
+    }
 }

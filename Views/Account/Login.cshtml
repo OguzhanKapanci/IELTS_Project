@@ -17,6 +17,10 @@
             {
                 <div class="validation-summary-errors" role="alert"><ul><li>@loginError</li></ul></div>
             }
+            @if (TempData["LoginInfo"] is string loginInfo)
+            {
+                <p class="auth-notice" role="status">@loginInfo</p>
+            }
 
             <div class="field">
                 <label asp-for="Email">E-posta</label>
@@ -25,7 +29,10 @@
             </div>
 
             <div class="field">
-                <label asp-for="Password">Şifre</label>
+                <div class="field-label-row">
+                    <label asp-for="Password">Şifre</label>
+                    <a class="auth-forgot" asp-action="ForgotPassword">Şifreni mi unuttun?</a>
+                </div>
                 <input asp-for="Password" autocomplete="current-password" />
                 <span asp-validation-for="Password" class="field-error"></span>
             </div>

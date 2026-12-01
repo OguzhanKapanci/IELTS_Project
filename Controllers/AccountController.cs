@@ -1,7 +1,11 @@
 ﻿using System.Security.Claims;
+using System.Text;
 using IELTS_Project.Models;
+using IELTS_Project.Services;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.WebUtilities;
+using Microsoft.Extensions.Caching.Memory;
 
 namespace IELTS_Project.Controllers
 {
@@ -174,6 +178,124 @@ namespace IELTS_Project.Controllers
 
             await _signInManager.SignInAsync(user, isPersistent: true, info.LoginProvider);
             return RedirectToLocal(returnUrl);
+        }
+
+        // ---------------- Şifremi unuttum ----------------
+
+        // GET /Account/ForgotPassword
+        [HttpGet]
+        public IActionResult ForgotPassword() => View();
+
+        // POST /Account/ForgotPassword
+        // Hesap var olsun ya da olmasın aynı sayfa gösterilir: böylece bir e-postanın sitede kayıtlı olup
+        // olmadığı bu formdan öğrenilemez.
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> ForgotPassword(ForgotPasswordViewModel model,
+            [FromServices] EmailSender email, [FromServices] IMemoryCache cache)
+        {
+            if (!ModelState.IsValid) return View(model);
+
+            var address = model.Email.Trim();
+            // Aynı adrese 2 dakikada en fazla bir e-posta (başkasının kutusunu doldurmayı engeller)
+            var cooldownKey = "pwreset:" + address.ToLowerInvariant();
+            var user = await _userManager.FindByEmailAsync(address);
+
+            if (user != null && !cache.TryGetValue(cooldownKey, out _))
+            {
+                cache.Set(cooldownKey, true, TimeSpan.FromMinutes(2));
+
+                var token = await _userManager.GeneratePasswordResetTokenAsync(user);
+                var link = Url.Action(nameof(ResetPassword), "Account",
+                    new { email = user.Email, token = WebEncoders.Base64UrlEncode(Encoding.UTF8.GetBytes(token)) },
+                    Request.Scheme)!;
+
+                try
+                {
+                    var (html, text) = ResetEmail(user.FullName, link);
+                    await email.SendAsync(user.Email!, "IELTS Practice: şifreni sıfırla", html, text, HttpContext.RequestAborted);
+                }
+                catch (Exception ex)
+                {
+                    // Kullanıcıya ayrıntı gösterilmez; sorun logda görünür
+                    _logger.LogError(ex, "Şifre sıfırlama e-postası gönderilemedi");
+                }
+            }
+
+            return View("ForgotPasswordSent", address);
+        }
+
+        // GET /Account/ResetPassword?email=...&token=...  (e-postadaki bağlantı)
+        [HttpGet]
+        public IActionResult ResetPassword(string? email, string? token)
+        {
+            if (string.IsNullOrEmpty(email) || string.IsNullOrEmpty(token)) return RedirectToAction(nameof(ForgotPassword));
+            return View(new ResetPasswordViewModel { Email = email, Token = token });
+        }
+
+        // POST /Account/ResetPassword
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> ResetPassword(ResetPasswordViewModel model)
+        {
+            if (!ModelState.IsValid) return View(model);
+
+            var user = await _userManager.FindByEmailAsync(model.Email);
+            string? token = null;
+            try { token = Encoding.UTF8.GetString(WebEncoders.Base64UrlDecode(model.Token)); }
+            catch (FormatException) { /* bozuk bağlantı: aşağıda geçersiz sayılır */ }
+
+            if (user == null || token == null)
+            {
+                ModelState.AddModelError(string.Empty, "Bağlantının süresi dolmuş ya da geçersiz. Yeni bir bağlantı iste.");
+                return View(model);
+            }
+
+            var result = await _userManager.ResetPasswordAsync(user, token, model.Password);
+            if (!result.Succeeded)
+            {
+                foreach (var message in result.Errors.Select(e => e.Description).Distinct())
+                    ModelState.AddModelError(string.Empty, message);
+                return View(model);
+            }
+
+            // Şifresini yenileyen kişi hesabın sahibi: yanlış denemelerden gelen kilidi kaldır.
+            // (ResetPasswordAsync güvenlik damgasını da yeniler; başka cihazlardaki oturumlar kapanır.)
+            await _userManager.SetLockoutEndDateAsync(user, null);
+            await _userManager.ResetAccessFailedCountAsync(user);
+
+            TempData["LoginInfo"] = "Şifren değiştirildi. Yeni şifrenle giriş yapabilirsin.";
+            return RedirectToAction(nameof(Login));
+        }
+
+        private static (string Html, string Text) ResetEmail(string? fullName, string link)
+        {
+            var name = string.IsNullOrWhiteSpace(fullName) ? "Merhaba" : "Merhaba " + fullName.Trim();
+            var safeName = System.Net.WebUtility.HtmlEncode(name);
+            var safeLink = System.Net.WebUtility.HtmlEncode(link);
+
+            var text = $"""
+                {name},
+
+                IELTS Practice hesabın için şifre sıfırlama isteği aldık. Yeni şifreni belirlemek için bu bağlantıyı aç:
+                {link}
+
+                Bağlantı 1 saat geçerlidir ve yalnızca bir kez kullanılabilir.
+                Bu isteği sen yapmadıysan bu e-postayı görmezden gelebilirsin; şifren değişmez.
+                """;
+
+            var html = $"""
+                <div style="font-family:Georgia,serif;max-width:520px;margin:0 auto;padding:24px;color:#1e180d;background:#fffcf8;border:1px solid #eadcc6;border-radius:10px">
+                  <p style="font-size:20px;margin:0 0 16px"><strong>IELTS</strong> <em style="color:#8f5a4c">Practice</em></p>
+                  <p style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6">{safeName},</p>
+                  <p style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6">Hesabın için şifre sıfırlama isteği aldık. Yeni şifreni belirlemek için aşağıdaki düğmeye tıkla.</p>
+                  <p style="margin:24px 0"><a href="{safeLink}" style="display:inline-block;background:#1e180d;color:#fffcf8;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;padding:12px 22px;border-radius:999px">Yeni şifre belirle</a></p>
+                  <p style="font-family:Arial,sans-serif;font-size:13px;line-height:1.6;color:#5e5245">Düğme çalışmazsa bu adresi kopyalayıp tarayıcına yapıştır:<br /><a href="{safeLink}" style="color:#8f5a4c;word-break:break-all">{safeLink}</a></p>
+                  <p style="font-family:Arial,sans-serif;font-size:13px;line-height:1.6;color:#5e5245">Bağlantı 1 saat geçerlidir ve yalnızca bir kez kullanılabilir. Bu isteği sen yapmadıysan bu e-postayı görmezden gelebilirsin; şifren değişmez.</p>
+                </div>
+                """;
+
+            return (html, text);
         }
 
         // ---------------------------------------------------------------

@@ -32,6 +32,13 @@ builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
 .AddErrorDescriber<TurkishIdentityErrorDescriber>()
 .AddPasswordValidator<LetterPasswordValidator>();
 
+// Şifre sıfırlama bağlantısı 1 saat geçerli (varsayılan 1 gün)
+builder.Services.Configure<DataProtectionTokenProviderOptions>(options => options.TokenLifespan = TimeSpan.FromHours(1));
+
+// E-posta (şifre sıfırlama). Gmail kullanıcı adı ve uygulama şifresi user-secrets'ta: Email:SmtpUser, Email:SmtpPassword
+builder.Services.AddSingleton<EmailSender>();
+builder.Services.AddMemoryCache(); // aynı adrese art arda sıfırlama e-postası gönderilmesini sınırlamak için
+
 builder.Services.ConfigureApplicationCookie(options =>
 {
     options.LoginPath = "/Account/Login";              // giriş yapmamış kullanıcı korumalı sayfaya girerse
