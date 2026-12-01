@@ -16,6 +16,16 @@
                     Gerçek süre ve soru tipleriyle dört bölümü sınav günündeki sırayla çöz ve genel band puanını öğren.
                     Writing yazıların ve Speaking konuşman yapay zekâ ile ayrıntılı olarak analiz edilir.
                 </p>
+                <ul class="hero-extras">
+                    <li>
+                        <span class="hero-extra-name">Dijital koç</span>
+                        Sonuçlarına bakıp zayıf yönlerini bulur ve sana özel bir çalışma planı hazırlar.
+                    </li>
+                    <li>
+                        <span class="hero-extra-name">Kelime defteri</span>
+                        Okurken ya da dinlerken bilmediğin kelimeyi seçip defterine ekle, kartlarla aralıklı olarak tekrar et.
+                    </li>
+                </ul>
                 <div class="hero-actions">
                     <a class="btn-ink" asp-controller="Mock" asp-action="Index">Tam deneme sınavını başlat</a>
                     @if (User.Identity?.IsAuthenticated == true)
@@ -202,7 +212,7 @@
 
             @if (Model == null)
             {
-                <a class="btn-line" asp-controller="Account" asp-action="Register">Ücretsiz hesap aç</a>
+                <a class="btn-line" asp-controller="Account" asp-action="Register">Hesap aç</a>
             }
             else if (Model.VocabDue > 0)
             {
@@ -320,7 +330,7 @@
             <li>
                 <span class="step-num">1</span>
                 <h3>Bir test seç</h3>
-                <p>Çalışmak istediğin bölümü ve testi seç. Ücretsiz bir hesapla tüm denemelerin kaydedilir.</p>
+                <p>Çalışmak istediğin bölümü ve testi seç. Hesap açarsan tüm denemelerin kaydedilir.</p>
             </li>
             <li>
                 <span class="step-num">2</span>
