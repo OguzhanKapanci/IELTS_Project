@@ -1,0 +1,313 @@
+@model ProgressVm
+@using System.Globalization
+@{
+    ViewData["Title"] = "İlerlemem";
+    string B(double? b) => b == null ? "–" : b.Value.ToString("0.0", CultureInfo.InvariantCulture);
+    string Pct(double v) => v.ToString("0.#", CultureInfo.InvariantCulture);
+    var targets = Enumerable.Range(8, 11).Select(i => i / 2.0).ToList(); // 4.0 … 9.0
+
+    // Hedefe uzaklık etiketi
+    (string Text, string Cls)? Gap(double? band)
+    {
+        if (band == null || Model.TargetBand == null) return null;
+        var d = Model.TargetBand.Value - band.Value;
+        return d <= 0 ? ("Hedefte", "is-ok") : ($"Hedefe {B(d)} kaldı", d >= 1 ? "is-far" : "is-near");
+    }
+
+    // Küçük gelişim çizgisi (0–9 ölçeği, varsa hedef kesikli çizgi)
+    Microsoft.AspNetCore.Html.IHtmlContent Spark(List<double> values)
+    {
+        const double W = 160, H = 44;
+        double X(int i) => values.Count == 1 ? W / 2 : 4 + i * (W - 8) / (values.Count - 1);
+        double Y(double b) => H - 4 - b / 9 * (H - 8);
+        string F(double v) => v.ToString("0.#", CultureInfo.InvariantCulture);
+        var sb = new System.Text.StringBuilder($"<svg class=\"pg-spark\" viewBox=\"0 0 {F(W)} {F(H)}\" aria-hidden=\"true\">");
+        if (Model.TargetBand is double t)
+            sb.Append($"<line class=\"pg-spark-target\" x1=\"0\" x2=\"{F(W)}\" y1=\"{F(Y(t))}\" y2=\"{F(Y(t))}\" />");
+        if (values.Count > 1)
+            sb.Append($"<polyline class=\"pg-spark-line\" points=\"{string.Join(" ", values.Select((v, i) => F(X(i)) + "," + F(Y(v))))}\" />");
+        if (values.Count > 0)
+            sb.Append($"<circle class=\"pg-spark-dot\" cx=\"{F(X(values.Count - 1))}\" cy=\"{F(Y(values[^1]))}\" r=\"3.5\" />");
+        sb.Append("</svg>");
+        return Html.Raw(sb.ToString());
+    }
+
+    string BarCls(int pct) => pct < 50 ? "is-low" : pct < 70 ? "is-mid" : "is-high";
+    string BandBarCls(double band) => Model.TargetBand is double t && band >= t ? "is-high" : band < 5.5 ? "is-low" : "is-mid";
+}
+
+<div class="container py-5 pg-page">
+    <header class="pg-head">
+        <div>
+            <p class="kicker">Kişisel panel</p>
+            <h1>İlerlemem</h1>
+            <p class="muted">Puanların, zayıf noktaların ve sana özel çalışma planın.</p>
+        </div>
+
+        <form asp-action="Target" method="post" class="pg-target">
+            <label for="targetBand">Hedef puanın</label>
+            <div class="pg-target-row">
+                <select id="targetBand" name="targetBand">
+                    <option value="">Seçilmedi</option>
+                    @foreach (var t in targets)
+                    {
+                        <option value="@B(t)" selected="@(Model.TargetBand == t)">@B(t)</option>
+                    }
+                </select>
+                <button type="submit" class="btn-line btn-sm">Kaydet</button>
+            </div>
+        </form>
+    </header>
+
+    @if (Model.SubmittedCount == 0)
+    {
+        <section class="pg-empty">
+            <h2>Henüz bir test çözmedin</h2>
+            <p class="muted">İlk testini çözdüğünde puanların, gelişimin ve zayıf noktaların burada görünecek.
+                En hızlı başlangıç, dört bölümü birden ölçen tam deneme sınavı.</p>
+            <div class="pg-actions">
+                <a asp-controller="Mock" asp-action="Index" class="btn-ink">Tam deneme sınavına başla</a>
+                <a asp-controller="Reading" asp-action="Index" class="btn-line">Tek bölüm çöz</a>
+            </div>
+        </section>
+    }
+    else
+    {
+        <!-- Genel durum -->
+        <dl class="pg-summary">
+            <div>
+                <dt>Tahmini genel band</dt>
+                <dd class="pg-big">@B(Model.EstimatedOverall)</dd>
+                @if (Model.EstimatedOverall == null)
+                {
+                    <p class="pg-note">Dört bölümü de çözünce hesaplanır.</p>
+                }
+                else if (Gap(Model.EstimatedOverall) is { } g)
+                {
+                    <p class="pg-chip @g.Cls">@g.Text</p>
+                }
+            </div>
+            <div>
+                <dt>Hedef</dt>
+                <dd class="pg-big">@B(Model.TargetBand)</dd>
+                @if (Model.TargetBand == null)
+                {
+                    <p class="pg-note">Yukarıdan hedef puanını seç.</p>
+                }
+            </div>
+            <div>
+                <dt>Çözülen test</dt>
+                <dd class="pg-big">@Model.SubmittedCount</dd>
+            </div>
+        </dl>
+
+        <!-- Dört bölüm -->
+        <section class="pg-skills">
+            @foreach (var s in Model.Skills)
+            {
+                <article class="pg-skill">
+                    <header>
+                        <h2>@s.Skill</h2>
+                        @if (Gap(s.Latest) is { } g)
+                        {
+                            <span class="pg-chip @g.Cls">@g.Text</span>
+                        }
+                    </header>
+
+                    @if (s.Latest == null)
+                    {
+                        <p class="pg-skill-band is-empty">–</p>
+                        <p class="pg-note">@(s.Count > 0 ? "Değerlendirme bekleniyor." : "Henüz çözülmedi.")</p>
+                        <a asp-controller="@s.Skill.ToString()" asp-action="Index" class="rd-link">Teste başla &rarr;</a>
+                    }
+                    else
+                    {
+                        <p class="pg-skill-band">@B(s.Latest)</p>
+                        <p class="pg-note">Son puan · En iyi @B(s.Best) · @s.Count test</p>
+                        @Spark(s.History)
+                    }
+                </article>
+            }
+        </section>
+
+        <!-- Yapay zekâ çalışma planı -->
+        <section class="pg-plan" id="plan">
+            <header class="pg-section-head">
+                <div>
+                    <p class="kicker">Yapay zekâ ile</p>
+                    <h2>Çalışma planın</h2>
+                </div>
+                <form asp-action="Plan" method="post" class="pg-plan-form" id="planForm">
+                    @* Analiz sadece bu düğmeyle yapılır (otomatik değil); yeni test çözülmeden tekrar yapılamaz *@
+                    <button type="submit" class="btn-ink" disabled="@(!Model.CanCreatePlan)">Son testlerimi analiz et</button>
+                </form>
+            </header>
+
+            @if (TempData["PlanError"] is string planError)
+            {
+                <div class="w-notice is-error" role="alert"><div><strong>@planError</strong></div></div>
+            }
+            @if (Model.PlanHint != null)
+            {
+                <p class="pg-note pg-plan-hint">@Model.PlanHint</p>
+            }
+
+            @if (Model.Plan == null && Model.MissingSkills.Count > 0)
+            {
+                <partial name="_PlanRequirements" model="Model" />
+            }
+
+            @if (Model.Plan is { } plan)
+            {
+                <p class="pg-plan-summary">@plan.Summary</p>
+
+                <ol class="pg-priorities">
+                    @foreach (var p in plan.Priorities)
+                    {
+                        <li>
+                            <h3>@p.Title</h3>
+                            <p class="pg-why">@p.Why</p>
+                            <ul>
+                                @foreach (var a in p.Actions)
+                                {
+                                    <li>@a</li>
+                                }
+                            </ul>
+                        </li>
+                    }
+                </ol>
+
+                <h3 class="pg-subhead">Bu haftanın programı</h3>
+                <ul class="pg-week">
+                    @foreach (var d in plan.Week)
+                    {
+                        <li><span class="pg-day">@d.Day</span><span>@d.Task</span></li>
+                    }
+                </ul>
+
+                <p class="pg-encourage">@plan.Encouragement</p>
+                <p class="pg-note">Plan @Model.PlanCreatedAt!.Value.ToLocalTime().ToString("d MMMM yyyy, HH:mm") tarihinde, o ana kadarki sonuçlarına göre hazırlandı.</p>
+            }
+            else
+            {
+                <p class="muted">Dijital koçun, "Son testlerimi analiz et" dediğinde sonuçlarına ve yapay zekâ geri bildirimlerine bakarak sana özel 3 öncelik ve 7 günlük bir program hazırlar.
+                    İlk plan için her bölümden en az bir test çözmen yeterli; sonra planını haftada bir, yeni bir test çözdükten sonra yenileyebilirsin.</p>
+            }
+        </section>
+
+        <!-- Zayıf noktalar -->
+        @if (Model.QuestionTypes.Count > 0 || Model.WritingCriteria.Count > 0 || Model.SpeakingCriteria.Count > 0)
+        {
+            <section class="pg-weak">
+                <header class="pg-section-head">
+                    <div>
+                        <p class="kicker">Son denemelerine göre</p>
+                        <h2>Güçlü ve zayıf noktaların</h2>
+                    </div>
+                </header>
+
+                <div class="pg-weak-grid">
+                    @if (Model.QuestionTypes.Count > 0)
+                    {
+                        <div>
+                            <h3 class="pg-subhead">Reading ve Listening: soru türleri</h3>
+                            <ul class="pg-bars">
+                                @foreach (var t in Model.QuestionTypes)
+                                {
+                                    <li>
+                                        <div class="pg-bar-label">
+                                            <span>@t.Name <span class="pg-tag">@t.Skill</span></span>
+                                            <span class="pg-bar-value">%@t.Percent <span class="muted">(@t.Correct/@t.Total)</span></span>
+                                        </div>
+                                        <div class="pg-bar"><span class="@BarCls(t.Percent)" style="width:@(t.Percent)%"></span></div>
+                                    </li>
+                                }
+                            </ul>
+                        </div>
+                    }
+
+                    <div>
+                        @foreach (var (title, list) in new[] { ("Writing kriterleri", Model.WritingCriteria), ("Speaking kriterleri", Model.SpeakingCriteria) })
+                        {
+                            if (list.Count == 0) continue;
+                            <h3 class="pg-subhead">@title <span class="muted">(son @list[0].Count değerlendirme)</span></h3>
+                            <ul class="pg-bars">
+                                @foreach (var c in list)
+                                {
+                                    <li>
+                                        <div class="pg-bar-label">
+                                            <span>@c.English <span class="muted">· @c.Turkish</span></span>
+                                            <span class="pg-bar-value">@B(c.Average)</span>
+                                        </div>
+                                        <div class="pg-bar"><span class="@BandBarCls(c.Average)" style="width:@Pct(c.Average / 9 * 100)%"></span></div>
+                                    </li>
+                                }
+                            </ul>
+                        }
+                    </div>
+                </div>
+            </section>
+        }
+
+        <!-- Son denemeler -->
+        <section class="pg-recent">
+            <header class="pg-section-head">
+                <div>
+                    <h2>Son denemelerin</h2>
+                </div>
+            </header>
+            <table class="rd-table">
+                <thead>
+                    <tr>
+                        <th>Bölüm</th>
+                        <th>Test</th>
+                        <th>Tarih</th>
+                        <th>Band</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var r in Model.Recent)
+                    {
+                        <tr>
+                            <td>@r.Skill</td>
+                            <td>@r.Title @if (r.InMock) {<span class="pg-tag">Tam deneme</span>}</td>
+                            <td>@r.SubmittedAt.ToLocalTime().ToString("d MMM yyyy")</td>
+                            <td>
+                                @if (r.Pending)
+                                {
+                                    <span class="muted">Değerlendiriliyor</span>
+                                }
+                                else
+                                {
+                                    <strong>@B(r.Band)</strong>
+                                    @if (r.Detail != null)
+                                    {
+                                        <span class="muted"> · @r.Detail</span>
+                                    }
+                                }
+                            </td>
+                            <td><a asp-controller="@r.Skill.ToString()" asp-action="Result" asp-route-id="@r.AttemptId" class="rd-link">Sonuç</a></td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </section>
+    }
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/progress.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script>
+        // Plan hazırlanırken düğme tekrar basılamasın ve kullanıcı beklediğini bilsin
+        document.getElementById('planForm')?.addEventListener('submit', e => {
+            const btn = e.target.querySelector('button');
+            btn.disabled = true;
+            btn.textContent = 'Planın hazırlanıyor… (yarım dakika kadar sürebilir)';
+        });
+    </script>
+}

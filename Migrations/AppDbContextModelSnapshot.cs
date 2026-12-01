@@ -379,6 +379,35 @@ namespace IELTS_Project.Migrations
                     b.ToTable("SpeakingSubmissions");
                 });
 
+            modelBuilder.Entity("IELTS_Project.Models.StudyPlan", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<int>("BasedOnAttempts")
+                        .HasColumnType("int");
+
+                    b.Property<string>("ContentJson")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("StudyPlans");
+                });
+
             modelBuilder.Entity("IELTS_Project.Models.TestAttempt", b =>
                 {
                     b.Property<int>("Id")
@@ -710,6 +739,17 @@ namespace IELTS_Project.Migrations
                         .IsRequired();
 
                     b.Navigation("TestAttempt");
+                });
+
+            modelBuilder.Entity("IELTS_Project.Models.StudyPlan", b =>
+                {
+                    b.HasOne("IELTS_Project.Models.ApplicationUser", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("User");
                 });
 
             modelBuilder.Entity("IELTS_Project.Models.TestAttempt", b =>

@@ -1,15 +1,26 @@
-using System.Diagnostics;
-using IELTS_Project.Models;
+using System.Security.Claims;
+using IELTS_Project.Services;
 using Microsoft.AspNetCore.Mvc;
 
 namespace IELTS_Project.Controllers
 {
     public class HomeController : Controller
-    {  
-        public IActionResult Index()
+    {
+        private readonly ProgressService _progress;
+
+        public HomeController(ProgressService progress)
         {
-            return View();
+            _progress = progress;
         }
 
+        // Giriş yapmış kullanıcıya ana sayfada panel özeti (bandlar, eksik bölümler, çalışma planı) gösterilir.
+        // Bu sadece veritabanını okur; yapay zekâya istek gitmez.
+        public async Task<IActionResult> Index()
+        {
+            if (User.Identity?.IsAuthenticated != true) return View(model: null);
+
+            var vm = await _progress.BuildAsync(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
+            return View(vm);
+        }
     }
 }

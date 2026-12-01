@@ -1,5 +1,8 @@
+@model ProgressVm?
+@using System.Globalization
 @{
     ViewData["Title"] = "Ana Sayfa";
+    string B(double? b) => b == null ? "–" : b.Value.ToString("0.0", CultureInfo.InvariantCulture);
 }
 
 <!-- Giriş -->
@@ -15,7 +18,14 @@
                 </p>
                 <div class="hero-actions">
                     <a class="btn-ink" asp-controller="Mock" asp-action="Index">Tam deneme sınavını başlat</a>
-                    <a class="btn-line" href="#analiz">Yapay zekâ analizi nedir?</a>
+                    @if (User.Identity?.IsAuthenticated == true)
+                    {
+                        <a class="btn-line" asp-controller="Progress" asp-action="Index">İlerlememi gör</a>
+                    }
+                    else
+                    {
+                        <a class="btn-line" href="#analiz">Yapay zekâ analizi nedir?</a>
+                    }
                 </div>
             </div>
 
@@ -49,6 +59,71 @@
         </div>
     </div>
 </section>
+
+@if (Model != null)
+{
+    <!-- Panel özeti: sadece giriş yapmış kullanıcıya -->
+    <section class="dash" aria-labelledby="dashTitle">
+        <div class="container">
+            <div class="dash-card">
+                <header class="dash-head">
+                    <div>
+                        <p class="kicker">Panelin</p>
+                        <h2 id="dashTitle">Şu anki durumun</h2>
+                    </div>
+                    <a asp-controller="Progress" asp-action="Index" class="rd-link">Tüm ilerlemem &rarr;</a>
+                </header>
+
+                <dl class="dash-stats">
+                    <div>
+                        <dt>Hedef</dt>
+                        <dd>@B(Model.TargetBand)</dd>
+                    </div>
+                    <div>
+                        <dt>Tahmini genel</dt>
+                        <dd>@B(Model.EstimatedOverall)</dd>
+                    </div>
+                    @foreach (var s in Model.Skills)
+                    {
+                        <div>
+                            <dt>@s.Skill</dt>
+                            <dd>@B(s.Latest)</dd>
+                        </div>
+                    }
+                </dl>
+
+                <div class="dash-coach">
+                    <p class="dash-coach-label">Dijital koçun</p>
+
+                    @if (Model.Plan == null && Model.MissingSkills.Count > 0)
+                    {
+                        <h3>Sana özel çalışma planı için her bölümden bir test çöz</h3>
+                        <p class="muted">Koçunun seni tanıyabilmesi için dört bölümde de en az bir sonucunu görmesi gerekiyor.</p>
+                        <partial name="~/Views/Progress/_PlanRequirements.cshtml" model="Model" />
+                    }
+                    else if (Model.CanCreatePlan)
+                    {
+                        <h3>@(Model.Plan == null ? "İlk çalışma planın hazırlanmaya hazır" : "Yeni haftanın analizi hazır")</h3>
+                        <p class="muted">Son testlerine bakıp sana özel 3 öncelik ve 7 günlük bir program hazırlaması için koçundan analiz iste.</p>
+                        <a asp-controller="Progress" asp-action="Index" asp-fragment="plan" class="btn-ink">Son testlerimi analiz et</a>
+                    }
+                    else if (Model.Plan is { } plan)
+                    {
+                        <h3>Bu haftanın odağı: @(plan.Priorities.FirstOrDefault()?.Title ?? "çalışma planın")</h3>
+                        <p class="muted">@plan.Summary</p>
+                        <div class="dash-coach-actions">
+                            <a asp-controller="Progress" asp-action="Index" asp-fragment="plan" class="btn-ink">Çalışma planıma git</a>
+                            @if (Model.PlanHint != null)
+                            {
+                                <span class="pg-note">@Model.PlanHint</span>
+                            }
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </section>
+}
 
 <!-- Bölümler -->
 <section class="sections">
@@ -146,6 +221,47 @@
     </div>
 </section>
 
+<!-- Dijital koç -->
+<section class="coach" id="koc">
+    <div class="container">
+        <div class="coach-grid">
+            <header class="coach-intro">
+                <p class="kicker">Yeni · Dijital koç</p>
+                <h2>Sadece puan değil, bir sonraki adımın da belli olsun</h2>
+                <p class="muted">
+                    Dijital koçun çözdüğün her testi kaydeder ve senin yerine şu soruları cevaplar: Hangi bölüm genel
+                    bandını aşağı çekiyor? Reading'de hangi soru türünde puan kaybediyorsun? Writing'de hangi kriter
+                    seni geride tutuyor? Sonra bunları sana özel, haftalık bir çalışma planına dönüştürür.
+                </p>
+            </header>
+
+            <ol class="coach-steps">
+                <li>
+                    <span class="step-num">1</span>
+                    <div>
+                        <h3>Her bölümden bir test çöz</h3>
+                        <p>Listening, Reading, Writing ve Speaking'den birer sonuç, koçunun seni tanıması için yeterli. Tam deneme sınavı dördünü birden halleder.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="step-num">2</span>
+                    <div>
+                        <h3>"Son testlerimi analiz et" de</h3>
+                        <p>Koçun bandlarına, soru türlerindeki başarına ve yapay zekâ geri bildirimlerine bakar. Analiz sadece sen istediğinde yapılır.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="step-num">3</span>
+                    <div>
+                        <h3>Haftalık planını uygula</h3>
+                        <p>Gerekçeleriyle 3 öncelik ve 7 günlük somut bir program. Bir hafta sonra, yeni testlerini çözdükten sonra planını yenile ve gelişimini gör.</p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </div>
+</section>
+
 <!-- Nasıl çalışır -->
 <section class="how" id="nasil">
     <div class="container">
@@ -189,4 +305,9 @@
 
 @section Styles {
     <link rel="stylesheet" href="~/css/home.css" asp-append-version="true" />
+    @if (Model != null)
+    {
+        <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
+        <link rel="stylesheet" href="~/css/progress.css" asp-append-version="true" />
+    }
 }

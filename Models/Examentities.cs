@@ -161,6 +161,23 @@ namespace IELTS_Project.Models
         public SpeakingSubmission? SpeakingSubmission { get; set; }
     }
 
+    // İlerleme panelindeki yapay zekâ çalışma planı. Yeni test çözülmeden yeniden oluşturulamaz (masraf kontrolü).
+    public class StudyPlan
+    {
+        public int Id { get; set; }
+
+        public string UserId { get; set; } = string.Empty;
+        public ApplicationUser User { get; set; } = null!;
+
+        public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+
+        // Plan oluşturulurken kullanıcının gönderilmiş deneme sayısı
+        public int BasedOnAttempts { get; set; }
+
+        // Planın kendisi (öncelikler, haftalık program...) JSON olarak
+        public string ContentJson { get; set; } = "{}";
+    }
+
     // Tam deneme sınavı: dört bölüm sınav günündeki sırayla (Listening, Reading, Writing, Speaking)
     public class MockExam
     {

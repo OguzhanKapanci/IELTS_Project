@@ -19,6 +19,7 @@ namespace IELTS_Project.Data
         public DbSet<WritingSubmission> WritingSubmissions => Set<WritingSubmission>();
         public DbSet<SpeakingSubmission> SpeakingSubmissions => Set<SpeakingSubmission>();
         public DbSet<MockExam> MockExams => Set<MockExam>();
+        public DbSet<StudyPlan> StudyPlans => Set<StudyPlan>();
 
         protected override void OnModelCreating(ModelBuilder builder)
         {

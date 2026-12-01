@@ -30,12 +30,13 @@ namespace IELTS_Project.Services
         }
 
         // ---------- Responses API ----------
-        public async Task<string> CreateStructuredAsync(string developer, string user, string schemaName, object schema, CancellationToken ct)
+        public async Task<string> CreateStructuredAsync(string developer, string user, string schemaName, object schema, CancellationToken ct,
+            string? reasoningEffort = null)
         {
             var body = new Dictionary<string, object?>
             {
                 ["model"] = _config["OpenAI:Model"] ?? "gpt-6.2-sol",
-                ["reasoning"] = new Dictionary<string, object> { ["effort"] = _config["OpenAI:ReasoningEffort"] ?? "medium" },
+                ["reasoning"] = new Dictionary<string, object> { ["effort"] = reasoningEffort ?? _config["OpenAI:ReasoningEffort"] ?? "medium" },
                 ["max_output_tokens"] = 16000,
                 ["input"] = new object[]
                 {

@@ -1,0 +1,23 @@
+@model ProgressVm
+@*
+    İlk çalışma planı için dört bölümün durumu: çözüldüyse işaretli, eksikse teste gitme bağlantısı.
+    İlerlemem sayfası ve ana sayfadaki panel özeti ortak kullanır.
+*@
+<ul class="pg-checklist" aria-label="Çalışma planı için gereken bölümler">
+    @foreach (var s in Model.Skills)
+    {
+        var done = s.Count > 0;
+        <li class="@(done ? "is-done" : "")">
+            <span class="pg-check" aria-hidden="true">@(done ? "✓" : "")</span>
+            <span class="pg-check-name">@s.Skill</span>
+            @if (done)
+            {
+                <span class="pg-check-note">@s.Count test</span>
+            }
+            else
+            {
+                <a asp-controller="@s.Skill.ToString()" asp-action="Index" class="rd-link">Test çöz &rarr;</a>
+            }
+        </li>
+    }
+</ul>
