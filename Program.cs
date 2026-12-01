@@ -73,6 +73,13 @@ builder.Services.AddControllersWithViews();
 
 var app = builder.Build();
 
+// Geliştirme aracı: Writing puanlamasını örnek yazılarla karşılaştır, sonra çık (bkz. Services/WritingCalibration.cs)
+if (args.Length >= 2 && args[0] == "--calibrate-writing")
+{
+    await WritingCalibration.RunAsync(app.Services, args[1], args.Length >= 3 ? args[2] : null);
+    return;
+}
+
 // 4. Uygulama açılırken: bekleyen migration'ları uygula, SeedData'daki sınavları yükle.
 //    SeedData klasörü wwwroot dışında, çünkü içinde cevap anahtarları var (tarayıcıdan erişilmemeli).
 using (var scope = app.Services.CreateScope())
