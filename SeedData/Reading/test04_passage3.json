@@ -1,0 +1,239 @@
+{
+  "test": {
+    "title": "Academic Reading Test 4",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Can Animals Count?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "In the early twentieth century, a horse in Berlin known as Clever Hans became famous for apparently solving arithmetic problems by tapping his hoof. Crowds gathered to watch him, and a commission of experts at first found no evidence of trickery. It was only when the psychologist Oskar Pfungst examined the case more carefully that the truth emerged: Hans could answer correctly only when the person asking the question knew the answer and was visible to him. The horse had learned to read tiny, unconscious changes in the questioner's posture and expression, and stopped tapping when he saw them relax."
+      },
+      {
+        "label": "",
+        "text": "The case of Clever Hans had a lasting effect on animal research. For decades afterwards, scientists were deeply suspicious of any claim that animals could deal with numbers, and experiments were designed so that the researcher could not accidentally give clues. Ironically, this caution may have caused genuine abilities to be overlooked."
+      },
+      {
+        "label": "",
+        "text": "Since the 1980s, carefully controlled studies have shown that many species can tell the difference between quantities. Elizabeth Brannon, working with rhesus monkeys, found that they could learn to put groups of objects in order from the smallest to the largest number, and could then apply this rule to numbers they had never seen before. Their mistakes, she noted, followed the same pattern as those of human adults who are not allowed to count: the closer two quantities are, the more likely they are to be confused."
+      },
+      {
+        "label": "",
+        "text": "Such abilities are not limited to mammals. Giorgio Vallortigara has studied newly hatched chicks, which naturally become attached to objects they see soon after birth. When two groups of these objects were moved behind separate screens, the chicks usually went to the screen hiding the larger group, even though they were only a few days old and had received no training at all. Vallortigara argues that this shows that a sense of quantity is present from birth, rather than learned."
+      },
+      {
+        "label": "",
+        "text": "There is an important difference, however, between estimating quantity and counting. Most animals appear to rely on an approximate sense of 'more' or 'less', which becomes unreliable as numbers increase. Exact counting, using symbols to represent particular numbers, is far rarer. The best-known exception was an African grey parrot called Alex, who was trained by Irene Pepperberg over a period of thirty years. Alex could say the correct number word when shown up to six objects, and appeared to understand the idea of zero, although Pepperberg herself was careful not to claim that he could count in the way that humans do."
+      },
+      {
+        "label": "",
+        "text": "Why should animals have a sense of number at all? The most likely answer is that it helps them to survive. An animal that can judge which tree has more fruit, or whether its own group outnumbers a rival one, has a clear advantage. Lions, for example, have been observed to approach recorded roars more cautiously when the recording suggests that there are more intruders than members of their own group. In my view, studies like these suggest that the roots of human mathematics lie far deeper in our evolutionary history than was once believed. But we should not forget the lesson of Clever Hans: before concluding that an animal understands numbers, we must make sure that it is not simply understanding us."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "Clever Hans was able to give correct answers because he",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "had been trained by a group of experts."
+            },
+            {
+              "key": "B",
+              "text": "could understand spoken numbers."
+            },
+            {
+              "key": "C",
+              "text": "noticed small changes in the questioner's body."
+            },
+            {
+              "key": "D",
+              "text": "was given secret signals on purpose."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "According to the writer, one result of the Clever Hans case was that",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "research on animals stopped for several decades."
+            },
+            {
+              "key": "B",
+              "text": "real abilities in animals may have been missed."
+            },
+            {
+              "key": "C",
+              "text": "scientists stopped checking for trickery."
+            },
+            {
+              "key": "D",
+              "text": "horses became widely used in experiments."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "What did Brannon notice about the monkeys' mistakes?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "They became less frequent with training."
+            },
+            {
+              "key": "B",
+              "text": "They were similar to those made by adults who cannot count."
+            },
+            {
+              "key": "C",
+              "text": "They happened mainly with very large groups."
+            },
+            {
+              "key": "D",
+              "text": "They followed no clear pattern."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "In Vallortigara's experiment, the chicks",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "had been trained to choose a particular screen."
+            },
+            {
+              "key": "B",
+              "text": "usually chose the screen that hid more objects."
+            },
+            {
+              "key": "C",
+              "text": "were several weeks old."
+            },
+            {
+              "key": "D",
+              "text": "could not see the objects being moved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 31,
+      "endNumber": 35,
+      "instructions": "Look at the following statements (Questions 31–35) and the list of researchers below. Match each statement with the correct researcher, A–D. You may use any letter more than once.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Oskar Pfungst"
+        },
+        {
+          "key": "B",
+          "text": "Elizabeth Brannon"
+        },
+        {
+          "key": "C",
+          "text": "Giorgio Vallortigara"
+        },
+        {
+          "key": "D",
+          "text": "Irene Pepperberg"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 31,
+          "text": "avoided exaggerating what an animal could do",
+          "answer": "D"
+        },
+        {
+          "number": 32,
+          "text": "showed that animals could use a learned rule with new examples",
+          "answer": "B"
+        },
+        {
+          "number": 33,
+          "text": "found that an apparent skill depended on a person who knew the answer",
+          "answer": "A"
+        },
+        {
+          "number": 34,
+          "text": "believes that a sense of quantity does not have to be learned",
+          "answer": "C"
+        },
+        {
+          "number": 35,
+          "text": "worked with a single animal over several decades",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Do the following statements agree with the views of the writer in Reading Passage 3? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "The first commission to examine Clever Hans did its work carelessly.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 37,
+          "text": "Animals judge large quantities as accurately as small ones.",
+          "answer": "NO"
+        },
+        {
+          "number": 38,
+          "text": "Exact counting is common among animal species.",
+          "answer": "NO"
+        },
+        {
+          "number": 39,
+          "text": "Lions are better at judging numbers than monkeys.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 40,
+          "text": "The origins of human mathematics are older than scientists used to think.",
+          "answer": "YES"
+        }
+      ]
+    }
+  ]
+}

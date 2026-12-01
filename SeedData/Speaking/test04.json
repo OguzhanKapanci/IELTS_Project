@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 4",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 4",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Emma",
+    "part1": {
+      "topics": [
+        {
+          "name": "Shopping",
+          "intro": "Let's talk about shopping.",
+          "questions": [
+            "Do you enjoy going shopping?",
+            "Do you prefer shopping online or in shops? Why?",
+            "What was the last thing you bought for yourself?",
+            "Is there a shop in your area that you like a lot?"
+          ]
+        },
+        {
+          "name": "Neighbours",
+          "intro": "Now let's talk about neighbours.",
+          "questions": [
+            "How well do you know your neighbours?",
+            "Do people in your area often help their neighbours?",
+            "Would you like to have more contact with your neighbours?"
+          ]
+        },
+        {
+          "name": "Sport",
+          "intro": "Let's move on to talk about sport.",
+          "questions": [
+            "Do you play any sports?",
+            "Which sports are popular in your country?",
+            "Did you do much sport at school?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe an object you own that is important to you.",
+      "points": [
+        "what the object is",
+        "how you got it",
+        "how often you use it"
+      ],
+      "ending": "and explain why it is important to you.",
+      "roundingOff": "Do you think you will still have this object in ten years' time?"
+    },
+    "part3": {
+      "theme": "possessions and consumerism",
+      "questions": [
+        "Why do some people find it hard to throw things away?",
+        "Do you think people today own more things than they need?",
+        "How does advertising influence what people buy?",
+        "Is it better to spend money on experiences or on possessions?",
+        "Why do some people choose to buy second-hand items?",
+        "Should companies be responsible for making products that last longer?",
+        "How have people's shopping habits changed in your country in recent years?",
+        "Do you think owning fewer things can make people happier?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

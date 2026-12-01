@@ -1,0 +1,314 @@
+{
+  "test": {
+    "title": "Listening Test 4",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 21,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "The Riverside Food Festival",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test04/part2.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "org": {
+      "name": "Organiser",
+      "voice": "bf_alice",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear an organiser talking on local radio about a food festival. First, you have some time to look at questions 11 to 15."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 15."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "org",
+      "text": "Hello, and thanks for having me on the programme. I'm Claire, and I'm one of the organisers of the Riverside Food Festival, which takes place on the last weekend of this month."
+    },
+    {
+      "s": "org",
+      "text": "For the past six years the festival has been held in the town centre, but it's grown so much that the streets just couldn't cope with the crowds. So this year, for the first time, we're moving to the park beside the river, which gives us three times as much space.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "org",
+      "text": "People often ask whether we're raising money for charity. We do have a charity collection, but that's not really the point of the festival. Our main aim has always been to support the farmers and small food producers in this region, and to give them a chance to sell directly to the public.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "org",
+      "text": "Tickets cost five pounds per adult. That's the same whether you buy online or on the gate, so there's no need to book in advance. And children under twelve get in free.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "org",
+      "text": "We've had live music every year, of course, and the cookery demonstrations for children are back as well. But what's new this year is a baking competition for amateurs. Anyone can enter a cake, and the winner will be chosen by a well-known pastry chef.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "s": "org",
+      "text": "One piece of advice. Parking near the park is very limited, so we strongly recommend you leave the car at home and take the free shuttle bus, which runs every fifteen minutes from the railway station. And you don't need to worry about bringing cash, because nearly all the stalls take cards now.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 16 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "org",
+      "text": "Let me tell you a little about the different areas of the festival. First, there's the Farmers' Market, where you'll find fresh fruit and vegetables, cheese, bread and meat. Most of the stallholders there will be offering free tastings, so you can try before you buy.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "org",
+      "text": "Next to that is Street Food Avenue. Last year the queues there were enormous, so we've doubled the number of stalls. You'll be able to eat dishes from around the world, from Korean pancakes to Mexican tacos.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "org",
+      "text": "Then there's the Dessert Tent, which is always popular. Unfortunately, because some of the bakers are taking part in another event on Sunday, the tent will only be open on the Saturday this year, so make sure you go then.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "org",
+      "text": "For families, we have the Family Zone, with games, face painting and the children's cookery classes. There's plenty of seating there under a large roof, so it's a good place to eat even if it rains.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "org",
+      "text": "And finally, something we've never had before: the Chef's Stage. Throughout both days, local restaurant chefs will be cooking live and answering questions from the audience.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "org",
+      "text": "So, I hope to see lots of your listeners there."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 15,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 11,
+          "text": "Where will the festival take place this year?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "in the town centre"
+            },
+            {
+              "key": "B",
+              "text": "in a park by the river"
+            },
+            {
+              "key": "C",
+              "text": "in the old market hall"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "What is the main aim of the festival?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "to raise money for charity"
+            },
+            {
+              "key": "B",
+              "text": "to help local food producers"
+            },
+            {
+              "key": "C",
+              "text": "to attract tourists to the town"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "What does the speaker say about tickets?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Young children do not have to pay."
+            },
+            {
+              "key": "B",
+              "text": "They are cheaper if bought online."
+            },
+            {
+              "key": "C",
+              "text": "They must be booked in advance."
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What is new at this year's festival?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "live music"
+            },
+            {
+              "key": "B",
+              "text": "cookery classes for children"
+            },
+            {
+              "key": "C",
+              "text": "a competition for amateur bakers"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "text": "What does the speaker advise visitors to do?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "use the shuttle bus"
+            },
+            {
+              "key": "B",
+              "text": "arrive early in the day"
+            },
+            {
+              "key": "C",
+              "text": "bring cash"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 16,
+      "endNumber": 20,
+      "instructions": "What does the speaker say about each area of the festival? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 16–20.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "has covered seating"
+        },
+        {
+          "key": "B",
+          "text": "is suitable for people with food allergies"
+        },
+        {
+          "key": "C",
+          "text": "sells food from many countries"
+        },
+        {
+          "key": "D",
+          "text": "offers free samples"
+        },
+        {
+          "key": "E",
+          "text": "will be open on one day only"
+        },
+        {
+          "key": "F",
+          "text": "has moved to a new location"
+        },
+        {
+          "key": "G",
+          "text": "is new this year"
+        }
+      ],
+      "questions": [
+        {
+          "number": 16,
+          "text": "Farmers' Market",
+          "answer": "D"
+        },
+        {
+          "number": 17,
+          "text": "Street Food Avenue",
+          "answer": "C"
+        },
+        {
+          "number": 18,
+          "text": "Dessert Tent",
+          "answer": "E"
+        },
+        {
+          "number": 19,
+          "text": "Family Zone",
+          "answer": "A"
+        },
+        {
+          "number": 20,
+          "text": "Chef's Stage",
+          "answer": "G"
+        }
+      ]
+    }
+  ]
+}

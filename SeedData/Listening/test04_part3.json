@@ -1,0 +1,383 @@
+{
+  "test": {
+    "title": "Listening Test 4",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 21,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "A research project on museum visitors",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test04/part3.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "hannah": {
+      "name": "Hannah",
+      "voice": "bf_emma",
+      "lang": "en-gb"
+    },
+    "sam": {
+      "name": "Sam",
+      "voice": "bm_lewis",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two students, Hannah and Sam, discussing a research project about museum visitors. First, you have some time to look at questions 21 to 25."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 25."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "hannah",
+      "text": "So, Sam, we need to agree on a research question for our project on museums. Have you had any more thoughts?"
+    },
+    {
+      "s": "sam",
+      "text": "Well, I was interested in why people visit museums in the first place. But then I realised there's already a huge amount written about that."
+    },
+    {
+      "s": "hannah",
+      "text": "True. What about looking at how long people actually spend in front of each exhibit? I read that it's often less than thirty seconds."
+    },
+    {
+      "s": "sam",
+      "text": "Oh, that's interesting. And we could actually measure it ourselves. Let's go with that.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Great. Now, which museum should we use? The Science Museum is the biggest."
+    },
+    {
+      "s": "sam",
+      "text": "It is, but it gets so crowded that it'd be really hard to follow individual visitors. I think the City Art Gallery would be better. It's smaller, and the rooms are laid out in a simple line.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Good point. And I know the education officer there, so getting permission should be easy."
+    },
+    {
+      "s": "sam",
+      "text": "How shall we record the data? I thought about filming the visitors."
+    },
+    {
+      "s": "hannah",
+      "text": "We'd never get permission for that. People don't like being filmed. I think we should just observe them and note the times on a chart. It's less accurate, but it's much simpler.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Fair enough. And should we interview people as well?"
+    },
+    {
+      "s": "hannah",
+      "text": "Maybe a few short ones at the exit. But our tutor said the observation should be the main focus."
+    },
+    {
+      "s": "sam",
+      "text": "What about the ethics form? Do we need one?"
+    },
+    {
+      "s": "hannah",
+      "text": "Yes, even though we're not recording names. And it has to be approved before we start, which can take up to two weeks, so we should send it off as soon as possible.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "I'll fill it in tonight, then."
+    },
+    {
+      "s": "hannah",
+      "text": "And what's the main thing you're hoping to find out?"
+    },
+    {
+      "s": "sam",
+      "text": "Personally, I want to know whether the information labels make any difference. Do people stay longer at pictures that have longer labels, or do they just ignore them?",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "That would be a really useful finding for the gallery, too."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 26 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "hannah",
+      "text": "Let's go through the sources we've found so far. First, there's that government report on museum attendance."
+    },
+    {
+      "s": "sam",
+      "text": "It's got some useful figures, but it's from two thousand and five, so the numbers are really out of date now.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Then there's the book by Professor Grant on visitor behaviour."
+    },
+    {
+      "s": "sam",
+      "text": "That's the one that's hard to read. I had to go over some chapters three times. The ideas are good, but the language is really difficult to understand.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "What about the article in the museum journal, the one by Lewis and Park?"
+    },
+    {
+      "s": "sam",
+      "text": "That's the most useful one, I think. It has detailed statistics on how long visitors spend in each room, which we can compare with our own results.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "And the gallery's own visitor survey?"
+    },
+    {
+      "s": "sam",
+      "text": "I was a bit disappointed. It only asks very broad questions, like whether people enjoyed their visit. It's too general to help us much.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Finally, there's the documentary we watched in class."
+    },
+    {
+      "s": "sam",
+      "text": "That was good. The best part was the interviews with gallery staff, talking about what visitors do. We could quote some of them.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "OK. I think we've got a good start."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 25,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 21,
+          "text": "What will the students investigate?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "why people visit museums"
+            },
+            {
+              "key": "B",
+              "text": "how long visitors look at each exhibit"
+            },
+            {
+              "key": "C",
+              "text": "which exhibits are the most popular"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "Why do they choose the City Art Gallery?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is the largest museum in the city."
+            },
+            {
+              "key": "B",
+              "text": "Hannah knows someone who works there."
+            },
+            {
+              "key": "C",
+              "text": "It will be easier to follow visitors there."
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "How will the students collect their data?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "by watching visitors and recording times"
+            },
+            {
+              "key": "B",
+              "text": "by filming visitors"
+            },
+            {
+              "key": "C",
+              "text": "by interviewing visitors at the exit"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "What does Hannah say about the ethics form?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is not needed for this project."
+            },
+            {
+              "key": "B",
+              "text": "It must include visitors' names."
+            },
+            {
+              "key": "C",
+              "text": "It may take a long time to be approved."
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "What does Sam most want to find out?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "whether visitors prefer modern art"
+            },
+            {
+              "key": "B",
+              "text": "whether labels affect how long people look"
+            },
+            {
+              "key": "C",
+              "text": "whether visitors read the gallery guide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 26,
+      "endNumber": 30,
+      "instructions": "What do the students say about each source? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 26–30.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "contains useful statistics"
+        },
+        {
+          "key": "B",
+          "text": "is out of date"
+        },
+        {
+          "key": "C",
+          "text": "is too general"
+        },
+        {
+          "key": "D",
+          "text": "includes helpful interviews"
+        },
+        {
+          "key": "E",
+          "text": "is difficult to understand"
+        },
+        {
+          "key": "F",
+          "text": "is too short"
+        },
+        {
+          "key": "G",
+          "text": "was recommended by their tutor"
+        }
+      ],
+      "questions": [
+        {
+          "number": 26,
+          "text": "the government report",
+          "answer": "B"
+        },
+        {
+          "number": 27,
+          "text": "Professor Grant's book",
+          "answer": "E"
+        },
+        {
+          "number": 28,
+          "text": "the journal article by Lewis and Park",
+          "answer": "A"
+        },
+        {
+          "number": 29,
+          "text": "the gallery's visitor survey",
+          "answer": "C"
+        },
+        {
+          "number": 30,
+          "text": "the documentary",
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "test": {
+    "title": "Listening Test 4",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 21,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Enrolling in an evening pottery class",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test04/part1.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "staff": {
+      "name": "Staff member",
+      "voice": "bm_george",
+      "lang": "en-gb"
+    },
+    "lucy": {
+      "name": "Lucy",
+      "voice": "bf_lily",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a telephone conversation between a woman and a man who works at a community arts centre. First, you have some time to look at questions 1 to 5."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 5."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "staff",
+      "text": "Good evening, Northgate Arts Centre. How can I help you?"
+    },
+    {
+      "s": "lucy",
+      "text": "Hi. I'm calling about the evening pottery classes. I'd like to sign up, if there are still places."
+    },
+    {
+      "s": "staff",
+      "text": "There are, yes. Let me take some details. What's your name?"
+    },
+    {
+      "s": "lucy",
+      "text": "Lucy Hadley. That's H, A, D, L, E, Y.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "staff",
+      "text": "Thanks, Lucy. Now, we run the class twice a week, on Tuesdays and on Thursdays."
+    },
+    {
+      "s": "lucy",
+      "text": "Tuesday would suit me best."
+    },
+    {
+      "s": "staff",
+      "text": "I'm sorry, the Tuesday group is completely full. There's still room on Thursday, though."
+    },
+    {
+      "s": "lucy",
+      "text": "Oh well, Thursday's fine. I can make that work.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "staff",
+      "text": "And have you done any pottery before? We have a group for beginners and one for people with some experience."
+    },
+    {
+      "s": "lucy",
+      "text": "I did a little at school, but that was nearly twenty years ago. I think I'd better start from the beginning."
+    },
+    {
+      "s": "staff",
+      "text": "So I'll put you in the beginners' class.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "lucy",
+      "text": "How long does the course last?"
+    },
+    {
+      "s": "staff",
+      "text": "It used to be twelve weeks, but we found people preferred something shorter, so now it's ten weeks, starting on the fifth of March.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "lucy",
+      "text": "And what's the fee?"
+    },
+    {
+      "s": "staff",
+      "text": "The full price is a hundred and eighty pounds, but as you live in the area, you get a residents' discount of fifteen pounds. So for you it's a hundred and sixty-five. That includes all your clay and materials.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "lucy",
+      "text": "That's very reasonable."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 6 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lucy",
+      "text": "Where exactly do the classes take place? Is it in the main building?"
+    },
+    {
+      "s": "staff",
+      "text": "No, the main building is being repaired at the moment, so the classes are in the studio behind the library. There's a sign on the door.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "lucy",
+      "text": "OK. Do I need to bring anything?"
+    },
+    {
+      "s": "staff",
+      "text": "Not really. Pottery can get quite messy, though, so wear old clothes, or bring an apron to keep your clothes clean.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "lucy",
+      "text": "Right. And what happens to the things we make?"
+    },
+    {
+      "s": "staff",
+      "text": "Once your pieces have dried, we fire them in the kiln. We usually do that once a week, on Saturdays.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "lucy",
+      "text": "So when can I take them home?"
+    },
+    {
+      "s": "staff",
+      "text": "After they've been fired and glazed, they're normally ready for collection about two weeks later.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "lucy",
+      "text": "Great. Oh, and one more thing. Is there anywhere to park?"
+    },
+    {
+      "s": "staff",
+      "text": "Yes, there's a car park next to the centre. During the day you have to pay, but it's free after six p.m., so you won't need to pay for the evening class.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "lucy",
+      "text": "Perfect. Thank you so much."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 5,
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 1,
+          "text": "Name: Lucy ________",
+          "answer": "Hadley"
+        },
+        {
+          "number": 2,
+          "text": "Day of class: ________",
+          "answer": "Thursday",
+          "acceptedAnswers": [
+            "Thursday",
+            "Thursdays"
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Level: ________",
+          "answer": "beginners",
+          "acceptedAnswers": [
+            "beginners",
+            "beginner"
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Length of course: ________ weeks",
+          "answer": "10",
+          "acceptedAnswers": [
+            "10",
+            "ten"
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Fee: £________ (includes materials)",
+          "answer": "165",
+          "acceptedAnswers": [
+            "165",
+            "£165",
+            "165.00"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 6,
+      "endNumber": 10,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 6,
+          "text": "Classes are held in the ________ behind the library",
+          "answer": "studio"
+        },
+        {
+          "number": 7,
+          "text": "Wear old clothes or bring an ________",
+          "answer": "apron"
+        },
+        {
+          "number": 8,
+          "text": "Pieces are fired in the ________ once a week",
+          "answer": "kiln"
+        },
+        {
+          "number": 9,
+          "text": "Finished pieces can be collected about ________ weeks later",
+          "answer": "2",
+          "acceptedAnswers": [
+            "2",
+            "two"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Parking is free after ________ p.m.",
+          "answer": "6",
+          "acceptedAnswers": [
+            "6",
+            "six",
+            "6pm",
+            "6 pm"
+          ]
+        }
+      ]
+    }
+  ]
+}

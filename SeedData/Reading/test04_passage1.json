@@ -1,0 +1,162 @@
+{
+  "test": {
+    "title": "Academic Reading Test 4",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "The Humble Pencil",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The modern pencil owes its existence to a discovery made in the 1560s at Borrowdale, in the north of England, where a large deposit of unusually pure graphite was found. Local shepherds were the first to make use of it, marking their sheep with the dark, shiny substance, but it soon became clear that it was ideal for writing and drawing. Because graphite is soft and breaks easily, early users wrapped sticks of it in string or sheepskin so that they could hold them without getting their fingers dirty."
+      },
+      {
+        "label": "B",
+        "text": "At first, people believed that the substance was a form of lead, and it was known as 'plumbago', from the Latin word for that metal. The mistake has never been corrected in everyday language. The core of a pencil is still commonly called its 'lead', even though pencils have never contained any lead at all."
+      },
+      {
+        "label": "C",
+        "text": "The Borrowdale graphite was so valuable that the mine was guarded by armed men, and when it was not being worked it was sometimes deliberately flooded to prevent theft. The English government also limited the amount that could be dug out each year in order to keep prices high. Despite these measures, smuggling was common, and stolen graphite was sold in secret markets in nearby towns."
+      },
+      {
+        "label": "D",
+        "text": "Other countries had no such supply and had to find another solution. In 1795, during a war that cut France off from English graphite, the French engineer Nicolas-Jacques Conté developed a method of mixing powdered graphite with clay and baking the mixture in a kiln. By changing the proportion of clay, manufacturers could make pencils that were harder or softer, and essentially the same method is still used today."
+      },
+      {
+        "label": "E",
+        "text": "The wooden case also took time to develop. Early pencils were made by cutting a groove in a strip of wood, inserting the graphite and gluing a second strip on top. In the nineteenth century, factories in Germany and the United States began to mass-produce pencils, and cedar became the most popular wood because it is soft enough to sharpen easily and does not split. The yellow paint found on many pencils was introduced in the 1890s, when the finest graphite came from China and the colour was associated with Chinese royalty."
+      },
+      {
+        "label": "F",
+        "text": "Despite the spread of computers, around fourteen billion pencils are still made every year. They are cheap, they work in extreme cold and even in space, and, unlike pens, they never leak. Many artists and architects continue to prefer them for early sketches, because a pencil line can be rubbed out and the drawing changed as ideas develop."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 1,
+      "endNumber": 4,
+      "instructions": "Reading Passage 1 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "the reason why a particular colour was chosen",
+          "answer": "E"
+        },
+        {
+          "number": 2,
+          "text": "an explanation of a name that is inaccurate",
+          "answer": "B"
+        },
+        {
+          "number": 3,
+          "text": "measures taken to protect a valuable resource",
+          "answer": "C"
+        },
+        {
+          "number": 4,
+          "text": "a reason why some professionals still use pencils",
+          "answer": "F"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 5,
+      "endNumber": 9,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 5,
+          "text": "The first people to use Borrowdale graphite used it to write letters.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 6,
+          "text": "The Borrowdale mine was sometimes filled with water on purpose.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 7,
+          "text": "Conté developed his method because France could not obtain English graphite.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 8,
+          "text": "Conté became wealthy as a result of his invention.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 9,
+          "text": "Cedar became popular partly because it is easy to sharpen.",
+          "answer": "TRUE"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "SHORT_ANSWER",
+      "startNumber": 10,
+      "endNumber": 13,
+      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+      "options": null,
+      "wordLimit": 2,
+      "questions": [
+        {
+          "number": 10,
+          "text": "In which decade was the graphite at Borrowdale discovered?",
+          "answer": "1560s",
+          "acceptedAnswers": [
+            "1560s",
+            "the 1560s"
+          ]
+        },
+        {
+          "number": 11,
+          "text": "Apart from sheepskin, what did early users wrap graphite in?",
+          "answer": "string"
+        },
+        {
+          "number": 12,
+          "text": "What did Conté mix with powdered graphite?",
+          "answer": "clay"
+        },
+        {
+          "number": 13,
+          "text": "How many pencils are produced each year?",
+          "answer": "fourteen billion",
+          "acceptedAnswers": [
+            "fourteen billion",
+            "14 billion",
+            "14,000,000,000"
+          ]
+        }
+      ]
+    }
+  ]
+}

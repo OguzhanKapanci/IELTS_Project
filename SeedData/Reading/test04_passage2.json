@@ -1,0 +1,228 @@
+{
+  "test": {
+    "title": "Academic Reading Test 4",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "Why Teenagers Sleep Late",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Parents have long complained that teenagers stay up late at night and are almost impossible to wake in the morning. For many years this was seen as a matter of bad habits, or even laziness. Research carried out over the past three decades, however, suggests that the pattern has a biological basis, and that it is shared by adolescents in almost every culture that has been studied."
+      },
+      {
+        "label": "B",
+        "text": "The timing of sleep is controlled partly by the body's internal clock, which follows a cycle of roughly twenty-four hours. In the evening, the brain releases the hormone melatonin, which makes us feel sleepy. During puberty, this release happens later, in some teenagers by as much as two hours, so that they simply do not feel tired at the time when younger children and most adults are ready for bed."
+      },
+      {
+        "label": "C",
+        "text": "A second process makes the situation worse. The longer we stay awake, the more 'sleep pressure' builds up in the brain. Studies by the sleep scientist Mary Carskadon found that in adolescents this pressure builds up more slowly than in children, so that teenagers can remain alert late into the evening without any difficulty. Evening use of phones and other screens, whose light delays the release of melatonin even further, adds to the effect."
+      },
+      {
+        "label": "D",
+        "text": "Teenagers still need between eight and ten hours of sleep a night, but school timetables rarely take this into account. If a sixteen-year-old cannot fall asleep before midnight but must get up at half past six, the result is a regular shortage of sleep. Lack of sleep has been linked with poorer concentration, lower exam results and low mood, and, among older teenagers who drive, with a higher risk of road accidents."
+      },
+      {
+        "label": "E",
+        "text": "Some schools have responded by starting the day later. When a group of secondary schools in the US state of Minnesota moved their start time from 7.15 to 8.40 a.m., researchers found that attendance improved and fewer students reported falling asleep in class. A later study in Seattle found that, after a similar change, students slept on average thirty-four minutes longer, and their grades in one subject rose by four and a half per cent."
+      },
+      {
+        "label": "F",
+        "text": "Such changes are not always popular. Later start times can make it harder to organise school buses, after-school sports and part-time jobs, and some parents need their children to leave home early. Critics also argue that teenagers would simply go to bed even later. So far, however, the evidence does not support this concern: in most studies, bedtimes stayed roughly the same, while waking times moved later."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_HEADINGS",
+      "startNumber": 14,
+      "endNumber": 19,
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii. There are more headings than paragraphs.",
+      "optionList": [
+        {
+          "key": "i",
+          "text": "A widespread pattern with a natural cause"
+        },
+        {
+          "key": "ii",
+          "text": "How a hormone affects the timing of sleep"
+        },
+        {
+          "key": "iii",
+          "text": "Why teenagers find it easy to stay awake"
+        },
+        {
+          "key": "iv",
+          "text": "The effects of a clash with daily routines"
+        },
+        {
+          "key": "v",
+          "text": "Measurable benefits of a timetable change"
+        },
+        {
+          "key": "vi",
+          "text": "Practical objections and an unfounded fear"
+        },
+        {
+          "key": "vii",
+          "text": "The role of diet in teenage sleep"
+        },
+        {
+          "key": "viii",
+          "text": "How sleep needs change in adulthood"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "Paragraph A",
+          "answer": "i"
+        },
+        {
+          "number": 15,
+          "text": "Paragraph B",
+          "answer": "ii"
+        },
+        {
+          "number": 16,
+          "text": "Paragraph C",
+          "answer": "iii"
+        },
+        {
+          "number": 17,
+          "text": "Paragraph D",
+          "answer": "iv"
+        },
+        {
+          "number": 18,
+          "text": "Paragraph E",
+          "answer": "v"
+        },
+        {
+          "number": 19,
+          "text": "Paragraph F",
+          "answer": "vi"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 20,
+      "endNumber": 23,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 20,
+          "text": "In the evening, the brain releases ________, which makes people feel sleepy.",
+          "answer": "melatonin"
+        },
+        {
+          "number": 21,
+          "text": "The longer people stay awake, the more sleep ________ builds up.",
+          "answer": "pressure"
+        },
+        {
+          "number": 22,
+          "text": "The light from phones and other ________ delays this hormone further.",
+          "answer": "screens"
+        },
+        {
+          "number": 23,
+          "text": "Among older teenagers who drive, lack of sleep increases the risk of road ________.",
+          "answer": "accidents"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 24,
+      "endNumber": 26,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 24,
+          "text": "What happened after the schools in Minnesota changed their start time?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Exam results rose by four and a half per cent."
+            },
+            {
+              "key": "B",
+              "text": "More students came to school."
+            },
+            {
+              "key": "C",
+              "text": "Students went to bed earlier."
+            },
+            {
+              "key": "D",
+              "text": "More students took part-time jobs."
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "What did the study in Seattle find?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Students got more sleep."
+            },
+            {
+              "key": "B",
+              "text": "Students' bedtimes became earlier."
+            },
+            {
+              "key": "C",
+              "text": "The cost of school buses fell."
+            },
+            {
+              "key": "D",
+              "text": "Attendance did not change."
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "text": "According to the writer, the fear that teenagers would go to bed later",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "has been proved correct in Seattle."
+            },
+            {
+              "key": "B",
+              "text": "is shared by most parents."
+            },
+            {
+              "key": "C",
+              "text": "is not supported by research."
+            },
+            {
+              "key": "D",
+              "text": "has not yet been investigated."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

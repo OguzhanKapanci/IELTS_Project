@@ -1,0 +1,201 @@
+{
+  "test": {
+    "title": "Listening Test 4",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 21,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 4,
+    "title": "Lecture: learning from nature",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test04/part4.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "lec": {
+      "name": "Lecturer",
+      "voice": "bf_isabella",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear part of a lecture about biomimicry, the practice of copying designs from nature. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lec",
+      "text": "Good morning. Today's topic is biomimicry, which means solving human problems by copying ideas from nature. Living things have had millions of years of evolution to find efficient designs, and engineers are increasingly turning to them for inspiration."
+    },
+    {
+      "s": "lec",
+      "text": "One of the best-known examples is Velcro. In the nineteen-forties, a Swiss engineer called George de Mestral went for a walk with his dog and noticed that small seeds, called burrs, kept sticking to the animal's fur. Looking at them under a microscope, he saw that they were covered in tiny hooks.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "It took him around ten years to turn this observation into a product that could be manufactured, partly because it was so hard to make the hooks out of an artificial material.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "A more recent example comes from Japan. The country's high-speed trains used to make a loud noise, like an explosion, when they came out of tunnels, because of the way they pushed the air in front of them. An engineer who was also a keen bird-watcher realised that the kingfisher dives into water with hardly a splash. So the front of the train was redesigned to copy the shape of the bird's beak.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The new trains were not only quieter, but also used about fifteen per cent less electricity.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Nature can also teach us about buildings. In Zimbabwe, an office and shopping centre called the Eastgate Centre was designed by studying the mounds built by termites. These insects keep the inside of their mounds at a steady temperature by allowing air to flow through a system of tunnels.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The building uses a similar system of natural ventilation, and as a result it needs no conventional air conditioning. It uses less than ten per cent of the energy of a similar building of the same size.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Another source of ideas is the lotus plant. Its leaves stay clean even in muddy water, because their surface is covered in tiny bumps that make water form drops and roll off, carrying the dirt with it. This idea has been used to develop a kind of paint that keeps the outside walls of buildings clean.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Researchers have also looked closely at sharks. Their skin is covered in tiny scales that make it difficult for small organisms to attach themselves. Surfaces based on this pattern are now being tested in hospitals, where they could reduce the spread of bacteria.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Of course, biomimicry has its limits. Copying a natural shape is relatively easy, but natural materials are often extremely complex, and they are produced at normal temperatures, without the heat and chemicals that factories rely on. Spider silk, for example, is stronger than steel of the same weight, but no one has yet managed to produce it in large quantities.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Nevertheless, many scientists believe that the greatest value of biomimicry may lie not in individual products, but in encouraging designers to think about sustainability, and to create things that, like natural systems, produce no waste.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Next time, we'll look at some examples in more detail. Thank you."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 31,
+          "text": "De Mestral saw that burrs were covered in tiny ________",
+          "answer": "hooks"
+        },
+        {
+          "number": 32,
+          "text": "It took about ________ years to develop Velcro as a product",
+          "answer": "10",
+          "acceptedAnswers": [
+            "10",
+            "ten"
+          ]
+        },
+        {
+          "number": 33,
+          "text": "The front of Japanese trains was based on the ________ of a kingfisher",
+          "answer": "beak"
+        },
+        {
+          "number": 34,
+          "text": "The new trains used less ________",
+          "answer": "electricity",
+          "acceptedAnswers": [
+            "electricity",
+            "energy",
+            "power"
+          ]
+        },
+        {
+          "number": 35,
+          "text": "The Eastgate Centre was inspired by mounds built by ________",
+          "answer": "termites"
+        },
+        {
+          "number": 36,
+          "text": "The building has no conventional air ________",
+          "answer": "conditioning"
+        },
+        {
+          "number": 37,
+          "text": "The lotus leaf inspired a ________ that keeps walls clean",
+          "answer": "paint"
+        },
+        {
+          "number": 38,
+          "text": "Surfaces based on shark skin could be used in ________",
+          "answer": "hospitals",
+          "acceptedAnswers": [
+            "hospitals",
+            "hospital"
+          ]
+        },
+        {
+          "number": 39,
+          "text": "Spider silk is stronger than ________ of the same weight",
+          "answer": "steel"
+        },
+        {
+          "number": 40,
+          "text": "Biomimicry may encourage designers to think about ________",
+          "answer": "sustainability"
+        }
+      ]
+    }
+  ]
+}
