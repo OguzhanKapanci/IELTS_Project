@@ -1,0 +1,215 @@
+{
+  "test": {
+    "title": "Listening Test 3",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 21,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 4,
+    "title": "Lecture: how maps changed the world",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test03/part4.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "lec": {
+      "name": "Lecturer",
+      "voice": "bm_fable",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear part of a lecture about the history of maps. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lec",
+      "text": "Good afternoon. Today we're going to look at the history of maps, and at how the way people represented the world has changed over the centuries."
+    },
+    {
+      "s": "lec",
+      "text": "The oldest object that many historians accept as a map of the world comes from ancient Babylon, in what is now Iraq. It was made around two and a half thousand years ago, and it isn't drawn on paper at all. It's carved on a small clay tablet.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Interestingly, it shows Babylon at the centre, surrounded by a ring of water. This tells us something important. Early maps were not only practical tools. They also showed how a society saw its own place in the world.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The ancient Greeks took a more scientific approach. The scholar Eratosthenes, who worked in Alexandria, managed to calculate the size of the Earth with remarkable accuracy, using nothing more than the length of shadows in two different cities.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "In medieval Europe, many world maps had a religious purpose. They were often placed in churches, and were intended to teach people rather than to help travellers find their way.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Sailors, meanwhile, developed their own, much more practical maps, called portolan charts. These showed coastlines and harbours in great detail, and were criss-crossed with lines showing compass directions.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "A major change came with the invention of printing in the fifteenth century. Before that, every map had to be copied by hand, and each copy introduced new mistakes. Printing meant that thousands of identical maps could be produced, and errors could be corrected in the next edition.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "In fifteen sixty-nine, Gerardus Mercator produced his famous projection. It was designed for navigation, because a straight line on the map represented a constant compass direction. However, it greatly exaggerates the size of areas near the poles. Greenland, for example, appears almost as large as Africa, although Africa is in fact around fourteen times bigger.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Over the following centuries, governments began to see maps as essential. Accurate national surveys were carried out, partly for taxation, and partly for military reasons, since armies needed to know the land they might have to defend.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "In the twentieth century, aerial photography, taken first from aeroplanes and later from satellites, allowed maps to be made far more quickly than surveyors on foot could manage.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "And today, of course, most of us carry a map in our pocket. Digital maps on our phones are updated constantly, and they're centred not on a city or a nation, but on the individual user. In a sense, we have come full circle. Just like the Babylonians, we put ourselves at the centre of the world.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Next week, we'll look more closely at how satellite navigation actually works. Thank you."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 31,
+          "text": "The Babylonian world map was carved on a ________ tablet",
+          "answer": "clay"
+        },
+        {
+          "number": 32,
+          "text": "Early maps showed how a society saw its own ________ in the world",
+          "answer": "place"
+        },
+        {
+          "number": 33,
+          "text": "Eratosthenes calculated the size of the Earth by measuring ________",
+          "answer": "shadows",
+          "acceptedAnswers": [
+            "shadows",
+            "shadow"
+          ]
+        },
+        {
+          "number": 34,
+          "text": "Medieval world maps in churches were used to ________ people",
+          "answer": "teach",
+          "acceptedAnswers": [
+            "teach",
+            "educate"
+          ]
+        },
+        {
+          "number": 35,
+          "text": "Portolan charts showed coastlines and ________ in detail",
+          "answer": "harbours",
+          "acceptedAnswers": [
+            "harbours",
+            "harbors",
+            "ports"
+          ]
+        },
+        {
+          "number": 36,
+          "text": "Before printing, copying maps by hand introduced ________",
+          "answer": "mistakes",
+          "acceptedAnswers": [
+            "mistakes",
+            "errors"
+          ]
+        },
+        {
+          "number": 37,
+          "text": "Mercator's projection was designed for ________",
+          "answer": "navigation"
+        },
+        {
+          "number": 38,
+          "text": "National surveys were carried out for military reasons and for ________",
+          "answer": "taxation",
+          "acceptedAnswers": [
+            "taxation",
+            "tax",
+            "taxes"
+          ]
+        },
+        {
+          "number": 39,
+          "text": "Maps were later made using aerial ________",
+          "answer": "photography",
+          "acceptedAnswers": [
+            "photography",
+            "photographs",
+            "photos"
+          ]
+        },
+        {
+          "number": 40,
+          "text": "Digital maps are centred on the individual ________",
+          "answer": "user"
+        }
+      ]
+    }
+  ]
+}

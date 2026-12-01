@@ -1,0 +1,350 @@
+{
+  "test": {
+    "title": "Listening Test 3",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 21,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Planning a presentation on food waste",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test03/part3.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "kate": {
+      "name": "Kate",
+      "voice": "bf_lily",
+      "lang": "en-gb"
+    },
+    "jamal": {
+      "name": "Jamal",
+      "voice": "am_adam",
+      "lang": "en-us"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two students, Kate and Jamal, discussing a presentation they are preparing on food waste. First, you have some time to look at questions 21 to 25."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 25."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "kate",
+      "text": "So, Jamal, we've got two weeks until the presentation. I think we need to decide what we're actually going to focus on. Food waste is such a big topic."
+    },
+    {
+      "s": "jamal",
+      "text": "I agree. I was thinking at first that we could look at waste on farms, but there's not much data available. Then I thought about supermarkets, but everyone does supermarkets."
+    },
+    {
+      "s": "kate",
+      "text": "What about waste in people's homes? That's actually where most food is thrown away in this country, and it's something our audience can relate to."
+    },
+    {
+      "s": "jamal",
+      "text": "Good point. Let's go with household waste, then.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "Right. Now, for the research, I thought we could do a survey of students."
+    },
+    {
+      "s": "jamal",
+      "text": "We could, but surveys are a bit unreliable for this. People always say they waste less than they really do. What if we asked a small group of students to keep a food diary for a week, and write down everything they throw away?",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "That's a much better idea. It'll give us real figures. I can ask people in my hall of residence."
+    },
+    {
+      "s": "jamal",
+      "text": "Great. Now, I was reading an article last night, and one thing really surprised me. I'd assumed that most food was thrown away because it had gone off. But actually, the biggest reason is that people cook or serve too much, and the leftovers go in the bin.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "Interesting. And I suppose confusion about dates on labels plays a part too."
+    },
+    {
+      "s": "jamal",
+      "text": "It does, but the article said that was less important than people think."
+    },
+    {
+      "s": "kate",
+      "text": "What about the structure of the presentation? Dr Patel said she doesn't want us to just read from the slides."
+    },
+    {
+      "s": "jamal",
+      "text": "No. I think we should start with a short video. It would get everyone's attention straight away."
+    },
+    {
+      "s": "kate",
+      "text": "Hmm, videos often take too long, and we've only got fifteen minutes. Why don't we start with a question for the audience instead? Like, how much food do you think you throw away each week?"
+    },
+    {
+      "s": "jamal",
+      "text": "Yes, that's quicker, and it gets people involved.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "And how should we divide the work?"
+    },
+    {
+      "s": "jamal",
+      "text": "Well, you're much better at designing slides than I am. Why don't you do those, and I'll write the handout?"
+    },
+    {
+      "s": "kate",
+      "text": "Actually, I'd rather we both did some of the slides, so the style is consistent with what we each say. But I'm happy for you to do the handout.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 26 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "jamal",
+      "text": "OK, so let's make some notes on the main points for the middle section. First, the scale of the problem."
+    },
+    {
+      "s": "kate",
+      "text": "Right. The figure I found was that the average household throws away about a quarter of the food it buys.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "jamal",
+      "text": "A quarter. That's a lot. And the most commonly wasted item, according to the report, is bread. Followed by potatoes and milk.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "Then we should talk about the environmental impact. When food rots in landfill sites, it produces methane, which is a much more powerful greenhouse gas than carbon dioxide.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "jamal",
+      "text": "And then the solutions. I'd like to mention apps that let shops and neighbours share food that would otherwise be thrown away."
+    },
+    {
+      "s": "kate",
+      "text": "Yes. And simple things too, like planning meals before going shopping. Most people never write a list.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "jamal",
+      "text": "And storing food properly. The report said that keeping vegetables in the fridge rather than in a bowl can make them last up to twice as long."
+    },
+    {
+      "s": "kate",
+      "text": "Good. Then for the conclusion, I think we should finish with a challenge for the audience, to waste nothing for one week.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "jamal",
+      "text": "I like that. Let's meet on Thursday to practise."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 25,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 21,
+          "text": "What will the students focus on in their presentation?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "waste on farms"
+            },
+            {
+              "key": "B",
+              "text": "waste in supermarkets"
+            },
+            {
+              "key": "C",
+              "text": "waste in homes"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "How will the students collect their data?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "by carrying out a survey"
+            },
+            {
+              "key": "B",
+              "text": "by asking students to keep a diary"
+            },
+            {
+              "key": "C",
+              "text": "by interviewing shop managers"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "According to the article, what is the main reason food is thrown away?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "People prepare too much."
+            },
+            {
+              "key": "B",
+              "text": "Food goes bad before it is eaten."
+            },
+            {
+              "key": "C",
+              "text": "People misunderstand the dates on labels."
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "How will the presentation begin?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "with a short video"
+            },
+            {
+              "key": "B",
+              "text": "with a question for the audience"
+            },
+            {
+              "key": "C",
+              "text": "with a summary of the main points"
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "What do the students agree about dividing the work?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Kate will design all of the slides."
+            },
+            {
+              "key": "B",
+              "text": "Jamal will design all of the slides."
+            },
+            {
+              "key": "C",
+              "text": "Both of them will work on the slides."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 26,
+      "endNumber": 30,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 26,
+          "text": "The average household throws away about a ________ of the food it buys",
+          "answer": "quarter"
+        },
+        {
+          "number": 27,
+          "text": "The food that is wasted most often is ________",
+          "answer": "bread"
+        },
+        {
+          "number": 28,
+          "text": "Food rotting in landfill produces ________",
+          "answer": "methane"
+        },
+        {
+          "number": 29,
+          "text": "People should plan their ________ before going shopping",
+          "answer": "meals",
+          "acceptedAnswers": [
+            "meals",
+            "meal"
+          ]
+        },
+        {
+          "number": 30,
+          "text": "Conclusion: give the audience a ________ to waste nothing for a week",
+          "answer": "challenge"
+        }
+      ]
+    }
+  ]
+}

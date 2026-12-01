@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 3",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 3",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Emma",
+    "part1": {
+      "topics": [
+        {
+          "name": "Your home",
+          "intro": "Let's talk about where you live.",
+          "questions": [
+            "Do you live in a house or an apartment?",
+            "Which room in your home do you like the most? Why?",
+            "Is there anything you would like to change about your home?",
+            "Do you think you will live in the same place in the future?"
+          ]
+        },
+        {
+          "name": "Food and cooking",
+          "intro": "Now let's talk about food.",
+          "questions": [
+            "What is your favourite kind of food?",
+            "How often do you cook for yourself?",
+            "Did you learn to cook from someone in your family?"
+          ]
+        },
+        {
+          "name": "Social media",
+          "intro": "Let's move on to talk about social media.",
+          "questions": [
+            "Which social media apps do you use most often?",
+            "How much time do you spend on social media each day?",
+            "Have you ever taken a break from social media?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a person who has had an important influence on your life.",
+      "points": [
+        "who this person is",
+        "how you know them",
+        "what they have done for you"
+      ],
+      "ending": "and explain why this person has been so important to you.",
+      "roundingOff": "Do you think you have had a similar influence on anyone else?"
+    },
+    "part3": {
+      "theme": "role models and influence",
+      "questions": [
+        "Who do young people in your country look up to most today?",
+        "Why do you think famous people have so much influence on teenagers?",
+        "Should celebrities be expected to behave as good role models?",
+        "Are parents still the most important influence on children?",
+        "How can teachers have a positive influence on their students?",
+        "Do you think social media influencers have a positive or negative effect on society?",
+        "Is it better to have one role model or to learn from many different people?",
+        "How do the people who influence us change as we get older?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

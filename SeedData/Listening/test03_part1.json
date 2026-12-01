@@ -1,0 +1,324 @@
+{
+  "test": {
+    "title": "Listening Test 3",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 21,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Booking a holiday cottage",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test03/part1.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "agent": {
+      "name": "Agent",
+      "voice": "bf_emma",
+      "lang": "en-gb"
+    },
+    "mark": {
+      "name": "Mark",
+      "voice": "bm_lewis",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a telephone conversation between a man and a woman who works for a holiday cottage company. First, you have some time to look at questions 1 to 5."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 5."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "agent",
+      "text": "Good morning, Coastline Cottages, Jenny speaking. How can I help you?"
+    },
+    {
+      "s": "mark",
+      "text": "Hello. I'm hoping to rent one of your cottages for a week in August."
+    },
+    {
+      "s": "agent",
+      "text": "Lovely. Can I start with your name, please?"
+    },
+    {
+      "s": "mark",
+      "text": "Yes, it's Mark Fenwick."
+    },
+    {
+      "s": "agent",
+      "text": "Is that F, E, N, W, I, C, K?"
+    },
+    {
+      "s": "mark",
+      "text": "That's right.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "Thank you, Mr Fenwick. Did you have a particular cottage in mind?"
+    },
+    {
+      "s": "mark",
+      "text": "I was looking at Orchard Cottage on your website. It looked perfect."
+    },
+    {
+      "s": "agent",
+      "text": "I'm afraid Orchard Cottage is fully booked for the whole of August. But Willow Cottage, right next door, is very similar, and it's actually a little closer to the beach."
+    },
+    {
+      "s": "mark",
+      "text": "Oh, all right. Willow Cottage, then. As long as it's big enough.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "How many of you will there be?"
+    },
+    {
+      "s": "mark",
+      "text": "Well, it was going to be four of us, my wife, our two children and me, but my mother has decided to come as well, so that makes five.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "That's fine. Willow Cottage sleeps up to six. And which week were you thinking of?"
+    },
+    {
+      "s": "mark",
+      "text": "We'd like to arrive on Saturday the ninth of August. Oh, actually, no, sorry. My son has a football tournament that weekend. Could we arrive on the sixteenth instead?",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "Saturday the sixteenth. Yes, that week is free."
+    },
+    {
+      "s": "mark",
+      "text": "And how much would that be?"
+    },
+    {
+      "s": "agent",
+      "text": "In July the price is seven hundred and twenty pounds a week, but August is our busiest month, so it's eight hundred and forty.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "Eight hundred and forty. OK, that's within our budget."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 6 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "mark",
+      "text": "Can I ask a few questions about the cottage? We'd like to bring our dog. Is that allowed?"
+    },
+    {
+      "s": "agent",
+      "text": "Yes, dogs are welcome. We just ask that they're kept downstairs, so they mustn't go upstairs, especially into the bedrooms.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "That's fine. What about shops? Is there a supermarket nearby?"
+    },
+    {
+      "s": "agent",
+      "text": "The nearest supermarket is in town, about fifteen minutes by car. But there's a very good bakery in the village, just a five-minute walk away, and they sell milk and newspapers too.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "Great. And is there somewhere to park?"
+    },
+    {
+      "s": "agent",
+      "text": "There's a private drive with room for two cars. You can't park on the lane itself, I'm afraid, because it's too narrow.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "Two is fine. We'll only have one car anyway."
+    },
+    {
+      "s": "mark",
+      "text": "Do we need to bring our own sheets?"
+    },
+    {
+      "s": "agent",
+      "text": "No, beds will be made up with clean sheets when you arrive. But we don't provide towels, so you'll need to bring those.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "OK. And how do I pay?"
+    },
+    {
+      "s": "agent",
+      "text": "To confirm the booking, we ask for a deposit of two hundred pounds now, and the rest four weeks before you arrive.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "Two hundred. I can pay that by card now."
+    },
+    {
+      "s": "agent",
+      "text": "Perfect. I'll take the details in a moment."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 5,
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 1,
+          "text": "Name: Mark ________",
+          "answer": "Fenwick"
+        },
+        {
+          "number": 2,
+          "text": "Cottage: ________ Cottage",
+          "answer": "Willow"
+        },
+        {
+          "number": 3,
+          "text": "Number of people: ________",
+          "answer": "5",
+          "acceptedAnswers": [
+            "5",
+            "five"
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Arrival date: Saturday ________ August",
+          "answer": "16",
+          "acceptedAnswers": [
+            "16",
+            "16th",
+            "sixteenth"
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Price for one week: £________",
+          "answer": "840",
+          "acceptedAnswers": [
+            "840",
+            "£840",
+            "840.00"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 6,
+      "endNumber": 10,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 6,
+          "text": "Dogs are allowed but must not go ________",
+          "answer": "upstairs"
+        },
+        {
+          "number": 7,
+          "text": "There is a ________ in the village, five minutes' walk away",
+          "answer": "bakery"
+        },
+        {
+          "number": 8,
+          "text": "Parking: space for ________ cars",
+          "answer": "2",
+          "acceptedAnswers": [
+            "2",
+            "two"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Guests must bring their own ________",
+          "answer": "towels",
+          "acceptedAnswers": [
+            "towels",
+            "towel"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Deposit: £________",
+          "answer": "200",
+          "acceptedAnswers": [
+            "200",
+            "£200",
+            "200.00"
+          ]
+        }
+      ]
+    }
+  ]
+}

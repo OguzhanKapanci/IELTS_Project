@@ -1,0 +1,159 @@
+{
+  "test": {
+    "title": "Academic Reading Test 3",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "The Return of the River Engineer",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The Eurasian beaver was once found across almost the whole of Europe and northern Asia. Hunted for its thick fur, for its meat and for castoreum, a substance produced by glands near its tail that was used in both medicine and perfume, it had disappeared from Britain by the sixteenth century. By 1900, only around 1,200 animals were thought to survive in the whole of Europe and Asia, living in a handful of isolated populations, mainly in Norway, France and parts of Russia."
+      },
+      {
+        "label": "B",
+        "text": "During the twentieth century, legal protection and reintroduction programmes allowed numbers to recover, and today there are believed to be more than a million Eurasian beavers. In Britain, the first official release took place in 2009, when a small group of animals from Norway was set free in a forest in Argyll, in the west of Scotland. At around the same time, however, beavers were discovered living wild on the River Tay. Nobody is sure where they came from, although most experts believe they escaped from private collections."
+      },
+      {
+        "label": "C",
+        "text": "Beavers are often described as 'ecosystem engineers', because few other animals change their surroundings so dramatically. By building dams of branches, mud and stones across small streams, they create ponds deep enough to keep the underwater entrances to their homes, known as lodges, safe from predators. These ponds slow the flow of water and trap sediment, and the shallow wetlands that form around them soon become home to insects, amphibians and fish. At one site in south-west England, the number of clumps of frog spawn rose from ten to almost six hundred in six years."
+      },
+      {
+        "label": "D",
+        "text": "The dams can also benefit people living downstream. During heavy rain, a series of beaver ponds acts rather like a sponge, holding back water and releasing it slowly. In a long-running trial in Devon, researchers found that peak flows during storms were on average thirty per cent lower below the beaver site than above it. In dry periods, the opposite happens: water stored in the wetland continues to feed the stream, which is therefore less likely to dry out completely."
+      },
+      {
+        "label": "E",
+        "text": "Not everyone welcomes the beaver's return. Farmers complain that dams can flood valuable fields, and that beavers dig burrows into river banks, which may later collapse under the weight of tractors or animals. Trees in orchards and gardens can be cut down overnight. In Scotland, where the beaver was given protected status in 2019, landowners may apply for a licence to remove dams or, as a last resort, to kill animals that are causing serious damage."
+      },
+      {
+        "label": "F",
+        "text": "Supporters of reintroduction argue that most problems can be managed without such measures. Pipes laid through a dam can control the water level in a pond without destroying the dam itself, while wire mesh wrapped around the base of valuable trees stops beavers from gnawing through them. Some ecologists believe that, in the long term, the greatest challenge will not be practical but social. People in Britain have lived without beavers for four hundred years, and many have simply forgotten what it means to share a landscape with them."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "Castoreum was used in the production of perfume.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 2,
+          "text": "In 1900, beavers survived in only one European country.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 3,
+          "text": "The beavers released in Argyll in 2009 had been brought from Norway.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 4,
+          "text": "It is known for certain how beavers came to be living on the River Tay.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 5,
+          "text": "Beaver ponds attract a greater variety of birds than ordinary streams.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 6,
+          "text": "In Scotland, beavers that cause serious damage may be legally killed.",
+          "answer": "TRUE"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 10,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 7,
+          "text": "Beavers build dams so that their ponds keep the entrances to their ________ safe from predators.",
+          "answer": "lodges",
+          "acceptedAnswers": [
+            "lodges",
+            "lodge",
+            "homes"
+          ]
+        },
+        {
+          "number": 8,
+          "text": "The ponds slow the flow of water and trap ________.",
+          "answer": "sediment"
+        },
+        {
+          "number": 9,
+          "text": "During heavy rain, a series of beaver ponds behaves like a ________.",
+          "answer": "sponge"
+        },
+        {
+          "number": 10,
+          "text": "In dry periods, water stored in the ________ continues to feed the stream.",
+          "answer": "wetland",
+          "acceptedAnswers": [
+            "wetland",
+            "wetlands"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "SHORT_ANSWER",
+      "startNumber": 11,
+      "endNumber": 13,
+      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "options": null,
+      "wordLimit": 2,
+      "questions": [
+        {
+          "number": 11,
+          "text": "What do beavers dig into river banks?",
+          "answer": "burrows"
+        },
+        {
+          "number": 12,
+          "text": "What can be laid through a dam to control the water level?",
+          "answer": "pipes"
+        },
+        {
+          "number": 13,
+          "text": "What can be wrapped around trees to protect them from beavers?",
+          "answer": "wire mesh",
+          "acceptedAnswers": [
+            "wire mesh",
+            "mesh"
+          ]
+        }
+      ]
+    }
+  ]
+}

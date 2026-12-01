@@ -1,0 +1,254 @@
+{
+  "test": {
+    "title": "Academic Reading Test 3",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "The Secret of Roman Concrete",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The Pantheon in Rome has stood for almost nineteen hundred years. Its dome, more than forty-three metres across, is still the largest in the world made of unreinforced concrete. Many modern concrete structures, by contrast, begin to show cracks within a few decades, and bridges and car parks built in the 1960s and 1970s are already being repaired or demolished. This contrast has led engineers to ask a question that would once have seemed absurd: did the Romans know something about building that we have since forgotten?"
+      },
+      {
+        "label": "B",
+        "text": "Roman concrete was made in a very different way from the modern material. Modern concrete is based on Portland cement, invented in the nineteenth century, which is produced by heating limestone and clay to around 1,450°C. Roman builders instead mixed lime with a volcanic ash known as pozzolana, named after the town of Pozzuoli near Naples, where it was found in large quantities. Lumps of rock or broken brick were then added to give the material its bulk and strength."
+      },
+      {
+        "label": "C",
+        "text": "For many years, the durability of Roman concrete was something of a mystery. Researchers had noticed small white lumps of lime scattered throughout ancient samples, but most assumed these were simply a sign of careless mixing or poor-quality materials. In 2023, however, a team led by scientists at the Massachusetts Institute of Technology proposed a different explanation. They argued that the Romans had used a technique known as 'hot mixing', adding quicklime directly to the mixture. This produced intense heat and left the lime fragments behind on purpose."
+      },
+      {
+        "label": "D",
+        "text": "The lumps, the researchers believe, allow the concrete to repair itself. When a crack forms and water enters it, the water dissolves some of the lime, which then reacts to form calcium carbonate and fills the gap. In laboratory tests, cracks in samples made using the hot-mixing method had closed completely within two weeks, whereas cracks in similar samples made without lime fragments did not close at all."
+      },
+      {
+        "label": "E",
+        "text": "Roman structures built in the sea are even more remarkable. Harbour walls along the Mediterranean coast have survived two thousand years of waves, while modern marine concrete is often expected to last only about fifty years. The geologist Marie Jackson discovered that seawater filtering through Roman harbour concrete reacts with the volcanic ash to grow rare minerals inside it. As a result, the material actually becomes stronger over time rather than weaker."
+      },
+      {
+        "label": "F",
+        "text": "This does not mean that modern builders should simply copy the Romans. Roman concrete sets slowly and is much weaker under compression than modern concrete, so it could not be used for tall buildings. Nor did the Romans use steel reinforcement, which allows modern concrete to span long distances but is also a major cause of its decay, since the steel rusts and expands. Nevertheless, cement production is responsible for around eight per cent of the world's carbon dioxide emissions, and some engineers believe that lessons from Roman methods could help to produce longer-lasting materials that need replacing less often."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_HEADINGS",
+      "startNumber": 14,
+      "endNumber": 19,
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix. There are more headings than paragraphs.",
+      "optionList": [
+        {
+          "key": "i",
+          "text": "An ancient building that has outlasted modern ones"
+        },
+        {
+          "key": "ii",
+          "text": "The high cost of repairing historic monuments"
+        },
+        {
+          "key": "iii",
+          "text": "A recipe based on volcanic material"
+        },
+        {
+          "key": "iv",
+          "text": "A feature once mistaken for a fault"
+        },
+        {
+          "key": "v",
+          "text": "How damage can heal naturally"
+        },
+        {
+          "key": "vi",
+          "text": "An environment that adds strength"
+        },
+        {
+          "key": "vii",
+          "text": "Why ancient methods cannot simply be copied"
+        },
+        {
+          "key": "viii",
+          "text": "The discovery of a lost Roman text"
+        },
+        {
+          "key": "ix",
+          "text": "Difficulties in transporting volcanic ash"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "Paragraph A",
+          "answer": "i"
+        },
+        {
+          "number": 15,
+          "text": "Paragraph B",
+          "answer": "iii"
+        },
+        {
+          "number": 16,
+          "text": "Paragraph C",
+          "answer": "iv"
+        },
+        {
+          "number": 17,
+          "text": "Paragraph D",
+          "answer": "v"
+        },
+        {
+          "number": 18,
+          "text": "Paragraph E",
+          "answer": "vi"
+        },
+        {
+          "number": 19,
+          "text": "Paragraph F",
+          "answer": "vii"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 20,
+      "endNumber": 23,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 20,
+          "text": "How is modern Portland cement produced?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "by mixing lime with volcanic ash"
+            },
+            {
+              "key": "B",
+              "text": "by heating limestone and clay"
+            },
+            {
+              "key": "C",
+              "text": "by adding quicklime to water"
+            },
+            {
+              "key": "D",
+              "text": "by grinding broken brick into powder"
+            }
+          ]
+        },
+        {
+          "number": 21,
+          "text": "Before 2023, most researchers believed that the white lumps in Roman concrete",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "had been added deliberately."
+            },
+            {
+              "key": "B",
+              "text": "were the result of later repairs."
+            },
+            {
+              "key": "C",
+              "text": "showed that the concrete had been poorly made."
+            },
+            {
+              "key": "D",
+              "text": "were caused by contact with seawater."
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "In the laboratory tests, cracks in samples made without lime fragments",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "closed within two weeks."
+            },
+            {
+              "key": "B",
+              "text": "closed more slowly."
+            },
+            {
+              "key": "C",
+              "text": "became wider."
+            },
+            {
+              "key": "D",
+              "text": "did not close."
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "According to paragraph F, one reason why modern concrete decays is that",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "it sets too slowly."
+            },
+            {
+              "key": "B",
+              "text": "the steel inside it rusts."
+            },
+            {
+              "key": "C",
+              "text": "it is weak under compression."
+            },
+            {
+              "key": "D",
+              "text": "it contains too little lime."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 24,
+      "endNumber": 26,
+      "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "options": null,
+      "wordLimit": 2,
+      "questions": [
+        {
+          "number": 24,
+          "text": "Roman builders mixed lime with a volcanic ash called ________.",
+          "answer": "pozzolana"
+        },
+        {
+          "number": 25,
+          "text": "In Roman harbour walls, seawater reacts with the ash to grow rare ________.",
+          "answer": "minerals"
+        },
+        {
+          "number": 26,
+          "text": "Cement production causes about eight per cent of the world's ________ emissions.",
+          "answer": "carbon dioxide",
+          "acceptedAnswers": [
+            "carbon dioxide",
+            "CO2"
+          ]
+        }
+      ]
+    }
+  ]
+}

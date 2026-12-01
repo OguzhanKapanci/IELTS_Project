@@ -1,0 +1,251 @@
+{
+  "test": {
+    "title": "Academic Reading Test 3",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Learning by Hand",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "For centuries, learning to write by hand was one of the first and most important tasks of a child's education. Today its position is far less secure. In many schools pupils now spend more time typing than writing, and in 2010 a set of national education standards in the United States made the teaching of joined-up writing optional. Supporters of the change argued that the hours spent practising letter shapes would be better spent on keyboard skills, which pupils would actually need in later life. Critics replied that something important might be lost, although at the time there was little evidence either way."
+      },
+      {
+        "label": "",
+        "text": "That evidence has now started to appear. In one well-known study, the psychologists Pam Mueller and Daniel Oppenheimer asked university students to watch short lectures and take notes, either on a laptop or with pen and paper. Those using laptops wrote down far more words, often copying what the speaker said almost exactly. Yet when they were tested later, the students who had written by hand performed better on questions that required them to understand and apply ideas, rather than simply recall facts. Mueller and Oppenheimer suggested that because handwriting is slower, note-takers are forced to choose what is important and put it into their own words, and that this extra mental effort helps them to learn."
+      },
+      {
+        "label": "",
+        "text": "Other researchers have focused on younger children. Karin James, a neuroscientist at Indiana University, used brain scanners to observe children who had not yet learned to read. After practising letters in different ways, by tracing them, typing them or drawing them freehand, the children were shown the letters again. Only in those who had drawn the letters freehand did areas of the brain associated with reading become strongly active. James believes that the very imperfection of early handwriting is useful: because each attempt at a letter looks slightly different, children learn to recognise the essential features that all versions of it share."
+      },
+      {
+        "label": "",
+        "text": "Not all studies have reached such clear conclusions. Attempts to repeat the laptop experiment have produced mixed results, with some finding only a small advantage for handwriting and others finding none at all. Critics also point out that students can be trained to take notes on a laptop in a more thoughtful way, by summarising rather than copying. In other words, it may be the style of note-taking, rather than the tool itself, that matters most."
+      },
+      {
+        "label": "",
+        "text": "It is also worth remembering that, for some learners, typing offers real benefits. Children with motor difficulties, for whom forming letters is slow and tiring, often produce longer and better-organised texts on a keyboard. Typed work is easier to edit, and spell-checking tools can reduce the anxiety that some pupils feel about making mistakes."
+      },
+      {
+        "label": "",
+        "text": "The sensible conclusion, I would suggest, is not that one method should replace the other. Handwriting appears to have particular value in the early stages of learning to read, and when students need to think carefully about new material, while typing is more efficient for producing long, polished pieces of writing. Schools that abandon handwriting entirely may well be making a mistake; but so too would schools that treated keyboards with suspicion. The aim should be for pupils to become comfortable with both, and to know when each is most useful."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "What did supporters of the 2010 change in the United States argue?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Handwriting practice reduces children's creativity."
+            },
+            {
+              "key": "B",
+              "text": "Keyboard skills would be more useful to pupils in the future."
+            },
+            {
+              "key": "C",
+              "text": "Teachers did not have enough time to teach typing."
+            },
+            {
+              "key": "D",
+              "text": "Joined-up writing was too difficult for young children."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "In Mueller and Oppenheimer's study, the students who used laptops",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "remembered fewer facts."
+            },
+            {
+              "key": "B",
+              "text": "took longer to write their notes."
+            },
+            {
+              "key": "C",
+              "text": "recorded more of the lecture word for word."
+            },
+            {
+              "key": "D",
+              "text": "performed better on every type of question."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "According to Mueller and Oppenheimer, handwriting helps learning because",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "it makes note-takers select ideas and express them in their own words."
+            },
+            {
+              "key": "B",
+              "text": "it uses more areas of the brain than typing does."
+            },
+            {
+              "key": "C",
+              "text": "students feel less anxious when writing by hand."
+            },
+            {
+              "key": "D",
+              "text": "handwritten notes are easier to read later."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What does Karin James say about the imperfection of early handwriting?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Teachers should correct it as early as possible."
+            },
+            {
+              "key": "B",
+              "text": "It helps children to identify the key features of each letter."
+            },
+            {
+              "key": "C",
+              "text": "It makes learning to read slower."
+            },
+            {
+              "key": "D",
+              "text": "It is mainly caused by tracing letters."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 31,
+      "endNumber": 35,
+      "instructions": "Do the following statements agree with the views of the writer in Reading Passage 3? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 31,
+          "text": "When the 2010 standards were introduced, there was strong evidence that handwriting helps learning.",
+          "answer": "NO"
+        },
+        {
+          "number": 32,
+          "text": "Later studies have all confirmed the results of the laptop experiment.",
+          "answer": "NO"
+        },
+        {
+          "number": 33,
+          "text": "How students take notes may matter more than whether they use a pen or a keyboard.",
+          "answer": "YES"
+        },
+        {
+          "number": 34,
+          "text": "Children with motor difficulties should learn to type before they learn to write by hand.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 35,
+          "text": "Schools should stop teaching handwriting altogether.",
+          "answer": "NO"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Complete each sentence with the correct ending, A–G, below.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "wrote down far more words than those who wrote by hand."
+        },
+        {
+          "key": "B",
+          "text": "showed strong activity in areas of the brain linked to reading."
+        },
+        {
+          "key": "C",
+          "text": "can make some pupils less worried about making mistakes."
+        },
+        {
+          "key": "D",
+          "text": "often produce longer and better-organised texts when typing."
+        },
+        {
+          "key": "E",
+          "text": "were better at recalling facts than at applying ideas."
+        },
+        {
+          "key": "F",
+          "text": "can learn to take notes in a more thoughtful way."
+        },
+        {
+          "key": "G",
+          "text": "should replace handwriting in the early years of school."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "Students who took notes on laptops",
+          "answer": "A"
+        },
+        {
+          "number": 37,
+          "text": "Children who drew letters freehand",
+          "answer": "B"
+        },
+        {
+          "number": 38,
+          "text": "Students who are trained to summarise on a laptop",
+          "answer": "F"
+        },
+        {
+          "number": 39,
+          "text": "Children with motor difficulties",
+          "answer": "D"
+        },
+        {
+          "number": 40,
+          "text": "Spell-checking tools",
+          "answer": "C"
+        }
+      ]
+    }
+  ]
+}

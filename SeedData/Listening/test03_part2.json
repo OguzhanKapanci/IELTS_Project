@@ -1,0 +1,302 @@
+{
+  "test": {
+    "title": "Listening Test 3",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 21,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "A guide to the new city library",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test03/part2.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "lib": {
+      "name": "Librarian",
+      "voice": "bf_isabella",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a librarian talking to a group of new members about the city's new central library. First, you have some time to look at questions 11 to 15."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 15."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lib",
+      "text": "Good evening, everyone, and welcome to Westbury Central Library. My name's Helen, and I'm going to tell you a little about the building and the services we offer before we take a short walk around."
+    },
+    {
+      "s": "lib",
+      "text": "Many people think this building was always a library, but in fact it was built in the eighteen-nineties as the city's main post office. When the post office moved out about twenty years ago, the building stood empty for a long time, until the council decided to turn it into the new library.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "lib",
+      "text": "The work took nearly three years. The architects wanted to keep as much of the original building as possible, so the beautiful stone front and the old clock tower have been restored. The part that's completely new is the glass roof over the central hall, which lets in a great deal of natural light.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "lib",
+      "text": "Now, as members, you can borrow up to twelve items at a time. That includes books, DVDs and audiobooks. Most items can be kept for three weeks, and you can renew them online as long as nobody else has reserved them.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "lib",
+      "text": "We don't charge fines for books that are returned late anymore. We found that fines were stopping people, especially families, from coming back to the library. However, if an item is lost or damaged, you will be asked to pay for a replacement.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "s": "lib",
+      "text": "Opening hours are nine till eight from Monday to Friday, and nine till five on Saturdays. We used to close on Sundays, but from next month we'll be open on Sunday afternoons as well, from twelve until four, which a lot of you asked for.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 16 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lib",
+      "text": "So, let me tell you where everything is. We're standing now in the central hall on the ground floor. The children's library is just through those doors on your left, also on the ground floor, so parents with pushchairs don't have to use the lift.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "lib",
+      "text": "Up on the first floor you'll find the adult fiction and non-fiction, and also the quiet study room. That room is for silent study only, so no phones or conversations, please.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "lib",
+      "text": "The computers used to be on the first floor too, but we've moved them up to the second floor, where there's more space. There are forty computers there, and you can book one for up to two hours a day.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "lib",
+      "text": "The local history collection, which includes old maps, photographs and newspapers going back two hundred years, is kept in the basement, because the documents need to be stored at a constant temperature.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "lib",
+      "text": "And finally, the café. A lot of visitors expect to find it on the ground floor, but it's actually right at the top of the building, on the second floor, and it has wonderful views across the city. It's well worth a visit.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "lib",
+      "text": "Right, if you'd all like to follow me, we'll start with the children's library."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 15,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 11,
+          "text": "Before it became a library, the building was",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "a school."
+            },
+            {
+              "key": "B",
+              "text": "a town hall."
+            },
+            {
+              "key": "C",
+              "text": "a post office."
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Which part of the building is new?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "the glass roof"
+            },
+            {
+              "key": "B",
+              "text": "the stone front"
+            },
+            {
+              "key": "C",
+              "text": "the clock tower"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "How many items can members borrow at one time?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "three"
+            },
+            {
+              "key": "B",
+              "text": "twelve"
+            },
+            {
+              "key": "C",
+              "text": "twenty"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What does the librarian say about late returns?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Members no longer have to pay a fine."
+            },
+            {
+              "key": "B",
+              "text": "Fines are lower for families."
+            },
+            {
+              "key": "C",
+              "text": "Items must be renewed in person."
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "text": "What change will be made to the opening hours next month?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "The library will open earlier on weekdays."
+            },
+            {
+              "key": "B",
+              "text": "The library will stay open later on Saturdays."
+            },
+            {
+              "key": "C",
+              "text": "The library will open on Sunday afternoons."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 16,
+      "endNumber": 20,
+      "instructions": "Where in the library is each of the following? Choose the correct letter, A–D, next to questions 16–20. You may use any letter more than once.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "basement"
+        },
+        {
+          "key": "B",
+          "text": "ground floor"
+        },
+        {
+          "key": "C",
+          "text": "first floor"
+        },
+        {
+          "key": "D",
+          "text": "second floor"
+        }
+      ],
+      "questions": [
+        {
+          "number": 16,
+          "text": "children's library",
+          "answer": "B"
+        },
+        {
+          "number": 17,
+          "text": "quiet study room",
+          "answer": "C"
+        },
+        {
+          "number": 18,
+          "text": "computers",
+          "answer": "D"
+        },
+        {
+          "number": 19,
+          "text": "local history collection",
+          "answer": "A"
+        },
+        {
+          "number": 20,
+          "text": "café",
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}
