@@ -1,0 +1,355 @@
+{
+  "test": {
+    "title": "Listening Test 2",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 21,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Writing up a river field trip",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test02/part3.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "leah": {
+      "name": "Leah",
+      "voice": "bf_emma",
+      "lang": "en-gb"
+    },
+    "ravi": {
+      "name": "Ravi",
+      "voice": "am_michael",
+      "lang": "en-us"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two geography students, Leah and Ravi, talking about the report they are writing on a field trip. First, you have some time to look at questions 21 to 25."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 25."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "leah",
+      "text": "Shall we start by sorting out the introduction, Ravi? I think we need to make the aim of the trip much clearer."
+    },
+    {
+      "s": "ravi",
+      "text": "Agreed. Some people in our group thought we were there to test the water quality, because we took those samples at the end."
+    },
+    {
+      "s": "leah",
+      "text": "But that was just extra. The main point was to measure how fast the river was flowing at different points along its course, and compare them.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "ravi",
+      "text": "Right. We should say that in the first sentence."
+    },
+    {
+      "s": "leah",
+      "text": "And we need to explain what went wrong at the second site."
+    },
+    {
+      "s": "ravi",
+      "text": "Yes. Our equipment was fine there, and the farmer had moved the cows, so we could get to the bank easily. The trouble was that the water was too deep for us to wade in safely, so we had to take measurements from the bridge instead.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "leah",
+      "text": "Exactly. Now, I had a look at Dr Shaw's comments on our draft. She said the photographs were fine, and our references are OK too. What she really wants is more discussion of the errors in our measurements and how they might have affected the results.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "ravi",
+      "text": "That makes sense. Speaking of results, ours were quite different from last year's group, weren't they?"
+    },
+    {
+      "s": "leah",
+      "text": "They were. At first I thought it was because they used different equipment, but it was exactly the same. And they went in the same month as us. I think it's because there'd been heavy rain the week before our visit, so there was much more water in the river.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "ravi",
+      "text": "Yes, that must be it. What did you think was the most interesting thing we found?"
+    },
+    {
+      "s": "leah",
+      "text": "I expected the river to get wider as it went downstream, and it did, but that wasn't surprising. For me, it was how much faster the water moved on the outside of the bends compared with the inside.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "ravi",
+      "text": "Me too. And it explains why the bank is being worn away there."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 26 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 26 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "ravi",
+      "text": "So, how shall we divide up the rest of the work?"
+    },
+    {
+      "s": "leah",
+      "text": "Well, you're much better at drawing than me. Could you do the maps of the three sites?"
+    },
+    {
+      "s": "ravi",
+      "text": "Sure, I'll do the maps.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "ravi",
+      "text": "Then you could write the introduction, since you've already got some ideas for it."
+    },
+    {
+      "s": "leah",
+      "text": "Fine, I'll write the introduction.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "leah",
+      "text": "What about the calculations? I'm a bit worried that we made a mistake with the flow speeds."
+    },
+    {
+      "s": "ravi",
+      "text": "I think we should both check them, separately, and then compare. That's the safest way.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "leah",
+      "text": "Good idea. Someone also needs to email Dr Shaw to ask if we can have an extra week."
+    },
+    {
+      "s": "ravi",
+      "text": "Could you do that? You've been in touch with her already."
+    },
+    {
+      "s": "leah",
+      "text": "OK, I'll contact her this afternoon.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "leah",
+      "text": "And the slides for the presentation?"
+    },
+    {
+      "s": "ravi",
+      "text": "Leave them to me. I've made lots of slides for other courses.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "leah",
+      "text": "Great. Thanks, Ravi."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 25,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 21,
+          "text": "What was the main aim of the field trip?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "to test the quality of the water"
+            },
+            {
+              "key": "B",
+              "text": "to compare the speed of the river at different points"
+            },
+            {
+              "key": "C",
+              "text": "to study flood defences"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "What problem did the students have at the second site?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Some equipment was broken."
+            },
+            {
+              "key": "B",
+              "text": "Animals blocked the way to the river."
+            },
+            {
+              "key": "C",
+              "text": "The water was too deep to stand in."
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "What does Dr Shaw want the students to add to their report?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "more photographs"
+            },
+            {
+              "key": "B",
+              "text": "more discussion of measurement errors"
+            },
+            {
+              "key": "C",
+              "text": "more references"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "Why were the students' results different from last year's?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "There had been heavy rain."
+            },
+            {
+              "key": "B",
+              "text": "They used different equipment."
+            },
+            {
+              "key": "C",
+              "text": "They went at a different time of year."
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "What did Leah find most interesting?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "how the river became wider downstream"
+            },
+            {
+              "key": "B",
+              "text": "how much the bank had been worn away"
+            },
+            {
+              "key": "C",
+              "text": "how the water moved faster on the outside of bends"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 26,
+      "endNumber": 30,
+      "instructions": "Who will do each of the following tasks? Choose the correct letter, A, B or C, next to questions 26–30.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Leah"
+        },
+        {
+          "key": "B",
+          "text": "Ravi"
+        },
+        {
+          "key": "C",
+          "text": "both Leah and Ravi"
+        }
+      ],
+      "questions": [
+        {
+          "number": 26,
+          "text": "draw the maps",
+          "answer": "B"
+        },
+        {
+          "number": 27,
+          "text": "write the introduction",
+          "answer": "A"
+        },
+        {
+          "number": 28,
+          "text": "check the calculations",
+          "answer": "C"
+        },
+        {
+          "number": 29,
+          "text": "contact the tutor",
+          "answer": "A"
+        },
+        {
+          "number": 30,
+          "text": "make the presentation slides",
+          "answer": "B"
+        }
+      ]
+    }
+  ]
+}

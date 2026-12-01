@@ -1,0 +1,27 @@
+{
+  "test": {
+    "title": "Writing Test 5",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 2,
+    "title": "Writing Task 2",
+    "estimatedMinutes": 40,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 250,
+    "suggestedMinutes": 40,
+    "prompt": [
+      "These days, more and more people are choosing to buy second-hand clothes, furniture and electronic devices instead of new ones.",
+      "Why is this happening? Is it a positive or negative development?",
+      "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+    ],
+    "chart": null
+  },
+  "questionGroups": []
+}

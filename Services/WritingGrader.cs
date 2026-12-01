@@ -94,6 +94,14 @@ namespace IELTS_Project.Services
             {
                 // Model grafiği göremez; verisini tablo olarak veriyoruz
                 sb.AppendLine();
+                var kind = chart.Type switch
+                {
+                    "line" => "line graph",
+                    "pie" => "pie charts (one pie per column; values are percentages of each pie)",
+                    "table" => "table",
+                    _ => "bar chart"
+                };
+                sb.AppendLine($"VISUAL TYPE: {kind}");
                 sb.AppendLine($"CHART DATA ({chart.Title}; {chart.YLabel}):");
                 sb.AppendLine("Category | " + string.Join(" | ", chart.Series.Select(s => s.Name)));
                 for (var i = 0; i < chart.Categories.Count; i++)

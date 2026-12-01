@@ -1,0 +1,27 @@
+{
+  "test": {
+    "title": "Writing Test 3",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 2,
+    "title": "Writing Task 2",
+    "estimatedMinutes": 40,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 250,
+    "suggestedMinutes": 40,
+    "prompt": [
+      "In many countries, an increasing number of people now work from home for some or all of the week instead of travelling to an office.",
+      "Do the advantages of this development outweigh the disadvantages?",
+      "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+    ],
+    "chart": null
+  },
+  "questionGroups": []
+}

@@ -1,0 +1,59 @@
+{
+  "test": {
+    "title": "Writing Test 4",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The pie charts below show how the annual budget of the public library in Millbrook was spent in 2010 and 2020.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "pie",
+      "title": "Millbrook Public Library: annual budget by category",
+      "yLabel": "% of total budget",
+      "categories": [
+        "Books and printed materials",
+        "Digital resources",
+        "Staff",
+        "Building and maintenance",
+        "Events and courses"
+      ],
+      "series": [
+        {
+          "name": "2010",
+          "values": [
+            38,
+            6,
+            34,
+            17,
+            5
+          ]
+        },
+        {
+          "name": "2020",
+          "values": [
+            22,
+            21,
+            33,
+            14,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

@@ -1,0 +1,318 @@
+{
+  "test": {
+    "title": "Listening Test 2",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 21,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "Volunteering at Hollins Nature Reserve",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test02/part2.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "guide": {
+      "name": "Warden",
+      "voice": "bm_fable",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear the manager of a nature reserve talking to a group of new volunteers. First, you have some time to look at questions 11 to 15."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 15."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "Good morning, everyone, and welcome to Hollins Nature Reserve. My name's Peter, and I'm the reserve manager. Thank you all for offering to give up some of your time to help us."
+    },
+    {
+      "s": "guide",
+      "text": "Let me start with a little history. A lot of visitors assume that the reserve used to be farmland, because of the fields around it. In fact, for about a hundred years this whole site was a quarry, where stone was dug out for building. When the quarry closed in the nineteen-seventies, nature gradually took over, and the reserve was officially opened twenty years later.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Now, what will you actually be doing? Some of you mentioned that you'd like to lead school groups, and we do have a few of those, mainly in the summer. And we always welcome help with our bird counts. But the job we most urgently need people for is keeping the paths in good condition: clearing branches, repairing steps and so on. We have over twelve kilometres of paths, and that's where most of your time will go.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Before you start any of that, though, there's one thing everyone has to do. You don't need any qualifications, and you don't need to buy special boots, as we can lend you a pair. But every new volunteer must attend a short safety talk, which we run on the first Monday of each month.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "There are a few changes this year that you'll notice. We'd hoped to extend the visitor centre, but that's been put off until next year because of the cost. What we have managed to do is build a tall wooden tower beside the lake, so visitors can watch the birds from above without disturbing them. It's already very popular.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "And finally, a small thank you. Volunteers who give us twenty hours or more in a year get a free place on one of our weekend wildlife courses. I'm afraid we can't offer free parking, as the car park belongs to the council, but the courses are excellent.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 16 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "Let me now tell you a little about the different areas of the reserve."
+    },
+    {
+      "s": "guide",
+      "text": "Starting with the lake. Last year we laid a new flat path all the way round it, with a firm surface, so people using wheelchairs can now get to every part of the lake shore. We did think about adding picnic tables there too, but we decided they would attract too much litter.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Next to the lake is the wildflower meadow. This is where skylarks build their nests on the ground, so we close it completely between April and the end of July. Please make sure visitors don't climb over the gate during those months.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Then there's the north woodland. Some of you may remember that a storm brought down many of the trees there three years ago. Since then, we've planted more than two thousand young oak and birch trees, so it looks rather different now.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "The reed beds are at the far end of the lake. Early in the morning you can often see herons and even otters there, so it's the area where you'll find the most people with cameras, sometimes waiting for hours to get the perfect picture.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "And lastly, the old quarry cliffs. They're the most spectacular part of the reserve, but the rock can be unstable, so visitors aren't allowed to go there on their own. We take small groups up on guided walks twice a week.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Right, if there are no questions, let's go and get you some boots."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 15,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 11,
+          "text": "Before it became a nature reserve, the site was",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "farmland."
+            },
+            {
+              "key": "B",
+              "text": "a quarry."
+            },
+            {
+              "key": "C",
+              "text": "an airfield."
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Volunteers are most needed to",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "lead school groups."
+            },
+            {
+              "key": "B",
+              "text": "count birds."
+            },
+            {
+              "key": "C",
+              "text": "look after the paths."
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Before starting work, all new volunteers must",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "attend a safety talk."
+            },
+            {
+              "key": "B",
+              "text": "buy suitable boots."
+            },
+            {
+              "key": "C",
+              "text": "get a qualification."
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What is new at the reserve this year?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "a larger visitor centre"
+            },
+            {
+              "key": "B",
+              "text": "a café by the lake"
+            },
+            {
+              "key": "C",
+              "text": "a tower for watching birds"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "text": "Volunteers who work at least twenty hours a year receive",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "free parking."
+            },
+            {
+              "key": "B",
+              "text": "a free place on a course."
+            },
+            {
+              "key": "C",
+              "text": "a discount in the shop."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 16,
+      "endNumber": 20,
+      "instructions": "What does the speaker say about each area of the reserve? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 16–20.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "is closed to visitors for part of the year"
+        },
+        {
+          "key": "B",
+          "text": "can only be visited with a guide"
+        },
+        {
+          "key": "C",
+          "text": "has recently been replanted"
+        },
+        {
+          "key": "D",
+          "text": "is suitable for wheelchair users"
+        },
+        {
+          "key": "E",
+          "text": "has a new picnic area"
+        },
+        {
+          "key": "F",
+          "text": "is popular with photographers"
+        },
+        {
+          "key": "G",
+          "text": "is the oldest part of the reserve"
+        }
+      ],
+      "questions": [
+        {
+          "number": 16,
+          "text": "the lake",
+          "answer": "D"
+        },
+        {
+          "number": 17,
+          "text": "the wildflower meadow",
+          "answer": "A"
+        },
+        {
+          "number": 18,
+          "text": "the north woodland",
+          "answer": "C"
+        },
+        {
+          "number": 19,
+          "text": "the reed beds",
+          "answer": "F"
+        },
+        {
+          "number": 20,
+          "text": "the quarry cliffs",
+          "answer": "B"
+        }
+      ]
+    }
+  ]
+}

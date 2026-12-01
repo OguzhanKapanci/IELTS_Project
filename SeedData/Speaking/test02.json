@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 2",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 2",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Emma",
+    "part1": {
+      "topics": [
+        {
+          "name": "Work or studies",
+          "intro": "Let's talk about what you do.",
+          "questions": [
+            "Do you work or are you a student?",
+            "What do you enjoy most about your work or your studies?",
+            "Is there anything you find difficult about it?",
+            "What would you like to do in the future?"
+          ]
+        },
+        {
+          "name": "Music",
+          "intro": "Now let's talk about music.",
+          "questions": [
+            "What kind of music do you usually listen to?",
+            "Did you learn to play a musical instrument as a child?",
+            "Do you prefer listening to music alone or with friends?"
+          ]
+        },
+        {
+          "name": "Mornings",
+          "intro": "Let's move on to talk about mornings.",
+          "questions": [
+            "What do you usually do in the morning?",
+            "Has your morning routine changed since you were younger?",
+            "Are you more productive in the morning or in the evening?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a place you visited that you would like to go back to.",
+      "points": [
+        "where the place is",
+        "when you went there and who you went with",
+        "what you did there"
+      ],
+      "ending": "and explain why you would like to go back.",
+      "roundingOff": "Do you usually prefer visiting new places or going back to places you know?"
+    },
+    "part3": {
+      "theme": "travel and tourism",
+      "questions": [
+        "Why do you think people enjoy travelling to other countries?",
+        "Is it better to travel with a tour group or independently?",
+        "What problems can large numbers of tourists cause for local people?",
+        "Should popular tourist sites limit the number of visitors each day?",
+        "How has the internet changed the way people plan their holidays?",
+        "Do you think people learn more from travelling or from reading about other places?",
+        "Why do some people prefer to go on holiday in their own country?",
+        "How might tourism change in the next few decades?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

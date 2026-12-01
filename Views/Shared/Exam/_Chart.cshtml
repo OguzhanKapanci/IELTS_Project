@@ -1,100 +1,224 @@
 @model ChartDef
 @using System.Globalization
 @*
-    Writing Task 1 grafiği: veriden SVG gruplu sütun grafik çizer.
-    Renkler chart.css'teki değişkenlerden gelir (gece moduna uyar).
+    Writing Task 1 görseli. Veriden SVG çizer; renkler chart.css'teki değişkenlerden gelir (gece moduna uyar).
+    Türler (Type):
+      "bar"   : gruplu sütun grafik (Categories x ekseninde, her Series bir renk)
+      "line"  : çizgi grafik (Categories x ekseninde, her Series bir çizgi)
+      "pie"   : pasta grafikler (her Series bir pasta; Categories dilimler, değerler yüzde)
+      "table" : tablo (Categories satırlar, Series sütunlar)
 *@
 @{
-    const double W = 640, H = 380;
-    const double Left = 56, Right = 16, Top = 20, Bottom = 70;
-    double plotW = W - Left - Right, plotH = H - Top - Bottom;
+    var type = (Model.Type ?? "bar").ToLowerInvariant();
 
+    const double W = 640;
+    const double Left = 56, Right = 16, Top = 20;
+    string F(double v) => v.ToString("0.##", CultureInfo.InvariantCulture);
+
+    // SVG <text> etiketi Razor'ın kendi <text> etiketiyle karıştığı için bu yardımcıyla yazılır
+    Microsoft.AspNetCore.Html.IHtmlContent T(double x, double y, string content, string anchor = "start", string cls = "chart-text")
+        => Html.Raw($"<text class=\"{cls}\" x=\"{F(x)}\" y=\"{F(y)}\" text-anchor=\"{anchor}\">{System.Net.WebUtility.HtmlEncode(content)}</text>");
+
+    // Açıklama (legend): sığmayınca alt satıra geçer. Her öğe: (etiket, renk sınıfı)
+    var legendItems = type == "pie"
+        ? Model.Categories.Select((c, i) => (Label: c, Index: i)).ToList()
+        : Model.Series.Select((s, i) => (Label: s.Name, Index: i)).ToList();
+    var legendPos = new List<(double X, double Y)>();
+    {
+        double lx = Left, ly = 0;
+        foreach (var item in legendItems)
+        {
+            var w = 30 + item.Label.Length * 7.2;
+            if (lx + w > W - Right && lx > Left) { lx = Left; ly += 22; }
+            legendPos.Add((lx, ly));
+            lx += w;
+        }
+    }
+    double legendH = legendPos.Count == 0 ? 0 : legendPos.Max(p => p.Y) + 22;
+
+    // Sütun ve çizgi grafiklerin ortak ekseni
+    double plotH = 290, Bottom = 46 + legendH, H = Top + plotH + Bottom;
+    double plotW = W - Left - Right;
     var max = Model.Series.SelectMany(s => s.Values).DefaultIfEmpty(1).Max();
-
-    // Eksen için "yuvarlak" bir adım seç: 1, 2, 2.5, 5 x 10^n
-    double rawStep = max / 5;
+    double rawStep = Math.Max(max, 1) / 5;
     double mag = Math.Pow(10, Math.Floor(Math.Log10(rawStep)));
     double step = new[] { 1, 2, 2.5, 5, 10 }.Select(m => m * mag).First(s => s >= rawStep);
     double top = Math.Ceiling(max / step) * step;
     int ticks = (int)Math.Round(top / step);
-
-    double groupW = plotW / Model.Categories.Count;
-    double barW = groupW * 0.72 / Model.Series.Count;
-    double groupPad = groupW * 0.14;
-
-    string F(double v) => v.ToString("0.##", CultureInfo.InvariantCulture);
-
-    // SVG <text> etiketi Razor'ın kendi <text> etiketiyle karıştığı için döngülerde bu yardımcıyla yazılır
-    Microsoft.AspNetCore.Html.IHtmlContent T(double x, double y, string content, string anchor = "start", string cls = "chart-text")
-        => Html.Raw($"<text class=\"{cls}\" x=\"{F(x)}\" y=\"{F(y)}\" text-anchor=\"{anchor}\">{System.Net.WebUtility.HtmlEncode(content)}</text>");
     double Y(double v) => Top + plotH - v / top * plotH;
+
+    // Pasta grafik ölçüleri
+    double pieR = Model.Series.Count > 1 ? 112 : 140;
+    double pieTop = 40;
+    double pieH = pieTop + pieR * 2 + 24 + legendH;
 }
 
-<figure class="chart" aria-label="@Model.Title">
+<figure class="chart chart-@type" aria-label="@Model.Title">
     <figcaption class="chart-title">@Model.Title</figcaption>
 
-    <svg viewBox="0 0 @F(W) @F(H)" role="img" aria-hidden="true">
-        @* Yatay çizgiler ve değerler *@
-        @for (var i = 0; i <= ticks; i++)
-        {
-            var v = i * step;
-            <line class="chart-grid" x1="@F(Left)" x2="@F(W - Right)" y1="@F(Y(v))" y2="@F(Y(v))" />
-            @T(Left - 8, Y(v) + 4, F(v), "end")
-        }
-
-        @* Y ekseni başlığı *@
-        <text class="chart-text" transform="translate(14 @F(Top + plotH / 2)) rotate(-90)" text-anchor="middle">@Model.YLabel</text>
-
-        @* Sütunlar *@
-        @for (var c = 0; c < Model.Categories.Count; c++)
-        {
-            var gx = Left + c * groupW + groupPad;
-            for (var s = 0; s < Model.Series.Count; s++)
+    @if (type == "table")
+    {
+        <div class="chart-table-wrap">
+            <table class="chart-table">
+                <thead>
+                    <tr>
+                        <th scope="col"></th>
+                        @foreach (var s in Model.Series)
+                        {
+                            <th scope="col">@s.Name</th>
+                        }
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (var c = 0; c < Model.Categories.Count; c++)
+                    {
+                        <tr>
+                            <th scope="row">@Model.Categories[c]</th>
+                            @foreach (var s in Model.Series)
+                            {
+                                <td>@F(s.Values[c])</td>
+                            }
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+        <p class="chart-note">@Model.YLabel</p>
+    }
+    else if (type == "pie")
+    {
+        <svg viewBox="0 0 @F(W) @F(pieH)" role="img" aria-hidden="true">
+            @for (var s = 0; s < Model.Series.Count; s++)
             {
-                var v = Model.Series[s].Values[c];
-                <rect class="chart-bar s@(s % 4)" x="@F(gx + s * barW)" y="@F(Y(v))" width="@F(barW - 2)" height="@F(Top + plotH - Y(v))" />
-            }
-            @T(Left + c * groupW + groupW / 2, Top + plotH + 18, Model.Categories[c], "middle")
-        }
-
-        <line class="chart-axis" x1="@F(Left)" x2="@F(W - Right)" y1="@F(Top + plotH)" y2="@F(Top + plotH)" />
-
-        @* Açıklama (legend) *@
-        @{
-            double lx = Left;
-            double ly = H - 18;
-        }
-        @for (var s = 0; s < Model.Series.Count; s++)
-        {
-            <rect class="chart-bar s@(s % 4)" x="@F(lx)" y="@F(ly - 10)" width="12" height="12" />
-            @T(lx + 18, ly, Model.Series[s].Name, "start", "chart-text chart-legend")
-            lx += 30 + Model.Series[s].Name.Length * 7.2;
-        }
-    </svg>
-
-    @* Ekran okuyucular için aynı veri tablo halinde *@
-    <table class="visually-hidden">
-        <caption>@Model.Title (@Model.YLabel)</caption>
-        <thead>
-            <tr>
-                <th scope="col"></th>
-                @foreach (var s in Model.Series)
+                var cx = W / Model.Series.Count * (s + 0.5);
+                var cy = pieTop + pieR;
+                var total = Model.Series[s].Values.Sum();
+                double angle = -Math.PI / 2; // 12 yönünden başla, saat yönünde
+                @T(cx, 22, Model.Series[s].Name, "middle", "chart-text chart-pie-name")
+                for (var c = 0; c < Model.Categories.Count; c++)
                 {
-                    <th scope="col">@s.Name</th>
+                    var v = Model.Series[s].Values[c];
+                    if (v <= 0) continue;
+                    var sweep = v / total * Math.PI * 2;
+                    var a2 = angle + sweep;
+                    var x1 = cx + pieR * Math.Cos(angle); var y1 = cy + pieR * Math.Sin(angle);
+                    var x2 = cx + pieR * Math.Cos(a2); var y2 = cy + pieR * Math.Sin(a2);
+                    var large = sweep > Math.PI ? 1 : 0;
+                    <path class="chart-slice s@(c % 6)" d="M @F(cx) @F(cy) L @F(x1) @F(y1) A @F(pieR) @F(pieR) 0 @large 1 @F(x2) @F(y2) Z" />
+                    var mid = angle + sweep / 2;
+                    @T(cx + pieR * 0.66 * Math.Cos(mid), cy + pieR * 0.66 * Math.Sin(mid) + 4, F(v) + "%", "middle", "chart-text chart-pie-label")
+                    angle = a2;
                 }
-            </tr>
-        </thead>
-        <tbody>
-            @for (var c = 0; c < Model.Categories.Count; c++)
+            }
+
+            @for (var i = 0; i < legendItems.Count; i++)
             {
+                var (lx, ly) = legendPos[i];
+                var y = pieTop + pieR * 2 + 30 + ly;
+                <rect class="chart-slice s@(legendItems[i].Index % 6)" x="@F(lx)" y="@F(y - 10)" width="12" height="12" />
+                @T(lx + 18, y, legendItems[i].Label, "start", "chart-text chart-legend")
+            }
+        </svg>
+    }
+    else
+    {
+        <svg viewBox="0 0 @F(W) @F(H)" role="img" aria-hidden="true">
+            @* Yatay çizgiler ve değerler *@
+            @for (var i = 0; i <= ticks; i++)
+            {
+                var v = i * step;
+                <line class="chart-grid" x1="@F(Left)" x2="@F(W - Right)" y1="@F(Y(v))" y2="@F(Y(v))" />
+                @T(Left - 8, Y(v) + 4, F(v), "end")
+            }
+
+            @* Y ekseni başlığı *@
+            <text class="chart-text" transform="translate(14 @F(Top + plotH / 2)) rotate(-90)" text-anchor="middle">@Model.YLabel</text>
+
+            @if (type == "line")
+            {
+                // Noktalar kenarlara yapışmasın diye iki yanda boşluk
+                double pad = 24;
+                double X(int c) => Model.Categories.Count == 1
+                    ? Left + plotW / 2
+                    : Left + pad + c * (plotW - 2 * pad) / (Model.Categories.Count - 1);
+
+                for (var c = 0; c < Model.Categories.Count; c++)
+                {
+                    @T(X(c), Top + plotH + 18, Model.Categories[c], "middle")
+                }
+                for (var s = 0; s < Model.Series.Count; s++)
+                {
+                    var pts = string.Join(" ", Model.Series[s].Values.Select((v, c) => F(X(c)) + "," + F(Y(v))));
+                    <polyline class="chart-line s@(s % 6)" points="@pts" />
+                    for (var c = 0; c < Model.Series[s].Values.Count; c++)
+                    {
+                        <circle class="chart-dot s@(s % 6)" cx="@F(X(c))" cy="@F(Y(Model.Series[s].Values[c]))" r="3.5" />
+                    }
+                }
+            }
+            else
+            {
+                double groupW = plotW / Model.Categories.Count;
+                double barW = groupW * 0.72 / Model.Series.Count;
+                double groupPad = groupW * 0.14;
+                for (var c = 0; c < Model.Categories.Count; c++)
+                {
+                    var gx = Left + c * groupW + groupPad;
+                    for (var s = 0; s < Model.Series.Count; s++)
+                    {
+                        var v = Model.Series[s].Values[c];
+                        <rect class="chart-bar s@(s % 6)" x="@F(gx + s * barW)" y="@F(Y(v))" width="@F(barW - 2)" height="@F(Top + plotH - Y(v))" />
+                    }
+                    @T(Left + c * groupW + groupW / 2, Top + plotH + 18, Model.Categories[c], "middle")
+                }
+            }
+
+            <line class="chart-axis" x1="@F(Left)" x2="@F(W - Right)" y1="@F(Top + plotH)" y2="@F(Top + plotH)" />
+
+            @* Açıklama (legend) *@
+            @for (var i = 0; i < legendItems.Count; i++)
+            {
+                var (lx, ly) = legendPos[i];
+                var y = Top + plotH + 46 + ly;
+                if (type == "line")
+                {
+                    <line class="chart-line s@(legendItems[i].Index % 6)" x1="@F(lx)" x2="@F(lx + 14)" y1="@F(y - 4)" y2="@F(y - 4)" />
+                }
+                else
+                {
+                    <rect class="chart-bar s@(legendItems[i].Index % 6)" x="@F(lx)" y="@F(y - 10)" width="12" height="12" />
+                }
+                @T(lx + 18, y, legendItems[i].Label, "start", "chart-text chart-legend")
+            }
+        </svg>
+    }
+
+    @if (type != "table")
+    {
+        @* Ekran okuyucular için aynı veri tablo halinde *@
+        <table class="visually-hidden">
+            <caption>@Model.Title (@Model.YLabel)</caption>
+            <thead>
                 <tr>
-                    <th scope="row">@Model.Categories[c]</th>
+                    <th scope="col"></th>
                     @foreach (var s in Model.Series)
                     {
-                        <td>@F(s.Values[c])</td>
+                        <th scope="col">@s.Name</th>
                     }
                 </tr>
-            }
-        </tbody>
-    </table>
+            </thead>
+            <tbody>
+                @for (var c = 0; c < Model.Categories.Count; c++)
+                {
+                    <tr>
+                        <th scope="row">@Model.Categories[c]</th>
+                        @foreach (var s in Model.Series)
+                        {
+                            <td>@F(s.Values[c])</td>
+                        }
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
 </figure>

@@ -1,0 +1,152 @@
+{
+  "test": {
+    "title": "Academic Reading Test 2",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Reclaiming the Dark",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "For almost all of human history, people could look up on a clear night and see thousands of stars, along with the pale band of the Milky Way stretching across the sky. That experience is now becoming rare. Scientists estimate that more than eighty per cent of the world's population lives under skies affected by artificial light, and in Europe and North America the figure is closer to ninety-nine per cent. A child born in a large city today may grow up without ever seeing the Milky Way at all."
+      },
+      {
+        "label": "B",
+        "text": "Astronomers were the first to raise the alarm. In the early twentieth century, observatories were often built close to universities in or near cities, but as street lighting spread, many found that faint stars and galaxies became impossible to study. Several major telescopes were eventually moved to remote mountain tops, far from any town, and some older city observatories are now used only for public education rather than for research."
+      },
+      {
+        "label": "C",
+        "text": "It is now clear that the effects of artificial light reach far beyond astronomy. Many animals depend on natural patterns of light and darkness. Newly hatched sea turtles, for instance, find their way to the ocean by moving towards the brightest horizon, which on an undeveloped beach is the sky above the sea. Where hotels and roads are brightly lit, the young turtles may crawl inland instead. Migrating birds, which often navigate at night, can become confused by illuminated buildings, and millions are thought to die every year after flying into them."
+      },
+      {
+        "label": "D",
+        "text": "Humans are affected as well. Exposure to bright light in the evening reduces the production of melatonin, a hormone that helps to regulate sleep. Some studies have linked high levels of outdoor light at night with poorer sleep, although researchers point out that the screens of phones, computers and televisions are likely to have a much stronger effect than street lights."
+      },
+      {
+        "label": "E",
+        "text": "Ironically, a great deal of outdoor lighting does not even achieve its purpose. Engineers estimate that in many countries around a third of the light from street lamps is wasted because it shines upwards or sideways rather than onto the ground. Lamps that are too bright can also produce glare, which makes it harder, not easier, for drivers to see. The belief that more light always means greater safety is widespread, but the evidence that brighter streets reduce crime is mixed."
+      },
+      {
+        "label": "F",
+        "text": "The switch to LED street lighting, which began in many cities around 2010, has had complicated results. LEDs use far less electricity than the sodium lamps they replaced, so local councils have saved large sums of money. However, because the new lamps are cheaper to run, some areas have simply installed more of them. In addition, the bluish-white light of early LED models scatters more widely in the atmosphere than the orange glow of older lamps, which makes the night sky appear even brighter."
+      },
+      {
+        "label": "G",
+        "text": "A growing number of communities are now trying to reverse the trend. Since the first 'dark sky place' was recognised in 2001, more than two hundred parks, reserves and towns around the world have been officially certified for protecting their night skies. Typical measures include fitting shields that direct light downwards, choosing warmer colours of light, and dimming or switching off lamps late at night when streets are empty. In some of these places the night sky has become an attraction in its own right, bringing visitors to rural areas outside the main holiday season."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "In Europe and North America, nearly everyone lives under skies affected by artificial light.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 2,
+          "text": "Some observatories in cities are no longer used for scientific research.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 3,
+          "text": "Sea turtles only lay their eggs on beaches that are completely dark.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 4,
+          "text": "Researchers believe street lights disturb sleep more than electronic screens do.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 5,
+          "text": "Studies have clearly shown that brighter streets lead to less crime.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 6,
+          "text": "LED street lamps need to be replaced less often than sodium lamps.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 13,
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 7,
+          "text": "Several large telescopes were moved to the tops of remote ________.",
+          "answer": "mountains",
+          "acceptedAnswers": [
+            "mountains",
+            "mountain"
+          ]
+        },
+        {
+          "number": 8,
+          "text": "On undeveloped beaches, young turtles move towards the brightest ________.",
+          "answer": "horizon"
+        },
+        {
+          "number": 9,
+          "text": "Bright light in the evening reduces the body's production of ________.",
+          "answer": "melatonin"
+        },
+        {
+          "number": 10,
+          "text": "Street lamps that are too bright can cause ________, which makes it harder for drivers to see.",
+          "answer": "glare"
+        },
+        {
+          "number": 11,
+          "text": "Councils have saved money because LEDs use much less ________.",
+          "answer": "electricity"
+        },
+        {
+          "number": 12,
+          "text": "In dark sky places, shields are fitted so that lamps direct their light ________.",
+          "answer": "downwards",
+          "acceptedAnswers": [
+            "downwards",
+            "downward",
+            "down"
+          ]
+        },
+        {
+          "number": 13,
+          "text": "In some dark sky places, the night sky brings ________ to rural areas outside the main holiday season.",
+          "answer": "visitors",
+          "acceptedAnswers": [
+            "visitors",
+            "tourists"
+          ]
+        }
+      ]
+    }
+  ]
+}

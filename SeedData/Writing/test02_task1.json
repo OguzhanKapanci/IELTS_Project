@@ -1,0 +1,79 @@
+{
+  "test": {
+    "title": "Writing Test 2",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The line graph below shows the average number of minutes per day that adults in one country spent on four leisure activities between 2000 and 2020.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "line",
+      "title": "Average daily time spent on leisure activities, 2000–2020",
+      "yLabel": "Minutes per day",
+      "categories": [
+        "2000",
+        "2005",
+        "2010",
+        "2015",
+        "2020"
+      ],
+      "series": [
+        {
+          "name": "Watching TV",
+          "values": [
+            168,
+            161,
+            150,
+            132,
+            118
+          ]
+        },
+        {
+          "name": "Using social media",
+          "values": [
+            5,
+            18,
+            44,
+            78,
+            96
+          ]
+        },
+        {
+          "name": "Reading",
+          "values": [
+            34,
+            31,
+            27,
+            24,
+            22
+          ]
+        },
+        {
+          "name": "Exercising",
+          "values": [
+            21,
+            22,
+            25,
+            29,
+            33
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

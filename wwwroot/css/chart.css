@@ -1,10 +1,13 @@
 /* Writing Task 1 grafikleri (sınav ekranı ve sonuç sayfası ortak) */
 
 .chart {
+    position: relative; /* görünmez veri tablosu bu kutunun içinde kalsın (yoksa sayfa uzayıp kayıyordu) */
     --c-1: #bd8274;
     --c-2: #1e180d;
     --c-3: #dfbd9c;
     --c-4: #8f5a4c;
+    --c-5: #7a8a6a;
+    --c-6: #c9a15a;
     --c-text: #5e5245;
     --c-grid: #eadcc6;
     --c-axis: #1e180d;
@@ -20,6 +23,8 @@
     --c-2: #ece5d8;
     --c-3: #7d6a52;
     --c-4: #dfbd9c;
+    --c-5: #9aab88;
+    --c-6: #d9b46a;
     --c-text: #a89f91;
     --c-grid: #2a2824;
     --c-axis: #a89f91;
@@ -51,16 +56,110 @@
 
 .chart-legend { font-size: 12.5px; }
 
-.chart-bar.s0 { fill: var(--c-1); }
-.chart-bar.s1 { fill: var(--c-2); }
-.chart-bar.s2 { fill: var(--c-3); }
-.chart-bar.s3 { fill: var(--c-4); }
+.chart-bar.s0, .chart-slice.s0 { fill: var(--c-1); }
+.chart-bar.s1, .chart-slice.s1 { fill: var(--c-2); }
+.chart-bar.s2, .chart-slice.s2 { fill: var(--c-3); }
+.chart-bar.s3, .chart-slice.s3 { fill: var(--c-4); }
+.chart-bar.s4, .chart-slice.s4 { fill: var(--c-5); }
+.chart-bar.s5, .chart-slice.s5 { fill: var(--c-6); }
+
+/* Çizgi grafik */
+.chart-line {
+    fill: none;
+    stroke-width: 2.5;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+}
+
+.chart-line.s0 { stroke: var(--c-1); }
+.chart-line.s1 { stroke: var(--c-2); }
+.chart-line.s2 { stroke: var(--c-3); stroke-dasharray: 7 4; }
+.chart-line.s3 { stroke: var(--c-4); stroke-dasharray: 2 4; }
+.chart-line.s4 { stroke: var(--c-5); }
+.chart-line.s5 { stroke: var(--c-6); }
+
+.chart-dot.s0 { fill: var(--c-1); }
+.chart-dot.s1 { fill: var(--c-2); }
+.chart-dot.s2 { fill: var(--c-3); }
+.chart-dot.s3 { fill: var(--c-4); }
+.chart-dot.s4 { fill: var(--c-5); }
+.chart-dot.s5 { fill: var(--c-6); }
+
+/* Pasta grafik: dilim kenarları ayrılsın, yüzdeler her renkte okunsun */
+.chart-slice {
+    stroke: #fff;
+    stroke-width: 1.5;
+}
+
+[data-theme="dark"] .chart-slice {
+    stroke: #1b1a17;
+}
+
+.chart-pie-name {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 15px;
+    fill: var(--c-axis);
+}
+
+.chart-pie-label {
+    font-size: 12.5px;
+    font-weight: 600;
+    fill: #1e180d;
+    paint-order: stroke;
+    stroke: rgba(255, 255, 255, .85);
+    stroke-width: 3px;
+}
+
+/* Tablo */
+.chart-table-wrap {
+    overflow-x: auto;
+}
+
+.chart-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Work Sans', system-ui, sans-serif;
+    font-size: .9375rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.chart-table th,
+.chart-table td {
+    padding: .55rem .75rem;
+    border: 1px solid var(--c-grid);
+    text-align: center;
+}
+
+.chart-table thead th {
+    background: color-mix(in srgb, var(--c-3) 30%, transparent);
+    font-weight: 600;
+}
+
+.chart-table tbody th {
+    text-align: left;
+    font-weight: 500;
+}
+
+.chart-note {
+    margin: .625rem 0 0;
+    font-family: 'Work Sans', system-ui, sans-serif;
+    font-size: .875rem;
+    color: var(--c-text);
+    text-align: center;
+}
 
 .visually-hidden {
     position: absolute !important;
+    top: 0;
+    left: 0;
     width: 1px;
     height: 1px;
+    max-height: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
     overflow: hidden;
     clip: rect(0 0 0 0);
+    clip-path: inset(50%);
     white-space: nowrap;
 }

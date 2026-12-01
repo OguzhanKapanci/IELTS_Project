@@ -1,0 +1,243 @@
+{
+  "test": {
+    "title": "Academic Reading Test 2",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "In Praise of Boredom",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Boredom has a poor reputation. It is associated with laziness and restlessness and, in children, with bad behaviour. Many adults now go to considerable lengths to avoid it, filling every spare moment with phones, podcasts and messages. Yet a growing body of research suggests that this unpleasant state may serve a useful purpose, and that by escaping it so efficiently we may be losing something of value."
+      },
+      {
+        "label": "",
+        "text": "Psychologists have long found it difficult to define boredom precisely. One widely used definition describes it as the uncomfortable experience of wanting to be engaged in a satisfying activity but being unable to do so. On this view, boredom is not simply a matter of having nothing to do. A person can be bored while busy, for example when performing a repetitive task at work, and perfectly content while doing nothing at all."
+      },
+      {
+        "label": "",
+        "text": "Why should such a feeling exist? According to the psychologist Dr Ruth Okafor, boredom works in a similar way to hunger or pain. 'It is a signal,' she explains, 'telling us that what we are doing is no longer worth our attention and that we should look for something else.' Without it, Okafor argues, people might continue with unrewarding activities for far too long."
+      },
+      {
+        "label": "",
+        "text": "Some researchers go further and claim that boredom can make people more creative. In one frequently cited experiment led by Dr Martin Hale, a group of volunteers was asked to copy numbers from a telephone directory for fifteen minutes, while a second group went straight to the main task: thinking of as many uses as possible for a pair of plastic cups. Those who had first done the dull copying task produced more ideas, and more unusual ones. Hale's explanation is that when the mind is under-stimulated, it begins to wander, and this daydreaming allows unexpected connections between ideas to be made."
+      },
+      {
+        "label": "",
+        "text": "Not everyone is convinced. Dr Sofia Lindqvist, who has tried to repeat several of these studies, points out that the effects are often small and do not always appear when the experiments are carried out again with larger groups. She also warns that the people who are most likely to feel bored are not usually the most creative; in fact, frequent boredom has been linked with anxiety, overeating and risk-taking. 'Boredom may sometimes push us towards something better,' she says, 'but just as often it pushes us towards something worse.'"
+      },
+      {
+        "label": "",
+        "text": "What seems clearer is that the way people respond to boredom matters more than the feeling itself. Dr Okafor distinguishes between reaching for an instant distraction, such as a phone, and using the moment to reflect or to begin something new. The first removes the discomfort quickly but leaves the underlying problem unchanged; the second takes more effort but is more likely to lead to a genuinely satisfying activity."
+      },
+      {
+        "label": "",
+        "text": "For parents, the research offers some reassurance. The educational researcher Dr Paul Barnes, who has interviewed hundreds of families, believes that children who are allowed to experience some boredom learn to entertain themselves and to develop their own interests. He does not suggest that children should be left with nothing to do for long periods, but he argues that adults do not need to fill every free hour with organised activities. In my view, the same is probably true for adults. A few minutes of boredom on a train or in a queue is unlikely to do us any harm, and it may occasionally lead somewhere interesting."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "In the first paragraph, the writer suggests that many adults",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "do not have enough free time."
+            },
+            {
+              "key": "B",
+              "text": "make a great effort to avoid being bored."
+            },
+            {
+              "key": "C",
+              "text": "are more easily bored than children."
+            },
+            {
+              "key": "D",
+              "text": "use technology in creative ways."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "According to the definition in the second paragraph, boredom",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "only happens when people have nothing to do."
+            },
+            {
+              "key": "B",
+              "text": "is most common in the workplace."
+            },
+            {
+              "key": "C",
+              "text": "can be experienced while a person is busy."
+            },
+            {
+              "key": "D",
+              "text": "is a sign of laziness."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "What was different about the first group of volunteers in Hale's experiment?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "They had more time to complete the main task."
+            },
+            {
+              "key": "B",
+              "text": "They did a dull activity before the main task."
+            },
+            {
+              "key": "C",
+              "text": "They were told to let their minds wander."
+            },
+            {
+              "key": "D",
+              "text": "They worked in pairs rather than alone."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What is Lindqvist's main criticism of research into boredom and creativity?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has mainly been carried out with children."
+            },
+            {
+              "key": "B",
+              "text": "It uses tasks that are not boring enough."
+            },
+            {
+              "key": "C",
+              "text": "It was paid for by technology companies."
+            },
+            {
+              "key": "D",
+              "text": "Its results are not always repeated in larger studies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 31,
+      "endNumber": 35,
+      "instructions": "Do the following statements agree with the views of the writer in Reading Passage 3? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 31,
+          "text": "By avoiding boredom so successfully, people may be missing out on something useful.",
+          "answer": "YES"
+        },
+        {
+          "number": 32,
+          "text": "Boredom is a simple feeling that psychologists can define easily.",
+          "answer": "NO"
+        },
+        {
+          "number": 33,
+          "text": "Mobile phones are the main reason why people feel bored today.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 34,
+          "text": "Adults could also benefit from short periods of boredom.",
+          "answer": "YES"
+        },
+        {
+          "number": 35,
+          "text": "Schools should include periods without activities in the timetable.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Look at the following statements (Questions 36–40) and the list of researchers below. Match each statement with the correct researcher, A–D. You may use any letter more than once.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Ruth Okafor"
+        },
+        {
+          "key": "B",
+          "text": "Martin Hale"
+        },
+        {
+          "key": "C",
+          "text": "Sofia Lindqvist"
+        },
+        {
+          "key": "D",
+          "text": "Paul Barnes"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "Boredom tells us that we should change what we are doing.",
+          "answer": "A"
+        },
+        {
+          "number": 37,
+          "text": "A wandering mind can produce new combinations of ideas.",
+          "answer": "B"
+        },
+        {
+          "number": 38,
+          "text": "Being bored often is connected with harmful behaviour.",
+          "answer": "C"
+        },
+        {
+          "number": 39,
+          "text": "Children who are sometimes bored learn to amuse themselves.",
+          "answer": "D"
+        },
+        {
+          "number": 40,
+          "text": "How people react to boredom is more important than the feeling itself.",
+          "answer": "A"
+        }
+      ]
+    }
+  ]
+}

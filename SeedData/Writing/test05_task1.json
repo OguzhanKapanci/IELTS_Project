@@ -1,0 +1,59 @@
+{
+  "test": {
+    "title": "Writing Test 5",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The bar chart below shows the percentage of people in five age groups in the town of Ashford who used public transport at least three times a week in 2010 and 2020.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "bar",
+      "title": "Regular public transport users in Ashford by age group",
+      "yLabel": "% of age group",
+      "categories": [
+        "16–24",
+        "25–34",
+        "35–49",
+        "50–64",
+        "65 and over"
+      ],
+      "series": [
+        {
+          "name": "2010",
+          "values": [
+            48,
+            35,
+            27,
+            24,
+            31
+          ]
+        },
+        {
+          "name": "2020",
+          "values": [
+            41,
+            38,
+            22,
+            25,
+            43
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

@@ -1,0 +1,232 @@
+{
+  "test": {
+    "title": "Academic Reading Test 2",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "Thinking Inside the Box",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "In April 1956, a converted oil tanker called the Ideal X sailed from Newark, New Jersey, to Houston, Texas, carrying fifty-eight large metal boxes on its deck. The voyage attracted little attention at the time, yet it marked the beginning of a change that would transform world trade. The man behind it, a trucking businessman named Malcom McLean, had grown frustrated by the hours his drivers spent waiting at the docks while goods were unloaded from their lorries and loaded onto ships one item at a time."
+      },
+      {
+        "label": "B",
+        "text": "Before containers, loading a ship was slow, expensive and physically exhausting. Cargo arrived at the docks in sacks, barrels and crates of every size and shape, and teams of dockworkers had to fit each item into the ship's hold like the pieces of a puzzle. A typical cargo ship could spend almost as long in port as it did at sea. Theft was also common: with so many hands touching the goods, a proportion of almost every shipment tended to disappear before it reached its destination."
+      },
+      {
+        "label": "C",
+        "text": "McLean's idea was simple: instead of moving individual items, move the whole box. A container could be packed at a factory, sealed, carried by lorry to the port, lifted onto a ship by crane and, at the other end, placed directly onto a train or another lorry without ever being opened. Early calculations suggested that the cost of loading goods onto a ship fell from almost six dollars per tonne to around sixteen cents."
+      },
+      {
+        "label": "D",
+        "text": "The idea did not spread immediately. Different shipping companies built containers of different sizes, which meant that a box belonging to one firm often could not be lifted by another firm's cranes or stacked on its ships. It was only after international standards were agreed in the late 1960s, fixing the length of containers at twenty or forty feet, that the system could work smoothly between companies and across national borders."
+      },
+      {
+        "label": "E",
+        "text": "The consequences for port cities were dramatic. Container ships needed deep water, large areas of flat land for storing boxes, and good road and rail connections. Many historic docks in city centres could offer none of these, so traffic moved to new terminals, often many kilometres away. In cities such as London and New York, tens of thousands of dock jobs disappeared within two decades, and old warehouse districts fell into decline before eventually being redeveloped as housing and offices."
+      },
+      {
+        "label": "F",
+        "text": "Today, around eighty per cent of world trade by volume travels by sea, and most manufactured goods make at least part of their journey in a container. Transport has become so cheap that it can cost less to ship a product across an ocean than to move it a few hundred kilometres by road. Some economists argue that the container did more to encourage globalisation than any trade agreement, because it allowed companies to make the parts of a product in several different countries and assemble them somewhere else."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_HEADINGS",
+      "startNumber": 14,
+      "endNumber": 19,
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii. There are more headings than paragraphs.",
+      "optionList": [
+        {
+          "key": "i",
+          "text": "A slow start caused by a lack of agreement"
+        },
+        {
+          "key": "ii",
+          "text": "A beginning that few people noticed"
+        },
+        {
+          "key": "iii",
+          "text": "The difficulties of handling cargo by hand"
+        },
+        {
+          "key": "iv",
+          "text": "Why containers became more expensive to build"
+        },
+        {
+          "key": "v",
+          "text": "The impact on traditional port areas"
+        },
+        {
+          "key": "vi",
+          "text": "Moving goods without opening them"
+        },
+        {
+          "key": "vii",
+          "text": "A change with worldwide economic effects"
+        },
+        {
+          "key": "viii",
+          "text": "The decline of road transport"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "Paragraph A",
+          "answer": "ii"
+        },
+        {
+          "number": 15,
+          "text": "Paragraph B",
+          "answer": "iii"
+        },
+        {
+          "number": 16,
+          "text": "Paragraph C",
+          "answer": "vi"
+        },
+        {
+          "number": 17,
+          "text": "Paragraph D",
+          "answer": "i"
+        },
+        {
+          "number": 18,
+          "text": "Paragraph E",
+          "answer": "v"
+        },
+        {
+          "number": 19,
+          "text": "Paragraph F",
+          "answer": "vii"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 20,
+      "endNumber": 22,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 20,
+          "text": "What led Malcom McLean to develop the container system?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "the rising cost of oil tankers"
+            },
+            {
+              "key": "B",
+              "text": "the time his drivers lost at the docks"
+            },
+            {
+              "key": "C",
+              "text": "a request from the government"
+            },
+            {
+              "key": "D",
+              "text": "complaints from dockworkers"
+            }
+          ]
+        },
+        {
+          "number": 21,
+          "text": "According to the writer, before containers were introduced, cargo ships",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "were usually too small for most goods."
+            },
+            {
+              "key": "B",
+              "text": "rarely carried more than one type of cargo."
+            },
+            {
+              "key": "C",
+              "text": "spent a long time being loaded and unloaded."
+            },
+            {
+              "key": "D",
+              "text": "could only sail between a few large ports."
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "What allowed containers to be used successfully between different countries?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "the invention of larger cranes"
+            },
+            {
+              "key": "B",
+              "text": "the building of deeper ports"
+            },
+            {
+              "key": "C",
+              "text": "new international trade agreements"
+            },
+            {
+              "key": "D",
+              "text": "agreement on standard container sizes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 23,
+      "endNumber": 26,
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "options": null,
+      "wordLimit": 2,
+      "questions": [
+        {
+          "number": 23,
+          "text": "Before containers, part of almost every shipment was lost through ________.",
+          "answer": "theft"
+        },
+        {
+          "number": 24,
+          "text": "Container terminals need deep water, flat land and good road and ________ connections.",
+          "answer": "rail"
+        },
+        {
+          "number": 25,
+          "text": "Old warehouse districts in London and New York were later redeveloped as ________ and offices.",
+          "answer": "housing"
+        },
+        {
+          "number": 26,
+          "text": "Some economists believe the container encouraged ________ more than any trade agreement.",
+          "answer": "globalisation",
+          "acceptedAnswers": [
+            "globalisation",
+            "globalization"
+          ]
+        }
+      ]
+    }
+  ]
+}

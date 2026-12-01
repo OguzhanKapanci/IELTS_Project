@@ -1,0 +1,69 @@
+{
+  "test": {
+    "title": "Writing Test 3",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The table below shows the percentage of household waste that was recycled in five cities in 2005, 2012 and 2019.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "table",
+      "title": "Household waste recycled in five cities (%)",
+      "yLabel": "Figures show the percentage of all household waste that was recycled.",
+      "categories": [
+        "Northport",
+        "Eastvale",
+        "Southbridge",
+        "Westmere",
+        "Lakeside"
+      ],
+      "series": [
+        {
+          "name": "2005",
+          "values": [
+            18,
+            25,
+            9,
+            31,
+            14
+          ]
+        },
+        {
+          "name": "2012",
+          "values": [
+            34,
+            31,
+            22,
+            29,
+            15
+          ]
+        },
+        {
+          "name": "2019",
+          "values": [
+            52,
+            36,
+            47,
+            33,
+            19
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}
