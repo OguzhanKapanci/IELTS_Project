@@ -1,0 +1,204 @@
+{
+  "test": {
+    "title": "Listening Test 5",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 21,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 4,
+    "title": "Lecture: how desert animals survive",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test05/part4.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "lec": {
+      "name": "Lecturer",
+      "voice": "bm_fable",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear part of a lecture about how animals survive in deserts. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lec",
+      "text": "Good afternoon. Today we're looking at one of the harshest environments on Earth, the desert, and at the remarkable ways in which animals have adapted to it."
+    },
+    {
+      "s": "lec",
+      "text": "The two main challenges are heat and a lack of water. And the simplest way to deal with heat is to avoid it. Many desert animals are nocturnal, which means they are active at night and rest during the day.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Others spend the hottest hours underground. Just half a metre below the surface, the temperature in a burrow can be twenty degrees lower than on the sand above.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Size and shape matter too. The fennec fox, the smallest fox in the world, has enormous ears. These are not only for hearing. They contain many blood vessels, and they release heat from the body, rather like a radiator.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Now, water. The kangaroo rat of North America is famous because it may never drink water at all in its whole life. It obtains all the water it needs from the seeds it eats, and from the chemical processes in its own body.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Its kidneys are extremely efficient, producing urine that is around five times more concentrated than ours, so very little water is lost.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The camel, of course, is the best-known desert animal. Contrary to popular belief, its hump does not store water. It stores fat, which provides energy when food is scarce.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Camels can lose up to a quarter of their body weight through water loss and survive, whereas a loss of around twelve per cent would be fatal for most mammals. And when water is available, a camel can drink over a hundred litres in about ten minutes.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Some insects have found even more creative solutions. In the Namib Desert, near the coast, there's a beetle that collects water from fog. In the early morning, it stands on top of a sand dune facing the wind, and tiny drops of water gather on its back and run down into its mouth.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Engineers have studied the surface of this beetle's shell in order to design materials that could collect water in dry regions.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Finally, a warning. Many of these adaptations work only within certain limits, and climate change is pushing desert temperatures higher. Researchers in the Mojave Desert have found that some bird species there have declined sharply over the last century, probably because they need more water to keep cool than they can find.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Next week, we'll look at how plants survive in the same conditions. Thank you."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 31,
+          "text": "Many desert animals are ________, so they are active at night",
+          "answer": "nocturnal"
+        },
+        {
+          "number": 32,
+          "text": "Temperatures in a burrow can be ________ degrees lower than on the surface",
+          "answer": "20",
+          "acceptedAnswers": [
+            "20",
+            "twenty"
+          ]
+        },
+        {
+          "number": 33,
+          "text": "The fennec fox's ears release ________ from its body",
+          "answer": "heat"
+        },
+        {
+          "number": 34,
+          "text": "The kangaroo rat gets its water from the ________ it eats",
+          "answer": "seeds",
+          "acceptedAnswers": [
+            "seeds",
+            "seed"
+          ]
+        },
+        {
+          "number": 35,
+          "text": "The kangaroo rat has very efficient ________",
+          "answer": "kidneys",
+          "acceptedAnswers": [
+            "kidneys",
+            "kidney"
+          ]
+        },
+        {
+          "number": 36,
+          "text": "A camel's hump is used to store ________",
+          "answer": "fat"
+        },
+        {
+          "number": 37,
+          "text": "Camels can survive losing a ________ of their body weight",
+          "answer": "quarter"
+        },
+        {
+          "number": 38,
+          "text": "A beetle in the Namib Desert collects water from ________",
+          "answer": "fog"
+        },
+        {
+          "number": 39,
+          "text": "Engineers have studied the beetle's ________",
+          "answer": "shell"
+        },
+        {
+          "number": 40,
+          "text": "Some ________ species in the Mojave Desert have declined",
+          "answer": "bird",
+          "acceptedAnswers": [
+            "bird",
+            "birds"
+          ]
+        }
+      ]
+    }
+  ]
+}

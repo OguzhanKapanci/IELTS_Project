@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 5",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 5",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Emma",
+    "part1": {
+      "topics": [
+        {
+          "name": "Weekends",
+          "intro": "Let's talk about weekends.",
+          "questions": [
+            "What do you usually do at the weekend?",
+            "Do you prefer to spend your weekends at home or going out?",
+            "What did you do last weekend?",
+            "Are your weekends different now from when you were a child?"
+          ]
+        },
+        {
+          "name": "Photographs",
+          "intro": "Now let's talk about photographs.",
+          "questions": [
+            "Do you like taking photographs?",
+            "What kind of photos do you usually take?",
+            "Do you ever print your photos, or do you keep them on your phone?"
+          ]
+        },
+        {
+          "name": "Transport",
+          "intro": "Let's move on to talk about transport.",
+          "questions": [
+            "How do you usually travel to work or school?",
+            "Is public transport good where you live?",
+            "Would you like to own a car in the future?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a time when you helped someone.",
+      "points": [
+        "who you helped",
+        "when and where it happened",
+        "what you did to help"
+      ],
+      "ending": "and explain how you felt about helping this person.",
+      "roundingOff": "Do you often help people in your daily life?"
+    },
+    "part3": {
+      "theme": "helping others and volunteering",
+      "questions": [
+        "Why do some people enjoy helping others more than others do?",
+        "Should children be taught at school to help other people?",
+        "Do you think people today are less helpful than in the past?",
+        "What kinds of volunteer work are common in your country?",
+        "Should volunteering be a compulsory part of education?",
+        "Who has more responsibility for helping people in need: the government or individuals?",
+        "How has technology made it easier to help others?",
+        "Do you think large charities use donations effectively?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

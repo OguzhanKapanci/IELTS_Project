@@ -1,0 +1,284 @@
+{
+  "test": {
+    "title": "Listening Test 5",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 21,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Reporting lost property",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test05/part1.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "staff": {
+      "name": "Staff member",
+      "voice": "bf_isabella",
+      "lang": "en-gb"
+    },
+    "peter": {
+      "name": "Peter",
+      "voice": "am_michael",
+      "lang": "en-us"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a man telephoning a railway lost property office. First, you have some time to look at questions 1 to 5."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 5."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "staff",
+      "text": "Good morning, Central Rail lost property. How can I help?"
+    },
+    {
+      "s": "peter",
+      "text": "Hello. I left a bag on a train yesterday, and I'm hoping someone handed it in."
+    },
+    {
+      "s": "staff",
+      "text": "I'm sorry to hear that. Let me take some details. Could I have your name, please?"
+    },
+    {
+      "s": "peter",
+      "text": "Yes, it's Peter Okafor. That's O, K, A, F, O, R.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "staff",
+      "text": "Thank you, Mr Okafor. What kind of bag was it?"
+    },
+    {
+      "s": "peter",
+      "text": "It's a rucksack, quite a large one, with two side pockets.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "staff",
+      "text": "And what colour is it?"
+    },
+    {
+      "s": "peter",
+      "text": "It's dark green. People sometimes think it's black, but it's definitely green.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "staff",
+      "text": "OK. And when did you lose it?"
+    },
+    {
+      "s": "peter",
+      "text": "Yesterday. That was the eleventh. No, sorry, it was the twelfth of March. I always get the dates confused.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "staff",
+      "text": "The twelfth. And can you remember where on the train you left it?"
+    },
+    {
+      "s": "peter",
+      "text": "I didn't put it under the seat, because there wasn't room. I put it on the luggage rack above my head, and then I just forgot about it when I got off.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "staff",
+      "text": "That happens a lot, believe me."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 6 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "staff",
+      "text": "Could you tell me what was inside the bag? It helps us to identify it."
+    },
+    {
+      "s": "peter",
+      "text": "Well, my laptop, which is the main thing I'm worried about. And a camera, in a small red case.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "staff",
+      "text": "Anything else?"
+    },
+    {
+      "s": "peter",
+      "text": "Just a book. It's not mine, actually. I borrowed it from the library, so I really need to get it back.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "staff",
+      "text": "And what's the best way to contact you? Is there a phone number?"
+    },
+    {
+      "s": "peter",
+      "text": "That's the problem. My phone was in the bag as well. Could you send me an email instead?",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "staff",
+      "text": "Of course. I'll take your email address in a moment. If we find the bag, you'll need to collect it from our office at the main station. We open at eight in the morning and close at six.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "Eight o'clock. That's fine. Do I need to bring anything?"
+    },
+    {
+      "s": "staff",
+      "text": "Yes, you'll need some photo identification, such as a passport. A driving licence is also fine, but a bank card isn't enough.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "My driving licence was in the bag too, so I'll bring my passport."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 5,
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 1,
+          "text": "Name: Peter ________",
+          "answer": "Okafor"
+        },
+        {
+          "number": 2,
+          "text": "Item lost: a ________",
+          "answer": "rucksack",
+          "acceptedAnswers": [
+            "rucksack",
+            "backpack"
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Colour: dark ________",
+          "answer": "green"
+        },
+        {
+          "number": 4,
+          "text": "Date lost: ________ March",
+          "answer": "12",
+          "acceptedAnswers": [
+            "12",
+            "12th",
+            "twelfth"
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Left on the luggage ________ above the seat",
+          "answer": "rack"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 6,
+      "endNumber": 10,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 6,
+          "text": "Contents: a laptop and a ________ in a red case",
+          "answer": "camera"
+        },
+        {
+          "number": 7,
+          "text": "Also a book borrowed from the ________",
+          "answer": "library"
+        },
+        {
+          "number": 8,
+          "text": "Contact the owner by ________",
+          "answer": "email",
+          "acceptedAnswers": [
+            "email",
+            "e-mail"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "The office opens at ________ a.m.",
+          "answer": "8",
+          "acceptedAnswers": [
+            "8",
+            "eight",
+            "8.00",
+            "8:00"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Bring photo ID, for example a ________",
+          "answer": "passport"
+        }
+      ]
+    }
+  ]
+}

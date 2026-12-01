@@ -1,0 +1,335 @@
+{
+  "test": {
+    "title": "Listening Test 5",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 21,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Planning a survey on students' part-time jobs",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test05/part3.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "mia": {
+      "name": "Mia",
+      "voice": "bf_lily",
+      "lang": "en-gb"
+    },
+    "omar": {
+      "name": "Omar",
+      "voice": "am_adam",
+      "lang": "en-us"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two students, Mia and Omar, planning a survey for their sociology course. First, you have some time to look at questions 21 to 25."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 25."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "mia",
+      "text": "OK, Omar, we need to finalise the plan for our survey on part-time jobs. Shall we start with the aim?"
+    },
+    {
+      "s": "omar",
+      "text": "Sure. I know we talked about looking at how much students earn, but I think that's less interesting than whether working affects their studies."
+    },
+    {
+      "s": "mia",
+      "text": "I agree. Let's focus on the effect on their academic work, then.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "Now, who should we survey? We could include everyone at the university."
+    },
+    {
+      "s": "mia",
+      "text": "That's far too many. And first-year students have only been here a few weeks, so many of them haven't found jobs yet. I think we should just survey second-year students.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "Makes sense. How are we going to reach them? Paper questionnaires in lectures?"
+    },
+    {
+      "s": "mia",
+      "text": "Lecturers don't really like that. An online form would be easier, and we can send the link through the student union's newsletter, which goes to everyone.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "Good. Now, how many questions? I've drafted about thirty."
+    },
+    {
+      "s": "mia",
+      "text": "Thirty's too many. People give up halfway. Our tutor said fifteen at most, so we'll need to cut some."
+    },
+    {
+      "s": "omar",
+      "text": "Fair enough. Which ones should go? I think the questions about the type of job are important."
+    },
+    {
+      "s": "mia",
+      "text": "They are. But the ones asking about family income are a problem. People might find them too personal, and they might not answer honestly. Let's remove those.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "OK. And should we offer a prize to encourage people to take part?"
+    },
+    {
+      "s": "mia",
+      "text": "I thought about that, but it could attract people who just want the prize and don't answer carefully. Let's just explain clearly why the research matters.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 26 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "omar",
+      "text": "Let's write down the timetable. First, we need to test the questionnaire with a small group."
+    },
+    {
+      "s": "mia",
+      "text": "Yes, a pilot study. Let's try it with about ten friends next week and see if any questions are confusing.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "Then the survey itself will be open for two weeks."
+    },
+    {
+      "s": "mia",
+      "text": "Right. After that, we'll analyse the results. I suggest we use a spreadsheet. We don't really need special statistics software for a survey this size.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "And for the presentation of results, I'd like to include some charts, especially comparing students who work more than fifteen hours a week with those who work less.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "mia",
+      "text": "Good idea. And we need to discuss the limitations of the study. The main one is that our sample is from only one university.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "True. Finally, the deadline for the report is the twentieth of May, so we should aim to finish the first draft a week earlier."
+    },
+    {
+      "s": "mia",
+      "text": "And we'll ask our tutor for feedback on the draft before we submit it.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "Perfect. I'll send you the revised questions tonight."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 25,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 21,
+          "text": "What will be the main focus of the survey?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "how much students earn"
+            },
+            {
+              "key": "B",
+              "text": "what kind of jobs students do"
+            },
+            {
+              "key": "C",
+              "text": "how jobs affect students' studies"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "Which students will be surveyed?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "all students at the university"
+            },
+            {
+              "key": "B",
+              "text": "second-year students only"
+            },
+            {
+              "key": "C",
+              "text": "first-year students only"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "How will the survey be distributed?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "through a newsletter"
+            },
+            {
+              "key": "B",
+              "text": "in lectures"
+            },
+            {
+              "key": "C",
+              "text": "by the students' tutor"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "Why will the students remove some questions?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are difficult to understand."
+            },
+            {
+              "key": "B",
+              "text": "They are not relevant to the aim."
+            },
+            {
+              "key": "C",
+              "text": "They may seem too personal."
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "Why do the students decide not to offer a prize?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "It might lead to careless answers."
+            },
+            {
+              "key": "B",
+              "text": "It would be too expensive."
+            },
+            {
+              "key": "C",
+              "text": "Their tutor does not allow it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 26,
+      "endNumber": 30,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 26,
+          "text": "Next week: a ________ study with about ten friends",
+          "answer": "pilot"
+        },
+        {
+          "number": 27,
+          "text": "Analyse the results using a ________",
+          "answer": "spreadsheet"
+        },
+        {
+          "number": 28,
+          "text": "Present the results in ________",
+          "answer": "charts",
+          "acceptedAnswers": [
+            "charts",
+            "chart",
+            "graphs"
+          ]
+        },
+        {
+          "number": 29,
+          "text": "Main limitation: the sample comes from only one ________",
+          "answer": "university"
+        },
+        {
+          "number": 30,
+          "text": "Ask the tutor for ________ before submitting",
+          "answer": "feedback"
+        }
+      ]
+    }
+  ]
+}

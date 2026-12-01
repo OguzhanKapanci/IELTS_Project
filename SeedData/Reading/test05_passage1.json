@@ -1,0 +1,157 @@
+{
+  "test": {
+    "title": "Academic Reading Test 5",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "The Great Stink",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "In the summer of 1858, London experienced an unusually long spell of hot weather. The River Thames, which for centuries had received the city's waste, began to smell so badly that the period became known as 'the Great Stink'. Curtains in the Houses of Parliament, which stand beside the river, were soaked in chemicals in an attempt to block out the smell, and politicians seriously discussed moving their work to another city."
+      },
+      {
+        "label": "B",
+        "text": "The problem had been growing for decades. London's population had more than doubled in the first half of the nineteenth century, to around 2.5 million. At the same time, the flushing toilet had become increasingly popular among wealthier households. Ironically, this improvement made matters worse: the toilets emptied into old cesspits, which overflowed into street drains and, eventually, into the Thames, the same river from which much of the city's drinking water was taken."
+      },
+      {
+        "label": "C",
+        "text": "London had also suffered several outbreaks of cholera, a disease that killed tens of thousands of people. Most doctors at the time believed that it was spread by 'miasma', or bad air. The physician John Snow had argued in 1854 that cholera was carried in contaminated water, after mapping the cases around a single water pump in Soho, but his ideas were not widely accepted. It was the fear of bad smells, rather than an understanding of the true cause of the disease, that finally pushed Parliament to act."
+      },
+      {
+        "label": "D",
+        "text": "Within weeks, Parliament passed a law giving the Metropolitan Board of Works the money and the power to build a new sewer system. The engineer in charge, Joseph Bazalgette, designed a network of intercepting sewers running parallel to the river, which collected waste before it could reach the Thames and carried it east, downstream of the city. Over 1,700 kilometres of street sewers fed into 132 kilometres of main sewers, and more than 300 million bricks were used."
+      },
+      {
+        "label": "E",
+        "text": "Bazalgette is remembered above all for his foresight. When calculating the size of the pipes, he worked out the width needed for the existing population and then doubled it, reasoning that the work would only ever be done once. This decision is the main reason why the system was able to cope with London's growth for more than a century. Building the sewers along the river also created new embankments, which provided space for roads, gardens and, later, an underground railway line."
+      },
+      {
+        "label": "F",
+        "text": "By the end of the twentieth century, however, even Bazalgette's system was overwhelmed. During heavy rain, the sewers overflowed into the Thames, and millions of tonnes of untreated sewage entered the river each year. To solve the problem, a new 25-kilometre 'super sewer', the Thames Tideway Tunnel, was built deep beneath the river. Like its Victorian predecessor, it has been designed to serve the city for at least a hundred years."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 5,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "Politicians considered leaving London because of the smell from the river.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 2,
+          "text": "London's population doubled again in the second half of the nineteenth century.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 3,
+          "text": "The spread of flushing toilets improved the condition of the Thames.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 4,
+          "text": "John Snow's theory about cholera was quickly accepted by other doctors.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 5,
+          "text": "Bazalgette had previously worked on railway projects.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 6,
+      "endNumber": 9,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 6,
+          "text": "Bazalgette's intercepting sewers ran ________ to the river.",
+          "answer": "parallel"
+        },
+        {
+          "number": 7,
+          "text": "They carried the waste east, ________ of the city.",
+          "answer": "downstream"
+        },
+        {
+          "number": 8,
+          "text": "More than 300 million ________ were used in the construction.",
+          "answer": "bricks"
+        },
+        {
+          "number": 9,
+          "text": "Building the sewers also created new ________ along the river.",
+          "answer": "embankments",
+          "acceptedAnswers": [
+            "embankments",
+            "embankment"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 10,
+      "endNumber": 13,
+      "instructions": "Reading Passage 1 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 10,
+          "text": "the reason why a system lasted for so long",
+          "answer": "E"
+        },
+        {
+          "number": 11,
+          "text": "a mistaken belief about the cause of a disease",
+          "answer": "C"
+        },
+        {
+          "number": 12,
+          "text": "a recent project intended to last for a century",
+          "answer": "F"
+        },
+        {
+          "number": 13,
+          "text": "an attempt to reduce an unpleasant effect inside a building",
+          "answer": "A"
+        }
+      ]
+    }
+  ]
+}

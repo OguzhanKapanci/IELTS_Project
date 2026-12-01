@@ -1,0 +1,314 @@
+{
+  "test": {
+    "title": "Listening Test 5",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 21,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "A tour of Ashcombe House",
+    "estimatedMinutes": 8,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test05/part2.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "guide": {
+      "name": "Guide",
+      "voice": "bm_george",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a guide talking to a group of visitors at a historic house. First, you have some time to look at questions 11 to 15."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 15."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "Good morning, everyone, and welcome to Ashcombe House. My name is David, and I'll be your guide this morning."
+    },
+    {
+      "s": "guide",
+      "text": "The house was built in the sixteen-eighties for a wealthy wool merchant. Many visitors assume it was built for a member of the royal family, because of its size, but in fact the family made their money entirely from trade.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "The family lived here for nearly three hundred years. In the nineteen-fifties, the last owner could no longer afford to maintain the building, and rather than sell it, she gave it to a national heritage charity, which still looks after it today.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Before we start, a few practical points. You're welcome to take photographs in most rooms, but please don't use flash, as the light can damage the paintings and fabrics.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "The tour lasts about an hour. Afterwards, you're free to explore the gardens. The café is in the old stables, and today it's offering a ten per cent discount to anyone with a tour ticket, so do keep your ticket.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "And one more thing. The house is very popular with school groups on weekday afternoons, so if you'd like to come back and see it more quietly, I'd suggest a weekday morning.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 16 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "Let me give you an idea of the rooms we'll see. We'll start in the Great Hall, which is the oldest part of the house. It was actually built about fifty years before the rest of the building, as part of an earlier farmhouse.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "From there we'll go into the Library. It contains over four thousand books, and the ceiling has just been restored after water damage. The work took two years and was only completed last month.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Next is the Music Room. This is the only room where you can actually touch something: there's a piano from seventeen-ninety which visitors are allowed to play, as long as you're gentle with it.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Upstairs, we'll visit the Blue Bedroom. Because the silk on the walls is so fragile, the room is kept quite dark, and it's closed completely during the winter months to protect it.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "And finally, the Kitchen. Here you can see what life was like for the servants, and on Sundays our volunteers dress in historical costume and demonstrate how food was prepared three hundred years ago.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Right, if you'd like to follow me into the Great Hall."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 15,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 11,
+          "text": "Ashcombe House was originally built for",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "a member of the royal family."
+            },
+            {
+              "key": "B",
+              "text": "a merchant."
+            },
+            {
+              "key": "C",
+              "text": "a farmer."
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "How did the heritage charity obtain the house?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It bought it from the family."
+            },
+            {
+              "key": "B",
+              "text": "It took it over after a fire."
+            },
+            {
+              "key": "C",
+              "text": "The last owner gave it away."
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "What are visitors asked not to do?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "use flash photography"
+            },
+            {
+              "key": "B",
+              "text": "take photographs in the gardens"
+            },
+            {
+              "key": "C",
+              "text": "bring food into the house"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What does the guide say about the café?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is in the main house."
+            },
+            {
+              "key": "B",
+              "text": "It closes after the tour."
+            },
+            {
+              "key": "C",
+              "text": "Tour visitors can get a discount there."
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "text": "The guide recommends a return visit",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "at the weekend."
+            },
+            {
+              "key": "B",
+              "text": "on a weekday morning."
+            },
+            {
+              "key": "C",
+              "text": "on a weekday afternoon."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 16,
+      "endNumber": 20,
+      "instructions": "What does the guide say about each room? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 16–20.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "has recently been repaired"
+        },
+        {
+          "key": "B",
+          "text": "is closed for part of the year"
+        },
+        {
+          "key": "C",
+          "text": "is older than the rest of the house"
+        },
+        {
+          "key": "D",
+          "text": "has activities on a particular day"
+        },
+        {
+          "key": "E",
+          "text": "contains an object visitors may use"
+        },
+        {
+          "key": "F",
+          "text": "can only be seen with a guide"
+        },
+        {
+          "key": "G",
+          "text": "has the best view of the gardens"
+        }
+      ],
+      "questions": [
+        {
+          "number": 16,
+          "text": "the Great Hall",
+          "answer": "C"
+        },
+        {
+          "number": 17,
+          "text": "the Library",
+          "answer": "A"
+        },
+        {
+          "number": 18,
+          "text": "the Music Room",
+          "answer": "E"
+        },
+        {
+          "number": 19,
+          "text": "the Blue Bedroom",
+          "answer": "B"
+        },
+        {
+          "number": 20,
+          "text": "the Kitchen",
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}

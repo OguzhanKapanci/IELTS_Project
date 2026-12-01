@@ -1,0 +1,239 @@
+{
+  "test": {
+    "title": "Academic Reading Test 5",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Too Much of a Good Thing?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "It seems obvious that having more choice is a good thing. If a shop offers fifty kinds of jam rather than five, its customers are surely more likely to find one they like. Yet a series of studies over the past twenty-five years has challenged this assumption, suggesting that too much choice can leave people less satisfied, and sometimes unable to choose at all."
+      },
+      {
+        "label": "",
+        "text": "The best-known study was carried out by the psychologists Sheena Iyengar and Mark Lepper in a supermarket in California. On one day, shoppers passing a tasting stand were offered six kinds of jam; on another day, twenty-four. The larger display attracted more attention: sixty per cent of passers-by stopped, compared with forty per cent at the smaller one. But when it came to buying, only three per cent of those who stopped at the larger display bought a jar, compared with thirty per cent at the smaller display."
+      },
+      {
+        "label": "",
+        "text": "The psychologist Barry Schwartz, who popularised the idea in his book The Paradox of Choice, argues that a large number of options has several costs. Comparing many alternatives takes time and mental effort. Once a choice has been made, it is easy to imagine that one of the rejected options would have been better, and this reduces satisfaction with the item actually chosen. Schwartz also distinguishes between 'maximisers', who try to find the best possible option, and 'satisficers', who are content with one that is good enough. Maximisers, he found, often make objectively better choices but feel worse about them."
+      },
+      {
+        "label": "",
+        "text": "However, the effect has proved less consistent than early reports suggested. In 2010, Benjamin Scheibehenne and his colleagues reviewed fifty experiments on choice overload and found that, on average, the effect was close to zero: in some studies, more options reduced satisfaction or sales, but in others they increased them. Scheibehenne concluded that choice overload is real, but that it occurs only under particular conditions."
+      },
+      {
+        "label": "",
+        "text": "Later research has tried to identify those conditions. Choice overload appears to be more likely when the options are difficult to compare, when people do not have clear preferences in advance, and when they feel under time pressure. It is less likely when the choices are well organised, for instance when a large range of wines is arranged by region or by price, or when people are experts in the area. Alexander Chernev, a marketing researcher, found that shoppers who already knew which features they wanted actually preferred larger assortments."
+      },
+      {
+        "label": "",
+        "text": "These findings have practical implications. Some companies have reduced the number of products they offer and seen their sales rise, while others help customers by grouping options or offering recommendations. For individuals, the research suggests a simple strategy for decisions that do not matter very much: decide in advance what is 'good enough', and stop searching once you have found it. In my view, this is sound advice. The problem is not choice itself, which most of us would be unwilling to give up, but the expectation that we must always find the very best option."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 27,
+      "endNumber": 31,
+      "instructions": "Do the following statements agree with the views of the writer in Reading Passage 3? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "It is widely assumed that having more options benefits shoppers.",
+          "answer": "YES"
+        },
+        {
+          "number": 28,
+          "text": "Supermarkets in California offer more choice than those in other places.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 29,
+          "text": "Early reports exaggerated how reliably choice overload occurs.",
+          "answer": "YES"
+        },
+        {
+          "number": 30,
+          "text": "People should always try to find the best possible option.",
+          "answer": "NO"
+        },
+        {
+          "number": 31,
+          "text": "Most people would be happy to have fewer choices in their lives.",
+          "answer": "NO"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 32,
+      "endNumber": 36,
+      "instructions": "Look at the following findings (Questions 32–36) and the list of researchers below. Match each finding with the correct researcher(s), A–D. You may use any letter more than once.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Sheena Iyengar and Mark Lepper"
+        },
+        {
+          "key": "B",
+          "text": "Barry Schwartz"
+        },
+        {
+          "key": "C",
+          "text": "Benjamin Scheibehenne"
+        },
+        {
+          "key": "D",
+          "text": "Alexander Chernev"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
+          "text": "People who look for the best option are often less happy with their decisions.",
+          "answer": "B"
+        },
+        {
+          "number": 33,
+          "text": "A larger range attracted more interest but led to fewer sales.",
+          "answer": "A"
+        },
+        {
+          "number": 34,
+          "text": "Knowing what you want can make a large range more attractive.",
+          "answer": "D"
+        },
+        {
+          "number": 35,
+          "text": "The effect of too much choice appears only in certain situations.",
+          "answer": "C"
+        },
+        {
+          "number": 36,
+          "text": "Thinking about rejected options can reduce satisfaction with a choice.",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 37,
+      "endNumber": 40,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 37,
+          "text": "In the jam study, what percentage of people who stopped at the six-jam display bought a jar?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "three per cent"
+            },
+            {
+              "key": "B",
+              "text": "thirty per cent"
+            },
+            {
+              "key": "C",
+              "text": "forty per cent"
+            },
+            {
+              "key": "D",
+              "text": "sixty per cent"
+            }
+          ]
+        },
+        {
+          "number": 38,
+          "text": "According to the passage, choice overload is less likely when",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "the options are difficult to compare."
+            },
+            {
+              "key": "B",
+              "text": "people are in a hurry."
+            },
+            {
+              "key": "C",
+              "text": "the options are clearly organised."
+            },
+            {
+              "key": "D",
+              "text": "people have no preferences in advance."
+            }
+          ]
+        },
+        {
+          "number": 39,
+          "text": "What have some companies done in response to this research?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "raised their prices"
+            },
+            {
+              "key": "B",
+              "text": "offered fewer products"
+            },
+            {
+              "key": "C",
+              "text": "stopped giving recommendations"
+            },
+            {
+              "key": "D",
+              "text": "removed tasting stands"
+            }
+          ]
+        },
+        {
+          "number": 40,
+          "text": "What is the writer's main point in the final paragraph?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "The amount of choice in shops should be limited."
+            },
+            {
+              "key": "B",
+              "text": "Expecting to find the best option is the real problem."
+            },
+            {
+              "key": "C",
+              "text": "Experts make better decisions than ordinary shoppers."
+            },
+            {
+              "key": "D",
+              "text": "Companies should offer a wider range of products."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
