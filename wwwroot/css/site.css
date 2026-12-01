@@ -360,6 +360,7 @@ a:hover {
 .field input[type=text],
 .field input[type=email],
 .field input[type=password] {
+    box-sizing: border-box; /* iç boşluk genişliğe dahil: kutu kartın dışına taşmasın */
     width: 100%;
     font: inherit;
     font-size: 1rem;
@@ -470,6 +471,36 @@ a:hover {
 .auth-submit {
     width: 100%;
     border-radius: 8px;
+}
+
+/* Google ile giriş */
+.auth-external {
+    margin: 0;
+}
+
+.auth-google {
+    width: 100%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .625rem;
+    border-radius: 8px;
+}
+
+.auth-or {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    margin: 1.25rem 0;
+    color: var(--ink-soft);
+    font-size: .875rem;
+}
+
+.auth-or::before,
+.auth-or::after {
+    content: "";
+    flex: 1;
+    border-top: 1px solid var(--line);
 }
 
 .auth-switch {

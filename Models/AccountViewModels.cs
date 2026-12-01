@@ -18,6 +18,7 @@ namespace IELTS_Project.Models
     public class RegisterViewModel
     {
         [Required(ErrorMessage = "Ad Soyad alanı zorunludur.")]
+        [MaxLength(100, ErrorMessage = "Ad soyad en fazla 100 karakter olabilir.")]
         public string FullName { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "E-posta adresi zorunludur.")]
@@ -25,7 +26,8 @@ namespace IELTS_Project.Models
         public string Email { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "Şifre zorunludur.")]
-        [MinLength(6, ErrorMessage = "Şifre en az 6 karakter olmalıdır.")]
+        [MinLength(Services.PasswordRules.MinLength, ErrorMessage = "Şifre en az 8 karakter olmalıdır.")]
+        [RegularExpression(Services.PasswordRules.ClientPattern, ErrorMessage = "Şifre en az bir harf içermelidir.")]
         [DataType(DataType.Password)]
         public string Password { get; set; } = string.Empty;
 

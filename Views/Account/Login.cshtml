@@ -9,8 +9,14 @@
         <h1>Giriş yap</h1>
         <p class="muted auth-lead">Kaldığın yerden devam et.</p>
 
+        <partial name="_ExternalLogins" />
+
         <form asp-action="Login" asp-route-returnurl="@ViewData["ReturnUrl"]" method="post" novalidate>
             <div asp-validation-summary="ModelOnly"></div>
+            @if (TempData["LoginError"] is string loginError)
+            {
+                <div class="validation-summary-errors" role="alert"><ul><li>@loginError</li></ul></div>
+            }
 
             <div class="field">
                 <label asp-for="Email">E-posta</label>
@@ -33,7 +39,7 @@
         </form>
 
         <p class="auth-switch">
-            Hesabın yok mu? <a asp-action="Register">Kayıt ol</a>
+            Hesabın yok mu? <a asp-action="Register" asp-route-returnurl="@ViewData["ReturnUrl"]">Kayıt ol</a>
         </p>
     </div>
 </div>

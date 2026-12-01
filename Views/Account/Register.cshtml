@@ -9,7 +9,9 @@
         <h1>Kayıt ol</h1>
         <p class="muted auth-lead">Denemelerin ve band puanların hesabında saklanır.</p>
 
-        <form asp-action="Register" method="post" novalidate>
+        <partial name="_ExternalLogins" />
+
+        <form asp-action="Register" asp-route-returnurl="@ViewData["ReturnUrl"]" method="post" novalidate>
             <div asp-validation-summary="ModelOnly"></div>
 
             <div class="field">
@@ -37,13 +39,13 @@
                     <span asp-validation-for="ConfirmPassword" class="field-error"></span>
                 </div>
             </div>
-            <p class="field-hint">En az 6 karakter.</p>
+            <p class="field-hint">Şifre: @IELTS_Project.Services.PasswordRules.Hint</p>
 
             <button type="submit" class="btn-ink auth-submit">Hesabımı oluştur</button>
         </form>
 
         <p class="auth-switch">
-            Zaten hesabın var mı? <a asp-action="Login">Giriş yap</a>
+            Zaten hesabın var mı? <a asp-action="Login" asp-route-returnurl="@ViewData["ReturnUrl"]">Giriş yap</a>
         </p>
     </div>
 </div>

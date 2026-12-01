@@ -82,7 +82,7 @@
                         }
                         else
                         {
-                            <a asp-controller="Account" asp-action="Login" class="btn-line">Başlamak için giriş yap</a>
+                            <a asp-controller="Account" asp-action="Login" asp-route-returnurl="@Context.Request.Path" class="btn-line">Başlamak için giriş yap</a>
                         }
                     </div>
                 </li>

@@ -13,23 +13,43 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 // 2. Identity kullanıcı yönetimi ayarları
 builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
 {
-    // Şifre kuralları
+    // Şifre kuralları: en az 8 karakter ve en az bir harf (harf kontrolü LetterPasswordValidator'da)
+    options.Password.RequiredLength = PasswordRules.MinLength;
     options.Password.RequireDigit = false;
-    options.Password.RequiredLength = 6;
     options.Password.RequireNonAlphanumeric = false;
     options.Password.RequireUppercase = false;
     options.Password.RequireLowercase = false;
 
+    // 5 yanlış şifre denemesinden sonra hesap 15 dakika kilitlenir (şifre tahminine karşı)
+    options.Lockout.MaxFailedAccessAttempts = 5;
+    options.Lockout.DefaultLockoutTimeSpan = TimeSpan.FromMinutes(15);
+    options.Lockout.AllowedForNewUsers = true;
+
     options.User.RequireUniqueEmail = true;
 })
 .AddEntityFrameworkStores<AppDbContext>()
-.AddDefaultTokenProviders();
+.AddDefaultTokenProviders()
+.AddErrorDescriber<TurkishIdentityErrorDescriber>()
+.AddPasswordValidator<LetterPasswordValidator>();
 
-// Giriş yapmamış kullanıcı korumalı sayfaya girerse buraya yönlendirilir
 builder.Services.ConfigureApplicationCookie(options =>
 {
-    options.LoginPath = "/Account/Login";
+    options.LoginPath = "/Account/Login";              // giriş yapmamış kullanıcı korumalı sayfaya girerse
+    options.AccessDeniedPath = "/Account/AccessDenied"; // giriş yapmış ama yetkisi olmayan sayfaya girerse
 });
+
+// Google ile giriş: sadece anahtarlar girildiyse açılır (dotnet user-secrets'ta, koda yazılmaz)
+//   Authentication:Google:ClientId, Authentication:Google:ClientSecret
+var googleId = builder.Configuration["Authentication:Google:ClientId"];
+var googleSecret = builder.Configuration["Authentication:Google:ClientSecret"];
+if (!string.IsNullOrWhiteSpace(googleId) && !string.IsNullOrWhiteSpace(googleSecret))
+{
+    builder.Services.AddAuthentication().AddGoogle(options =>
+    {
+        options.ClientId = googleId;
+        options.ClientSecret = googleSecret;
+    });
+}
 
 // 3. Sınav içeriğini JSON dosyalarından veritabanına aktaran servis
 builder.Services.AddScoped<ExamImportService>();

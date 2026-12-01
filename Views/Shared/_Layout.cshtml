@@ -53,11 +53,6 @@
                     <div class="nav-user">
                         @if (SignInManager.IsSignedIn(User))
                         {
-                            @if (User.IsInRole("Admin"))
-                            {
-                                <a class="btn-line btn-sm" asp-controller="Admin" asp-action="Index">Yönetim</a>
-                            }
-
                             var currentUser = await UserManager.GetUserAsync(User);
                             var displayName = string.IsNullOrWhiteSpace(currentUser?.FullName) ? User.Identity?.Name : currentUser!.FullName;
                             <span class="nav-hello">Merhaba, @displayName</span>
@@ -68,8 +63,12 @@
                         }
                         else
                         {
-                            <a class="btn-line btn-sm" asp-controller="Account" asp-action="Login">Giriş yap</a>
-                            <a class="btn-ink btn-sm" asp-controller="Account" asp-action="Register">Kayıt ol</a>
+                            @* Giriş/kayıttan sonra kullanıcı bulunduğu sayfaya dönsün *@
+                            var here = ViewContext.RouteData.Values["controller"]?.ToString() == "Account"
+                                ? null
+                                : Context.Request.Path + Context.Request.QueryString;
+                            <a class="btn-line btn-sm" asp-controller="Account" asp-action="Login" asp-route-returnurl="@here">Giriş yap</a>
+                            <a class="btn-ink btn-sm" asp-controller="Account" asp-action="Register" asp-route-returnurl="@here">Kayıt ol</a>
                         }
                         <partial name="_ThemeToggle" />
                     </div>
