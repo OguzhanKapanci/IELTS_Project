@@ -206,6 +206,31 @@ namespace IELTS_Project.Migrations
                     b.ToTable("ExamTests");
                 });
 
+            modelBuilder.Entity("IELTS_Project.Models.MockExam", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime?>("CompletedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime>("StartedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("MockExams");
+                });
+
             modelBuilder.Entity("IELTS_Project.Models.Question", b =>
                 {
                     b.Property<int>("Id")
@@ -362,10 +387,22 @@ namespace IELTS_Project.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
+                    b.Property<DateTime?>("AbandonedAt")
+                        .HasColumnType("datetime2");
+
                     b.Property<double?>("Band")
                         .HasColumnType("float");
 
+                    b.Property<string>("DraftJson")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<int>("ExamTestId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime?>("LastSeenAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<int?>("MockExamId")
                         .HasColumnType("int");
 
                     b.Property<int>("RealtimeSessions")
@@ -383,6 +420,9 @@ namespace IELTS_Project.Migrations
                     b.Property<int>("TotalQuestions")
                         .HasColumnType("int");
 
+                    b.Property<int>("UsedSeconds")
+                        .HasColumnType("int");
+
                     b.Property<string>("UserId")
                         .IsRequired()
                         .HasColumnType("nvarchar(450)");
@@ -390,6 +430,8 @@ namespace IELTS_Project.Migrations
                     b.HasKey("Id");
 
                     b.HasIndex("ExamTestId");
+
+                    b.HasIndex("MockExamId");
 
                     b.HasIndex("UserId");
 
@@ -626,6 +668,17 @@ namespace IELTS_Project.Migrations
                     b.Navigation("ExamTest");
                 });
 
+            modelBuilder.Entity("IELTS_Project.Models.MockExam", b =>
+                {
+                    b.HasOne("IELTS_Project.Models.ApplicationUser", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("User");
+                });
+
             modelBuilder.Entity("IELTS_Project.Models.Question", b =>
                 {
                     b.HasOne("IELTS_Project.Models.QuestionGroup", "QuestionGroup")
@@ -667,6 +720,11 @@ namespace IELTS_Project.Migrations
                         .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
+                    b.HasOne("IELTS_Project.Models.MockExam", "MockExam")
+                        .WithMany("Attempts")
+                        .HasForeignKey("MockExamId")
+                        .OnDelete(DeleteBehavior.Restrict);
+
                     b.HasOne("IELTS_Project.Models.ApplicationUser", "User")
                         .WithMany()
                         .HasForeignKey("UserId")
@@ -674,6 +732,8 @@ namespace IELTS_Project.Migrations
                         .IsRequired();
 
                     b.Navigation("ExamTest");
+
+                    b.Navigation("MockExam");
 
                     b.Navigation("User");
                 });
@@ -756,6 +816,11 @@ namespace IELTS_Project.Migrations
             modelBuilder.Entity("IELTS_Project.Models.ExamTest", b =>
                 {
                     b.Navigation("Passages");
+                });
+
+            modelBuilder.Entity("IELTS_Project.Models.MockExam", b =>
+                {
+                    b.Navigation("Attempts");
                 });
 
             modelBuilder.Entity("IELTS_Project.Models.QuestionGroup", b =>

@@ -11,6 +11,7 @@
 
 <div class="container py-5 rd-page">
     <a asp-action="Index" class="rd-back">&larr; @skillName testleri</a>
+    <partial name="_MockBack" />
 
     <header class="rd-result-head">
         <div>
@@ -111,13 +112,28 @@
     }
 
     <div class="rd-actions">
-        <form asp-action="Start" asp-route-id="@Model.TestId" method="post">
-            <button type="submit" class="btn-ink">Testi tekrar çöz</button>
-        </form>
+        @if (ViewData["MockExamId"] is int mockId)
+        {
+            @* Tam denemenin parçası: asıl dönülecek yer genel sonuç ve analiz sayfası *@
+            <a asp-controller="Mock" asp-action="Result" asp-route-id="@mockId" class="btn-ink">&larr; Tam deneme sonucuna dön</a>
+        }
+        else
+        {
+            <form asp-action="Start" asp-route-id="@Model.TestId" method="post">
+                <button type="submit" class="btn-ink">Testi tekrar çöz</button>
+            </form>
+        }
         <a asp-action="Index" class="btn-line">Diğer testler</a>
     </div>
 </div>
 
 @section Styles {
     <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script>
+        // Gönderim başarılı: sınav ekranında saklanan taslağı sil
+        try { localStorage.removeItem('attempt-@Model.AttemptId'); localStorage.removeItem('listening-pos-@Model.AttemptId'); } catch (e) { }
+    </script>
 }

@@ -1,4 +1,4 @@
-using IELTS_Project.Models;
+﻿using IELTS_Project.Models;
 
 namespace IELTS_Project.ViewModels
 {
@@ -15,6 +15,7 @@ namespace IELTS_Project.ViewModels
         public int AttemptId { get; set; }
         public string Title { get; set; } = string.Empty;
         public int RemainingSeconds { get; set; }
+        public string? DraftJson { get; set; }   // sunucuda saklanan yazı taslağı (kaldığı yerden devam)
         public List<WritingTaskVm> Tasks { get; set; } = new();
     }
 

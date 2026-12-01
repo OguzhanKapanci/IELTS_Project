@@ -3,7 +3,7 @@ using IELTS_Project.Models;
 
 namespace IELTS_Project.Controllers
 {
-    // TÃ¼m akÄ±ÅŸ ExamControllerBase'de. Burada sadece Listening'e Ã¶zel metinler var.
+    // Tüm akış ExamControllerBase'de. Burada sadece Listening'e özel metinler var.
     public class ListeningController : ExamControllerBase
     {
         public ListeningController(AppDbContext db) : base(db) { }
@@ -12,6 +12,6 @@ namespace IELTS_Project.Controllers
         protected override string Kicker => "Bölüm II";
         protected override string Description =>
             "Her test 4 bölüm ve 40 sorudan oluşur. Kayıt yalnızca bir kez dinlenir; durdurulamaz ve geri sarılamaz. " +
-            "Kulaklık kullanmanızı öneririz.";
+            "Kulaklık kullanmanızı öneririz. Soruları okurken önemli yerleri seçip vurgulayabilir ve not ekleyebilirsin.";
     }
 }

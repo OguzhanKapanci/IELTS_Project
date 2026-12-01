@@ -1,4 +1,4 @@
-using IELTS_Project.Models;
+﻿using IELTS_Project.Models;
 
 namespace IELTS_Project.ViewModels
 {
@@ -38,6 +38,7 @@ namespace IELTS_Project.ViewModels
         public int AttemptId { get; set; }
         public string Title { get; set; } = string.Empty;
         public int RemainingSeconds { get; set; }
+        public string? DraftJson { get; set; }   // sunucuda saklanan cevap taslağı (kaldığı yerden devam)
         public int TotalQuestions { get; set; }
         public List<PassageVm> Passages { get; set; } = new();
     }

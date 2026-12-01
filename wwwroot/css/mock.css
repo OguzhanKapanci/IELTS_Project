@@ -1,0 +1,291 @@
+/* Tam deneme sınavı: tanıtım, bölüm arası ve sonuç sayfaları */
+
+.mk-head {
+    max-width: 44rem;
+    margin-bottom: 3rem;
+}
+
+.mk-head h1,
+.mk-break h1 {
+    font-size: clamp(2.25rem, 4vw, 3rem);
+    margin-bottom: 1rem;
+}
+
+.mk-lead {
+    font-size: 1.125rem;
+    line-height: 1.6;
+    color: var(--ink-soft);
+}
+
+.mk-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 3.5rem;
+    align-items: start;
+}
+
+/* ---- Bölüm sırası ---- */
+.mk-order {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-top: 1px solid var(--ink);
+}
+
+.mk-order li {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 1.25rem;
+    align-items: baseline;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.mk-order-num {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.25rem;
+    color: var(--clay);
+    width: 1.5rem;
+}
+
+.mk-order h2 {
+    font-size: 1.5rem;
+    margin: 0 0 .35rem;
+}
+
+.mk-order p {
+    margin: 0;
+    color: var(--ink-soft);
+    line-height: 1.55;
+}
+
+.mk-order-time {
+    font-size: .9375rem;
+    color: var(--ink-soft);
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+/* ---- Kurallar kartı ---- */
+.mk-rules {
+    background: var(--cream);
+    border: 1px solid var(--sand);
+    border-radius: var(--radius);
+    padding: 2rem 2.25rem;
+}
+
+.mk-rules h2 {
+    font-size: 1.375rem;
+    margin-bottom: 1rem;
+}
+
+.mk-rules ul {
+    padding-left: 1.1rem;
+    margin: 0 0 1.75rem;
+}
+
+.mk-rules li {
+    line-height: 1.6;
+    margin-bottom: .6rem;
+    color: var(--ink-soft);
+}
+
+.mk-rules li strong {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.mk-cta {
+    display: flex;
+    gap: .75rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.mk-cta form {
+    margin: 0;
+}
+
+.mk-cta .btn-ink {
+    font-size: 1.0625rem;
+    padding: .9rem 1.75rem;
+}
+
+/* ---- Önceki denemeler ---- */
+.mk-history {
+    margin-top: 4rem;
+}
+
+.mk-history > h2 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+}
+
+.mk-history .rd-item h3 {
+    font-size: 1.25rem;
+    margin: 0 0 .25rem;
+}
+
+/* ---- Bölüm arası: ilerleme ---- */
+.mk-steps {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 3.5rem;
+    display: flex;
+    isolation: isolate; /* çizgi (z-index: -1) sayfa arka planının arkasına düşmesin */
+}
+
+.mk-steps li {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .5rem;
+    position: relative;
+    color: var(--ink-soft);
+}
+
+/* adımlar arasındaki çizgi */
+.mk-steps li + li::before {
+    content: "";
+    position: absolute;
+    top: 1.125rem;
+    right: 50%;
+    width: 100%;
+    border-top: 1px solid var(--sand);
+    z-index: -1;
+}
+
+.mk-step-dot {
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    border: 1px solid var(--sand);
+    background: var(--paper);
+    font-family: var(--font-display);
+}
+
+.mk-steps .is-done .mk-step-dot {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--paper);
+}
+
+.mk-steps .is-current .mk-step-dot {
+    border-color: var(--clay);
+    border-width: 2px;
+    color: var(--clay-deep);
+    font-weight: 600;
+}
+
+.mk-steps .is-current .mk-step-name {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.mk-break {
+    max-width: 46rem;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.mk-break .mk-cta {
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.mk-time {
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--clay-deep);
+    font-size: 1.125rem;
+}
+
+/* ---- Sonuç: dört bölüm ---- */
+.mk-sections {
+    list-style: none;
+    padding: 0;
+    margin: 2.5rem 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-top: 1px solid var(--ink);
+}
+
+.mk-section {
+    padding: 1.5rem 1.5rem 1.75rem 0;
+    margin-right: 1.5rem;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+}
+
+.mk-section-num {
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--clay);
+    margin: 0 0 .25rem;
+}
+
+.mk-section h2 {
+    font-size: 1.5rem;
+    margin: 0 0 .75rem;
+}
+
+.mk-section-band {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    line-height: 1;
+    margin: 0 0 .5rem;
+}
+
+.mk-section-band.is-pending,
+.mk-section-band.is-failed {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 2.5rem;
+    color: var(--ink-soft);
+}
+
+.mk-section-band.is-failed {
+    color: var(--bad);
+}
+
+.mk-section-detail {
+    color: var(--ink-soft);
+    font-size: .9375rem;
+    margin: 0 0 1rem;
+}
+
+.mk-section .rd-link {
+    margin-top: auto;
+}
+
+@media (max-width: 992px) {
+    .mk-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mk-sections {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .mk-sections {
+        grid-template-columns: 1fr;
+    }
+
+    .mk-section {
+        margin-right: 0;
+    }
+
+    .mk-step-name {
+        font-size: .8125rem;
+    }
+}

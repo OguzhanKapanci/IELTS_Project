@@ -1,4 +1,4 @@
-@model SkillIndexVm
+﻿@model SkillIndexVm
 @{
     var skillName = Model.Skill.ToString();
     ViewData["Title"] = skillName;
@@ -61,11 +61,24 @@
                     <div class="rd-item-action">
                         @if (signedIn)
                         {
-                            <form asp-action="Start" asp-route-id="@t.TestId" method="post">
-                                <button type="submit" class="btn-ink">
-                                    @(t.HasUnfinished ? "Devam et" : t.AttemptCount > 0 ? "Tekrar çöz" : "Başla")
-                                </button>
-                            </form>
+                            @if (t.HasUnfinished)
+                            {
+                                @* Yarım kalan deneme: kullanıcı kaldığı yerden devam etmeyi ya da baştan başlamayı seçer *@
+                                <form asp-action="Start" asp-route-id="@t.TestId" method="post">
+                                    <button type="submit" class="btn-ink">Kaldığın yerden devam et</button>
+                                </form>
+                                <form asp-action="Start" asp-route-id="@t.TestId" method="post"
+                                      onsubmit="return confirm('Yarım kalan denemedeki cevapların silinecek ve test en baştan, tam süreyle başlayacak. Emin misin?')">
+                                    <input type="hidden" name="fresh" value="true" />
+                                    <button type="submit" class="btn-line">Baştan başla</button>
+                                </form>
+                            }
+                            else
+                            {
+                                <form asp-action="Start" asp-route-id="@t.TestId" method="post">
+                                    <button type="submit" class="btn-ink">@(t.AttemptCount > 0 ? "Tekrar çöz" : "Başla")</button>
+                                </form>
+                            }
                         }
                         else
                         {

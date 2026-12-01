@@ -1,0 +1,5 @@
+@* Tam deneme sınavındaysa çözme ekranının üstünde kaçıncı bölümde olunduğunu gösterir *@
+@if (ViewData["MockStep"] is int step)
+{
+    <span class="exam-mock">Tam deneme · Bölüm @step / 4</span>
+}

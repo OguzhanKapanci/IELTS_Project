@@ -27,11 +27,11 @@
 </nav>
 
 <dialog id="submitDialog" class="exam-dialog">
-    <h2>Testi bitirmek istiyor musun?</h2>
+    <h2>@(ViewData["SubmitTitle"] ?? "Testi bitirmek istiyor musun?")</h2>
     <p id="submitSummary"></p>
     <p class="exam-dialog-note">Gönderdikten sonra cevaplarını değiştiremezsin.</p>
     <div class="exam-dialog-actions">
         <button type="button" class="exam-btn exam-btn-ghost" id="cancelSubmit">Teste dön</button>
-        <button type="submit" class="exam-btn" id="confirmSubmit">Gönder</button>
+        <button type="submit" class="exam-btn" id="confirmSubmit">@(ViewData["SubmitConfirm"] ?? "Gönder")</button>
     </div>
 </dialog>

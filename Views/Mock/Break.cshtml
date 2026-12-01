@@ -1,0 +1,84 @@
+@model MockBreakVm
+@{
+    ViewData["Title"] = "Tam deneme · " + Model.Next;
+    var current = MockSteps.StepOf(Model.Next);
+}
+
+<div class="container py-5 mk-page">
+    <ol class="mk-steps" aria-label="Deneme ilerlemesi">
+        @foreach (var skill in MockSteps.Order)
+        {
+            var n = MockSteps.StepOf(skill);
+            var state = n < current ? "is-done" : n == current ? "is-current" : "";
+            <li class="@state" aria-current="@(n == current ? "step" : null)">
+                <span class="mk-step-dot">@(n < current ? "✓" : n.ToString())</span>
+                <span class="mk-step-name">@skill</span>
+            </li>
+        }
+    </ol>
+
+    <section class="mk-break">
+        @if (Model.ResumeAttemptId != null)
+        {
+            var left = TimeSpan.FromSeconds(Model.ResumeRemainingSeconds);
+            <p class="kicker">Yarım kalan bölüm</p>
+            <h1>@Model.Next bölümüne devam et</h1>
+            <p class="mk-lead">
+                Bu bölümü yarıda bırakmışsın. Cevapların kaydedildi; sayfa kapalıyken süren işlemedi.
+            </p>
+            if (Model.Next != ExamSkill.Listening)
+            {
+                <p class="mk-time">Kalan süre: @((int)left.TotalMinutes) dk @left.Seconds sn</p>
+            }
+            else
+            {
+                <p class="mk-time">Kayıt kaldığı yerden çalmaya devam eder.</p>
+            }
+
+            <div class="mk-cta">
+                <a asp-controller="@Model.Next.ToString()" asp-action="Take" asp-route-id="@Model.ResumeAttemptId" class="btn-ink">Kaldığın yerden devam et</a>
+                <form asp-action="Next" asp-route-id="@Model.MockId" method="post"
+                      onsubmit="return confirm('Bu bölümdeki cevapların silinecek ve bölüm en baştan, tam süreyle başlayacak. Emin misin?')">
+                    <input type="hidden" name="fresh" value="true" />
+                    <button type="submit" class="btn-line">Bölümü baştan başlat</button>
+                </form>
+            </div>
+        }
+        else
+        {
+            if (Model.Finished != null)
+            {
+                <p class="kicker">@Model.Finished bölümü tamamlandı</p>
+            }
+            <h1>Sıradaki bölüm: @Model.Next</h1>
+            <p class="mk-lead">@MockSteps.Hint(Model.Next)</p>
+            <p class="mk-time">Süre: @MockSteps.Duration(Model.Next)</p>
+
+            if (Model.Next == ExamSkill.Writing)
+            {
+                <p class="muted">Yazıların gönderildikten sonra arka planda değerlendirilir. Sen Speaking bölümüne geçerken puanın hazırlanır.</p>
+            }
+            else if (Model.Next == ExamSkill.Speaking)
+            {
+                <p class="muted">Tarayıcı mikrofon izni isteyecek. Sınav görevlisi konuşurken mikrofonun kapanır, sıra sana gelince açılır.</p>
+            }
+
+            if (Model.HasTest)
+            {
+                <form asp-action="Next" asp-route-id="@Model.MockId" method="post" class="mk-cta">
+                    <button type="submit" class="btn-ink">@Model.Next bölümünü başlat</button>
+                    <a asp-action="Index" class="btn-line">Sonra devam ederim</a>
+                </form>
+            }
+            else
+            {
+                <p class="rd-empty">Şu an yayınlanmış bir @Model.Next testi yok, bu yüzden deneme devam edemiyor.</p>
+            }
+        }
+    </section>
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/mock.css" asp-append-version="true" />
+}

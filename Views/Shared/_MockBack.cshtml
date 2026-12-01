@@ -1,0 +1,5 @@
+@* Bu sonuç bir tam deneme sınavının parçasıysa genel sonuca dönüş bağlantısı *@
+@if (ViewData["MockExamId"] is int mockId)
+{
+    <a asp-controller="Mock" asp-action="Result" asp-route-id="@mockId" class="rd-back rd-back-mock">&larr; Tam deneme sonucuna dön</a>
+}

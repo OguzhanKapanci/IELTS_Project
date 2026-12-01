@@ -1,4 +1,4 @@
-using System.Security.Claims;
+﻿using System.Security.Claims;
 using System.Text.Json;
 using IELTS_Project.Data;
 using IELTS_Project.Models;
@@ -16,9 +16,6 @@ namespace IELTS_Project.Controllers
     [Authorize] // Test çözmek için giriş gerekli
     public abstract class ExamControllerBase : Controller
     {
-        // Süre bittikten sonra cevapların gönderilmesi için tanınan ek süre (sayfa yavaşsa vs.)
-        private static readonly TimeSpan GracePeriod = TimeSpan.FromMinutes(2);
-
         private static readonly JsonSerializerOptions JsonOptions = new() { PropertyNameCaseInsensitive = true };
 
         protected readonly AppDbContext Db;
@@ -59,8 +56,8 @@ namespace IELTS_Project.Controllers
             {
                 var testIds = tests.Select(t => t.TestId).ToList();
                 var attempts = await Db.TestAttempts
-                    .Where(a => a.UserId == UserId && testIds.Contains(a.ExamTestId))
-                    .Select(a => new { a.Id, a.ExamTestId, a.Score, a.TotalQuestions, a.SubmittedAt, a.StartedAt })
+                    // Tam denemede çözülen bölümler burada sayılmaz; onlar tam deneme sayfasında görünür
+                    .Where(a => a.UserId == UserId && testIds.Contains(a.ExamTestId) && a.MockExamId == null)
                     .ToListAsync();
 
                 foreach (var t in tests)
@@ -71,8 +68,7 @@ namespace IELTS_Project.Controllers
                     t.AttemptCount = done.Count;
                     t.BestBand = done.Count == 0 ? null : done.Max(a => BandScoring.ToBand(Skill, a.Score ?? 0, a.TotalQuestions));
                     t.LastAttemptId = done.OrderByDescending(a => a.SubmittedAt).FirstOrDefault()?.Id;
-                    t.HasUnfinished = mine.Any(a => a.SubmittedAt == null
-                        && a.StartedAt.AddMinutes(t.TotalMinutes) + GracePeriod > DateTime.UtcNow);
+                    t.HasUnfinished = mine.Any(a => a.MockExamId == null && ExamClock.IsResumable(a, t.TotalMinutes, Skill));
                 }
             }
 
@@ -80,10 +76,11 @@ namespace IELTS_Project.Controllers
             return View("~/Views/Shared/Exam/Index.cshtml", vm);
         }
 
-        // POST /{beceri}/Start/5  -> yeni deneme başlatır (yarım kalan varsa onu açar)
+        // POST /{beceri}/Start/5  -> yarım kalan varsa onu açar ("Kaldığın yerden devam et"),
+        // fresh=true ise yarım kalanı bırakıp yeni deneme başlatır ("Baştan başla")
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Start(int id)
+        public async Task<IActionResult> Start(int id, bool fresh = false)
         {
             var test = await Db.ExamTests
                 .Include(t => t.Passages)
@@ -93,12 +90,20 @@ namespace IELTS_Project.Controllers
                 return NotFound();
 
             var unfinished = await Db.TestAttempts
-                .Where(a => a.UserId == UserId && a.ExamTestId == id && a.SubmittedAt == null)
+                .Where(a => a.UserId == UserId && a.ExamTestId == id && a.SubmittedAt == null
+                            && a.AbandonedAt == null && a.MockExamId == null)
                 .OrderByDescending(a => a.StartedAt)
-                .FirstOrDefaultAsync();
+                .ToListAsync();
 
-            if (unfinished != null && unfinished.StartedAt.AddMinutes(test.TotalMinutes) + GracePeriod > DateTime.UtcNow)
-                return RedirectToAction(nameof(Take), new { id = unfinished.Id });
+            if (fresh)
+            {
+                foreach (var a in unfinished) a.AbandonedAt = DateTime.UtcNow;
+            }
+            else
+            {
+                var resume = unfinished.FirstOrDefault(a => ExamClock.IsResumable(a, test.TotalMinutes, Skill));
+                if (resume != null) return RedirectToAction(nameof(Take), new { id = resume.Id });
+            }
 
             var questionCount = await Db.Questions.CountAsync(q => q.QuestionGroup.ExamPassage.ExamTestId == id);
 
@@ -124,6 +129,11 @@ namespace IELTS_Project.Controllers
 
             if (attempt == null) return NotFound();
             if (attempt.SubmittedAt != null) return RedirectToAction(nameof(Result), new { id });
+            if (attempt.AbandonedAt != null) return RedirectToAction(nameof(Index));
+
+            // Süre sayfa açıkken işler: kapalı kaldığı süre sayılmasın
+            ExamClock.PageOpened(attempt);
+            await Db.SaveChangesAsync();
 
             var passages = await Db.ExamPassages
                 .Where(p => p.ExamTestId == attempt.ExamTestId)
@@ -132,14 +142,16 @@ namespace IELTS_Project.Controllers
                 .AsNoTracking()
                 .ToListAsync();
 
-            var endsAt = attempt.StartedAt.AddMinutes(attempt.ExamTest.TotalMinutes);
-            var remaining = (int)Math.Max(0, (endsAt - DateTime.UtcNow).TotalSeconds);
+            var remaining = ExamClock.Remaining(attempt, attempt.ExamTest.TotalMinutes);
+
+            MockLink.SetStep(ViewData, attempt, Skill);
 
             var vm = new TakeVm
             {
                 AttemptId = attempt.Id,
                 Title = attempt.ExamTest.Title,
                 RemainingSeconds = remaining,
+                DraftJson = attempt.DraftJson,
                 TotalQuestions = attempt.TotalQuestions,
                 Passages = passages.Select(p => new PassageVm
                 {
@@ -167,11 +179,30 @@ namespace IELTS_Project.Controllers
             return View(vm);
         }
 
+        // POST /{beceri}/Save/12  -> tarayıcı birkaç saniyede bir cevap taslağını ve geçen süreyi gönderir
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Save(int id, string? draft, int elapsed)
+        {
+            var attempt = await Db.TestAttempts
+                .Include(a => a.ExamTest)
+                .FirstOrDefaultAsync(a => a.Id == id && a.UserId == UserId && a.ExamTest.Skill == Skill);
+
+            if (attempt == null) return NotFound();
+            if (attempt.SubmittedAt != null || attempt.AbandonedAt != null) return Conflict();
+
+            ExamClock.AddActiveTime(attempt, elapsed);
+            if (draft != null && draft.Length <= ExamClock.MaxDraftLength) attempt.DraftJson = draft;
+            await Db.SaveChangesAsync();
+
+            return Json(new { remaining = ExamClock.Remaining(attempt, attempt.ExamTest.TotalMinutes) });
+        }
+
         // POST /{beceri}/Submit/12  -> cevapları puanlar
         // Form alanları "answers[soruId]" adında gelir, ASP.NET bunları sözlüğe çevirir.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Submit(int id, Dictionary<int, string?> answers)
+        public async Task<IActionResult> Submit(int id, Dictionary<int, string?> answers, int elapsed)
         {
             var attempt = await Db.TestAttempts
                 .Include(a => a.ExamTest)
@@ -179,6 +210,10 @@ namespace IELTS_Project.Controllers
 
             if (attempt == null) return NotFound();
             if (attempt.SubmittedAt != null) return RedirectToAction(nameof(Result), new { id });
+            if (attempt.AbandonedAt != null) return RedirectToAction(nameof(Index));
+
+            ExamClock.AddActiveTime(attempt, elapsed);
+            attempt.DraftJson = null;
 
             var questions = await Db.Questions
                 .Where(q => q.QuestionGroup.ExamPassage.ExamTestId == attempt.ExamTestId)
@@ -207,6 +242,10 @@ namespace IELTS_Project.Controllers
             attempt.SubmittedAt = DateTime.UtcNow;
             await Db.SaveChangesAsync();
 
+            // Tam denemenin parçasıysa puan gösterilmeden sıradaki bölüme geçilir
+            if (attempt.MockExamId != null)
+                return RedirectToAction("Continue", "Mock", new { id = attempt.MockExamId });
+
             return RedirectToAction(nameof(Result), new { id });
         }
 
@@ -230,6 +269,7 @@ namespace IELTS_Project.Controllers
                 .ToListAsync();
 
             var byQuestion = attempt.Answers.ToDictionary(a => a.QuestionId);
+            ViewData["MockExamId"] = attempt.MockExamId;
 
             var vm = new ResultVm
             {
@@ -240,7 +280,7 @@ namespace IELTS_Project.Controllers
                 Score = attempt.Score ?? 0,
                 TotalQuestions = attempt.TotalQuestions,
                 Band = BandScoring.ToBand(Skill, attempt.Score ?? 0, attempt.TotalQuestions),
-                Duration = attempt.SubmittedAt - attempt.StartedAt,
+                Duration = ExamClock.Duration(attempt),
                 SubmittedAt = attempt.SubmittedAt.Value,
                 Parts = passages.Select(p => new ResultPartVm
                 {

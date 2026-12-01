@@ -18,10 +18,18 @@ namespace IELTS_Project.Data
         public DbSet<AttemptAnswer> AttemptAnswers => Set<AttemptAnswer>();
         public DbSet<WritingSubmission> WritingSubmissions => Set<WritingSubmission>();
         public DbSet<SpeakingSubmission> SpeakingSubmissions => Set<SpeakingSubmission>();
+        public DbSet<MockExam> MockExams => Set<MockExam>();
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
             base.OnModelCreating(builder);
+
+            // Tam deneme: kullanıcı silinince denemeleri zaten siliniyor; ikinci bir silme yolu açmamak için Restrict
+            builder.Entity<TestAttempt>()
+                .HasOne(a => a.MockExam)
+                .WithMany(m => m.Attempts)
+                .HasForeignKey(a => a.MockExamId)
+                .OnDelete(DeleteBehavior.Restrict);
 
             // Speaking: bir denemede tek bir konuşma kaydı
             builder.Entity<SpeakingSubmission>().Property(s => s.Status).HasConversion<string>().HasMaxLength(20);

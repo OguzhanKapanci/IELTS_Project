@@ -73,6 +73,17 @@ body {
     grid-template-rows: auto 1fr auto;
 }
 
+/* Geniş ekranda sınav sayfası hiç kaymaz; sadece paneller kendi içinde kayar.
+   (Bir öğe taşsa bile alttaki gezginin altında boş bir alan açılmasın.) */
+@media (min-width: 861px) {
+    html:has(.exam-body #examForm),
+    html:has(.exam-body #writingForm),
+    .exam-body:has(#examForm),
+    .exam-body:has(#writingForm) {
+        overflow: hidden;
+    }
+}
+
 button {
     font: inherit;
     color: inherit;
@@ -129,6 +140,19 @@ button {
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
+}
+
+/* Tam deneme sınavındaki bölüm etiketi */
+.exam-mock {
+    align-self: flex-start;
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    color: var(--ex-accent-text);
+    background: var(--ex-accent-soft);
+    border-radius: 999px;
+    padding: .125rem .6rem;
 }
 
 .exam-timer {
@@ -705,6 +729,7 @@ button {
     border-radius: 10px;
     cursor: pointer;
     transition: background-color .15s, border-color .15s;
+    position: relative; /* gizli radio bu kutunun içinde konumlansın (yoksa sayfa aşağı uzayıp kayıyordu) */
 }
 
 .q-mc-option:hover {
@@ -714,6 +739,8 @@ button {
 .q-mc-option input {
     /* görsel olarak harf rozeti seçimi gösteriyor; radio erişilebilirlik için yerinde */
     position: absolute;
+    inset: 0;
+    margin: 0;
     opacity: 0;
     pointer-events: none;
 }
@@ -1301,6 +1328,13 @@ button {
     min-height: 3rem;
 }
 
+.sp-card-tip {
+    font-family: var(--ex-ui) !important;
+    font-size: .875rem !important;
+    color: var(--ex-muted);
+    margin-top: .75rem !important;
+}
+
 .sp-card-status {
     font-family: var(--ex-ui) !important;
     font-size: 1rem !important;
@@ -1312,4 +1346,145 @@ button {
 .exam-btn[hidden],
 .sp-card[hidden] {
     display: none !important;
+}
+
+/* Bağlantı uyarısı (exam-sync.js ekler): ekranın altında, sabit */
+.exam-offline {
+    position: fixed;
+    left: 50%;
+    bottom: 1.25rem;
+    transform: translateX(-50%);
+    z-index: 1000;
+    max-width: min(36rem, calc(100% - 2rem));
+    padding: .75rem 1.25rem;
+    border-radius: 8px;
+    background: var(--ex-warn);
+    color: #fffcf8;
+    font-family: var(--ex-ui);
+    font-size: .9375rem;
+    line-height: 1.45;
+    box-shadow: 0 6px 24px rgba(30, 24, 13, .25);
+}
+
+.exam-offline[hidden] {
+    display: none;
+}
+
+/* =========================================================
+   Vurgulama ve not alma (exam-marks.js)
+   ========================================================= */
+mark.hl {
+    background: #f6e2a6;
+    color: inherit;
+    border-radius: 2px;
+    padding: 0;
+    cursor: pointer;
+}
+
+mark.hl-note {
+    background: #f1d3c9;
+    border-bottom: 2px solid var(--ex-accent);
+}
+
+[data-theme="dark"] mark.hl {
+    background: rgba(223, 189, 156, .32);
+}
+
+[data-theme="dark"] mark.hl-note {
+    background: rgba(201, 147, 133, .35);
+}
+
+.hl-menu,
+.hl-pop {
+    position: fixed;
+    z-index: 1100;
+    background: var(--ex-bg);
+    border: 1px solid var(--ex-sand);
+    border-radius: 10px;
+    box-shadow: 0 8px 28px rgba(30, 24, 13, .18);
+    font-family: var(--ex-ui);
+    color: var(--ex-text);
+}
+
+.hl-menu[hidden],
+.hl-pop[hidden] {
+    display: none;
+}
+
+.hl-menu {
+    display: flex;
+    padding: .25rem;
+    gap: .25rem;
+}
+
+.hl-menu button {
+    border: 0;
+    background: transparent;
+    padding: .55rem .9rem;   /* parmakla da rahat basılsın */
+    border-radius: 7px;
+    font-size: .9375rem;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.hl-menu button:hover,
+.hl-menu button:focus-visible {
+    background: var(--ex-cream);
+}
+
+.hl-pop {
+    width: min(20rem, calc(100vw - 16px));
+    padding: .875rem;
+}
+
+.hl-pop-label {
+    display: block;
+    font-size: .8125rem;
+    font-weight: 600;
+    color: var(--ex-muted);
+    margin-bottom: .375rem;
+}
+
+.hl-pop textarea {
+    width: 100%;
+    resize: vertical;
+    min-height: 4.5rem;
+    padding: .5rem .625rem;
+    border: 1px solid var(--ex-sand);
+    border-radius: 8px;
+    background: var(--ex-input-bg);
+    color: var(--ex-text);
+    font: inherit;
+    font-size: .9375rem;
+    line-height: 1.45;
+}
+
+.hl-pop textarea:focus {
+    outline: none;
+    border-color: var(--ex-accent);
+}
+
+.hl-pop-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: .625rem;
+}
+
+.hl-pop-actions button {
+    border: 0;
+    border-radius: 7px;
+    padding: .5rem .875rem;
+    font-size: .875rem;
+    cursor: pointer;
+}
+
+.hl-pop-remove {
+    background: transparent;
+    color: var(--ex-warn);
+}
+
+.hl-pop-close {
+    background: var(--ex-btn-bg);
+    color: var(--ex-btn-text);
 }

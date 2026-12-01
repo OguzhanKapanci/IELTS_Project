@@ -181,6 +181,90 @@
     font-family: var(--font-display);
 }
 
+/* ---------- Yapay zekâ analizi ---------- */
+.ai {
+    padding: 4.5rem 0;
+    border-top: 1px solid var(--line);
+}
+
+.ai .section-head {
+    max-width: 46rem;
+}
+
+.ai-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.ai-card {
+    background: var(--cream);
+    border: 1px solid var(--sand);
+    border-radius: var(--radius);
+    padding: 2rem 2.25rem;
+    position: relative;
+}
+
+.ai-card::before {
+    /* zaman çizelgesi kartındaki gibi içte ince ikinci çerçeve */
+    content: "";
+    position: absolute;
+    inset: 6px;
+    border: 1px solid var(--frame);
+    border-radius: 6px;
+    pointer-events: none;
+}
+
+.ai-card-num {
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--clay);
+    font-size: 1.125rem;
+    margin: 0 0 .5rem;
+}
+
+.ai-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.ai-card > p:last-child {
+    color: var(--ink-soft);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.ai-criteria {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.25rem;
+    border-top: 1px solid var(--sand);
+}
+
+.ai-criteria li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: .6rem 0;
+    border-bottom: 1px dotted var(--clay);
+    font-weight: 500;
+}
+
+.ai-criteria span {
+    font-weight: 400;
+    font-size: .9375rem;
+    color: var(--ink-soft);
+}
+
+.ai-note {
+    margin: 2rem 0 0;
+    max-width: 46rem;
+    color: var(--ink-soft);
+    font-size: .9375rem;
+    line-height: 1.6;
+}
+
 /* ---------- Nasıl çalışır ---------- */
 .how {
     padding: 4.5rem 0;
@@ -261,6 +345,10 @@
 
     .skill-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ai-grid {
+        grid-template-columns: 1fr;
     }
 }
 

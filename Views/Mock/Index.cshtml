@@ -1,0 +1,102 @@
+@model MockIndexVm
+@using System.Globalization
+@{
+    ViewData["Title"] = "Tam deneme sınavı";
+    var signedIn = User.Identity?.IsAuthenticated == true;
+}
+
+<div class="container py-5 mk-page">
+    <header class="mk-head">
+        <p class="kicker">Dört bölüm, tek oturum</p>
+        <h1>Tam deneme sınavı</h1>
+        <p class="mk-lead">
+            Listening, Reading, Writing ve Speaking bölümlerini sınav günündeki sırayla çöz.
+            Bölüm puanların sınavın sonunda birlikte açıklanır ve dört bölümden genel band puanın hesaplanır.
+        </p>
+    </header>
+
+    <div class="mk-grid">
+        <ol class="mk-order" aria-label="Bölüm sırası">
+            @foreach (var skill in MockSteps.Order)
+            {
+                <li>
+                    <span class="mk-order-num">@MockSteps.StepOf(skill)</span>
+                    <div>
+                        <h2>@skill</h2>
+                        <p>@MockSteps.Hint(skill)</p>
+                    </div>
+                    <span class="mk-order-time">@MockSteps.Duration(skill)</span>
+                </li>
+            }
+        </ol>
+
+        <aside class="mk-rules">
+            <h2>Başlamadan önce</h2>
+            <ul>
+                <li>Toplam süre yaklaşık <strong>2 saat 45 dakika</strong>. Sessiz bir yer ve kulaklık hazırla.</li>
+                <li>Her bölümden sonra kısa bir ara sayfası gelir. Hazır olduğunda bir sonraki bölüme geçersin.</li>
+                <li>Bir bölümün süresi başladıktan sonra durmaz. Sayfayı kapatırsan kaldığın yerden devam edebilirsin.</li>
+                <li>Writing yazıların ve Speaking konuşman <strong>yapay zekâ ile ayrıntılı olarak</strong> değerlendirilir.</li>
+            </ul>
+
+            <div class="mk-cta">
+                @if (!signedIn)
+                {
+                    <a asp-controller="Account" asp-action="Login" asp-route-returnUrl="/Mock" class="btn-ink">Başlamak için giriş yap</a>
+                }
+                else if (Model.InProgressId != null)
+                {
+                    <a asp-action="Continue" asp-route-id="@Model.InProgressId" class="btn-ink">
+                        Kaldığın yerden devam et@(Model.InProgressSkill != null ? $" ({Model.InProgressSkill})" : "")
+                    </a>
+                    <form asp-action="Start" method="post"
+                          onsubmit="return confirm('Yarım kalan deneme bırakılacak ve en baştan yeni bir deneme başlayacak. Emin misin?')">
+                        <button type="submit" class="btn-line">Baştan yeni deneme</button>
+                    </form>
+                }
+                else
+                {
+                    <form asp-action="Start" method="post">
+                        <button type="submit" class="btn-ink">Tam deneme sınavını başlat</button>
+                    </form>
+                }
+            </div>
+        </aside>
+    </div>
+
+    @if (Model.History.Count > 0)
+    {
+        <section class="mk-history">
+            <h2>Önceki denemelerin</h2>
+            <ul class="rd-list">
+                @foreach (var h in Model.History)
+                {
+                    <li class="rd-item">
+                        <div class="rd-item-main">
+                            <h3>Tam deneme</h3>
+                            <p class="rd-meta">@h.CompletedAt.ToLocalTime().ToString("d MMMM yyyy, HH:mm")</p>
+                        </div>
+                        <div class="rd-item-stats">
+                            @if (h.Overall != null)
+                            {
+                                <span class="rd-band">Genel band: <strong>@h.Overall.Value.ToString("0.0", CultureInfo.InvariantCulture)</strong></span>
+                            }
+                            else
+                            {
+                                <span class="rd-muted">Değerlendirme sürüyor</span>
+                            }
+                        </div>
+                        <div class="rd-item-action">
+                            <a asp-action="Result" asp-route-id="@h.Id" class="btn-line">Sonucu gör</a>
+                        </div>
+                    </li>
+                }
+            </ul>
+        </section>
+    }
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/mock.css" asp-append-version="true" />
+}

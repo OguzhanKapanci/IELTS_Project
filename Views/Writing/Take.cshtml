@@ -9,13 +9,15 @@
 }
 
 <form id="writingForm" method="post" asp-action="Submit" asp-route-id="@Model.AttemptId"
-      data-attempt="@Model.AttemptId" autocomplete="off">
+      data-attempt="@Model.AttemptId" autocomplete="off"
+      data-save-url="@Url.Action("Save", new { id = Model.AttemptId })" data-draft="@Model.DraftJson">
 
     <header class="exam-top">
         <div class="exam-bar">
             <div class="exam-title">
                 <span class="exam-brand">IELTS <em>Practice</em></span>
                 <span class="exam-test">@Model.Title</span>
+                <partial name="_MockBadge" />
             </div>
 
             <div class="exam-timer" id="timer" data-seconds="@Model.RemainingSeconds" aria-live="off">
@@ -25,7 +27,7 @@
 
             <div class="exam-actions">
                 <partial name="_ThemeToggle" />
-                <button type="button" class="exam-btn" id="openSubmit">Testi bitir</button>
+                <button type="button" class="exam-btn" id="openSubmit">@(ViewData["SubmitLabel"] ?? "Testi bitir")</button>
             </div>
         </div>
     </header>
@@ -83,16 +85,17 @@
     </nav>
 
     <dialog id="submitDialog" class="exam-dialog">
-        <h2>Testi bitirmek istiyor musun?</h2>
+        <h2>@(ViewData["SubmitTitle"] ?? "Testi bitirmek istiyor musun?")</h2>
         <p id="submitSummary"></p>
         <p class="exam-dialog-note">Gönderdikten sonra yazılarını değiştiremezsin. Değerlendirme yaklaşık bir dakika sürer.</p>
         <div class="exam-dialog-actions">
             <button type="button" class="exam-btn exam-btn-ghost" id="cancelSubmit">Teste dön</button>
-            <button type="submit" class="exam-btn" id="confirmSubmit">Gönder</button>
+            <button type="submit" class="exam-btn" id="confirmSubmit">@(ViewData["SubmitConfirm"] ?? "Gönder")</button>
         </div>
     </dialog>
 </form>
 
 @section Scripts {
+    <script src="~/js/exam-sync.js" asp-append-version="true"></script>
     <script src="~/js/writing-exam.js" asp-append-version="true"></script>
 }

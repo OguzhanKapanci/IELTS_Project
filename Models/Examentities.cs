@@ -141,9 +141,40 @@ namespace IELTS_Project.Models
         // Speaking: bu deneme için açılan canlı oturum sayısı (kötüye kullanımı ve masrafı sınırlamak için)
         public int RealtimeSessions { get; set; }
 
+        // Kaldığı yerden devam için (Reading, Listening, Writing):
+        // Süre sadece sınav sayfası açıkken işler. Sayfa kapalıyken ya da bağlantı yokken sayfadan çıkılmışsa durur.
+        public int UsedSeconds { get; set; }
+        public DateTime? LastSeenAt { get; set; }
+
+        // Henüz gönderilmemiş cevapların taslağı (tarayıcı birkaç saniyede bir gönderir; JSON)
+        public string? DraftJson { get; set; }
+
+        // Kullanıcı "Baştan başla" dediyse yarım kalan bu deneme bırakılır
+        public DateTime? AbandonedAt { get; set; }
+
+        // Tam deneme sınavının parçasıysa o sınavın Id'si; tek başına çözülen testlerde null
+        public int? MockExamId { get; set; }
+        public MockExam? MockExam { get; set; }
+
         public List<AttemptAnswer> Answers { get; set; } = new();
         public List<WritingSubmission> WritingSubmissions { get; set; } = new();
         public SpeakingSubmission? SpeakingSubmission { get; set; }
+    }
+
+    // Tam deneme sınavı: dört bölüm sınav günündeki sırayla (Listening, Reading, Writing, Speaking)
+    public class MockExam
+    {
+        public int Id { get; set; }
+
+        public string UserId { get; set; } = string.Empty;
+        public ApplicationUser User { get; set; } = null!;
+
+        public DateTime StartedAt { get; set; } = DateTime.UtcNow;
+
+        // Dört bölüm de gönderilince dolar (Writing/Speaking puanı sonradan gelebilir)
+        public DateTime? CompletedAt { get; set; }
+
+        public List<TestAttempt> Attempts { get; set; } = new();
     }
 
     // Speaking: canlı sınavın yazıya dökülmüş hali ve yapay zekâ değerlendirmesi

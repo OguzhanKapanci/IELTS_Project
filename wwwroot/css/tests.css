@@ -86,6 +86,18 @@
     border-bottom: 1px solid var(--line);
 }
 
+/* Yarım kalan test: "Kaldığın yerden devam et" ve "Baştan başla" yan yana */
+.rd-item-action {
+    display: flex;
+    gap: .5rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.rd-item-action form {
+    margin: 0;
+}
+
 .rd-item h2 {
     font-size: 1.5rem;
     margin: 0 0 .25rem;
@@ -125,6 +137,11 @@
 
 .rd-back:hover {
     text-decoration: underline;
+}
+
+/* İki geri bağlantı yan yana: "Reading testleri" ve "Tam deneme sonucuna dön" */
+.rd-back + .rd-back-mock {
+    margin-left: 1.5rem;
 }
 
 /* ---- Sonuç sayfası ---- */

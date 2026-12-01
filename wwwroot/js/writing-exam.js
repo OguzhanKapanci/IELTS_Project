@@ -1,15 +1,24 @@
 // Writing sınav ekranı: görev geçişi, canlı kelime sayacı, otomatik kayıt, sayaç ve gönderme
+// Kaydetme ve kaldığı yerden devam exam-sync.js ile yapılır (tarayıcı + sunucu).
 (function () {
     'use strict';
 
     const form = document.getElementById('writingForm');
     if (!form) return;
 
-    const storageKey = 'writing-' + form.dataset.attempt;
     const editors = Array.from(form.querySelectorAll('.w-editor'));
     const sections = Array.from(form.querySelectorAll('.exam-part'));
     const navParts = Array.from(form.querySelectorAll('.nav-part'));
     let submitting = false;
+
+    const sync = window.ExamSync(form, {
+        storageKey: 'writing-' + form.dataset.attempt,
+        getDraft: () => {
+            const texts = {};
+            for (const e of editors) texts[e.dataset.task] = e.value;
+            return { texts };
+        }
+    });
 
     // Sunucudaki kelime sayma kuralıyla aynı: boşlukla ayrılmış, en az bir harf/rakam içeren parçalar
     function countWords(text) {
@@ -44,14 +53,13 @@
 
     // ---------- Otomatik kayıt ----------
     function save() {
-        const data = {};
-        for (const e of editors) data[e.dataset.task] = e.value;
-        try { localStorage.setItem(storageKey, JSON.stringify(data)); } catch { /* yoksay */ }
+        sync.save();
     }
 
     function restore() {
-        let data;
-        try { data = JSON.parse(localStorage.getItem(storageKey) || '{}'); } catch { data = {}; }
+        const draft = sync.load() || {};
+        // Eski kayıt biçimi: doğrudan { "1": "metin", "2": "metin" }
+        const data = draft.texts || (draft.savedAt === undefined ? draft : {});
         for (const e of editors) {
             if (typeof data[e.dataset.task] === 'string') e.value = data[e.dataset.task];
         }
@@ -86,7 +94,13 @@
         save(); // gönderim başarısız olursa yazı kaybolmasın; sonuç sayfası açılınca silinir
     }
 
-    form.addEventListener('submit', clearAndMark);
+    form.addEventListener('submit', e => {
+        if (!sync.beforeSubmit(e)) {
+            dialog.close();
+            return;
+        }
+        clearAndMark();
+    });
 
     window.addEventListener('beforeunload', e => {
         if (!submitting) e.preventDefault();
@@ -106,7 +120,7 @@
         if (left === 0) {
             clearInterval(timerId);
             clearAndMark();
-            form.submit(); // süre doldu: onay sormadan gönder
+            sync.submitWhenOnline(); // süre doldu: onay sormadan gönder; bağlantı yoksa gelince gönderir
         }
     }
 

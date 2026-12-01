@@ -1,0 +1,111 @@
+@model MockResultVm
+@using System.Globalization
+@{
+    ViewData["Title"] = "Tam deneme sonucu";
+    string B(double? b) => b == null ? "–" : b.Value.ToString("0.0", CultureInfo.InvariantCulture);
+    var hours = (Model.CompletedAt - Model.StartedAt);
+    var duration = hours.TotalHours >= 1 ? $"{(int)hours.TotalHours} sa {hours.Minutes} dk" : $"{(int)hours.TotalMinutes} dk";
+}
+
+<div class="container py-5 rd-page mk-page">
+    <a asp-action="Index" class="rd-back">&larr; Tam deneme sınavı</a>
+
+    <header class="rd-result-head">
+        <div>
+            <p class="rd-kicker">Tam deneme sınavı</p>
+            <h1>Sonucun</h1>
+            <p class="rd-meta">
+                @Model.CompletedAt.ToLocalTime().ToString("d MMMM yyyy, HH:mm") · Toplam süre: @duration
+            </p>
+        </div>
+
+        <dl class="rd-score">
+            <div>
+                <dt>Genel band</dt>
+                <dd class="rd-score-band">@B(Model.Overall)</dd>
+            </div>
+        </dl>
+    </header>
+
+    @if (Model.IsPending)
+    {
+        <div class="w-notice" id="pendingNotice" role="status" data-status-url="@Url.Action("Status", new { id = Model.MockId })">
+            <span class="w-spinner" aria-hidden="true"></span>
+            <div>
+                <strong>Writing ve Speaking değerlendiriliyor.</strong>
+                <span class="muted">Genellikle bir dakikadan kısa sürer; sayfa hazır olunca kendiliğinden yenilenecek.</span>
+            </div>
+        </div>
+    }
+    else if (Model.AnyFailed)
+    {
+        <div class="w-notice is-error" role="alert">
+            <div>
+                <strong>Bir bölüm değerlendirilemedi.</strong>
+                <span class="muted">Cevapların kaydedildi. O bölümün ayrıntılı sonuç sayfasından değerlendirmeyi tekrar deneyebilirsin.</span>
+            </div>
+        </div>
+    }
+
+    <ul class="mk-sections">
+        @foreach (var s in Model.Sections)
+        {
+            <li class="mk-section">
+                <p class="mk-section-num">Bölüm @MockSteps.StepOf(s.Skill)</p>
+                <h2>@s.Skill</h2>
+
+                @if (s.Status == GradingStatus.Pending)
+                {
+                    <p class="mk-section-band is-pending"><span class="w-spinner" aria-hidden="true"></span> Değerlendiriliyor</p>
+                }
+                else if (s.Status == GradingStatus.Failed)
+                {
+                    <p class="mk-section-band is-failed">Değerlendirilemedi</p>
+                }
+                else
+                {
+                    <p class="mk-section-band">@B(s.Band)</p>
+                }
+
+                <p class="mk-section-detail">@s.Detail</p>
+                <a asp-controller="@s.Skill.ToString()" asp-action="Result" asp-route-id="@s.AttemptId" class="rd-link">
+                    @(s.Skill is ExamSkill.Writing or ExamSkill.Speaking ? "Ayrıntılı analizi gör" : "Cevaplarını incele") &rarr;
+                </a>
+            </li>
+        }
+    </ul>
+
+    <p class="rd-note">
+        Genel band, dört bölüm bandının ortalamasıdır ve IELTS kuralına göre en yakın yarım banda yuvarlanır
+        (örneğin 6.25 → 6.5, 6.75 → 7.0). Writing ve Speaking puanları yapay zekâ tarafından verilen tahmini puanlardır.
+    </p>
+
+    <div class="rd-actions">
+        <a asp-action="Index" class="btn-ink">Yeni tam deneme</a>
+        <a asp-controller="Home" asp-action="Index" class="btn-line">Ana sayfa</a>
+    </div>
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/mock.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script>
+        // Değerlendirme sürüyorsa birkaç saniyede bir sor, bitince sayfayı yenile
+        (function () {
+            const notice = document.getElementById('pendingNotice');
+            if (!notice) return;
+            const url = notice.dataset.statusUrl;
+            const poll = async () => {
+                try {
+                    const res = await fetch(url, { headers: { 'Accept': 'application/json' } });
+                    if (res.ok && (await res.json()).done) { location.reload(); return; }
+                } catch (e) { /* ağ hatası: tekrar dene */ }
+                setTimeout(poll, 4000);
+            };
+            setTimeout(poll, 4000);
+        })();
+    </script>
+}

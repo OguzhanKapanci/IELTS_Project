@@ -51,6 +51,8 @@ namespace IELTS_Project.Services
 
             GRAMMATICAL RANGE AND ACCURACY: range of structures including complex sentences; proportion of error-free sentences; tense, agreement and article control.
 
+            PART 2 LONG TURN: the examiner reads the cue card aloud at the start of Part 2; the points after "You should say:" (including the final "and explain ..." point) are what the candidate should cover. A strong long turn covers every point in a balanced way, roughly 4–5 developed sentences per point, and continues for close to the full two minutes. Identify which points were covered well, which were covered too briefly and which were missed. Missing or barely touched points, or a very uneven answer (for example most of the time on one point), weaken Fluency and Coherence (topic development); do not lower the other criteria for this reason alone. In the Fluency and Coherence comment, say in Turkish which cue-card points were covered well and which were missed or too short; if coverage was unbalanced, add an improvement item recommending about 4–5 sentences for each point.
+
             PRONUNCIATION: you only have an automatic transcript, not the audio. Estimate this band cautiously from indirect evidence: whether the transcript is coherent and intelligible, signs of mis-recognised words, and the candidate's overall language level. Unless there is clear evidence of intelligibility problems, place it within half a band of the candidate's other bands. In the comment, say clearly in Turkish that pronunciation could only be estimated from text.
 
             Calibration:

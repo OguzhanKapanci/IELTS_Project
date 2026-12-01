@@ -1,4 +1,4 @@
-using System.Security.Claims;
+﻿using System.Security.Claims;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 using IELTS_Project.Data;
@@ -16,7 +16,6 @@ namespace IELTS_Project.Controllers
     [Authorize]
     public class WritingController : Controller
     {
-        private static readonly TimeSpan GracePeriod = TimeSpan.FromMinutes(2);
         private const int MaxTextLength = 10_000;
 
         private static readonly JsonSerializerOptions JsonOptions = new() { PropertyNameCaseInsensitive = true };
@@ -54,8 +53,8 @@ namespace IELTS_Project.Controllers
             {
                 var testIds = tests.Select(t => t.TestId).ToList();
                 var attempts = await _db.TestAttempts
-                    .Where(a => a.UserId == UserId && testIds.Contains(a.ExamTestId))
-                    .Select(a => new { a.Id, a.ExamTestId, a.Band, a.SubmittedAt, a.StartedAt })
+                    // Tam denemede çözülen bölümler burada sayılmaz; onlar tam deneme sayfasında görünür
+                    .Where(a => a.UserId == UserId && testIds.Contains(a.ExamTestId) && a.MockExamId == null)
                     .ToListAsync();
 
                 foreach (var t in tests)
@@ -66,8 +65,7 @@ namespace IELTS_Project.Controllers
                     t.AttemptCount = done.Count;
                     t.BestBand = done.Where(a => a.Band != null).Select(a => a.Band).DefaultIfEmpty(null).Max();
                     t.LastAttemptId = done.OrderByDescending(a => a.SubmittedAt).FirstOrDefault()?.Id;
-                    t.HasUnfinished = mine.Any(a => a.SubmittedAt == null
-                        && a.StartedAt.AddMinutes(t.TotalMinutes) + GracePeriod > DateTime.UtcNow);
+                    t.HasUnfinished = mine.Any(a => a.MockExamId == null && ExamClock.IsResumable(a, t.TotalMinutes, ExamSkill.Writing));
                 }
             }
 
@@ -89,10 +87,10 @@ namespace IELTS_Project.Controllers
             return View("~/Views/Shared/Exam/Index.cshtml", vm);
         }
 
-        // POST /Writing/Start/5
+        // POST /Writing/Start/5  -> yarım kalanı açar; fresh=true ise yarım kalanı bırakıp yeni başlatır
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Start(int id)
+        public async Task<IActionResult> Start(int id, bool fresh = false)
         {
             var test = await _db.ExamTests.Include(t => t.Passages)
                 .FirstOrDefaultAsync(t => t.Id == id && t.Skill == ExamSkill.Writing);
@@ -100,12 +98,20 @@ namespace IELTS_Project.Controllers
                 return NotFound();
 
             var unfinished = await _db.TestAttempts
-                .Where(a => a.UserId == UserId && a.ExamTestId == id && a.SubmittedAt == null)
+                .Where(a => a.UserId == UserId && a.ExamTestId == id && a.SubmittedAt == null
+                            && a.AbandonedAt == null && a.MockExamId == null)
                 .OrderByDescending(a => a.StartedAt)
-                .FirstOrDefaultAsync();
+                .ToListAsync();
 
-            if (unfinished != null && unfinished.StartedAt.AddMinutes(test.TotalMinutes) + GracePeriod > DateTime.UtcNow)
-                return RedirectToAction(nameof(Take), new { id = unfinished.Id });
+            if (fresh)
+            {
+                foreach (var a in unfinished) a.AbandonedAt = DateTime.UtcNow;
+            }
+            else
+            {
+                var resume = unfinished.FirstOrDefault(a => ExamClock.IsResumable(a, test.TotalMinutes, ExamSkill.Writing));
+                if (resume != null) return RedirectToAction(nameof(Take), new { id = resume.Id });
+            }
 
             var attempt = new TestAttempt
             {
@@ -127,31 +133,58 @@ namespace IELTS_Project.Controllers
                 .FirstOrDefaultAsync(a => a.Id == id && a.UserId == UserId && a.ExamTest.Skill == ExamSkill.Writing);
             if (attempt == null) return NotFound();
             if (attempt.SubmittedAt != null) return RedirectToAction(nameof(Result), new { id });
+            if (attempt.AbandonedAt != null) return RedirectToAction(nameof(Index));
+
+            // Süre sayfa açıkken işler: kapalı kaldığı süre sayılmasın
+            ExamClock.PageOpened(attempt);
+            await _db.SaveChangesAsync();
 
             var passages = await _db.ExamPassages.Where(p => p.ExamTestId == attempt.ExamTestId)
                 .OrderBy(p => p.Order).AsNoTracking().ToListAsync();
 
-            var endsAt = attempt.StartedAt.AddMinutes(attempt.ExamTest.TotalMinutes);
+            MockLink.SetStep(ViewData, attempt, ExamSkill.Writing);
 
             var vm = new WritingTakeVm
             {
                 AttemptId = attempt.Id,
                 Title = attempt.ExamTest.Title,
-                RemainingSeconds = (int)Math.Max(0, (endsAt - DateTime.UtcNow).TotalSeconds),
+                RemainingSeconds = ExamClock.Remaining(attempt, attempt.ExamTest.TotalMinutes),
+                DraftJson = attempt.DraftJson,
                 Tasks = passages.Select(p => new WritingTaskVm { Order = p.Order, Def = ParseTask(p.ContentJson) }).ToList()
             };
             return View(vm);
         }
 
+        // POST /Writing/Save/12  -> tarayıcı birkaç saniyede bir yazıların taslağını ve geçen süreyi gönderir
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Save(int id, string? draft, int elapsed)
+        {
+            var attempt = await _db.TestAttempts.Include(a => a.ExamTest)
+                .FirstOrDefaultAsync(a => a.Id == id && a.UserId == UserId && a.ExamTest.Skill == ExamSkill.Writing);
+            if (attempt == null) return NotFound();
+            if (attempt.SubmittedAt != null || attempt.AbandonedAt != null) return Conflict();
+
+            ExamClock.AddActiveTime(attempt, elapsed);
+            if (draft != null && draft.Length <= ExamClock.MaxDraftLength) attempt.DraftJson = draft;
+            await _db.SaveChangesAsync();
+
+            return Json(new { remaining = ExamClock.Remaining(attempt, attempt.ExamTest.TotalMinutes) });
+        }
+
         // POST /Writing/Submit/12   form alanları: texts[1], texts[2]  (görev sırası -> metin)
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Submit(int id, Dictionary<int, string?> texts)
+        public async Task<IActionResult> Submit(int id, Dictionary<int, string?> texts, int elapsed)
         {
             var attempt = await _db.TestAttempts.Include(a => a.ExamTest)
                 .FirstOrDefaultAsync(a => a.Id == id && a.UserId == UserId && a.ExamTest.Skill == ExamSkill.Writing);
             if (attempt == null) return NotFound();
             if (attempt.SubmittedAt != null) return RedirectToAction(nameof(Result), new { id });
+            if (attempt.AbandonedAt != null) return RedirectToAction(nameof(Index));
+
+            ExamClock.AddActiveTime(attempt, elapsed);
+            attempt.DraftJson = null;
 
             var passages = await _db.ExamPassages.Where(p => p.ExamTestId == attempt.ExamTestId).ToListAsync();
 
@@ -175,6 +208,10 @@ namespace IELTS_Project.Controllers
 
             foreach (var s in attempt.WritingSubmissions) _queue.Enqueue(GradingJob.Writing(s.Id));
 
+            // Tam denemenin parçasıysa değerlendirme arka planda sürerken sıradaki bölüme geçilir
+            if (attempt.MockExamId != null)
+                return RedirectToAction("Continue", "Mock", new { id = attempt.MockExamId });
+
             return RedirectToAction(nameof(Result), new { id });
         }
 
@@ -189,13 +226,15 @@ namespace IELTS_Project.Controllers
             if (attempt == null) return NotFound();
             if (attempt.SubmittedAt == null) return RedirectToAction(nameof(Take), new { id });
 
+            ViewData["MockExamId"] = attempt.MockExamId;
+
             var vm = new WritingResultVm
             {
                 AttemptId = attempt.Id,
                 TestId = attempt.ExamTestId,
                 Title = attempt.ExamTest.Title,
                 Band = attempt.Band,
-                Duration = attempt.SubmittedAt - attempt.StartedAt,
+                Duration = ExamClock.Duration(attempt),
                 SubmittedAt = attempt.SubmittedAt.Value,
                 Tasks = attempt.WritingSubmissions
                     .OrderBy(w => w.ExamPassage.Order)

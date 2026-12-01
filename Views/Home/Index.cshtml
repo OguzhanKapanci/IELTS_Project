@@ -10,12 +10,12 @@
                 <p class="kicker">IELTS hazırlığı, sınavın kendi formatında</p>
                 <h1>Sınava, sınavın<br />kendisi gibi hazırlan.</h1>
                 <p class="hero-lead">
-                    Gerçek süre ve soru tipleriyle Reading, Listening, Writing ve Speaking testleri çöz.
-                    Cevapların kontrol edilir, band puanın hemen hesaplanır.
+                    Gerçek süre ve soru tipleriyle dört bölümü sınav günündeki sırayla çöz ve genel band puanını öğren.
+                    Writing yazıların ve Speaking konuşman yapay zekâ ile ayrıntılı olarak analiz edilir.
                 </p>
                 <div class="hero-actions">
-                    <a class="btn-ink" asp-controller="Reading" asp-action="Index">Reading testine başla</a>
-                    <a class="btn-line" href="#nasil">Nasıl çalışır?</a>
+                    <a class="btn-ink" asp-controller="Mock" asp-action="Index">Tam deneme sınavını başlat</a>
+                    <a class="btn-line" href="#analiz">Yapay zekâ analizi nedir?</a>
                 </div>
             </div>
 
@@ -94,6 +94,58 @@
     </div>
 </section>
 
+<!-- Yapay zekâ analizi -->
+<section class="ai" id="analiz">
+    <div class="container">
+        <header class="section-head">
+            <p class="kicker">Yapay zekâ ile değerlendirme</p>
+            <h2>Writing ve Speaking'de sadece puan değil, ayrıntılı analiz</h2>
+            <p class="muted">
+                Reading ve Listening cevap anahtarıyla puanlanır. Writing ve Speaking ise bir sınav görevlisinin
+                kullandığı dört resmi kritere göre yapay zekâ modeliyle değerlendirilir. Her kriter için ayrı bir band ve
+                o bandı neden aldığını anlatan bir yorum görürsün.
+            </p>
+        </header>
+
+        <div class="ai-grid">
+            <article class="ai-card">
+                <p class="ai-card-num">III</p>
+                <h3>Writing: denemenin satır satır analizi</h3>
+                <ul class="ai-criteria">
+                    <li>Task Achievement / Task Response <span>Görevin yerine getirilmesi</span></li>
+                    <li>Coherence and Cohesion <span>Tutarlılık ve bağdaşıklık</span></li>
+                    <li>Lexical Resource <span>Kelime bilgisi</span></li>
+                    <li>Grammatical Range and Accuracy <span>Dil bilgisi çeşitliliği ve doğruluğu</span></li>
+                </ul>
+                <p>
+                    Task 1 ve Task 2 ayrı ayrı puanlanır. Güçlü yönlerin, geliştirmen gereken noktalar ve
+                    yazından alınan hatalı cümlelerin düzeltilmiş halleri, nedenini açıklayan notlarla birlikte gösterilir.
+                </p>
+            </article>
+
+            <article class="ai-card">
+                <p class="ai-card-num">IV</p>
+                <h3>Speaking: canlı sınav ve konuşma analizi</h3>
+                <ul class="ai-criteria">
+                    <li>Fluency and Coherence <span>Akıcılık ve tutarlılık</span></li>
+                    <li>Lexical Resource <span>Kelime bilgisi</span></li>
+                    <li>Grammatical Range and Accuracy <span>Dil bilgisi çeşitliliği ve doğruluğu</span></li>
+                    <li>Pronunciation <span>Telaffuz</span></li>
+                </ul>
+                <p>
+                    Yapay zekâ sınav görevlisi seninle sesli olarak üç bölümlük bir görüşme yapar. Konuşman yazıya dökülür.
+                    Sonuçta dökümün tamamını, kriter yorumlarını ve kurduğun cümlelerin daha doğal, daha doğru hallerini görürsün.
+                </p>
+            </article>
+        </div>
+
+        <p class="ai-note">
+            Yapay zekânın verdiği bandlar resmi IELTS puanı değil, gerçekçi bir tahmindir. Asıl değeri, nerede puan kaybettiğini
+            ve bir sonraki denemede neyi düzeltmen gerektiğini somut örneklerle göstermesidir.
+        </p>
+    </div>
+</section>
+
 <!-- Nasıl çalışır -->
 <section class="how" id="nasil">
     <div class="container">
@@ -126,11 +178,11 @@
     <div class="container">
         <div class="mock-card">
             <div>
-                <p class="kicker">Yakında</p>
+                <p class="kicker">Yaklaşık 2 saat 45 dakika</p>
                 <h2>Tam deneme sınavı</h2>
-                <p class="muted">Dört bölümü sınav günündeki sırayla, ara vermeden çöz ve genel band puanını öğren.</p>
+                <p class="muted">Dört bölümü sınav günündeki sırayla çöz. Bölüm puanların ve genel band puanın sınavın sonunda birlikte açıklanır.</p>
             </div>
-            <a class="btn-line" asp-controller="Reading" asp-action="Index">Şimdilik Reading ile başla</a>
+            <a class="btn-ink" asp-controller="Mock" asp-action="Index">Tam deneme sınavını başlat</a>
         </div>
     </div>
 </section>

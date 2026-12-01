@@ -66,7 +66,8 @@ namespace IELTS_Project.Controllers
             {
                 var testIds = tests.Select(t => t.TestId).ToList();
                 var attempts = await _db.TestAttempts
-                    .Where(a => a.UserId == UserId && testIds.Contains(a.ExamTestId))
+                    // Tam denemede çözülen bölümler burada sayılmaz; onlar tam deneme sayfasında görünür
+                    .Where(a => a.UserId == UserId && testIds.Contains(a.ExamTestId) && a.MockExamId == null)
                     .Select(a => new { a.Id, a.ExamTestId, a.Band, a.SubmittedAt })
                     .ToListAsync();
 
@@ -126,6 +127,7 @@ namespace IELTS_Project.Controllers
             var passage = await _db.ExamPassages.AsNoTracking().FirstAsync(p => p.ExamTestId == attempt.ExamTestId);
 
             var def = ParseTask(passage.ContentJson);
+            MockLink.SetStep(ViewData, attempt, ExamSkill.Speaking);
             return View(new SpeakingTakeVm
             {
                 AttemptId = attempt.Id,
@@ -192,6 +194,11 @@ namespace IELTS_Project.Controllers
             await _db.SaveChangesAsync();
 
             _queue.Enqueue(GradingJob.Speaking(sub.Id));
+
+            // Tam denemenin son bölümü: genel sonuç sayfasına geçilir
+            if (attempt.MockExamId != null)
+                return RedirectToAction("Continue", "Mock", new { id = attempt.MockExamId });
+
             return RedirectToAction(nameof(Result), new { id });
         }
 
@@ -207,6 +214,7 @@ namespace IELTS_Project.Controllers
             if (attempt.SubmittedAt == null || attempt.SpeakingSubmission == null) return RedirectToAction(nameof(Take), new { id });
 
             var s = attempt.SpeakingSubmission;
+            ViewData["MockExamId"] = attempt.MockExamId;
             return View(new SpeakingResultVm
             {
                 AttemptId = attempt.Id,

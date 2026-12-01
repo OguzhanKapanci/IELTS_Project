@@ -5,13 +5,15 @@
 }
 
 <form id="examForm" method="post" asp-action="Submit" asp-route-id="@Model.AttemptId"
-      data-attempt="@Model.AttemptId" data-total="@Model.TotalQuestions" autocomplete="off">
+      data-attempt="@Model.AttemptId" data-total="@Model.TotalQuestions" autocomplete="off"
+      data-save-url="@Url.Action("Save", new { id = Model.AttemptId })" data-draft="@Model.DraftJson">
 
     <header class="exam-top">
         <div class="exam-bar">
             <div class="exam-title">
                 <span class="exam-brand">IELTS <em>Practice</em></span>
                 <span class="exam-test">@Model.Title</span>
+                <partial name="_MockBadge" />
             </div>
 
             <div class="exam-timer" id="timer" data-seconds="@Model.RemainingSeconds" aria-live="off">
@@ -21,7 +23,7 @@
 
             <div class="exam-actions">
                 <partial name="_ThemeToggle" />
-                <button type="button" class="exam-btn" id="openSubmit">Testi bitir</button>
+                <button type="button" class="exam-btn" id="openSubmit">@(ViewData["SubmitLabel"] ?? "Testi bitir")</button>
             </div>
         </div>
     </header>
@@ -29,7 +31,7 @@
     @foreach (var p in Model.Passages)
     {
         <section class="exam-part" id="part-@p.Order" data-part="@p.Order" hidden="@(p != Model.Passages[0])">
-            <article class="pane pane-passage">
+            <article class="pane pane-passage" data-hl-root="passage-@p.Order">
                 <p class="part-label">Reading Passage @p.Order</p>
                 <p class="part-hint">
                     You should spend about 20 minutes on Questions @p.FirstNumber–@p.LastNumber,
@@ -50,7 +52,7 @@
 
             <div class="pane-divider" aria-hidden="true"></div>
 
-            <div class="pane pane-questions">
+            <div class="pane pane-questions" data-hl-root="questions-@p.Order">
                 <partial name="Exam/_QuestionGroups" model="p.Groups" />
             </div>
         </section>
@@ -60,5 +62,7 @@
 </form>
 
 @section Scripts {
+    <script src="~/js/exam-sync.js" asp-append-version="true"></script>
     <script src="~/js/exam.js" asp-append-version="true"></script>
+    <script src="~/js/exam-marks.js" asp-append-version="true"></script>
 }

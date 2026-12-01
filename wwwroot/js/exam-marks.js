@@ -1,0 +1,299 @@
+// Vurgulama ve not alma (Reading, Listening) — gerçek bilgisayarlı IELTS'teki gibi.
+// - Metni fareyle ya da parmakla/kalemle seç: küçük bir menü açılır ("Vurgula", "Not ekle").
+//   Fareyle seçip sağ tıklamak da aynı menüyü açar.
+// - Vurgulu yere tıkla/dokun: notu yaz ya da vurguyu kaldır.
+// - Vurgular ve notlar cevaplarla birlikte saklanır (sayfa yenilense de, başka cihazdan girilse de kalır).
+//
+// Nasıl saklanır? Her vurgu, bulunduğu alanın ([data-hl-root]) düz metnindeki başlangıç ve bitiş
+// konumuyla kaydedilir. Geri yüklerken aynı konumlar yeniden işaretlenir.
+(function () {
+    'use strict';
+
+    const ui = window.ExamUI;
+    if (!ui) return;
+
+    // Bu öğelerin içindeki yazılar sayılmaz ve işaretlenmez (seçim kutuları, düğmeler vb.)
+    const SKIP = 'select, option, button, textarea, input, script, style';
+
+    let marks = [];      // { id, root, start, end, note }
+    let nextId = 1;
+
+    // ---------- Metin konumları ----------
+    function textNodes(root) {
+        const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+            acceptNode: n => n.parentElement && n.parentElement.closest(SKIP)
+                ? NodeFilter.FILTER_REJECT
+                : NodeFilter.FILTER_ACCEPT
+        });
+        const list = [];
+        while (walker.nextNode()) list.push(walker.currentNode);
+        return list;
+    }
+
+    // Bir seçim sınırının (düğüm + konum) alanın düz metnindeki karşılığı
+    function offsetOf(root, container, offset) {
+        const upTo = document.createRange();
+        upTo.setStart(root, 0);
+        upTo.setEnd(container, offset);
+        let total = 0;
+        for (const t of textNodes(root)) {
+            if (t === container) {
+                total += offset;
+                break;
+            }
+            if (upTo.comparePoint(t, t.length) === 0) total += t.length;
+            else break;
+        }
+        return total;
+    }
+
+    function rootOf(id) {
+        return document.querySelector('[data-hl-root="' + id + '"]');
+    }
+
+    // [start, end) aralığını <mark> ile sarar. Sadece yazı düğümleri sarılır; giriş kutuları yerinde kalır.
+    function paint(mark) {
+        const root = rootOf(mark.root);
+        if (!root) return;
+        let pos = 0;
+        for (const t of textNodes(root)) {
+            const len = t.length;
+            const s = Math.max(mark.start, pos) - pos;
+            const e = Math.min(mark.end, pos + len) - pos;
+            pos += len;
+            if (s >= e) continue;
+
+            if (e < len) t.splitText(e);
+            const target = s > 0 ? t.splitText(s) : t;
+            if (!target.data.trim()) continue; // bloklar arasındaki boşlukları sarma
+
+            const el = document.createElement('mark');
+            el.className = 'hl' + (mark.note ? ' hl-note' : '');
+            el.dataset.hl = String(mark.id);
+            if (mark.note) el.title = mark.note;
+            target.parentNode.insertBefore(el, target);
+            el.appendChild(target);
+        }
+    }
+
+    function unpaint(mark) {
+        for (const el of document.querySelectorAll('mark[data-hl="' + mark.id + '"]')) {
+            const parent = el.parentNode;
+            while (el.firstChild) parent.insertBefore(el.firstChild, el);
+            parent.removeChild(el);
+            parent.normalize();
+        }
+    }
+
+    function refresh(mark) {
+        for (const el of document.querySelectorAll('mark[data-hl="' + mark.id + '"]')) {
+            el.classList.toggle('hl-note', !!mark.note);
+            if (mark.note) el.title = mark.note;
+            else el.removeAttribute('title');
+        }
+    }
+
+    function save() {
+        ui.saveDraft();
+    }
+
+    // ---------- Seçim menüsü ----------
+    const menu = document.createElement('div');
+    menu.className = 'hl-menu';
+    menu.hidden = true;
+    menu.innerHTML =
+        '<button type="button" data-act="highlight">Vurgula</button>' +
+        '<button type="button" data-act="note">Not ekle</button>';
+    document.body.appendChild(menu);
+
+    let pending = null; // { root, start, end } — menü açıkken seçili aralık
+
+    function currentSelection() {
+        const sel = window.getSelection();
+        if (!sel || sel.rangeCount === 0 || sel.isCollapsed) return null;
+        const range = sel.getRangeAt(0);
+        const a = (range.startContainer.nodeType === 1 ? range.startContainer : range.startContainer.parentElement);
+        const b = (range.endContainer.nodeType === 1 ? range.endContainer : range.endContainer.parentElement);
+        const rootA = a && a.closest('[data-hl-root]');
+        const rootB = b && b.closest('[data-hl-root]');
+        if (!rootA || rootA !== rootB) return null;
+
+        const start = offsetOf(rootA, range.startContainer, range.startOffset);
+        const end = offsetOf(rootA, range.endContainer, range.endOffset);
+        if (end - start < 1) return null;
+        return { root: rootA.dataset.hlRoot, start, end, rect: range.getBoundingClientRect() };
+    }
+
+    function placeNear(el, rect, below) {
+        el.hidden = false;
+        const w = el.offsetWidth, h = el.offsetHeight;
+        let left = rect.left + rect.width / 2 - w / 2;
+        left = Math.max(8, Math.min(left, window.innerWidth - w - 8));
+        let top = below ? rect.bottom + 10 : rect.top - h - 10;
+        if (top < 8) top = rect.bottom + 10;
+        if (top + h > window.innerHeight - 8) top = Math.max(8, rect.top - h - 10);
+        el.style.left = left + 'px';
+        el.style.top = top + 'px';
+    }
+
+    // Son kullanılan işaretçi: fare mi, parmak/kalem mi? (dokunmatik dizüstülerde ikisi de olabilir)
+    let lastPointer = window.matchMedia('(pointer: coarse)').matches ? 'touch' : 'mouse';
+    document.addEventListener('pointerdown', e => {
+        if (!menu.contains(e.target) && !pop.contains(e.target)) lastPointer = e.pointerType || 'mouse';
+    }, true);
+    const touchLike = () => lastPointer !== 'mouse';
+
+    function showMenu() {
+        const s = currentSelection();
+        if (!s) {
+            hideMenu();
+            return;
+        }
+        pending = s;
+        // Dokunmatik ekranda telefonun kendi menüsü seçimin üstünde çıkar; bizimki altta dursun
+        placeNear(menu, s.rect, touchLike());
+    }
+
+    function hideMenu() {
+        menu.hidden = true;
+        pending = null;
+    }
+
+    // Menüye basınca seçim kaybolmasın
+    menu.addEventListener('pointerdown', e => e.preventDefault());
+    menu.addEventListener('mousedown', e => e.preventDefault());
+
+    menu.addEventListener('click', e => {
+        const act = e.target.closest('button')?.dataset.act;
+        if (!act || !pending) return;
+        const mark = { id: nextId++, root: pending.root, start: pending.start, end: pending.end, note: '' };
+        marks.push(mark);
+        paint(mark);
+        window.getSelection().removeAllRanges();
+        hideMenu();
+        save();
+        if (act === 'note') openNote(mark);
+    });
+
+    let selTimer = 0;
+    document.addEventListener('selectionchange', () => {
+        clearTimeout(selTimer);
+        // Seçim bitene kadar bekle (parmakla seçerken tutamaçlar sürüklenir)
+        // Parmak/kalemle seçimde "mouseup" gelmeyebilir; menüyü seçim durunca aç
+        const touch = touchLike();
+        selTimer = setTimeout(() => {
+            const sel = window.getSelection();
+            if (!sel || sel.isCollapsed) hideMenu();
+            else if (touch) showMenu();
+        }, touch ? 450 : 50);
+    });
+
+    document.addEventListener('mouseup', e => {
+        if (menu.contains(e.target) || pop.contains(e.target)) return;
+        setTimeout(showMenu, 0);
+    });
+
+    // Sağ tık: seçim varsa tarayıcı menüsü yerine bizim menü (gerçek sınavdaki gibi)
+    document.addEventListener('contextmenu', e => {
+        if (!e.target.closest('[data-hl-root]')) return;
+        const s = currentSelection();
+        if (!s) return;
+        e.preventDefault();
+        pending = s;
+        placeNear(menu, s.rect, false);
+    });
+
+    // ---------- Not penceresi ----------
+    const pop = document.createElement('div');
+    pop.className = 'hl-pop';
+    pop.hidden = true;
+    pop.innerHTML =
+        '<label class="hl-pop-label" for="hlNote">Not</label>' +
+        '<textarea id="hlNote" rows="3" placeholder="Bu kısımla ilgili notun..."></textarea>' +
+        '<div class="hl-pop-actions">' +
+        '<button type="button" data-act="remove" class="hl-pop-remove">Vurguyu kaldır</button>' +
+        '<button type="button" data-act="close" class="hl-pop-close">Kaydet</button>' +
+        '</div>';
+    document.body.appendChild(pop);
+    const noteInput = pop.querySelector('textarea');
+    let openMark = null;
+
+    function openNote(mark) {
+        const el = document.querySelector('mark[data-hl="' + mark.id + '"]');
+        if (!el) return;
+        openMark = mark;
+        noteInput.value = mark.note || '';
+        placeNear(pop, el.getBoundingClientRect(), true);
+        noteInput.focus({ preventScroll: true });
+    }
+
+    function closeNote() {
+        if (!openMark) return;
+        const note = noteInput.value.trim().slice(0, 1000);
+        if (note !== openMark.note) {
+            openMark.note = note;
+            refresh(openMark);
+            save();
+        }
+        openMark = null;
+        pop.hidden = true;
+    }
+
+    pop.addEventListener('click', e => {
+        const act = e.target.closest('button')?.dataset.act;
+        if (act === 'close') closeNote();
+        if (act === 'remove' && openMark) {
+            const m = openMark;
+            openMark = null;
+            pop.hidden = true;
+            unpaint(m);
+            marks = marks.filter(x => x !== m);
+            save();
+            // Kalan vurgular aynı düğümleri paylaşmış olabilir: alanı yeniden çiz
+            repaintRoot(m.root);
+        }
+    });
+
+    noteInput.addEventListener('keydown', e => {
+        if (e.key === 'Escape') closeNote();
+    });
+
+    // Vurgulu yere tıklayınca not penceresi (bir şey seçilmiyorsa)
+    document.addEventListener('click', e => {
+        if (pop.contains(e.target) || menu.contains(e.target)) return;
+        const el = e.target.closest('mark[data-hl]');
+        const sel = window.getSelection();
+        if (el && (!sel || sel.isCollapsed)) {
+            const mark = marks.find(m => String(m.id) === el.dataset.hl);
+            if (mark) {
+                if (openMark && openMark !== mark) closeNote();
+                openNote(mark);
+                return;
+            }
+        }
+        if (openMark && !e.target.closest('.hl-pop')) closeNote();
+    });
+
+    // Panel kayınca menü ve not penceresi yanlış yerde kalmasın
+    document.addEventListener('scroll', e => {
+        if (pop.contains(e.target)) return; // not kutusunun kendi kayması
+        hideMenu();
+        if (openMark) closeNote();
+    }, true);
+
+    function repaintRoot(rootId) {
+        const inRoot = marks.filter(m => m.root === rootId);
+        for (const m of inRoot) unpaint(m);
+        for (const m of inRoot) paint(m);
+    }
+
+    // ---------- Saklama ----------
+    ui.setMarksProvider(() => marks.map(m => ({ id: m.id, root: m.root, start: m.start, end: m.end, note: m.note })));
+
+    for (const m of ui.restoredMarks || []) {
+        if (typeof m.start !== 'number' || typeof m.end !== 'number' || !m.root) continue;
+        const mark = { id: nextId++, root: String(m.root), start: m.start, end: m.end, note: String(m.note || '') };
+        marks.push(mark);
+        paint(mark);
+    }
+})();

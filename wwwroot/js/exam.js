@@ -1,4 +1,5 @@
 // Ortak sınav ekranı (Reading, Listening): part geçişi, soru gezgini, otomatik kaydetme, gönderme.
+// Kaydetme ve kaldığı yerden devam exam-sync.js ile yapılır (tarayıcı + sunucu).
 // Sayaç sadece sayfada #timer[data-seconds] varsa çalışır (Reading). Listening'in süresini oynatıcı yönetir.
 // Diğer scriptler için window.ExamUI üzerinden showPart / goTo / submitNow sunulur.
 (function () {
@@ -9,8 +10,24 @@
 
     const attemptId = form.dataset.attempt;
     const total = Number(form.dataset.total);
-    const storageKey = 'attempt-' + attemptId;
     let submitting = false;
+
+    // Listening oynatıcısı kendi durumunu (çalan part, saniye) taslağa ekler
+    let extraProvider = null;
+    let restoredExtra = null;
+
+    // Vurgular ve notlar (exam-marks.js) da aynı taslakta saklanır
+    let marksProvider = null;
+    let restoredMarks = [];
+
+    const sync = window.ExamSync(form, {
+        storageKey: 'attempt-' + attemptId,
+        getDraft: () => ({
+            answers: collect(),
+            extra: extraProvider ? extraProvider() : undefined,
+            marks: marksProvider ? marksProvider() : undefined
+        })
+    });
 
     const parts = Array.from(document.querySelectorAll('.exam-part'));
     const navParts = Array.from(document.querySelectorAll('.nav-part'));
@@ -46,8 +63,11 @@
     }
 
     function restore() {
-        let saved;
-        try { saved = JSON.parse(localStorage.getItem(storageKey) || '{}'); } catch { saved = {}; }
+        const draft = sync.load() || {};
+        // Eski kayıt biçimi: doğrudan { "1": "cevap", ... }
+        const saved = draft.answers || (draft.savedAt === undefined ? draft : {});
+        restoredExtra = draft.extra || null;
+        restoredMarks = Array.isArray(draft.marks) ? draft.marks : [];
         for (const [n, v] of Object.entries(saved)) {
             for (const f of fieldsFor(n)) {
                 if (f.type === 'radio') f.checked = f.value === v;
@@ -57,7 +77,7 @@
     }
 
     function save() {
-        try { localStorage.setItem(storageKey, JSON.stringify(collect())); } catch { /* depolama dolu/kapalı */ }
+        sync.save();
     }
 
     function refreshNav() {
@@ -151,9 +171,13 @@
 
     document.getElementById('cancelSubmit').addEventListener('click', () => dialog.close());
 
-    form.addEventListener('submit', () => {
+    // Tarayıcıdaki taslak gönderimden sonra sonuç sayfasında silinir (gönderim başarısız olursa kaybolmasın)
+    form.addEventListener('submit', e => {
+        if (!sync.beforeSubmit(e)) {
+            dialog.close();
+            return;
+        }
         submitting = true;
-        localStorage.removeItem(storageKey);
     });
 
     window.addEventListener('beforeunload', e => {
@@ -162,8 +186,7 @@
 
     function submitNow() {
         submitting = true;
-        localStorage.removeItem(storageKey);
-        form.submit(); // onay sormadan gönder (süre doldu)
+        sync.submitWhenOnline(); // onay sormadan gönder (süre doldu); bağlantı yoksa gelince gönderir
     }
 
     // ---------- Sayaç (sadece Reading) ----------
@@ -198,5 +221,12 @@
     refreshNav();
     goTo(numbers[0], false);
 
-    window.ExamUI = { showPart, goTo, submitNow, formatTime, attemptId };
+    window.ExamUI = {
+        showPart, goTo, submitNow, formatTime, attemptId,
+        saveDraft: save,
+        setExtraProvider: fn => { extraProvider = fn; },
+        restoredExtra,
+        setMarksProvider: fn => { marksProvider = fn; },
+        restoredMarks
+    };
 })();

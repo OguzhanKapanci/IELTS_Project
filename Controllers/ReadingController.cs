@@ -12,6 +12,6 @@ namespace IELTS_Project.Controllers
         protected override string Kicker => "Bölüm I";
         protected override string Description =>
             "Her test 3 passage ve 40 sorudan oluşur, süre 60 dakikadır. Metin solda, sorular sağda. " +
-            "Süre dolduğunda cevapların otomatik olarak gönderilir.";
+            "Süre dolduğunda cevapların otomatik olarak gönderilir. Metni seçip vurgulayabilir ve not ekleyebilirsin.";
     }
 }

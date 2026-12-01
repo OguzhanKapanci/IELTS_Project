@@ -5,13 +5,15 @@
 }
 
 <form id="examForm" method="post" asp-action="Submit" asp-route-id="@Model.AttemptId"
-      data-attempt="@Model.AttemptId" data-total="@Model.TotalQuestions" autocomplete="off">
+      data-attempt="@Model.AttemptId" data-total="@Model.TotalQuestions" autocomplete="off"
+      data-save-url="@Url.Action("Save", new { id = Model.AttemptId })" data-draft="@Model.DraftJson">
 
     <header class="exam-top">
         <div class="exam-bar">
             <div class="exam-title">
                 <span class="exam-brand">IELTS <em>Practice</em></span>
                 <span class="exam-test">@Model.Title</span>
+                <partial name="_MockBadge" />
             </div>
 
             <!-- Ses durumu: hangi bölüm çalıyor, testin bitmesine ne kadar var -->
@@ -30,7 +32,7 @@
                     <input type="range" id="volume" min="0" max="1" step="0.05" value="1" aria-label="Ses seviyesi" />
                 </label>
                 <partial name="_ThemeToggle" />
-                <button type="button" class="exam-btn" id="openSubmit">Testi bitir</button>
+                <button type="button" class="exam-btn" id="openSubmit">@(ViewData["SubmitLabel"] ?? "Testi bitir")</button>
             </div>
         </div>
     </header>
@@ -38,7 +40,7 @@
     @foreach (var p in Model.Passages)
     {
         <section class="exam-part exam-part-single" id="part-@p.Order" data-part="@p.Order" hidden="@(p != Model.Passages[0])">
-            <div class="pane pane-questions">
+            <div class="pane pane-questions" data-hl-root="questions-@p.Order">
                 <div class="listen-head">
                     <p class="part-label">Part @p.Order</p>
                     <h1 class="listen-title">Questions @p.FirstNumber–@p.LastNumber</h1>
@@ -72,6 +74,8 @@
 </form>
 
 @section Scripts {
+    <script src="~/js/exam-sync.js" asp-append-version="true"></script>
     <script src="~/js/exam.js" asp-append-version="true"></script>
     <script src="~/js/listening-audio.js" asp-append-version="true"></script>
+    <script src="~/js/exam-marks.js" asp-append-version="true"></script>
 }
