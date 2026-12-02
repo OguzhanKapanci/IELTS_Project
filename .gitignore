@@ -22,3 +22,6 @@ SeedData/dev-test-user.txt
 tools/tts/.venv/
 tools/tts/models/
 tools/tts/out/
+
+# Geliştirme ayarları (yerel test hesabı bilgileri içerir): asla commit'lenmez
+appsettings.Development.json
