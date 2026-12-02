@@ -1,10 +1,16 @@
 using IELTS_Project.Data;
 using IELTS_Project.Models;
 using IELTS_Project.Services;
+using Microsoft.AspNetCore.HttpOverrides;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
+
+// Gizli anahtarlar (OpenAI, Gmail) user-secrets'ta. .NET bunları sadece Development'ta okur;
+// arkadaşlara paylaşırken uygulama bu bilgisayarda "Production" modunda çalıştığı için orada da oku.
+if (!builder.Environment.IsDevelopment())
+    builder.Configuration.AddUserSecrets(typeof(Program).Assembly, optional: true);
 
 // 1. SQL Server ve DbContext ayarı
 builder.Services.AddDbContext<AppDbContext>(options =>
@@ -100,6 +106,15 @@ using (var scope = app.Services.CreateScope())
     await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Writing"));
     await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Speaking"));
 }
+
+// Cloudflare Tunnel / Visual Studio Dev Tunnels gibi bir aracının arkasında: ziyaretçi https ile gelir,
+// uygulamaya http ile ulaşır. Aracının bildirdiği asıl protokolü, adresi ve IP'yi kullan
+// (şifre sıfırlama bağlantıları doğru https adresini göstersin, gereksiz yönlendirme olmasın).
+// Sadece bu bilgisayardan (localhost) gelen başlıklara güvenilir; dışarıdan biri bu başlıkları uyduramaz.
+app.UseForwardedHeaders(new ForwardedHeadersOptions
+{
+    ForwardedHeaders = ForwardedHeaders.XForwardedFor | ForwardedHeaders.XForwardedProto | ForwardedHeaders.XForwardedHost
+});
 
 if (!app.Environment.IsDevelopment())
 {
