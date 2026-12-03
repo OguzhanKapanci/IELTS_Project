@@ -13,13 +13,34 @@
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
-      { "label": "A", "text": "For more than a century, forgetting was regarded by psychologists as a defect: evidence that the brain's storage system was imperfect. The German researcher Hermann Ebbinghaus, who tested his own memory of meaningless syllables in the 1880s, showed that most new information is lost within days unless it is reviewed. His 'forgetting curve' encouraged the view that memory is a container that slowly leaks, and that the purpose of education is to slow the leak." },
-      { "label": "B", "text": "In recent years, however, a growing number of researchers have argued that forgetting is not simply a weakness but an active and often useful process. I find this argument persuasive. A memory system that stored everything would be not a gift but a burden. Every time we tried to recall where we had parked the car, we would be confronted with every other place we had ever parked it." },
-      { "label": "C", "text": "Part of the evidence for this view comes from studies of the brain at the level of individual cells. Experiments on animals suggest that the brain possesses mechanisms whose job appears to be the removal of memories, and that these mechanisms are particularly active during sleep. If forgetting were merely the result of decay, it would be hard to explain why the brain devotes resources to bringing it about." },
-      { "label": "D", "text": "A second line of evidence comes from people whose ability to forget is unusually weak. A small number of individuals have been described who can recall almost every day of their adult lives in detail. Such people are sometimes presented as having a kind of superpower, yet many report that their memories are intrusive and difficult to control, and they do not, as a rule, perform better than other people on tests of learning." },
-      { "label": "E", "text": "Forgetting may also help us to think more flexibly. When circumstances change, for example when a colleague moves to a different office or a friend changes their phone number, outdated information can interfere with the new. By weakening older memories, the brain makes room for updated ones. Some researchers go further, suggesting that forgetting details is what allows us to form general concepts: to recognise a dog as a dog, it may be more useful to remember what dogs have in common than to recall every dog we have ever met." },
-      { "label": "F", "text": "It would be a mistake, though, to conclude that all forgetting is beneficial. Conditions such as dementia show how devastating the loss of memory can be, and a student who forgets the content of a course the day after an examination has gained little from it. The point is not that forgetting is always good, but that it is a normal part of how memory works." },
-      { "label": "G", "text": "This shift in thinking has practical consequences. If forgetting is natural, teachers should expect it and plan for it, returning to important material at intervals rather than covering it only once. There is good evidence that information which has been partly forgotten and then relearned is retained for longer than information studied repeatedly in a single session. In this sense, a certain amount of forgetting may be a necessary step on the way to remembering." }
+      {
+        "label": "A",
+        "text": "For more than a century, forgetting was regarded by psychologists as a defect: evidence that the brain's storage system was imperfect. The German researcher Hermann Ebbinghaus, who tested his own memory of meaningless syllables in the 1880s, showed that most new information is lost within days unless it is reviewed. His 'forgetting curve' encouraged the view that memory is a container that slowly leaks, and that the purpose of education is to slow the leak. Ebbinghaus deliberately chose material that had no meaning so that his results would not be influenced by previous knowledge, and his methods were so rigorous that later studies have largely confirmed his findings. Yet the conclusion that was drawn from them – that forgetting represents a failure – went largely unquestioned for generations."
+      },
+      {
+        "label": "B",
+        "text": "In recent years, however, a growing number of researchers have argued that forgetting is not simply a weakness but an active and often useful process. I find this argument persuasive. A memory system that stored everything would be not a gift but a burden. Every time we tried to recall where we had parked the car, we would be confronted with every other place we had ever parked it. The idea is not entirely new. In 1890, the philosopher William James observed that if we remembered everything, we should on most occasions be as ill off as if we remembered nothing. What has changed is that the claim can now be tested experimentally."
+      },
+      {
+        "label": "C",
+        "text": "Part of the evidence for this view comes from studies of the brain at the level of individual cells. Experiments on animals suggest that the brain possesses mechanisms whose job appears to be the removal of memories, and that these mechanisms are particularly active during sleep. If forgetting were merely the result of decay, it would be hard to explain why the brain devotes resources to bringing it about. In some studies, blocking these mechanisms caused the animals to retain memories that would normally have faded, while stimulating them led to faster forgetting. Such results suggest that the brain actively regulates which information is kept and which is discarded."
+      },
+      {
+        "label": "D",
+        "text": "A second line of evidence comes from people whose ability to forget is unusually weak. A small number of individuals have been described who can recall almost every day of their adult lives in detail. Such people are sometimes presented as having a kind of superpower, yet many report that their memories are intrusive and difficult to control, and they do not, as a rule, perform better than other people on tests of learning. Researchers who have studied these individuals note that many of them spend a great deal of time dwelling on the past and organising their recollections, which may itself contribute to their remarkable recall."
+      },
+      {
+        "label": "E",
+        "text": "Forgetting may also help us to think more flexibly. When circumstances change, for example when a colleague moves to a different office or a friend changes their phone number, outdated information can interfere with the new. By weakening older memories, the brain makes room for updated ones. Some researchers go further, suggesting that forgetting details is what allows us to form general concepts: to recognise a dog as a dog, it may be more useful to remember what dogs have in common than to recall every dog we have ever met. This kind of updating is easy to overlook precisely because, in most cases, it takes place without our noticing it."
+      },
+      {
+        "label": "F",
+        "text": "It would be a mistake, though, to conclude that all forgetting is beneficial. Conditions such as dementia show how devastating the loss of memory can be, and a student who forgets the content of a course the day after an examination has gained little from it. The point is not that forgetting is always good, but that it is a normal part of how memory works. Nor is every lapse harmless in everyday life: forgetting to take a prescribed medicine or to lock a door can have serious consequences, however natural the underlying process may be."
+      },
+      {
+        "label": "G",
+        "text": "This shift in thinking has practical consequences. If forgetting is natural, teachers should expect it and plan for it, returning to important material at intervals rather than covering it only once. There is good evidence that information which has been partly forgotten and then relearned is retained for longer than information studied repeatedly in a single session. Researchers sometimes describe this as a 'desirable difficulty': the effort required to retrieve half-forgotten information strengthens the memory more effectively than easy repetition does. Students who spread their revision over several weeks typically outperform those who study the same material intensively the night before an examination. In this sense, a certain amount of forgetting may be a necessary step on the way to remembering."
+      }
     ]
   },
   "questionGroups": [
@@ -29,15 +50,43 @@
       "startNumber": 27,
       "endNumber": 32,
       "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
-      "options": [ "YES", "NO", "NOT GIVEN" ],
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
       "wordLimit": null,
       "questions": [
-        { "number": 27, "text": "Ebbinghaus's work led people to think of memory as something that gradually loses its contents.", "answer": "YES" },
-        { "number": 28, "text": "Forgetting can serve a useful purpose.", "answer": "YES" },
-        { "number": 29, "text": "The brain's memory-removal mechanisms appear to be especially active during sleep.", "answer": "YES" },
-        { "number": 30, "text": "People with exceptional autobiographical memory generally learn new material faster than others.", "answer": "NO" },
-        { "number": 31, "text": "Media interest in people with exceptional memory has grown in recent years.", "answer": "NOT GIVEN" },
-        { "number": 32, "text": "All forms of forgetting are beneficial.", "answer": "NO" }
+        {
+          "number": 27,
+          "text": "Ebbinghaus's work led people to think of memory as something that gradually loses its contents.",
+          "answer": "YES"
+        },
+        {
+          "number": 28,
+          "text": "Forgetting can serve a useful purpose.",
+          "answer": "YES"
+        },
+        {
+          "number": 29,
+          "text": "The brain's memory-removal mechanisms appear to be especially active during sleep.",
+          "answer": "YES"
+        },
+        {
+          "number": 30,
+          "text": "People with exceptional autobiographical memory generally learn new material faster than others.",
+          "answer": "NO"
+        },
+        {
+          "number": 31,
+          "text": "Media interest in people with exceptional memory has grown in recent years.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 32,
+          "text": "All forms of forgetting are beneficial.",
+          "answer": "NO"
+        }
       ]
     },
     {
@@ -49,10 +98,26 @@
       "options": null,
       "wordLimit": 1,
       "questions": [
-        { "number": 33, "text": "According to the writer, a memory that kept everything would be a ________ rather than a gift.", "answer": "burden" },
-        { "number": 34, "text": "When circumstances change, outdated information can ________ with new information.", "answer": "interfere" },
-        { "number": 35, "text": "Forgetting details may enable us to form general ________.", "answer": "concepts" },
-        { "number": 36, "text": "Teachers should therefore return to important material at ________.", "answer": "intervals" }
+        {
+          "number": 33,
+          "text": "According to the writer, a memory that kept everything would be a ________ rather than a gift.",
+          "answer": "burden"
+        },
+        {
+          "number": 34,
+          "text": "When circumstances change, outdated information can ________ with new information.",
+          "answer": "interfere"
+        },
+        {
+          "number": 35,
+          "text": "Forgetting details may enable us to form general ________.",
+          "answer": "concepts"
+        },
+        {
+          "number": 36,
+          "text": "Teachers should therefore return to important material at ________.",
+          "answer": "intervals"
+        }
       ]
     },
     {
@@ -64,10 +129,39 @@
       "options": null,
       "wordLimit": 2,
       "questions": [
-        { "number": 37, "text": "What kind of syllables did Ebbinghaus use to test his memory?", "answer": "meaningless", "acceptedAnswers": [ "meaningless", "meaningless syllables" ] },
-        { "number": 38, "text": "On what were the cell-level experiments described in the passage carried out?", "answer": "animals", "acceptedAnswers": [ "animals", "on animals" ] },
-        { "number": 39, "text": "Which condition does the writer mention as an example of harmful memory loss?", "answer": "dementia" },
-        { "number": 40, "text": "After being partly forgotten, what must happen to information for it to be retained longer?", "answer": "relearned", "acceptedAnswers": [ "relearned", "relearnt", "it is relearned" ] }
+        {
+          "number": 37,
+          "text": "What kind of syllables did Ebbinghaus use to test his memory?",
+          "answer": "meaningless",
+          "acceptedAnswers": [
+            "meaningless",
+            "meaningless syllables"
+          ]
+        },
+        {
+          "number": 38,
+          "text": "On what were the cell-level experiments described in the passage carried out?",
+          "answer": "animals",
+          "acceptedAnswers": [
+            "animals",
+            "on animals"
+          ]
+        },
+        {
+          "number": 39,
+          "text": "Which condition does the writer mention as an example of harmful memory loss?",
+          "answer": "dementia"
+        },
+        {
+          "number": 40,
+          "text": "After being partly forgotten, what must happen to information for it to be retained longer?",
+          "answer": "relearned",
+          "acceptedAnswers": [
+            "relearned",
+            "relearnt",
+            "it is relearned"
+          ]
+        }
       ]
     }
   ]
