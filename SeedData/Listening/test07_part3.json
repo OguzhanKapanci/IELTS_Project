@@ -1,0 +1,424 @@
+{
+  "test": {
+    "title": "Listening Test 7",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Reviewing a podcast series",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test07/part3.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "hannah": {
+      "name": "Hannah",
+      "voice": "bf_emma",
+      "lang": "en-gb"
+    },
+    "leo": {
+      "name": "Leo",
+      "voice": "bm_fable",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two media students, Hannah and Leo, discussing a review they are writing of a podcast series about the history of food. First, you have some time to look at questions 21 and 22."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 and 22."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "hannah",
+      "text": "So, Leo, we've both listened to all eight episodes of 'Kitchen Table History'. We should decide what goes into the review before we start writing."
+    },
+    {
+      "s": "leo",
+      "text": "Yes. It's only supposed to be a thousand words, so we can't put everything in. I was reading some professional reviews last night, in the weekend newspapers, to get an idea of the style."
+    },
+    {
+      "s": "hannah",
+      "text": "Were they useful?"
+    },
+    {
+      "s": "leo",
+      "text": "Some of them. The best ones got straight to the point. The worst ones spent half the review telling you what happens in each episode."
+    },
+    {
+      "s": "leo",
+      "text": "OK. Well, I don't think we need to summarise every episode. Anyone reading the review can see the list of topics on the website."
+    },
+    {
+      "s": "hannah",
+      "text": "Agreed. But I do think we need to say something about who it's aimed at. Is it for people who know a lot about history, or complete beginners? That makes a big difference."
+    },
+    {
+      "s": "leo",
+      "text": "Definitely. And our lecturer said a good review always explains how the reviewer actually felt, not just a list of facts. So we should be honest about our own response.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Yes. What about comparing it with other food podcasts?"
+    },
+    {
+      "s": "leo",
+      "text": "I'd rather not. We'd have to listen to a lot of others, and we haven't got time. And I don't think we need to say anything about the presenter's background either. It's not relevant."
+    },
+    {
+      "s": "hannah",
+      "text": "Fine. Although I did find it interesting that she trained as a chef before she became a historian. Maybe we could mention it in one sentence?"
+    },
+    {
+      "s": "leo",
+      "text": "If we have space at the end. Let's see."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 23 to 27."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 23 to 27."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "hannah",
+      "text": "Let's go through the different aspects, then. The presenter first."
+    },
+    {
+      "s": "leo",
+      "text": "I'd expected someone quite serious and academic, but she was very relaxed and chatty."
+    },
+    {
+      "s": "hannah",
+      "text": "Me too. I thought it would be more like a lecture. I actually liked her style, though, didn't you?",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "leo",
+      "text": "Mostly, yes. What about the sound effects? The sizzling and chopping at the start of each episode?"
+    },
+    {
+      "s": "hannah",
+      "text": "I thought they really helped. They put you in a kitchen straight away."
+    },
+    {
+      "s": "leo",
+      "text": "So did I. They made it feel warm and homely, which suits the subject.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "The length of the episodes was a problem for me. Some were nearly an hour."
+    },
+    {
+      "s": "leo",
+      "text": "I agree they were too long, but my reason is different. I listen on the bus, and an hour is longer than my journey. You just found your attention drifting, didn't you?"
+    },
+    {
+      "s": "hannah",
+      "text": "Exactly. The middle parts got repetitive.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "leo",
+      "text": "The interviews, though. I think they're the best thing about the series. The one with the baker whose family had been making bread for two hundred years was brilliant."
+    },
+    {
+      "s": "hannah",
+      "text": "Absolutely. That's what makes it different from just reading a book.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "leo",
+      "text": "And the music? I didn't like it at all."
+    },
+    {
+      "s": "hannah",
+      "text": "Nor me. It's too loud, and it sometimes covers what people are saying. I'd just turn it down during the speech."
+    },
+    {
+      "s": "leo",
+      "text": "I'd cut it completely, except at the start and end of each episode.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 28 to 30."
+    },
+    {
+      "pause": 20
+    },
+    {
+      "narrator": "Now listen and answer questions 28 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "hannah",
+      "text": "One thing we should mention is why a series like this still matters. A lot of people would say food history is a bit trivial."
+    },
+    {
+      "s": "leo",
+      "text": "But it isn't. The episode about the potato showed how one crop failing could force millions of people to leave their country. It shows that ordinary things can change history.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Yes, that's the point. Did you listen to the episode that was mostly in Italian?"
+    },
+    {
+      "s": "leo",
+      "text": "With the grandmother making pasta? I did. I don't speak Italian, so I had to keep stopping to read the transcript. I found it quite hard work."
+    },
+    {
+      "s": "hannah",
+      "text": "So did I, but I thought it was worth the effort. Hearing her own voice made it much more real.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "leo",
+      "text": "Last point. Why do you think the series has become so popular in so many countries?"
+    },
+    {
+      "s": "hannah",
+      "text": "I think it's because everyone eats. It doesn't matter where you live; you can relate to someone talking about their family's meals."
+    },
+    {
+      "s": "leo",
+      "text": "That's it, really. The stories are exciting sometimes, but that's not the reason. It's that food is something everyone has in common.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 21,
+      "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "a summary of each episode"
+        },
+        {
+          "key": "B",
+          "text": "a comparison with other podcasts"
+        },
+        {
+          "key": "C",
+          "text": "information about the intended audience"
+        },
+        {
+          "key": "D",
+          "text": "the presenter's background"
+        },
+        {
+          "key": "E",
+          "text": "their personal reaction"
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "text": "Which TWO things do the students agree they should include in their review of the podcast?",
+          "answer": "C"
+        },
+        {
+          "number": 22,
+          "text": "Which TWO things do the students agree they should include in their review of the podcast?",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 23,
+      "endNumber": 27,
+      "instructions": "Which opinion do the speakers give about each of the following aspects of the podcast? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 23–27.",
+      "layout": {
+        "boxTitle": "Opinions",
+        "title": "Aspects of the podcast"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "They both expected this to be more formal."
+        },
+        {
+          "key": "B",
+          "text": "They both thought this was original."
+        },
+        {
+          "key": "C",
+          "text": "They agree this created the right atmosphere."
+        },
+        {
+          "key": "D",
+          "text": "They agree this was the main strength."
+        },
+        {
+          "key": "E",
+          "text": "They were both disappointed by this."
+        },
+        {
+          "key": "F",
+          "text": "They disagree about why this was a problem."
+        },
+        {
+          "key": "G",
+          "text": "They disagree about how this could be improved."
+        }
+      ],
+      "questions": [
+        {
+          "number": 23,
+          "text": "the presenter",
+          "answer": "A"
+        },
+        {
+          "number": 24,
+          "text": "the sound effects",
+          "answer": "C"
+        },
+        {
+          "number": 25,
+          "text": "the length of the episodes",
+          "answer": "F"
+        },
+        {
+          "number": 26,
+          "text": "the interviews",
+          "answer": "D"
+        },
+        {
+          "number": 27,
+          "text": "the music",
+          "answer": "G"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 28,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 28,
+          "text": "The students think food history is important because",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "it explains why people eat what they do."
+            },
+            {
+              "key": "B",
+              "text": "it shows how everyday things can change events."
+            },
+            {
+              "key": "C",
+              "text": "it helps people to cook more healthily."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "Hannah found listening to the episode in Italian",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "frustrating."
+            },
+            {
+              "key": "B",
+              "text": "relaxing."
+            },
+            {
+              "key": "C",
+              "text": "worthwhile."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "Why do the students think the series is popular internationally?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "People everywhere can relate to the subject."
+            },
+            {
+              "key": "B",
+              "text": "The stories are exciting."
+            },
+            {
+              "key": "C",
+              "text": "It is available in several languages."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

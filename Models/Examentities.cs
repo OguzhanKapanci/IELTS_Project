@@ -94,6 +94,11 @@ namespace IELTS_Project.Models
         // Cümle/özet tamamlamada kelime sınırı
         public int? WordLimit { get; set; }
 
+        // Gerçek sınavdaki görünüm: başlıklı not kağıdı ya da tablo (Listening). Yoksa sorular tek tek listelenir.
+        // { "title": "...", "boxTitle": "...", "lines": [{ "h": ".." } | { "sub": ".." } | { "t": "..", "indent": 1 } | { "q": 3 }],
+        //   "table": { "columns": [".."], "rows": [["19 Oct", "{8}", "checking {9}"]] } }
+        public string? LayoutJson { get; set; }
+
         public List<Question> Questions { get; set; } = new();
     }
 

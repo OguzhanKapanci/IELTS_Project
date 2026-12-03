@@ -1,0 +1,413 @@
+{
+  "test": {
+    "title": "Listening Test 6",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "River fieldwork and course modules",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test06/part3.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "maya": {
+      "name": "Maya",
+      "voice": "bf_lily",
+      "lang": "en-gb"
+    },
+    "josh": {
+      "name": "Josh",
+      "voice": "am_liam",
+      "lang": "en-us"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two geography students, Maya and Josh, talking about the fieldwork they did on a river and about their course. First, you have some time to look at questions 21 to 26."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 26."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "maya",
+      "text": "So, Josh, we need to start writing up the river project. Have you looked at the data yet?"
+    },
+    {
+      "s": "josh",
+      "text": "A bit. Before we get into that, though, can I just say how annoying the planning stage was? Getting permission from the landowners took weeks."
+    },
+    {
+      "s": "maya",
+      "text": "Was it the landowners, though? I thought they were fine once we explained what we were doing. For me, the real headache was the equipment. The department only has two flow meters, and every group wanted them on the same weekend."
+    },
+    {
+      "s": "josh",
+      "text": "Yes, you're right. We had to rearrange the whole timetable around them. I'd forgotten that.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "Anyway, the results. What struck me most was the width measurements at the lower sites."
+    },
+    {
+      "s": "josh",
+      "text": "I expected the river to get steadily wider downstream, and in general it did. But at site five it was actually narrower than at site four."
+    },
+    {
+      "s": "maya",
+      "text": "Which we put down to the old stone wall on the left bank. Someone must have built it to protect the field, and it's squeezing the channel.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "josh",
+      "text": "And it explains why the water was so much faster there too. I thought at first we'd just misread the meter."
+    },
+    {
+      "s": "maya",
+      "text": "Now, the pebble samples. I know we planned to measure a hundred stones at each site."
+    },
+    {
+      "s": "josh",
+      "text": "And we ended up doing fifty. Which I think is fine, honestly. Dr Hughes said in the lecture that fifty is enough to see a pattern. The trouble was that the stones at the top sites were all covered in moss, so it was hard to judge how rounded they were."
+    },
+    {
+      "s": "maya",
+      "text": "I'm not sure that's a big issue. I'd say the real weakness is that we only went once, in September. The river would look completely different after a wet winter.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "josh",
+      "text": "True. We should say that in the evaluation."
+    },
+    {
+      "s": "maya",
+      "text": "What did you think about using the drone for the photographs?"
+    },
+    {
+      "s": "josh",
+      "text": "I was a bit sceptical before we started. I thought it would be a gimmick. But the images were really clear, and we could see the bends in the river much better than from the ground."
+    },
+    {
+      "s": "maya",
+      "text": "I agree, but it took ages to get it in the air. We spent nearly an hour on the first morning just trying to connect it to the tablet.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "josh",
+      "text": "Next time we should practise at home first."
+    },
+    {
+      "s": "maya",
+      "text": "How should we present the results? Our tutor said we could do a poster instead of a written report."
+    },
+    {
+      "s": "josh",
+      "text": "I'd rather do the report. A poster looks easy, but you have to cut everything down so much, and I think we'd lose the discussion of the wall, which is the most interesting part.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "Fair enough. A report, then. And who should we ask to read a draft?"
+    },
+    {
+      "s": "josh",
+      "text": "Not Dr Hughes, because she's marking it. What about Sam? He did the same project last year and got a really good mark."
+    },
+    {
+      "s": "maya",
+      "text": "He's on placement in Scotland until April. Let's ask Priya. She's in the year above us and she said she'd be happy to help with the statistics section.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "josh",
+      "text": "Good idea."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 27 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 27 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "maya",
+      "text": "By the way, have you chosen your modules for next term yet?"
+    },
+    {
+      "s": "josh",
+      "text": "Almost. I've been thinking about this term's modules first, to help me decide. Take statistics. Everyone told me it would be a nightmare, and I'm not a maths person at all, but actually I managed fine. The weekly worksheets helped a lot.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "Lucky you. I'm still not sure I really understand it. What about map work? I loved the practical sessions with the mapping software."
+    },
+    {
+      "s": "josh",
+      "text": "So did I, in a way, but the module itself was a bit of a mess. We never knew which room we were in, and the deadlines kept changing.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "That's true. What I liked about climate science was how open the questions still are. I hadn't realised how little is understood about how clouds affect warming."
+    },
+    {
+      "s": "josh",
+      "text": "Neither had I. You'd think, with all the satellites up there, we'd know by now. It really surprised me as well.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "And urban planning? That's the one I'm thinking of continuing next year. I might even do my dissertation on it."
+    },
+    {
+      "s": "josh",
+      "text": "Really? I found the reading for that heavy going. But it's good that one of us is keen.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "Well, it's the one that made me think about my own town differently. Right, let's go and find a computer and start on the data."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 26,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "layout": {
+        "title": "River fieldwork project"
+      },
+      "questions": [
+        {
+          "number": 21,
+          "text": "What problem did Maya and Josh have when planning their fieldwork?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "getting permission from landowners"
+            },
+            {
+              "key": "B",
+              "text": "getting access to equipment"
+            },
+            {
+              "key": "C",
+              "text": "finding enough people to help"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "What do the students think caused the change in the river at site five?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "a fall in the amount of water"
+            },
+            {
+              "key": "B",
+              "text": "a mistake in the measurements"
+            },
+            {
+              "key": "C",
+              "text": "a structure built beside it"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "Maya thinks the main weakness of their pebble data is that",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "it was collected at only one time of year."
+            },
+            {
+              "key": "B",
+              "text": "the sample was too small."
+            },
+            {
+              "key": "C",
+              "text": "some stones were difficult to examine."
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "What does Maya say about using the drone?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was less useful than they had expected."
+            },
+            {
+              "key": "B",
+              "text": "It was difficult to set up."
+            },
+            {
+              "key": "C",
+              "text": "It gave clearer images of the bends than of the banks."
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "Why does Josh prefer to write a report rather than make a poster?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "He thinks it will get a higher mark."
+            },
+            {
+              "key": "B",
+              "text": "He finds design work difficult."
+            },
+            {
+              "key": "C",
+              "text": "He wants to include more detail."
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "text": "Who will they ask to read a draft of their work?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "their tutor"
+            },
+            {
+              "key": "B",
+              "text": "a student who did the project before"
+            },
+            {
+              "key": "C",
+              "text": "a student in a higher year"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "What opinion do the students give about each of the following modules on their course? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.",
+      "layout": {
+        "boxTitle": "Opinions",
+        "title": "Modules on the geography course"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Josh found this easier than expected."
+        },
+        {
+          "key": "B",
+          "text": "Josh thought this was not well organised."
+        },
+        {
+          "key": "C",
+          "text": "Maya may study this further."
+        },
+        {
+          "key": "D",
+          "text": "They both found the reading for this difficult."
+        },
+        {
+          "key": "E",
+          "text": "Maya was disappointed by the practical work."
+        },
+        {
+          "key": "F",
+          "text": "They were both surprised how much is still unknown about this."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "text": "Statistics",
+          "answer": "A"
+        },
+        {
+          "number": 28,
+          "text": "Map work",
+          "answer": "B"
+        },
+        {
+          "number": 29,
+          "text": "Climate science",
+          "answer": "F"
+        },
+        {
+          "number": 30,
+          "text": "Urban planning",
+          "answer": "C"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

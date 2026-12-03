@@ -1,0 +1,269 @@
+{
+  "test": {
+    "title": "Listening Test 7",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 4,
+    "title": "Lecture: sea otters and kelp forests",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test07/part4.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "lecturer": {
+      "name": "Lecturer",
+      "voice": "am_michael",
+      "lang": "en-us"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear a lecture about sea otters and the kelp forests they live in. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lecturer",
+      "text": "Good morning. Today we're going to look at a classic example of how one species can shape an entire ecosystem. I'm talking about the sea otter, and its relationship with the kelp forests of the North Pacific coast."
+    },
+    {
+      "s": "lecturer",
+      "text": "Let's start with the otter itself. Sea otters are the smallest marine mammals, and unlike whales or seals, they don't have a layer of fat, or blubber, to keep them warm. Instead, they rely on their fur, which is the thickest of any animal on Earth. It can have up to a million hairs in a single square inch, which is far more than a human has on their entire head.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Keeping warm also costs a great deal of energy. An adult otter needs to eat about a quarter of its own body weight every day, so it spends much of its time diving for food. And it's one of the very few animals that uses tools. An otter will often float on its back with a stone on its chest and use it to break open shellfish.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "That fur, unfortunately, was also the reason the otters almost disappeared. From the middle of the eighteenth century, hunters killed them in huge numbers, and their skins were sold mainly in China, where they were extremely valuable. By the early twentieth century, fewer than two thousand otters were left, out of a population that may once have been several hundred thousand.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Sea otters are also very social. When they rest, they often gather in groups called rafts, which can contain more than a hundred animals, usually all of the same sex. To stop themselves drifting apart while they sleep, they wrap themselves in strands of seaweed, and mothers will hold on to their young."
+    },
+    {
+      "s": "lecturer",
+      "text": "In 1911, an international treaty finally gave them protection, and slowly, numbers began to recover. And it was as the otters came back that scientists noticed something remarkable about the places they returned to.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "To understand this, we need to talk about kelp. Kelp is a large brown seaweed that grows in cold, shallow water, attached to rocks on the sea floor. Some species can grow by as much as sixty centimetres in a single day, and they form dense underwater forests that provide food and shelter for hundreds of other species, including many kinds of fish."
+    },
+    {
+      "s": "lecturer",
+      "text": "Now, one of the animals that eats kelp is the sea urchin. Where there are no otters, urchin numbers can increase dramatically, and they graze on the base of the kelp until the whole plant breaks away and drifts off. Over time, a forest can be turned into what's known as an urchin barren, a bare, rocky area with very little life.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "These barrens can last for decades. Even if the urchins eventually run out of food, they don't simply die. They can survive for a long time in a kind of starved state, and they continue to eat any young kelp that tries to grow."
+    },
+    {
+      "s": "lecturer",
+      "text": "Otters, however, love eating urchins. So where otters returned, urchin numbers fell, and the kelp forests grew back. This is what ecologists call a keystone species: one whose effect on its environment is far greater than you'd expect from its numbers.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The story doesn't end there. Recent research has looked at the role of kelp in climate change. Like plants on land, kelp absorbs carbon dioxide as it grows. Some of that carbon ends up stored in the deep ocean when pieces of kelp break off and sink. So by protecting kelp, otters may indirectly be helping to reduce the amount of carbon in the atmosphere.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Otters also seem to benefit sea grass, which grows in sheltered bays. In one Californian estuary, the return of otters led to healthier sea grass, because the otters ate crabs, and the crabs had been eating the small creatures that keep the grass clean.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Of course, not everyone welcomes the otters back. People who make their living catching shellfish, such as clams and crabs, see them as competition, and there have been real conflicts in some coastal communities. Any plan to reintroduce otters needs to take these concerns seriously.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "And the otters still face threats. One of the most serious is oil. Because they depend entirely on clean fur to stay warm, even a small amount of oil can be fatal. A single spill in Alaska in 1989 killed thousands of them. So while the sea otter is a conservation success story in many ways, it's one that still needs careful protection.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Sea otters and kelp forests",
+        "lines": [
+          {
+            "h": "Sea otters"
+          },
+          {
+            "t": "the smallest marine mammals; have no blubber"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "h": "Decline and recovery"
+          },
+          {
+            "q": 33
+          },
+          {
+            "t": "fewer than 2,000 were left by the early 20th century"
+          },
+          {
+            "q": 34
+          },
+          {
+            "h": "Kelp forests"
+          },
+          {
+            "t": "kelp can grow up to 60 cm a day"
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "h": "Wider benefits"
+          },
+          {
+            "q": 37
+          },
+          {
+            "q": 38
+          },
+          {
+            "h": "Problems"
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "they keep warm with the thickest ________ of any animal",
+          "answer": "fur"
+        },
+        {
+          "number": 32,
+          "text": "they use a ________ as a tool to open shellfish",
+          "answer": "stone",
+          "acceptedAnswers": [
+            "stone",
+            "rock"
+          ]
+        },
+        {
+          "number": 33,
+          "text": "hunted for their skins, which were mostly sold in ________",
+          "answer": "China"
+        },
+        {
+          "number": 34,
+          "text": "protected by an international treaty in ________",
+          "answer": "1911"
+        },
+        {
+          "number": 35,
+          "text": "without otters, ________ destroy the kelp",
+          "answer": "urchins",
+          "acceptedAnswers": [
+            "urchins",
+            "urchin",
+            "sea urchins"
+          ]
+        },
+        {
+          "number": 36,
+          "text": "otters are an example of a ________ species",
+          "answer": "keystone"
+        },
+        {
+          "number": 37,
+          "text": "kelp stores ________ when it sinks to the deep ocean",
+          "answer": "carbon"
+        },
+        {
+          "number": 38,
+          "text": "otters eat ________, which helps sea grass stay healthy",
+          "answer": "crabs",
+          "acceptedAnswers": [
+            "crabs",
+            "crab"
+          ]
+        },
+        {
+          "number": 39,
+          "text": "people who catch ________ see otters as competition",
+          "answer": "shellfish"
+        },
+        {
+          "number": 40,
+          "text": "even a small amount of ________ on their fur can kill them",
+          "answer": "oil"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

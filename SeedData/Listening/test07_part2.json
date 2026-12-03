@@ -1,0 +1,312 @@
+{
+  "test": {
+    "title": "Listening Test 7",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "A visit to Greystone Mill",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test07/part2.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "guide": {
+      "name": "Guide",
+      "voice": "bf_isabella",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a guide talking to visitors at a restored mill. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "Good morning, and welcome to Greystone Mill. I'm Helen, one of the volunteer guides here, and before you set off to explore, I'd like to tell you a little about the site and what you can do today."
+    },
+    {
+      "s": "guide",
+      "text": "The mill was built in 1782 to spin cotton, and at its peak it employed more than four hundred people, many of them children. When it closed in the nineteen-sixties, the buildings were left empty for almost thirty years. A lot of people think the site was rescued by the local council, but in fact it was a group of former workers and their families who raised the money to buy it. The council did help later, with the car park and the new road.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Since then, the restoration has been done in stages. The roof and the main walls were repaired first, and that took nearly ten years. Visitors often ask why the windows look so small. They're actually the original size; the owner at the time paid a tax on glass, so he kept them as small as he could.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "There's a lot to see, so I'd suggest you plan your visit carefully. The audio guides you can borrow at the entrance are very good, but they focus on the machinery. If you want to know what life was like for the workers, the best thing to do is to talk to our costumed guides. Most of them are actually descendants of people who worked here, and they have wonderful stories. The photographs in the corridor are interesting, but there's very little information with them.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "For children, there's always been a trail with questions to answer, and that's still available. But this year, for the first time, we've opened a small room where they can try on copies of the clothes the mill children wore, including the heavy wooden shoes. It's already proving very popular, so it might be busy. The adventure playground, I'm afraid, is closed while new equipment is put in.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "Now, if you look at your map, I'll go through the main areas of the site. Let's start with the weaving shed, which is the long building straight ahead of you. This is where you'll find the looms, and every hour, on the hour, one of our volunteers switches on a loom and shows you how the cloth was made. It's very noisy, so be warned.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Behind the weaving shed is the water wheel, which powered the whole mill. It's twelve metres across. It was in very poor condition, but it's been completely rebuilt, using the original drawings, and it's now turning again. You can stand on the platform beside it and watch.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Down by the river is the old counting house, where the workers were paid. It's now our shop, and it sells cloth that's still woven here on our looms, as well as books and gifts. All the money goes back into the restoration.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Up the hill from there is the row of workers' cottages. One of them has been furnished as it would have been in about 1850. In the other, we've set up speakers, and you can sit and listen to recordings of people who worked here in the nineteen-fifties talking about their lives. Some of them are very moving.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "The old stables are at the top of the site. We don't have horses any more, but we do have a few goats and chickens, and children are welcome to help our staff give them their lunch at midday. Please don't bring your own food for them, though.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "And finally, the mill pond. That's where the water for the wheel was stored. These days it's home to a lot of wildlife, and in the summer, a small boat takes visitors out on the water. Trips leave from the jetty every forty minutes. Just remember that the café is back at the entrance, so if you want lunch, you'll need to walk back down there.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Right, I hope you enjoy your visit. If you have any questions, just ask anyone wearing a green badge."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "layout": {
+        "title": "Greystone Mill"
+      },
+      "questions": [
+        {
+          "number": 11,
+          "text": "Who bought the mill after it had been empty for many years?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "the local council"
+            },
+            {
+              "key": "B",
+              "text": "a group of former workers and their families"
+            },
+            {
+              "key": "C",
+              "text": "a cotton company"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Why are the windows of the mill small?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "to reduce the cost of a tax"
+            },
+            {
+              "key": "B",
+              "text": "to keep the building warm"
+            },
+            {
+              "key": "C",
+              "text": "to stop workers looking outside"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Visitors can find out about the lives of the workers from",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "the audio guides."
+            },
+            {
+              "key": "B",
+              "text": "the photographs."
+            },
+            {
+              "key": "C",
+              "text": "the costumed guides."
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What is new for children this year?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "a room where they can dress up"
+            },
+            {
+              "key": "B",
+              "text": "a trail with questions"
+            },
+            {
+              "key": "C",
+              "text": "an adventure playground"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 15,
+      "endNumber": 20,
+      "instructions": "Which activity is offered at each of the following places at the mill? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
+      "layout": {
+        "boxTitle": "Activities",
+        "title": "Places at the mill"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "buying things made on site"
+        },
+        {
+          "key": "B",
+          "text": "watching a demonstration"
+        },
+        {
+          "key": "C",
+          "text": "having a meal"
+        },
+        {
+          "key": "D",
+          "text": "listening to people's memories"
+        },
+        {
+          "key": "E",
+          "text": "feeding animals"
+        },
+        {
+          "key": "F",
+          "text": "watching restored machinery work"
+        },
+        {
+          "key": "G",
+          "text": "taking a boat trip"
+        },
+        {
+          "key": "H",
+          "text": "seeing old photographs"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "text": "weaving shed",
+          "answer": "B"
+        },
+        {
+          "number": 16,
+          "text": "water wheel",
+          "answer": "F"
+        },
+        {
+          "number": 17,
+          "text": "counting house",
+          "answer": "A"
+        },
+        {
+          "number": 18,
+          "text": "workers' cottages",
+          "answer": "D"
+        },
+        {
+          "number": 19,
+          "text": "stables",
+          "answer": "E"
+        },
+        {
+          "number": 20,
+          "text": "mill pond",
+          "answer": "G"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

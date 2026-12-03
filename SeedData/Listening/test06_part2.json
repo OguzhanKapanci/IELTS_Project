@@ -1,0 +1,340 @@
+{
+  "test": {
+    "title": "Listening Test 6",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "Welcome talk at an outdoor centre",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test06/part2.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "tom": {
+      "name": "Centre manager",
+      "voice": "bm_george",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear the manager of an outdoor activity centre talking to a group of families who have just arrived. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "tom",
+      "text": "Good afternoon, everyone, and welcome to Hollin Bay. My name's Tom, and I manage the centre. I know you're all keen to get to your rooms, so I'll keep this fairly short, but there are a few things you really do need to know before tomorrow morning."
+    },
+    {
+      "s": "tom",
+      "text": "First, a little bit of history. People often assume this building was always a holiday centre, or that it was something to do with the fishing village down the road. In fact, it was built in the nineteen-thirties by a large biscuit company as a holiday camp for its factory workers. They came here for a week every summer, and some of the original wooden huts are still standing behind the dining room. These days the local mountain rescue team sometimes uses our climbing wall for training, but that's a recent arrangement.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "Now, the activities. Most of you have booked kayaking, which takes place in the bay when the tide is high. For safety reasons, each instructor takes a group of eight. We used to allow twelve, but we found that with that many it was hard to keep everyone together in the water. Children under ten share a double kayak with an adult, so they count as part of the same group.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "You'll notice that our staff will give everyone a coloured wristband this evening. Adults wear blue. In the past we gave children yellow ones, but they were surprisingly hard to spot against the sand, so this year all children under twelve will have orange bands. If you see a child with an orange band on their own, please let a member of staff know.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "On Friday night there's a guided walk to look for bats and owls in the woods. It's very popular, and numbers are limited, so if you'd like to go, you need to put your name down at reception before five o'clock on Friday. You don't need to bring a torch, as we provide red-light torches that don't disturb the wildlife. And there's no form to fill in, despite what it says on our old leaflet.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "tom",
+      "text": "A few people have asked what's included in the price of the weekend. All your meals in the dining room are covered, but if you want a packed lunch for a day out, there's a small extra charge for that. For the water activities, you can hire a wetsuit at no extra cost; just tell the instructor your size. Climbing shoes are a different matter, I'm afraid. We charge three pounds a pair, because they wear out so quickly. One thing that surprises people is that our instructors take photographs during every session, and you can download them free of charge from our website when you get home. The film evening on Saturday is run by a local group, and they ask for a small donation at the door.",
+      "q": [
+        15,
+        16
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "Now, the beach. It's lovely, and we want you to enjoy it, but there are a couple of things I must mention. Dogs are welcome on the beach at any time of year, so you don't need to worry about that. However, please don't swim outside the area between the red and yellow flags. The current beyond the rocks is very strong. And the lifeguards finish at six, so after that there's no swimming at all. You may see people having barbecues further along the coast, but that's on private land; on our stretch, fires are fine as long as you clear up afterwards.",
+      "q": [
+        17,
+        18
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "Finally, I'm pleased to say we've added some new activities this year. We've always offered archery, and rock pooling with our marine biologist is still running on Sunday mornings. What's new is orienteering in the woods. We've set up three different courses, so it's suitable for all ages. We've also started coasteering. That's climbing, scrambling and jumping along the rocks at the edge of the sea, wearing a helmet and buoyancy aid, of course. We did plan to bring back raft building, which people loved, but unfortunately we couldn't find a safe place to store the materials, so that won't happen until next year.",
+      "q": [
+        19,
+        20
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "Right, that's everything. Dinner is at half past six, and I'll see you there."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "layout": {
+        "title": "Hollin Bay Outdoor Centre"
+      },
+      "questions": [
+        {
+          "number": 11,
+          "text": "The centre was originally built as",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "a school for local fishermen."
+            },
+            {
+              "key": "B",
+              "text": "a training base for mountain rescue teams."
+            },
+            {
+              "key": "C",
+              "text": "a holiday camp for factory workers."
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "What is the maximum size of each kayaking group?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "6"
+            },
+            {
+              "key": "B",
+              "text": "8"
+            },
+            {
+              "key": "C",
+              "text": "12"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "What colour wristband will children under twelve wear?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "orange"
+            },
+            {
+              "key": "B",
+              "text": "yellow"
+            },
+            {
+              "key": "C",
+              "text": "blue"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "People who want to go on the night walk should",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "put their name down at reception."
+            },
+            {
+              "key": "B",
+              "text": "bring their own torch."
+            },
+            {
+              "key": "C",
+              "text": "complete a form."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 15,
+      "endNumber": 16,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "wetsuit hire"
+        },
+        {
+          "key": "B",
+          "text": "a packed lunch"
+        },
+        {
+          "key": "C",
+          "text": "climbing shoes"
+        },
+        {
+          "key": "D",
+          "text": "photographs"
+        },
+        {
+          "key": "E",
+          "text": "the film evening"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "text": "Which TWO things are included in the price of the weekend?",
+          "answer": "A"
+        },
+        {
+          "number": 16,
+          "text": "Which TWO things are included in the price of the weekend?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 17,
+      "endNumber": 18,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Dogs must be kept on a lead."
+        },
+        {
+          "key": "B",
+          "text": "People must stay between the flags when swimming."
+        },
+        {
+          "key": "C",
+          "text": "Fires are not permitted."
+        },
+        {
+          "key": "D",
+          "text": "Swimming is not allowed after six o'clock."
+        },
+        {
+          "key": "E",
+          "text": "Children must be with an adult at all times."
+        }
+      ],
+      "questions": [
+        {
+          "number": 17,
+          "text": "Which TWO rules about the beach does Tom mention?",
+          "answer": "B"
+        },
+        {
+          "number": 18,
+          "text": "Which TWO rules about the beach does Tom mention?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 19,
+      "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "archery"
+        },
+        {
+          "key": "B",
+          "text": "rock pooling"
+        },
+        {
+          "key": "C",
+          "text": "orienteering"
+        },
+        {
+          "key": "D",
+          "text": "raft building"
+        },
+        {
+          "key": "E",
+          "text": "coasteering"
+        }
+      ],
+      "questions": [
+        {
+          "number": 19,
+          "text": "Which TWO activities are new this year?",
+          "answer": "C"
+        },
+        {
+          "number": 20,
+          "text": "Which TWO activities are new this year?",
+          "answer": "E"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

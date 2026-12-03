@@ -819,11 +819,216 @@ button {
     font-size: 1.0625rem;
 }
 
+/* ---------- Gerçek sınav düzeni: not kağıdı ve tablo ---------- */
+.q-layout-title {
+    font-family: var(--ex-display);
+    font-size: 1.25rem;
+    font-weight: 600;
+    text-align: center;
+    margin: .5rem 0 1rem;
+}
+
+.q-layout-title-list {
+    text-align: left;
+    font-size: 1.0625rem;
+    margin: 0 0 .25rem;
+}
+
+.q-box-title {
+    font-family: var(--ex-display);
+    font-weight: 600;
+    text-align: center;
+    padding-bottom: .4rem;
+}
+
+.q-notes {
+    border: 1px solid var(--ex-sand);
+    border-radius: 10px;
+    background: var(--ex-paper);
+    padding: 1.25rem 1.5rem 1rem;
+}
+
+.q-notes-title {
+    font-family: var(--ex-display);
+    font-size: 1.25rem;
+    font-weight: 600;
+    text-align: center;
+    margin: 0 0 1rem;
+}
+
+.q-notes-h {
+    font-weight: 600;
+    margin: 1rem 0 .25rem;
+}
+
+.q-notes-sub {
+    margin: .75rem 0 .125rem;
+    font-style: italic;
+}
+
+.q-notes-h:first-of-type,
+.q-notes-title + .q-notes-h,
+.q-notes-title + .q-notes-sub {
+    margin-top: 0;
+}
+
+/* Madde işaretli satırlar (soru olan ve olmayan) aynı hizada */
+.q-notes-t,
+.q.q-note {
+    position: relative;
+    margin: 0;
+    padding: .3rem .5rem .3rem 1.25rem;
+    font-size: 1.0625rem;
+    line-height: 1.7;
+}
+
+.q-notes-t::before,
+.q.q-note::before {
+    content: "•";
+    position: absolute;
+    left: .25rem;
+    top: .3rem;
+}
+
+[data-indent="1"].q-notes-t,
+[data-indent="1"].q-note {
+    margin-left: 1.5rem;
+}
+
+[data-indent="1"].q-notes-t::before,
+[data-indent="1"].q-note::before {
+    content: "–";
+}
+
+.q.q-note {
+    display: block;
+    border-radius: 8px;
+}
+
+.q-note .q-text,
+.q-cell .q-text {
+    margin: 0;
+}
+
+.q-num-inline {
+    display: inline-grid;
+    width: 1.6rem;
+    height: 1.6rem;
+    font-size: .875rem;
+    vertical-align: middle;
+    margin-left: .25rem;
+}
+
+.q-note .q-input,
+.q-cell .q-input {
+    width: 9rem;
+    margin: 0 .25rem;
+    padding: .1rem .5rem;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.q-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.q-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--ex-paper);
+    font-size: 1rem;
+}
+
+.q-table th,
+.q-table td {
+    border: 1px solid var(--ex-sand);
+    padding: .55rem .7rem;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.q-table th {
+    background: var(--ex-cream);
+    font-weight: 600;
+}
+
+.q-table td.q {
+    display: table-cell;
+    border-radius: 0;
+}
+
+.q-cell .q-input {
+    width: 7.5rem;
+}
+
+@media (max-width: 540px) {
+    .q-notes {
+        padding: 1rem .875rem .75rem;
+    }
+
+    /* Dar ekranda tablo: her satır bir kart, hücreler sütun adıyla alt alta */
+    .q-table thead {
+        display: none;
+    }
+
+    .q-table,
+    .q-table tbody,
+    .q-table tr {
+        display: block;
+    }
+
+    .q-table {
+        background: none;
+    }
+
+    .q-table tr {
+        border: 1px solid var(--ex-sand);
+        border-radius: 10px;
+        background: var(--ex-paper);
+        padding: .5rem .75rem;
+        margin-bottom: .75rem;
+    }
+
+    .q-table td,
+    .q-table td.q {
+        display: flex;
+        gap: .75rem;
+        align-items: baseline;
+        border: 0;
+        padding: .3rem 0;
+        white-space: normal;
+    }
+
+    .q-table td::before {
+        content: attr(data-label);
+        flex: none;
+        width: 6.5rem;
+        font-weight: 600;
+        font-size: .875rem;
+    }
+
+    .q-cell-body {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .q-note .q-input,
+    .q-cell .q-input {
+        width: 7.5rem;
+    }
+
+    [data-indent="1"].q-notes-t,
+    [data-indent="1"].q-note {
+        margin-left: .75rem;
+    }
+}
+
 /* =========================================================
    Listening: tek sütun, ortalanmış sorular
    ========================================================= */
 .exam-part-single {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr); /* geniş tablo sütunu büyütmesin, kendi kutusunda kaysın */
 }
 
 .exam-part-single .pane-questions {
@@ -966,6 +1171,17 @@ button {
 
     .exam-audio {
         min-width: 0;
+        flex-wrap: wrap;
+    }
+
+    /* Dar ekranda çubuk etiket ve sürenin yanına sıkışmasın, alt satıra geçsin */
+    .exam-audio .exam-timer-label {
+        white-space: nowrap;
+    }
+
+    .exam-audio .audio-progress {
+        flex-basis: 100%;
+        margin-top: .125rem;
     }
 }
 

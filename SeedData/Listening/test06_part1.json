@@ -1,0 +1,380 @@
+{
+  "test": {
+    "title": "Listening Test 6",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Hiring a room for a party",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test06/part1.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "clerk": {
+      "name": "Receptionist",
+      "voice": "bf_emma",
+      "lang": "en-gb"
+    },
+    "rachel": {
+      "name": "Rachel",
+      "voice": "bf_alice",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a woman telephoning a community centre to ask about hiring a room for a party. First, you have some time to look at questions 1 to 5."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 5."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "clerk",
+      "text": "Good morning, Larkfield Community Centre. How can I help?"
+    },
+    {
+      "s": "rachel",
+      "text": "Oh, hello. I'm ringing about hiring one of your rooms. We're having a party for my grandfather, and someone told me you have quite a big hall."
+    },
+    {
+      "s": "clerk",
+      "text": "We do, yes. I can take a few details and check what's free. Could I have your name first?"
+    },
+    {
+      "s": "rachel",
+      "text": "It's Rachel Calloway."
+    },
+    {
+      "s": "clerk",
+      "text": "Is that C, A, double L, O, W, A, Y?",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "rachel",
+      "text": "That's right. Most people put a K at the start, so thank you."
+    },
+    {
+      "s": "clerk",
+      "text": "Thank you. And what's the occasion?"
+    },
+    {
+      "s": "rachel",
+      "text": "It's my grandfather's eightieth birthday. The whole family is coming, so we want something a bit special, but nothing too formal."
+    },
+    {
+      "s": "clerk",
+      "text": "Lovely. And did you have a date in mind?"
+    },
+    {
+      "s": "rachel",
+      "text": "Well, his actual birthday is on the seventh of June, which is a Saturday, so that was our first choice."
+    },
+    {
+      "s": "clerk",
+      "text": "Let me look. I'm afraid the main hall is already taken on the seventh. There's a wedding reception that weekend. What about the following Saturday?"
+    },
+    {
+      "s": "rachel",
+      "text": "The fourteenth? I think that's fine, actually. My aunt is away until the tenth, so it might even be better. Yes, let's go for the fourteenth.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "clerk",
+      "text": "The fourteenth of June, then. And roughly how many guests are you expecting?"
+    },
+    {
+      "s": "rachel",
+      "text": "When we first talked about it, we said about fifty. But then my mother started ringing all the cousins, and now it's more like sixty-five. I don't think it'll go above that."
+    },
+    {
+      "s": "clerk",
+      "text": "Sixty-five. Well, that rules out our Garden Room, because the maximum there is forty, but the main hall holds up to a hundred and twenty, so you'll have plenty of space.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "rachel",
+      "text": "Good. Is there anywhere in the hall for people to make speeches? My uncle has already written something, I'm afraid."
+    },
+    {
+      "s": "clerk",
+      "text": "There's a small stage at one end. It's only about thirty centimetres high, but it means people at the back can see whoever's speaking. There's a microphone too, if you want it.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "rachel",
+      "text": "Perfect. And how much does the hall cost?"
+    },
+    {
+      "s": "clerk",
+      "text": "During the week it's thirty-two pounds an hour. But you'll be using it on a Saturday evening, and the rate then is thirty-eight pounds an hour."
+    },
+    {
+      "s": "rachel",
+      "text": "Thirty-eight. OK, that's still less than we expected.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 6 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "rachel",
+      "text": "Can we bring our own food? We were planning to do a buffet ourselves."
+    },
+    {
+      "s": "clerk",
+      "text": "Yes, that's fine. You get the use of the kitchen as part of the hire, so there's a fridge, a sink and a hot water urn for tea and coffee. The one thing you can't do is any actual cooking. The ovens are only for our own lunch club.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "rachel",
+      "text": "That's no problem. We'll bring everything ready to eat."
+    },
+    {
+      "s": "clerk",
+      "text": "We provide tables and chairs, of course. You can set them out however you like, but at the end of the evening they need to go back into the storeroom. It's just behind the stage. The cleaners come early on Sunday, and they need the floor clear.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "rachel",
+      "text": "Right. And decorations? My sister wants to put up photos of my grandfather from when he was young."
+    },
+    {
+      "s": "clerk",
+      "text": "That's a nice idea. You can use the display boards along the side walls for photos, and balloons are fine. What we don't allow is candles, even on the tables. It's because of the fire regulations, and our insurance won't cover it.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "rachel",
+      "text": "Not even on the birthday cake?"
+    },
+    {
+      "s": "clerk",
+      "text": "I'm afraid not. Some people use little electric ones instead, which look quite realistic."
+    },
+    {
+      "s": "rachel",
+      "text": "OK, I'll tell my sister. Now, how do I actually book it? Do I need to pay anything now?"
+    },
+    {
+      "s": "clerk",
+      "text": "We take a deposit when you book, and you pay the rest on the day. The deposit used to be a hundred pounds, but the committee reduced it this year, so it's now seventy-five pounds. You get it back as long as the hall is left in good condition.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "rachel",
+      "text": "That sounds fair. And one last thing. Is there anywhere for people to park? Quite a few of the older relatives will be coming by car."
+    },
+    {
+      "s": "clerk",
+      "text": "Our own car park only has eight spaces, so I'd use those for anyone who has difficulty walking. Everyone else should use the public car park behind the library. It's free after six o'clock. Don't send them to the supermarket car park, though. People do, and they get a fine.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "rachel",
+      "text": "Behind the library. That's really helpful. Thank you so much."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 10,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Larkfield Community Centre: room hire",
+        "lines": [
+          {
+            "h": "Booking details"
+          },
+          {
+            "q": 1
+          },
+          {
+            "t": "Occasion: grandfather's 80th birthday party"
+          },
+          {
+            "q": 2
+          },
+          {
+            "q": 3
+          },
+          {
+            "h": "The main hall"
+          },
+          {
+            "t": "holds up to 120 people"
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "h": "Food and equipment"
+          },
+          {
+            "q": 6
+          },
+          {
+            "q": 7
+          },
+          {
+            "h": "Rules and payment"
+          },
+          {
+            "t": "photos can go on the display boards"
+          },
+          {
+            "q": 8
+          },
+          {
+            "q": 9
+          },
+          {
+            "q": 10
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Name: Rachel ________",
+          "answer": "Calloway"
+        },
+        {
+          "number": 2,
+          "text": "Date: Saturday ________ June",
+          "answer": "14",
+          "acceptedAnswers": [
+            "14",
+            "14th",
+            "fourteenth"
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Number of guests: about ________",
+          "answer": "65",
+          "acceptedAnswers": [
+            "65",
+            "sixty-five",
+            "sixty five"
+          ]
+        },
+        {
+          "number": 4,
+          "text": "has a small ________ for speeches",
+          "answer": "stage"
+        },
+        {
+          "number": 5,
+          "text": "Cost on Saturday evening: £________ per hour",
+          "answer": "38",
+          "acceptedAnswers": [
+            "38",
+            "thirty-eight"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "use of the ________ is included (no cooking)",
+          "answer": "kitchen"
+        },
+        {
+          "number": 7,
+          "text": "tables and chairs must be returned to the ________",
+          "answer": "storeroom",
+          "acceptedAnswers": [
+            "storeroom",
+            "store room",
+            "store-room"
+          ]
+        },
+        {
+          "number": 8,
+          "text": "________ are not allowed",
+          "answer": "candles",
+          "acceptedAnswers": [
+            "candles",
+            "candle"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "deposit: £________",
+          "answer": "75",
+          "acceptedAnswers": [
+            "75",
+            "seventy-five",
+            "seventy five"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "guests should park behind the ________",
+          "answer": "library"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

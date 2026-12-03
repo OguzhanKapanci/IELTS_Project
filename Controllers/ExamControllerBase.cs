@@ -169,6 +169,7 @@ namespace IELTS_Project.Controllers
                         WordLimit = g.WordLimit,
                         Options = Parse<List<string>>(g.OptionsJson) ?? new(),
                         OptionList = Parse<List<OptionVm>>(g.OptionListJson) ?? new(),
+                        Layout = Parse<GroupLayoutVm>(g.LayoutJson),
                         Questions = g.Questions.OrderBy(q => q.Number)
                             .Select(q => new QuestionVm(q.Id, q.Number, q.Text, Parse<List<OptionVm>>(q.OptionsJson)))
                             .ToList() // cevap anahtarı gönderilmiyor

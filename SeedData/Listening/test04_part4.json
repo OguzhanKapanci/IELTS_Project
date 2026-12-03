@@ -131,6 +131,7 @@
       "endNumber": 40,
       "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
       "wordLimit": 1,
+      "layout": {"title": "Learning from nature", "lines": [{"q": 31}, {"q": 32}, {"q": 33}, {"q": 34}, {"q": 35}, {"q": 36}, {"q": 37}, {"q": 38}, {"q": 39}, {"q": 40}]},
       "questions": [
         {
           "number": 31,

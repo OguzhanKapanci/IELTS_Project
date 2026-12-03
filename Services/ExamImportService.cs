@@ -15,7 +15,7 @@ namespace IELTS_Project.Services
     public record PassageDto(int Order, string Title, int EstimatedMinutes, bool IsApproved, JsonElement? Paragraphs, string? AudioPath);
     public record GroupDto(int Order, string Type, int StartNumber, int EndNumber, string Instructions,
                            List<string>? Options, int? WordLimit, List<QuestionDto> Questions,
-                           List<OptionDto>? OptionList = null);
+                           List<OptionDto>? OptionList = null, JsonElement? Layout = null);
     public record QuestionDto(int Number, string Text, string Answer, List<string>? AcceptedAnswers,
                               List<OptionDto>? Options = null);
     public record OptionDto(string Key, string Text);
@@ -95,17 +95,31 @@ namespace IELTS_Project.Services
             var existing = test.Passages.FirstOrDefault(p => p.Order == dto.Passage.Order);
             if (existing != null)
             {
-                // Dosya değiştiyse sadece metin (passage, transcript, görev) güncellenir.
-                // Sorulara dokunulmaz: geçmiş denemelerin cevapları o sorulara bağlı.
+                // Dosya değiştiyse sadece metin (passage, transcript, görev) ve soru gruplarının görünümü güncellenir.
+                // Sorulara ve cevaplara dokunulmaz: geçmiş denemelerin cevapları o sorulara bağlı.
+                var changed = false;
                 var content = BuildContentJson(dto);
                 if (existing.ContentJson != content)
                 {
                     existing.ContentJson = content;
                     existing.Title = dto.Passage.Title;
-                    await _db.SaveChangesAsync();
-                    return true;
+                    changed = true;
                 }
-                return false;
+
+                var groups = await _db.QuestionGroups.Where(g => g.ExamPassageId == existing.Id).ToListAsync();
+                foreach (var g in dto.QuestionGroups)
+                {
+                    var stored = groups.FirstOrDefault(x => x.Order == g.Order);
+                    var layout = g.Layout is { ValueKind: JsonValueKind.Object } l ? l.GetRawText() : null;
+                    if (stored != null && stored.LayoutJson != layout)
+                    {
+                        stored.LayoutJson = layout;
+                        changed = true;
+                    }
+                }
+
+                if (changed) await _db.SaveChangesAsync();
+                return changed;
             }
 
             var passage = new ExamPassage
@@ -134,7 +148,8 @@ namespace IELTS_Project.Services
                     Instructions = g.Instructions,
                     WordLimit = g.WordLimit,
                     OptionsJson = optionKeys == null ? null : JsonSerializer.Serialize(optionKeys),
-                    OptionListJson = g.OptionList == null ? null : JsonSerializer.Serialize(g.OptionList, CamelCase)
+                    OptionListJson = g.OptionList == null ? null : JsonSerializer.Serialize(g.OptionList, CamelCase),
+                    LayoutJson = g.Layout is { ValueKind: JsonValueKind.Object } layout ? layout.GetRawText() : null
                 };
 
                 foreach (var q in g.Questions)
@@ -174,6 +189,8 @@ namespace IELTS_Project.Services
                         throw new InvalidDataException($"Grup {g.Order}: birden fazla seçimli soruda doğru harfler farklı olmalı.");
                 }
 
+                ValidateLayout(g);
+
                 var expected = g.EndNumber - g.StartNumber + 1;
                 if (g.Questions.Count != expected)
                     throw new InvalidDataException(
@@ -208,6 +225,34 @@ namespace IELTS_Project.Services
             if (numbers.Distinct().Count() != numbers.Count)
                 throw new InvalidDataException("Aynı soru numarası birden fazla kez kullanılmış.");
         }
+
+        // Not kağıdı / tablo düzeninde grubun her sorusu tam bir kez yer almalı
+        private static void ValidateLayout(GroupDto g)
+        {
+            if (g.Layout is not { ValueKind: JsonValueKind.Object } layout) return;
+
+            var refs = new List<int>();
+            if (layout.TryGetProperty("lines", out var lines))
+            {
+                foreach (var line in lines.EnumerateArray())
+                    if (line.TryGetProperty("q", out var q)) refs.Add(q.GetInt32());
+            }
+            if (layout.TryGetProperty("table", out var table))
+            {
+                foreach (var row in table.GetProperty("rows").EnumerateArray())
+                    foreach (var cell in row.EnumerateArray())
+                        foreach (System.Text.RegularExpressions.Match m in LayoutToken.Matches(cell.GetString() ?? ""))
+                            refs.Add(int.Parse(m.Groups[1].Value));
+            }
+            if (refs.Count == 0) return; // sadece başlık
+
+            var numbers = g.Questions.Select(q => q.Number).OrderBy(n => n).ToList();
+            if (!refs.OrderBy(n => n).SequenceEqual(numbers))
+                throw new InvalidDataException($"Grup {g.Order}: düzendeki soru numaraları ({string.Join(",", refs)}) grubun sorularıyla eşleşmiyor.");
+        }
+
+        // Tablo hücresinde sorunun yeri: "checking {9}"
+        public static readonly System.Text.RegularExpressions.Regex LayoutToken = new(@"\{(\d+)\}");
 
         // Reading: paragraflar olduğu gibi saklanır.
         // Listening: script'teki konuşma satırları transcript olarak saklanır (anlatıcı ve sessizlikler hariç).

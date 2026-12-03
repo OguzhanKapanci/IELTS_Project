@@ -287,6 +287,9 @@ namespace IELTS_Project.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("LayoutJson")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("OptionListJson")
                         .HasColumnType("nvarchar(max)");
 

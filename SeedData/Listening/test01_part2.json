@@ -89,6 +89,7 @@
       "endNumber": 20,
       "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
       "wordLimit": 1,
+      "layout": {"title": "Volunteering at a community garden", "lines": [{"q": 16}, {"q": 17}, {"q": 18}, {"q": 19}, {"q": 20}]},
       "questions": [
         { "number": 16, "text": "Planting ________ in the raised beds", "answer": "potatoes" },
         { "number": 17, "text": "Collecting coffee ________ from two cafés", "answer": "grounds" },

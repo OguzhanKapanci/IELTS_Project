@@ -1,5 +1,6 @@
-@model List<GroupVm>
+﻿@model List<GroupVm>
 @using System.Text.RegularExpressions
+@using Microsoft.AspNetCore.Html
 @*
     Bir bölümün soru gruplarını çizer. Reading ve Listening ortak kullanır.
     Her cevap alanı name="answers[soruId]" ve data-number="soruNo" taşır; exam.js bunlara göre çalışır.
@@ -9,6 +10,42 @@
     string[] SplitBlank(string text) => Regex.Split(text, "_{3,}", RegexOptions.None, TimeSpan.FromSeconds(1));
 
     bool IsChoiceList(QuestionType t) => t is QuestionType.TrueFalseNotGiven or QuestionType.YesNoNotGiven;
+
+    // Boşluğa yerleşen cevap kutusu; gerçek sınavdaki gibi soru numarası kutunun önünde durur
+    string BlankInput(QuestionVm q) =>
+        $"<span class=\"q-num q-num-inline\">{q.Number}</span><input type=\"text\" id=\"q{q.Number}\" name=\"answers[{q.Id}]\" class=\"q-input\" data-number=\"{q.Number}\" maxlength=\"60\" spellcheck=\"false\" aria-label=\"Question {q.Number}\" />";
+
+    // "Name: Peter ________" -> "Name: Peter [1 ____]" (metin HTML olarak kodlanır, sadece kutu ham HTML)
+    IHtmlContent WithBlank(QuestionVm q)
+    {
+        var parts = SplitBlank(q.Text);
+        var enc = System.Text.Encodings.Web.HtmlEncoder.Default;
+        return parts.Length == 2
+            ? new HtmlString(enc.Encode(parts[0]) + BlankInput(q) + enc.Encode(parts[1]))
+            : new HtmlString(enc.Encode(q.Text) + " " + BlankInput(q));
+    }
+
+    // Tablo hücresi: "checking {9}" -> "checking [9 ____]"
+    IHtmlContent Cell(string text, Dictionary<int, QuestionVm> byNumber)
+    {
+        var enc = System.Text.Encodings.Web.HtmlEncoder.Default;
+        var html = new System.Text.StringBuilder();
+        var last = 0;
+        foreach (Match m in IELTS_Project.Services.ExamImportService.LayoutToken.Matches(text))
+        {
+            html.Append(enc.Encode(text[last..m.Index]));
+            html.Append(BlankInput(byNumber[int.Parse(m.Groups[1].Value)]));
+            last = m.Index + m.Length;
+        }
+        html.Append(enc.Encode(text[last..]));
+        return new HtmlString(html.ToString());
+    }
+
+    int? FirstToken(string text)
+    {
+        var m = IELTS_Project.Services.ExamImportService.LayoutToken.Match(text);
+        return m.Success ? int.Parse(m.Groups[1].Value) : null;
+    }
 }
 
 @foreach (var g in Model)
@@ -17,10 +54,100 @@
         <h2 class="q-group-title">Questions @g.StartNumber–@g.EndNumber</h2>
         <p class="q-instr">@g.Instructions</p>
 
+        @{
+            var layout = g.Layout;
+            var byNumber = g.Questions.ToDictionary(q => q.Number);
+            var hasNotes = layout?.Lines is { Count: > 0 };
+            var hasTable = layout?.Table is { Rows.Count: > 0 };
+        }
+
+        @if (hasNotes)
+        {
+            @* Not kağıdı: başlıklı kutu, ara başlıklar, soru olmayan maddeler ve boşluklu satırlar *@
+            <div class="q-notes">
+                @if (!string.IsNullOrEmpty(layout!.Title))
+                {
+                    <h3 class="q-notes-title">@layout.Title</h3>
+                }
+                @foreach (var line in layout.Lines!)
+                {
+                    if (line.H != null)
+                    {
+                        <p class="q-notes-h">@line.H</p>
+                    }
+                    else if (line.Sub != null)
+                    {
+                        <p class="q-notes-sub">@line.Sub</p>
+                    }
+                    else if (line.Q is int n && byNumber.TryGetValue(n, out var nq))
+                    {
+                        <div class="q q-note" data-indent="@line.Indent" id="q-@n" data-number="@n">
+                            <p class="q-text">@WithBlank(nq)</p>
+                        </div>
+                    }
+                    else if (line.T != null)
+                    {
+                        <p class="q-notes-t" data-indent="@line.Indent">@line.T</p>
+                    }
+                }
+            </div>
+        }
+        else if (hasTable)
+        {
+            @* Tablo: soru numaraları hücrelerin içinde *@
+            @if (!string.IsNullOrEmpty(layout!.Title))
+            {
+                <h3 class="q-layout-title">@layout.Title</h3>
+            }
+            <div class="q-table-wrap">
+                <table class="q-table">
+                    <thead>
+                        <tr>
+                            @foreach (var c in layout.Table!.Columns)
+                            {
+                                <th scope="col">@c</th>
+                            }
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var row in layout.Table.Rows)
+                        {
+                            <tr>
+                                @for (var ci = 0; ci < row.Count; ci++)
+                                {
+                                    var cell = row[ci];
+                                    var label = ci < layout.Table.Columns.Count ? layout.Table.Columns[ci] : "";
+                                    var n = FirstToken(cell);
+                                    if (n is int cn)
+                                    {
+                                        <td class="q q-cell" id="q-@cn" data-number="@cn" data-label="@label"><span class="q-cell-body">@Cell(cell, byNumber)</span></td>
+                                    }
+                                    else
+                                    {
+                                        <td data-label="@label"><span class="q-cell-body">@cell</span></td>
+                                    }
+                                }
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+        else
+        {
+        if (!string.IsNullOrEmpty(layout?.Title) && g.OptionList.Count == 0)
+        {
+            <h3 class="q-layout-title">@layout.Title</h3>
+        }
+
         @* Eşleştirme: seçenekler bir kez kutuda listelenir, her soruda sadece harf seçilir *@
-        @if (g.OptionList.Count > 0 && g.Type != QuestionType.ChooseMultiple)
+        if (g.OptionList.Count > 0 && g.Type != QuestionType.ChooseMultiple)
         {
             <dl class="q-box">
+                @if (!string.IsNullOrEmpty(layout?.BoxTitle))
+                {
+                    <div class="q-box-title">@layout.BoxTitle</div>
+                }
                 @foreach (var o in g.OptionList)
                 {
                     <div class="q-box-row">
@@ -29,9 +156,13 @@
                     </div>
                 }
             </dl>
+            @if (!string.IsNullOrEmpty(layout?.Title))
+            {
+                <h3 class="q-layout-title q-layout-title-list">@layout.Title</h3>
+            }
         }
 
-        @if (g.Type == QuestionType.ChooseMultiple && g.Questions.Count > 0)
+        if (g.Type == QuestionType.ChooseMultiple && g.Questions.Count > 0)
         {
             @* Choose TWO letters: tek soru kökü, onay kutuları; seçilen harfler sırayla gizli alanlara yazılır (exam.js) *@
             var first = g.Questions[0];
@@ -133,6 +264,7 @@
                     </div>
                 }
             </div>
+        }
         }
         }
     </div>

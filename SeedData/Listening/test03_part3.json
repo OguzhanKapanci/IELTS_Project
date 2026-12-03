@@ -314,6 +314,7 @@
       "endNumber": 30,
       "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
       "wordLimit": 1,
+      "layout": {"title": "Planning a presentation on food waste", "lines": [{"q": 26}, {"q": 27}, {"q": 28}, {"q": 29}, {"q": 30}]},
       "questions": [
         {
           "number": 26,

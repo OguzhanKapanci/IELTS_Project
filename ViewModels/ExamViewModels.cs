@@ -69,6 +69,31 @@ namespace IELTS_Project.ViewModels
         public List<OptionVm> OptionList { get; set; } = new();     // eşleştirme kutusundaki açıklamalı seçenekler
         public int? WordLimit { get; set; }
         public List<QuestionVm> Questions { get; set; } = new();
+        public GroupLayoutVm? Layout { get; set; }                  // not kağıdı / tablo görünümü (yoksa klasik liste)
+    }
+
+    // Soru grubunun gerçek sınavdaki görünümü (bkz. QuestionGroup.LayoutJson)
+    public class GroupLayoutVm
+    {
+        public string? Title { get; set; }
+        public string? BoxTitle { get; set; }
+        public List<LayoutLineVm>? Lines { get; set; }
+        public LayoutTableVm? Table { get; set; }
+    }
+
+    public class LayoutLineVm
+    {
+        public string? H { get; set; }       // bölüm başlığı
+        public string? Sub { get; set; }     // alt başlık
+        public string? T { get; set; }       // soru olmayan madde
+        public int? Q { get; set; }          // soru numarası
+        public int Indent { get; set; }
+    }
+
+    public class LayoutTableVm
+    {
+        public List<string> Columns { get; set; } = new();
+        public List<List<string>> Rows { get; set; } = new();
     }
 
     // Options: sadece bu soruya özel şıklar (çoktan seçmeli)

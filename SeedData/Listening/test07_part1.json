@@ -1,0 +1,364 @@
+{
+  "test": {
+    "title": "Listening Test 7",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Evening classes at an adult education centre",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test07/part1.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "officer": {
+      "name": "Adviser",
+      "voice": "bm_lewis",
+      "lang": "en-gb"
+    },
+    "nadia": {
+      "name": "Nadia",
+      "voice": "af_sarah",
+      "lang": "en-us"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a woman asking an adviser about evening classes at an adult education centre. First, you have some time to look at questions 1 to 7."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 7."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "officer",
+      "text": "Hello, Westbrook Adult Education Centre. Can I help you?"
+    },
+    {
+      "s": "nadia",
+      "text": "Hi. I've just moved to the area, and I picked up your brochure in the library. I'm interested in doing a class in the evenings, but I'm not really sure what to choose."
+    },
+    {
+      "s": "officer",
+      "text": "That's no problem. Most people start by telling me what they enjoy, and we go from there. Are you thinking of something practical, or more of a hobby?"
+    },
+    {
+      "s": "nadia",
+      "text": "Well, I work with computers all day, so I'd like to do something with my hands. I saw there's a woodwork course."
+    },
+    {
+      "s": "officer",
+      "text": "There is, but I'm afraid it's full until January. We get a lot of interest in that one. However, we've just started a pottery class on Tuesday evenings, and there are still a few places left.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "nadia",
+      "text": "Pottery. I've never tried it, but that sounds fun. How long does the course last?"
+    },
+    {
+      "s": "officer",
+      "text": "It's ten weeks. Each session is two hours, from seven until nine. And it's in the Art Room rather than the main building. That's the low building next to the car park."
+    },
+    {
+      "s": "nadia",
+      "text": "And does it cost much? The brochure was a bit confusing about prices."
+    },
+    {
+      "s": "officer",
+      "text": "I know. We're printing a new one. The full price is a hundred and twenty pounds, but there's a discount for anyone who lives in the borough, which brings it down to ninety. You just need to bring a recent bill to prove your address.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "nadia",
+      "text": "I've got a gas bill I can bring, I think."
+    },
+    {
+      "s": "officer",
+      "text": "That's fine. The fee includes all the clay, and the firing, of course, but you'll need to buy your own apron. They're quite cheap in the craft shop on the high street."
+    },
+    {
+      "s": "nadia",
+      "text": "OK, an apron.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "officer",
+      "text": "We also run a language café, if you're interested in meeting people. It's on Thursdays."
+    },
+    {
+      "s": "nadia",
+      "text": "What happens there?"
+    },
+    {
+      "s": "officer",
+      "text": "People who are learning different languages meet in the café on the ground floor and practise with each other. It's very informal. We used to charge for it, but now it's free; we just ask people to buy a drink from the café. It's become very popular with people who are new to the town, actually, because it's a good way to make friends.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "nadia",
+      "text": "That's exactly what I need. Do I have to book?"
+    },
+    {
+      "s": "officer",
+      "text": "No, you just turn up. But you should know that the café closes for two weeks in August, while the kitchen is being refurbished.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "nadia",
+      "text": "Right. And is there anything for people who want to help, rather than learn? I used to volunteer back home."
+    },
+    {
+      "s": "officer",
+      "text": "Yes, we're always looking for volunteers. At the moment we really need people to help in the reading club for adults who are improving their literacy. You'd sit with one person and listen to them read. And at the end of term we put on a concert, and we need help with the lighting, if you know anything about that.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "nadia",
+      "text": "I don't, I'm afraid, but the reading club sounds good. Is there any training?"
+    },
+    {
+      "s": "officer",
+      "text": "There's a short session for new volunteers. It's usually on a Saturday morning, and the next one is on the twenty-first. That'll tell you everything you need to know.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 8 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 8 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "officer",
+      "text": "We're also holding some free taster sessions next month, so you can try a few things before you sign up for a whole course."
+    },
+    {
+      "s": "nadia",
+      "text": "Oh, great. What's on?"
+    },
+    {
+      "s": "officer",
+      "text": "On the fourth, there's an introduction to photography in the Garden Room. You'll need to bring a camera, although a phone is fine, honestly; most people use their phones these days.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "nadia",
+      "text": "And the others?"
+    },
+    {
+      "s": "officer",
+      "text": "On the eleventh there's a cookery demonstration. That was going to be in our own kitchen, but because of the building work, it's moving to the hall at the primary school on Mill Lane. You don't need to bring anything, but people usually go home with a lot of food, so a box is a good idea.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "nadia",
+      "text": "A box. OK. Is there a third one?"
+    },
+    {
+      "s": "officer",
+      "text": "Yes, on the eighteenth there's a session on family history, where you learn how to research your ancestors. That's in the Computer Suite, and you'll need to bring a notebook to write down your passwords for the websites, because you'll have to create several accounts.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "nadia",
+      "text": "Perfect. I think I'll try all three."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 7,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Westbrook Adult Education Centre",
+        "lines": [
+          {
+            "h": "Evening course"
+          },
+          {
+            "q": 1
+          },
+          {
+            "t": "10 weeks, 7–9 p.m., in the Art Room"
+          },
+          {
+            "q": 2
+          },
+          {
+            "q": 3
+          },
+          {
+            "h": "Language café (Thursdays)"
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "h": "Volunteering"
+          },
+          {
+            "q": 6
+          },
+          {
+            "q": 7
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Subject: ________ (Tuesday evenings)",
+          "answer": "pottery"
+        },
+        {
+          "number": 2,
+          "text": "Discount for local residents: bring a ________ as proof of address",
+          "answer": "bill"
+        },
+        {
+          "number": 3,
+          "text": "Students must buy their own ________",
+          "answer": "apron"
+        },
+        {
+          "number": 4,
+          "text": "Free, but people are asked to buy a ________",
+          "answer": "drink"
+        },
+        {
+          "number": 5,
+          "text": "Closed for two weeks in ________",
+          "answer": "August"
+        },
+        {
+          "number": 6,
+          "text": "Help needed in a ________ club for adults",
+          "answer": "reading"
+        },
+        {
+          "number": 7,
+          "text": "Training session for new volunteers on a ________ morning",
+          "answer": "Saturday"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 8,
+      "endNumber": 10,
+      "wordLimit": 1,
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Free taster sessions",
+        "table": {
+          "columns": [
+            "Date",
+            "Session",
+            "Location",
+            "What to bring"
+          ],
+          "rows": [
+            [
+              "4th",
+              "photography",
+              "Garden Room",
+              "a camera or {8}"
+            ],
+            [
+              "11th",
+              "cookery demonstration",
+              "hall at the primary {9}",
+              "a box"
+            ],
+            [
+              "18th",
+              "family history",
+              "Computer Suite",
+              "a {10}"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 8,
+          "text": "Photography (4th): bring a camera or ________",
+          "answer": "phone",
+          "acceptedAnswers": [
+            "phone",
+            "telephone",
+            "smartphone"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Cookery demonstration (11th): hall at the primary ________",
+          "answer": "school"
+        },
+        {
+          "number": 10,
+          "text": "Family history (18th): bring a ________",
+          "answer": "notebook"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

@@ -81,6 +81,7 @@
       "endNumber": 5,
       "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
       "wordLimit": 1,
+      "layout": {"title": "Joining a sports centre", "lines": [{"q": 1}, {"q": 2}, {"q": 3}, {"q": 4}, {"q": 5}]},
       "questions": [
         { "number": 1, "text": "Address: 27 ________ Road, Kingsbridge", "answer": "Fenwick" },
         { "number": 2, "text": "Postcode: ________", "answer": "KB4 7TL", "acceptedAnswers": [ "KB4 7TL", "KB47TL" ] },
@@ -96,6 +97,7 @@
       "endNumber": 10,
       "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
       "wordLimit": 1,
+      "layout": {"lines": [{"q": 6}, {"q": 7}, {"q": 8}, {"q": 9}, {"q": 10}]},
       "questions": [
         { "number": 6, "text": "Must first do a short swimming ________", "answer": "assessment" },
         { "number": 7, "text": "Coach's name: Mr ________", "answer": "Brennan" },

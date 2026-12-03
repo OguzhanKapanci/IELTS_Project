@@ -6,6 +6,9 @@ Her JSON bir Part'tır. "script" listesindeki öğeler sırayla işlenir:
     { "s": "rec", "text": "...", ... }  -> "speakers" içindeki konuşmacı okur
     { "pause": 30 }                     -> 30 saniye sessizlik (soruları okuma süresi)
 
+Dosyada "speed" varsa konuşma o hızda üretilir (yoksa 1.0). Test 6'dan itibaren 1.1:
+gerçek sınavdaki konuşma hızına (dakikada ~170 kelime) daha yakın.
+
 Çıktı: wwwroot + passage.audioPath  (örn. wwwroot/audio/listening/test01/part1.mp3)
 
 Her replik ses + metin + hıza göre önbelleğe alınır (tools/tts/out/cache).
@@ -32,7 +35,7 @@ CACHE = HERE / "out" / "cache"
 SAMPLE_RATE = 24000
 GAP_SAME_SPEAKER = 0.6   # aynı kişi yeni paragrafa geçerken
 GAP_TURN = 0.45          # konuşmacı değişirken
-SPEED = 1.0
+DEFAULT_SPEED = 1.0
 
 _kokoro = None
 
@@ -47,13 +50,17 @@ def kokoro():
     return _kokoro
 
 
-def speak(text: str, voice: str, lang: str) -> np.ndarray:
-    key = hashlib.sha1(f"{voice}|{lang}|{SPEED}|{text}".encode("utf-8")).hexdigest()
+def cache_key(text: str, voice: str, lang: str, speed: float) -> str:
+    return hashlib.sha1(f"{voice}|{lang}|{speed}|{text}".encode("utf-8")).hexdigest()
+
+
+def speak(text: str, voice: str, lang: str, speed: float) -> np.ndarray:
+    key = cache_key(text, voice, lang, speed)
     path = CACHE / f"{key}.npy"
     if path.exists():
         return np.load(path)
 
-    samples, sr = kokoro().create(text, voice=voice, speed=SPEED, lang=lang)
+    samples, sr = kokoro().create(text, voice=voice, speed=speed, lang=lang)
     if sr != SAMPLE_RATE:
         raise RuntimeError(f"Beklenmeyen örnekleme hızı: {sr}")
     samples = samples.astype(np.float32)
@@ -81,6 +88,7 @@ def check_question_tags(data: dict, file: Path) -> None:
 def build(file: Path) -> float:
     data = json.loads(file.read_text(encoding="utf-8"))
     speakers = data["speakers"]
+    speed = float(data.get("speed", DEFAULT_SPEED))
     out_path = ROOT / "wwwroot" / data["passage"]["audioPath"].lstrip("/")
 
     print(f"\n{file.name} -> {out_path.relative_to(ROOT)}")
@@ -105,8 +113,8 @@ def build(file: Path) -> float:
         if prev_speaker is not None:
             parts.append(silence(GAP_SAME_SPEAKER if prev_speaker == speaker_id else GAP_TURN))
 
-        key_exists = (CACHE / (hashlib.sha1(f"{spk['voice']}|{spk['lang']}|{SPEED}|{text}".encode("utf-8")).hexdigest() + ".npy")).exists()
-        parts.append(speak(text, spk["voice"], spk["lang"]))
+        key_exists = (CACHE / (cache_key(text, spk["voice"], spk["lang"], speed) + ".npy")).exists()
+        parts.append(speak(text, spk["voice"], spk["lang"], speed))
         cached += key_exists
         generated += not key_exists
         prev_speaker = speaker_id

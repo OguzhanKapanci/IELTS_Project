@@ -1,0 +1,267 @@
+{
+  "test": {
+    "title": "Listening Test 6",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 4,
+    "title": "Lecture: the history of ice houses",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test06/part4.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "lecturer": {
+      "name": "Lecturer",
+      "voice": "bf_isabella",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear part of a lecture about the history of storing ice before refrigerators were invented. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lecturer",
+      "text": "Today I'd like to look at something most of us never think about: how people kept things cold before the invention of the refrigerator. For thousands of years, the answer was ice that had been collected in winter and stored until the summer, and the building used to store it was known as an ice house."
+    },
+    {
+      "s": "lecturer",
+      "text": "The idea is surprisingly old. Records from ancient Persia describe enormous structures called yakhchals, which were tall domes built from a special mortar. This contained sand, clay, egg whites and even goat hair, and it was extremely resistant to heat. In China, there are descriptions of ice pits dug into the ground more than three thousand years ago."
+    },
+    {
+      "s": "lecturer",
+      "text": "In Europe, ice houses became fashionable much later, in the seventeenth and eighteenth centuries. At first they were a luxury for the very rich. A large country estate would have its own ice house, usually hidden away in the trees, because shade was essential. The ice itself was mainly used for chilling drinks and making desserts, which allowed the owner to impress guests at dinner parties.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So how did they actually work? The typical design was a deep pit, often egg-shaped, lined with brick, with a domed roof above ground. The most important feature was at the bottom. There had to be a drain, because if the ice sat in its own meltwater, it would disappear very quickly. Builders often placed the ice house on the side of a hill so that the water could run away naturally.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The ice was packed in layers, and between each layer the workers spread straw. This acted as insulation and also stopped the blocks from freezing together into one solid mass, which would have been impossible to break up. Some owners used sawdust instead, once it became cheap and easy to obtain from timber mills.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Where did the ice come from? In most cases it was cut from a nearby lake or pond in the coldest weeks of winter. Estate workers would go out onto the ice with saws and cut it into blocks. It was cold and dangerous work, and accidents were common. In a mild winter, of course, there might be no ice at all, and the estate would have to manage without.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "This uncertainty is one reason why the trade in ice grew so rapidly in the nineteenth century. The key figure here is an American businessman called Frederic Tudor. In 1806 he shipped a cargo of ice from Boston to the Caribbean island of Martinique. People laughed at him, and the first voyage lost money, because much of the ice melted and the local people had no idea what to do with it. But Tudor kept experimenting, and over the next thirty years he built up a huge business. His ships eventually carried ice as far as India, a journey of four months.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Tudor's success depended on two things. One was better insulation on the ships. The other was a new tool, a kind of plough pulled by horses, which cut grooves across the frozen lake. This meant ice could be harvested in regular blocks, all the same size, which made it far easier to pack and to sell.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "By the middle of the century, ice was no longer a luxury. In cities like London, ordinary households could buy it from an iceman who delivered it door to door. People kept it in an ice box, a wooden cupboard lined with metal. And for the first time, food such as fish and meat could be transported long distances without being salted or smoked first. This had an enormous effect on people's diet.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "However, natural ice had a serious drawback, which was that it was often dirty. Lakes near growing cities were increasingly polluted, and doctors began to warn that ice could spread disease. As a result, by the end of the century many people preferred ice made in factories using machines, even though it was more expensive.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Eventually, of course, the electric refrigerator made the whole system unnecessary, and most ice houses were abandoned. Many have collapsed or been filled in. But a surprising number survive, and some have found new uses. Because they're dark, cool and undisturbed, several in Britain have become important places for bats to spend the winter, and they're now protected for that reason.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "There's also been some renewed interest from architects. In hot countries, a few designers are looking again at the Persian yakhchal, to see whether its shape and materials could help keep modern buildings cool without using electricity. And that's a reminder that old technologies sometimes have something to teach us about the future.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Ice houses",
+        "lines": [
+          {
+            "h": "Early history"
+          },
+          {
+            "t": "Persian yakhchals: domes made of a heat-resistant mortar"
+          },
+          {
+            "t": "Chinese ice pits: over 3,000 years old"
+          },
+          {
+            "h": "Ice houses in Europe (17th–18th centuries)"
+          },
+          {
+            "t": "built on country estates, usually among trees"
+          },
+          {
+            "q": 31
+          },
+          {
+            "h": "Design"
+          },
+          {
+            "t": "a deep, brick-lined pit with a domed roof"
+          },
+          {
+            "q": 32
+          },
+          {
+            "q": 33
+          },
+          {
+            "t": "sawdust was used later instead",
+            "indent": 1
+          },
+          {
+            "q": 34
+          },
+          {
+            "h": "The ice trade"
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "q": 37
+          },
+          {
+            "q": 38
+          },
+          {
+            "h": "Ice houses today"
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "ice was mainly used for drinks and ________",
+          "answer": "desserts",
+          "acceptedAnswers": [
+            "desserts",
+            "dessert"
+          ]
+        },
+        {
+          "number": 32,
+          "text": "a ________ at the bottom was essential",
+          "answer": "drain"
+        },
+        {
+          "number": 33,
+          "text": "layers of ice were separated with ________",
+          "answer": "straw"
+        },
+        {
+          "number": 34,
+          "text": "ice was cut from a lake or ________ in winter",
+          "answer": "pond"
+        },
+        {
+          "number": 35,
+          "text": "Frederic Tudor's first cargo of ice went to the ________ in 1806",
+          "answer": "Caribbean"
+        },
+        {
+          "number": 36,
+          "text": "a horse-drawn ________ made it possible to cut regular blocks",
+          "answer": "plough",
+          "acceptedAnswers": [
+            "plough",
+            "plow"
+          ]
+        },
+        {
+          "number": 37,
+          "text": "fish and meat could travel long distances, which changed people's ________",
+          "answer": "diet"
+        },
+        {
+          "number": 38,
+          "text": "natural ice was often ________, so factory ice became popular",
+          "answer": "dirty"
+        },
+        {
+          "number": 39,
+          "text": "some old ice houses are now protected because ________ live in them in winter",
+          "answer": "bats"
+        },
+        {
+          "number": 40,
+          "text": "________ are studying the yakhchal to cool modern buildings",
+          "answer": "architects",
+          "acceptedAnswers": [
+            "architects",
+            "designers"
+          ]
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}
