@@ -1,0 +1,59 @@
+{
+  "test": {
+    "title": "Writing Test 7",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The bar chart below shows the percentage of men and women in one country who did five types of voluntary work in 2022.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "bar",
+      "title": "Participation in voluntary work by type, 2022",
+      "yLabel": "% of adults",
+      "categories": [
+        "Sports clubs",
+        "Health and care",
+        "Education",
+        "Environment",
+        "Animal welfare"
+      ],
+      "series": [
+        {
+          "name": "Men",
+          "values": [
+            19,
+            7,
+            9,
+            12,
+            4
+          ]
+        },
+        {
+          "name": "Women",
+          "values": [
+            11,
+            15,
+            14,
+            10,
+            8
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

@@ -1,0 +1,73 @@
+{
+  "test": {
+    "title": "Writing Test 6",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The line graph below shows the number of visitors to three museums in the city of Harlow between 2004 and 2024.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "line",
+      "title": "Annual visitors to three museums in Harlow, 2004–2024",
+      "yLabel": "Visitors (thousands)",
+      "categories": [
+        "2004",
+        "2008",
+        "2012",
+        "2016",
+        "2020",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "Science Museum",
+          "values": [
+            320,
+            365,
+            410,
+            455,
+            180,
+            470
+          ]
+        },
+        {
+          "name": "History Museum",
+          "values": [
+            410,
+            395,
+            370,
+            340,
+            120,
+            300
+          ]
+        },
+        {
+          "name": "Art Gallery",
+          "values": [
+            150,
+            160,
+            210,
+            290,
+            95,
+            360
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

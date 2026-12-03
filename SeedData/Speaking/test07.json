@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 7",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 7",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Emma",
+    "part1": {
+      "topics": [
+        {
+          "name": "Clothes",
+          "intro": "Let's talk about clothes.",
+          "questions": [
+            "What kind of clothes do you usually wear?",
+            "Do you prefer comfortable clothes or fashionable ones?",
+            "How often do you buy new clothes?",
+            "Have your tastes in clothes changed since you were younger?"
+          ]
+        },
+        {
+          "name": "Holidays",
+          "intro": "Now let's talk about holidays.",
+          "questions": [
+            "Where did you go on your last holiday?",
+            "Do you prefer relaxing holidays or busy ones?",
+            "Do you like to plan your holidays carefully?"
+          ]
+        },
+        {
+          "name": "Noise",
+          "intro": "Let's move on to talk about noise.",
+          "questions": [
+            "Is the area where you live noisy or quiet?",
+            "What kinds of noise do you find annoying?",
+            "Do you like to listen to music while you work or study?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a piece of advice you received that was useful.",
+      "points": [
+        "who gave you the advice",
+        "when you received it",
+        "what the advice was"
+      ],
+      "ending": "and explain why this advice was useful to you.",
+      "roundingOff": "Do you often ask other people for advice?"
+    },
+    "part3": {
+      "theme": "giving advice and making decisions",
+      "questions": [
+        "Who do young people usually ask for advice in your country?",
+        "Is it better to get advice from friends or from family members?",
+        "Why do some people find it difficult to take advice?",
+        "Should people pay for advice from professionals such as financial advisers?",
+        "Do you think young people today make important decisions too early?",
+        "How has the internet changed the way people make decisions?",
+        "Is it a good idea to follow advice from people on social media?",
+        "Should schools teach students how to make good decisions?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

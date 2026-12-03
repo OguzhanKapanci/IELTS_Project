@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 6",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 6",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Emma",
+    "part1": {
+      "topics": [
+        {
+          "name": "Reading",
+          "intro": "Let's talk about reading.",
+          "questions": [
+            "Do you enjoy reading?",
+            "What kinds of things do you usually read?",
+            "Do you prefer reading on paper or on a screen?",
+            "Did you read a lot when you were a child?"
+          ]
+        },
+        {
+          "name": "Friends",
+          "intro": "Now let's talk about friends.",
+          "questions": [
+            "How often do you see your friends?",
+            "What do you usually do together?",
+            "Is it easy for you to make new friends?"
+          ]
+        },
+        {
+          "name": "Being on time",
+          "intro": "Let's move on to talk about being on time.",
+          "questions": [
+            "Are you usually on time?",
+            "How do you feel when other people are late?",
+            "Is being on time important in your culture?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a book you read that you found interesting.",
+      "points": [
+        "what the book was",
+        "when you read it",
+        "what it was about"
+      ],
+      "ending": "and explain why you found it interesting.",
+      "roundingOff": "Would you recommend this book to other people?"
+    },
+    "part3": {
+      "theme": "reading habits and books in the digital age",
+      "questions": [
+        "Why do some people read a lot while others hardly read at all?",
+        "How can parents encourage children to read more?",
+        "Do you think people read less now than in the past?",
+        "What are the advantages of reading books compared with watching films?",
+        "Will printed books disappear in the future?",
+        "Should public libraries still be funded by the government?",
+        "How has the internet changed the way people find information?",
+        "Do you think the news people read online is reliable?"
+      ]
+    }
+  },
+  "questionGroups": []
+}
