@@ -99,6 +99,28 @@
         return answered;
     }
 
+    // ---------- Birden fazla seçimli sorular (Choose TWO letters) ----------
+    // Seçilen harfler alfabetik sırayla soru numaralarının gizli alanlarına yazılır; sınırdan fazlası seçilemez.
+    const multis = Array.from(form.querySelectorAll('.q-multi'));
+
+    function syncMulti(block) {
+        const hidden = Array.from(block.querySelectorAll('input[type=hidden][data-number]'));
+        const boxes = Array.from(block.querySelectorAll('input[type=checkbox]'));
+        const picked = boxes.filter(b => b.checked).map(b => b.value).sort();
+        hidden.forEach((h, i) => { h.value = picked[i] || ''; });
+        for (const b of boxes) b.disabled = !b.checked && picked.length >= hidden.length;
+    }
+
+    function restoreMulti(block) {
+        const values = Array.from(block.querySelectorAll('input[type=hidden][data-number]')).map(h => h.value).filter(Boolean);
+        for (const b of block.querySelectorAll('input[type=checkbox]')) b.checked = values.includes(b.value);
+        syncMulti(block);
+    }
+
+    for (const block of multis) {
+        block.addEventListener('change', e => { if (e.target.type === 'checkbox') syncMulti(block); });
+    }
+
     form.addEventListener('input', () => { save(); refreshNav(); });
     form.addEventListener('change', () => { save(); refreshNav(); });
 
@@ -117,7 +139,8 @@
         for (const b of navButtons) b.classList.toggle('is-current', b === btn);
         for (const q of document.querySelectorAll('.q.is-current')) q.classList.remove('is-current');
 
-        const q = document.getElementById('q-' + number);
+        let q = document.getElementById('q-' + number);
+        if (q && q.classList.contains('q-anchor')) q = q.closest('.q');
         if (q) {
             q.classList.add('is-current');
             q.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
@@ -218,6 +241,7 @@
 
     // ---------- Başlangıç ----------
     restore();
+    multis.forEach(restoreMulti);
     refreshNav();
     goTo(numbers[0], false);
 

@@ -18,7 +18,7 @@
         <p class="q-instr">@g.Instructions</p>
 
         @* Eşleştirme: seçenekler bir kez kutuda listelenir, her soruda sadece harf seçilir *@
-        @if (g.OptionList.Count > 0)
+        @if (g.OptionList.Count > 0 && g.Type != QuestionType.ChooseMultiple)
         {
             <dl class="q-box">
                 @foreach (var o in g.OptionList)
@@ -31,7 +31,38 @@
             </dl>
         }
 
-        @foreach (var q in g.Questions)
+        @if (g.Type == QuestionType.ChooseMultiple && g.Questions.Count > 0)
+        {
+            @* Choose TWO letters: tek soru kökü, onay kutuları; seçilen harfler sırayla gizli alanlara yazılır (exam.js) *@
+            var first = g.Questions[0];
+            <div class="q q-multi" id="q-@first.Number" data-number="@first.Number">
+                <span class="q-num q-num-range">@g.StartNumber–@g.EndNumber</span>
+                <div class="q-body">
+                    <p class="q-text">@first.Text</p>
+                    <div class="q-mc" role="group" aria-label="Questions @g.StartNumber–@g.EndNumber">
+                        @foreach (var o in g.OptionList)
+                        {
+                            <label class="q-mc-option">
+                                <input type="checkbox" value="@o.Key" />
+                                <span class="q-mc-key">@o.Key</span>
+                                <span class="q-mc-text">@o.Text</span>
+                            </label>
+                        }
+                    </div>
+                    @foreach (var q in g.Questions)
+                    {
+                        <input type="hidden" name="answers[@q.Id]" data-number="@q.Number" />
+                        if (q.Number != first.Number)
+                        {
+                            <span class="q-anchor" id="q-@q.Number"></span>
+                        }
+                    }
+                </div>
+            </div>
+        }
+        else
+        {
+        foreach (var q in g.Questions)
         {
             var name = $"answers[{q.Id}]";
             var inputId = $"q{q.Number}";
@@ -102,6 +133,7 @@
                     </div>
                 }
             </div>
+        }
         }
     </div>
 }

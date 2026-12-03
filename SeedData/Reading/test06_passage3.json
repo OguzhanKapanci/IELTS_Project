@@ -1,0 +1,285 @@
+{
+  "test": {
+    "title": "Academic Reading Test 6",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "What Makes an Expert?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Few ideas about human achievement have spread as widely as the claim that almost anyone can become world-class at almost anything, provided they practise enough. Its scientific roots lie in a 1993 study by the psychologist K. Anders Ericsson and his colleagues, who asked violin students at a music academy in Berlin to estimate how many hours they had practised since childhood. The students whom their teachers judged to be the most accomplished had accumulated, on average, around 10,000 hours of solitary practice by the age of twenty – considerably more than their less successful classmates."
+      },
+      {
+        "label": "",
+        "text": "The finding reached a mass audience in 2008, when the journalist Malcolm Gladwell described a '10,000-hour rule' in his best-selling book Outliers. In popular culture, the figure quickly hardened into a kind of threshold: practise for 10,000 hours, the reasoning went, and expertise will inevitably follow. Ericsson himself was uncomfortable with this interpretation. The number, he pointed out, was simply an average for one particular group of musicians; it was not a fixed requirement, and in some fields people had reached international level in far less time, while in others they had needed much longer."
+      },
+      {
+        "label": "",
+        "text": "More importantly, Ericsson argued that the amount of practice mattered less than its quality. What distinguished the best performers was not merely the time they had spent playing, but what he called 'deliberate practice': activity designed specifically to improve performance, usually under the guidance of a teacher, focused on weaknesses rather than strengths, and accompanied by immediate feedback. Such practice, he acknowledged, is rarely enjoyable. Playing pieces that one already knows well is pleasant; repeating a difficult passage slowly, again and again, until the errors disappear is not. Ericsson also stressed that such practice gradually builds detailed mental representations – internal models of what good performance looks, sounds and feels like – which allow experts to monitor and correct their own work."
+      },
+      {
+        "label": "",
+        "text": "For two decades, this view dominated research on expertise. Yet critics increasingly questioned whether practice could explain as much as its supporters claimed. In 2014, a team led by the psychologist Brooke Macnamara combined the results of 88 earlier studies covering music, games, sport, education and professional work. They found that deliberate practice accounted for roughly a quarter of the differences in performance between individuals in games such as chess, around a fifth in music and slightly less in sport. In education, the figure fell to just 4 per cent, and in professional fields it was below 1 per cent. The authors offered a possible explanation for these differences: in highly structured activities such as chess or classical music, the rules are stable and effective training methods are well established, whereas in many professions the demands change constantly and there is no agreed way to practise."
+      },
+      {
+        "label": "",
+        "text": "Research on chess players reveals a similar pattern. Fernand Gobet and Guillermo Campitelli found that the time players needed to reach master level varied enormously: some achieved it after roughly 3,000 hours of serious study, whereas others had still not reached it after more than 25,000. Clearly, hours alone could not account for such a difference. The same research also found that players who had begun competing seriously at an early age were more likely to become masters, even when the total amount of practice was taken into account."
+      },
+      {
+        "label": "",
+        "text": "What else, then, contributes to expert performance? Researchers have pointed to factors such as the age at which training begins, the capacity of working memory, personality traits such as conscientiousness and, in some activities, physical characteristics that cannot be altered by training. A basketball player's height is the most obvious example, but there are subtler ones. Studies of twins suggest that the inclination to practise in the first place may itself be partly inherited, which makes it extremely difficult to separate the effects of practice from those of underlying ability. Others emphasise the role of opportunity: a gifted child without access to good teachers, suitable equipment or sufficient time to train is unlikely to fulfil that potential, however determined he or she may be."
+      },
+      {
+        "label": "",
+        "text": "None of this means that practice is unimportant. Even the critics accept that nobody reaches the top of a demanding field without years of hard work; the disagreement is about whether practice is sufficient as well as necessary. In my view, the debate has too often been framed in simple, all-or-nothing terms. The question that matters for most people is not whether they could become the next world chess champion, but how they can become better at something they care about; and here, the principles of deliberate practice – clear goals, expert guidance and honest feedback – remain extremely valuable."
+      },
+      {
+        "label": "",
+        "text": "The popular version of the 10,000-hour rule did, however, have one unfortunate consequence. By implying that natural differences between people are irrelevant, it encouraged some to blame themselves when years of effort failed to produce exceptional results. A more realistic message would be that practice will make almost anyone better, but it will not make everyone equally good. Accepting this need not be discouraging. It simply allows people to set goals that reflect both their efforts and their circumstances, and to value progress for its own sake rather than only in comparison with others."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 31,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "What were the violin students in Ericsson's study asked to do?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "estimate how much they had practised since they were young"
+            },
+            {
+              "key": "B",
+              "text": "perform in front of a panel of teachers"
+            },
+            {
+              "key": "C",
+              "text": "keep a daily record of their practice"
+            },
+            {
+              "key": "D",
+              "text": "compare their own playing with that of their classmates"
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "What was Ericsson's opinion of the '10,000-hour rule'?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It underestimated the time needed to become an expert."
+            },
+            {
+              "key": "B",
+              "text": "It was based on research he had carried out later."
+            },
+            {
+              "key": "C",
+              "text": "It wrongly treated an average figure as a requirement."
+            },
+            {
+              "key": "D",
+              "text": "It was only relevant to young musicians."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "According to the writer, what is true of deliberate practice?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is most effective without a teacher."
+            },
+            {
+              "key": "B",
+              "text": "It is often unpleasant for the person doing it."
+            },
+            {
+              "key": "C",
+              "text": "It concentrates on a performer's strongest skills."
+            },
+            {
+              "key": "D",
+              "text": "It is mainly suitable for beginners."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "Macnamara's study found that deliberate practice",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "explained most of the differences between chess players."
+            },
+            {
+              "key": "B",
+              "text": "was more important in sport than in music."
+            },
+            {
+              "key": "C",
+              "text": "had been studied mainly in the field of education."
+            },
+            {
+              "key": "D",
+              "text": "had the least influence on performance in professional work."
+            }
+          ]
+        },
+        {
+          "number": 31,
+          "text": "What did the research by Gobet and Campitelli show?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "The time needed to become a chess master differs greatly from person to person."
+            },
+            {
+              "key": "B",
+              "text": "Most players become masters after about 25,000 hours of study."
+            },
+            {
+              "key": "C",
+              "text": "Players who start young need fewer hours to become masters."
+            },
+            {
+              "key": "D",
+              "text": "Studying alone is more effective than playing against opponents."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 32,
+      "endNumber": 35,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
+          "text": "Ericsson welcomed the way his findings were interpreted in popular culture.",
+          "answer": "NO"
+        },
+        {
+          "number": 33,
+          "text": "Studies of twins are the most reliable way of investigating the causes of expertise.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 34,
+          "text": "The debate about practice has often been presented in an overly simple way.",
+          "answer": "YES"
+        },
+        {
+          "number": 35,
+          "text": "The popular version of the 10,000-hour rule caused some people to blame themselves unfairly.",
+          "answer": "YES"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Complete the summary using the list of words, A–I, below. Write the correct letter, A–I.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "weaknesses"
+        },
+        {
+          "key": "B",
+          "text": "feedback"
+        },
+        {
+          "key": "C",
+          "text": "memory"
+        },
+        {
+          "key": "D",
+          "text": "physical"
+        },
+        {
+          "key": "E",
+          "text": "better"
+        },
+        {
+          "key": "F",
+          "text": "strengths"
+        },
+        {
+          "key": "G",
+          "text": "motivation"
+        },
+        {
+          "key": "H",
+          "text": "famous"
+        },
+        {
+          "key": "I",
+          "text": "competition"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "Ericsson believed that improvement comes from deliberate practice, which targets a performer's ________ ...",
+          "answer": "A"
+        },
+        {
+          "number": 37,
+          "text": "... and gives them immediate ________.",
+          "answer": "B"
+        },
+        {
+          "number": 38,
+          "text": "Later research suggested that other factors also matter, such as the age at which training starts, working ________ and personality.",
+          "answer": "C"
+        },
+        {
+          "number": 39,
+          "text": "In some activities, ________ characteristics that training cannot change are also important.",
+          "answer": "D"
+        },
+        {
+          "number": 40,
+          "text": "The writer concludes that practice makes almost everyone ________, although not equally good.",
+          "answer": "E"
+        }
+      ]
+    }
+  ]
+}

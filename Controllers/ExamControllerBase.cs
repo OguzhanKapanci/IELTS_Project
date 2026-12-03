@@ -216,25 +216,38 @@ namespace IELTS_Project.Controllers
             attempt.DraftJson = null;
 
             var questions = await Db.Questions
+                .Include(q => q.QuestionGroup)
                 .Where(q => q.QuestionGroup.ExamPassage.ExamTestId == attempt.ExamTestId)
                 .ToListAsync();
 
             var score = 0;
-            foreach (var q in questions)
+            foreach (var group in questions.GroupBy(q => q.QuestionGroupId))
             {
-                answers.TryGetValue(q.Id, out var given);
-                given = given?.Trim();
-                if (given?.Length > 500) given = given[..500];
+                var groupQuestions = group.OrderBy(q => q.Number).ToList();
 
-                var correct = BandScoring.IsCorrect(given, q.Answer, q.AcceptedAnswersJson);
-                if (correct) score++;
+                // Choose TWO letters: cevapların sırası önemsiz, doğru harflerin her biri bir puan
+                var unusedLetters = groupQuestions[0].QuestionGroup.Type == QuestionType.ChooseMultiple
+                    ? groupQuestions.Select(q => q.Answer.Trim().ToUpperInvariant()).ToList()
+                    : null;
 
-                attempt.Answers.Add(new AttemptAnswer
+                foreach (var q in groupQuestions)
                 {
-                    QuestionId = q.Id,
-                    UserAnswer = string.IsNullOrEmpty(given) ? null : given,
-                    IsCorrect = correct
-                });
+                    answers.TryGetValue(q.Id, out var given);
+                    given = given?.Trim();
+                    if (given?.Length > 500) given = given[..500];
+
+                    var correct = unusedLetters != null
+                        ? !string.IsNullOrEmpty(given) && unusedLetters.Remove(given.ToUpperInvariant())
+                        : BandScoring.IsCorrect(given, q.Answer, q.AcceptedAnswersJson);
+                    if (correct) score++;
+
+                    attempt.Answers.Add(new AttemptAnswer
+                    {
+                        QuestionId = q.Id,
+                        UserAnswer = string.IsNullOrEmpty(given) ? null : given,
+                        IsCorrect = correct
+                    });
+                }
             }
 
             attempt.Score = score;
@@ -288,12 +301,15 @@ namespace IELTS_Project.Controllers
                     Title = p.Title,
                     Transcript = Skill == ExamSkill.Listening ? Parse<List<TranscriptLineVm>>(p.ContentJson) ?? new() : new(),
                     Rows = p.QuestionGroups
-                        .SelectMany(g => g.Questions)
-                        .OrderBy(q => q.Number)
-                        .Select(q =>
+                        .SelectMany(g => g.Questions.Select(q => (Group: g, Question: q)))
+                        .OrderBy(x => x.Question.Number)
+                        .Select(x =>
                         {
-                            byQuestion.TryGetValue(q.Id, out var a);
-                            return new ResultRowVm(q.Number, q.Text, a?.UserAnswer, CorrectAnswerText(q), a?.IsCorrect ?? false);
+                            byQuestion.TryGetValue(x.Question.Id, out var a);
+                            var correctText = x.Group.Type == QuestionType.ChooseMultiple
+                                ? string.Join(", ", x.Group.Questions.Select(n => n.Answer).OrderBy(n => n)) + " (sıra önemsiz)"
+                                : CorrectAnswerText(x.Question);
+                            return new ResultRowVm(x.Question.Number, x.Question.Text, a?.UserAnswer, correctText, a?.IsCorrect ?? false);
                         })
                         .ToList()
                 }).ToList()

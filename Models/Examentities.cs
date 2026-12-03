@@ -19,7 +19,8 @@ namespace IELTS_Project.Models
         MultipleChoice,
         SentenceCompletion,
         SummaryCompletion,
-        ShortAnswer
+        ShortAnswer,
+        ChooseMultiple
     }
 
     // Bir sınav: örn. "Academic Reading Practice Test 1"

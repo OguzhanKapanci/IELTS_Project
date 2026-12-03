@@ -1,0 +1,151 @@
+{
+  "test": {
+    "title": "Academic Reading Test 6",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Keepers of the Light",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "For more than two thousand years, people living along dangerous coastlines have tried to warn ships away from rocks with fire. The most celebrated early example, the Pharos of Alexandria, was completed in the third century BCE and is thought to have stood well over 100 metres tall. Ancient writers claimed that its light could be seen from 50 kilometres out at sea, although modern historians treat this figure with considerable caution, since a wood fire burning at the top of a tower would have been difficult to make out at such a distance, even on a perfectly clear night."
+      },
+      {
+        "label": "",
+        "text": "For many centuries afterwards, the technology of lighthouses changed remarkably little. Most towers burned wood or coal in open iron baskets and, later, candles or oil lamps placed behind simple glass windows. The results were frequently disappointing. Smoke blackened the glass, the light that reached the sea was weak, and in stormy weather keepers struggled to keep the flames alight at all. In 1698, the first lighthouse on the Eddystone Rocks, some fourteen miles off the English port of Plymouth, was lit with nothing more powerful than candles. It survived for only five years before an exceptionally violent storm swept away both the tower and its designer, who had gone out to carry out repairs."
+      },
+      {
+        "label": "",
+        "text": "The first genuine breakthrough came in the 1780s, when the Swiss scientist Aimé Argand designed an oil lamp with a hollow, circular wick surrounded by a glass chimney. Because air was drawn through the centre of the flame as well as around its outer edge, the fuel burned more completely, so the lamp was several times brighter than earlier designs and produced far less smoke. Lighthouse authorities soon combined Argand's lamp with curved metal reflectors, which collected light that would otherwise have been wasted and directed it out to sea in a concentrated beam."
+      },
+      {
+        "label": "",
+        "text": "Reflectors, however, absorbed a considerable share of the light that struck them, and they had to be polished constantly to remain effective. The solution came from France. In 1822, the physicist Augustin Fresnel demonstrated a new kind of lens made of many separate rings of glass, each shaped so that it would bend light in the same direction. Because the lens was assembled in sections rather than ground from a single thick block, it was much lighter and thinner than a conventional lens of the same size, yet it could gather almost all of the light from a lamp and send it out in a narrow, intense beam. Fresnel lenses were later classified into 'orders' according to their size. The largest, the first-order lens, was taller than a person and was reserved for major coastal lights, while the smaller orders were installed in harbours and on rivers. The innovation was adopted with remarkable speed, and within a few decades Fresnel lenses had been installed in lighthouses throughout Europe and North America."
+      },
+      {
+        "label": "",
+        "text": "As the number of lighthouses grew, a new difficulty emerged: sailors needed to know not only that they were close to land, but precisely which light they were looking at. Authorities therefore gave every lighthouse its own distinctive 'character'. Some lights flashed at fixed intervals, others were coloured red or green by tinted glass, and many lenses turned slowly while floating on a bath of liquid mercury, which allowed a structure weighing several tonnes to rotate with very little friction. A ship's navigator could identify a particular lighthouse by timing its flashes and comparing them with a printed list issued to every vessel."
+      },
+      {
+        "label": "",
+        "text": "Life for the keepers who maintained these lights was demanding. Their principal duty was to ensure that the lamp never went out between sunset and sunrise, which meant trimming wicks, winding the clockwork mechanism that turned the lens and removing soot from the glass, often several times a night. On isolated rock stations, keepers normally worked in teams of three, so that one of them could be on leave on the mainland while the other two shared the night watches. Supplies arrived by boat, and in prolonged bad weather a crew could be cut off for weeks. Despite these hardships, many keepers remained in the service for decades, and in some families the occupation was handed down from one generation to the next."
+      },
+      {
+        "label": "",
+        "text": "From the early twentieth century, electricity gradually replaced oil, and automatic equipment began to take over the keepers' tasks. Light-sensitive switches turned lamps on at dusk, and backup systems came into operation if a bulb failed. In the United Kingdom, the last resident keepers left their posts in 1998, and the remaining lights are now monitored remotely from a central control room. Automation dramatically reduced operating costs, although many former keepers insisted that machines could never replace human vigilance during emergencies such as shipwrecks or sudden equipment failures. Many redundant lighthouses have since found new roles as museums, holiday accommodation or observatories for studying migrating birds."
+      },
+      {
+        "label": "",
+        "text": "When satellite navigation became widely available, some commentators predicted that lighthouses would soon disappear altogether. So far, this has not happened. Electronic systems can fail, and a visible light remains a simple and dependable way for sailors to confirm their position. Several countries have nevertheless reduced the number of lights they maintain, keeping only those that mark the most hazardous stretches of coastline."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 7,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "Modern historians accept ancient reports of the distance from which the Pharos could be seen.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 2,
+          "text": "The fuel used in early lighthouses sometimes reduced the effectiveness of the light.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 3,
+          "text": "The first Eddystone lighthouse was destroyed by fire.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 4,
+          "text": "Argand's lamp was first installed in a lighthouse in Switzerland.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 5,
+          "text": "Fresnel lenses weighed more than ordinary lenses of the same size.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 6,
+          "text": "The smaller orders of Fresnel lens were less expensive to manufacture.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 7,
+          "text": "Working in teams allowed keepers on rock stations to spend time away from the lighthouse.",
+          "answer": "TRUE"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 8,
+      "endNumber": 13,
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 8,
+          "text": "Argand's lamp: air passed through the ________ of the flame as well as around it",
+          "answer": "centre",
+          "acceptedAnswers": [
+            "centre",
+            "center"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Light from the lamp was focused into a beam by curved metal ________",
+          "answer": "reflectors",
+          "acceptedAnswers": [
+            "reflectors",
+            "reflector"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "To be recognised, each lighthouse was given its own ________",
+          "answer": "character"
+        },
+        {
+          "number": 11,
+          "text": "Heavy lenses floated on ________ so that they could turn easily",
+          "answer": "mercury"
+        },
+        {
+          "number": 12,
+          "text": "Navigators compared the timing of flashes with a printed ________",
+          "answer": "list"
+        },
+        {
+          "number": 13,
+          "text": "Keepers' duties included cleaning ________ off the glass",
+          "answer": "soot"
+        }
+      ]
+    }
+  ]
+}

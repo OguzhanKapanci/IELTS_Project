@@ -716,6 +716,18 @@ button {
 /* =========================================================
    Ortak soru tipleri: çoktan seçmeli (soruya özel şıklar) ve eşleştirme kutusu
    ========================================================= */
+/* Choose TWO letters: "23–24" iki numara aynı kutuda */
+.q-num-range {
+    width: auto;
+    min-width: 2.25rem;
+    padding: 0 .5rem;
+}
+
+.q-mc-option:has(input:disabled) {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
 .q-mc {
     display: flex;
     flex-direction: column;

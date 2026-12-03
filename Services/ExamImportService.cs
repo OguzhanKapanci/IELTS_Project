@@ -162,8 +162,17 @@ namespace IELTS_Project.Services
         {
             foreach (var g in dto.QuestionGroups)
             {
-                if (!TryParseType(g.Type, out _))
+                if (!TryParseType(g.Type, out var groupType))
                     throw new InvalidDataException($"Grup {g.Order}: bilinmeyen soru tipi '{g.Type}'.");
+
+                // "Choose TWO letters": seçenekler kutuda, her soru numarası farklı bir doğru harf
+                if (groupType == QuestionType.ChooseMultiple)
+                {
+                    if (g.OptionList is not { Count: > 2 })
+                        throw new InvalidDataException($"Grup {g.Order}: birden fazla seçimli soruda 'optionList' gerekli.");
+                    if (g.Questions.Select(q => q.Answer.ToUpperInvariant()).Distinct().Count() != g.Questions.Count)
+                        throw new InvalidDataException($"Grup {g.Order}: birden fazla seçimli soruda doğru harfler farklı olmalı.");
+                }
 
                 var expected = g.EndNumber - g.StartNumber + 1;
                 if (g.Questions.Count != expected)

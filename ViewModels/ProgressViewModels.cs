@@ -78,6 +78,7 @@ namespace IELTS_Project.ViewModels
             QuestionType.SentenceCompletion => "Boşluk doldurma (cümle, form, not)",
             QuestionType.SummaryCompletion => "Özet tamamlama",
             QuestionType.ShortAnswer => "Kısa cevap",
+            QuestionType.ChooseMultiple => "Birden fazla seçenek seçme",
             _ => t.ToString()
         };
     }

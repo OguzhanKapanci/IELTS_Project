@@ -1,0 +1,152 @@
+{
+  "test": {
+    "title": "Academic Reading Test 7",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "The Golden Spice",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Weight for weight, saffron is the most expensive spice in the world, regularly selling for several thousand dollars a kilogram. Its price is explained largely by the way in which it is produced. Saffron consists of the dried stigmas – the thread-like parts of the flower that collect pollen – of the saffron crocus, Crocus sativus. Each flower contains only three stigmas, and these must be removed by hand. Roughly 150,000 flowers are needed to produce a single kilogram of the finished spice, and picking that number of flowers alone can take around 40 hours of labour, before the even more painstaking work of separating the stigmas has begun."
+      },
+      {
+        "label": "",
+        "text": "The saffron crocus is unusual among cultivated plants in that it is unable to reproduce from seed. It is thought to have arisen thousands of years ago from a wild ancestor, probably somewhere in the eastern Mediterranean, and every saffron crocus grown today is effectively a clone of that original plant. Farmers propagate it by dividing the underground storage organs, known as corms, which multiply beneath the surface each year. Because all the plants are genetically identical, they share the same weaknesses, and a single fungal disease can spread rapidly through an entire region's crop. Scientists have recently sequenced the plant's genome in the hope of identifying wild relatives whose genes might eventually be used to improve its resistance to such infections."
+      },
+      {
+        "label": "",
+        "text": "Humans have valued saffron for at least three and a half thousand years. A wall painting discovered on the Greek island of Santorini, dating from around 1600 BCE, depicts young women gathering crocus flowers, and historians believe that the spice was then used as a dye and as a medicine as well as for flavouring food. Over the following centuries, saffron travelled along trade routes to Persia, India and China. Arab settlers introduced its cultivation to Spain in the tenth century, and by the late Middle Ages it was being grown as far north as England, where the market town of Saffron Walden in Essex took its name from the crop that had made it prosperous."
+      },
+      {
+        "label": "",
+        "text": "Today, the overwhelming majority of the world's saffron – around 90 per cent – comes from Iran, with considerably smaller quantities grown in Afghanistan, the Kashmir region of India, Spain, Greece and Morocco. The crocus thrives in a climate with hot, dry summers and cool winters, and it flowers in the autumn for only two or three weeks. During this brief season, entire families work from before dawn, since the flowers must be picked early in the day, before they open fully and before the heat of the sun can damage the delicate stigmas. Cultivation is extraordinarily labour-intensive, and in many producing regions the harvest provides valuable seasonal employment, particularly for women, who traditionally carry out most of the meticulous work of separating the stigmas."
+      },
+      {
+        "label": "",
+        "text": "Once harvested, the stigmas are dried, a process that is critical to the final quality of the spice. In Iran and Kashmir, they are traditionally dried slowly at room temperature, often spread on cloth in a shaded room, whereas Spanish producers usually toast them briefly over gentle heat, which gives the spice a distinctive, slightly smoky aroma. Whichever method is used, the threads lose around four-fifths of their weight. Properly dried saffron keeps well if stored in an airtight container away from light, but its colour and flavour deteriorate gradually, so cooks are generally advised to use it within two years of purchase."
+      },
+      {
+        "label": "",
+        "text": "Saffron's characteristic golden colour comes from a compound called crocin, which dissolves readily in water, while its bitter taste and its aroma are produced mainly by two other substances, picrocrocin and safranal. Because only a tiny quantity is needed to colour and flavour a dish, a single gram can be sufficient for a large family meal. This is one reason why, despite its price, saffron remains an essential ingredient in dishes such as Spanish paella, Italian risotto and a great many Persian rice recipes. Saffron has also been investigated for possible therapeutic properties, and several small clinical studies have examined its effects on mood, although researchers emphasise that larger and more rigorous trials are required before any firm conclusions can be drawn."
+      },
+      {
+        "label": "",
+        "text": "High prices have long encouraged fraud. In fifteenth-century Germany, merchants found guilty of mixing saffron with cheaper materials could be severely punished, and in at least one recorded case a trader was executed together with his adulterated goods. Modern fraud is less dramatic but remains widespread. Common methods include adding dyed fibres from other plants, the yellow parts of the same crocus flower, which have no flavour, or powdered spices such as turmeric. For this reason, experts generally recommend buying whole threads rather than powder, since adulteration is far harder to conceal when the spice is sold in its whole form."
+      },
+      {
+        "label": "",
+        "text": "Saffron's high value and modest water requirements have recently attracted the attention of farmers in new regions. Because the crocus needs relatively little irrigation compared with many other crops, agricultural researchers in several arid countries have promoted it as an alternative for smallholders facing increasingly severe water shortages. Whether such schemes succeed will depend, however, less on growing conditions than on access to reliable markets, since a farmer who cannot sell saffron at a fair price gains little from its reputation as the world's most valuable spice."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "Saffron is made from the part of the crocus flower that collects pollen.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 2,
+          "text": "Saffron crocuses can be grown from seeds collected after flowering.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 3,
+          "text": "The wall painting on Santorini shows saffron being used to dye cloth.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 4,
+          "text": "Saffron was cultivated in England before it was grown in Spain.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 5,
+          "text": "Saffron flowers are picked early in the day to protect the stigmas from damage.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 6,
+          "text": "Spanish saffron is generally considered to be of higher quality than Iranian saffron.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 13,
+      "instructions": "Complete the notes below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 7,
+          "text": "Flowers needed to produce 1 kg of saffron: approximately ________",
+          "answer": "150,000",
+          "acceptedAnswers": [
+            "150,000",
+            "150000",
+            "150 000"
+          ]
+        },
+        {
+          "number": 8,
+          "text": "New plants are obtained by dividing the ________",
+          "answer": "corms",
+          "acceptedAnswers": [
+            "corms",
+            "corm"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Country producing most of the world's saffron: ________",
+          "answer": "Iran"
+        },
+        {
+          "number": 10,
+          "text": "During drying, the threads lose about four-fifths of their ________",
+          "answer": "weight"
+        },
+        {
+          "number": 11,
+          "text": "The colour of saffron comes from a substance called ________",
+          "answer": "crocin"
+        },
+        {
+          "number": 12,
+          "text": "Fraud: the spice may be mixed with dyed plant fibres or powdered ________",
+          "answer": "turmeric"
+        },
+        {
+          "number": 13,
+          "text": "Experts advise buying whole threads rather than ________",
+          "answer": "powder"
+        }
+      ]
+    }
+  ]
+}

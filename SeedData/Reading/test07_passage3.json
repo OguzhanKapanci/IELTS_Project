@@ -1,0 +1,251 @@
+{
+  "test": {
+    "title": "Academic Reading Test 7",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Does Language Shape Thought?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Do the languages we speak influence the way we think? The question is an old one, but it is most closely associated with the American linguist Benjamin Lee Whorf, who argued in the 1930s and 1940s that the structure of a language shapes how its speakers perceive and understand the world. His best-known example concerned the Hopi people of Arizona. According to Whorf, the Hopi language contained no words or grammatical forms that referred to time as a flowing, measurable quantity, and its speakers therefore conceived of time in a fundamentally different way from speakers of European languages."
+      },
+      {
+        "label": "",
+        "text": "Whorf's ideas were enormously influential, but they did not survive close examination. In 1983, the linguist Ekkehart Malotki published a study of the Hopi language running to almost seven hundred pages, which documented an elaborate system of tense-like forms and of words for units of time, including days, seasons and parts of the day. Malotki's work was widely interpreted as a decisive refutation of Whorf's most famous example. By then, many researchers had concluded that the strong version of Whorf's hypothesis – the claim that language determines what we are able to think – was simply mistaken. After all, people regularly have thoughts that they struggle to put into words, and translation between languages, however difficult, is clearly possible."
+      },
+      {
+        "label": "",
+        "text": "For several decades, the subject was largely abandoned. It returned in the 1990s, when researchers began to investigate a weaker claim: not that language determines thought, but that it may influence certain habits of attention and memory. Crucially, these researchers replaced anecdote with controlled experiments, typically comparing speakers of different languages as they performed identical tasks. Many of these tasks were designed so that participants did not need to speak at all, which made it possible to ask whether language affects thinking even when it is not being used to communicate."
+      },
+      {
+        "label": "",
+        "text": "Some of the most striking evidence comes from studies of spatial language. English speakers usually describe locations relative to their own bodies: the cup is to the left of the plate. Speakers of Guugu Yimithirr, an Aboriginal language of north-eastern Australia, instead use compass directions, saying that the cup is to the north of the plate even when describing objects on a table directly in front of them. The linguist Stephen Levinson and his colleagues found that speakers of languages of this kind keep track of their orientation with remarkable accuracy and, when asked to rearrange objects after being turned round, tend to preserve the objects' compass positions rather than their positions relative to the body. Such findings are difficult to explain without assuming that the habitual use of a particular kind of spatial description trains speakers to monitor their surroundings continuously."
+      },
+      {
+        "label": "",
+        "text": "Colour has provided another testing ground. Russian, unlike English, has two separate basic words for light blue (goluboy) and dark blue (siniy). In a 2007 experiment, Jonathan Winawer and his colleagues showed Russian and English speakers sets of blue squares and asked them to indicate which two were identical. Russian speakers responded faster when the colours fell on opposite sides of the boundary between goluboy and siniy, whereas English speakers showed no such advantage. Significantly, the Russian speakers' advantage disappeared when they were asked to repeat a string of numbers silently while carrying out the task, which suggests that the effect depended on language being actively used at that moment."
+      },
+      {
+        "label": "",
+        "text": "Not every reported effect has proved reliable, however. In 2001, the psychologist Lera Boroditsky reported that Mandarin speakers, whose language frequently describes time vertically – the following month is literally the 'down month' – answered questions about time more quickly after seeing images arranged vertically. Several later attempts to repeat the experiment failed to produce the same result, and the original finding is now generally treated with caution, although Boroditsky and others have since reported related effects using different methods. The episode illustrates a wider difficulty in psychology, where striking results published in prominent journals have sometimes proved surprisingly difficult to reproduce."
+      },
+      {
+        "label": "",
+        "text": "Numbers present perhaps the most contested case. The Pirahã people of the Amazon speak a language that appears to have no words for exact quantities, only terms meaning roughly 'small amount' and 'larger amount'. When the psychologist Peter Gordon asked Pirahã speakers to match sets of objects, their performance declined sharply once the sets contained more than three items. Critics have argued, however, that the community's limited experience of counting in everyday life, rather than its language as such, may account for these results. Similar debates surround research with other communities whose languages lack precise number words, and the question of whether exact numerical thinking depends on language remains unresolved."
+      },
+      {
+        "label": "",
+        "text": "Where does this leave Whorf? In my view, the evidence now supports a modest but genuine version of his idea. Language does not imprison thought, and speakers of all languages share the same basic cognitive abilities. Yet the distinctions that a language makes obligatory – whether to specify compass directions, to separate shades of blue or to count precisely – do appear to shape what people habitually notice and remember. The effects are often small and occasionally fragile, but they suggest that learning a new language involves more than acquiring new vocabulary: it may also mean learning, at least in part, to pay attention to the world in a different way."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "What does the writer say about Whorf's claims concerning the Hopi language?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "They were based on many years of fieldwork in Arizona."
+            },
+            {
+              "key": "B",
+              "text": "They were contradicted by later research."
+            },
+            {
+              "key": "C",
+              "text": "They concerned grammar rather than vocabulary."
+            },
+            {
+              "key": "D",
+              "text": "They were accepted by most linguists until the 1990s."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "Why does the writer mention that people 'have thoughts that they struggle to put into words'?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "to support Whorf's view of language"
+            },
+            {
+              "key": "B",
+              "text": "to explain why translation is impossible"
+            },
+            {
+              "key": "C",
+              "text": "to show a weakness in the strong version of Whorf's hypothesis"
+            },
+            {
+              "key": "D",
+              "text": "to introduce a new method of research"
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "What was new about research on language and thought from the 1990s onwards?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "It relied on carefully controlled experiments."
+            },
+            {
+              "key": "B",
+              "text": "It focused mainly on Australian languages."
+            },
+            {
+              "key": "C",
+              "text": "It aimed to prove that language determines thought."
+            },
+            {
+              "key": "D",
+              "text": "It collected anecdotes from a wide range of cultures."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What did Winawer's experiment suggest about the Russian speakers' advantage?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was also found in English speakers."
+            },
+            {
+              "key": "B",
+              "text": "It increased when they repeated numbers."
+            },
+            {
+              "key": "C",
+              "text": "It applied equally to all colours."
+            },
+            {
+              "key": "D",
+              "text": "It depended on language being used during the task."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 31,
+      "endNumber": 35,
+      "instructions": "Look at the following statements (Questions 31–35) and the list of researchers below. Match each statement with the correct researcher, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Benjamin Lee Whorf"
+        },
+        {
+          "key": "B",
+          "text": "Ekkehart Malotki"
+        },
+        {
+          "key": "C",
+          "text": "Stephen Levinson"
+        },
+        {
+          "key": "D",
+          "text": "Lera Boroditsky"
+        },
+        {
+          "key": "E",
+          "text": "Peter Gordon"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 31,
+          "text": "found that the way people arrange objects reflects the directional system of their language",
+          "answer": "C"
+        },
+        {
+          "number": 32,
+          "text": "produced extensive evidence that a language had many ways of referring to time",
+          "answer": "B"
+        },
+        {
+          "number": 33,
+          "text": "reported a result that other researchers were later unable to reproduce",
+          "answer": "D"
+        },
+        {
+          "number": 34,
+          "text": "claimed that a particular language lacked expressions for time",
+          "answer": "A"
+        },
+        {
+          "number": 35,
+          "text": "observed that performance on a task fell sharply above a certain quantity",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "The strong version of Whorf's hypothesis is no longer widely accepted.",
+          "answer": "YES"
+        },
+        {
+          "number": 37,
+          "text": "Future research on language and thought should concentrate on spatial language.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 38,
+          "text": "Boroditsky's 2001 findings are now accepted without question.",
+          "answer": "NO"
+        },
+        {
+          "number": 39,
+          "text": "Speakers of different languages have different basic cognitive abilities.",
+          "answer": "NO"
+        },
+        {
+          "number": 40,
+          "text": "Learning a new language may change what a person tends to notice.",
+          "answer": "YES"
+        }
+      ]
+    }
+  ]
+}
