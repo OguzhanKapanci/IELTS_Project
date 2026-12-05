@@ -1114,10 +1114,13 @@ button {
     position: fixed;
     inset: 0;
     z-index: 10;
-    display: grid;
-    place-items: center;
+    display: flex;
     padding: 1.5rem;
     background: rgba(30, 24, 13, .45);
+    /* Kart ekrandan uzunsa (telefon) içerik kaydırılabilsin */
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
 }
 
 .audio-gate[hidden] {
@@ -1127,6 +1130,8 @@ button {
 .audio-gate-card {
     width: 100%;
     max-width: 34rem;
+    /* Sığdığında ortalar; sığmadığında üstü kesilmeden yukarıdan başlar */
+    margin: auto;
     padding: 2.25rem 2.5rem;
     border: 1px solid var(--ex-sand);
     border-radius: 16px;
@@ -1189,6 +1194,18 @@ button {
 @media (max-width: 540px) {
     .volume {
         display: none;
+    }
+
+    .audio-gate {
+        padding: .75rem;
+    }
+
+    .audio-gate-card {
+        padding: 1.5rem 1.25rem;
+    }
+
+    .audio-gate-card h2 {
+        font-size: 1.625rem;
     }
 }
 
