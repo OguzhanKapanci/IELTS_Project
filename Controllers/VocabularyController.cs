@@ -51,11 +51,12 @@ namespace IELTS_Project.Controllers
                 Total = await Mine.CountAsync(),
                 Learned = await Mine.CountAsync(v => v.Box >= VocabularyService.LearnedBox),
                 Due = await Mine.CountAsync(v => v.Meaning != null && v.NextReviewAt <= now),
-                MissingMeaning = await Mine.CountAsync(v => v.Meaning == null),
+                // Anlamı olmayan ya da örnek cümlesinin Türkçesi henüz olmayan kelimeler
+                MissingMeaning = await Mine.CountAsync(v => v.Meaning == null || (v.Example != null && v.ExampleTr == null)),
                 Entries = await query
                     .OrderByDescending(v => v.CreatedAt)
                     .Select(v => new VocabularyEntryVm(v.Id, v.Term, v.Context, v.SourceTitle, v.SourceSkill,
-                        v.Meaning, v.PartOfSpeech, v.Definition, v.Example, v.Box, v.Meaning != null && v.NextReviewAt <= now, v.CreatedAt,
+                        v.Meaning, v.PartOfSpeech, v.Example, v.ExampleTr, v.Box, v.Meaning != null && v.NextReviewAt <= now, v.CreatedAt,
                         v.LastReviewedAt == null))
                     .ToListAsync()
             };
@@ -131,12 +132,29 @@ namespace IELTS_Project.Controllers
                     .Take(VocabularyService.MaxMeaningsPerRequest)
                     .ToListAsync(ct);
 
+                var filled = 0;
                 if (entries.Count > 0)
                 {
-                    var filled = await _vocab.FillMeaningsAsync(entries, ct);
+                    filled = await _vocab.FillMeaningsAsync(entries, ct);
                     await _db.SaveChangesAsync(ct);
-                    TempData["VocabMessage"] = $"{filled} kelimenin anlamı eklendi.";
                 }
+
+                // Eski kelimeler: örnek cümlesi var ama Türkçesi yok -> sadece cümleyi çevir
+                var untranslated = await Mine.Where(v => v.Meaning != null && v.Example != null && v.ExampleTr == null)
+                    .OrderBy(v => v.CreatedAt)
+                    .Take(VocabularyService.MaxMeaningsPerRequest)
+                    .ToListAsync(ct);
+                var translated = 0;
+                if (untranslated.Count > 0)
+                {
+                    translated = await _vocab.TranslateExamplesAsync(untranslated, ct);
+                    await _db.SaveChangesAsync(ct);
+                }
+
+                var parts = new List<string>();
+                if (filled > 0) parts.Add($"{filled} kelimenin anlamı eklendi");
+                if (translated > 0) parts.Add($"{translated} örnek cümlenin Türkçesi eklendi");
+                if (parts.Count > 0) TempData["VocabMessage"] = string.Join(", ", parts) + ".";
             }
             catch (GradingException ex)
             {
@@ -192,7 +210,7 @@ namespace IELTS_Project.Controllers
                     .OrderBy(v => v.LastReviewedAt != null).ThenBy(v => v.Box).ThenBy(v => v.NextReviewAt)
                     .Take(CardsPerSession)
                     .Select(v => new VocabularyEntryVm(v.Id, v.Term, v.Context, v.SourceTitle, v.SourceSkill,
-                        v.Meaning, v.PartOfSpeech, v.Definition, v.Example, v.Box, true, v.CreatedAt, v.LastReviewedAt == null))
+                        v.Meaning, v.PartOfSpeech, v.Example, v.ExampleTr, v.Box, true, v.CreatedAt, v.LastReviewedAt == null))
                     .ToListAsync()
             };
             return View(vm);

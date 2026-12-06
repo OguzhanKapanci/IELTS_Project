@@ -126,7 +126,7 @@ namespace IELTS_Project.Controllers
 
             var passage = await _db.ExamPassages.AsNoTracking().FirstAsync(p => p.ExamTestId == attempt.ExamTestId);
 
-            var def = ParseTask(passage.ContentJson);
+            var def = SpeakingSessionBuilder.ForAttempt(ParseTask(passage.ContentJson), attempt.Id);
             MockLink.SetStep(ViewData, attempt, ExamSkill.Speaking);
             return View(new SpeakingTakeVm
             {
@@ -153,7 +153,7 @@ namespace IELTS_Project.Controllers
                 return BadRequest(new { error = "Bu sınav için bağlantı hakkın doldu. Yeni bir sınav başlat." });
 
             var passage = await _db.ExamPassages.AsNoTracking().FirstAsync(p => p.ExamTestId == attempt.ExamTestId, ct);
-            var session = SpeakingSessionBuilder.Build(ParseTask(passage.ContentJson), _config);
+            var session = SpeakingSessionBuilder.Build(ParseTask(passage.ContentJson), _config, attempt.Id);
 
             try
             {
@@ -170,21 +170,23 @@ namespace IELTS_Project.Controllers
             }
         }
 
-        // POST /Speaking/Submit/12   form alanları: transcriptJson, durationSeconds
+        // POST /Speaking/Submit/12   form alanları: transcriptJson, durationSeconds, timingJson
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Submit(int id, string? transcriptJson, int durationSeconds)
+        public async Task<IActionResult> Submit(int id, string? transcriptJson, int durationSeconds, string? timingJson)
         {
             var attempt = await LoadOpenAttemptAsync(id);
             if (attempt == null) return NotFound();
             if (attempt.SubmittedAt != null) return RedirectToAction(nameof(Result), new { id });
 
             var transcript = CleanTranscript(transcriptJson);
+            var timing = CleanTiming(timingJson);
 
             var sub = new SpeakingSubmission
             {
                 TestAttemptId = attempt.Id,
                 TranscriptJson = JsonSerializer.Serialize(transcript, JsonOptions),
+                TimingJson = timing == null ? null : JsonSerializer.Serialize(timing, JsonOptions),
                 DurationSeconds = Math.Clamp(durationSeconds, 0, MaxTestSeconds + 120),
                 CandidateWordCount = transcript.Where(e => e.Role == "candidate").Sum(e => WritingController.CountWords(e.Text)),
                 Status = GradingStatus.Pending
@@ -227,7 +229,8 @@ namespace IELTS_Project.Controllers
                 Band = s.Band,
                 Feedback = s.FeedbackJson == null ? null : JsonSerializer.Deserialize<SpeakingFeedback>(s.FeedbackJson, JsonOptions),
                 Transcript = JsonSerializer.Deserialize<List<TranscriptEntry>>(s.TranscriptJson, JsonOptions) ?? new(),
-                Error = s.Error
+                Error = s.Error,
+                Timing = s.TimingJson == null ? null : JsonSerializer.Deserialize<SpeakingTiming>(s.TimingJson, JsonOptions)
             });
         }
 
@@ -268,6 +271,28 @@ namespace IELTS_Project.Controllers
         private static SpeakingTaskDef ParseTask(string json)
             => JsonSerializer.Deserialize<SpeakingTaskDef>(json, JsonOptions)
                ?? throw new InvalidDataException("Speaking testi okunamadı.");
+
+        // Tarayıcıdan gelen cevap sürelerini doğrula ve sınırla
+        private static SpeakingTiming? CleanTiming(string? json)
+        {
+            if (string.IsNullOrWhiteSpace(json) || json.Length > 20_000) return null;
+            try
+            {
+                var t = JsonSerializer.Deserialize<SpeakingTiming>(json, JsonOptions);
+                if (t == null) return null;
+                return new SpeakingTiming(
+                    (t.Answers ?? new()).Where(a => a.Part is 1 or 3).Take(30)
+                        .Select(a => a with { Seconds = Math.Clamp(a.Seconds, 0, SpeakingSessionBuilder.Part3AnswerCap), Pauses = Math.Clamp(a.Pauses, 0, 30) }).ToList(),
+                    t.Part2TalkSeconds is int talk ? Math.Clamp(talk, 0, 120) : null,
+                    t.Part2FollowUp,
+                    t.Part2FollowUpSeconds is int f ? Math.Clamp(f, 0, 130) : null,
+                    Math.Clamp(t.Part2Pauses, 0, 60));
+            }
+            catch (JsonException)
+            {
+                return null;
+            }
+        }
 
         // Tarayıcıdan gelen dökümü doğrula ve sınırla (bozuk veya aşırı büyük veri kaydedilmesin)
         private static List<TranscriptEntry> CleanTranscript(string? json)

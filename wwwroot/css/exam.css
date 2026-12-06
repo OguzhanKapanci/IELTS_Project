@@ -18,6 +18,7 @@
     --ex-answered-bg: #1e180d;
     --ex-answered-text: #fffcf8;
     --ex-warn: #a4372a;
+    --ex-ok: #3f7a4a;
     --ex-input-bg: #ffffff;
 
     --ex-display: 'Fraunces', Georgia, serif;
@@ -42,6 +43,7 @@
     --ex-answered-bg: #dfbd9c;
     --ex-answered-text: #121110;
     --ex-warn: #f0a090;
+    --ex-ok: #9fd0a6;
     --ex-input-bg: #1b1a17;
     color-scheme: dark;
 }
@@ -1556,6 +1558,113 @@ button {
     margin: 0 0 1.25rem;
     font-size: .9375rem;
     color: var(--ex-muted);
+}
+
+.sp-check svg {
+    flex: none;
+    color: var(--ex-accent-text);
+}
+
+/* Başlangıç ekranı: üst satır ve çıkış */
+.sp-gate-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.sp-exit {
+    font-size: .9375rem;
+    color: var(--ex-muted);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.sp-exit:hover,
+.sp-exit:focus-visible {
+    color: var(--ex-text);
+    text-decoration: underline;
+}
+
+/* Mikrofon testi */
+.sp-mictest {
+    margin: 0 0 1.25rem;
+    padding: 1rem 1.125rem;
+    border: 1px solid var(--ex-sand);
+    border-radius: 12px;
+}
+
+.sp-mictest-title {
+    margin: 0 0 .625rem;
+    font-weight: 600;
+}
+
+.sp-mictest .sp-check {
+    margin-bottom: .75rem;
+}
+
+.sp-meter-lg {
+    height: 12px;
+}
+
+.sp-mictest-status {
+    margin: 0 0 .75rem;
+    font-size: .9375rem;
+    color: var(--ex-muted);
+}
+
+.sp-mictest[data-state="ok"] {
+    border-color: var(--ex-ok);
+}
+
+.sp-mictest[data-state="ok"] .sp-mictest-status {
+    color: var(--ex-ok);
+    font-weight: 600;
+}
+
+.sp-mictest[data-state="ok"] .sp-mictest-status::before {
+    content: "✓ ";
+}
+
+.sp-mictest[data-state="fail"] .sp-mictest-status {
+    color: var(--ex-warn);
+}
+
+.sp-mictest-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.sp-mictest-actions .exam-btn[hidden] {
+    display: none;
+}
+
+/* Part 2: hazırlık ve konuşma sayacı */
+.sp-card-timer {
+    display: flex;
+    align-items: baseline;
+    gap: .75rem;
+    margin: .75rem 0 0;
+    padding: .625rem .875rem;
+    border-radius: 10px;
+    background: var(--ex-line);
+    font-size: .9375rem;
+}
+
+.sp-card-timer[hidden] {
+    display: none;
+}
+
+.sp-card-timer strong {
+    font-family: var(--ex-display);
+    font-size: 1.75rem;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+}
+
+.sp-card-timer.is-low strong {
+    color: var(--ex-warn);
 }
 
 .sp-error {

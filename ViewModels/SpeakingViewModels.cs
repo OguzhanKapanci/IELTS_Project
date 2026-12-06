@@ -17,6 +17,8 @@ namespace IELTS_Project.ViewModels
     public record TranscriptEntry(string Role, int Part, string Text);
 
     // Yapay zekâ değerlendirmesi (FeedbackJson)
+    // Parts: bölüm bölüm tahmini band ve öğüt. LengthPenalty: az ya da boş cümleli cevaplar için Akıcılık'tan düşülen puan
+    // (FluencyBeforePenalty: düşülmeden önceki band). Conclusion: sonuç paragrafı. Eski kayıtlarda bunlar yoktur (null).
     public record SpeakingFeedback(
         CriterionFeedback Fluency,
         CriterionFeedback Lexical,
@@ -25,7 +27,42 @@ namespace IELTS_Project.ViewModels
         string Summary,
         List<string> Strengths,
         List<string> Improvements,
-        List<CorrectionFeedback> Corrections);
+        List<CorrectionFeedback> Corrections,
+        List<PartFeedback>? Parts = null,
+        double? LengthPenalty = null,
+        double? FluencyBeforePenalty = null,
+        string? Conclusion = null,
+        List<ModelAnswer>? ModelAnswers = null,
+        List<GoodPhrase>? GoodPhrases = null,
+        List<WordUpgrade>? Upgrades = null,
+        List<RepeatedPhrase>? RepeatedPhrases = null);
+
+    // Zayıf bir cevabın, adayın kendi fikirleriyle band 7–8 seviyesinde yeniden yazılmış hali
+    public record ModelAnswer(int Part, string Question, string Original, string Improved, string Note);
+
+    // İyi kullandığı ifade ve neden iyi olduğu
+    public record GoodPhrase(string Phrase, string Note);
+
+    // Kullandığı basit kelime ve yerine kullanılabilecek daha üst düzey karşılıklar
+    public record WordUpgrade(string Used, string Better, string Note);
+
+    // Çok tekrar ettiği kalıp ve öneri (sayı verilmez)
+    public record RepeatedPhrase(string Phrase, string Advice);
+
+    // Bir partın değerlendirmesi: band, iyi yaptıkları, hataları ve cevapların ne kadar geliştirildiği
+    // (Development: full | simple | overlong | thin | very_thin; DevelopmentNote: cümle sayısı ve doluluğu hakkında öğüt)
+    public record PartFeedback(int Part, double Band, List<string> Good, List<string> Bad, string? Development = null, string? DevelopmentNote = null);
+
+    // Tarayıcının ölçtüğü cevap süreleri (TimingJson). Seconds: adayın konuşma süresi; Cut: süre dolduğu için kesildi;
+    // Pauses: cevabın ortasında 2 sn ve üstü sessizlik sayısı.
+    public record SpeakingTiming(
+        List<AnswerTiming>? Answers,
+        int? Part2TalkSeconds,
+        bool Part2FollowUp,
+        int? Part2FollowUpSeconds,
+        int Part2Pauses = 0);
+
+    public record AnswerTiming(int Part, int Seconds, bool Cut, int Pauses = 0);
 
     // ---- Sınav ekranı ----
     public class SpeakingTakeVm
@@ -51,5 +88,6 @@ namespace IELTS_Project.ViewModels
         public SpeakingFeedback? Feedback { get; set; }
         public List<TranscriptEntry> Transcript { get; set; } = new();
         public string? Error { get; set; }
+        public SpeakingTiming? Timing { get; set; }
     }
 }

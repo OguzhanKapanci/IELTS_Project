@@ -95,8 +95,9 @@ namespace IELTS_Project.Services
             var existing = test.Passages.FirstOrDefault(p => p.Order == dto.Passage.Order);
             if (existing != null)
             {
-                // Dosya değiştiyse sadece metin (passage, transcript, görev) ve soru gruplarının görünümü güncellenir.
-                // Sorulara ve cevaplara dokunulmaz: geçmiş denemelerin cevapları o sorulara bağlı.
+                // Dosya değiştiyse metin (passage, transcript, görev) ve soru grupları güncellenir.
+                // Soru kayıtları silinmez, numarasına göre yerinde güncellenir: geçmiş denemelerin cevapları o kayıtlara bağlı.
+                // Soru numaraları değiştiyse grup güncellenmez (eski cevaplar yanlış soruya bağlanmasın).
                 var changed = false;
                 var content = BuildContentJson(dto);
                 if (existing.ContentJson != content)
@@ -106,16 +107,16 @@ namespace IELTS_Project.Services
                     changed = true;
                 }
 
-                var groups = await _db.QuestionGroups.Where(g => g.ExamPassageId == existing.Id).ToListAsync();
+                var groups = await _db.QuestionGroups.Include(g => g.Questions)
+                    .Where(g => g.ExamPassageId == existing.Id).ToListAsync();
                 foreach (var g in dto.QuestionGroups)
                 {
                     var stored = groups.FirstOrDefault(x => x.Order == g.Order);
-                    var layout = g.Layout is { ValueKind: JsonValueKind.Object } l ? l.GetRawText() : null;
-                    if (stored != null && stored.LayoutJson != layout)
-                    {
-                        stored.LayoutJson = layout;
-                        changed = true;
-                    }
+                    if (stored == null) continue;
+                    if (UpdateGroup(stored, g)) changed = true;
+                    else if (!stored.Questions.Select(q => q.Number).OrderBy(n => n)
+                                 .SequenceEqual(g.Questions.Select(q => q.Number).OrderBy(n => n)))
+                        _logger.LogWarning("{Title} / grup {Order}: soru numaraları değişmiş, grup güncellenmedi", dto.Test.Title, g.Order);
                 }
 
                 if (changed) await _db.SaveChangesAsync();
@@ -134,34 +135,14 @@ namespace IELTS_Project.Services
 
             foreach (var g in dto.QuestionGroups.OrderBy(g => g.Order))
             {
-                TryParseType(g.Type, out var type);
-
-                // Kutuda listelenen seçenekler varsa, cevap anahtarı kontrolü için harfleri de Options olarak sakla
-                var optionKeys = g.OptionList?.Select(o => o.Key).ToList() ?? g.Options;
-
-                var group = new QuestionGroup
-                {
-                    Order = g.Order,
-                    Type = type,
-                    StartNumber = g.StartNumber,
-                    EndNumber = g.EndNumber,
-                    Instructions = g.Instructions,
-                    WordLimit = g.WordLimit,
-                    OptionsJson = optionKeys == null ? null : JsonSerializer.Serialize(optionKeys),
-                    OptionListJson = g.OptionList == null ? null : JsonSerializer.Serialize(g.OptionList, CamelCase),
-                    LayoutJson = g.Layout is { ValueKind: JsonValueKind.Object } layout ? layout.GetRawText() : null
-                };
+                var group = new QuestionGroup { Order = g.Order };
+                ApplyGroup(group, g);
 
                 foreach (var q in g.Questions)
                 {
-                    group.Questions.Add(new Question
-                    {
-                        Number = q.Number,
-                        Text = q.Text,
-                        Answer = q.Answer,
-                        OptionsJson = q.Options == null ? null : JsonSerializer.Serialize(q.Options, CamelCase),
-                        AcceptedAnswersJson = JsonSerializer.Serialize(q.AcceptedAnswers ?? new List<string> { q.Answer })
-                    });
+                    var question = new Question { Number = q.Number };
+                    ApplyQuestion(question, q);
+                    group.Questions.Add(question);
                 }
 
                 passage.QuestionGroups.Add(group);
@@ -170,6 +151,60 @@ namespace IELTS_Project.Services
             test.Passages.Add(passage);
             await _db.SaveChangesAsync();
             return true;
+        }
+
+        private static void ApplyGroup(QuestionGroup group, GroupDto g)
+        {
+            TryParseType(g.Type, out var type);
+            // Kutuda listelenen seçenekler varsa, cevap anahtarı kontrolü için harfleri de Options olarak sakla
+            var optionKeys = g.OptionList?.Select(o => o.Key).ToList() ?? g.Options;
+
+            group.Type = type;
+            group.StartNumber = g.StartNumber;
+            group.EndNumber = g.EndNumber;
+            group.Instructions = g.Instructions;
+            group.WordLimit = g.WordLimit;
+            group.OptionsJson = optionKeys == null ? null : JsonSerializer.Serialize(optionKeys);
+            group.OptionListJson = g.OptionList == null ? null : JsonSerializer.Serialize(g.OptionList, CamelCase);
+            group.LayoutJson = g.Layout is { ValueKind: JsonValueKind.Object } layout ? layout.GetRawText() : null;
+        }
+
+        private static void ApplyQuestion(Question question, QuestionDto q)
+        {
+            question.Text = q.Text;
+            question.Answer = q.Answer;
+            question.OptionsJson = q.Options == null ? null : JsonSerializer.Serialize(q.Options, CamelCase);
+            question.AcceptedAnswersJson = JsonSerializer.Serialize(q.AcceptedAnswers ?? new List<string> { q.Answer });
+        }
+
+        // Var olan grubu dosyaya göre günceller; değişiklik olduysa true.
+        // Soru numaraları aynı değilse dokunmaz (false).
+        private static bool UpdateGroup(QuestionGroup stored, GroupDto g)
+        {
+            var byNumber = stored.Questions.ToDictionary(q => q.Number);
+            if (byNumber.Count != g.Questions.Count || g.Questions.Any(q => !byNumber.ContainsKey(q.Number)))
+                return false;
+
+            var fresh = new QuestionGroup();
+            ApplyGroup(fresh, g);
+            var changed = stored.Type != fresh.Type || stored.StartNumber != fresh.StartNumber || stored.EndNumber != fresh.EndNumber
+                          || stored.Instructions != fresh.Instructions || stored.WordLimit != fresh.WordLimit
+                          || stored.OptionsJson != fresh.OptionsJson || stored.OptionListJson != fresh.OptionListJson
+                          || stored.LayoutJson != fresh.LayoutJson;
+            if (changed) ApplyGroup(stored, g);
+
+            foreach (var q in g.Questions)
+            {
+                var sq = byNumber[q.Number];
+                var fq = new Question();
+                ApplyQuestion(fq, q);
+                if (sq.Text != fq.Text || sq.Answer != fq.Answer || sq.OptionsJson != fq.OptionsJson || sq.AcceptedAnswersJson != fq.AcceptedAnswersJson)
+                {
+                    ApplyQuestion(sq, q);
+                    changed = true;
+                }
+            }
+            return changed;
         }
 
         // Hatalı JSON'u veritabanına girmeden yakalar

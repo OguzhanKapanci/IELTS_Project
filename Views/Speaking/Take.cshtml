@@ -50,8 +50,12 @@
                 }
             </ul>
             <p>@p2.Ending</p>
-            <p class="sp-card-tip">İpucu: Her maddeye dengeli zaman ayır, her biri için 4–5 cümle hedefle.</p>
+            <p class="sp-card-tip">İpucu: Her maddeye dengeli zaman ayır, her biri için 5–6 cümle hedefle.</p>
             <p class="sp-card-status" id="cardStatus"></p>
+            <p class="sp-card-timer" id="cardTimer" aria-live="off" hidden>
+                <span id="cardTimerLabel">Hazırlık</span>
+                <strong id="cardTimerValue">1:00</strong>
+            </p>
         </section>
 
         <!-- Sınav görevlisi -->
@@ -90,21 +94,38 @@
     <!-- Başlangıç ekranı -->
     <div class="audio-gate" id="gate">
         <div class="audio-gate-card">
-            <p class="part-label">Speaking</p>
+            <div class="sp-gate-top">
+                <p class="part-label">Speaking</p>
+                <a class="sp-exit" href="@(ViewData.ContainsKey("MockStep") ? Url.Action("Index", "Mock") : Url.Action("Index"))">&larr; Testten çık</a>
+            </div>
             <h2>Başlamadan önce</h2>
             <ul class="audio-gate-list">
                 <li>Sınav yaklaşık <strong>11–14 dakika</strong> sürer; sınav görevlisi yapay zekâdır ve seninle İngilizce konuşur.</li>
-                <li>Part 1'de her cevap için yaklaşık <strong>30 saniye</strong>, Part 3'te yaklaşık <strong>45 saniye</strong> konuşman beklenir; çok uzatırsan (35 / 50 saniyede) görevli kibarca sözünü keser.</li>
+                <li>Önemli olan süre değil, <strong>kurduğun cümleler</strong>: Part 1'de her soruya yaklaşık <strong>5 dolu cümle</strong>, Part 3'te <strong>6–7 dolu cümle</strong> hedefle. Dolu cümle sebep, örnek ya da ayrıntı ekler. Her cevap için üst sınır Part 1'de <strong>35</strong>, Part 3'te <strong>45 saniye</strong>; daha kısa sürede bitirebilirsin. Az ya da boş cümleli cevaplar puanını düşürür.</li>
+                <li>Part 2'de görevli konu kartını okuduktan sonra <strong>1 dakika hazırlanırsın</strong>, sonra <strong>2 dakikaya kadar</strong> konuşursun. Süreler ekranda görünür; kartın her maddesine 5–6 cümle ayırmaya çalış.</li>
                 <li>Cevabını bitirince beklemek istemezsen <strong>"Cevabım bitti"</strong> düğmesine basabilirsin.</li>
-                <li>Part 2'de <strong>1 dakika hazırlanır</strong>, sonra <strong>2 dakikaya kadar</strong> konuşursun.</li>
-                <li>Sessiz bir ortamda ve <strong>kulaklıkla</strong> girmeni öneririz (yankı, cevaplarının yanlış algılanmasına yol açabilir).</li>
+                <li>En iyi sonuç için <strong>kulaklık ve mikrofon</strong> kullan. <strong>Gürültülü ortamda girme:</strong> konuşma hızın ve duraksamaların da ölçülür, arka plan gürültüsü bu ölçümü bozar.</li>
             </ul>
-            <div class="sp-check">
-                <span>Mikrofon testi</span>
-                <span class="sp-meter" aria-hidden="true"><span id="checkLevel"></span></span>
+
+            <!-- Mikrofon testi: ses gelmeden sınava girilemez -->
+            <div class="sp-mictest" id="micTest" data-state="idle">
+                <p class="sp-mictest-title">Mikrofon testi</p>
+                <div class="sp-check">
+                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                        <rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.7" />
+                        <path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                    </svg>
+                    <span class="sp-meter sp-meter-lg" aria-hidden="true"><span id="checkLevel"></span></span>
+                </div>
+                <p class="sp-mictest-status" id="micStatus" role="status">Mikrofonuna izin ver, sonra birkaç kelime söyle (örneğin adını).</p>
+                <div class="sp-mictest-actions">
+                    <button type="button" class="exam-btn exam-btn-ghost" id="micBtn">Mikrofona izin ver ve test et</button>
+                    <button type="button" class="exam-btn exam-btn-ghost" id="retryBtn" hidden>Tekrar dene</button>
+                </div>
             </div>
+
             <p class="sp-error" id="gateError" role="alert" hidden></p>
-            <button type="button" class="exam-btn audio-gate-btn" id="startBtn">Mikrofona izin ver ve başla</button>
+            <button type="button" class="exam-btn audio-gate-btn" id="startBtn" disabled>Sınava gir</button>
         </div>
     </div>
 
@@ -122,6 +143,7 @@
     <form id="submitForm" method="post" asp-action="Submit" asp-route-id="@Model.AttemptId">
         <input type="hidden" name="transcriptJson" id="transcriptJson" />
         <input type="hidden" name="durationSeconds" id="durationSeconds" />
+        <input type="hidden" name="timingJson" id="timingJson" />
     </form>
 
     <audio id="examinerAudio" autoplay></audio>

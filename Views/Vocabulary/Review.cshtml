@@ -23,7 +23,7 @@
             else
             {
                 <h2>Bugünlük bu kadar</h2>
-                <p class="muted">Tekrar zamanı gelen kelimen kalmadı. Bildiğin kelimeler 1, 3, 7 ve 21 gün arayla yeniden karşına çıkacak.</p>
+                <p class="muted">Tekrar zamanı gelen kelimen kalmadı. Bildiğin kelimeler 1 gün, 3 gün ve 1 hafta arayla yeniden karşına çıkacak.</p>
                 <a asp-action="Index" class="btn-line">Defterime dön</a>
             }
         </section>
@@ -58,13 +58,15 @@
                                 <span class="pg-tag">@c.PartOfSpeech</span>
                             }
                         </p>
-                        @if (c.Definition != null)
-                        {
-                            <p class="vc-extra"><em>Definition:</em> @c.Definition</p>
-                        }
                         @if (c.Example != null)
                         {
-                            <p class="vc-extra"><em>Example:</em> @c.Example</p>
+                            <p class="vc-extra vc-example">
+                                <span><em>Example:</em> @c.Example</span>
+                                @if (c.ExampleTr != null)
+                                {
+                                    <span class="vc-example-tr">@c.ExampleTr</span>
+                                }
+                            </p>
                         }
                     </div>
                 </article>

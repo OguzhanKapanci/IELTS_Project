@@ -11,6 +11,8 @@
         ("Grammatical Range and Accuracy", "Dil Bilgisi", f.Grammar),
         ("Pronunciation", "Telaffuz (tahmini)", f.Pronunciation)
     };
+    var partNames = new Dictionary<int, string> { [1] = "Sorular", [2] = "Konu kartı", [3] = "Tartışma" };
+    var partNumbers = (f?.Parts?.Select(p => p.Part) ?? Enumerable.Empty<int>()).Distinct().OrderBy(n => n).ToList();
 }
 
 <div class="container py-5 rd-page">
@@ -23,7 +25,6 @@
             <h1>Sonucun</h1>
             <p class="rd-meta">
                 @Model.SubmittedAt.ToLocalTime().ToString("d MMMM yyyy, HH:mm") · Süre: @(Model.DurationSeconds / 60) dk @(Model.DurationSeconds % 60) sn
-                · Yaklaşık @Model.CandidateWordCount kelime konuştun
             </p>
         </div>
 
@@ -83,9 +84,9 @@
                 }
             </div>
 
-            <div class="w-lists">
-                @if (f.Strengths.Count > 0)
-                {
+            @if (f.Strengths.Count > 0)
+            {
+                <div class="w-lists sp-strengths">
                     <div>
                         <h3>Güçlü yönlerin</h3>
                         <ul>
@@ -95,20 +96,124 @@
                             }
                         </ul>
                     </div>
-                }
-                @if (f.Improvements.Count > 0)
-                {
-                    <div>
-                        <h3>Geliştirmen gerekenler</h3>
-                        <ul>
-                            @foreach (var s in f.Improvements)
+                </div>
+            }
+
+            @if (partNumbers.Count > 0)
+            {
+                <h3 class="w-subhead">Bölüm bölüm</h3>
+                <div class="sp-parts">
+                    @foreach (var n in partNumbers)
+                    {
+                        var pf = f.Parts?.FirstOrDefault(p => p.Part == n);
+                        <article class="w-criterion sp-part">
+                            <header>
+                                <h3>Part @n <span class="muted" style="font-family: var(--font-body); font-size: .8125rem;">(@partNames[n])</span></h3>
+                                @if (pf != null)
+                                {
+                                    <span class="w-criterion-band" title="Bu bölümdeki performansına göre tahmini band">@B(pf.Band)</span>
+                                }
+                            </header>
+                            @if (!string.IsNullOrWhiteSpace(pf?.DevelopmentNote))
                             {
-                                <li>@s</li>
+                                <p class="sp-part-note @(pf.Development is "thin" or "very_thin" ? "is-warn" : "")">@pf.DevelopmentNote</p>
                             }
-                        </ul>
-                    </div>
+                            @if (pf?.Good?.Count > 0)
+                            {
+                                <p class="sp-part-label">İyi yaptıkların</p>
+                                <ul class="sp-part-list is-good">
+                                    @foreach (var g in pf.Good)
+                                    {
+                                        <li>@g</li>
+                                    }
+                                </ul>
+                            }
+                            @if (pf?.Bad?.Count > 0)
+                            {
+                                <p class="sp-part-label">Düzeltmen gerekenler</p>
+                                <ul class="sp-part-list is-bad">
+                                    @foreach (var b in pf.Bad)
+                                    {
+                                        <li>@b</li>
+                                    }
+                                </ul>
+                            }
+                        </article>
+                    }
+                </div>
+                @if (f.Parts?.Count > 0)
+                {
+                    <p class="muted sp-parts-note">Bölüm bandları her bölümdeki performansına göre ayrı ayrı tahmin edilir; genel band yukarıdaki dört kriterden hesaplanır.</p>
                 }
-            </div>
+            }
+
+            @if (f.ModelAnswers?.Count > 0)
+            {
+                <h3 class="w-subhead">Örnek cevap</h3>
+                <p class="muted sp-section-intro">En zayıf cevabının, kendi fikirlerinle daha üst seviyede nasıl söylenebileceği.</p>
+                <div class="sp-models">
+                    @foreach (var m in f.ModelAnswers)
+                    {
+                        <article class="sp-model">
+                            <p class="sp-model-q"><span>Part @m.Part</span> @m.Question</p>
+                            @if (!string.IsNullOrWhiteSpace(m.Original))
+                            {
+                                <p class="sp-model-label">Senin cevabın</p>
+                                <p class="sp-model-original">@m.Original</p>
+                            }
+                            <p class="sp-model-label">Daha güçlü hali</p>
+                            <p class="sp-model-improved" lang="en">@m.Improved</p>
+                            @if (!string.IsNullOrWhiteSpace(m.Note))
+                            {
+                                <p class="sp-model-note">@m.Note</p>
+                            }
+                        </article>
+                    }
+                </div>
+            }
+
+            @if (f.GoodPhrases?.Count > 0 || f.Upgrades?.Count > 0 || f.RepeatedPhrases?.Count > 0)
+            {
+                <h3 class="w-subhead">Kelimelerin</h3>
+                <div class="sp-words">
+                    @if (f.GoodPhrases?.Count > 0)
+                    {
+                        <section class="sp-word-box is-good">
+                            <p class="sp-part-label">İyi kullandığın ifadeler</p>
+                            <ul>
+                                @foreach (var g in f.GoodPhrases)
+                                {
+                                    <li><strong lang="en">@g.Phrase</strong><span>@g.Note</span></li>
+                                }
+                            </ul>
+                        </section>
+                    }
+                    @if (f.Upgrades?.Count > 0)
+                    {
+                        <section class="sp-word-box">
+                            <p class="sp-part-label">Kelimeni yükselt</p>
+                            <ul>
+                                @foreach (var u in f.Upgrades)
+                                {
+                                    <li><strong lang="en"><s>@u.Used</s> &rarr; @u.Better</strong><span>@u.Note</span></li>
+                                }
+                            </ul>
+                        </section>
+                    }
+                    @if (f.RepeatedPhrases?.Count > 0)
+                    {
+                        <section class="sp-word-box is-warn">
+                            <p class="sp-part-label">Çok tekrar ettiklerin</p>
+                            <ul>
+                                @foreach (var r in f.RepeatedPhrases)
+                                {
+                                    <li><strong lang="en">@r.Phrase</strong><span>@r.Advice</span></li>
+                                }
+                            </ul>
+                        </section>
+                    }
+                </div>
+            }
 
             @if (f.Corrections.Count > 0)
             {
@@ -123,6 +228,27 @@
                         </li>
                     }
                 </ul>
+            }
+
+            @if (!string.IsNullOrWhiteSpace(f.Conclusion) || f.Improvements.Count > 0)
+            {
+                <div class="sp-conclusion">
+                    <h3 class="w-subhead">Sonuç ve tavsiye</h3>
+                    @if (!string.IsNullOrWhiteSpace(f.Conclusion))
+                    {
+                        <p class="sp-conclusion-text">@f.Conclusion</p>
+                    }
+                    @if (f.Improvements.Count > 0)
+                    {
+                        <p class="sp-part-label">Bundan sonra şunları çalış</p>
+                        <ul class="sp-part-list">
+                            @foreach (var s in f.Improvements)
+                            {
+                                <li>@s</li>
+                            }
+                        </ul>
+                    }
+                </div>
             }
         </section>
     }

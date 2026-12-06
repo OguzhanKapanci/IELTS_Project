@@ -122,44 +122,102 @@
     },
     {
       "order": 3,
-      "type": "SHORT_ANSWER",
+      "type": "MULTIPLE_CHOICE",
       "startNumber": 37,
       "endNumber": 40,
-      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
-      "options": null,
-      "wordLimit": 2,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
       "questions": [
         {
           "number": 37,
-          "text": "What kind of syllables did Ebbinghaus use to test his memory?",
-          "answer": "meaningless",
-          "acceptedAnswers": [
-            "meaningless",
-            "meaningless syllables"
+          "text": "Why did Ebbinghaus test his memory using meaningless syllables?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "to make each experiment quicker to carry out"
+            },
+            {
+              "key": "B",
+              "text": "to prevent earlier knowledge from affecting his results"
+            },
+            {
+              "key": "C",
+              "text": "because meaningful words were too easy to remember"
+            },
+            {
+              "key": "D",
+              "text": "to find out how quickly a new language could be learned"
+            }
           ]
         },
         {
           "number": 38,
-          "text": "On what were the cell-level experiments described in the passage carried out?",
-          "answer": "animals",
-          "acceptedAnswers": [
-            "animals",
-            "on animals"
+          "text": "According to paragraph C, what happened when the memory-removal mechanisms in animals were blocked?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "The animals forgot new information more quickly."
+            },
+            {
+              "key": "B",
+              "text": "The animals needed more sleep than usual."
+            },
+            {
+              "key": "C",
+              "text": "The animals kept memories that would normally have faded."
+            },
+            {
+              "key": "D",
+              "text": "The animals took longer to learn new tasks."
+            }
           ]
         },
         {
           "number": 39,
-          "text": "Which condition does the writer mention as an example of harmful memory loss?",
-          "answer": "dementia"
+          "text": "What does the writer say about people who can recall almost every day of their lives?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Many of them find their memories hard to control."
+            },
+            {
+              "key": "B",
+              "text": "They usually do better than others on tests of learning."
+            },
+            {
+              "key": "C",
+              "text": "They rarely spend time thinking about the past."
+            },
+            {
+              "key": "D",
+              "text": "They were first described by William James."
+            }
+          ]
         },
         {
           "number": 40,
-          "text": "After being partly forgotten, what must happen to information for it to be retained longer?",
-          "answer": "relearned",
-          "acceptedAnswers": [
-            "relearned",
-            "relearnt",
-            "it is relearned"
+          "text": "What is the writer's main point in paragraph G?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "Students should study intensively just before an examination."
+            },
+            {
+              "key": "B",
+              "text": "Repeating material many times in one session is the most effective method."
+            },
+            {
+              "key": "C",
+              "text": "Teachers should avoid returning to material that students have forgotten."
+            },
+            {
+              "key": "D",
+              "text": "Some forgetting can help people to remember information for longer."
+            }
           ]
         }
       ]

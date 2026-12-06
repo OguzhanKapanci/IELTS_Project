@@ -57,7 +57,7 @@
                 <form asp-action="Meanings" method="post" id="meaningsForm">
                     <button type="submit" class="btn-line">Anlamlarını getir (@Math.Min(Model.MissingMeaning, IELTS_Project.Services.VocabularyService.MaxMeaningsPerRequest) kelime)</button>
                 </form>
-                <p class="pg-note">Anlamı olmayan kelimelerin Türkçe anlamı, türü, tanımı ve örnek cümlesi yapay zekâyla tek seferde eklenir. Sadece sen bastığında çalışır.</p>
+                <p class="pg-note">Anlamı olmayan kelimelerin Türkçe anlamı, türü, örnek cümlesi ve cümlenin Türkçesi yapay zekâyla tek seferde eklenir. Sadece sen bastığında çalışır.</p>
             }
         </div>
 
@@ -96,23 +96,20 @@
 
                         <partial name="_Context" model="(e.Term, e.Context)" />
 
-                        @if (e.Definition != null || e.Example != null)
+                        @if (e.Example != null)
                         {
-                            <p class="vc-extra">
-                                @if (e.Definition != null)
+                            <p class="vc-extra vc-example">
+                                <span><em>Example:</em> @e.Example</span>
+                                @if (e.ExampleTr != null)
                                 {
-                                    <span><em>Definition:</em> @e.Definition</span>
-                                }
-                                @if (e.Example != null)
-                                {
-                                    <span><em>Example:</em> @e.Example</span>
+                                    <span class="vc-example-tr">@e.ExampleTr</span>
                                 }
                             </p>
                         }
                     </div>
 
                     <div class="vc-item-side">
-                        <div class="vc-boxes" title="Öğrenme durumu: @e.Box / 4">
+                        <div class="vc-boxes" title="Öğrenme durumu: @Math.Min(e.Box, IELTS_Project.Services.VocabularyService.LearnedBox) / @IELTS_Project.Services.VocabularyService.LearnedBox">
                             @for (var i = 1; i <= IELTS_Project.Services.VocabularyService.LearnedBox; i++)
                             {
                                 <span class="@(i <= e.Box ? "is-on" : "")"></span>

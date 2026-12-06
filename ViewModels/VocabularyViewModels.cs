@@ -16,7 +16,7 @@ namespace IELTS_Project.ViewModels
 
     public record VocabularyEntryVm(
         int Id, string Term, string? Context, string? SourceTitle, ExamSkill? SourceSkill,
-        string? Meaning, string? PartOfSpeech, string? Definition, string? Example,
+        string? Meaning, string? PartOfSpeech, string? Example, string? ExampleTr,
         int Box, bool IsDue, DateTime CreatedAt,
         bool IsNew = false);   // hiç tekrar edilmemiş: ilk görüşte sorulmaz, anlamıyla gösterilir
 

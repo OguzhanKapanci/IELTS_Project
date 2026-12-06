@@ -93,6 +93,13 @@ if (args.Length >= 2 && args[0] == "--calibrate-writing")
     return;
 }
 
+// Geliştirme aracı: Speaking puanlamasını örnek sınavlarla karşılaştır, sonra çık (bkz. Services/SpeakingCalibration.cs)
+if (args.Length >= 2 && args[0] == "--calibrate-speaking")
+{
+    await SpeakingCalibration.RunAsync(app.Services, args[1], args.Length >= 3 ? args[2] : null);
+    return;
+}
+
 // 4. Uygulama açılırken: bekleyen migration'ları uygula, SeedData'daki sınavları yükle.
 //    SeedData klasörü wwwroot dışında, çünkü içinde cevap anahtarları var (tarayıcıdan erişilmemeli).
 using (var scope = app.Services.CreateScope())

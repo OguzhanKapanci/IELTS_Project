@@ -370,6 +370,9 @@ namespace IELTS_Project.Migrations
                     b.Property<int>("TestAttemptId")
                         .HasColumnType("int");
 
+                    b.Property<string>("TimingJson")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("TranscriptJson")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -493,6 +496,10 @@ namespace IELTS_Project.Migrations
                         .HasColumnType("nvarchar(300)");
 
                     b.Property<string>("Example")
+                        .HasMaxLength(300)
+                        .HasColumnType("nvarchar(300)");
+
+                    b.Property<string>("ExampleTr")
                         .HasMaxLength(300)
                         .HasColumnType("nvarchar(300)");
 

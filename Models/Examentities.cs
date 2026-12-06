@@ -197,11 +197,13 @@ namespace IELTS_Project.Models
         [MaxLength(40)]
         public string? PartOfSpeech { get; set; }     // Türkçe kelime türü: isim, fiil...
         [MaxLength(300)]
-        public string? Definition { get; set; }       // basit İngilizce tanım
+        public string? Definition { get; set; }       // basit İngilizce tanım (artık üretilmiyor ve gösterilmiyor)
         [MaxLength(300)]
         public string? Example { get; set; }          // yeni bir örnek cümle
+        [MaxLength(300)]
+        public string? ExampleTr { get; set; }        // örnek cümlenin Türkçesi
 
-        // Aralıklı tekrar (Leitner kutuları): 0 yeni/unutulmuş … 4 öğrenildi
+        // Aralıklı tekrar (Leitner kutuları): 0 yeni/unutulmuş … 3 öğrenildi (eski kayıtlarda 4 olabilir)
         public int Box { get; set; }
         public DateTime NextReviewAt { get; set; } = DateTime.UtcNow;
         public DateTime? LastReviewedAt { get; set; }
@@ -252,6 +254,8 @@ namespace IELTS_Project.Models
 
         // [{ "role": "examiner"|"candidate", "part": 1, "text": "..." }, ...]
         public string TranscriptJson { get; set; } = "[]";
+        // Cevap süreleri (SpeakingTiming); eski kayıtlarda yok
+        public string? TimingJson { get; set; }
         public int DurationSeconds { get; set; }
         public int CandidateWordCount { get; set; }
 

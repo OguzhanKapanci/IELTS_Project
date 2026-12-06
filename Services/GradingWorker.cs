@@ -182,19 +182,20 @@ namespace IELTS_Project.Services
             if (sub == null || sub.Status != GradingStatus.Pending) return;
 
             var transcript = JsonSerializer.Deserialize<List<TranscriptEntry>>(sub.TranscriptJson, JsonOptions) ?? new();
+            var timing = sub.TimingJson == null ? null : JsonSerializer.Deserialize<SpeakingTiming>(sub.TimingJson, JsonOptions);
 
             SpeakingFeedback? feedback = null;
             if (sub.CandidateWordCount < MinSpeakingWords)
             {
                 var empty = new CriterionFeedback(0, "Konuşma çok kısa olduğu için değerlendirilemedi.");
                 feedback = new SpeakingFeedback(empty, empty, empty, empty,
-                    $"Bu sınavda yalnızca yaklaşık {sub.CandidateWordCount} kelime konuştun. Değerlendirme yapılabilmesi için soruları cümlelerle, açıklayarak cevaplaman gerekiyor.",
+                    "Bu sınavda çok az konuştun, bu yüzden değerlendirme yapılamadı. Değerlendirme yapılabilmesi için soruları cümlelerle, açıklayarak cevaplaman gerekiyor.",
                     new(), new() { "Mikrofonunun açık olduğundan emin ol ve her soruya en az iki üç cümleyle cevap ver." }, new());
             }
             else
             {
                 var (ok, error) = await TryWithRetriesAsync(
-                    async () => feedback = await grader.GradeAsync(transcript, sub.DurationSeconds, ct),
+                    async () => feedback = await grader.GradeAsync(transcript, sub.DurationSeconds, timing, ct),
                     () => ++sub.GradingTries, $"Speaking {sub.Id}", ct);
 
                 if (!ok)
@@ -204,6 +205,9 @@ namespace IELTS_Project.Services
                     await db.SaveChangesAsync(ct);
                     return;
                 }
+
+                // Az ya da boş cümleli cevaplar: Akıcılık ve ilgili partın bandından sabit kesinti (model kendisi puan kırmaz)
+                feedback = SpeakingLength.Apply(feedback!);
             }
 
             var f = feedback!;

@@ -120,41 +120,32 @@
     },
     {
       "order": 3,
-      "type": "SHORT_ANSWER",
+      "type": "SENTENCE_COMPLETION",
       "startNumber": 10,
       "endNumber": 13,
-      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
       "options": null,
-      "wordLimit": 2,
+      "wordLimit": 1,
       "questions": [
         {
           "number": 10,
-          "text": "In which decade was the graphite at Borrowdale discovered?",
-          "answer": "1560s",
-          "acceptedAnswers": [
-            "1560s",
-            "the 1560s"
-          ]
+          "text": "Borrowdale graphite was solid enough to be ________ into thin sticks.",
+          "answer": "sawn"
         },
         {
           "number": 11,
-          "text": "Apart from sheepskin, what did early users wrap graphite in?",
-          "answer": "string"
+          "text": "Early users wrapped sticks of graphite in string or ________ to keep their fingers clean.",
+          "answer": "sheepskin"
         },
         {
           "number": 12,
-          "text": "What did Conté mix with powdered graphite?",
+          "text": "Conté made pencil cores by mixing powdered graphite with ________.",
           "answer": "clay"
         },
         {
           "number": 13,
-          "text": "How many pencils are produced each year?",
-          "answer": "fourteen billion",
-          "acceptedAnswers": [
-            "fourteen billion",
-            "14 billion",
-            "14,000,000,000"
-          ]
+          "text": "Unlike pens, pencils work in extreme cold and never ________.",
+          "answer": "leak"
         }
       ]
     }
