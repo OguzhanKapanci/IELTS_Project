@@ -96,6 +96,7 @@ namespace IELTS_Project.Services
             - Each criterion comment: 2–4 sentences explaining the band, quoting the candidate's own words (both good phrases and errors) where useful, and ending with one sentence that starts "Bir üst band için:" saying the single most useful change for that criterion.
             - Never write band numbers in the summary, conclusion, comments or lists: the page shows the bands, and the final bands may be adjusted after your assessment. Describe the level in words instead (for example "orta düzeyin altında", "ileri düzeye yakın").
             - strengths: 2–4 items.
+            - weaknesses: 2–4 items (Turkish) naming the main problems that held the score back across the whole test, each in one or two sentences, quoting the candidate's words where useful. Describe the problem itself here; what to study goes in "improvements", so do not repeat the same advice.
             - conclusion: 2–3 sentences (Turkish) summing up the result: the candidate's current level, the weakest criterion that is holding the score back, and the change that would raise the overall score fastest.
             - improvements: 3–5 recommendations for what to study and practise next, each starting with the action, for example "Kelime çalış: ...", "Dil bilgisi: ...", "Akıcılık: ...", "Part 2 pratiği: ...". Make them concrete (which words, structures or routines), based on this candidate's weaknesses.
             - modelAnswers: 1-2 items, for the candidate's weakest Part 1 or Part 3 answers. "question" is the examiner's question; "original" quotes the start of the candidate's answer (at most about 25 words); "improved" rewrites the answer in natural spoken English at about band 7-8, KEEPING the candidate's own ideas and situation (do not invent a different opinion), answering the question directly first and developing it (about 4-5 sentences for Part 1, about 6 for Part 3); "note" explains in Turkish in one or two sentences what was changed and why.
@@ -150,7 +151,7 @@ namespace IELTS_Project.Services
         {
             ["type"] = "object",
             ["additionalProperties"] = false,
-            ["required"] = new[] { "fluency", "lexical", "grammar", "pronunciation", "summary", "strengths", "improvements", "corrections", "parts", "conclusion", "modelAnswers", "goodPhrases", "upgrades", "repeatedPhrases" },
+            ["required"] = new[] { "fluency", "lexical", "grammar", "pronunciation", "summary", "strengths", "weaknesses", "improvements", "corrections", "parts", "conclusion", "modelAnswers", "goodPhrases", "upgrades", "repeatedPhrases" },
             ["properties"] = new Dictionary<string, object>
             {
                 ["parts"] = new Dictionary<string, object>
@@ -243,6 +244,7 @@ namespace IELTS_Project.Services
                     }
                 },
                 ["strengths"] = StringList,
+                ["weaknesses"] = StringList,
                 ["improvements"] = StringList,
                 ["corrections"] = new Dictionary<string, object>
                 {

@@ -1,0 +1,54 @@
+@model List<TopicCardVm>
+@{
+    ViewData["Title"] = "Speaking konuları";
+    var total = Model.Sum(t => t.Count);
+}
+
+<div class="container py-5 vc-page">
+    <partial name="_VocabNav" model="@("topics")" />
+
+    <header class="vc-head">
+        <div>
+            <p class="kicker">Speaking konuları</p>
+            <h1>Konu konu kelimeler</h1>
+            <p class="muted">Speaking'de en sık sorulan konular için advance kelimeler ve kalıplar. Her birinin örnek cümlesi ve Türkçesi var.</p>
+        </div>
+        <dl class="vc-stats">
+            <div><dt>Konu</dt><dd>@Model.Count</dd></div>
+            <div><dt>Kelime</dt><dd>@total</dd></div>
+        </dl>
+    </header>
+
+    @if (Model.Count == 0)
+    {
+        <section class="vc-empty">
+            <h2>Konular henüz hazırlanıyor</h2>
+            <p class="muted">Speaking konu kelimeleri eklendiğinde burada görünecek.</p>
+        </section>
+    }
+    else
+    {
+        <ul class="tp-grid">
+            @foreach (var t in Model)
+            {
+                var pct = t.Count == 0 ? 0 : t.Learned * 100 / t.Count;
+                <li>
+                    <a class="tp-card" asp-action="Topic" asp-route-name="@t.Name">
+                        <span class="tp-name" lang="en">@t.Name</span>
+                        <span class="tp-tr">@t.TurkishName</span>
+                        <span class="tp-foot">
+                            <span>@t.Count kelime</span>
+                            <span class="tp-bar" title="Oyunda öğrenilen: @t.Learned / @t.Count"><i style="width: @pct%"></i></span>
+                        </span>
+                    </a>
+                </li>
+            }
+        </ul>
+    }
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/progress.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/vocab.css" asp-append-version="true" />
+}

@@ -28,6 +28,54 @@ namespace IELTS_Project.ViewModels
         public int Total { get; set; }
     }
 
+    // ---- Hazır kelime listeleri ----
+
+    // Listedeki bir kelime. Correct: oyunda kaç kez doğru bilindi (WordGameService.RetireAfter'a ulaşınca öğrenildi);
+    // IsFavorite: kullanıcı yıldızlamış; Source: hangi listeden (favoriler sayfasında gösterilir)
+    public record WordRowVm(int Id, string Term, string Meaning, string? PartOfSpeech, string? Level, string? Synonyms,
+        string? Example, string? ExampleTr, int Correct, bool IsFavorite, string? Source = null);
+
+    // GET /Vocabulary/Favorites
+    public class FavoritesPageVm
+    {
+        public List<WordRowVm> Items { get; set; } = new();
+    }
+
+    // GET /Vocabulary/Words?list=ielts&level=B2
+    public class WordListPageVm
+    {
+        public string List { get; set; } = "ielts";        // ielts | oxford
+        public string Level { get; set; } = "all";         // all | B1 | B2 | C1 | C2
+        public List<WordRowVm> Items { get; set; } = new();
+        public Dictionary<string, int> ListCounts { get; set; } = new();    // liste -> kelime sayısı
+        public Dictionary<string, int> LevelCounts { get; set; } = new();   // seviye -> kelime sayısı (seçili listede)
+        public int Learned { get; set; }                                    // seçili listede oyunda öğrenilen
+    }
+
+    // GET /Vocabulary/Topics
+    public record TopicCardVm(string Name, string TurkishName, int Count, int Learned);
+
+    // GET /Vocabulary/Topic?name=Travel%20%26%20Holidays
+    public class TopicPageVm
+    {
+        public string Name { get; set; } = string.Empty;
+        public string TurkishName { get; set; } = string.Empty;
+        public List<WordRowVm> Items { get; set; } = new();
+        public string? Previous { get; set; }
+        public string? Next { get; set; }
+    }
+
+    // GET /Vocabulary/Game
+    public class WordGameVm
+    {
+        public int Total { get; set; }        // oyunda yer alan tüm kelimeler
+        public int Retired { get; set; }      // 3 kez bilinip oyundan çıkanlar
+        public int InProgress { get; set; }   // en az bir kez bilinmiş, henüz çıkmamış
+        public int RetireAfter { get; set; }
+        public int Seconds { get; set; }
+        public int PerRound { get; set; }
+    }
+
     // Ana sayfa ve İlerlemem için kısa özet
     public record VocabularySummaryVm(int Total, int Due, int Learned);
 }

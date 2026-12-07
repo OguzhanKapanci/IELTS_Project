@@ -21,6 +21,9 @@ namespace IELTS_Project.Data
         public DbSet<MockExam> MockExams => Set<MockExam>();
         public DbSet<StudyPlan> StudyPlans => Set<StudyPlan>();
         public DbSet<VocabularyEntry> VocabularyEntries => Set<VocabularyEntry>();
+        public DbSet<WordListItem> WordListItems => Set<WordListItem>();
+        public DbSet<WordGameProgress> WordGameProgress => Set<WordGameProgress>();
+        public DbSet<WordFavorite> WordFavorites => Set<WordFavorite>();
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
@@ -30,6 +33,16 @@ namespace IELTS_Project.Data
             builder.Entity<VocabularyEntry>().HasIndex(v => new { v.UserId, v.TermKey }).IsUnique();
             builder.Entity<VocabularyEntry>().HasIndex(v => new { v.UserId, v.NextReviewAt });
             builder.Entity<VocabularyEntry>().Property(v => v.SourceSkill).HasConversion<string>().HasMaxLength(20);
+
+            // Hazır kelime listeleri: bir listede (ve Speaking'de bir konuda) aynı kelime bir kez
+            builder.Entity<WordListItem>().Property(w => w.Kind).HasConversion<string>().HasMaxLength(20);
+            builder.Entity<WordListItem>().HasIndex(w => new { w.Kind, w.Topic, w.TermKey }).IsUnique();
+
+            // Kelime oyunu: kullanıcı başına kelime bir kez
+            builder.Entity<WordGameProgress>().HasIndex(p => new { p.UserId, p.TermKey }).IsUnique();
+
+            // Favoriler: kullanıcı başına kelime bir kez
+            builder.Entity<WordFavorite>().HasIndex(f => new { f.UserId, f.TermKey }).IsUnique();
 
             // Tam deneme: kullanıcı silinince denemeleri zaten siliniyor; ikinci bir silme yolu açmamak için Restrict
             builder.Entity<TestAttempt>()

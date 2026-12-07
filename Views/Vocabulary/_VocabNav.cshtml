@@ -1,0 +1,30 @@
+@model string
+@*
+    Kelimeler bölümünün sekmeleri. Model: etkin sekme (notebook | words | topics | favorites | game)
+*@
+@{
+    string Cls(string key) => Model == key ? "vn-link is-active" : "vn-link";
+    string? Cur(string key) => Model == key ? "page" : null;
+}
+<nav class="vn" aria-label="Kelimeler bölümü">
+    <a asp-action="Index" class="@Cls("notebook")" aria-current="@Cur("notebook")">
+        <span class="vn-title">Defterim</span>
+        <span class="vn-sub">Testlerde eklediklerin</span>
+    </a>
+    <a asp-action="Words" class="@Cls("words")" aria-current="@Cur("words")">
+        <span class="vn-title">Kelime listeleri</span>
+        <span class="vn-sub">IELTS ve Oxford</span>
+    </a>
+    <a asp-action="Topics" class="@Cls("topics")" aria-current="@Cur("topics")">
+        <span class="vn-title">Speaking konuları</span>
+        <span class="vn-sub">Konu konu advance kelimeler</span>
+    </a>
+    <a asp-action="Favorites" class="@Cls("favorites")" aria-current="@Cur("favorites")">
+        <span class="vn-title">Favoriler</span>
+        <span class="vn-sub">Yıldızladıkların</span>
+    </a>
+    <a asp-action="Game" class="@Cls("game")" aria-current="@Cur("game")">
+        <span class="vn-title">Oyun</span>
+        <span class="vn-sub">20 saniyede bil</span>
+    </a>
+</nav>

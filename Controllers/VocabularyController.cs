@@ -22,13 +22,190 @@ namespace IELTS_Project.Controllers
 
         private readonly AppDbContext _db;
         private readonly VocabularyService _vocab;
+        private readonly WordGameService _game;
         private readonly ILogger<VocabularyController> _logger;
 
-        public VocabularyController(AppDbContext db, VocabularyService vocab, ILogger<VocabularyController> logger)
+        public VocabularyController(AppDbContext db, VocabularyService vocab, WordGameService game, ILogger<VocabularyController> logger)
         {
             _db = db;
             _vocab = vocab;
+            _game = game;
             _logger = logger;
+        }
+
+        // Speaking konularının Türkçe adları (konu adı speaking.txt'deki ile aynı olmalı)
+        private static readonly Dictionary<string, string> TopicNames = new()
+        {
+            ["Work & Studies"] = "İş ve okul",
+            ["Hometown"] = "Memleket",
+            ["Home"] = "Ev",
+            ["Family"] = "Aile",
+            ["Hobbies"] = "Hobiler ve boş zaman",
+            ["Shopping"] = "Alışveriş",
+            ["Art"] = "Sanat",
+            ["Cities"] = "Şehir hayatı",
+            ["Media & News"] = "Medya ve haberler",
+            ["Advertising"] = "Reklam",
+            ["Childhood"] = "Çocukluk",
+            ["Crime"] = "Suç ve hukuk",
+            ["Work-life Balance"] = "İş-yaşam dengesi",
+            ["Travel & Holidays"] = "Seyahat ve tatil",
+            ["Sport"] = "Spor",
+            ["Education"] = "Eğitim",
+            ["Friends"] = "Arkadaşlık",
+            ["Technology"] = "Teknoloji",
+            ["Food"] = "Yemek",
+            ["Fashion"] = "Moda",
+            ["Animals"] = "Hayvanlar",
+            ["Transport"] = "Ulaşım",
+            ["Idioms"] = "Deyimler",
+            ["Weather"] = "Hava durumu",
+            ["Music"] = "Müzik",
+            ["Books & Films"] = "Kitaplar ve filmler",
+            ["Environment"] = "Çevre",
+            ["Health"] = "Sağlık",
+            ["Emotions"] = "Duygular"
+        };
+
+        private static string TopicTr(string name) => TopicNames.TryGetValue(name, out var tr) ? tr : name;
+
+        private IQueryable<WordFavorite> MyFavorites => _db.WordFavorites.Where(f => f.UserId == UserId);
+
+        // Listedeki kelimeleri kullanıcının oyun ilerlemesi ve favorileriyle birlikte satıra çevirir
+        private async Task<List<WordRowVm>> RowsAsync(IQueryable<WordListItem> query, bool withSource = false)
+        {
+            var items = await query.OrderBy(w => w.Order).ToListAsync();
+            var counts = await _game.CorrectCountsAsync(UserId);
+            var favorites = (await MyFavorites.Select(f => f.TermKey).ToListAsync()).ToHashSet();
+            return items.Select(w => new WordRowVm(w.Id, w.Term, w.Meaning, w.PartOfSpeech, w.Level, w.Synonyms, w.Example, w.ExampleTr,
+                counts.TryGetValue(w.TermKey, out var c) ? c : 0, favorites.Contains(w.TermKey),
+                withSource ? (w.Kind == WordListKind.Speaking ? "Speaking · " + TopicTr(w.Topic!) : WordGameService.SourceName(w.Kind, w.Topic)) : null))
+                .ToList();
+        }
+
+        // GET /Vocabulary/Words?list=ielts&level=B2  -> IELTS sık kelimeler ve Oxford listesi
+        public async Task<IActionResult> Words(string? list, string? level)
+        {
+            var kind = list == "oxford" ? WordListKind.Oxford : WordListKind.Ielts;
+            level = level is "B1" or "B2" or "C1" or "C2" ? level : "all";
+
+            var inList = _db.WordListItems.Where(w => w.Kind == kind);
+            var vm = new WordListPageVm
+            {
+                List = kind == WordListKind.Oxford ? "oxford" : "ielts",
+                Level = level,
+                ListCounts = new()
+                {
+                    ["ielts"] = await _db.WordListItems.CountAsync(w => w.Kind == WordListKind.Ielts),
+                    ["oxford"] = await _db.WordListItems.CountAsync(w => w.Kind == WordListKind.Oxford)
+                },
+                LevelCounts = await inList.Where(w => w.Level != null).GroupBy(w => w.Level!)
+                    .ToDictionaryAsync(g => g.Key, g => g.Count()),
+                Items = await RowsAsync(level == "all" ? inList : inList.Where(w => w.Level == level))
+            };
+            vm.Learned = vm.Items.Count(i => i.Correct >= WordGameService.RetireAfter);
+            return View(vm);
+        }
+
+        // GET /Vocabulary/Topics  -> Speaking konuları
+        public async Task<IActionResult> Topics()
+        {
+            var words = await _db.WordListItems.Where(w => w.Kind == WordListKind.Speaking)
+                .OrderBy(w => w.Order).Select(w => new { w.Topic, w.Term, w.TermKey }).ToListAsync();
+            var counts = await _game.CorrectCountsAsync(UserId);
+
+            var cards = words.GroupBy(w => w.Topic!)
+                .Select(g => new TopicCardVm(g.Key, TopicTr(g.Key), g.Count(),
+                    g.Count(w => counts.TryGetValue(w.TermKey, out var c) && c >= WordGameService.RetireAfter)))
+                .ToList();
+            return View(cards);
+        }
+
+        // GET /Vocabulary/Topic?name=Sport
+        public async Task<IActionResult> Topic(string? name)
+        {
+            var topics = await _db.WordListItems.Where(w => w.Kind == WordListKind.Speaking)
+                .OrderBy(w => w.Order).Select(w => w.Topic!).ToListAsync();
+            topics = topics.Distinct().ToList();
+            var i = topics.IndexOf(name ?? string.Empty);
+            if (i < 0) return RedirectToAction(nameof(Topics));
+
+            return View(new TopicPageVm
+            {
+                Name = topics[i],
+                TurkishName = TopicTr(topics[i]),
+                Items = await RowsAsync(_db.WordListItems.Where(w => w.Kind == WordListKind.Speaking && w.Topic == topics[i])),
+                Previous = i > 0 ? topics[i - 1] : null,
+                Next = i < topics.Count - 1 ? topics[i + 1] : null
+            });
+        }
+
+        // GET /Vocabulary/Favorites  -> yıldızlanan kelimeler (IELTS, Oxford, Speaking karışık; en son yıldızlanan en üstte)
+        public async Task<IActionResult> Favorites()
+        {
+            var favs = await MyFavorites.OrderByDescending(f => f.CreatedAt).Select(f => f.TermKey).ToListAsync();
+            var rows = await RowsAsync(_db.WordListItems.Where(w => favs.Contains(w.TermKey)), withSource: true);
+
+            // Aynı kelime birden çok listedeyse bir kez göster; yıldızlanma sırasına göre diz
+            var order = favs.Select((k, i) => (k, i)).ToDictionary(x => x.k, x => x.i);
+            var items = rows.GroupBy(r => VocabularyService.KeyOf(r.Term)).Select(g => g.First())
+                .OrderBy(r => order.TryGetValue(VocabularyService.KeyOf(r.Term), out var i) ? i : int.MaxValue)
+                .ToList();
+            return View(new FavoritesPageVm { Items = items });
+        }
+
+        // POST /Vocabulary/ToggleFavorite  (JSON)  form: id (listedeki kelime)  -> yıldızlar ya da yıldızı kaldırır
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> ToggleFavorite(int id)
+        {
+            var key = await _db.WordListItems.Where(w => w.Id == id).Select(w => w.TermKey).FirstOrDefaultAsync();
+            if (key == null) return NotFound();
+
+            var existing = await MyFavorites.FirstOrDefaultAsync(f => f.TermKey == key);
+            if (existing != null)
+                _db.WordFavorites.Remove(existing);
+            else
+                _db.WordFavorites.Add(new WordFavorite { UserId = UserId, TermKey = key, CreatedAt = DateTime.UtcNow });
+
+            try
+            {
+                await _db.SaveChangesAsync();
+            }
+            catch (DbUpdateException)
+            {
+                // Aynı anda iki kez basıldı (benzersiz indeks): ilki geçerli
+            }
+            return Json(new { favorite = existing == null });
+        }
+
+        // GET /Vocabulary/Game  -> kelime oyunu
+        public async Task<IActionResult> Game()
+        {
+            var s = await _game.StatsAsync(UserId);
+            return View(new WordGameVm
+            {
+                Total = s.Total,
+                Retired = s.Retired,
+                InProgress = s.InProgress,
+                RetireAfter = WordGameService.RetireAfter,
+                Seconds = WordGameService.SecondsPerQuestion,
+                PerRound = WordGameService.QuestionsPerRound
+            });
+        }
+
+        // GET /Vocabulary/GameRound  -> bir turluk sorular (JSON)
+        public async Task<IActionResult> GameRound() => Json(await _game.RoundAsync(UserId));
+
+        // POST /Vocabulary/GameAnswer  (JSON)  form: key, correct
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> GameAnswer(string? key, bool correct)
+        {
+            if (string.IsNullOrWhiteSpace(key)) return BadRequest();
+            var r = await _game.AnswerAsync(UserId, key, correct);
+            if (r == null) return NotFound();
+            return Json(new { correct = r.Value.Correct, retired = r.Value.Retired });
         }
 
         private string UserId => User.FindFirstValue(ClaimTypes.NameIdentifier)!;

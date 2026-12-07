@@ -1,0 +1,89 @@
+@model WordListPageVm
+@{
+    ViewData["Title"] = "Kelime listeleri";
+    var isOxford = Model.List == "oxford";
+    string LevelCls(string l) => Model.Level == l ? "wl-chip is-active" : "wl-chip";
+    var total = Model.LevelCounts.Values.Sum();
+}
+
+<div class="container py-5 vc-page">
+    <partial name="_VocabNav" model="@("words")" />
+
+    <header class="vc-head">
+        <div>
+            <p class="kicker">Kelime listeleri</p>
+            <h1>@(isOxford ? "Oxford seçkisi" : "IELTS'te sık çıkan kelimeler")</h1>
+            <p class="muted">
+                @if (isOxford)
+                {
+                    <text>Oxford 5000 listesinden IELTS için en işe yarayan B2–C1 kelimeler, Türkçeleriyle.</text>
+                }
+                else
+                {
+                    <text>Reading, Listening ve Writing'de sık karşına çıkan akademik kelimeler, eş anlamlılarıyla birlikte.</text>
+                }
+            </p>
+        </div>
+        <dl class="vc-stats">
+            <div><dt>Kelime</dt><dd>@Model.Items.Count</dd></div>
+            <div><dt>Oyunda öğrenilen</dt><dd>@Model.Learned</dd></div>
+        </dl>
+    </header>
+
+    <div class="wl-switch" role="group" aria-label="Liste">
+        <a asp-action="Words" asp-route-list="ielts" class="@(isOxford ? "" : "is-active")" aria-current="@(isOxford ? null : "page")">
+            IELTS kelimeleri <span>@Model.ListCounts.GetValueOrDefault("ielts")</span>
+        </a>
+        <a asp-action="Words" asp-route-list="oxford" class="@(isOxford ? "is-active" : "")" aria-current="@(isOxford ? "page" : null)">
+            Oxford seçkisi <span>@Model.ListCounts.GetValueOrDefault("oxford")</span>
+        </a>
+    </div>
+
+    @if (total == 0)
+    {
+        <section class="vc-empty">
+            <h2>Bu liste henüz hazırlanıyor</h2>
+            <p class="muted">Kelimeler eklendiğinde burada seviyeleri ve Türkçeleriyle görünecek.</p>
+        </section>
+    }
+    else
+    {
+        <div class="wl-tools">
+            <nav class="wl-chips" aria-label="Seviye">
+                <a asp-action="Words" asp-route-list="@Model.List" class="@LevelCls("all")">Tümü <span>@total</span></a>
+                @foreach (var l in new[] { "B1", "B2", "C1", "C2" })
+                {
+                    if (Model.LevelCounts.TryGetValue(l, out var n))
+                    {
+                        <a asp-action="Words" asp-route-list="@Model.List" asp-route-level="@l" class="@LevelCls(l)">@l <span>@n</span></a>
+                    }
+                }
+            </nav>
+            <label class="wl-search">
+                <span class="visually-hidden">Kelime ara</span>
+                <input type="search" id="wlSearch" placeholder="Kelime ya da Türkçesi ara…" autocomplete="off" />
+            </label>
+        </div>
+
+        <form id="wlToken" method="post" asp-antiforgery="false" hidden>@Html.AntiForgeryToken()</form>
+        <ul class="wl-list" id="wlList" data-fav-url="@Url.Action("ToggleFavorite")">
+            @foreach (var w in Model.Items)
+            {
+                <partial name="_WordRow" model="w" />
+            }
+        </ul>
+        <p class="rd-empty" id="wlNone" hidden>Aramana uyan kelime yok.</p>
+    }
+
+    <p class="vc-toast" id="wlToast" role="status" aria-live="polite"></p>
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/progress.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/vocab.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script src="~/js/word-lists.js" asp-append-version="true"></script>
+}

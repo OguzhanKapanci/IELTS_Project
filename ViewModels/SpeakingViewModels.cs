@@ -18,7 +18,8 @@ namespace IELTS_Project.ViewModels
 
     // Yapay zekâ değerlendirmesi (FeedbackJson)
     // Parts: bölüm bölüm tahmini band ve öğüt. LengthPenalty: az ya da boş cümleli cevaplar için Akıcılık'tan düşülen puan
-    // (FluencyBeforePenalty: düşülmeden önceki band). Conclusion: sonuç paragrafı. Eski kayıtlarda bunlar yoktur (null).
+    // (FluencyBeforePenalty: düşülmeden önceki band). Conclusion: sonuç paragrafı.
+    // Weaknesses: genel zayıf yönler (Improvements ise bundan sonra ne çalışacağı). Eski kayıtlarda bunlar yoktur (null).
     public record SpeakingFeedback(
         CriterionFeedback Fluency,
         CriterionFeedback Lexical,
@@ -35,7 +36,8 @@ namespace IELTS_Project.ViewModels
         List<ModelAnswer>? ModelAnswers = null,
         List<GoodPhrase>? GoodPhrases = null,
         List<WordUpgrade>? Upgrades = null,
-        List<RepeatedPhrase>? RepeatedPhrases = null);
+        List<RepeatedPhrase>? RepeatedPhrases = null,
+        List<string>? Weaknesses = null);
 
     // Zayıf bir cevabın, adayın kendi fikirleriyle band 7–8 seviyesinde yeniden yazılmış hali
     public record ModelAnswer(int Part, string Question, string Original, string Improved, string Note);

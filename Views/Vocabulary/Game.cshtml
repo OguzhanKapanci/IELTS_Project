@@ -1,0 +1,97 @@
+@model WordGameVm
+@{
+    ViewData["Title"] = "Kelime oyunu";
+    var open = Model.Total - Model.Retired;
+}
+
+<div class="container py-5 vc-page">
+    <partial name="_VocabNav" model="@("game")" />
+
+    <form id="gmToken" method="post" asp-antiforgery="false" hidden>@Html.AntiForgeryToken()</form>
+
+    <section class="gm" id="game"
+             data-round-url="@Url.Action("GameRound")" data-answer-url="@Url.Action("GameAnswer")"
+             data-seconds="@Model.Seconds" data-retire="@Model.RetireAfter">
+
+        @* Başlangıç ekranı *@
+        <div class="gm-start" id="gmStart">
+            <p class="kicker">Kelime oyunu</p>
+            <h1>Anlamını 20 saniyede bul</h1>
+            <p class="muted gm-lead">
+                İngilizce kelime gelir, dört Türkçe şıktan doğrusunu seç. Sorular defterindeki kelimelerden,
+                IELTS ve Oxford listelerinden ve Speaking konularından karışık gelir.
+                Bir kelimeyi @Model.RetireAfter kez doğru bilince artık sorulmaz.
+            </p>
+
+            <dl class="gm-stats">
+                <div><dt>Sorulacak kelime</dt><dd>@open</dd></div>
+                <div><dt>Bilmeye başladığın</dt><dd>@Model.InProgress</dd></div>
+                <div><dt>Öğrenip bitirdiğin</dt><dd>@Model.Retired</dd></div>
+            </dl>
+
+            @if (open > 0)
+            {
+                <button type="button" class="btn-ink gm-play" id="gmPlay">Oyunu başlat <kbd>boşluk</kbd></button>
+                <p class="pg-note">Bir tur @Model.PerRound soru. Şıkları <kbd>1</kbd>–<kbd>4</kbd> tuşlarıyla da seçebilirsin.</p>
+            }
+            else if (Model.Total == 0)
+            {
+                <p class="muted">Oyunda henüz kelime yok. Defterine kelime ekleyip anlamlarını getirdiğinde burada sorulmaya başlar.</p>
+            }
+            else
+            {
+                <p class="muted">Tebrikler, oyundaki bütün kelimeleri bitirdin. Yeni kelimeler eklendikçe burada yine sorulur.</p>
+            }
+        </div>
+
+        @* Soru ekranı *@
+        <div class="gm-play-area" id="gmArea" hidden>
+            <div class="gm-top">
+                <span class="gm-progress"><span id="gmIndex">1</span> / <span id="gmCount">@Model.PerRound</span></span>
+                <span class="gm-score" aria-label="Doğru sayısı"><span id="gmScore">0</span> doğru</span>
+            </div>
+            <div class="gm-timer" aria-hidden="true"><i id="gmBar"></i></div>
+            <p class="gm-seconds"><span id="gmSec">@Model.Seconds</span> sn</p>
+
+            <article class="gm-card">
+                <p class="gm-source" id="gmSource"></p>
+                <h2 class="gm-word" id="gmWord" lang="en"></h2>
+                <p class="gm-meta" id="gmMeta"></p>
+                <div class="gm-dots" id="gmDots" title="Bu kelimeyi kaç kez doğru bildin"></div>
+            </article>
+
+            <ol class="gm-options" id="gmOptions"></ol>
+
+            <div class="gm-feedback" id="gmFeedback" role="status" aria-live="polite" hidden>
+                <p class="gm-verdict" id="gmVerdict"></p>
+                <dl class="vc-defs gm-example" id="gmExample" hidden>
+                    <div><dt>Örnek:</dt><dd lang="en" id="gmEx"></dd></div>
+                    <div id="gmExTrRow"><dt>Anlamı:</dt><dd class="vc-example-tr" id="gmExTr"></dd></div>
+                </dl>
+                <button type="button" class="btn-ink" id="gmNext">Sonraki <kbd>boşluk</kbd></button>
+            </div>
+        </div>
+
+        @* Tur sonu *@
+        <div class="gm-done" id="gmDone" hidden>
+            <p class="kicker">Tur bitti</p>
+            <h2 id="gmDoneTitle"></h2>
+            <p class="muted" id="gmDoneText"></p>
+            <ul class="gm-missed" id="gmMissed"></ul>
+            <div class="pg-actions">
+                <button type="button" class="btn-ink" id="gmAgain">Yeni tur</button>
+                <a asp-action="Words" class="btn-line">Kelime listeleri</a>
+            </div>
+        </div>
+    </section>
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/progress.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/vocab.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script src="~/js/word-game.js" asp-append-version="true"></script>
+}

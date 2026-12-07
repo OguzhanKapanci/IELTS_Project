@@ -211,6 +211,86 @@ namespace IELTS_Project.Models
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
     }
 
+    // Hazır kelime listeleri (herkes için ortak): IELTS'te sık çıkan kelimeler, Oxford seçkisi, Speaking konu kelimeleri
+    public enum WordListKind
+    {
+        Ielts,
+        Oxford,
+        Speaking
+    }
+
+    // Hazır listelerdeki bir kelime. SeedData/WordLists içindeki .txt dosyalarından uygulama açılırken yüklenir.
+    public class WordListItem
+    {
+        public int Id { get; set; }
+
+        public WordListKind Kind { get; set; }
+
+        // Speaking listesinde konu adı (ör. "Work"); diğer listelerde boş
+        [MaxLength(60)]
+        public string? Topic { get; set; }
+
+        [Required, MaxLength(80)]
+        public string Term { get; set; } = string.Empty;
+
+        [Required, MaxLength(80)]
+        public string TermKey { get; set; } = string.Empty;
+
+        [Required, MaxLength(200)]
+        public string Meaning { get; set; } = string.Empty;   // Türkçe anlam
+
+        [MaxLength(40)]
+        public string? PartOfSpeech { get; set; }              // isim, fiil, sıfat, zarf, kalıp
+
+        [MaxLength(4)]
+        public string? Level { get; set; }                     // B1, B2, C1, C2
+
+        [MaxLength(200)]
+        public string? Synonyms { get; set; }                  // eş anlamlılar, virgülle
+
+        [MaxLength(300)]
+        public string? Example { get; set; }
+        [MaxLength(300)]
+        public string? ExampleTr { get; set; }
+
+        // Dosyadaki sırası (liste bu sırayla gösterilir)
+        public int Order { get; set; }
+    }
+
+    // Kelime oyunu: kullanıcının bir kelimeyi kaç kez doğru bildiği. Kelime anahtarıyla tutulur,
+    // böylece aynı kelime hem defterde hem listede olsa da tek kayıt olur.
+    // Correct, WordGame.RetireAfter'a ulaşınca kelime artık sorulmaz (anlamı yine de şık olarak çıkabilir).
+    public class WordGameProgress
+    {
+        public int Id { get; set; }
+
+        public string UserId { get; set; } = string.Empty;
+        public ApplicationUser User { get; set; } = null!;
+
+        [Required, MaxLength(80)]
+        public string TermKey { get; set; } = string.Empty;
+
+        public int Correct { get; set; }
+        public int Wrong { get; set; }
+        public DateTime? RetiredAt { get; set; }
+        public DateTime LastAnsweredAt { get; set; } = DateTime.UtcNow;
+    }
+
+    // Kullanıcının hazır listelerden yıldızladığı kelimeler. Kelime anahtarıyla tutulur:
+    // aynı kelime birden çok listede olsa da bir kez favorilenir.
+    public class WordFavorite
+    {
+        public int Id { get; set; }
+
+        public string UserId { get; set; } = string.Empty;
+        public ApplicationUser User { get; set; } = null!;
+
+        [Required, MaxLength(80)]
+        public string TermKey { get; set; } = string.Empty;
+
+        public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+    }
+
     // İlerleme panelindeki yapay zekâ çalışma planı. Yeni test çözülmeden yeniden oluşturulamaz (masraf kontrolü).
     public class StudyPlan
     {

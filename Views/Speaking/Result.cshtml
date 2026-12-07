@@ -84,18 +84,33 @@
                 }
             </div>
 
-            @if (f.Strengths.Count > 0)
+            @if (f.Strengths.Count > 0 || f.Weaknesses?.Count > 0)
             {
-                <div class="w-lists sp-strengths">
-                    <div>
-                        <h3>Güçlü yönlerin</h3>
-                        <ul>
-                            @foreach (var s in f.Strengths)
-                            {
-                                <li>@s</li>
-                            }
-                        </ul>
-                    </div>
+                <div class="w-lists">
+                    @if (f.Strengths.Count > 0)
+                    {
+                        <div>
+                            <h3>Güçlü yönlerin</h3>
+                            <ul>
+                                @foreach (var s in f.Strengths)
+                                {
+                                    <li>@s</li>
+                                }
+                            </ul>
+                        </div>
+                    }
+                    @if (f.Weaknesses?.Count > 0)
+                    {
+                        <div>
+                            <h3>Geliştirmen gerekenler</h3>
+                            <ul>
+                                @foreach (var s in f.Weaknesses)
+                                {
+                                    <li>@s</li>
+                                }
+                            </ul>
+                        </div>
+                    }
                 </div>
             }
 

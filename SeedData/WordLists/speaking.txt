@@ -1,0 +1,583 @@
+# Speaking konu kelimeleri (kullanıcının defterinden). Sütunlar | ile ayrılır.
+# Yeni kelime eklemek için aynı biçimde bir satır yaz; uygulama açılınca veritabanına eklenir.
+topic|term|pos|level|meaning|example|example_tr
+Work & Studies|part-time job|isim|B1|yarı zamanlı iş|I had a part-time job in a café while I was at university.|Üniversitedeyken bir kafede yarı zamanlı çalışıyordum.
+Work & Studies|workload|isim|C1|iş yükü|My workload has doubled since my colleague left.|Meslektaşım ayrıldığından beri iş yüküm iki katına çıktı.
+Work & Studies|colleague|isim|B2|iş arkadaşı, meslektaş|I get on really well with most of my colleagues.|İş arkadaşlarımın çoğuyla gerçekten iyi anlaşıyorum.
+Work & Studies|deadline|isim|B2|son teslim tarihi|I work best when I have a clear deadline.|Net bir son teslim tarihi olduğunda en iyi şekilde çalışırım.
+Work & Studies|job satisfaction|isim|B2|iş tatmini|For me, job satisfaction is more important than a high salary.|Benim için iş tatmini yüksek maaştan daha önemli.
+Work & Studies|career path|isim|B2|kariyer yolu|I'm still not sure which career path I want to follow.|Hangi kariyer yolunu izlemek istediğimden hâlâ emin değilim.
+Work & Studies|get promoted|kalıp|B2|terfi almak|She got promoted to team leader after only two years.|Sadece iki yıl sonra takım liderliğine terfi etti.
+Work & Studies|well-paid|sıfat|B2|maaşı iyi|Engineering jobs are usually well-paid in my country.|Ülkemde mühendislik işlerinin maaşı genellikle iyidir.
+Work & Studies|demanding|sıfat|B2|zahmetli, çok emek isteyen|Nursing is a very demanding job, both physically and emotionally.|Hemşirelik hem fiziksel hem duygusal olarak çok yorucu bir iş.
+Work & Studies|rewarding|sıfat|C1|tatmin edici, insana değer hissettiren|Teaching can be tiring, but it's also very rewarding.|Öğretmenlik yorucu olabilir ama aynı zamanda çok tatmin edici.
+Work & Studies|job security|isim|C1|iş güvencesi|Many people choose government jobs because of the job security.|Birçok insan iş güvencesi yüzünden devlet işlerini seçiyor.
+Work & Studies|work experience|isim|B1|iş deneyimi|It's hard to find a job without any work experience.|Hiç iş deneyimi olmadan iş bulmak zor.
+Work & Studies|internship|isim|B2|staj|I did a three-month internship at a bank last summer.|Geçen yaz bir bankada üç aylık staj yaptım.
+Work & Studies|major in|fiil|B2|(üniversitede) bir bölümü okumak|I majored in business administration.|Üniversitede işletme okudum.
+Work & Studies|assignment|isim|B2|ödev, görev|We had to hand in a long assignment every two weeks.|Her iki haftada bir uzun bir ödev teslim etmemiz gerekiyordu.
+Work & Studies|team player|isim|B2|takım oyuncusu|Employers look for people who are good team players.|İşverenler iyi takım oyuncusu olan insanlar arıyor.
+Work & Studies|on-the-job training|isim|C1|iş başında eğitim|Most of what I know I learned through on-the-job training.|Bildiklerimin çoğunu iş başında eğitimle öğrendim.
+Work & Studies|climb the career ladder|deyim|C1|kariyer basamaklarını tırmanmak|He wants to climb the career ladder as quickly as possible.|Kariyer basamaklarını olabildiğince hızlı tırmanmak istiyor.
+Work & Studies|nine-to-five job|isim|B2|mesai saatli düzenli iş|I don't think I'd be happy in a nine-to-five office job.|Dokuz-beş bir ofis işinde mutlu olacağımı sanmıyorum.
+Work & Studies|run my own business|kalıp|B2|kendi işimi yürütmek|In the future I'd love to run my own business.|Gelecekte kendi işimi yürütmeyi çok isterim.
+Hometown|neighbourhood|isim|B1|mahalle, semt|I grew up in a quiet neighbourhood near the river.|Nehrin yakınında sakin bir mahallede büyüdüm.
+Hometown|suburbs|isim|B2|banliyö, şehrin dış semtleri|Many families move to the suburbs to have more space.|Birçok aile daha fazla alan için banliyölere taşınıyor.
+Hometown|bustling|sıfat|C1|hareketli, cıvıl cıvıl|The city centre is bustling with people at weekends.|Şehir merkezi hafta sonları insanlarla cıvıl cıvıl olur.
+Hometown|lively|sıfat|B2|canlı, hareketli|It's a lively town with lots of cafés and street markets.|Bol kafesi ve sokak pazarı olan canlı bir kasaba.
+Hometown|residential area|isim|B2|konut bölgesi|I live in a residential area, so it's very quiet at night.|Bir konut bölgesinde yaşıyorum, bu yüzden geceleri çok sessiz.
+Hometown|landmark|isim|C1|simge yapı|The old clock tower is the most famous landmark in my town.|Eski saat kulesi kasabamın en ünlü simge yapısıdır.
+Hometown|local specialty|isim|B2|yöresel lezzet|You should try the local specialty, a kind of sweet pastry.|Yöresel lezzeti, bir çeşit tatlı hamur işini denemelisin.
+Hometown|historic|sıfat|B2|tarihi|The historic part of the city attracts a lot of tourists.|Şehrin tarihi bölümü çok sayıda turist çekiyor.
+Hometown|population|isim|B1|nüfus|My hometown has a population of about two hundred thousand.|Memleketimin yaklaşık iki yüz bin nüfusu var.
+Hometown|the outskirts|isim|C1|şehrin kenar kısımları|My parents live on the outskirts of the city.|Ailem şehrin kenar kısmında yaşıyor.
+Hometown|move away|kalıp|B1|(başka yere) taşınmak|Most young people move away to study in bigger cities.|Gençlerin çoğu büyük şehirlerde okumak için taşınıp gidiyor.
+Hometown|sense of community|isim|C1|topluluk duygusu|There is a strong sense of community in small towns.|Küçük kasabalarda güçlü bir topluluk duygusu vardır.
+Hometown|tranquil|sıfat|C1|sakin, huzurlu|The village is tranquil, especially early in the morning.|Köy özellikle sabahın erken saatlerinde çok huzurlu.
+Hometown|tourist attraction|isim|B2|turistik yer|The castle is the main tourist attraction in the area.|Kale bölgedeki başlıca turistik yer.
+Hometown|coastal town|isim|B2|sahil kasabası|I come from a small coastal town in the west of Turkey.|Türkiye'nin batısında küçük bir sahil kasabasındanım.
+Hometown|surrounded by|kalıp|B2|ile çevrili|My town is surrounded by mountains and forests.|Kasabam dağlar ve ormanlarla çevrili.
+Hometown|cost of living|isim|B2|hayat pahalılığı, geçim masrafı|The cost of living is much lower than in Istanbul.|Hayat pahalılığı İstanbul'dakinden çok daha düşük.
+Hometown|amenities|isim|C1|olanaklar, tesisler|The town has good amenities, like a hospital, parks and a library.|Kasabanın hastane, parklar ve kütüphane gibi iyi olanakları var.
+Hometown|in the heart of|kalıp|B2|tam ortasında, kalbinde|Our flat is in the heart of the old town.|Dairemiz eski şehrin tam kalbinde.
+Hometown|change beyond recognition|deyim|C1|tanınmayacak kadar değişmek|My hometown has changed beyond recognition in the last ten years.|Memleketim son on yılda tanınmayacak kadar değişti.
+Home|detached house|isim|B2|müstakil ev|We live in a detached house with a small garden.|Küçük bahçeli müstakil bir evde yaşıyoruz.
+Home|block of flats|isim|B2|apartman|Most people in my city live in blocks of flats.|Şehrimdeki insanların çoğu apartmanlarda yaşıyor.
+Home|spacious|sıfat|B2|geniş, ferah|Our living room is spacious and full of light.|Oturma odamız geniş ve aydınlık.
+Home|cosy|sıfat|B2|sıcacık, rahat|My bedroom is small but very cosy.|Yatak odam küçük ama çok sıcacık.
+Home|cramped|sıfat|C1|dar, sıkışık|The flat was too cramped for a family of five.|Daire beş kişilik bir aile için fazla dardı.
+Home|rent|fiil|B1|kiralamak|I rent a small flat close to my office.|Ofisime yakın küçük bir daire kiralıyorum.
+Home|landlord|isim|B2|ev sahibi (kiraya veren)|Our landlord is very helpful when something breaks.|Bir şey bozulduğunda ev sahibimiz çok yardımcı oluyor.
+Home|move house|kalıp|B2|taşınmak (ev değiştirmek)|We moved house three times when I was a child.|Ben çocukken üç kez taşındık.
+Home|furnished|sıfat|B2|eşyalı|Students usually look for furnished flats.|Öğrenciler genellikle eşyalı daire arar.
+Home|household chores|isim|B2|ev işleri|We share the household chores equally at home.|Evde ev işlerini eşit olarak paylaşıyoruz.
+Home|decorate|fiil|B1|dekore etmek, döşemek|I decorated my room with photos and plants.|Odamı fotoğraflar ve bitkilerle süsledim.
+Home|feel at home|deyim|B2|kendini evinde hissetmek|My grandmother always makes guests feel at home.|Büyükannem misafirlerin kendilerini evlerinde hissetmesini sağlar.
+Home|share a flat|kalıp|B1|ev paylaşmak|I shared a flat with two friends during university.|Üniversitede iki arkadaşımla ev paylaştım.
+Home|mortgage|isim|B2|konut kredisi|Young couples find it hard to get a mortgage these days.|Genç çiftler bugünlerde konut kredisi almakta zorlanıyor.
+Home|open-plan|sıfat|C1|bölmesiz, açık planlı|We have an open-plan kitchen and living room.|Açık planlı bir mutfak ve oturma odamız var.
+Home|natural light|isim|B2|gün ışığı|I prefer rooms with plenty of natural light.|Bol gün ışığı alan odaları tercih ederim.
+Home|neighbour|isim|B1|komşu|Our neighbours are friendly and we often chat.|Komşularımız cana yakın ve sık sık sohbet ederiz.
+Home|downsize|fiil|C1|daha küçük bir eve geçmek|After the children left, my parents decided to downsize.|Çocuklar gittikten sonra ailem daha küçük bir eve geçmeye karar verdi.
+Home|renovate|fiil|B2|yenilemek, tadilat yapmak|We renovated the bathroom last year.|Geçen yıl banyoyu yeniledik.
+Home|balcony|isim|B1|balkon|In summer we have breakfast on the balcony.|Yazın kahvaltıyı balkonda yaparız.
+Family|immediate family|isim|C1|çekirdek aile (anne, baba, kardeşler)|Only my immediate family came to the small ceremony.|Küçük törene sadece çekirdek ailem geldi.
+Family|extended family|isim|B2|geniş aile|We see our extended family at every religious holiday.|Her bayramda geniş ailemizi görürüz.
+Family|only child|isim|B1|tek çocuk|As an only child, I spent a lot of time with adults.|Tek çocuk olarak yetişkinlerle çok vakit geçirdim.
+Family|siblings|isim|B2|kardeşler|I have two siblings, an older brother and a younger sister.|İki kardeşim var, bir ağabeyim ve bir kız kardeşim.
+Family|take after|kalıp|B2|-e çekmek, benzemek|I take after my father; we're both quite calm.|Babama çekmişim; ikimiz de oldukça sakiniz.
+Family|look up to|kalıp|B2|örnek almak, saygı duymak|I've always looked up to my older sister.|Ablamı hep örnek almışımdır.
+Family|bring up|kalıp|B2|yetiştirmek, büyütmek|My grandparents brought me up while my parents worked.|Ailem çalışırken beni büyükannemle büyükbabam büyüttü.
+Family|upbringing|isim|C1|yetiştirilme tarzı|My upbringing taught me to respect older people.|Yetiştirilme tarzım bana büyüklere saygı duymayı öğretti.
+Family|generation gap|isim|C1|kuşak çatışması, nesil farkı|There is a big generation gap between me and my grandparents when it comes to technology.|Teknoloji konusunda büyükannemle büyükbabam ve benim aramda büyük bir nesil farkı var.
+Family|close to|kalıp|B1|-e yakın (duygusal olarak)|I'm very close to my mother; I tell her everything.|Anneme çok yakınım; ona her şeyi anlatırım.
+Family|family gathering|isim|B2|aile toplantısı, aile buluşması|We have a big family gathering every New Year's Eve.|Her yılbaşı gecesi büyük bir aile buluşması yaparız.
+Family|household|isim|B2|hane, ev halkı|In my household, everyone helps with the cooking.|Bizim evde herkes yemek yapmaya yardım eder.
+Family|strict|sıfat|B2|katı, sıkı|My parents were quite strict about homework.|Ailem ödev konusunda oldukça katıydı.
+Family|supportive|sıfat|B2|destekleyici|My family has always been supportive of my decisions.|Ailem kararlarımda beni hep destekledi.
+Family|single parent|isim|B2|tek ebeveyn|Being a single parent and working full-time is very hard.|Tek ebeveyn olup tam zamanlı çalışmak çok zor.
+Family|nuclear family|isim|C1|çekirdek aile|The nuclear family is now more common than living with grandparents.|Çekirdek aile artık büyükanne ve büyükbabayla yaşamaktan daha yaygın.
+Family|family values|isim|B2|aile değerleri|Family values are still very important in Turkish culture.|Aile değerleri Türk kültüründe hâlâ çok önemli.
+Family|quality time|isim|B2|birlikte geçirilen değerli zaman|We try to spend quality time together at weekends.|Hafta sonları birlikte kaliteli vakit geçirmeye çalışırız.
+Family|run in the family|deyim|C1|ailede olmak, soydan gelmek|Musical talent runs in my family.|Müzik yeteneği bizim ailede var.
+Family|get along with|kalıp|B1|ile iyi geçinmek|I get along with my cousins really well.|Kuzenlerimle gerçekten çok iyi geçinirim.
+Hobbies|pastime|isim|C1|boş zaman uğraşı|Reading is my favourite pastime in winter.|Kışın en sevdiğim boş zaman uğraşı kitap okumak.
+Hobbies|take up|kalıp|B2|(bir hobiye) başlamak|I took up painting during the lockdown.|Karantina döneminde resim yapmaya başladım.
+Hobbies|unwind|fiil|C1|gevşemek, kafa dinlemek|I listen to music to unwind after a long day.|Uzun bir günün ardından kafa dinlemek için müzik dinlerim.
+Hobbies|be into|kalıp|B1|-e merakı olmak, -i sevmek|I'm really into photography at the moment.|Şu sıralar fotoğrafçılığa çok merak saldım.
+Hobbies|passionate about|sıfat|B2|-e tutkuyla bağlı|My brother is passionate about cooking.|Kardeşim yemek yapmaya tutkuyla bağlı.
+Hobbies|DIY|isim|B2|kendin yap (tamirat, el işi)|My father loves DIY and fixes everything himself.|Babam kendin yap işlerini çok sever ve her şeyi kendisi tamir eder.
+Hobbies|gardening|isim|B1|bahçecilik|Gardening helps my grandmother stay active.|Bahçecilik büyükannemin aktif kalmasına yardımcı oluyor.
+Hobbies|board games|isim|B1|kutu oyunları|We often play board games with friends on Friday nights.|Cuma akşamları sık sık arkadaşlarla kutu oyunu oynarız.
+Hobbies|recharge my batteries|deyim|C1|enerji toplamak, dinlenip kendine gelmek|A weekend in nature helps me recharge my batteries.|Doğada bir hafta sonu enerji toplamama yardım ediyor.
+Hobbies|leisure time|isim|B2|boş zaman|I don't have much leisure time during the exam period.|Sınav döneminde fazla boş zamanım olmuyor.
+Hobbies|therapeutic|sıfat|C1|iyileştirici, rahatlatıcı|I find knitting quite therapeutic.|Örgü örmeyi oldukça rahatlatıcı buluyorum.
+Hobbies|time-consuming|sıfat|B2|zaman alan|Learning an instrument is fun but time-consuming.|Bir enstrüman öğrenmek eğlenceli ama zaman alıcı.
+Hobbies|go hiking|kalıp|B1|doğa yürüyüşüne çıkmak|We go hiking in the mountains whenever the weather is nice.|Hava güzel olduğunda dağlarda yürüyüşe çıkarız.
+Hobbies|photography|isim|B1|fotoğrafçılık|I got interested in photography when I bought my first camera.|İlk fotoğraf makinemi aldığımda fotoğrafçılığa ilgi duydum.
+Hobbies|creative outlet|isim|C1|yaratıcılığı dışa vurma yolu|Writing poems is a creative outlet for me.|Şiir yazmak benim için yaratıcılığımı dışa vurmanın bir yolu.
+Hobbies|give up|kalıp|B1|bırakmak, vazgeçmek|I gave up playing the piano when I started high school.|Liseye başlayınca piyano çalmayı bıraktım.
+Hobbies|get hooked on|kalıp|C1|-e kapılmak, bağlanmak|I got hooked on chess after watching a series about it.|Bir dizi izledikten sonra satranca kapıldım.
+Hobbies|from scratch|deyim|C1|sıfırdan|I learned to bake bread from scratch by watching videos.|Video izleyerek sıfırdan ekmek yapmayı öğrendim.
+Hobbies|relaxing|sıfat|B1|rahatlatıcı|Fishing is a relaxing hobby for my father.|Balık tutmak babam için rahatlatıcı bir hobi.
+Hobbies|sociable|sıfat|B2|sosyal, insanlarla birlikte olmayı seven|Team sports are a good hobby for sociable people.|Takım sporları sosyal insanlar için iyi bir hobi.
+Travel & Holidays|accommodation|isim|B2|konaklama, kalacak yer|Finding cheap accommodation in the city centre was harder than we expected.|Şehir merkezinde ucuz bir kalacak yer bulmak beklediğimizden zordu.
+Travel & Holidays|book (a hotel)|fiil|B1|rezervasyon yapmak|I usually book my hotel online a few weeks before the trip.|Otelimi genellikle yolculuktan birkaç hafta önce internetten ayırtırım.
+Travel & Holidays|breathtaking view|kalıp|B2|nefes kesen manzara|From the top of the hill we had a breathtaking view of the whole valley.|Tepenin zirvesinden bütün vadinin nefes kesen manzarasını gördük.
+Travel & Holidays|stunning landscape|kalıp|B2|göz alıcı manzara|The north of the country is famous for its stunning landscapes and lakes.|Ülkenin kuzeyi göz alıcı manzaraları ve gölleriyle ünlüdür.
+Travel & Holidays|travel agency|isim|B1|seyahat acentesi|We booked the whole trip through a local travel agency.|Bütün geziyi yerel bir seyahat acentesi aracılığıyla ayarladık.
+Travel & Holidays|affordable|sıfat|B2|uygun fiyatlı|Train travel is more affordable than flying in my country.|Benim ülkemde trenle seyahat uçakla gitmekten daha uygun fiyatlı.
+Travel & Holidays|ancient|sıfat|B1|antik, çok eski|We spent a day walking around the ancient ruins near the coast.|Bir günümüzü sahile yakın antik kalıntıları gezerek geçirdik.
+Travel & Holidays|far-off destination|kalıp|B2|uzak bir yer, uzak diyar|Young people today are keen to travel to far-off destinations like Japan or Peru.|Bugünün gençleri Japonya ya da Peru gibi uzak yerlere gitmeye hevesli.
+Travel & Holidays|picturesque|sıfat|C1|kartpostal gibi, pitoresk|We stayed in a picturesque village with narrow streets and old stone houses.|Dar sokakları ve eski taş evleri olan kartpostal gibi bir köyde kaldık.
+Travel & Holidays|holiday of a lifetime|kalıp|B2|hayatının tatili|Visiting New Zealand was the holiday of a lifetime for my parents.|Yeni Zelanda'yı ziyaret etmek annemle babam için hayatlarının tatiliydi.
+Travel & Holidays|guided tour|isim|B1|rehberli tur|We joined a guided tour of the old town, which was really informative.|Eski şehirde rehberli bir tura katıldık, gerçekten çok bilgilendiriciydi.
+Travel & Holidays|journey|isim|B1|yolculuk|The journey from Istanbul to Ankara takes about four hours by fast train.|İstanbul'dan Ankara'ya hızlı trenle yolculuk yaklaşık dört saat sürer.
+Travel & Holidays|memorable|sıfat|B2|unutulmaz|The most memorable part of the trip was watching the sunrise over the sea.|Gezinin en unutulmaz anı denizin üzerinde güneşin doğuşunu izlemekti.
+Travel & Holidays|in the middle of nowhere|deyim|B2|ıssız bir yerde, dünyanın öbür ucunda|The hotel was nice, but it was in the middle of nowhere, so we needed a car.|Otel güzeldi ama ıssız bir yerdeydi, bu yüzden arabaya ihtiyacımız oldu.
+Travel & Holidays|holiday resort|isim|B2|tatil köyü|Many families prefer a holiday resort because everything is in one place.|Birçok aile her şey tek bir yerde olduğu için tatil köyünü tercih ediyor.
+Travel & Holidays|wildlife safari|isim|B2|vahşi yaşam safarisi|Going on a wildlife safari in Kenya is one of my biggest dreams.|Kenya'da bir vahşi yaşam safarisine çıkmak en büyük hayallerimden biri.
+Travel & Holidays|package tour|isim|B2|her şey dahil tur, paket tur|A package tour is convenient because flights, hotels and meals are included.|Paket tur kullanışlıdır çünkü uçuşlar, oteller ve yemekler dahildir.
+Travel & Holidays|cost an arm and a leg|deyim|C1|aşırı pahalı olmak, servet tutmak|Hotels in that city cost an arm and a leg during the summer.|O şehirde oteller yazın servet tutuyor.
+Travel & Holidays|off the beaten track|deyim|C1|turistlerin pek gitmediği, ıssız|We prefer quiet villages that are off the beaten track.|Turistlerin pek uğramadığı sakin köyleri tercih ederiz.
+Travel & Holidays|jet lag|isim|B2|uçuş sonrası saat farkı yorgunluğu|I had terrible jet lag for three days after flying to Japan.|Japonya'ya uçtuktan sonra üç gün boyunca berbat bir saat farkı yorgunluğu yaşadım.
+Sport|brisk walk|kalıp|B2|tempolu yürüyüş|I try to go for a brisk walk every morning before work.|Her sabah işten önce tempolu bir yürüyüş yapmaya çalışırım.
+Sport|build muscle|kalıp|B2|kas yapmak|Lifting weights twice a week is a good way to build muscle.|Haftada iki kez ağırlık kaldırmak kas yapmanın iyi bir yoludur.
+Sport|football pitch|isim|B2|futbol sahası|There is a small football pitch behind our school.|Okulumuzun arkasında küçük bir futbol sahası var.
+Sport|sports facilities|isim|B2|spor tesisleri|Our town needs better sports facilities for young people.|Kasabamızın gençler için daha iyi spor tesislerine ihtiyacı var.
+Sport|get into shape|kalıp|B2|forma girmek|I started swimming last year to get into shape.|Forma girmek için geçen yıl yüzmeye başladım.
+Sport|out of condition|kalıp|C1|formsuz, kondisyonu düşük|After the long winter I felt really out of condition.|Uzun kıştan sonra kendimi gerçekten formsuz hissettim.
+Sport|treadmill|isim|B2|koşu bandı|When it rains, I run on the treadmill at the gym.|Yağmur yağdığında spor salonunda koşu bandında koşarım.
+Sport|maintain|fiil|B2|sürdürmek, korumak|It is not easy to maintain a healthy routine when you work long hours.|Uzun saatler çalıştığında sağlıklı bir düzeni sürdürmek kolay değil.
+Sport|trial and error|kalıp|C1|deneme yanılma|I found the best training plan for me by trial and error.|Bana en uygun antrenman planını deneme yanılma yoluyla buldum.
+Sport|extreme sport|isim|B2|ekstrem spor|Extreme sports like skydiving are becoming more popular among young people.|Paraşütle atlama gibi ekstrem sporlar gençler arasında giderek popülerleşiyor.
+Sport|obsessed (with)|sıfat|B2|takıntılı, kafayı takmış|My brother is obsessed with football and watches every match.|Kardeşim futbola kafayı takmış durumda ve her maçı izliyor.
+Sport|discipline|isim|B2|disiplin|Team sports teach children discipline and how to work with others.|Takım sporları çocuklara disiplini ve başkalarıyla çalışmayı öğretir.
+Sport|competitive|sıfat|B2|rekabetçi, hırslı|I'm very competitive, so I hate losing at anything.|Çok rekabetçiyim, bu yüzden hiçbir şeyde kaybetmeyi sevmem.
+Sport|stamina|isim|C1|dayanıklılık, kondisyon|Running long distances helps you build stamina.|Uzun mesafe koşmak dayanıklılık kazanmana yardımcı olur.
+Sport|team spirit|isim|B2|takım ruhu|Our coach always talked about the importance of team spirit.|Antrenörümüz hep takım ruhunun öneminden bahsederdi.
+Sport|work out|kalıp|B2|spor yapmak, antrenman yapmak|I work out at the gym three times a week.|Haftada üç kez spor salonunda antrenman yaparım.
+Sport|sedentary lifestyle|isim|C1|hareketsiz yaşam tarzı|Office workers often have a sedentary lifestyle.|Ofis çalışanlarının genellikle hareketsiz bir yaşam tarzı olur.
+Sport|spectator sport|isim|C1|izlemesi zevkli spor|Football is the most popular spectator sport in my country.|Futbol ülkemde en çok izlenen spor.
+Sport|warm up|kalıp|B2|ısınmak (spordan önce)|Always warm up before running to avoid injuries.|Sakatlanmamak için koşmadan önce mutlaka ısın.
+Sport|personal best|isim|B2|kişisel rekor|I beat my personal best in the 5K race last month.|Geçen ay 5 kilometre koşusunda kişisel rekorumu kırdım.
+Education|bachelor's degree|isim|B2|lisans diploması|I have a bachelor's degree in engineering from a state university.|Bir devlet üniversitesinden mühendislik lisans diplomam var.
+Education|master's degree|isim|B2|yüksek lisans|She is planning to do a master's degree abroad next year.|Gelecek yıl yurt dışında yüksek lisans yapmayı planlıyor.
+Education|literacy|isim|C1|okuryazarlık|Reading to children at home improves their literacy skills.|Evde çocuklara kitap okumak onların okuryazarlık becerilerini geliştirir.
+Education|bookworm|isim|B2|kitap kurdu|I was a real bookworm as a child and always had a novel in my bag.|Çocukken tam bir kitap kurduydum ve çantamda hep bir roman olurdu.
+Education|state school|isim|B2|devlet okulu|I went to a state school, and most of my teachers were very supportive.|Bir devlet okuluna gittim ve öğretmenlerimin çoğu çok destekleyiciydi.
+Education|give feedback|kalıp|B2|geri bildirim vermek|Good teachers give feedback that helps students improve.|İyi öğretmenler öğrencilerin gelişmesine yardım eden geri bildirim verir.
+Education|tuition fees|isim|B2|öğrenim ücreti|Tuition fees at private universities have risen sharply in recent years.|Özel üniversitelerde öğrenim ücretleri son yıllarda hızla arttı.
+Education|compulsory|sıfat|B2|zorunlu|In many countries, learning a foreign language is compulsory at school.|Birçok ülkede okulda yabancı dil öğrenmek zorunludur.
+Education|curriculum|isim|B2|müfredat|I think the school curriculum should include more practical skills.|Bence okul müfredatı daha fazla pratik beceri içermeli.
+Education|peer|isim|C1|akran|Children often learn more from their peers than from adults.|Çocuklar çoğu zaman yetişkinlerden çok akranlarından öğrenir.
+Education|visual learner|isim|B2|görsel öğrenen kişi|I am a visual learner, so diagrams and charts help me a lot.|Görsel öğrenen biriyim, bu yüzden şemalar ve grafikler bana çok yardım ediyor.
+Education|evaluate|fiil|B2|değerlendirmek|Teachers evaluate students through exams, projects and class participation.|Öğretmenler öğrencileri sınavlar, projeler ve derse katılımla değerlendirir.
+Education|qualification|isim|B2|nitelik, diploma, yeterlilik belgesi|Employers today expect more than just academic qualifications.|Bugün işverenler sadece akademik diplomalardan fazlasını bekliyor.
+Education|rote learning|isim|C1|ezbere dayalı öğrenme|Rote learning helps you pass exams but not understand the subject.|Ezbere dayalı öğrenme sınavı geçmene yardım eder ama konuyu anlamanı sağlamaz.
+Education|hands-on experience|isim|C1|uygulamalı deneyim|Internships give students hands-on experience.|Stajlar öğrencilere uygulamalı deneyim kazandırır.
+Education|academic performance|isim|B2|akademik başarı|Sleep has a big effect on academic performance.|Uykunun akademik başarı üzerinde büyük bir etkisi vardır.
+Education|drop out|kalıp|B2|okulu bırakmak|Some students drop out because they need to work.|Bazı öğrenciler çalışmak zorunda oldukları için okulu bırakıyor.
+Education|distance learning|isim|B2|uzaktan eğitim|Distance learning became common during the pandemic.|Uzaktan eğitim pandemi sırasında yaygınlaştı.
+Education|extracurricular activities|isim|C1|ders dışı etkinlikler|Extracurricular activities like drama help students build confidence.|Drama gibi ders dışı etkinlikler öğrencilerin özgüven kazanmasına yardım eder.
+Education|lifelong learning|isim|C1|hayat boyu öğrenme|Lifelong learning is necessary in a fast-changing job market.|Hızla değişen bir iş piyasasında hayat boyu öğrenme gereklidir.
+Friends|enjoy each other's company|kalıp|B2|birlikte vakit geçirmekten hoşlanmak|We don't need to do anything special; we just enjoy each other's company.|Özel bir şey yapmamıza gerek yok; sadece birlikte vakit geçirmekten hoşlanıyoruz.
+Friends|like a second family|kalıp|B2|ikinci bir aile gibi|My university friends are like a second family to me.|Üniversite arkadaşlarım benim için ikinci bir aile gibi.
+Friends|a shoulder to cry on|deyim|C1|dert ortağı, ağlayacak bir omuz|When I lost my job, my best friend was always there as a shoulder to cry on.|İşimi kaybettiğimde en yakın arkadaşım hep dert ortağım oldu.
+Friends|relative|isim|B1|akraba|We usually visit our relatives during the holidays.|Bayramlarda genellikle akrabalarımızı ziyaret ederiz.
+Friends|get to know someone|kalıp|B1|birini tanımak|It takes time to really get to know someone.|Birini gerçekten tanımak zaman alır.
+Friends|fair-weather friend|deyim|C1|iyi gün dostu|He turned out to be a fair-weather friend who disappeared when I needed help.|Yardıma ihtiyacım olduğunda ortadan kaybolan bir iyi gün dostu çıktı.
+Friends|ups and downs|deyim|B2|iniş çıkışlar|Every friendship has its ups and downs.|Her arkadaşlığın iniş çıkışları vardır.
+Friends|well-matched|sıfat|C1|birbirine uygun, iyi anlaşan|We are well-matched because we both love sport and travel.|Birbirimize çok uygunuz çünkü ikimiz de sporu ve seyahati seviyoruz.
+Friends|have a lot in common|kalıp|B1|birçok ortak noktası olmak|My best friend and I have a lot in common, especially our taste in music.|En yakın arkadaşımla birçok ortak noktamız var, özellikle müzik zevkimiz.
+Friends|get in touch|kalıp|B1|iletişime geçmek|I got in touch with an old school friend on social media last month.|Geçen ay sosyal medyada eski bir okul arkadaşımla iletişime geçtim.
+Friends|confidant|isim|C1|sırdaş|My sister is my closest confidant; I tell her everything.|Ablam en yakın sırdaşım; ona her şeyi anlatırım.
+Friends|close-knit|sıfat|C1|birbirine sıkı sıkıya bağlı|We are a close-knit group of friends from high school.|Liseden birbirine sıkı sıkıya bağlı bir arkadaş grubuyuz.
+Friends|drift apart|kalıp|C1|zamanla uzaklaşmak|We drifted apart after she moved to another city.|O başka bir şehre taşınınca zamanla uzaklaştık.
+Friends|get on well with|kalıp|B1|ile iyi anlaşmak|I get on well with people who have a good sense of humour.|Espri anlayışı iyi olan insanlarla iyi anlaşırım.
+Friends|mutual friend|isim|B2|ortak arkadaş|We met through a mutual friend at a birthday party.|Bir doğum günü partisinde ortak bir arkadaş aracılığıyla tanıştık.
+Friends|lifelong friend|isim|B2|ömürlük arkadaş|I think we will be lifelong friends.|Sanırım ömür boyu arkadaş kalacağız.
+Friends|trustworthy|sıfat|B2|güvenilir|A good friend has to be trustworthy and honest.|İyi bir arkadaş güvenilir ve dürüst olmalı.
+Friends|see eye to eye|deyim|C1|aynı fikirde olmak|We don't always see eye to eye, but we respect each other.|Her zaman aynı fikirde değiliz ama birbirimize saygı duyarız.
+Friends|hit it off|deyim|C1|hemen kaynaşmak|We hit it off the first time we met.|İlk tanıştığımızda hemen kaynaştık.
+Friends|peer pressure|isim|C1|arkadaş/akran baskısı|Teenagers often start smoking because of peer pressure.|Gençler çoğu zaman akran baskısı yüzünden sigaraya başlıyor.
+Technology|cutting-edge|sıfat|C1|en yeni, son teknoloji|The hospital uses cutting-edge equipment to diagnose diseases early.|Hastane hastalıkları erken teşhis etmek için son teknoloji cihazlar kullanıyor.
+Technology|computer age|isim|B2|bilgisayar çağı|In the computer age, children learn to use tablets before they can read.|Bilgisayar çağında çocuklar okumayı öğrenmeden tablet kullanmayı öğreniyor.
+Technology|download|fiil|B1|indirmek|I download podcasts to listen to on the way to work.|İşe giderken dinlemek için podcast indiririm.
+Technology|reinstall|fiil|B2|yeniden kurmak (program)|The program stopped working, so I had to reinstall it.|Program çalışmayı bıraktı, bu yüzden onu yeniden kurmak zorunda kaldım.
+Technology|essential|sıfat|B2|vazgeçilmez, çok gerekli|A smartphone has become an essential part of daily life.|Akıllı telefon günlük hayatın vazgeçilmez bir parçası oldu.
+Technology|gadget|isim|B2|alet, cihaz|My father loves buying new gadgets for the kitchen.|Babam mutfak için yeni aletler almayı çok sever.
+Technology|browser|isim|B2|tarayıcı (internet)|You can open several websites at once in different browser tabs.|Farklı tarayıcı sekmelerinde aynı anda birkaç site açabilirsin.
+Technology|crash|fiil|B2|çökmek (bilgisayar)|My laptop crashed just before I saved my essay.|Dizüstü bilgisayarım tam yazımı kaydetmeden önce çöktü.
+Technology|upgrade|fiil|B2|yükseltmek, daha iyisine geçmek|I need to upgrade my phone because it is getting very slow.|Telefonumu yenilemem gerekiyor çünkü çok yavaşlıyor.
+Technology|wireless network|isim|B2|kablosuz ağ|Most cafés now offer a free wireless network to their customers.|Artık çoğu kafe müşterilerine ücretsiz kablosuz ağ sunuyor.
+Technology|update|fiil|B1|güncellemek|Remember to update your apps regularly to keep your phone secure.|Telefonunu güvende tutmak için uygulamalarını düzenli olarak güncellemeyi unutma.
+Technology|well-oiled machine|deyim|C1|tıkır tıkır işleyen sistem|After a few months, our team worked like a well-oiled machine.|Birkaç ay sonra ekibimiz tıkır tıkır işleyen bir makine gibi çalıştı.
+Technology|access a website|kalıp|B2|bir siteye erişmek|Students can access the library website from home.|Öğrenciler kütüphanenin sitesine evden erişebilir.
+Technology|addict|isim|B2|bağımlı|Some teenagers become social media addicts without realising it.|Bazı gençler farkına varmadan sosyal medya bağımlısı oluyor.
+Technology|go down a rabbit hole|deyim|C1|bir konuya dalıp kaybolmak|I went down a rabbit hole of videos and lost two hours.|Videolara dalıp gittim ve iki saatimi kaybettim.
+Technology|accurately|zarf|B2|doğru şekilde, kesin olarak|Modern apps can accurately measure how many steps you take.|Modern uygulamalar kaç adım attığını doğru bir şekilde ölçebiliyor.
+Technology|restrict|fiil|B2|kısıtlamak|Some parents restrict how much time their children spend online.|Bazı ebeveynler çocuklarının internette ne kadar vakit geçirdiğini kısıtlıyor.
+Technology|get rid of|kalıp|B1|-den kurtulmak|I finally got rid of my old computer and bought a new one.|Sonunda eski bilgisayarımdan kurtulup yenisini aldım.
+Technology|user-friendly|sıfat|B2|kullanımı kolay|The new app is very user-friendly, even for older people.|Yeni uygulama yaşlılar için bile çok kullanışlı.
+Technology|screen time|isim|B2|ekran başında geçen süre|Parents should limit their children's screen time.|Ebeveynler çocuklarının ekran süresini sınırlamalı.
+Food|fussy eater|isim|B2|yemek seçen kişi|My little brother is a fussy eater and refuses to eat vegetables.|Küçük kardeşim yemek seçiyor ve sebze yemeyi reddediyor.
+Food|cuisine|isim|B2|mutfak (bir ülkenin yemekleri)|Italian cuisine is popular all over the world.|İtalyan mutfağı tüm dünyada popüler.
+Food|culinary|sıfat|C1|mutfakla ilgili, yemekle ilgili|The city is famous for its culinary traditions.|Şehir yemek gelenekleriyle ünlüdür.
+Food|mouth-watering|sıfat|C1|ağız sulandıran|The bakery near my house sells mouth-watering cakes.|Evimin yakınındaki fırın ağız sulandıran pastalar satıyor.
+Food|nutritious|sıfat|C1|besleyici|A nutritious breakfast gives you energy for the whole morning.|Besleyici bir kahvaltı sana bütün sabah için enerji verir.
+Food|processed food|isim|B2|işlenmiş gıda|Doctors recommend eating less processed food and more fresh vegetables.|Doktorlar daha az işlenmiş gıda ve daha çok taze sebze yemeyi öneriyor.
+Food|quick snack|isim|B1|hızlı atıştırmalık|I usually have a quick snack between lectures.|Dersler arasında genellikle hızlıca bir şeyler atıştırırım.
+Food|starving|sıfat|B2|çok aç, açlıktan ölmek üzere|I skipped lunch, so I was starving by the evening.|Öğle yemeğini atladım, bu yüzden akşama kadar çok acıkmıştım.
+Food|takeaway|isim|B2|paket servis yemek|On busy weekdays we often order a takeaway.|Yoğun hafta içi günlerinde sık sık paket yemek sipariş ederiz.
+Food|follow a recipe|kalıp|B1|tarife uymak, tarifle yemek yapmak|I can cook simple meals if I follow a recipe carefully.|Tarife dikkatle uyarsam basit yemekler yapabilirim.
+Food|fatty food|isim|B1|yağlı yiyecek|Eating too much fatty food can lead to heart problems.|Çok fazla yağlı yiyecek yemek kalp sorunlarına yol açabilir.
+Food|junk food|isim|B1|abur cubur|Schools should not sell junk food to children.|Okullar çocuklara abur cubur satmamalı.
+Food|avoid|fiil|B1|kaçınmak|I try to avoid sugary drinks during the week.|Hafta içi şekerli içeceklerden kaçınmaya çalışırım.
+Food|wholesome|sıfat|C1|sağlıklı ve besleyici|My grandmother always cooked simple, wholesome meals.|Büyükannem hep basit, sağlıklı yemekler pişirirdi.
+Food|ingredients|isim|B1|malzemeler|Fresh ingredients make a big difference to the taste of a dish.|Taze malzemeler bir yemeğin tadında büyük fark yaratır.
+Food|spicy|sıfat|B1|baharatlı, acı|I love spicy food, especially dishes from the south of Turkey.|Baharatlı yemekleri çok severim, özellikle Türkiye'nin güneyinden olanları.
+Food|cabbage|isim|B1|lahana|Cabbage is cheap, healthy and easy to cook in winter.|Lahana kışın ucuz, sağlıklı ve pişirmesi kolay bir sebzedir.
+Food|bitter|sıfat|B1|acı (tat)|Black coffee is too bitter for me without milk.|Sütsüz sade kahve benim için fazla acı.
+Food|sour|sıfat|B1|ekşi|Green apples have a slightly sour taste.|Yeşil elmaların hafif ekşi bir tadı vardır.
+Food|balanced diet|isim|B2|dengeli beslenme|A balanced diet includes vegetables, protein and whole grains.|Dengeli beslenme sebze, protein ve tam tahılları içerir.
+Fashion|vintage|sıfat|B2|eski tarz, nostaljik|She loves wearing vintage clothes from the seventies.|Yetmişlerden kalma eski tarz kıyafetler giymeyi çok seviyor.
+Fashion|look|isim|B1|görünüm, tarz|I prefer a simple, natural look to wearing a lot of accessories.|Çok aksesuar takmaktansa sade ve doğal bir görünümü tercih ederim.
+Fashion|casual outfit|isim|B2|günlük kıyafet|On weekends I just wear a casual outfit like jeans and a T-shirt.|Hafta sonları kot ve tişört gibi günlük bir kıyafet giyerim.
+Fashion|formal|sıfat|B1|resmi|You need to wear formal clothes for a job interview.|İş görüşmesi için resmi kıyafet giymen gerekir.
+Fashion|patterned|sıfat|B2|desenli|I usually choose plain shirts rather than patterned ones.|Genellikle desenli gömlekler yerine düz olanları seçerim.
+Fashion|distinguishing|sıfat|C1|ayırt edici|Bright colours are the distinguishing feature of her style.|Canlı renkler onun tarzının ayırt edici özelliği.
+Fashion|preference|isim|B2|tercih|My clothing preference depends mainly on comfort.|Kıyafet tercihim esas olarak rahatlığa bağlı.
+Fashion|fashionable|sıfat|B2|modaya uygun|Fashionable clothes are often expensive and go out of style quickly.|Modaya uygun kıyafetler çoğu zaman pahalıdır ve çabuk demode olur.
+Fashion|remarkable|sıfat|B2|dikkat çekici, olağanüstü|The designer's latest collection was truly remarkable.|Tasarımcının son koleksiyonu gerçekten dikkat çekiciydi.
+Fashion|slim fit|sıfat|B2|dar kesim|Slim fit trousers are fashionable, but I find them uncomfortable.|Dar kesim pantolonlar moda ama ben onları rahatsız buluyorum.
+Fashion|appearance|isim|B2|dış görünüş|Some people care too much about their appearance.|Bazı insanlar dış görünüşlerine çok fazla önem veriyor.
+Fashion|business event|isim|B2|iş etkinliği|I always wear a suit to business events.|İş etkinliklerine her zaman takım elbise giyerim.
+Fashion|trendy|sıfat|B2|moda olan, popüler|She always wears trendy clothes she finds online.|Hep internette bulduğu moda kıyafetleri giyer.
+Fashion|dress code|isim|B2|kıyafet kuralı|Our office has a strict dress code.|Ofisimizin katı bir kıyafet kuralı var.
+Fashion|second-hand|sıfat|B2|ikinci el|Buying second-hand clothes is cheaper and better for the environment.|İkinci el kıyafet almak daha ucuz ve çevre için daha iyi.
+Fashion|fast fashion|isim|C1|hızlı moda (ucuz, kısa ömürlü giyim)|Fast fashion creates a huge amount of textile waste.|Hızlı moda devasa miktarda tekstil atığı yaratıyor.
+Fashion|go out of fashion|kalıp|B2|modası geçmek|Skinny jeans went out of fashion a few years ago.|Dar kot pantolonların modası birkaç yıl önce geçti.
+Fashion|suit|fiil|B2|yakışmak|Dark colours really suit you.|Koyu renkler sana gerçekten yakışıyor.
+Fashion|designer label|isim|C1|tasarımcı markası|Some people spend a fortune on designer labels.|Bazı insanlar tasarımcı markalarına servet harcıyor.
+Fashion|self-expression|isim|C1|kendini ifade etme|For many teenagers, clothes are a form of self-expression.|Birçok genç için kıyafetler kendini ifade etmenin bir yolu.
+Animals|faithful|sıfat|B2|sadık|Dogs are known as faithful companions.|Köpekler sadık dostlar olarak bilinir.
+Animals|animal lover|isim|B1|hayvansever|As an animal lover, I feed the street cats in my neighbourhood.|Bir hayvansever olarak mahallemdeki sokak kedilerini beslerim.
+Animals|deer|isim|B1|geyik|We saw a deer crossing the road near the forest.|Ormanın yakınında yolu geçen bir geyik gördük.
+Animals|gazelle|isim|B2|ceylan|Gazelles can run very fast to escape from predators.|Ceylanlar avcılarından kaçmak için çok hızlı koşabilir.
+Animals|habitat|isim|B2|yaşam alanı, doğal ortam|Many animals are losing their natural habitat because of new roads.|Birçok hayvan yeni yollar yüzünden doğal yaşam alanını kaybediyor.
+Animals|urban area|isim|B2|kentsel alan|Foxes are now often seen in urban areas.|Tilkiler artık sık sık kentsel alanlarda görülüyor.
+Animals|rural area|isim|B2|kırsal alan|People in rural areas usually keep animals like chickens and cows.|Kırsal alanlarda yaşayan insanlar genellikle tavuk ve inek gibi hayvanlar besler.
+Animals|region|isim|B1|bölge|This region is home to many rare birds.|Bu bölge birçok nadir kuşa ev sahipliği yapıyor.
+Animals|leather|isim|B2|deri (işlenmiş)|Some people refuse to buy leather shoes for ethical reasons.|Bazı insanlar etik sebeplerle deri ayakkabı almayı reddediyor.
+Animals|feather|isim|B2|kuş tüyü|The bird's bright feathers help it attract a partner.|Kuşun parlak tüyleri eş bulmasına yardım ediyor.
+Animals|utilize|fiil|C1|yararlanmak, kullanmak|Farmers have utilized horses for transport for centuries.|Çiftçiler yüzyıllardır taşımacılıkta atlardan yararlanmıştır.
+Animals|preserve|fiil|B2|korumak, muhafaza etmek|National parks help to preserve wildlife for future generations.|Milli parklar yaban hayatını gelecek nesiller için korumaya yardım eder.
+Animals|guide dog|isim|B2|rehber köpek (seeing-eye dog)|A guide dog helps blind people move around the city safely.|Rehber köpek görme engelli insanların şehirde güvenle dolaşmasına yardım eder.
+Animals|insect|isim|B1|böcek|Bees are among the most important insects for agriculture.|Arılar tarım için en önemli böcekler arasındadır.
+Animals|adopt|fiil|B2|sahiplenmek, evlat edinmek|We adopted a cat from the local animal shelter.|Yerel hayvan barınağından bir kedi sahiplendik.
+Animals|companionship|isim|C1|arkadaşlık, yoldaşlık|Pets provide companionship for elderly people who live alone.|Evcil hayvanlar yalnız yaşayan yaşlılara arkadaşlık eder.
+Animals|stray animal|isim|B2|sokak hayvanı|Many volunteers feed stray animals in winter.|Birçok gönüllü kışın sokak hayvanlarını besliyor.
+Animals|animal welfare|isim|C1|hayvan refahı, hayvan hakları|Animal welfare laws have become stricter in recent years.|Hayvan hakları yasaları son yıllarda daha sıkı hale geldi.
+Animals|wildlife reserve|isim|C1|yaban hayatı koruma alanı|We saw flamingos in a wildlife reserve near the lake.|Gölün yakınındaki bir yaban hayatı koruma alanında flamingo gördük.
+Animals|nocturnal|sıfat|C1|gece aktif olan|Owls are nocturnal, so they hunt at night.|Baykuşlar gece aktiftir, bu yüzden geceleri avlanırlar.
+Transport|subway line|isim|B2|metro hattı|A new subway line has made my commute much shorter.|Yeni bir metro hattı işe gidip gelme sürem çok kısalttı.
+Transport|railway|isim|B1|demiryolu|The old railway connects the capital with the coast.|Eski demiryolu başkenti sahile bağlıyor.
+Transport|highway|isim|B1|otoyol|The highway is always crowded on Friday evenings.|Otoyol cuma akşamları her zaman kalabalıktır.
+Transport|airline|isim|B1|havayolu şirketi|Low-cost airlines have made flying much cheaper.|Düşük maliyetli havayolu şirketleri uçmayı çok daha ucuz hale getirdi.
+Transport|destination|isim|B1|varış yeri, gidilecek yer|The train reached its destination half an hour late.|Tren varış yerine yarım saat geç ulaştı.
+Transport|vehicle|isim|B1|araç, taşıt|The number of vehicles in big cities keeps increasing.|Büyük şehirlerdeki araç sayısı artmaya devam ediyor.
+Transport|commute|fiil|B2|işe/okula gidip gelmek|I commute to work by bus, which takes about forty minutes.|İşe otobüsle gidip geliyorum, yaklaşık kırk dakika sürüyor.
+Transport|take a journey|kalıp|B1|yolculuk yapmak|We took a long journey by train across the country.|Trenle ülke boyunca uzun bir yolculuk yaptık.
+Transport|fuel consumption|isim|C1|yakıt tüketimi|Smaller cars have lower fuel consumption.|Küçük arabaların yakıt tüketimi daha düşüktür.
+Transport|diverse|sıfat|B2|çeşitli, farklı farklı|The city offers diverse ways to travel, from trams to ferries.|Şehir tramvaydan vapura kadar çeşitli ulaşım yolları sunuyor.
+Transport|collapse|fiil|B2|çökmek|The transport system almost collapsed during the heavy snow.|Yoğun kar yağışı sırasında ulaşım sistemi neredeyse çöktü.
+Transport|public transport system|isim|B2|toplu taşıma sistemi|A good public transport system reduces traffic and pollution.|İyi bir toplu taşıma sistemi trafiği ve kirliliği azaltır.
+Transport|traffic congestion|isim|C1|trafik yoğunluğu|Traffic congestion is the biggest problem in my city.|Trafik yoğunluğu şehrimdeki en büyük sorun.
+Transport|rush hour|isim|B2|iş çıkış/giriş saati, yoğun saat|I try to avoid travelling during rush hour.|Yoğun saatlerde yolculuk yapmaktan kaçınmaya çalışırım.
+Transport|carpool|fiil|C1|araç paylaşmak|My colleagues and I carpool to save money on fuel.|İş arkadaşlarımla yakıttan tasarruf etmek için aynı arabayla gidiyoruz.
+Transport|pedestrian|isim|B2|yaya|Pedestrians should have more space in city centres.|Şehir merkezlerinde yayalara daha fazla alan ayrılmalı.
+Transport|cycle lane|isim|B2|bisiklet yolu|The city has built new cycle lanes along the coast.|Şehir sahil boyunca yeni bisiklet yolları yaptı.
+Transport|infrastructure|isim|C1|altyapı|Better infrastructure would reduce travel time.|Daha iyi bir altyapı yolculuk süresini kısaltır.
+Transport|punctual|sıfat|C1|dakik, zamanında|Trains in some countries are always punctual.|Bazı ülkelerde trenler her zaman dakiktir.
+Transport|fare|isim|B2|bilet ücreti, yol ücreti|Bus fares went up again this year.|Otobüs ücretleri bu yıl yine arttı.
+Idioms|a piece of cake|deyim|B2|çocuk oyuncağı, çok kolay|The first part of the exam was a piece of cake.|Sınavın ilk bölümü çocuk oyuncağıydı.
+Idioms|kill two birds with one stone|deyim|C1|bir taşla iki kuş vurmak|I cycle to work, so I kill two birds with one stone: I save money and keep fit.|İşe bisikletle gidiyorum, böylece bir taşla iki kuş vuruyorum: para biriktiriyor ve formda kalıyorum.
+Idioms|cry over spilt milk|deyim|C1|olmuş bitmiş şeye üzülmek|I failed the test, but there is no point crying over spilt milk.|Sınavda kaldım ama olmuş bitmiş şeye üzülmenin anlamı yok.
+Idioms|raining cats and dogs|deyim|B2|bardaktan boşanırcasına yağmak|We stayed at home because it was raining cats and dogs.|Bardaktan boşanırcasına yağmur yağdığı için evde kaldık.
+Idioms|when in Rome, do as the Romans do|deyim|C1|gittiğin yerin âdetlerine uy|I tried eating with chopsticks in Japan; when in Rome, do as the Romans do.|Japonya'da çubukla yemeyi denedim; gittiğin yerin âdetlerine uymak lazım.
+Idioms|Rome wasn't built in a day|deyim|C1|büyük işler zaman alır, sabırla koruk helva olur|Learning a language takes time; Rome wasn't built in a day.|Dil öğrenmek zaman alır; büyük işler bir günde olmaz.
+Idioms|once in a blue moon|deyim|C1|kırk yılda bir|I only eat fast food once in a blue moon.|Fast food'u ancak kırk yılda bir yerim.
+Idioms|break the ice|deyim|B2|buzları eritmek|Our teacher played a game on the first day to break the ice.|Öğretmenimiz ilk gün buzları eritmek için bir oyun oynattı.
+Idioms|under the weather|deyim|B2|keyifsiz, hafif hasta|I'm feeling a bit under the weather today.|Bugün kendimi biraz keyifsiz hissediyorum.
+Idioms|hit the books|deyim|B2|ders çalışmaya oturmak|I have to hit the books this weekend because of my exam.|Sınavım yüzünden bu hafta sonu ders çalışmaya oturmam lazım.
+Idioms|the best of both worlds|deyim|C1|iki tarafın da avantajı|Working from home twice a week gives me the best of both worlds.|Haftada iki gün evden çalışmak bana iki tarafın da avantajını sağlıyor.
+Idioms|on the same page|deyim|B2|aynı düşüncede, hemfikir|Before we start, let's make sure we are all on the same page.|Başlamadan önce hepimizin aynı şeyi düşündüğünden emin olalım.
+Idioms|a blessing in disguise|deyim|C1|hayırlı bir aksilik|Losing that job was a blessing in disguise.|O işi kaybetmek aslında hayırlı oldu.
+Idioms|call it a day|deyim|B2|günü bitirmek, paydos etmek|We've done enough work; let's call it a day.|Yeterince çalıştık; bugünlük paydos edelim.
+Idioms|get the hang of|deyim|B2|alışmak, işin püf noktasını kapmak|Driving was hard at first, but I soon got the hang of it.|Araba kullanmak başta zordu ama kısa sürede alıştım.
+Idioms|in the long run|deyim|B2|uzun vadede|Learning a language takes time, but it pays off in the long run.|Dil öğrenmek zaman alır ama uzun vadede karşılığını verir.
+Idioms|out of the blue|deyim|C1|birdenbire, durup dururken|An old friend called me out of the blue last week.|Eski bir arkadaşım geçen hafta durup dururken beni aradı.
+Idioms|learn the ropes|deyim|C1|işin inceliklerini öğrenmek|It took me a few months to learn the ropes at my new job.|Yeni işimde işin inceliklerini öğrenmem birkaç ay sürdü.
+Idioms|sit on the fence|deyim|C1|taraf tutmamak, kararsız kalmak|On this issue, I can't sit on the fence; I strongly disagree.|Bu konuda tarafsız kalamam; kesinlikle katılmıyorum.
+Idioms|hit the nail on the head|deyim|C1|tam üstüne basmak|You hit the nail on the head; the real problem is the cost.|Tam üstüne bastın; asıl sorun maliyet.
+Weather|boiling hot|sıfat|B2|kavurucu sıcak|It was boiling hot in Antalya, so we stayed by the pool.|Antalya'da kavurucu bir sıcak vardı, bu yüzden havuz başında kaldık.
+Weather|freezing cold|sıfat|B2|dondurucu soğuk|It is freezing cold in the mountains in January.|Ocak ayında dağlarda dondurucu bir soğuk olur.
+Weather|air temperature|isim|B2|hava sıcaklığı|The air temperature rarely drops below ten degrees in my city.|Şehrimde hava sıcaklığı nadiren on derecenin altına düşer.
+Weather|go below zero|kalıp|B2|sıfırın altına düşmek|At night the temperature often goes below zero.|Geceleri sıcaklık sık sık sıfırın altına düşer.
+Weather|degrees Celsius|isim|B1|santigrat derece|Yesterday it reached thirty-eight degrees Celsius.|Dün sıcaklık otuz sekiz santigrat dereceye ulaştı.
+Weather|mild|sıfat|B2|ılıman, ılık|The coast has mild winters, so it rarely snows there.|Sahilde kışlar ılıman geçer, bu yüzden oraya nadiren kar yağar.
+Weather|gloomy|sıfat|C1|kasvetli, karanlık|Gloomy winter days make me feel less motivated.|Kasvetli kış günleri motivasyonumu düşürüyor.
+Weather|depressed|sıfat|B2|keyifsiz, bunalımda|Some people feel depressed when they don't see the sun for weeks.|Bazı insanlar haftalarca güneş görmeyince keyifsiz hisseder.
+Weather|clear sky|isim|B1|açık gökyüzü|On a clear sky night you can see thousands of stars here.|Gökyüzünün açık olduğu bir gecede burada binlerce yıldız görebilirsin.
+Weather|humid|sıfat|B2|nemli|Summers in Istanbul can be very humid.|İstanbul'da yazlar çok nemli olabilir.
+Weather|snow-covered|sıfat|B2|karla kaplı|We drove through snow-covered villages on our way to the ski resort.|Kayak merkezine giderken karla kaplı köylerden geçtik.
+Weather|sunshine|isim|B1|güneş ışığı|I feel much happier when there is plenty of sunshine.|Bol güneş olduğunda kendimi çok daha mutlu hissederim.
+Weather|weather forecast|isim|B1|hava tahmini|I always check the weather forecast before planning a trip.|Bir gezi planlamadan önce hep hava tahminine bakarım.
+Weather|climate|isim|B1|iklim|The climate in my region is hot and dry in summer.|Bölgemin iklimi yazın sıcak ve kurudur.
+Weather|chilly|sıfat|B2|serin, soğukça|It gets quite chilly in the evenings, so take a jacket.|Akşamları hava epey serinliyor, bu yüzden bir ceket al.
+Weather|complain|fiil|B1|şikâyet etmek|People always complain about the weather, whether it's hot or cold.|İnsanlar hava sıcak da olsa soğuk da olsa hep şikâyet eder.
+Weather|outdoor activities|isim|B2|açık hava etkinlikleri|Spring is the best season for outdoor activities like hiking.|İlkbahar doğa yürüyüşü gibi açık hava etkinlikleri için en iyi mevsimdir.
+Weather|heatwave|isim|B2|sıcak hava dalgası|During the heatwave, temperatures reached forty-two degrees.|Sıcak hava dalgası sırasında sıcaklık kırk iki dereceye ulaştı.
+Weather|downpour|isim|C1|sağanak|We got caught in a sudden downpour on the way home.|Eve giderken ani bir sağanağa yakalandık.
+Weather|unpredictable|sıfat|B2|ne olacağı belli olmayan|The weather in spring is very unpredictable here.|Burada ilkbaharda hava hiç belli olmaz.
+Music|music genre|isim|B2|müzik türü|Jazz is my favourite music genre because it is so relaxing.|Caz en sevdiğim müzik türü çünkü çok rahatlatıcı.
+Music|live music|isim|B1|canlı müzik|There is a small café near my house that plays live music on Fridays.|Evimin yakınında cuma günleri canlı müzik çalan küçük bir kafe var.
+Music|classical music|isim|B1|klasik müzik|I listen to classical music when I need to concentrate.|Konsantre olmam gerektiğinde klasik müzik dinlerim.
+Music|catchy tune|isim|B2|akılda kalıcı melodi|The song has such a catchy tune that I couldn't stop humming it.|Şarkının o kadar akılda kalıcı bir melodisi var ki mırıldanmadan duramadım.
+Music|ringtone|isim|B2|zil sesi|I changed my ringtone to a song from my favourite band.|Zil sesimi en sevdiğim grubun bir şarkısıyla değiştirdim.
+Music|instrument|isim|B1|enstrüman, çalgı|I have always wanted to learn a musical instrument like the guitar.|Hep gitar gibi bir müzik aleti çalmayı öğrenmek istemişimdir.
+Music|songwriter|isim|B2|şarkı yazarı, söz yazarı|She is not only a great singer but also a talented songwriter.|O sadece harika bir şarkıcı değil, aynı zamanda yetenekli bir söz yazarı.
+Music|creative|sıfat|B1|yaratıcı|Playing music helps children become more creative.|Müzik çalmak çocukların daha yaratıcı olmasına yardım eder.
+Music|talented|sıfat|B1|yetenekli|My cousin is a very talented pianist.|Kuzenim çok yetenekli bir piyanist.
+Music|soothing|sıfat|C1|yatıştırıcı, rahatlatıcı|I listen to soothing music when I can't sleep.|Uyuyamadığımda rahatlatıcı müzik dinlerim.
+Music|lyrics|isim|B2|şarkı sözleri|I love songs with meaningful lyrics.|Anlamlı sözleri olan şarkıları çok severim.
+Music|tone-deaf|sıfat|C1|kulağı müziğe yatkın olmayan|I'm completely tone-deaf, so I never sing in public.|Kulağım hiç müziğe yatkın değil, bu yüzden insanların önünde asla şarkı söylemem.
+Music|play by ear|deyim|C1|notaya bakmadan kulaktan çalmak|My uncle can play the guitar by ear.|Amcam gitarı notasız, kulaktan çalabiliyor.
+Music|venue|isim|C1|mekân (konser, etkinlik)|The concert venue was too small for such a famous band.|Konser mekânı bu kadar ünlü bir grup için fazla küçüktü.
+Music|background music|isim|B2|fon müziği|I like having some background music on while I study.|Ders çalışırken arkada biraz müzik açık olmasını severim.
+Music|streaming service|isim|B2|müzik/dizi yayın uygulaması|Most people listen to music on streaming services now.|Artık çoğu insan müziği yayın uygulamalarından dinliyor.
+Music|sing along|kalıp|B1|eşlik etmek (şarkıya)|Everyone sang along when the band played their famous song.|Grup ünlü şarkısını çalınca herkes eşlik etti.
+Music|musical taste|isim|B2|müzik zevki|My musical taste has changed a lot since I was a teenager.|Müzik zevkim ergenliğimden bu yana çok değişti.
+Music|upbeat|sıfat|C1|neşeli, enerjik|I listen to upbeat songs when I go running.|Koşuya çıkarken enerjik şarkılar dinlerim.
+Music|gig|isim|B2|konser (küçük, canlı)|We went to a small gig at a local bar last night.|Dün gece yerel bir barda küçük bir konsere gittik.
+Books & Films|action-packed|sıfat|C1|aksiyon dolu|The film was action-packed from beginning to end.|Film baştan sona aksiyon doluydu.
+Books & Films|addictive|sıfat|C1|bağımlılık yapan, elinden bırakamadığın|The series was so addictive that I watched it in two days.|Dizi o kadar sürükleyiciydi ki iki günde izledim.
+Books & Films|creepy|sıfat|B2|ürkütücü|I don't like creepy films with dark houses and strange noises.|Karanlık evlerin ve garip seslerin olduğu ürkütücü filmleri sevmem.
+Books & Films|entertaining|sıfat|B2|eğlenceli|It is not a serious film, but it is very entertaining.|Ciddi bir film değil ama çok eğlenceli.
+Books & Films|inspirational|sıfat|C1|ilham verici|It is an inspirational story about a girl who never gave up.|Asla pes etmeyen bir kızın ilham verici hikâyesi.
+Books & Films|intense|sıfat|B2|yoğun, gerilimli|The last scene of the film was really intense.|Filmin son sahnesi gerçekten gerilimliydi.
+Books & Films|plot|isim|B2|olay örgüsü|The plot was too complicated for me to follow.|Olay örgüsü takip edemeyeceğim kadar karmaşıktı.
+Books & Films|from cover to cover|deyim|C1|baştan sona (kitap)|I read the novel from cover to cover in one weekend.|Romanı bir hafta sonunda baştan sona okudum.
+Books & Films|don't judge a book by its cover|deyim|B2|görünüşe aldanma|The restaurant looked old, but don't judge a book by its cover; the food was excellent.|Restoran eski görünüyordu ama görünüşe aldanmamak lazım; yemekler harikaydı.
+Books & Films|script|isim|B2|senaryo|The actors were good, but the script was weak.|Oyuncular iyiydi ama senaryo zayıftı.
+Books & Films|scriptwriter|isim|B2|senarist|The scriptwriter based the story on her own childhood.|Senarist hikâyeyi kendi çocukluğuna dayandırdı.
+Books & Films|documentary|isim|B2|belgesel|I watched a documentary about plastic in the oceans last night.|Dün gece okyanuslardaki plastik hakkında bir belgesel izledim.
+Books & Films|violent|sıfat|B2|şiddet içeren|I think violent films are not suitable for young children.|Bence şiddet içeren filmler küçük çocuklar için uygun değil.
+Books & Films|adaptation|isim|C1|uyarlama|The film is an adaptation of a famous Turkish novel.|Film ünlü bir Türk romanının uyarlaması.
+Books & Films|storyline|isim|B2|hikâye, konu|The storyline is simple, but the characters are very well developed.|Hikâye basit ama karakterler çok iyi işlenmiş.
+Books & Films|science fiction|isim|B2|bilim kurgu|Science fiction films often show what life might be like in the future.|Bilim kurgu filmleri çoğu zaman gelecekte hayatın nasıl olabileceğini gösterir.
+Books & Films|fantasy|isim|B2|fantastik tür|Fantasy books with dragons and magic were my favourites as a child.|Çocukken ejderhalı ve büyülü fantastik kitaplar en sevdiklerimdi.
+Books & Films|atmosphere|isim|B2|atmosfer, hava|The film has a calm, mysterious atmosphere.|Filmin sakin ve gizemli bir atmosferi var.
+Books & Films|celebrity|isim|B2|ünlü kişi|Many young people want to become celebrities on social media.|Birçok genç sosyal medyada ünlü olmak istiyor.
+Books & Films|broaden my horizons|deyim|C1|ufkumu genişletmek|Reading books from other cultures has broadened my horizons.|Başka kültürlerden kitaplar okumak ufkumu genişletti.
+Environment|endangered species|isim|B2|nesli tükenmekte olan türler|The government should do more to protect endangered species.|Hükümet nesli tükenmekte olan türleri korumak için daha fazlasını yapmalı.
+Environment|environmentally friendly|sıfat|B2|çevre dostu|Cycling is an environmentally friendly way to travel.|Bisiklete binmek çevre dostu bir ulaşım yoludur.
+Environment|global warming|isim|B2|küresel ısınma|Global warming is causing more extreme weather around the world.|Küresel ısınma dünya genelinde daha aşırı hava olaylarına yol açıyor.
+Environment|exhaust fumes|isim|C1|egzoz dumanı|Exhaust fumes from cars are the main cause of air pollution in cities.|Arabalardan çıkan egzoz dumanı şehirlerde hava kirliliğinin ana sebebidir.
+Environment|fossil fuels|isim|B2|fosil yakıtlar|Many countries still depend on fossil fuels like coal and oil.|Birçok ülke hâlâ kömür ve petrol gibi fosil yakıtlara bağımlı.
+Environment|greenhouse effect|isim|B2|sera etkisi|The greenhouse effect traps heat in the Earth's atmosphere.|Sera etkisi ısıyı Dünya'nın atmosferinde hapseder.
+Environment|melting of glaciers|isim|C1|buzulların erimesi|The melting of glaciers is raising sea levels.|Buzulların erimesi deniz seviyesini yükseltiyor.
+Environment|natural disaster|isim|B2|doğal afet|Earthquakes are the most common natural disaster in my country.|Depremler ülkemdeki en yaygın doğal afettir.
+Environment|become extinct|kalıp|B2|nesli tükenmek|Some animals may become extinct within the next fifty years.|Bazı hayvanların nesli önümüzdeki elli yıl içinde tükenebilir.
+Environment|extinction|isim|C1|nesil tükenmesi, yok oluş|Hunting has pushed many species to the edge of extinction.|Avcılık birçok türü yok olmanın eşiğine getirdi.
+Environment|toxic waste|isim|C1|zehirli atık|Factories must not dump toxic waste into rivers.|Fabrikalar zehirli atıkları nehirlere dökmemeli.
+Environment|poacher|isim|C1|kaçak avcı|Poachers kill elephants for their ivory.|Kaçak avcılar filleri dişleri için öldürüyor.
+Environment|be under threat|kalıp|B2|tehdit altında olmak|Many forests are under threat because of new construction.|Birçok orman yeni inşaatlar yüzünden tehdit altında.
+Environment|habitat destruction|isim|C1|yaşam alanı tahribatı|Habitat destruction is the biggest danger for wild animals.|Yaşam alanlarının tahribatı yabani hayvanlar için en büyük tehlikedir.
+Environment|deforestation|isim|C1|ormansızlaşma|Deforestation leads to floods and the loss of animal habitats.|Ormansızlaşma sellere ve hayvanların yaşam alanlarının kaybına yol açar.
+Environment|biodiversity|isim|C1|biyoçeşitlilik|Protecting biodiversity is important for the balance of nature.|Biyoçeşitliliği korumak doğanın dengesi için önemlidir.
+Environment|renewable energy|isim|B2|yenilenebilir enerji|Investing in renewable energy creates new jobs.|Yenilenebilir enerjiye yatırım yapmak yeni iş alanları yaratır.
+Environment|become conscious (of)|kalıp|B2|bilinçlenmek, farkına varmak|People are becoming more conscious of the need to recycle.|İnsanlar geri dönüşüm ihtiyacı konusunda giderek bilinçleniyor.
+Environment|ozone layer|isim|B2|ozon tabakası|The ozone layer protects us from harmful sunlight.|Ozon tabakası bizi zararlı güneş ışınlarından korur.
+Environment|dire consequences|kalıp|C1|vahim sonuçlar, ciddi sonuçlar|If we ignore climate change, there will be dire consequences.|İklim değişikliğini görmezden gelirsek vahim sonuçlar olacak.
+Health|check-up|isim|B2|sağlık kontrolü, check-up|I go to the doctor for a check-up once a year.|Yılda bir kez sağlık kontrolü için doktora giderim.
+Health|runny nose|isim|B2|burun akıntısı|I have a runny nose and a sore throat, so I think I'm getting a cold.|Burnum akıyor ve boğazım ağrıyor, sanırım nezle oluyorum.
+Health|chronic disease|isim|C1|kronik hastalık|Diabetes is a chronic disease that needs long-term care.|Diyabet uzun süreli bakım gerektiren kronik bir hastalıktır.
+Health|epidemic|isim|C1|salgın|The flu epidemic closed many schools last winter.|Grip salgını geçen kış birçok okulu kapattı.
+Health|rehab|isim|C1|rehabilitasyon, tedavi merkezi|After the accident, he spent three months in rehab.|Kazadan sonra üç ay rehabilitasyonda kaldı.
+Health|painkiller|isim|B2|ağrı kesici|I try not to take painkillers unless I really need them.|Gerçekten ihtiyacım olmadıkça ağrı kesici almamaya çalışırım.
+Health|diagnose|fiil|C1|teşhis etmek|Doctors can now diagnose many diseases much earlier.|Doktorlar artık birçok hastalığı çok daha erken teşhis edebiliyor.
+Health|treatment|isim|B2|tedavi|The treatment was long, but it was successful.|Tedavi uzun sürdü ama başarılı oldu.
+Health|alive and kicking|deyim|C1|turp gibi, sapasağlam|My grandfather is ninety but still alive and kicking.|Dedem doksan yaşında ama hâlâ turp gibi.
+Health|medication|isim|B2|ilaç, ilaç tedavisi|You should not stop taking your medication without asking your doctor.|Doktoruna sormadan ilacını bırakmamalısın.
+Health|healthy lifestyle|isim|B1|sağlıklı yaşam tarzı|A healthy lifestyle includes good food, exercise and enough sleep.|Sağlıklı bir yaşam tarzı iyi beslenme, egzersiz ve yeterli uykuyu içerir.
+Health|immune system|isim|B2|bağışıklık sistemi|Vitamin C helps support the immune system.|C vitamini bağışıklık sistemini desteklemeye yardımcı olur.
+Health|symptom|isim|B2|belirti, semptom|A high temperature is a common symptom of flu.|Yüksek ateş gribin yaygın bir belirtisidir.
+Health|prescription|isim|B2|reçete|You need a prescription to buy this medicine.|Bu ilacı almak için reçeteye ihtiyacın var.
+Health|recover from|kalıp|B2|-den iyileşmek|It took me two weeks to recover from the flu.|Gripten iyileşmem iki hafta sürdü.
+Health|mental health|isim|B2|ruh sağlığı|Schools should pay more attention to students' mental health.|Okullar öğrencilerin ruh sağlığına daha fazla önem vermeli.
+Health|get plenty of rest|kalıp|B1|bolca dinlenmek|The doctor told me to drink water and get plenty of rest.|Doktor bana su içmemi ve bolca dinlenmemi söyledi.
+Health|prevention is better than cure|deyim|B2|tedbir tedaviden iyidir|Regular check-ups are important because prevention is better than cure.|Düzenli kontroller önemli çünkü tedbir tedaviden iyidir.
+Health|be on the mend|deyim|C1|iyileşmekte olmak|I had a bad cold, but I'm on the mend now.|Kötü bir soğuk algınlığı geçirdim ama artık iyileşiyorum.
+Health|side effect|isim|B2|yan etki|Some medicines have side effects like headaches.|Bazı ilaçların baş ağrısı gibi yan etkileri vardır.
+Emotions|keen on|sıfat|B2|hevesli, düşkün|I'm really keen on learning new languages.|Yeni diller öğrenmeye gerçekten çok hevesliyim.
+Emotions|hopeless|sıfat|B2|umutsuz|I felt hopeless when I failed my driving test for the third time.|Ehliyet sınavından üçüncü kez kalınca umutsuz hissettim.
+Emotions|disappointed|sıfat|B1|hayal kırıklığına uğramış|I was disappointed with the hotel because it looked nothing like the photos.|Otel fotoğraflara hiç benzemediği için hayal kırıklığına uğradım.
+Emotions|optimistic|sıfat|B2|iyimser|I'm optimistic about getting a good score in the exam.|Sınavdan iyi bir puan alacağım konusunda iyimserim.
+Emotions|grateful|sıfat|B2|minnettar|I'm very grateful to my teachers for their support.|Desteklerinden dolayı öğretmenlerime çok minnettarım.
+Emotions|satisfied|sıfat|B1|memnun, tatmin olmuş|Most customers were satisfied with the new service.|Müşterilerin çoğu yeni hizmetten memnun kaldı.
+Emotions|proud|sıfat|B1|gururlu|My parents were proud of me when I graduated.|Mezun olduğumda ailem benimle gurur duydu.
+Emotions|courageous|sıfat|C1|cesur|It was courageous of her to start her own business at twenty.|Yirmi yaşında kendi işini kurması cesurcaydı.
+Emotions|glad|sıfat|B1|memnun, sevinçli|I'm glad you could come to the party.|Partiye gelebildiğine sevindim.
+Emotions|anxious|sıfat|B2|kaygılı, endişeli|I always feel anxious before speaking in public.|Topluluk önünde konuşmadan önce hep kaygılı hissederim.
+Emotions|confused|sıfat|B1|kafası karışık|I was confused by the instructions, so I asked the teacher.|Talimatlar kafamı karıştırdı, bu yüzden öğretmene sordum.
+Emotions|fatigued|sıfat|C1|çok yorgun, bitkin|After working night shifts, nurses often feel fatigued.|Gece vardiyalarından sonra hemşireler genellikle bitkin hisseder.
+Emotions|guilty|sıfat|B2|suçlu (hisseden)|I feel guilty when I don't call my grandmother for a long time.|Uzun süre büyükannemi aramayınca kendimi suçlu hissederim.
+Emotions|old-fashioned|sıfat|B2|eski kafalı, modası geçmiş|My grandfather has some old-fashioned ideas about women and work.|Dedemin kadınlar ve çalışma hayatı hakkında bazı eski kafalı fikirleri var.
+Emotions|afraid|sıfat|B1|korkmuş|Many children are afraid of the dark.|Birçok çocuk karanlıktan korkar.
+Emotions|worried|sıfat|B1|endişeli|My mother gets worried if I come home late.|Eve geç gelirsem annem endişelenir.
+Emotions|curious|sıfat|B1|meraklı|Young children are naturally curious about everything around them.|Küçük çocuklar doğal olarak etraflarındaki her şeyi merak eder.
+Emotions|regretful|sıfat|C1|pişman|He felt regretful about the harsh things he had said.|Söylediği sert sözler yüzünden pişmanlık duydu.
+Emotions|overwhelmed|sıfat|C1|bunalmış, altında ezilmiş|I felt overwhelmed when I had three exams in one week.|Bir haftada üç sınavım olunca bunaldım.
+Emotions|content|sıfat|C1|halinden memnun|My grandparents live a simple life, but they are very content.|Büyükannemle büyükbabam sade bir hayat yaşıyor ama hallerinden çok memnunlar.
+Shopping|shopaholic|isim|B2|alışveriş bağımlısı|My cousin is a real shopaholic; she buys something every day.|Kuzenim tam bir alışveriş bağımlısı; her gün bir şey alıyor.
+Shopping|window shopping|isim|B2|vitrin gezmek (almadan bakmak)|I enjoy window shopping, but I rarely buy anything.|Vitrinlere bakmayı severim ama nadiren bir şey alırım.
+Shopping|impulse buying|isim|C1|plansız, anlık alışveriş|Supermarkets put sweets near the till to encourage impulse buying.|Süpermarketler anlık alışverişi teşvik etmek için şekerlemeleri kasanın yanına koyar.
+Shopping|bargain|isim|B2|kelepir|I got these shoes for half price; it was a real bargain.|Bu ayakkabıları yarı fiyatına aldım; gerçek bir kelepirdi.
+Shopping|on sale|kalıp|B1|indirimde|I usually wait until winter coats are on sale.|Genellikle kışlık montların indirime girmesini beklerim.
+Shopping|brand loyalty|isim|C1|markaya bağlılık|Many people show strong brand loyalty when buying phones.|Birçok insan telefon alırken markaya güçlü bir bağlılık gösteriyor.
+Shopping|online shopping|isim|B1|internetten alışveriş|Online shopping saves time, but you can't try things on.|İnternetten alışveriş zaman kazandırır ama ürünleri deneyemezsin.
+Shopping|shopping mall|isim|B1|alışveriş merkezi|Shopping malls are popular because they are warm in winter.|Alışveriş merkezleri kışın sıcak oldukları için popüler.
+Shopping|consumer|isim|B2|tüketici|Consumers are becoming more interested in eco-friendly products.|Tüketiciler çevre dostu ürünlere giderek daha fazla ilgi gösteriyor.
+Shopping|retailer|isim|C1|perakendeci|Small retailers find it hard to compete with online giants.|Küçük perakendeciler internetteki devlerle rekabet etmekte zorlanıyor.
+Shopping|refund|isim|B2|para iadesi|I took the jacket back and asked for a refund.|Ceketi geri götürüp para iadesi istedim.
+Shopping|receipt|isim|B2|fiş, makbuz|Keep the receipt in case you want to return it.|İade etmek istersen diye fişi sakla.
+Shopping|overpriced|sıfat|C1|fahiş fiyatlı|Clothes in airport shops are often overpriced.|Havalimanı mağazalarındaki kıyafetler genellikle fahiş fiyatlı.
+Shopping|value for money|kalıp|B2|fiyatına değer|This phone isn't the cheapest, but it's good value for money.|Bu telefon en ucuzu değil ama fiyatına değer.
+Shopping|shop around|kalıp|C1|fiyat karşılaştırmak için birçok yere bakmak|It's worth shopping around before you buy a laptop.|Dizüstü bilgisayar almadan önce farklı yerlere bakmaya değer.
+Shopping|browse|fiil|B2|göz gezdirmek|I like to browse in bookshops for hours.|Kitapçılarda saatlerce göz gezdirmeyi severim.
+Shopping|afford|fiil|B1|(parası) yetmek, karşılayabilmek|I can't afford designer clothes on a student budget.|Öğrenci bütçesiyle markalı kıyafet almaya gücüm yetmiyor.
+Shopping|splash out|kalıp|C1|bol para harcamak (kendine)|I splashed out on a new watch for my birthday.|Doğum günüm için yeni bir saate bolca para harcadım.
+Shopping|contactless payment|isim|B2|temassız ödeme|Most shops now accept contactless payment.|Artık çoğu mağaza temassız ödeme kabul ediyor.
+Shopping|local market|isim|B1|semt pazarı|We buy fresh fruit and vegetables at the local market.|Taze meyve ve sebzeleri semt pazarından alırız.
+Art|artwork|isim|B2|sanat eseri|The museum displays artwork from local artists.|Müze yerel sanatçıların eserlerini sergiliyor.
+Art|gallery|isim|B1|galeri|There is a small art gallery near my university.|Üniversitemin yakınında küçük bir sanat galerisi var.
+Art|exhibition|isim|B2|sergi|I went to a photography exhibition last weekend.|Geçen hafta sonu bir fotoğraf sergisine gittim.
+Art|sculpture|isim|B2|heykel|There is a large bronze sculpture in the main square.|Ana meydanda büyük bir bronz heykel var.
+Art|masterpiece|isim|C1|başyapıt, şaheser|Many people consider this painting a masterpiece.|Birçok insan bu tabloyu bir başyapıt olarak görüyor.
+Art|abstract|sıfat|B2|soyut|I find abstract art difficult to understand.|Soyut sanatı anlamakta zorlanıyorum.
+Art|portrait|isim|B2|portre|She painted a portrait of her grandmother.|Büyükannesinin portresini yaptı.
+Art|landscape painting|isim|B2|manzara resmi|I prefer landscape paintings to modern art.|Manzara resimlerini modern sanata tercih ederim.
+Art|artistic|sıfat|B2|sanatsal, sanata yatkın|My sister is very artistic; she can draw anything.|Kız kardeşim sanata çok yatkın; her şeyi çizebilir.
+Art|appreciate art|kalıp|B2|sanatın değerini anlamak|Visiting museums helps children appreciate art.|Müze ziyaretleri çocukların sanatın değerini anlamasına yardım eder.
+Art|street art|isim|B2|sokak sanatı|Street art has made some old neighbourhoods more colourful.|Sokak sanatı bazı eski mahalleleri daha renkli hale getirdi.
+Art|graffiti|isim|B2|grafiti, duvar yazısı|Some people see graffiti as art, while others see it as vandalism.|Bazıları grafitiyi sanat olarak görürken diğerleri vandalizm olarak görüyor.
+Art|handmade|sıfat|B2|el yapımı|I like buying handmade gifts from local markets.|Yerel pazarlardan el yapımı hediyeler almayı severim.
+Art|self-taught|sıfat|C1|kendi kendini yetiştirmiş|He is a self-taught artist who never went to art school.|Hiç sanat okuluna gitmemiş, kendi kendini yetiştirmiş bir sanatçı.
+Art|talent|isim|B1|yetenek|You don't need a special talent to enjoy drawing.|Çizmekten keyif almak için özel bir yeteneğe ihtiyacın yok.
+Art|express emotions|kalıp|B2|duyguları ifade etmek|Art allows people to express emotions they can't put into words.|Sanat insanların kelimelere dökemediği duyguları ifade etmesini sağlar.
+Art|cultural heritage|isim|C1|kültürel miras|Old buildings are an important part of our cultural heritage.|Eski binalar kültürel mirasımızın önemli bir parçası.
+Art|art form|isim|C1|sanat dalı|Some people believe video games are a modern art form.|Bazı insanlar video oyunlarının modern bir sanat dalı olduğuna inanıyor.
+Art|public funding|isim|C1|kamu desteği, devlet fonu|Museums rely on public funding to stay open.|Müzeler açık kalmak için kamu desteğine bağımlı.
+Art|thought-provoking|sıfat|C1|düşündürücü|The exhibition was thought-provoking and quite emotional.|Sergi düşündürücü ve oldukça duygusaldı.
+Cities|urban sprawl|isim|C1|şehrin plansız yayılması|Urban sprawl has destroyed a lot of farmland around the city.|Şehrin plansız yayılması çevredeki birçok tarım arazisini yok etti.
+Cities|overcrowded|sıfat|B2|aşırı kalabalık|Big cities are often overcrowded and noisy.|Büyük şehirler çoğu zaman aşırı kalabalık ve gürültülü.
+Cities|traffic jam|isim|B1|trafik sıkışıklığı|I spent an hour in a traffic jam this morning.|Bu sabah bir saatimi trafik sıkışıklığında geçirdim.
+Cities|high-rise building|isim|B2|yüksek bina, gökdelen|More and more high-rise buildings are being built in the centre.|Merkezde giderek daha fazla yüksek bina inşa ediliyor.
+Cities|skyline|isim|C1|şehrin silueti|The city's skyline looks amazing at night.|Şehrin silueti geceleri muhteşem görünüyor.
+Cities|green spaces|isim|B2|yeşil alanlar|Cities need more green spaces where children can play.|Şehirlerin çocukların oynayabileceği daha fazla yeşil alana ihtiyacı var.
+Cities|public facilities|isim|B2|kamu tesisleri|Public facilities such as libraries should be free for everyone.|Kütüphaneler gibi kamu tesisleri herkes için ücretsiz olmalı.
+Cities|cosmopolitan|sıfat|C1|kozmopolit, çok kültürlü|London is a cosmopolitan city where you hear many languages.|Londra birçok dil duyduğunuz kozmopolit bir şehir.
+Cities|urbanisation|isim|C1|kentleşme|Rapid urbanisation has caused housing problems.|Hızlı kentleşme konut sorunlarına yol açtı.
+Cities|housing shortage|isim|C1|konut sıkıntısı|There is a serious housing shortage in big cities.|Büyük şehirlerde ciddi bir konut sıkıntısı var.
+Cities|affordable housing|isim|B2|uygun fiyatlı konut|The government should build more affordable housing for young people.|Hükümet gençler için daha fazla uygun fiyatlı konut inşa etmeli.
+Cities|nightlife|isim|B2|gece hayatı|The city is famous for its lively nightlife.|Şehir hareketli gece hayatıyla ünlü.
+Cities|noise pollution|isim|B2|gürültü kirliliği|Noise pollution from traffic makes it hard to sleep.|Trafikten kaynaklanan gürültü kirliliği uyumayı zorlaştırıyor.
+Cities|pedestrian zone|isim|B2|yayalara ayrılmış bölge|The old town is now a pedestrian zone with no cars.|Eski şehir artık arabaların girmediği bir yaya bölgesi.
+Cities|vibrant|sıfat|C1|canlı, hayat dolu|It's a vibrant city with a lot of cultural events.|Birçok kültürel etkinliğin olduğu canlı bir şehir.
+Cities|quality of life|isim|B2|yaşam kalitesi|Many people move to smaller towns to improve their quality of life.|Birçok insan yaşam kalitesini artırmak için küçük kasabalara taşınıyor.
+Cities|city dweller|isim|C1|şehirli, şehirde yaşayan|City dwellers often have little contact with nature.|Şehirde yaşayanların doğayla teması genellikle azdır.
+Cities|commuter|isim|B2|işe gidip gelen kişi|The trains are full of commuters in the morning.|Sabahları trenler işe gidip gelenlerle dolu.
+Cities|anonymous|sıfat|C1|kimsenin kimseyi tanımadığı, isimsiz|Life in a big city can feel anonymous and lonely.|Büyük şehirde hayat kimsenin kimseyi tanımadığı ve yalnız bir his verebilir.
+Cities|fast-paced|sıfat|B2|hızlı tempolu|I enjoy the fast-paced life of the city, but it can be tiring.|Şehrin hızlı temposunu seviyorum ama yorucu olabiliyor.
+Media & News|current affairs|isim|C1|güncel olaylar|I try to keep up with current affairs by reading the news every day.|Her gün haber okuyarak güncel olayları takip etmeye çalışırım.
+Media & News|headline|isim|B2|manşet, başlık|I usually just read the headlines on my phone.|Genellikle telefonumdan sadece manşetleri okurum.
+Media & News|journalist|isim|B1|gazeteci|Journalists should check their facts before publishing a story.|Gazeteciler bir haberi yayımlamadan önce bilgilerini kontrol etmeli.
+Media & News|broadcast|fiil|B2|yayınlamak|The match was broadcast live on national television.|Maç ulusal televizyonda canlı yayınlandı.
+Media & News|coverage|isim|C1|haber yayını, haberlerde yer alma|The election received a lot of media coverage.|Seçim medyada çok fazla yer aldı.
+Media & News|biased|sıfat|C1|taraflı|Some newspapers are clearly biased towards one political party.|Bazı gazeteler açıkça tek bir partiye taraf tutuyor.
+Media & News|fake news|isim|B2|sahte haber|Fake news spreads very quickly on social media.|Sahte haberler sosyal medyada çok hızlı yayılıyor.
+Media & News|reliable source|isim|B2|güvenilir kaynak|It's important to get information from a reliable source.|Bilgiyi güvenilir bir kaynaktan almak önemli.
+Media & News|social media platform|isim|B2|sosyal medya platformu|Young people get most of their news from social media platforms.|Gençler haberlerin çoğunu sosyal medya platformlarından alıyor.
+Media & News|go viral|kalıp|B2|hızla yayılmak, viral olmak|Her video went viral and got millions of views.|Videosu hızla yayıldı ve milyonlarca kez izlendi.
+Media & News|keep up with the news|kalıp|B2|haberleri takip etmek|I keep up with the news through podcasts.|Haberleri podcast'ler aracılığıyla takip ediyorum.
+Media & News|tabloid|isim|C1|magazin gazetesi|Tabloids are full of gossip about celebrities.|Magazin gazeteleri ünlüler hakkında dedikodularla dolu.
+Media & News|press freedom|isim|C1|basın özgürlüğü|Press freedom is essential in a democratic society.|Basın özgürlüğü demokratik bir toplumda vazgeçilmezdir.
+Media & News|breaking news|isim|B2|son dakika haberi|I saw the breaking news about the earthquake on my phone.|Depremle ilgili son dakika haberini telefonumda gördüm.
+Media & News|subscribe|fiil|B2|abone olmak|I subscribe to an online newspaper.|Bir internet gazetesine aboneyim.
+Media & News|influencer|isim|B2|sosyal medya fenomeni|Some influencers have more followers than famous actors.|Bazı fenomenlerin ünlü oyunculardan daha fazla takipçisi var.
+Media & News|misinformation|isim|C1|yanlış bilgi|Misinformation about health can be very dangerous.|Sağlıkla ilgili yanlış bilgi çok tehlikeli olabilir.
+Media & News|public opinion|isim|B2|kamuoyu|The media has a strong influence on public opinion.|Medyanın kamuoyu üzerinde güçlü bir etkisi var.
+Media & News|sensational|sıfat|C1|sansasyonel, heyecan yaratmak için abartılı|Some news channels use sensational headlines to get more viewers.|Bazı haber kanalları daha fazla izleyici çekmek için sansasyonel başlıklar kullanıyor.
+Media & News|in-depth|sıfat|C1|derinlemesine|I prefer in-depth articles to short news updates.|Derinlemesine yazıları kısa haber güncellemelerine tercih ederim.
+Advertising|advertisement|isim|B1|reklam|I usually skip the advertisements before videos.|Videolardan önceki reklamları genellikle geçerim.
+Advertising|commercial|isim|B2|televizyon reklamı|Some TV commercials are funnier than the programmes.|Bazı televizyon reklamları programlardan daha komik.
+Advertising|target audience|isim|C1|hedef kitle|The target audience for this advert is teenagers.|Bu reklamın hedef kitlesi gençler.
+Advertising|persuasive|sıfat|C1|ikna edici|Good adverts are short, simple and persuasive.|İyi reklamlar kısa, basit ve ikna edicidir.
+Advertising|catchy slogan|isim|B2|akılda kalıcı slogan|A catchy slogan helps people remember a brand.|Akılda kalıcı bir slogan insanların bir markayı hatırlamasına yardım eder.
+Advertising|brand|isim|B2|marka|Young people often care a lot about which brand they wear.|Gençler genellikle hangi markayı giydiklerini çok önemser.
+Advertising|endorse|fiil|C1|(ünlü olarak) reklamını yapmak, desteklemek|Famous athletes often endorse sports products.|Ünlü sporcular sık sık spor ürünlerinin reklamını yapar.
+Advertising|billboard|isim|B2|reklam panosu|There are huge billboards along the highway.|Otoyol boyunca devasa reklam panoları var.
+Advertising|marketing campaign|isim|B2|pazarlama kampanyası|The company launched a new marketing campaign on social media.|Şirket sosyal medyada yeni bir pazarlama kampanyası başlattı.
+Advertising|consumerism|isim|C1|tüketim kültürü|Advertising encourages consumerism and unnecessary spending.|Reklamcılık tüketim kültürünü ve gereksiz harcamayı teşvik ediyor.
+Advertising|misleading|sıfat|C1|yanıltıcı|Some food adverts are misleading about how healthy the products are.|Bazı gıda reklamları ürünlerin ne kadar sağlıklı olduğu konusunda yanıltıcı.
+Advertising|promote|fiil|B2|tanıtmak, reklamını yapmak|The singer used social media to promote her new album.|Şarkıcı yeni albümünü tanıtmak için sosyal medyayı kullandı.
+Advertising|sponsor|fiil|B2|sponsor olmak|A local company sponsors our football team.|Yerel bir şirket futbol takımımıza sponsor oluyor.
+Advertising|pop-up ad|isim|B2|açılır pencere reklamı|Pop-up ads are one of the most annoying things online.|Açılır reklamlar internetteki en sinir bozucu şeylerden biri.
+Advertising|product placement|isim|C1|ürün yerleştirme (dizi ve filmlerde)|Product placement in TV series is becoming very common.|Dizilerde ürün yerleştirme çok yaygınlaşıyor.
+Advertising|word of mouth|deyim|C1|kulaktan kulağa|The restaurant became popular through word of mouth.|Restoran kulaktan kulağa yayılarak popüler oldu.
+Advertising|influence|fiil|B2|etkilemek|Adverts can influence children's food choices.|Reklamlar çocukların yemek tercihlerini etkileyebilir.
+Advertising|manipulate|fiil|C1|manipüle etmek, yönlendirmek|Some people believe advertising manipulates our emotions.|Bazı insanlar reklamcılığın duygularımızı manipüle ettiğine inanıyor.
+Advertising|eye-catching|sıfat|C1|göz alıcı, dikkat çekici|The poster was bright and eye-catching.|Afiş parlak ve dikkat çekiciydi.
+Advertising|boost sales|kalıp|C1|satışları artırmak|Discounts are a simple way to boost sales.|İndirimler satışları artırmanın basit bir yoludur.
+Childhood|carefree|sıfat|C1|tasasız, kaygısız|I had a carefree childhood in a small village.|Küçük bir köyde tasasız bir çocukluk geçirdim.
+Childhood|childhood memories|isim|B2|çocukluk anıları|Most of my best childhood memories are of summer holidays.|En güzel çocukluk anılarımın çoğu yaz tatillerine ait.
+Childhood|grow up|kalıp|B1|büyümek|I grew up in a house full of books.|Kitaplarla dolu bir evde büyüdüm.
+Childhood|innocent|sıfat|B2|masum|Young children are innocent and trust everyone.|Küçük çocuklar masumdur ve herkese güvenir.
+Childhood|mischievous|sıfat|C1|yaramaz, haylaz|I was a mischievous child who was always getting into trouble.|Hep başını belaya sokan yaramaz bir çocuktum.
+Childhood|playground|isim|B1|oyun parkı|We spent every afternoon in the playground near our house.|Her öğleden sonramızı evimizin yakınındaki parkta geçirirdik.
+Childhood|imagination|isim|B2|hayal gücü|Children have a much stronger imagination than adults.|Çocukların hayal gücü yetişkinlerden çok daha güçlüdür.
+Childhood|cherish|fiil|C1|değerini bilmek, el üstünde tutmak|I cherish the time I spent with my grandfather.|Dedemle geçirdiğim zamanı çok değerli tutarım.
+Childhood|nostalgic|sıfat|C1|geçmişi özleyen, nostaljik|Old cartoons make me feel nostalgic.|Eski çizgi filmler bende nostalji uyandırıyor.
+Childhood|look back on|kalıp|B2|(geçmişe) dönüp bakmak|When I look back on my childhood, I remember lots of laughter.|Çocukluğuma dönüp baktığımda bol kahkaha hatırlıyorum.
+Childhood|formative years|isim|C1|kişiliğin oluştuğu yıllar|The formative years shape who we become as adults.|Kişiliğin oluştuğu yıllar yetişkin olarak nasıl biri olacağımızı şekillendirir.
+Childhood|well-behaved|sıfat|B2|uslu, terbiyeli|My little sister was a well-behaved child.|Küçük kız kardeşim uslu bir çocuktu.
+Childhood|spoilt|sıfat|B2|şımarık|Some parents give their children everything, and they become spoilt.|Bazı ebeveynler çocuklarına her şeyi veriyor ve çocuklar şımarıyor.
+Childhood|outdoor play|isim|B2|açık havada oyun|Outdoor play is important for children's physical development.|Açık havada oyun çocukların fiziksel gelişimi için önemli.
+Childhood|sibling rivalry|isim|C1|kardeş kıskançlığı, kardeşler arası rekabet|There was a lot of sibling rivalry between my brother and me.|Ağabeyimle aramızda epey kardeş rekabeti vardı.
+Childhood|role model|isim|B2|rol model, örnek alınan kişi|My teacher was my role model when I was young.|Küçükken öğretmenim benim rol modelimdi.
+Childhood|toddler|isim|B2|yeni yürümeye başlamış çocuk|Toddlers learn new words surprisingly quickly.|Küçük çocuklar yeni kelimeleri şaşırtıcı derecede hızlı öğrenir.
+Childhood|daydream|fiil|B2|hayal kurmak, dalıp gitmek|I used to daydream in class instead of listening.|Derste dinlemek yerine dalıp hayal kurardım.
+Childhood|pocket money|isim|B2|harçlık|My parents gave me a little pocket money every week.|Ailem bana her hafta biraz harçlık verirdi.
+Childhood|make friends|kalıp|B1|arkadaş edinmek|Children make friends much more easily than adults.|Çocuklar yetişkinlerden çok daha kolay arkadaş edinir.
+Crime|commit a crime|kalıp|B2|suç işlemek|Young people sometimes commit crimes because of peer pressure.|Gençler bazen arkadaş baskısı yüzünden suç işler.
+Crime|offender|isim|C1|suçlu, suç işleyen kişi|Young offenders should be helped rather than just punished.|Genç suçlulara sadece ceza vermek yerine yardım edilmeli.
+Crime|law-abiding|sıfat|C1|yasalara uyan|Most citizens are law-abiding and never cause trouble.|Vatandaşların çoğu yasalara uyar ve hiç sorun çıkarmaz.
+Crime|petty crime|isim|C1|küçük suçlar|Petty crime like pickpocketing is common in tourist areas.|Yankesicilik gibi küçük suçlar turistik bölgelerde yaygın.
+Crime|theft|isim|B2|hırsızlık|Bicycle theft is a big problem in my city.|Bisiklet hırsızlığı şehrimde büyük bir sorun.
+Crime|shoplifting|isim|B2|mağazadan hırsızlık|Shops use cameras to prevent shoplifting.|Mağazalar hırsızlığı önlemek için kamera kullanıyor.
+Crime|vandalism|isim|C1|vandalizm, kamu malına zarar verme|Vandalism in parks costs the city a lot of money.|Parklardaki vandalizm şehre çok paraya mal oluyor.
+Crime|punishment|isim|B2|ceza|Some people believe harsher punishment reduces crime.|Bazı insanlar daha sert cezaların suçu azalttığına inanıyor.
+Crime|prison sentence|isim|B2|hapis cezası|He was given a two-year prison sentence.|İki yıl hapis cezası aldı.
+Crime|community service|isim|C1|kamu hizmeti cezası|Community service can be better than prison for minor crimes.|Küçük suçlar için kamu hizmeti cezası hapisten daha iyi olabilir.
+Crime|rehabilitation|isim|C1|ıslah, topluma kazandırma|Prisons should focus more on rehabilitation.|Cezaevleri ıslaha daha fazla odaklanmalı.
+Crime|deterrent|isim|C1|caydırıcı unsur|Heavy fines act as a deterrent to dangerous driving.|Ağır para cezaları tehlikeli sürüşe karşı caydırıcı olur.
+Crime|crime rate|isim|B2|suç oranı|The crime rate in my town is quite low.|Kasabamdaki suç oranı oldukça düşük.
+Crime|law enforcement|isim|C1|kolluk kuvvetleri, yasaların uygulanması|Better law enforcement could make the streets safer.|Daha iyi bir kolluk hizmeti sokakları daha güvenli hale getirebilir.
+Crime|juvenile delinquency|isim|C1|çocuk suçluluğu|Lack of education is linked to juvenile delinquency.|Eğitim eksikliği çocuk suçluluğuyla bağlantılıdır.
+Crime|surveillance cameras|isim|C1|güvenlik kameraları|Surveillance cameras help the police identify criminals.|Güvenlik kameraları polisin suçluları tespit etmesine yardım ediyor.
+Crime|break the law|kalıp|B2|yasayı çiğnemek|Driving without a licence is breaking the law.|Ehliyetsiz araç kullanmak yasayı çiğnemektir.
+Crime|fine|isim|B2|para cezası|I had to pay a fine for parking in the wrong place.|Yanlış yere park ettiğim için para cezası ödemek zorunda kaldım.
+Crime|victim|isim|B2|mağdur, kurban|Victims of crime should receive more support.|Suç mağdurları daha fazla destek almalı.
+Crime|reoffend|fiil|C1|yeniden suç işlemek|Without job training, many prisoners reoffend after release.|Meslek eğitimi olmadan birçok mahkum serbest kaldıktan sonra yeniden suç işliyor.
+Work-life Balance|burnout|isim|C1|tükenmişlik|Working twelve hours a day can easily lead to burnout.|Günde on iki saat çalışmak kolayca tükenmişliğe yol açabilir.
+Work-life Balance|stressful|sıfat|B1|stresli|My job is stressful, especially at the end of the month.|İşim stresli, özellikle ay sonlarında.
+Work-life Balance|overtime|isim|B2|fazla mesai|I often have to work overtime before holidays.|Tatillerden önce sık sık fazla mesai yapmak zorunda kalıyorum.
+Work-life Balance|flexible working hours|isim|B2|esnek çalışma saatleri|Flexible working hours help parents take care of their children.|Esnek çalışma saatleri ebeveynlerin çocuklarıyla ilgilenmesine yardım eder.
+Work-life Balance|work from home|kalıp|B1|evden çalışmak|I work from home two days a week.|Haftada iki gün evden çalışıyorum.
+Work-life Balance|remote working|isim|B2|uzaktan çalışma|Remote working saves time because there is no commute.|Uzaktan çalışma işe gidip gelme olmadığı için zaman kazandırır.
+Work-life Balance|take time off|kalıp|B2|izin almak|I'm planning to take some time off after this project.|Bu projeden sonra biraz izin almayı planlıyorum.
+Work-life Balance|switch off|kalıp|C1|kafayı boşaltmak, işi düşünmeyi bırakmak|It's hard to switch off when your phone keeps showing work emails.|Telefonun sürekli iş e-postaları gösterirken kafanı boşaltmak zor.
+Work-life Balance|mental well-being|isim|C1|ruhsal iyi oluş|Regular breaks are good for your mental well-being.|Düzenli molalar ruhsal sağlığın için iyidir.
+Work-life Balance|workaholic|isim|B2|işkolik|My uncle is a workaholic who rarely takes a holiday.|Amcam nadiren tatile çıkan bir işkolik.
+Work-life Balance|prioritise|fiil|C1|öncelik vermek|I've learned to prioritise my health over my job.|Sağlığımı işime göre önceliklendirmeyi öğrendim.
+Work-life Balance|time management|isim|B2|zaman yönetimi|Good time management means you don't have to work late.|İyi zaman yönetimi geç saate kadar çalışmak zorunda kalmaman demek.
+Work-life Balance|day off|isim|B1|izin günü|On my day off I like to sleep late and go for a walk.|İzin günümde geç uyanıp yürüyüşe çıkmayı severim.
+Work-life Balance|annual leave|isim|C1|yıllık izin|Employees in my company get twenty days of annual leave.|Şirketimdeki çalışanlar yirmi gün yıllık izin alıyor.
+Work-life Balance|exhausted|sıfat|B2|bitkin, çok yorgun|I was completely exhausted after a week of night shifts.|Bir haftalık gece vardiyasından sonra tamamen bitkindim.
+Work-life Balance|set boundaries|kalıp|C1|sınır koymak|It's important to set boundaries and not answer emails at night.|Sınır koymak ve geceleri e-postalara cevap vermemek önemli.
+Work-life Balance|peace of mind|isim|C1|iç huzuru|Having a stable routine gives me peace of mind.|Düzenli bir rutin bana iç huzuru veriyor.
+Work-life Balance|long working hours|isim|B2|uzun çalışma saatleri|Long working hours leave little time for family.|Uzun çalışma saatleri aileye çok az zaman bırakıyor.
+Work-life Balance|under pressure|kalıp|B2|baskı altında|Some people work better under pressure.|Bazı insanlar baskı altında daha iyi çalışır.
+Work-life Balance|juggle|fiil|C1|(birden çok işi) aynı anda idare etmek|Many students juggle part-time jobs and their studies.|Birçok öğrenci yarı zamanlı işleri ve derslerini aynı anda idare ediyor.

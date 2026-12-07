@@ -5,6 +5,8 @@
 }
 
 <div class="container py-5 vc-page">
+    <partial name="_VocabNav" model="@("notebook")" />
+
     <header class="vc-head">
         <div>
             <p class="kicker">Kelime defterim</p>
@@ -85,27 +87,35 @@
                             }
                         </h2>
 
-                        @if (e.Meaning != null)
-                        {
-                            <p class="vc-meaning">@e.Meaning</p>
-                        }
-                        else
-                        {
-                            <p class="vc-meaning is-missing">Anlamı henüz eklenmedi</p>
-                        }
-
                         <partial name="_Context" model="(e.Term, e.Context)" />
 
-                        @if (e.Example != null)
-                        {
-                            <p class="vc-extra vc-example">
-                                <span><em>Example:</em> @e.Example</span>
+                        <dl class="vc-defs">
+                            <div>
+                                <dt>Anlamı:</dt>
+                                @if (e.Meaning != null)
+                                {
+                                    <dd class="vc-meaning">@e.Meaning</dd>
+                                }
+                                else
+                                {
+                                    <dd class="vc-meaning is-missing">henüz eklenmedi</dd>
+                                }
+                            </div>
+                            @if (e.Example != null)
+                            {
+                                <div class="vc-def-example">
+                                    <dt>Örnek:</dt>
+                                    <dd lang="en">@e.Example</dd>
+                                </div>
                                 @if (e.ExampleTr != null)
                                 {
-                                    <span class="vc-example-tr">@e.ExampleTr</span>
+                                    <div>
+                                        <dt>Anlamı:</dt>
+                                        <dd class="vc-example-tr">@e.ExampleTr</dd>
+                                    </div>
                                 }
-                            </p>
-                        }
+                            }
+                        </dl>
                     </div>
 
                     <div class="vc-item-side">

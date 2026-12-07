@@ -60,13 +60,19 @@
                         </p>
                         @if (c.Example != null)
                         {
-                            <p class="vc-extra vc-example">
-                                <span><em>Example:</em> @c.Example</span>
+                            <dl class="vc-defs">
+                                <div>
+                                    <dt>Örnek:</dt>
+                                    <dd lang="en">@c.Example</dd>
+                                </div>
                                 @if (c.ExampleTr != null)
                                 {
-                                    <span class="vc-example-tr">@c.ExampleTr</span>
+                                    <div>
+                                        <dt>Anlamı:</dt>
+                                        <dd class="vc-example-tr">@c.ExampleTr</dd>
+                                    </div>
                                 }
-                            </p>
+                            </dl>
                         }
                     </div>
                 </article>

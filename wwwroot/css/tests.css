@@ -602,10 +602,6 @@
     color: var(--bad);
 }
 
-.sp-strengths {
-    grid-template-columns: 1fr;
-}
-
 .sp-conclusion {
     padding: 1.1rem 1.25rem;
     border: 1px solid var(--line);

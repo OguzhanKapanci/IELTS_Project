@@ -1,0 +1,63 @@
+@model TopicPageVm
+@{
+    ViewData["Title"] = Model.Name + " - Speaking kelimeleri";
+    var learned = Model.Items.Count(i => i.Correct >= IELTS_Project.Services.WordGameService.RetireAfter);
+}
+
+<div class="container py-5 vc-page">
+    <partial name="_VocabNav" model="@("topics")" />
+    <a asp-action="Topics" class="rd-back">&larr; Speaking konuları</a>
+
+    <header class="vc-head">
+        <div>
+            <p class="kicker">@Model.TurkishName</p>
+            <h1 lang="en">@Model.Name</h1>
+            <p class="muted">Bu kelimeleri Speaking'de cevaplarına katmaya çalış. Örnek cümleler sınavda kurabileceğin türden.</p>
+        </div>
+        <dl class="vc-stats">
+            <div><dt>Kelime</dt><dd>@Model.Items.Count</dd></div>
+            <div><dt>Oyunda öğrenilen</dt><dd>@learned</dd></div>
+        </dl>
+    </header>
+
+    <label class="wl-search wl-search-wide">
+        <span class="visually-hidden">Bu konuda ara</span>
+        <input type="search" id="wlSearch" placeholder="Bu konuda ara…" autocomplete="off" />
+    </label>
+
+    <form id="wlToken" method="post" asp-antiforgery="false" hidden>@Html.AntiForgeryToken()</form>
+    <ul class="wl-list" id="wlList" data-fav-url="@Url.Action("ToggleFavorite")">
+        @foreach (var w in Model.Items)
+        {
+            <partial name="_WordRow" model="w" />
+        }
+    </ul>
+    <p class="rd-empty" id="wlNone" hidden>Aramana uyan kelime yok.</p>
+
+    <nav class="tp-pager" aria-label="Konular arasında geçiş">
+        @if (Model.Previous != null)
+        {
+            <a asp-action="Topic" asp-route-name="@Model.Previous" class="btn-line">&larr; @Model.Previous</a>
+        }
+        else
+        {
+            <span></span>
+        }
+        @if (Model.Next != null)
+        {
+            <a asp-action="Topic" asp-route-name="@Model.Next" class="btn-line">@Model.Next &rarr;</a>
+        }
+    </nav>
+
+    <p class="vc-toast" id="wlToast" role="status" aria-live="polite"></p>
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/progress.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/vocab.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script src="~/js/word-lists.js" asp-append-version="true"></script>
+}

@@ -1,0 +1,1329 @@
+# Oxford 5000 (American English) listesinin B2-C1 bölümünden IELTS için seçilmiş kelimeler.
+# Kaynak: kullanıcının American_Oxford_5000.pdf dosyası. Türkçe anlamlar eklendi. Sütunlar | ile ayrılır.
+term|pos|level|meaning
+abolish|fiil|C1|kaldırmak, yürürlükten kaldırmak
+absence|isim|C1|yokluk, bulunmama
+absent|sıfat|C1|yok, devamsız
+absorb|fiil|B2|emmek, içine çekmek
+abstract|sıfat|B2|soyut
+absurd|sıfat|C1|saçma, anlamsız
+abuse|isim/fiil|C1|kötüye kullanma, istismar
+academy|isim|C1|akademi
+accelerate|fiil|C1|hızlandırmak, hızlanmak
+accent|isim|B2|aksan, şive
+acceptance|isim|C1|kabul, benimseme
+accessible|sıfat|C1|erişilebilir, ulaşılabilir
+accidentally|zarf|B2|yanlışlıkla, kazara
+accommodate|fiil|B2|barındırmak, yer sağlamak
+accomplish|fiil|B2|başarmak, gerçekleştirmek
+accomplishment|isim|C1|başarı
+accordingly|zarf|C1|buna göre, bu doğrultuda
+accountability|isim|C1|hesap verebilirlik
+accountable|sıfat|C1|sorumlu, hesap vermesi gereken
+accumulate|fiil|C1|biriktirmek, birikmek
+accumulation|isim|C1|birikim, yığılma
+accuracy|isim|B2|doğruluk, kesinlik
+acquisition|isim|C1|edinme, satın alma
+activate|fiil|B2|etkinleştirmek, harekete geçirmek
+activist|isim|C1|aktivist, eylemci
+acute|sıfat|C1|şiddetli, akut
+adaptation|isim|C1|uyum sağlama; uyarlama
+addiction|isim|B2|bağımlılık
+additionally|zarf|B2|ayrıca, ek olarak
+adequately|zarf|B2|yeterli şekilde
+adhere|fiil|C1|bağlı kalmak, uymak
+adjacent|sıfat|C1|bitişik, yan yana
+adjust|fiil|B2|ayarlamak, uyum sağlamak
+adjustment|isim|C1|ayarlama, uyum
+administer|fiil|C1|yönetmek; (ilaç) vermek
+administrative|sıfat|C1|idari
+admission|isim|C1|giriş, kabul; itiraf
+adolescent|isim|C1|ergen
+adoption|isim|C1|benimseme; evlat edinme
+adverse|sıfat|C1|olumsuz, ters
+aesthetic|sıfat|C1|estetik
+affection|isim|C1|sevgi, şefkat
+aftermath|isim|C1|(kötü olayın) sonrası
+aged|sıfat|B2|yaşında; yaşlı
+aggression|isim|C1|saldırganlık
+agricultural|sıfat|C1|tarımsal
+agriculture|isim|B2|tarım
+alert|sıfat/fiil|C1|uyanık, tetikte; uyarmak
+alike|sıfat/zarf|C1|benzer; aynı şekilde
+allegedly|zarf|C1|iddiaya göre
+alliance|isim|C1|ittifak, birlik
+allocate|fiil|C1|ayırmak, tahsis etmek
+allocation|isim|C1|tahsis, pay
+allowance|isim|C1|ödenek, harçlık
+alongside|edat|B2|yanında, ile birlikte
+altogether|zarf|B2|tamamen; toplamda
+amateur|sıfat/isim|C1|amatör
+ambitious|sıfat|B2|hırslı, iddialı
+amend|fiil|C1|değiştirmek, düzeltmek
+amid|edat|C1|ortasında, arasında
+amusing|sıfat|B2|eğlenceli, komik
+analogy|isim|C1|benzetme, analoji
+analyst|isim|B2|analist
+ancestor|isim|B2|ata, cet
+animation|isim|B2|animasyon
+annually|zarf|B2|yıllık olarak, her yıl
+anonymous|sıfat|C1|isimsiz, anonim
+anxiety|isim|B2|kaygı, endişe
+apology|isim|B2|özür
+appealing|sıfat|C1|çekici, cazip
+appetite|isim|C1|iştah
+applaud|fiil|C1|alkışlamak; takdir etmek
+applicable|sıfat|C1|uygulanabilir, geçerli
+applicant|isim|B2|başvuru sahibi, aday
+appoint|fiil|C1|atamak
+appreciation|isim|C1|takdir; değer artışı
+appropriately|zarf|B2|uygun şekilde
+arbitrary|sıfat|C1|keyfi, rastgele
+architectural|sıfat|C1|mimari
+archive|isim|C1|arşiv
+arena|isim|C1|arena, alan
+array|isim|C1|dizi, geniş yelpaze
+articulate|fiil|C1|açıkça ifade etmek
+artwork|isim|B2|sanat eseri
+aspiration|isim|C1|istek, hedef, emel
+aspire|fiil|C1|arzulamak, hedeflemek
+assemble|fiil|C1|toplamak; monte etmek
+assembly|isim|C1|meclis, toplantı; montaj
+assertion|isim|C1|iddia, beyan
+asset|isim|B2|varlık, değerli şey
+assign|fiil|B2|görevlendirmek, vermek
+assistance|isim|B2|yardım, destek
+assumption|isim|B2|varsayım
+assurance|isim|C1|güvence, teminat
+assure|fiil|B2|temin etmek, güvence vermek
+astonishing|sıfat|B2|şaşırtıcı, hayret verici
+athletic|sıfat|B2|atletik, sporla ilgili
+attachment|isim|B2|bağlılık; ek (e-posta)
+attain|fiil|C1|ulaşmak, elde etmek
+attendance|isim|C1|katılım, devam
+attribute|fiil/isim|C1|-e bağlamak; özellik
+auction|isim|C1|açık artırma
+audit|isim|C1|denetim
+authentic|sıfat|C1|gerçek, otantik
+authorize|fiil|C1|yetki vermek, izin vermek
+autonomy|isim|C1|özerklik
+availability|isim|C1|bulunabilirlik, müsaitlik
+await|fiil|C1|beklemek
+awkward|sıfat|B2|garip, rahatsız edici
+backdrop|isim|C1|arka plan, fon
+backup|isim|C1|yedek
+balanced|sıfat|B2|dengeli
+bankruptcy|isim|C1|iflas
+bare|sıfat|C1|çıplak; en temel
+barely|zarf|B2|zar zor, ancak
+bargain|isim|B2|kelepir, pazarlık
+on behalf of|kalıp|C1|adına
+behavioural|sıfat|C1|davranışsal
+beloved|sıfat|C1|çok sevilen
+benchmark|isim|C1|ölçüt, referans noktası
+beneath|edat|C1|altında
+beneficiary|isim|C1|faydalanan kişi
+besides|edat/zarf|B2|-in yanı sıra; ayrıca
+betray|fiil|C1|ihanet etmek
+beverage|isim|C1|içecek
+bid|isim/fiil|B2|teklif; teklif vermek
+biography|isim|C1|biyografi, yaşam öyküsü
+biological|sıfat|B2|biyolojik
+bizarre|sıfat|C1|çok tuhaf
+blend|fiil/isim|C1|karıştırmak; karışım
+blessing|isim|C1|nimet, lütuf
+boast|fiil|C1|övünmek
+bold|sıfat|B2|cesur, gözü pek
+boom|isim|C1|ani artış, patlama
+boost|fiil/isim|B2|artırmak, desteklemek
+bound|sıfat|B2|kesin, -mek zorunda
+boundary|isim|C1|sınır
+breach|isim/fiil|C1|ihlal; ihlal etmek
+breakdown|isim|C1|arıza; çöküş; döküm
+breakthrough|isim|C1|çığır açan buluş, atılım
+breed|fiil/isim|C1|yetiştirmek, üremek; cins
+briefly|zarf|B2|kısaca
+broadband|isim|C1|geniş bant internet
+broadcaster|isim|B2|yayıncı
+broadly|zarf|B2|genel olarak, kabaca
+brutal|sıfat|C1|vahşi, acımasız
+bulk|isim|C1|büyük kısım, çoğunluk
+burden|isim|C1|yük, külfet
+bureaucracy|isim|C1|bürokrasi
+burst|fiil|C1|patlamak
+calculation|isim|C1|hesaplama
+canal|isim|B2|kanal
+capability|isim|C1|yetenek, kapasite
+capitalism|isim|C1|kapitalizm
+carbon|isim|B2|karbon
+cargo|isim|C1|yük, kargo
+carve|fiil|C1|oymak, yontmak
+casual|sıfat|B2|gündelik, rahat
+casualty|isim|C1|kazazede, kayıp
+cater for|kalıp|C1|hitap etmek, ihtiyacını karşılamak
+caution|isim|C1|dikkat, tedbir
+cease|fiil|C1|durmak, sona ermek
+certainty|isim|B2|kesinlik
+certificate|isim|B2|sertifika, belge
+challenging|sıfat|B2|zorlu
+championship|isim|B2|şampiyona
+chaos|isim|C1|kaos, karmaşa
+characterize|fiil|C1|nitelendirmek, karakterize etmek
+charm|isim|C1|çekicilik, cazibe
+charming|sıfat|B2|sevimli, çekici
+chase|fiil/isim|B2|kovalamak; kovalamaca
+chronic|sıfat|C1|kronik, süreğen
+chunk|isim|C1|büyük parça
+circulate|fiil|C1|dolaşmak, yayılmak
+circulation|isim|C1|dolaşım; tiraj
+citizenship|isim|C1|vatandaşlık
+civilian|isim/sıfat|C1|sivil
+civilization|isim|B2|medeniyet, uygarlık
+clarify|fiil|B2|açıklığa kavuşturmak
+clarity|isim|C1|açıklık, netlik
+classification|isim|C1|sınıflandırma
+classify|fiil|B2|sınıflandırmak
+cliff|isim|B2|uçurum
+clinical|sıfat|C1|klinik
+closure|isim|C1|kapanma, kapatılma
+cluster|isim|C1|küme, öbek
+coalition|isim|C1|koalisyon
+coastal|sıfat|C1|kıyı ile ilgili
+cognitive|sıfat|C1|bilişsel
+coincide|fiil|C1|denk gelmek, çakışmak
+coincidence|isim|B2|tesadüf
+collaborate|fiil|C1|işbirliği yapmak
+collaboration|isim|C1|ortak çalışma
+collective|sıfat|C1|toplu, ortak
+collision|isim|C1|çarpışma
+colonial|sıfat|C1|sömürge ile ilgili
+colony|isim|B2|koloni, sömürge
+columnist|isim|C1|köşe yazarı
+combat|isim/fiil|C1|mücadele; savaşmak
+commentary|isim|C1|yorum, anlatım
+commodity|isim|C1|emtia, ticari mal
+companion|isim|C1|arkadaş, yol arkadaşı
+comparable|sıfat|C1|karşılaştırılabilir, benzer
+comparative|sıfat|B2|karşılaştırmalı
+compassion|isim|C1|şefkat, merhamet
+compelling|sıfat|C1|ikna edici, etkileyici
+compensate|fiil|C1|telafi etmek, tazmin etmek
+compensation|isim|C1|tazminat, telafi
+competence|isim|C1|yeterlilik, yetkinlik
+competent|sıfat|C1|yetkin, ehil
+compile|fiil|C1|derlemek, toplamak
+complement|fiil|C1|tamamlamak
+completion|isim|B2|tamamlama, bitiş
+complexity|isim|C1|karmaşıklık
+compliance|isim|C1|uyum, uyma
+complication|isim|C1|komplikasyon, zorluk
+comply|fiil|C1|uymak
+compose|fiil|B2|bestelemek; oluşturmak
+composition|isim|C1|bileşim; beste
+comprehensive|sıfat|B2|kapsamlı
+comprise|fiil|B2|oluşmak, kapsamak
+compromise|isim/fiil|C1|uzlaşma; taviz vermek
+conceive|fiil|C1|tasarlamak, düşünmek
+conception|isim|C1|kavrayış, fikir
+concession|isim|C1|taviz, ödün; indirim
+concrete|sıfat|B2|somut, kesin
+condemn|fiil|C1|kınamak
+confess|fiil|B2|itiraf etmek
+confine|fiil|C1|sınırlamak, kapatmak
+confirmation|isim|C1|onay, teyit
+confront|fiil|C1|yüzleşmek, karşı karşıya gelmek
+confrontation|isim|C1|çatışma, yüzleşme
+confusion|isim|B2|karışıklık, kafa karışıklığı
+congratulate|fiil|C1|tebrik etmek
+conquer|fiil|C1|fethetmek; üstesinden gelmek
+conscience|isim|C1|vicdan
+consciousness|isim|C1|bilinç
+consecutive|sıfat|C1|art arda, ardışık
+consensus|isim|C1|fikir birliği, uzlaşı
+consent|isim/fiil|C1|onay, rıza; razı olmak
+consequently|zarf|B2|sonuç olarak
+conservation|isim|B2|koruma (doğa, kaynak)
+conserve|fiil|C1|tasarruf etmek, korumak
+considerable|sıfat|B2|hatırı sayılır
+considerably|zarf|B2|önemli ölçüde
+consistency|isim|C1|tutarlılık
+consistently|zarf|B2|sürekli, tutarlı biçimde
+consolidate|fiil|C1|sağlamlaştırmak, pekiştirmek
+constitute|fiil|C1|oluşturmak, teşkil etmek
+constitution|isim|C1|anayasa; bünye
+constraint|isim|C1|kısıtlama
+consult|fiil|B2|danışmak
+consultant|isim|B2|danışman
+consultation|isim|C1|danışma, istişare
+contemplate|fiil|C1|üzerinde düşünmek
+contempt|isim|C1|küçümseme, hor görme
+contend|fiil|C1|ileri sürmek; mücadele etmek
+continually|zarf|C1|sürekli, durmadan
+contractor|isim|C1|yüklenici, müteahhit
+contradiction|isim|C1|çelişki
+contrary|sıfat/isim|C1|aksi, zıt
+contributor|isim|C1|katkıda bulunan kişi
+controversial|sıfat|B2|tartışmalı
+controversy|isim|B2|tartışma, anlaşmazlık
+convenience|isim|B2|kolaylık, rahatlık
+convention|isim|B2|gelenek, kural; kongre
+conventional|sıfat|B2|geleneksel, alışılmış
+conversion|isim|C1|dönüşüm, dönüştürme
+convey|fiil|B2|iletmek, aktarmak
+conviction|isim|C1|kesin inanç; mahkumiyet
+convincing|sıfat|B2|inandırıcı
+cooperate|fiil|C1|birlikte çalışmak
+cooperative|sıfat|C1|işbirlikçi, yardımsever
+coordinate|fiil|C1|koordine etmek, düzenlemek
+coordination|isim|C1|koordinasyon, eşgüdüm
+cope with|kalıp|B2|başa çıkmak
+copyright|isim|C1|telif hakkı
+corporation|isim|B2|büyük şirket, kurum
+correlate|fiil|C1|ilişkili olmak, bağıntılı olmak
+correlation|isim|C1|ilişki, korelasyon
+correspond|fiil|C1|karşılık gelmek; yazışmak
+corresponding|sıfat|C1|karşılık gelen, ilgili
+corrupt|sıfat|C1|yozlaşmış, rüşvetçi
+corruption|isim|C1|yolsuzluk
+costly|sıfat|C1|pahalı, maliyetli
+counselling|isim|C1|danışmanlık, psikolojik destek
+counterpart|isim|C1|muadil, karşılığı
+countless|sıfat|C1|sayısız
+courtesy|isim|C1|nezaket
+coverage|isim|B2|haber yayını; kapsam
+crack|fiil/isim|B2|çatlamak; çatlak
+craft|isim/fiil|B2|zanaat; özenle yapmak
+creativity|isim|B2|yaratıcılık
+credibility|isim|C1|güvenilirlik
+credible|sıfat|C1|inandırıcı, güvenilir
+critically|zarf|B2|eleştirel olarak; ciddi şekilde
+critique|isim|C1|eleştiri yazısı
+crude|sıfat|C1|ham; kaba
+cruise|isim/fiil|B2|gemi turu
+crush|fiil|C1|ezmek
+cue|isim|B2|işaret, ipucu
+cultivate|fiil|C1|yetiştirmek, ekip biçmek; geliştirmek
+curiosity|isim|C1|merak
+custody|isim|C1|velayet; gözaltı
+cynical|sıfat|C1|alaycı, kötümser
+dairy|isim/sıfat|B2|süt ürünleri
+damaging|sıfat|C1|zarar verici
+dare|fiil|B2|cesaret etmek
+database|isim|B2|veritabanı
+dawn|isim|C1|şafak; başlangıç
+deadline|isim|B2|son teslim tarihi
+deadly|sıfat|B2|ölümcül
+debris|isim|C1|enkaz, döküntü
+debut|isim|C1|ilk çıkış, ilk gösteri
+decision-making|isim|C1|karar verme
+decisive|sıfat|C1|kararlı; belirleyici
+declaration|isim|C1|bildiri, beyan
+dedicated|sıfat|C1|kendini adamış
+dedication|isim|C1|bağlılık, özveri
+deem|fiil|C1|saymak, kabul etmek
+default|isim|C1|varsayılan; ödememe
+defect|isim|C1|kusur, hata
+defensive|sıfat|C1|savunmacı
+deficiency|isim|C1|eksiklik, yetersizlik
+deficit|isim|C1|açık (bütçe)
+defy|fiil|C1|meydan okumak, karşı gelmek
+delegate|isim|C1|delege, temsilci
+delete|fiil|B2|silmek
+delighted|sıfat|B2|çok memnun
+democracy|isim|B2|demokrasi
+demonstration|isim|B2|gösteri; kanıtlama
+denial|isim|C1|inkâr, reddetme
+dense|sıfat|C1|yoğun, sık
+density|isim|C1|yoğunluk
+depart|fiil|B2|ayrılmak, hareket etmek
+dependence|isim|C1|bağımlı olma
+dependent|sıfat|B2|bağımlı
+depict|fiil|C1|tasvir etmek, betimlemek
+deploy|fiil|C1|konuşlandırmak; kullanmak
+deposit|isim/fiil|B2|depozito; yatırmak
+depression|isim|B2|depresyon; ekonomik durgunluk
+derive|fiil|B2|türemek, elde etmek
+descend|fiil|C1|inmek, alçalmak
+descent|isim|C1|iniş; soy
+designate|fiil|C1|belirlemek, atamak
+desirable|sıfat|C1|arzu edilen, istenen
+desperately|zarf|B2|umutsuzca, çaresizce
+destruction|isim|B2|yıkım, tahribat
+destructive|sıfat|C1|yıkıcı
+detection|isim|C1|tespit, saptama
+deteriorate|fiil|C1|kötüleşmek
+determination|isim|B2|kararlılık, azim
+devise|fiil|C1|tasarlamak, bulmak
+devote|fiil|B2|adamak, ayırmak
+diagnosis|isim|C1|teşhis, tanı
+dictate|fiil|C1|dikte etmek, belirlemek
+differ|fiil|B2|farklı olmak
+differentiate|fiil|C1|ayırt etmek
+dignity|isim|C1|onur, haysiyet
+dilemma|isim|C1|ikilem
+dimension|isim|C1|boyut
+diminish|fiil|C1|azalmak, küçülmek
+diplomat|isim|C1|diplomat
+diplomatic|sıfat|C1|diplomatik
+disability|isim|B2|engel, engellilik
+disabled|sıfat|B2|engelli
+disagreement|isim|B2|anlaşmazlık
+disappointment|isim|B2|hayal kırıklığı
+disastrous|sıfat|C1|felaket getiren, berbat
+discard|fiil|C1|atmak, elden çıkarmak
+disclose|fiil|C1|açıklamak, ifşa etmek
+discourage|fiil|B2|cesaretini kırmak, vazgeçirmek
+discourse|isim|C1|söylem
+discretion|isim|C1|takdir yetkisi; ağzı sıkılık
+discrimination|isim|C1|ayrımcılık
+disorder|isim|B2|bozukluk, rahatsızlık
+displace|fiil|C1|yerinden etmek
+disposal|isim|C1|atma, imha
+dispose of|kalıp|C1|elden çıkarmak, atmak
+disruption|isim|C1|aksama, kesinti
+distinct|sıfat|B2|belirgin, farklı
+distinction|isim|C1|ayrım, fark; üstünlük
+distinctive|sıfat|C1|kendine özgü, ayırt edici
+distinguish|fiil|B2|ayırt etmek
+distort|fiil|C1|çarpıtmak, bozmak
+distract|fiil|B2|dikkatini dağıtmak
+distress|isim|C1|sıkıntı, ıstırap
+disturb|fiil|B2|rahatsız etmek
+disturbing|sıfat|C1|rahatsız edici
+diversity|isim|B2|çeşitlilik
+divert|fiil|C1|yönünü değiştirmek
+doctrine|isim|C1|doktrin, öğreti
+documentation|isim|C1|belgeler, belgeleme
+domain|isim|C1|alan, saha
+dominance|isim|C1|hâkimiyet, üstünlük
+dominant|sıfat|B2|baskın, hâkim
+donation|isim|B2|bağış
+donor|isim|C1|bağışçı
+dose|isim|C1|doz
+drain|fiil|C1|boşaltmak, akıtmak; tüketmek
+dramatically|zarf|B2|büyük ölçüde, çarpıcı şekilde
+drift|fiil|C1|sürüklenmek
+drought|isim|B2|kuraklık
+drown|fiil|C1|boğulmak
+dual|sıfat|C1|ikili, çift
+dull|sıfat|B2|sıkıcı; donuk
+duration|isim|B2|süre
+dynamic|sıfat|B2|dinamik, enerjik
+eager|sıfat|B2|istekli, hevesli
+earnings|isim|C1|kazanç
+ease|isim/fiil|C1|kolaylık; hafifletmek
+ecological|sıfat|C1|ekolojik
+economics|isim|B2|ekonomi bilimi
+editorial|sıfat|B2|yayın ile ilgili, editoryal
+educator|isim|C1|eğitimci
+effectiveness|isim|C1|etkililik
+efficiency|isim|C1|verimlilik
+efficiently|zarf|B2|verimli şekilde
+elaborate|sıfat|C1|ayrıntılı, özenli
+elegant|sıfat|B2|zarif, şık
+elementary|sıfat|B2|temel, basit; ilk
+elevate|fiil|C1|yükseltmek
+eligible|sıfat|C1|uygun, hak sahibi
+eliminate|fiil|B2|ortadan kaldırmak, elemek
+elite|isim|C1|seçkinler, elit
+embark on|kalıp|C1|başlamak, girişmek
+embarrassment|isim|C1|utanç, mahcubiyet
+embassy|isim|C1|büyükelçilik
+embody|fiil|C1|somutlaştırmak, temsil etmek
+embrace|fiil|B2|kucaklamak; benimsemek
+emergence|isim|C1|ortaya çıkış
+emission|isim|B2|salım, emisyon
+emotionally|zarf|B2|duygusal olarak
+empire|isim|B2|imparatorluk
+empirical|sıfat|C1|deneysel, gözleme dayalı
+empower|fiil|C1|güçlendirmek, yetki vermek
+encompass|fiil|C1|içine almak, kuşatmak
+encouragement|isim|C1|teşvik, cesaret verme
+encouraging|sıfat|C1|cesaret verici, umut verici
+endeavour|isim|C1|çaba, girişim
+endless|sıfat|C1|sonsuz, bitmek bilmez
+endorse|fiil|C1|onaylamak, desteklemek
+endure|fiil|C1|katlanmak, dayanmak
+enforce|fiil|C1|yürürlüğe koymak
+enforcement|isim|C1|uygulama, yürütme
+engagement|isim|C1|katılım; nişan
+engaging|sıfat|C1|ilgi çekici, sürükleyici
+enjoyable|sıfat|B2|keyifli, zevkli
+enrich|fiil|C1|zenginleştirmek
+ensue|fiil|C1|ardından gelmek
+enterprise|isim|C1|girişim, işletme
+enthusiast|isim|C1|meraklı, hevesli kişi
+entitle|fiil|C1|hak vermek
+entity|isim|C1|varlık, kuruluş
+entrepreneur|isim|B2|girişimci
+equality|isim|C1|eşitlik
+equation|isim|C1|denklem
+equip|fiil|B2|donatmak
+equivalent|isim/sıfat|B2|eşdeğer
+era|isim|B2|çağ, dönem
+erupt|fiil|B2|patlamak (yanardağ), aniden başlamak
+essence|isim|C1|öz, esas
+essentially|zarf|B2|esasen, temelde
+establishment|isim|C1|kuruluş, kurum; düzen
+eternal|sıfat|C1|sonsuz, ebedi
+ethic|isim|B2|etik, ahlak ilkesi
+ethnic|sıfat|B2|etnik
+evacuate|fiil|C1|tahliye etmek
+evaluation|isim|B2|değerlendirme
+evoke|fiil|C1|uyandırmak, çağrıştırmak
+evolution|isim|B2|evrim, gelişim
+evolutionary|sıfat|C1|evrimsel
+exaggerate|fiil|C1|abartmak
+exceed|fiil|B2|aşmak, geçmek
+excellence|isim|C1|mükemmellik
+exception|isim|B2|istisna
+exceptional|sıfat|C1|olağanüstü, istisnai
+excess|isim/sıfat|C1|fazlalık, aşırı
+excessive|sıfat|B2|aşırı
+exclude|fiil|B2|hariç tutmak, dışlamak
+exclusion|isim|C1|dışlanma, hariç tutma
+exclusive|sıfat|C1|özel, ayrıcalıklı
+exclusively|zarf|C1|yalnızca, sadece
+execute|fiil|C1|uygulamak, yerine getirmek
+execution|isim|C1|uygulama, icra
+exert|fiil|C1|(güç, baskı) uygulamak
+exotic|sıfat|B2|egzotik
+expansion|isim|B2|genişleme, büyüme
+expedition|isim|B2|keşif gezisi
+expenditure|isim|C1|harcama, gider
+experimental|sıfat|C1|deneysel
+expertise|isim|B2|uzmanlık
+expire|fiil|C1|süresi dolmak
+explicit|sıfat|C1|açık, net
+exploit|fiil|B2|sömürmek; faydalanmak
+exposure|isim|B2|maruz kalma
+extension|isim|B2|uzatma; ek
+extensive|sıfat|B2|kapsamlı, geniş
+extensively|zarf|B2|kapsamlı şekilde
+extract|fiil/isim|B2|çıkarmak; alıntı
+fabric|isim|B2|kumaş; yapı, doku
+fabulous|sıfat|B2|harika, muhteşem
+faculty|isim|B2|fakülte; yeti
+fade|fiil|C1|solmak, kaybolmak
+fairness|isim|C1|adalet, hakkaniyet
+fake|sıfat|B2|sahte
+fame|isim|B2|şöhret, ün
+fatal|sıfat|C1|ölümcül
+fate|isim|C1|kader
+favourable|sıfat|C1|olumlu, elverişli
+feat|isim|C1|başarı, büyük iş
+fierce|sıfat|C1|şiddetli, sert
+filter|isim/fiil|C1|filtre; süzmek
+firm|sıfat|B2|sağlam, kararlı
+firmly|zarf|B2|sıkıca, kesinlikle
+fiscal|sıfat|C1|mali
+flaw|isim|C1|kusur
+flawed|sıfat|C1|kusurlu
+flee|fiil|C1|kaçmak
+flexibility|isim|C1|esneklik
+fond of|kalıp|B2|düşkün, seven
+footage|isim|C1|görüntü kaydı
+forbid|fiil|B2|yasaklamak
+forecast|isim/fiil|B2|tahmin; tahmin etmek
+foreigner|isim|C1|yabancı
+forge|fiil|C1|kurmak, oluşturmak; sahtesini yapmak
+format|isim|B2|biçim, format
+formerly|zarf|B2|eskiden, önceden
+formula|isim|C1|formül
+formulate|fiil|C1|formüle etmek, ifade etmek
+forthcoming|sıfat|C1|yaklaşan, gelecek
+forum|isim|B2|forum, platform
+fossil|isim|B2|fosil
+foster|fiil|C1|teşvik etmek, geliştirmek
+foundation|isim|B2|temel; vakıf
+founder|isim|B2|kurucu
+fraction|isim|B2|küçük bir kısım; kesir
+fragment|isim|B2|parça, kırıntı
+framework|isim|B2|çerçeve
+frankly|zarf|C1|açıkçası
+fraud|isim|B2|dolandırıcılık
+freely|zarf|B2|serbestçe, özgürce
+frequent|sıfat|B2|sık
+frustrated|sıfat|C1|hayal kırıklığına uğramış, bıkkın
+frustrating|sıfat|C1|sinir bozucu
+frustration|isim|C1|engellenmişlik, bıkkınlık
+fulfil|fiil|B2|yerine getirmek, gerçekleştirmek
+full-time|sıfat/zarf|B2|tam zamanlı
+functional|sıfat|C1|işlevsel
+fundamentally|zarf|B2|temelde, esasen
+fundraising|isim|C1|bağış toplama
+furious|sıfat|B2|öfkeli, çok kızgın
+gaming|isim|B2|oyun oynama (video oyunu)
+gathering|isim|C1|toplantı, buluşma
+gender|isim|B2|cinsiyet
+gene|isim|B2|gen
+generic|sıfat|C1|genel; jenerik
+genetic|sıfat|B2|genetik
+genius|isim|B2|deha, dâhi
+genuine|sıfat|B2|gerçek, samimi
+genuinely|zarf|B2|gerçekten, içtenlikle
+gesture|isim|B2|jest, el hareketi
+glance|isim/fiil|C1|göz atmak; bakış
+glimpse|isim|C1|bir anlık bakış
+globalization|isim|B2|küreselleşme
+globe|isim|B2|dünya, küre
+glorious|sıfat|C1|görkemli, şanlı
+gorgeous|sıfat|B2|çok güzel
+governance|isim|C1|yönetişim, yönetim
+grace|isim|C1|zarafet
+graphic|sıfat|B2|grafik; çarpıcı
+grasp|fiil/isim|C1|kavramak, anlamak
+gravity|isim|C1|yerçekimi; ciddiyet
+greatly|zarf|B2|büyük ölçüde
+greenhouse|isim|B2|sera
+grief|isim|C1|derin üzüntü, keder
+grip|isim/fiil|C1|kavrama, tutuş; sıkıca tutmak
+gross|sıfat|C1|brüt, toplam; kaba
+guidance|isim|C1|rehberlik, yol gösterme
+guideline|isim|B2|yönerge, kılavuz
+guilt|isim|C1|suçluluk
+halt|fiil/isim|C1|durdurmak; duruş
+handful|isim|C1|bir avuç, birkaç
+handy|sıfat|C1|kullanışlı
+harmony|isim|C1|uyum, ahenk
+harsh|sıfat|C1|sert, zorlu
+harvest|isim/fiil|C1|hasat; hasat etmek
+hatred|isim|C1|nefret
+hazard|isim|C1|tehlike, risk
+headquarters|isim|B2|genel merkez
+heal|fiil|B2|iyileşmek, iyileştirmek
+healthcare|isim|B2|sağlık hizmetleri
+heighten|fiil|C1|artırmak, yükseltmek
+hence|zarf|B2|bu yüzden, dolayısıyla
+heritage|isim|C1|kültürel miras
+hidden|sıfat|B2|gizli, saklı
+hierarchy|isim|C1|hiyerarşi
+high-profile|sıfat|C1|dikkat çeken, ünlü
+hilarious|sıfat|B2|çok komik
+hint|isim/fiil|C1|ipucu; ima etmek
+historian|isim|B2|tarihçi
+homeless|sıfat|B2|evsiz
+honesty|isim|B2|dürüstlük
+hopeful|sıfat|C1|umutlu
+hopefully|zarf|B2|umarım
+horizon|isim|C1|ufuk
+hostile|sıfat|C1|düşmanca
+humanitarian|sıfat|C1|insani
+humanity|isim|C1|insanlık
+humble|sıfat|C1|alçakgönüllü
+hunger|isim|B2|açlık
+hypothesis|isim|B2|hipotez, varsayım
+icon|isim|B2|simge, ikon
+identical|sıfat|B2|aynı, özdeş
+identification|isim|C1|kimlik tespiti; tanımlama
+ideology|isim|C1|ideoloji
+illusion|isim|B2|yanılsama, illüzyon
+imagery|isim|C1|imgeler, tasvir
+immense|sıfat|C1|muazzam, devasa
+immigration|isim|B2|göç (ülkeye)
+imminent|sıfat|C1|yakın, eli kulağında
+immune|sıfat|B2|bağışık
+implementation|isim|C1|uygulama, hayata geçirme
+implication|isim|B2|olası sonuç; ima
+imprison|fiil|C1|hapsetmek
+inability|isim|C1|yapamama, beceriksizlik
+inappropriate|sıfat|C1|uygunsuz
+incidence|isim|C1|görülme sıklığı
+inclined|sıfat|C1|eğilimli, meyilli
+inclusion|isim|C1|dahil etme, kapsama
+incorporate|fiil|B2|dahil etmek, katmak
+incorrect|sıfat|B2|yanlış, hatalı
+incur|fiil|C1|(masraf, zarar) uğramak
+independence|isim|B2|bağımsızlık
+index|isim|B2|dizin, endeks
+indication|isim|B2|belirti, işaret
+indicator|isim|C1|gösterge
+indigenous|sıfat|C1|yerli
+induce|fiil|C1|neden olmak, teşvik etmek
+indulge|fiil|C1|kendini bırakmak, şımartmak
+inequality|isim|C1|eşitsizlik
+inevitably|zarf|B2|kaçınılmaz olarak
+infamous|sıfat|C1|kötü şöhretli
+infant|isim|C1|bebek
+infect|fiil|C1|bulaştırmak, enfekte etmek
+inflation|isim|B2|enflasyon
+inflict|fiil|C1|(zarar, acı) vermek
+influential|sıfat|C1|etkili, nüfuzlu
+inhabitant|isim|B2|sakin, yaşayan kişi
+inherent|sıfat|C1|doğasında olan, içkin
+inherit|fiil|B2|miras almak
+initiate|fiil|C1|başlatmak
+injection|isim|C1|iğne, enjeksiyon
+injustice|isim|C1|adaletsizlik
+innovative|sıfat|B2|yenilikçi
+input|isim|B2|girdi, katkı
+inquire|fiil|C1|sormak, bilgi almak
+insert|fiil|B2|yerleştirmek, sokmak
+insider|isim|C1|içeriden biri
+inspect|fiil|C1|denetlemek, incelemek
+inspection|isim|C1|denetim, teftiş
+inspiration|isim|C1|ilham
+installation|isim|B2|kurulum; enstalasyon
+instant|sıfat|B2|anında, hazır
+instantly|zarf|B2|anında, hemen
+instinct|isim|C1|içgüdü
+institutional|sıfat|C1|kurumsal
+instruct|fiil|C1|talimat vermek; öğretmek
+instrumental|sıfat|C1|etkili, önemli rol oynayan
+insult|isim/fiil|C1|hakaret; hakaret etmek
+intact|sıfat|C1|sağlam, bozulmamış
+intake|isim|C1|alım, tüketim miktarı
+integral|sıfat|C1|ayrılmaz, temel
+integrate|fiil|B2|bütünleştirmek, kaynaştırmak
+integration|isim|C1|entegrasyon, uyum
+integrity|isim|C1|dürüstlük; bütünlük
+intellectual|sıfat/isim|B2|entelektüel, zihinsel
+intensify|fiil|C1|yoğunlaştırmak, artırmak
+intensive|sıfat|C1|yoğun
+intent|isim|C1|niyet, amaç
+interact|fiil|B2|etkileşim kurmak
+interaction|isim|B2|etkileşim
+interactive|sıfat|C1|etkileşimli
+interference|isim|C1|müdahale, karışma
+interior|sıfat/isim|C1|iç; iç kısım
+intermediate|sıfat|C1|orta düzey
+interpretation|isim|B2|yorum
+interval|isim|B2|ara, aralık
+intervene|fiil|C1|araya girmek, müdahale etmek
+intervention|isim|C1|müdahale
+intimate|sıfat|C1|samimi, yakın
+intriguing|sıfat|C1|merak uyandıran, ilginç
+invade|fiil|B2|istila etmek
+invasion|isim|B2|istila
+investor|isim|B2|yatırımcı
+invisible|sıfat|C1|görünmez
+involvement|isim|C1|katılım, dahil olma
+ironic|sıfat|C1|ironik, çelişkili
+irony|isim|C1|ironi
+irrelevant|sıfat|C1|alakasız, ilgisiz
+isolate|fiil|B2|yalıtmak, ayırmak
+isolated|sıfat|B2|izole, ıssız
+isolation|isim|C1|yalnızlık, izolasyon
+joint|sıfat/isim|B2|ortak; eklem
+journalism|isim|B2|gazetecilik
+judicial|sıfat|C1|adli, yargısal
+justification|isim|C1|gerekçe, haklı çıkarma
+keen|sıfat|C1|istekli, hevesli; keskin
+kindergarten|isim|B2|anaokulu
+landlord|isim|C1|ev sahibi (kiraya veren)
+landmark|isim|C1|simge yapı; dönüm noktası
+large-scale|sıfat|C1|büyük ölçekli
+lately|zarf|B2|son zamanlarda
+latter|sıfat/isim|C1|ikincisi, sonraki
+lawsuit|isim|C1|dava
+layout|isim|C1|düzen, yerleşim
+leak|fiil/isim|C1|sızmak; sızıntı
+leap|fiil/isim|C1|sıçramak; sıçrayış
+legend|isim|B2|efsane
+legendary|sıfat|C1|efsanevi
+legislation|isim|C1|mevzuat, yasa
+legitimate|sıfat|C1|meşru, yasal
+lengthy|sıfat|C1|uzun, uzun soluklu
+lesser|sıfat|C1|daha az, daha küçük
+lethal|sıfat|C1|öldürücü
+liable|sıfat|C1|sorumlu; muhtemel
+liberal|sıfat/isim|C1|özgürlükçü, liberal
+liberty|isim|C1|özgürlük
+lifelong|sıfat|C1|ömür boyu
+lifetime|isim|B2|yaşam süresi, ömür
+likelihood|isim|C1|olasılık
+likewise|zarf|B2|aynı şekilde
+limitation|isim|B2|sınırlama, kısıt
+linger|fiil|C1|oyalanmak, sürmek
+literally|zarf|B2|kelimenin tam anlamıyla
+literary|sıfat|B2|edebi
+litter|isim|B2|çöp (yere atılan)
+lobby|isim/fiil|C1|lobi; lobi yapmak
+logic|isim|C1|mantık
+long-standing|sıfat|C1|uzun süredir var olan
+loom|fiil|C1|belirmek, yaklaşmak (tehdit)
+loyal|sıfat|B2|sadık
+loyalty|isim|C1|sadakat
+lyric|isim|B2|şarkı sözü
+machinery|isim|C1|makineler
+magnificent|sıfat|B2|muhteşem, görkemli
+magnitude|isim|C1|büyüklük, önem
+mainstream|isim/sıfat|C1|ana akım
+maintenance|isim|C1|bakım
+mandatory|sıfat|C1|zorunlu
+manifest|fiil|C1|göstermek, ortaya koymak
+manipulate|fiil|C1|manipüle etmek, yönlendirmek
+manufacture|fiil|B2|üretmek, imal etmek
+manufacturing|isim|B2|imalat, üretim
+manuscript|isim|C1|el yazması, müsvedde
+margin|isim|B2|fark, kenar payı
+marginal|sıfat|C1|küçük, önemsiz; sınırda
+mature|sıfat/fiil|C1|olgun; olgunlaşmak
+maximize|fiil|C1|en üst düzeye çıkarmak
+meaningful|sıfat|C1|anlamlı
+in the meantime|kalıp|C1|bu arada
+mechanism|isim|B2|mekanizma
+medieval|sıfat|C1|ortaçağa ait
+meditation|isim|C1|meditasyon
+membership|isim|B2|üyelik
+memoir|isim|C1|anı kitabı
+mentor|isim|C1|akıl hocası, rehber
+mere|sıfat|C1|sadece, salt
+merge|fiil|C1|birleşmek, birleştirmek
+merit|isim|C1|değer, erdem; hak etme
+metaphor|isim|B2|mecaz, metafor
+methodology|isim|C1|yöntem bilimi, metodoloji
+migration|isim|C1|göç
+minimal|sıfat|C1|asgari, çok az
+minimize|fiil|C1|en aza indirmek
+mining|isim|C1|madencilik
+ministry|isim|C1|bakanlık
+miracle|isim|C1|mucize
+miserable|sıfat|B2|perişan, mutsuz
+misery|isim|C1|sefalet, ıstırap
+misleading|sıfat|C1|yanıltıcı
+mobility|isim|C1|hareketlilik
+mode|isim|B2|biçim, mod
+moderate|sıfat|C1|ılımlı, orta
+modification|isim|C1|değişiklik
+momentum|isim|C1|ivme, hız
+monopoly|isim|C1|tekel
+monument|isim|B2|anıt
+morality|isim|C1|ahlak
+moreover|zarf|B2|üstelik, dahası
+mortgage|isim|B2|konut kredisi, ipotek
+motivate|fiil|B2|motive etmek, isteklendirmek
+motivation|isim|B2|motivasyon
+motive|isim|C1|güdü, neden
+moving|sıfat|B2|dokunaklı, etkileyici
+municipal|sıfat|C1|belediyeye ait
+mutual|sıfat|C1|karşılıklı, ortak
+myth|isim|B2|efsane; yanlış inanış
+namely|zarf|C1|yani, şöyle ki
+nationwide|sıfat|C1|ülke çapında
+navigation|isim|B2|yön bulma, navigasyon
+nearby|sıfat/zarf|B2|yakındaki, yakında
+necessity|isim|B2|gereklilik, ihtiyaç
+neglect|fiil/isim|C1|ihmal etmek; ihmal
+negotiate|fiil|B2|müzakere etmek, pazarlık etmek
+negotiation|isim|B2|müzakere
+neighbouring|sıfat|C1|komşu, yakındaki
+neutral|sıfat|B2|tarafsız, nötr
+newly|zarf|B2|yeni, yakın zamanda
+niche|isim|C1|niş, özel alan
+noble|sıfat|C1|soylu; asil, yüce
+nonetheless|zarf|C1|yine de, buna rağmen
+non-profit|sıfat|C1|kâr amacı gütmeyen
+norm|isim|B2|norm, olağan durum
+notable|sıfat|C1|dikkate değer
+notably|zarf|C1|özellikle
+notify|fiil|C1|bildirmek
+notorious|sıfat|C1|adı çıkmış, kötü tanınmış
+novel|sıfat|C1|yeni, alışılmamış
+nowadays|zarf|B2|günümüzde
+nursery|isim|C1|kreş; fidanlık
+nutrition|isim|B2|beslenme
+obesity|isim|B2|obezite
+objection|isim|C1|itiraz
+oblige|fiil|C1|zorunda bırakmak
+observer|isim|B2|gözlemci
+obsession|isim|C1|takıntı
+obstacle|isim|B2|engel
+occasional|sıfat|C1|ara sıra olan
+occupation|isim|B2|meslek; işgal
+occupy|fiil|B2|kaplamak, işgal etmek; meşgul etmek
+occurrence|isim|C1|olay, meydana gelme
+odds|isim|C1|ihtimal, olasılık
+offender|isim|B2|suçlu, suç işleyen
+ongoing|sıfat|B2|süren, devam eden
+openly|zarf|B2|açıkça
+operational|sıfat|C1|işletimsel, faal
+operator|isim|B2|operatör
+opt for|kalıp|C1|tercih etmek, seçmek
+optimism|isim|C1|iyimserlik
+oral|sıfat|C1|sözlü; ağızla ilgili
+organic|sıfat|B2|organik
+orientation|isim|C1|yönelim; oryantasyon
+originate|fiil|C1|kaynaklanmak, ortaya çıkmak
+outbreak|isim|C1|(salgın, savaş) patlak verme
+outlet|isim|C1|satış noktası; çıkış yolu
+outlook|isim|C1|bakış açısı; görünüm, beklenti
+output|isim|B2|çıktı, üretim
+outrage|isim/fiil|C1|öfke, infial
+outsider|isim|C1|dışarıdan biri
+outstanding|sıfat|B2|olağanüstü; ödenmemiş
+overcome|fiil|B2|üstesinden gelmek
+overlook|fiil|C1|gözden kaçırmak; (manzaraya) bakmak
+overly|zarf|C1|aşırı derecede
+overnight|zarf|B2|bir gecede; gece boyunca
+oversee|fiil|C1|gözetmek, nezaret etmek
+overwhelm|fiil|C1|bunaltmak, alt etmek
+overwhelming|sıfat|C1|ezici, karşı konulmaz
+ownership|isim|B2|sahiplik, mülkiyet
+panic|isim|B2|panik
+parallel|sıfat/isim|B2|paralel; benzerlik
+parameter|isim|C1|parametre, sınır
+parental|sıfat|C1|ebeveynlere ait
+partial|sıfat|C1|kısmi
+partially|zarf|C1|kısmen
+participation|isim|B2|katılım
+partnership|isim|B2|ortaklık
+part-time|sıfat/zarf|B2|yarı zamanlı
+passionate|sıfat|B2|tutkulu
+passive|sıfat|C1|pasif, edilgen
+patent|isim|C1|patent
+pathway|isim|C1|yol, patika
+patience|isim|B2|sabır
+pause|fiil/isim|B2|duraklamak; ara
+peak|isim|C1|zirve, doruk
+peculiar|sıfat|C1|tuhaf, kendine özgü
+penalty|isim|B2|ceza
+perceive|fiil|B2|algılamak, görmek
+perception|isim|B2|algı
+permanently|zarf|B2|kalıcı olarak
+persist|fiil|C1|sürmek, ısrar etmek
+persistent|sıfat|C1|ısrarcı, sürekli
+personnel|isim|C1|personel
+petition|isim|C1|dilekçe, imza kampanyası
+pharmacy|isim|B2|eczane
+philosopher|isim|C1|filozof
+philosophical|sıfat|C1|felsefi
+physician|isim|B2|hekim, doktor
+pioneer|isim/fiil|C1|öncü; öncülük etmek
+pity|isim|B2|acıma; yazık
+placement|isim|B2|staj; yerleştirme
+pledge|fiil/isim|C1|söz vermek; taahhüt
+plunge|fiil|C1|aniden düşmek, dalmak
+poll|isim|C1|anket, kamuoyu yoklaması
+portfolio|isim|C1|portföy, dosya
+portion|isim|B2|bölüm, porsiyon
+portray|fiil|C1|tasvir etmek, canlandırmak
+potentially|zarf|B2|potansiyel olarak, muhtemelen
+practitioner|isim|C1|uygulayıcı (doktor, avukat)
+precede|fiil|B2|önce gelmek
+precedent|isim|C1|emsal, örnek
+precise|sıfat|B2|kesin, tam
+precisely|zarf|B2|tam olarak
+precision|isim|C1|kesinlik, hassasiyet
+predator|isim|C1|yırtıcı hayvan
+predecessor|isim|C1|selef, önceki
+predominantly|zarf|C1|ağırlıklı olarak
+pregnancy|isim|C1|hamilelik
+prejudice|isim|C1|önyargı
+preliminary|sıfat|C1|ön, hazırlık niteliğinde
+premise|isim|C1|öncül, varsayım
+premium|isim|C1|prim; yüksek kalite
+prescribe|fiil|C1|(ilaç) yazmak; öngörmek
+prescription|isim|C1|reçete
+presently|zarf|C1|şu anda; birazdan
+preservation|isim|C1|koruma, muhafaza
+prestigious|sıfat|C1|prestijli, saygın
+presumably|zarf|C1|muhtemelen, tahminen
+presume|fiil|C1|varsaymak
+prevalence|isim|C1|yaygınlık
+prevention|isim|C1|önleme
+prey|isim|C1|av
+pride|isim|B2|gurur
+primarily|zarf|B2|öncelikle, esas olarak
+principal|sıfat/isim|B2|başlıca; okul müdürü
+prior|sıfat|B2|önceki
+privilege|isim|C1|ayrıcalık
+probability|isim|B2|olasılık
+probable|sıfat|B2|muhtemel
+probe|isim/fiil|C1|soruşturma; araştırmak
+problematic|sıfat|C1|sorunlu
+proceed|fiil|B2|devam etmek, ilerlemek
+proceeds|isim|C1|gelir, hasılat
+proclaim|fiil|C1|ilan etmek
+productive|sıfat|C1|verimli
+productivity|isim|C1|verimlilik
+profitable|sıfat|C1|kârlı
+programming|isim|B2|programlama
+progressive|sıfat|B2|ilerici; giderek artan
+prohibit|fiil|B2|yasaklamak
+prominent|sıfat|C1|önde gelen, belirgin
+promising|sıfat|B2|umut verici
+promotion|isim|B2|terfi; tanıtım
+prompt|fiil|B2|neden olmak, sevk etmek
+pronounced|sıfat|C1|belirgin, bariz
+propaganda|isim|C1|propaganda
+proportion|isim|B2|oran
+proposition|isim|C1|öneri, teklif; önerme
+prospective|sıfat|C1|olası, muhtemel
+prosperity|isim|C1|refah, bolluk
+protective|sıfat|C1|koruyucu
+protein|isim|B2|protein
+protester|isim|B2|protestocu
+protocol|isim|C1|protokol
+province|isim|C1|il, eyalet
+provision|isim|C1|sağlama, tedarik; hüküm
+provoke|fiil|C1|kışkırtmak; yol açmak
+psychological|sıfat|B2|psikolojik
+publicity|isim|B2|tanıtım, reklam
+publishing|isim|B2|yayıncılık
+purely|zarf|B2|tamamen, sadece
+pursuit|isim|B2|peşinde koşma, uğraş
+query|isim|C1|soru, sorgu
+quest|isim|C1|arayış
+questionnaire|isim|B2|anket formu
+quota|isim|C1|kota
+racial|sıfat|B2|ırksal
+radiation|isim|B2|radyasyon
+radical|sıfat|C1|köklü; aşırı
+random|sıfat|B2|rastgele
+ranking|isim|C1|sıralama
+rating|isim|B2|derecelendirme, puan
+ratio|isim|C1|oran (iki sayı arasında)
+rational|sıfat|C1|akılcı, mantıklı
+readily|zarf|C1|kolayca; seve seve
+realization|isim|C1|farkına varma; gerçekleştirme
+realm|isim|C1|alan, diyar
+reasonably|zarf|B2|oldukça; makul şekilde
+reasoning|isim|C1|akıl yürütme
+reassure|fiil|C1|güven vermek, rahatlatmak
+rebuild|fiil|B2|yeniden inşa etmek
+recession|isim|B2|ekonomik durgunluk
+recipient|isim|C1|alıcı
+recognition|isim|B2|tanınma, takdir
+reconstruction|isim|C1|yeniden yapılanma
+recovery|isim|B2|iyileşme, toparlanma
+recruit|fiil/isim|B2|işe almak; yeni üye
+recruitment|isim|C1|işe alım
+referendum|isim|C1|referandum
+reflection|isim|C1|yansıma; düşünme
+reform|isim/fiil|C1|reform; ıslah etmek
+refuge|isim|C1|sığınak
+refugee|isim|B2|mülteci
+refusal|isim|C1|ret, reddetme
+regain|fiil|C1|yeniden kazanmak
+regardless|zarf|C1|-e bakmaksızın
+regime|isim|C1|rejim
+registration|isim|B2|kayıt
+regulate|fiil|B2|düzenlemek, denetlemek
+regulator|isim|C1|düzenleyici kurum
+regulatory|sıfat|C1|düzenleyici
+rehabilitation|isim|C1|rehabilitasyon
+reinforce|fiil|B2|güçlendirmek, pekiştirmek
+rejection|isim|C1|ret
+relevance|isim|C1|ilgi, uygunluk
+reliability|isim|C1|güvenilirlik
+relieve|fiil|B2|hafifletmek, rahatlatmak
+relieved|sıfat|B2|rahatlamış
+reluctant|sıfat|C1|isteksiz
+remainder|isim|C1|kalan kısım
+remains|isim|C1|kalıntılar
+remarkably|zarf|B2|dikkat çekici şekilde
+remedy|isim|C1|çare, ilaç
+reminder|isim|C1|hatırlatma
+removal|isim|C1|kaldırma, uzaklaştırma
+render|fiil|C1|hale getirmek
+renew|fiil|C1|yenilemek
+renowned|sıfat|C1|ünlü, tanınmış
+rental|isim|C1|kiralama, kira
+replacement|isim|C1|yerine koyma, yenisi
+reportedly|zarf|C1|söylenene göre
+representation|isim|C1|temsil
+reproduce|fiil|C1|üremek; kopyalamak
+reproduction|isim|C1|üreme; kopya
+resemble|fiil|C1|benzemek
+residence|isim|C1|ikametgâh, konut
+residential|sıfat|C1|konut alanı ile ilgili
+resign|fiil|B2|istifa etmek
+resignation|isim|C1|istifa
+resistance|isim|C1|direnç, direniş
+resolution|isim|B2|çözüm; karar; çözünürlük
+respective|sıfat|C1|kendi, ilgili
+restoration|isim|C1|restorasyon, yenileme
+restore|fiil|B2|eski haline getirmek, onarmak
+restraint|isim|C1|kısıtlama; ölçülülük
+restriction|isim|B2|kısıtlama
+resume|fiil|C1|kaldığı yerden devam etmek
+retail|isim|B2|perakende
+retirement|isim|B2|emeklilik
+retreat|isim/fiil|C1|geri çekilme; inziva
+retrieve|fiil|C1|geri almak, erişmek
+revelation|isim|C1|açığa çıkma, ifşa
+revenue|isim|B2|gelir
+revision|isim|B2|tekrar, gözden geçirme
+revival|isim|C1|canlanma, yeniden doğuş
+revive|fiil|C1|canlandırmak
+revolutionary|sıfat|C1|devrimci, çığır açan
+rhetoric|isim|C1|söylem, retorik
+ridiculous|sıfat|B2|gülünç, saçma
+risky|sıfat|B2|riskli
+ritual|isim|C1|ritüel, âdet
+rival|isim/sıfat|B2|rakip
+robust|sıfat|C1|sağlam, güçlü
+romance|isim|B2|aşk ilişkisi; romantizm
+rotate|fiil|C1|dönmek; sırayla değişmek
+rotation|isim|C1|dönme; rotasyon
+roughly|zarf|B2|yaklaşık olarak
+ruin|fiil/isim|B2|mahvetmek; harabe
+rumour|isim|C1|söylenti
+sacred|sıfat|C1|kutsal
+sacrifice|isim/fiil|C1|fedakârlık; feda etmek
+for the sake of|kalıp|C1|uğruna, hatırı için
+sanction|isim|C1|yaptırım
+satisfaction|isim|B2|memnuniyet
+scandal|isim|B2|skandal
+scattered|sıfat|C1|dağınık, serpiştirilmiş
+scenario|isim|B2|senaryo, olası durum
+scholar|isim|B2|akademisyen, bilgin
+scope|isim|C1|kapsam
+screening|isim|B2|tarama; gösterim
+scrutiny|isim|C1|dikkatli inceleme
+secondly|zarf|C1|ikinci olarak
+seemingly|zarf|C1|görünüşe göre
+segment|isim|C1|bölüm, kesim
+seize|fiil|C1|yakalamak; el koymak
+seldom|zarf|C1|nadiren
+selective|sıfat|C1|seçici
+seminar|isim|B2|seminer
+sensation|isim|C1|his; heyecan yaratan olay
+sensitivity|isim|C1|hassasiyet
+sentiment|isim|C1|duygu, görüş
+separation|isim|C1|ayrılık, ayrılma
+setup|isim|C1|düzen, kurulum
+severely|zarf|B2|ciddi şekilde
+shareholder|isim|C1|hissedar
+shatter|fiil|C1|paramparça etmek
+sheer|sıfat|C1|tam, salt; dik
+shipping|isim|C1|nakliye, gemicilik
+shocking|sıfat|B2|şok edici
+shore|isim|B2|kıyı
+shortage|isim|B2|kıtlık, eksiklik
+shortly|zarf|B2|kısa süre içinde
+short-term|sıfat|B2|kısa vadeli
+shrink|fiil|C1|küçülmek, daralmak
+sibling|isim|B2|kardeş
+signature|isim|B2|imza
+significance|isim|B2|önem
+simulate|fiil|C1|taklit etmek, simüle etmek
+simulation|isim|C1|simülasyon
+simultaneously|zarf|C1|aynı anda
+situated|sıfat|C1|yer alan, konumlanmış
+skilled|sıfat|B2|vasıflı, becerikli
+skip|fiil|C1|atlamak, es geçmek
+slogan|isim|B2|slogan
+soak|fiil|C1|ıslatmak, emmek
+soar|fiil|C1|hızla yükselmek
+so-called|sıfat|B2|sözde, denilen
+sole|sıfat|C1|tek, yegâne
+solidarity|isim|C1|dayanışma
+somehow|zarf|B2|bir şekilde
+sophisticated|sıfat|B2|gelişmiş, karmaşık; sofistike
+sovereignty|isim|C1|egemenlik
+span|isim/fiil|C1|süre, aralık; kapsamak
+spare|sıfat/fiil|B2|yedek, boş; ayırmak
+spark|fiil|C1|tetiklemek, başlatmak
+specialize|fiil|C1|uzmanlaşmak
+specialized|sıfat|C1|uzmanlaşmış, özel
+specify|fiil|B2|belirtmek
+specimen|isim|C1|örnek, numune
+spectacular|sıfat|B2|muhteşem, göz alıcı
+spectator|isim|B2|seyirci
+spectrum|isim|C1|yelpaze, spektrum
+speculate|fiil|B2|tahmin yürütmek
+speculation|isim|B2|spekülasyon, tahmin
+sphere|isim|C1|alan; küre
+spice|isim|B2|baharat
+spill|fiil|B2|dökmek, dökülmek
+spoil|fiil|B2|bozmak; şımartmak
+spokesperson|isim|B2|sözcü
+spotlight|isim|C1|ilgi odağı
+spouse|isim|C1|eş
+stability|isim|C1|istikrar
+stabilize|fiil|C1|dengelemek, istikrara kavuşturmak
+stake|isim|C1|pay, hisse; risk
+stance|isim|B2|tutum, duruş
+standing|sıfat|C1|kalıcı, sürekli
+stark|sıfat|C1|belirgin, keskin
+starve|fiil|B2|açlık çekmek
+statistical|sıfat|C1|istatistiksel
+steadily|zarf|B2|istikrarlı şekilde
+steer|fiil|C1|yönlendirmek
+stem from|kalıp|C1|-den kaynaklanmak
+stereotype|isim|C1|klişe, kalıp yargı
+stimulate|fiil|B2|teşvik etmek, uyarmak
+stimulus|isim|C1|uyarıcı, teşvik
+storage|isim|C1|depolama
+straightforward|sıfat|C1|basit, anlaşılır
+strain|isim|C1|baskı, gerginlik
+strategic|sıfat|C1|stratejik
+strengthen|fiil|B2|güçlendirmek
+strictly|zarf|B2|kesinlikle, sıkı şekilde
+striking|sıfat|B2|çarpıcı
+strive|fiil|C1|çabalamak
+structural|sıfat|C1|yapısal
+stumble|fiil|C1|tökezlemek
+submission|isim|C1|teslim; boyun eğme
+subscription|isim|C1|abonelik
+subsequent|sıfat|B2|sonraki
+subsequently|zarf|B2|daha sonra
+subsidy|isim|C1|sübvansiyon, devlet desteği
+substantial|sıfat|C1|büyük, kayda değer
+substantially|zarf|C1|büyük ölçüde
+substitute|isim/fiil|C1|yedek; yerine koymak
+suburb|isim|B2|banliyö
+suburban|sıfat|C1|banliyöye ait
+successive|sıfat|C1|ardışık
+successor|isim|C1|halef
+suffering|isim|B2|acı, ıstırap
+sufficiently|zarf|B2|yeterince
+summit|isim|C1|zirve
+superb|sıfat|C1|mükemmel
+superior|sıfat|C1|üstün
+supervise|fiil|C1|denetlemek, gözetmek
+supervision|isim|C1|denetim, gözetim
+supervisor|isim|C1|amir, danışman
+supplement|isim/fiil|C1|takviye; desteklemek
+supportive|sıfat|C1|destekleyici
+supposedly|zarf|C1|güya, sözde
+suppress|fiil|C1|bastırmak
+supreme|sıfat|C1|en yüksek, yüce
+surge|isim/fiil|C1|ani artış; hızla artmak
+surgeon|isim|B2|cerrah
+surgical|sıfat|C1|cerrahi
+surplus|isim|C1|fazla, artı
+surrender|fiil|C1|teslim olmak
+surveillance|isim|C1|gözetim, izleme
+survival|isim|B2|hayatta kalma
+survivor|isim|B2|hayatta kalan
+suspend|fiil|B2|askıya almak, ertelemek
+suspicion|isim|C1|şüphe
+suspicious|sıfat|C1|şüpheli
+swallow|fiil|B2|yutmak
+symbolic|sıfat|C1|sembolik
+sympathetic|sıfat|B2|anlayışlı, şefkatli
+syndrome|isim|C1|sendrom
+synthesis|isim|C1|sentez
+systematic|sıfat|C1|sistematik
+tackle|fiil|B2|ele almak, üstesinden gelmek
+tactic|isim|C1|taktik
+technological|sıfat|B2|teknolojik
+temporarily|zarf|B2|geçici olarak
+tempt|fiil|C1|cezbetmek, ayartmak
+tenant|isim|C1|kiracı
+tendency|isim|B2|eğilim
+tension|isim|B2|gerginlik
+terminate|fiil|C1|sona erdirmek
+in terms of|kalıp|B2|açısından
+terrain|isim|C1|arazi
+terrific|sıfat|C1|harika, müthiş
+territory|isim|B2|bölge, toprak
+testimony|isim|C1|tanıklık, kanıt
+textbook|isim|B2|ders kitabı
+texture|isim|C1|doku
+theft|isim|B2|hırsızlık
+theoretical|sıfat|C1|kuramsal
+therapist|isim|B2|terapist
+thereafter|zarf|C1|bundan sonra
+thereby|zarf|C1|böylece, bu sayede
+thesis|isim|B2|tez
+thorough|sıfat|B2|kapsamlı, titiz
+thoroughly|zarf|B2|tamamen, iyice
+thoughtful|sıfat|C1|düşünceli
+thought-provoking|sıfat|C1|düşündürücü
+threshold|isim|C1|eşik
+thrilled|sıfat|C1|çok heyecanlı, çok mutlu
+thrive|fiil|C1|gelişmek, büyümek, serpilmek
+timely|sıfat|C1|zamanında
+timing|isim|B2|zamanlama
+tolerance|isim|C1|hoşgörü; dayanıklılık
+tolerate|fiil|C1|tahammül etmek, hoş görmek
+toll|isim|C1|geçiş ücreti; can kaybı
+trace|fiil/isim|B2|izini sürmek; iz
+trademark|isim|C1|ticari marka
+tragedy|isim|B2|trajedi, facia
+tragic|sıfat|B2|trajik
+trait|isim|B2|karakter özelliği
+transaction|isim|C1|işlem
+transformation|isim|C1|dönüşüm
+transit|isim|C1|taşıma, transit
+transmission|isim|C1|iletim, aktarma
+transmit|fiil|B2|iletmek, bulaştırmak
+transparency|isim|C1|şeffaflık
+transparent|sıfat|C1|şeffaf
+trauma|isim|C1|travma
+treasure|isim|B2|hazine
+treaty|isim|C1|antlaşma
+tremendous|sıfat|C1|muazzam
+tribe|isim|B2|kabile
+tribute|isim|C1|saygı, anma
+trigger|fiil/isim|B2|tetiklemek; tetikleyici
+triumph|isim|C1|zafer, büyük başarı
+troubled|sıfat|C1|sorunlu, endişeli
+tuition|isim|C1|öğrenim ücreti; ders
+turnover|isim|C1|ciro; personel değişimi
+twist|fiil/isim|C1|bükmek; beklenmedik gelişme
+ultimate|sıfat|B2|nihai, en son
+unacceptable|sıfat|B2|kabul edilemez
+uncertainty|isim|B2|belirsizlik
+undergo|fiil|B2|geçirmek, maruz kalmak
+undergraduate|isim|C1|lisans öğrencisi
+underlying|sıfat|C1|altta yatan, temel
+undermine|fiil|C1|baltalamak, zayıflatmak
+undertake|fiil|B2|üstlenmek
+undoubtedly|zarf|C1|şüphesiz
+unfold|fiil|B2|gelişmek, ortaya çıkmak
+unfortunate|sıfat|B2|talihsiz
+unify|fiil|C1|birleştirmek
+unity|isim|B2|birlik, beraberlik
+universal|sıfat|B2|evrensel
+unprecedented|sıfat|C1|benzeri görülmemiş
+unveil|fiil|C1|açıklamak, tanıtmak
+upcoming|sıfat|C1|yaklaşan
+uphold|fiil|C1|desteklemek, savunmak
+urgent|sıfat|B2|acil
+usage|isim|B2|kullanım
+useless|sıfat|B2|işe yaramaz
+utility|isim|C1|fayda; (elektrik, su vb.) hizmet
+utterly|zarf|C1|tamamen, büsbütün
+vague|sıfat|C1|belirsiz, muğlak
+valid|sıfat|B2|geçerli
+validity|isim|C1|geçerlilik
+vanish|fiil|C1|yok olmak, kaybolmak
+variable|isim/sıfat|C1|değişken
+variation|isim|B2|değişim, çeşitlilik
+varied|sıfat|C1|çeşitli
+venture|isim/fiil|C1|girişim; cesaret etmek
+verbal|sıfat|C1|sözlü
+verdict|isim|C1|karar, hüküm
+verify|fiil|C1|doğrulamak
+versus|edat|C1|-e karşı
+vertical|sıfat|B2|dikey
+veteran|isim|C1|deneyimli kişi; gazi
+vibrant|sıfat|C1|canlı, hayat dolu
+vicious|sıfat|C1|kötü niyetli, acımasız
+viewpoint|isim|B2|bakış açısı
+violate|fiil|C1|ihlal etmek
+violation|isim|C1|ihlal
+virtue|isim|C1|erdem
+visa|isim|B2|vize
+vocal|sıfat|C1|sesli; görüşünü açıkça söyleyen
+voluntary|sıfat|B2|gönüllü
+vulnerability|isim|C1|savunmasızlık, zayıflık
+vulnerable|sıfat|C1|savunmasız, kırılgan
+wander|fiil|B2|dolaşmak, gezinmek
+warehouse|isim|C1|depo, ambar
+warming|isim|B2|ısınma
+weaken|fiil|C1|zayıflatmak
+weave|fiil|C1|dokumak, örmek
+weird|sıfat|B2|tuhaf
+well-being|isim|C1|iyi olma hali, esenlik
+whereby|zarf|C1|ki bununla, aracılığıyla
+wholly|zarf|C1|tamamen
+widen|fiil|C1|genişletmek
+widespread|sıfat|B2|yaygın
+width|isim|C1|genişlik
+willingness|isim|C1|isteklilik
+wisdom|isim|B2|bilgelik
+withdrawal|isim|C1|geri çekilme; para çekme
+workforce|isim|B2|işgücü
+workout|isim|C1|egzersiz, antrenman
+workplace|isim|B2|işyeri
+workshop|isim|B2|atölye çalışması
+worship|isim/fiil|C1|ibadet; tapmak
+worthwhile|sıfat|C1|değerli, zahmete değer
+worthy|sıfat|C1|layık, değerli
+yield|isim/fiil|C1|verim; sağlamak, vermek

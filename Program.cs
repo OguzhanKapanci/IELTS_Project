@@ -79,6 +79,8 @@ builder.Services.AddScoped<SpeakingGrader>();
 builder.Services.AddScoped<ProgressService>();     // İlerleme paneli
 builder.Services.AddScoped<StudyPlanGenerator>();  // yapay zekâ çalışma planı
 builder.Services.AddScoped<VocabularyService>();   // kelime defteri
+builder.Services.AddScoped<WordListImporter>();    // hazır kelime listeleri
+builder.Services.AddScoped<WordGameService>();     // kelime oyunu
 builder.Services.AddSingleton<GradingQueue>();
 builder.Services.AddHostedService<GradingWorker>();
 
@@ -112,6 +114,10 @@ using (var scope = app.Services.CreateScope())
     await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Listening"));
     await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Writing"));
     await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Speaking"));
+
+    // Hazır kelime listeleri (IELTS sık kelimeler, Oxford seçkisi, Speaking konu kelimeleri)
+    var words = scope.ServiceProvider.GetRequiredService<WordListImporter>();
+    await words.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "WordLists"));
 }
 
 // Cloudflare Tunnel / Visual Studio Dev Tunnels gibi bir aracının arkasında: ziyaretçi https ile gelir,

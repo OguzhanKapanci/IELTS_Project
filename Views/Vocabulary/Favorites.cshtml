@@ -1,0 +1,59 @@
+@model FavoritesPageVm
+@{
+    ViewData["Title"] = "Favori kelimeler";
+}
+
+<div class="container py-5 vc-page">
+    <partial name="_VocabNav" model="@("favorites")" />
+
+    <header class="vc-head">
+        <div>
+            <p class="kicker">Favoriler</p>
+            <h1>Favori kelimelerim</h1>
+            <p class="muted">Kelime listelerinde ve Speaking konularında yıldızladığın kelimeler, hepsi bir arada.</p>
+        </div>
+        <dl class="vc-stats">
+            <div><dt>Favori</dt><dd id="favCount">@Model.Items.Count</dd></div>
+        </dl>
+    </header>
+
+    @if (Model.Items.Count == 0)
+    {
+        <section class="vc-empty">
+            <h2>Henüz favorin yok</h2>
+            <p class="muted">Kelime listelerinde ya da Speaking konularında bir kelimenin yanındaki yıldıza bas; burada toplanır.</p>
+            <div class="pg-actions">
+                <a asp-action="Words" class="btn-ink">Kelime listelerine git</a>
+                <a asp-action="Topics" class="btn-line">Speaking konuları</a>
+            </div>
+        </section>
+    }
+    else
+    {
+        <label class="wl-search wl-search-wide">
+            <span class="visually-hidden">Favorilerde ara</span>
+            <input type="search" id="wlSearch" placeholder="Favorilerde ara…" autocomplete="off" />
+        </label>
+
+        <form id="wlToken" method="post" asp-antiforgery="false" hidden>@Html.AntiForgeryToken()</form>
+        <ul class="wl-list" id="wlList" data-fav-url="@Url.Action("ToggleFavorite")" data-favorites-page="true">
+            @foreach (var w in Model.Items)
+            {
+                <partial name="_WordRow" model="w" />
+            }
+        </ul>
+        <p class="rd-empty" id="wlNone" hidden>Aramana uyan kelime yok.</p>
+    }
+
+    <p class="vc-toast" id="wlToast" role="status" aria-live="polite"></p>
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/tests.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/progress.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/vocab.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script src="~/js/word-lists.js" asp-append-version="true"></script>
+}

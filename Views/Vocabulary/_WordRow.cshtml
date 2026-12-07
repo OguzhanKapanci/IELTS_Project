@@ -1,0 +1,72 @@
+@model WordRowVm
+@*
+    Hazır listelerdeki bir kelime: kelime, tür, seviye, anlam, eş anlamlılar, örnek; sağda oyun durumu ve favori yıldızı.
+    data-search: arama kutusunun baktığı metin (kelime + anlam + eş anlamlılar)
+*@
+@{
+    var retire = IELTS_Project.Services.WordGameService.RetireAfter;
+    var learned = Model.Correct >= retire;
+}
+<li class="wl-row" data-search="@($"{Model.Term} {Model.Meaning} {Model.Synonyms}".ToLowerInvariant())">
+    <div class="wl-main">
+        <p class="wl-head">
+            <span class="wl-term" lang="en">@Model.Term</span>
+            <button type="button" class="wl-say" data-say="@Model.Term" title="Telaffuzunu dinle" aria-label="@Model.Term: telaffuzunu dinle">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </button>
+            @if (Model.PartOfSpeech != null)
+            {
+                <span class="wl-pos">@Model.PartOfSpeech</span>
+            }
+            @if (Model.Level != null)
+            {
+                <span class="wl-level is-@Model.Level.ToLowerInvariant()" title="CEFR seviyesi">@Model.Level</span>
+            }
+        </p>
+        <p class="wl-meaning">@Model.Meaning</p>
+        @if (Model.Synonyms != null)
+        {
+            <p class="wl-syn"><span>Eş anlamlıları:</span> <span lang="en">@Model.Synonyms</span></p>
+        }
+        @if (Model.Example != null)
+        {
+            <dl class="vc-defs wl-example">
+                <div>
+                    <dt>Örnek:</dt>
+                    <dd lang="en">@Model.Example</dd>
+                </div>
+                @if (Model.ExampleTr != null)
+                {
+                    <div>
+                        <dt>Anlamı:</dt>
+                        <dd class="vc-example-tr">@Model.ExampleTr</dd>
+                    </div>
+                }
+            </dl>
+        }
+        @if (Model.Source != null)
+        {
+            <p class="wl-source">@Model.Source</p>
+        }
+    </div>
+    <div class="wl-side">
+        <button type="button" class="wl-fav @(Model.IsFavorite ? "is-on" : "")" data-id="@Model.Id"
+                aria-pressed="@(Model.IsFavorite ? "true" : "false")"
+                aria-label="@Model.Term: favorilere ekle" title="@(Model.IsFavorite ? "Favorilerden çıkar" : "Favorilere ekle")">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </button>
+        <span class="wl-game @(learned ? "is-done" : "")" title="Oyunda @Math.Min(Model.Correct, retire) / @retire doğru">
+            @if (learned)
+            {
+                <text>Öğrenildi</text>
+            }
+            else
+            {
+                @for (var i = 1; i <= retire; i++)
+                {
+                    <i class="@(i <= Model.Correct ? "is-on" : "")"></i>
+                }
+            }
+        </span>
+    </div>
+</li>
