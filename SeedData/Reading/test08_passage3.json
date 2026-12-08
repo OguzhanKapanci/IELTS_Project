@@ -1,0 +1,243 @@
+{
+  "test": {
+    "title": "Academic Reading Test 8",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Do We Still Need to Find Our Way?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "For most of human history, finding one's way was a matter of survival. Our ancestors had to remember the location of water sources, hunting grounds and shelters, and to navigate across unfamiliar terrain using the sun, the stars and the shape of the land. Today, by contrast, many people rarely need to think about where they are going. Satellite navigation systems in cars and on smartphones calculate the best route, announce each turn and recalculate automatically if the driver makes a mistake. The convenience is undeniable. However, a growing body of research suggests that it may come at a cost, and that the skills we no longer practise may gradually weaken."
+      },
+      {
+        "label": "",
+        "text": "Much of this research focuses on the hippocampus, a structure deep within the brain that plays a central role in memory and in the formation of mental maps. In a celebrated study published in 2000, the neuroscientist Eleanor Maguire and her colleagues examined the brains of London taxi drivers, who must memorise the layout of some 25,000 streets in order to obtain their licence, a process that typically takes three to four years. The researchers found that the rear part of the hippocampus was larger in the taxi drivers than in a comparison group, and that its size was related to the number of years each driver had spent in the job. A later study, which followed trainee drivers over several years, found that the growth occurred only in those who successfully completed their training. This suggests that it was the learning itself that changed the brain rather than a pre-existing difference that drew certain people to the profession."
+      },
+      {
+        "label": "",
+        "text": "If the active use of spatial memory can strengthen the brain, it seems reasonable to ask whether relying on technology might have the opposite effect. One of the first studies to address this question was carried out in Japan by the geographer Toru Ishikawa, who asked participants to walk to a series of destinations using either a satellite navigation device, a paper map or directions learned beforehand by walking the route with a guide. Those using the device walked further, made more stops and travelled more slowly than the other groups. When asked afterwards to draw sketch maps of the routes, they also produced the least accurate drawings, suggesting that they had absorbed relatively little about the environment through which they had passed."
+      },
+      {
+        "label": "",
+        "text": "The psychologist Véronique Bohbot has proposed an explanation for such findings. People, she argues, use two broad strategies to find their way. A spatial strategy involves building a mental map of the relationships between landmarks, and it depends heavily on the hippocampus. A response strategy, by contrast, involves learning a fixed sequence of actions, such as turning right at the bakery and left at the traffic lights; it relies on a different region of the brain, the caudate nucleus, and allows people to travel familiar routes almost automatically. Both strategies are useful. However, Bohbot's research suggests that people who habitually rely on response strategies tend to have less grey matter in the hippocampus. Following spoken turn-by-turn instructions, she argues, is an extreme form of response strategy, since it requires no mental map at all."
+      },
+      {
+        "label": "",
+        "text": "In 2020, Bohbot and her colleague Louisa Dahmani published a study of fifty regular drivers. It found that those who used satellite navigation most often performed worse on tests of spatial memory. A smaller group was tested again three years later, and those whose use of the technology had increased during that period showed a steeper decline in the kind of memory that depends on the hippocampus. Because the study did not control which participants used the technology, it cannot prove that navigation devices caused the decline. However, the researchers found that participants with a poor sense of direction were not more likely to have started using the devices, which makes it less likely that weak spatial skills were the cause rather than the effect."
+      },
+      {
+        "label": "",
+        "text": "Not all researchers are convinced that these findings justify alarm. Critics point out that the studies involve relatively small numbers of participants and that the tasks used to measure spatial memory may not reflect the challenges of everyday life. Others note that almost every new technology, from writing to the printed map, has been accused of weakening some mental capacity, and that people have generally adapted without obvious harm. Navigation devices also bring clear benefits: they reduce the stress of driving in unfamiliar places, help emergency services to reach their destinations quickly and allow people with a poor sense of direction to travel independently."
+      },
+      {
+        "label": "",
+        "text": "In my view, the most sensible conclusion lies between these positions. There is little evidence that occasional use of navigation technology does any lasting harm, and it would be unrealistic to suggest that people should abandon it altogether. What the research does indicate is that the way in which the technology is used matters. A driver who studies the overall route before setting off, notices landmarks along the way and occasionally attempts a familiar journey without assistance continues to exercise the skills that the device would otherwise replace. Some researchers have even proposed that navigation systems should be redesigned to encourage this kind of engagement, for example by describing routes in terms of landmarks rather than distances. Such modest changes could allow us to enjoy the benefits of the technology without allowing an ancient and valuable ability to fade."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "What does the writer say about the later study of trainee taxi drivers?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It contradicted the findings of the earlier study."
+            },
+            {
+              "key": "B",
+              "text": "It suggested that learning had caused changes in the brain."
+            },
+            {
+              "key": "C",
+              "text": "It included drivers from several different cities."
+            },
+            {
+              "key": "D",
+              "text": "It found differences between drivers before their training began."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "In Ishikawa's study, participants who used a navigation device",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "reached their destinations faster than the other groups."
+            },
+            {
+              "key": "B",
+              "text": "were accompanied by a guide."
+            },
+            {
+              "key": "C",
+              "text": "drew less accurate maps of their routes."
+            },
+            {
+              "key": "D",
+              "text": "chose the shortest routes."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "According to Bohbot, following turn-by-turn instructions",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "requires no mental map."
+            },
+            {
+              "key": "B",
+              "text": "is a type of spatial strategy."
+            },
+            {
+              "key": "C",
+              "text": "increases grey matter in the hippocampus."
+            },
+            {
+              "key": "D",
+              "text": "is less effective than reading a map."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "Which limitation of the 2020 study is mentioned?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "It included only professional drivers."
+            },
+            {
+              "key": "B",
+              "text": "It lasted less than a year."
+            },
+            {
+              "key": "C",
+              "text": "Most participants had a poor sense of direction."
+            },
+            {
+              "key": "D",
+              "text": "It could not establish cause and effect."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 31,
+      "endNumber": 35,
+      "instructions": "Look at the following statements (Questions 31–35) and the list of people below. Match each statement with the correct person or group, A–D. NB You may use any letter more than once.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Eleanor Maguire"
+        },
+        {
+          "key": "B",
+          "text": "Toru Ishikawa"
+        },
+        {
+          "key": "C",
+          "text": "Véronique Bohbot"
+        },
+        {
+          "key": "D",
+          "text": "critics of the research"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 31,
+          "text": "identified two different ways in which people find their way",
+          "answer": "C"
+        },
+        {
+          "number": 32,
+          "text": "compared people who used different methods to find a destination",
+          "answer": "B"
+        },
+        {
+          "number": 33,
+          "text": "studied people who must learn the layout of a very large number of streets",
+          "answer": "A"
+        },
+        {
+          "number": 34,
+          "text": "pointed out that laboratory tasks may not reflect real-life situations",
+          "answer": "D"
+        },
+        {
+          "number": 35,
+          "text": "found that the size of a brain region was linked to years of experience",
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "Satellite navigation systems are undoubtedly convenient.",
+          "answer": "YES"
+        },
+        {
+          "number": 37,
+          "text": "Using navigation technology occasionally is likely to cause long-term harm.",
+          "answer": "NO"
+        },
+        {
+          "number": 38,
+          "text": "Older drivers are more affected by navigation devices than younger drivers.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 39,
+          "text": "People should stop using navigation technology completely.",
+          "answer": "NO"
+        },
+        {
+          "number": 40,
+          "text": "Describing routes in terms of landmarks could help people to keep their navigation skills.",
+          "answer": "YES"
+        }
+      ]
+    }
+  ]
+}

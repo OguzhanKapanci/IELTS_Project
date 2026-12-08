@@ -1,0 +1,277 @@
+{
+  "test": {
+    "title": "Academic Reading Test 9",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Why Do We Laugh?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Laughter is one of the most familiar of human behaviours, yet it remains surprisingly poorly understood. We tend to assume that people laugh because something is funny, and that laughter is therefore essentially a response to humour. Research over the past few decades, however, has challenged this assumption. It suggests that laughter is above all a social signal, one whose origins lie deep in our evolutionary past, and that humour plays a smaller part in it than most of us would imagine."
+      },
+      {
+        "label": "",
+        "text": "Some of the most influential evidence came from the American psychologist Robert Provine, who spent many hours in shopping centres, on university campuses and on city pavements, discreetly noting the conversations that preceded episodes of laughter. Of the more than twelve hundred cases he collected, only between ten and twenty per cent followed anything that could reasonably be described as a joke. Far more often, people laughed after unremarkable comments such as 'I'll see you later' or 'I know what you mean'. Provine also found that speakers laughed considerably more than their listeners, and that people were around thirty times more likely to laugh when they were with others than when they were alone. Laughter, he concluded, is primarily a way of managing relationships rather than a reaction to comedy. His approach was unusual for its time, since most earlier researchers had studied laughter by showing people comic films in a laboratory, an artificial setting that, he argued, revealed little about how laughter works in daily life."
+      },
+      {
+        "label": "",
+        "text": "If laughter is a social tool, we might expect to find it in other social animals, and this appears to be the case. Chimpanzees, gorillas and orangutans all produce a breathy, panting sound when they play or are tickled. Comparisons of these sounds across species suggest that human laughter evolved from a similar vocalisation in a common ancestor that lived millions of years ago. More surprisingly, the neuroscientist Jaak Panksepp discovered that rats produce high-pitched chirps when they are tickled. These sounds are too high for humans to hear without special equipment, but Panksepp found that the animals would repeatedly return to the hand that had tickled them, which suggested that the experience was a pleasant one. Young rats chirped most of all when playing together, and this led him to propose that the roots of laughter lie in play."
+      },
+      {
+        "label": "",
+        "text": "Human laughter differs from that of other species in one important respect: we can produce it deliberately. As long ago as the nineteenth century, the French physician Guillaume Duchenne observed that genuine smiles involve muscles around the eyes that are difficult to control at will, and modern researchers have drawn a similar distinction between spontaneous and voluntary laughter. The neuroscientist Sophie Scott has shown that the two are produced by different systems in the brain and that listeners can usually tell them apart. Voluntary laughter is not necessarily insincere, however. Scott points out that people often laugh deliberately to show agreement or affection, or to ease an awkward moment, and that this kind of laughter is an important part of everyday conversation. She has also noted that people laugh far more readily with friends than with strangers, and that couples who laugh together during a difficult discussion often appear better able to cope with the stress involved."
+      },
+      {
+        "label": "",
+        "text": "Laughter is also highly contagious. Simply hearing someone else laugh activates regions of the brain involved in preparing facial movements, which may explain why we so often find ourselves laughing without knowing why. Television producers have long exploited this tendency by adding recorded laughter to comedy programmes. Studies have found that audiences rate jokes as funnier when they are accompanied by laughter, even when they know that it is artificial. Interestingly, the effect appears to be strongest when the recorded laughter sounds spontaneous rather than forced."
+      },
+      {
+        "label": "",
+        "text": "Why should such a behaviour have evolved? One answer has been proposed by the evolutionary psychologist Robin Dunbar, who has argued that laughter helped our ancestors to maintain social bonds in groups that had become too large for grooming, the method by which other primates maintain their relationships. Grooming is a one-to-one activity, whereas several people can laugh together at once. In a series of experiments, Dunbar and his colleagues found that people who had watched comedy in a group were able to tolerate more pain afterwards than those who had watched a documentary. The researchers attributed this to the release of endorphins, the brain's natural painkillers, which are also thought to promote feelings of closeness."
+      },
+      {
+        "label": "",
+        "text": "Not everyone accepts every aspect of this account. Measuring the release of endorphins in the human brain is difficult, and some of the experiments involved relatively small numbers of participants. Nor does the social explanation account for every kind of laughter, since people do sometimes laugh alone while reading a book or watching a film. Yet even here, the social dimension is rarely absent entirely; a reader who laughs at a novel is arguably responding to the voice of its author. On balance, I believe the evidence strongly supports the view that laughter is, at heart, about our connections with other people. If so, the best way to bring more of it into our lives may be not to search for better jokes, but simply to spend more time in good company."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 31,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "What does the writer say about common beliefs regarding laughter?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "They have been confirmed by recent research."
+            },
+            {
+              "key": "B",
+              "text": "They overestimate the importance of humour."
+            },
+            {
+              "key": "C",
+              "text": "They are shared by most scientists."
+            },
+            {
+              "key": "D",
+              "text": "They ignore differences between cultures."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "What did Provine find about the comments that came before laughter?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Most of them were jokes."
+            },
+            {
+              "key": "B",
+              "text": "They were usually made by listeners."
+            },
+            {
+              "key": "C",
+              "text": "Few of them were funny."
+            },
+            {
+              "key": "D",
+              "text": "They were mainly questions."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "Panksepp's research suggested that rats",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "enjoy being tickled."
+            },
+            {
+              "key": "B",
+              "text": "cannot hear their own chirps."
+            },
+            {
+              "key": "C",
+              "text": "laugh more as they get older."
+            },
+            {
+              "key": "D",
+              "text": "copy sounds made by humans."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "According to Sophie Scott, voluntary laughter",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "shows that a person is being dishonest."
+            },
+            {
+              "key": "B",
+              "text": "is produced by the same brain systems as spontaneous laughter."
+            },
+            {
+              "key": "C",
+              "text": "is difficult for listeners to recognise."
+            },
+            {
+              "key": "D",
+              "text": "has a useful function in conversation."
+            }
+          ]
+        },
+        {
+          "number": 31,
+          "text": "What did studies of recorded laughter find?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Audiences preferred programmes without it."
+            },
+            {
+              "key": "B",
+              "text": "It made jokes seem funnier."
+            },
+            {
+              "key": "C",
+              "text": "It only worked when audiences thought it was real."
+            },
+            {
+              "key": "D",
+              "text": "It was most effective when it sounded forced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 32,
+      "endNumber": 36,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
+          "text": "Most people think that laughter is mainly a reaction to something funny.",
+          "answer": "YES"
+        },
+        {
+          "number": 33,
+          "text": "Laughter that is produced deliberately is usually insincere.",
+          "answer": "NO"
+        },
+        {
+          "number": 34,
+          "text": "Dunbar's experiments were the first to investigate the link between laughter and pain.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 35,
+          "text": "The social explanation cannot account for every example of laughter.",
+          "answer": "YES"
+        },
+        {
+          "number": 36,
+          "text": "Looking for better jokes is the most effective way to laugh more often.",
+          "answer": "NO"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 37,
+      "endNumber": 40,
+      "instructions": "Complete the summary using the list of words, A–H, below. Write the correct letter, A–H.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "grooming"
+        },
+        {
+          "key": "B",
+          "text": "pain"
+        },
+        {
+          "key": "C",
+          "text": "bonds"
+        },
+        {
+          "key": "D",
+          "text": "natural painkillers"
+        },
+        {
+          "key": "E",
+          "text": "humour"
+        },
+        {
+          "key": "F",
+          "text": "stress"
+        },
+        {
+          "key": "G",
+          "text": "conflict"
+        },
+        {
+          "key": "H",
+          "text": "games"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 37,
+          "text": "Dunbar believes that laughter allowed early humans to maintain social ________ ...",
+          "answer": "C"
+        },
+        {
+          "number": 38,
+          "text": "... in groups that had become too large for ________.",
+          "answer": "A"
+        },
+        {
+          "number": 39,
+          "text": "In his experiments, people who had watched comedy together could tolerate more ________ ...",
+          "answer": "B"
+        },
+        {
+          "number": 40,
+          "text": "... possibly because laughter releases endorphins, which act as ________.",
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}

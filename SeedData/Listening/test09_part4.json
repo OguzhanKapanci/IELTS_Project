@@ -1,0 +1,250 @@
+{
+  "test": {
+    "title": "Listening Test 9",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 4,
+    "title": "Lecture: the intelligence of octopuses",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test09/part4.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "lec": {
+      "name": "Lecturer",
+      "voice": "bf_isabella",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear a lecture about octopuses. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lec",
+      "text": "Good morning, everyone. Today I'm going to talk about an animal that has fascinated biologists for a very long time, and which has become something of a celebrity in recent years, partly thanks to documentaries showing octopuses interacting with divers in surprisingly personal ways. I'm talking, of course, about the octopus. There are around three hundred species of octopus, living in every ocean, from shallow coral reefs to the deep sea. What makes them so interesting is that they appear to be highly intelligent, even though their brains are organised in a completely different way from ours."
+    },
+    {
+      "s": "lec",
+      "text": "An octopus has around five hundred million neurons, or nerve cells, which is roughly the same number as a dog. But only a minority of these are in its brain. About two-thirds of them are actually in its arms. This means that each arm can carry out quite complex actions with very little direction from the brain. An arm that has been separated from the body will even continue to reach for food for a while.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The arms are also extraordinarily sensitive. Each one is lined with suckers, and each sucker contains thousands of receptors that can detect chemicals. In other words, an octopus can taste whatever it touches, which is very useful when it's searching for food in dark crevices in the rocks.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Octopuses are also masters of camouflage. Their skin contains special cells filled with pigment, which allow them to change colour in a fraction of a second. But they don't just change colour. They can also change the texture of their skin, raising small bumps and points so that they look exactly like rock or seaweed.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "What's puzzling is that most octopuses are thought to be colour-blind. So how do they match their surroundings so precisely? One theory is that they can detect light through their skin, which contains some of the same light-sensitive proteins as their eyes. This hasn't been proved, though, and research is continuing.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Now, what about intelligence? There are many reports of octopuses solving problems in laboratories. They can learn to open jars with screw-top lids to reach a crab inside, for example, and they quickly learn to recognise individual people.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "They're also famous for escaping. In 2016, an octopus at an aquarium in New Zealand climbed out of its tank at night, crossed the floor and squeezed into a drain that led straight to the sea. Because they have no bones, octopuses can fit through any gap larger than their beak, which is the only hard part of their body.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Aquarium staff have also reported octopuses squirting water at lights to turn them off, and even at particular keepers they seem to dislike."
+    },
+    {
+      "s": "lec",
+      "text": "Perhaps the most remarkable evidence of intelligence comes from the wild. In Indonesia, researchers filmed veined octopuses carrying halves of coconut shells across the seabed and then assembling them into a shelter when they needed to hide. This was one of the first examples of tool use ever recorded in an invertebrate.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Given all this, you might expect octopuses to live for a long time, as many intelligent animals do. In fact, the opposite is true. Most species live for only one or two years. The largest species, the giant Pacific octopus, may reach four or five, but that's exceptional.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Their life cycle ends in a rather sad way. A female lays her eggs in a den and then guards them for weeks or even months, cleaning them and keeping them supplied with oxygen. During this time she stops eating altogether, and she usually dies shortly after the eggs hatch.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Finally, our growing understanding of octopuses has had practical consequences. In 2022, the UK passed a law that officially recognises octopuses, along with crabs and lobsters, as sentient beings, which means that they are able to feel pain and distress. This has implications for the way they are caught and kept, and it has led to debate about plans to farm octopuses for food.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "In the next lecture, we'll compare octopuses with their close relatives, squid and cuttlefish."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Octopuses",
+        "lines": [
+          {
+            "h": "Nervous system"
+          },
+          {
+            "t": "about 500 million neurons"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "h": "Camouflage"
+          },
+          {
+            "q": 33
+          },
+          {
+            "q": 34
+          },
+          {
+            "h": "Intelligence"
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "q": 37
+          },
+          {
+            "h": "Life cycle"
+          },
+          {
+            "q": 38
+          },
+          {
+            "q": 39
+          },
+          {
+            "h": "Welfare"
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "about two-thirds of its neurons are in its ________",
+          "answer": "arms"
+        },
+        {
+          "number": 32,
+          "text": "receptors in the suckers allow it to ________ what it touches",
+          "answer": "taste"
+        },
+        {
+          "number": 33,
+          "text": "can change both the colour and the ________ of its skin",
+          "answer": "texture"
+        },
+        {
+          "number": 34,
+          "text": "most are colour-blind, but they may sense light through their ________",
+          "answer": "skin"
+        },
+        {
+          "number": 35,
+          "text": "can open ________ to reach food inside",
+          "answer": "jars",
+          "acceptedAnswers": [
+            "jars",
+            "jar"
+          ]
+        },
+        {
+          "number": 36,
+          "text": "one escaped from an aquarium through a ________",
+          "answer": "drain"
+        },
+        {
+          "number": 37,
+          "text": "veined octopuses use ________ shells as shelters",
+          "answer": "coconut"
+        },
+        {
+          "number": 38,
+          "text": "most species live for one or two ________",
+          "answer": "years"
+        },
+        {
+          "number": 39,
+          "text": "females stop ________ while guarding their eggs",
+          "answer": "eating"
+        },
+        {
+          "number": 40,
+          "text": "2022: UK law recognises octopuses as ________ beings",
+          "answer": "sentient"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

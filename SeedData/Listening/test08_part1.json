@@ -1,0 +1,401 @@
+{
+  "test": {
+    "title": "Listening Test 8",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Arranging a house move",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test08/part1.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "agent": {
+      "name": "Karen",
+      "voice": "bf_emma",
+      "lang": "en-gb"
+    },
+    "peter": {
+      "name": "Peter",
+      "voice": "bm_lewis",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a man phoning a removal company to arrange a house move. First, you have some time to look at questions 1 to 7."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 7."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "agent",
+      "text": "Good morning, Swift Removals, Karen speaking. How can I help?"
+    },
+    {
+      "s": "peter",
+      "text": "Hello. I'm moving house next month, and I'd like to get a price for the move and maybe book a date, if you've got anything available."
+    },
+    {
+      "s": "agent",
+      "text": "Of course. Let me take a few details first. Could I have your name, please?"
+    },
+    {
+      "s": "peter",
+      "text": "Yes, it's Peter Haddon."
+    },
+    {
+      "s": "agent",
+      "text": "Is that H-A-D-D-E-N?"
+    },
+    {
+      "s": "peter",
+      "text": "No, it ends in O-N. So that's H-A-D-D-O-N.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "Thank you, Mr Haddon. And where are you moving from?"
+    },
+    {
+      "s": "peter",
+      "text": "I'm at 27 Orchard Lane, in Kingsley. It's a small two-bedroom house.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "Orchard Lane, lovely. And where are you moving to?"
+    },
+    {
+      "s": "peter",
+      "text": "To a flat in the city centre, on Bridge Street. It's about fifteen miles away. It's on the third floor, but there's a lift, so that should help."
+    },
+    {
+      "s": "agent",
+      "text": "It certainly will. Have you got a date in mind?"
+    },
+    {
+      "s": "peter",
+      "text": "Well, I was hoping for Saturday the fourteenth of March. But the agent has just told me the new flat won't be ready until the Monday after, so it'll have to be the sixteenth.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "Let me check the diary. Yes, Monday the sixteenth is fine. Weekdays are actually cheaper than weekends, so that works in your favour."
+    },
+    {
+      "s": "peter",
+      "text": "Good. Now, most of my things are pretty ordinary, but there are a couple of large items you should know about."
+    },
+    {
+      "s": "agent",
+      "text": "Go on."
+    },
+    {
+      "s": "peter",
+      "text": "There's a sofa, obviously, and a washing machine. And I've got a piano, which belonged to my grandmother. It's quite old.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "Right. We'll need to send an extra member of staff for that, I'm afraid, because it has to be moved very carefully. Is it an upright piano?"
+    },
+    {
+      "s": "peter",
+      "text": "Yes, it is. Not a grand piano, thank goodness."
+    },
+    {
+      "s": "agent",
+      "text": "That makes things much easier. Now, would you like us to do the packing for you, or are you going to do it yourself?"
+    },
+    {
+      "s": "peter",
+      "text": "How much does it cost if you do it?"
+    },
+    {
+      "s": "agent",
+      "text": "For a two-bedroom house, our basic packing service is a hundred and fifty pounds. But because of the piano, which needs special protective wrapping, it would come to a hundred and eighty.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "I think I'll pay for that. I really don't have time to pack everything myself."
+    },
+    {
+      "s": "agent",
+      "text": "Most people say the same. We'll still give you some boxes, though, for any personal things you'd rather pack yourself. We can deliver them, but it's quicker if you pick them up from our depot. It's on the industrial estate, just off the ring road.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "I drive past there every day on my way to work, so I'll collect them."
+    },
+    {
+      "s": "agent",
+      "text": "Perfect. One more thing about the new address. Is there parking outside the building?"
+    },
+    {
+      "s": "peter",
+      "text": "There's a street, but it's always full of cars."
+    },
+    {
+      "s": "agent",
+      "text": "Then you'll need to get a permit from the council so that we can park the van outside on the day. It's usually free for house moves, but you have to apply at least a week before.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "OK, I'll do that today."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 8 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 8 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "peter",
+      "text": "Can I ask a few more questions about the move itself?"
+    },
+    {
+      "s": "agent",
+      "text": "Of course."
+    },
+    {
+      "s": "peter",
+      "text": "What about insurance? Some of my things are quite valuable."
+    },
+    {
+      "s": "agent",
+      "text": "Everything we move is insured as standard up to a total value of five thousand pounds. If you think your belongings are worth more than that, you can pay a little extra to increase the cover to ten thousand."
+    },
+    {
+      "s": "peter",
+      "text": "I think the standard cover is probably enough. Actually, no. With the piano, I'd better increase it to ten thousand.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "That's a good idea. I'll add that to your booking. Also, if you're packing any fragile items yourself, please mark the boxes clearly. We provide special tape for that."
+    },
+    {
+      "s": "peter",
+      "text": "What colour is it?"
+    },
+    {
+      "s": "agent",
+      "text": "It's red. Our ordinary tape is brown, so the red really stands out, and the team know to handle those boxes carefully.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "Great. And how do I pay?"
+    },
+    {
+      "s": "agent",
+      "text": "We ask for a deposit when you book, and the rest is due on the day of the move. The deposit used to be ten per cent, but it's now twenty per cent of the total.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "That's fine. Can I pay that by card now?"
+    },
+    {
+      "s": "agent",
+      "text": "Yes, of course. And I'll email you a confirmation with all the details as soon as we've finished."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 7,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Swift Removals – booking",
+        "lines": [
+          {
+            "h": "Customer"
+          },
+          {
+            "q": 1
+          },
+          {
+            "q": 2
+          },
+          {
+            "t": "New address: flat on Bridge Street (third floor, with lift)"
+          },
+          {
+            "h": "The move"
+          },
+          {
+            "q": 3
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "q": 6
+          },
+          {
+            "q": 7
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Name: Peter ________",
+          "answer": "Haddon"
+        },
+        {
+          "number": 2,
+          "text": "Current address: 27 ________ Lane, Kingsley",
+          "answer": "Orchard"
+        },
+        {
+          "number": 3,
+          "text": "Date: Monday ________ March",
+          "answer": "16",
+          "acceptedAnswers": [
+            "16",
+            "16th",
+            "sixteenth"
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Large items: sofa, washing machine and a ________ (extra member of staff needed)",
+          "answer": "piano"
+        },
+        {
+          "number": 5,
+          "text": "Packing service: £________",
+          "answer": "180"
+        },
+        {
+          "number": 6,
+          "text": "Customer will collect boxes from the ________",
+          "answer": "depot"
+        },
+        {
+          "number": 7,
+          "text": "Customer must get a parking ________ from the council",
+          "answer": "permit"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 8,
+      "endNumber": 10,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Other information",
+        "lines": [
+          {
+            "q": 8
+          },
+          {
+            "q": 9
+          },
+          {
+            "q": 10
+          },
+          {
+            "t": "rest of payment due on the day of the move"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 8,
+          "text": "Insurance: cover increased to £________",
+          "answer": "10,000",
+          "acceptedAnswers": [
+            "10,000",
+            "10000",
+            "10 000",
+            "ten thousand"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Fragile items: boxes marked with ________ tape",
+          "answer": "red"
+        },
+        {
+          "number": 10,
+          "text": "Deposit: ________ % of the total",
+          "answer": "20",
+          "acceptedAnswers": [
+            "20",
+            "twenty"
+          ]
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

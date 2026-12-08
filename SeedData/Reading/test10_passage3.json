@@ -1,0 +1,255 @@
+{
+  "test": {
+    "title": "Academic Reading Test 10",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "How Wise Are Crowds?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "In the autumn of 1906, the scientist Francis Galton visited a livestock fair in Plymouth, in the south-west of England, where visitors were invited to guess the weight of an ox once it had been slaughtered and prepared for sale. Around eight hundred people paid a small fee to take part. Galton, who had a lifelong interest in measurement, afterwards borrowed the tickets on which they had written their estimates. He had no high opinion of the judgement of ordinary people and expected the results to show how unreliable it was. Instead, he found that the middle value of all the guesses was 1,207 pounds, less than one per cent away from the true weight of 1,198 pounds. When he reported the finding in the journal Nature the following year, he admitted that the result reflected more credit on public judgement than he had expected."
+      },
+      {
+        "label": "",
+        "text": "Galton's experiment has since become the classic illustration of a phenomenon now widely known as the wisdom of crowds, a phrase popularised by the journalist James Surowiecki in a book of that name published in 2004. The basic principle is statistical. Each individual estimate contains some error, but if the errors are random, those that are too high will tend to cancel out those that are too low. As a result, the average will be closer to the truth than most of the individual guesses. The effect has been demonstrated many times, with tasks ranging from estimating the number of sweets in a jar to predicting the outcome of elections and sporting events."
+      },
+      {
+        "label": "",
+        "text": "Surowiecki was careful to stress, however, that crowds are wise only under certain conditions. The members of the group must hold a diversity of opinions, drawing on different information and approaches. Their judgements must be independent, so that one person's estimate is not influenced by another's. And there must be some method of combining their judgements into a single answer. When these conditions are not met, crowds can be remarkably foolish. Financial bubbles, in which investors pay ever higher prices for assets simply because others are doing the same, are a familiar example of what happens when independence breaks down and people follow the herd."
+      },
+      {
+        "label": "",
+        "text": "The fragility of the effect was demonstrated in an experiment carried out in Switzerland in 2011 by Jan Lorenz and his colleagues. Participants were asked to estimate a series of quantities, such as the number of murders recorded in the country in a particular year, and were offered small payments for accurate answers. Some participants answered without any knowledge of what others had said, while others were shown the estimates of the rest of their group before answering again. Exposure to the opinions of others reduced the range of the estimates without making the group's average any more accurate. At the same time, participants became more confident in their answers. The researchers considered this combination particularly worrying, since it suggests that social influence can make groups more certain while leaving them no closer to the truth."
+      },
+      {
+        "label": "",
+        "text": "Organisations have nevertheless found ways to put collective judgement to practical use. In prediction markets, participants buy and sell contracts whose value depends on whether a particular event occurs, such as the election of a candidate or the launch of a product by a certain date. The prices at which the contracts trade can be interpreted as the group's estimate of the probability of the event, and in a number of cases such markets have produced forecasts that compare favourably with those of opinion polls and experts. Several large companies have experimented with internal markets in which employees bet on matters such as whether a project will be completed on schedule, although many of these schemes were later abandoned."
+      },
+      {
+        "label": "",
+        "text": "Research into forecasting has also shown that the quality of the individuals in a crowd still matters. In a forecasting tournament funded by an agency of the United States government, the psychologist Philip Tetlock and his colleagues recruited thousands of volunteers to predict political and economic events. A small proportion of them, whom Tetlock called 'superforecasters', proved consistently more accurate than the rest, and when they were placed in teams and their forecasts were combined, they performed better still. The lesson appears to be that combining judgements is most powerful when the individuals involved are themselves well informed and willing to revise their views in the light of new evidence."
+      },
+      {
+        "label": "",
+        "text": "What, then, should we conclude about the wisdom of crowds? In my view, the idea is both more useful and more limited than its popularity suggests. It is not a reason to trust public opinion on every question, still less to dismiss the value of expertise. Many of the questions on which societies must decide involve values rather than facts, and averaging opinions cannot settle them. But where a question has a factual answer and the conditions Surowiecki described can be maintained, combining many independent judgements is one of the cheapest and most reliable ways of reducing error. The greatest danger lies not in crowds themselves but in the ease with which, in an age of constant communication, their independence can be lost."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "What did Galton expect the ox-weighing competition to show?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "that experts estimate better than ordinary people"
+            },
+            {
+              "key": "B",
+              "text": "that the judgement of ordinary people was unreliable"
+            },
+            {
+              "key": "C",
+              "text": "that most guesses would be close to the true weight"
+            },
+            {
+              "key": "D",
+              "text": "that the competition had been organised unfairly"
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "According to the writer, a crowd's average estimate is accurate because",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "most individuals in the crowd make accurate estimates."
+            },
+            {
+              "key": "B",
+              "text": "people take more care when they are part of a group."
+            },
+            {
+              "key": "C",
+              "text": "errors in opposite directions tend to balance each other."
+            },
+            {
+              "key": "D",
+              "text": "large crowds usually include some experts."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "What was the main finding of Lorenz's experiment?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "Payments made participants' estimates more accurate."
+            },
+            {
+              "key": "B",
+              "text": "Participants refused to change their first estimates."
+            },
+            {
+              "key": "C",
+              "text": "Groups became more accurate after discussing their answers."
+            },
+            {
+              "key": "D",
+              "text": "Seeing others' estimates increased confidence but not accuracy."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What does the writer say about prediction markets inside companies?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Many companies did not continue with them."
+            },
+            {
+              "key": "B",
+              "text": "They were more accurate than opinion polls."
+            },
+            {
+              "key": "C",
+              "text": "Employees were unwilling to take part in them."
+            },
+            {
+              "key": "D",
+              "text": "They were mainly used to predict elections."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 31,
+      "endNumber": 35,
+      "instructions": "Complete each sentence with the correct ending, A–G, below. Write the correct letter, A–G.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "can be read as an estimate of probability."
+        },
+        {
+          "key": "B",
+          "text": "happen when investors copy the behaviour of others."
+        },
+        {
+          "key": "C",
+          "text": "performed even better when working in teams."
+        },
+        {
+          "key": "D",
+          "text": "cannot be settled by averaging opinions."
+        },
+        {
+          "key": "E",
+          "text": "are only wise when certain conditions are met."
+        },
+        {
+          "key": "F",
+          "text": "are usually answered more accurately by experts."
+        },
+        {
+          "key": "G",
+          "text": "depends mainly on the size of the crowd."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 31,
+          "text": "Financial bubbles",
+          "answer": "B"
+        },
+        {
+          "number": 32,
+          "text": "In a prediction market, the price of a contract",
+          "answer": "A"
+        },
+        {
+          "number": 33,
+          "text": "Tetlock's superforecasters",
+          "answer": "C"
+        },
+        {
+          "number": 34,
+          "text": "Surowiecki argued that crowds",
+          "answer": "E"
+        },
+        {
+          "number": 35,
+          "text": "Questions that involve values",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "The wisdom of crowds is a good reason to trust public opinion on every issue.",
+          "answer": "NO"
+        },
+        {
+          "number": 37,
+          "text": "Combining independent judgements is an inexpensive way of reducing error.",
+          "answer": "YES"
+        },
+        {
+          "number": 38,
+          "text": "Prediction markets will eventually replace opinion polls.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 39,
+          "text": "Large crowds always make better judgements than experts.",
+          "answer": "NO"
+        },
+        {
+          "number": 40,
+          "text": "Constant communication makes it easier for crowds to lose their independence.",
+          "answer": "YES"
+        }
+      ]
+    }
+  ]
+}

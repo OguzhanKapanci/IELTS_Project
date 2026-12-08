@@ -1,0 +1,59 @@
+{
+  "test": {
+    "title": "Writing Test 9",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The pie charts below show the sources of electricity generated in one country in 2000 and 2020.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "pie",
+      "title": "Electricity generation by source",
+      "yLabel": "% of total electricity generated",
+      "categories": [
+        "Coal",
+        "Natural gas",
+        "Nuclear",
+        "Hydroelectric",
+        "Wind and solar"
+      ],
+      "series": [
+        {
+          "name": "2000",
+          "values": [
+            48,
+            22,
+            18,
+            10,
+            2
+          ]
+        },
+        {
+          "name": "2020",
+          "values": [
+            17,
+            34,
+            15,
+            9,
+            25
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

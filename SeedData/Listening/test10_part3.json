@@ -1,0 +1,394 @@
+{
+  "test": {
+    "title": "Listening Test 10",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Marketing a local cinema",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test10/part3.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "lucy": {
+      "name": "Lucy",
+      "voice": "bf_lily",
+      "lang": "en-gb"
+    },
+    "ahmed": {
+      "name": "Ahmed",
+      "voice": "am_liam",
+      "lang": "en-us"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two marketing students, Lucy and Ahmed, discussing an assignment about a local cinema. First, you have some time to look at questions 21 to 26."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 26."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "ahmed",
+      "text": "Hi Lucy. Shall we go through the cinema assignment before we hand in the final version?"
+    },
+    {
+      "s": "lucy",
+      "text": "Yes, good idea. It's due on Thursday at midday, so we've got a couple of days. I was just rereading the introduction. I think we need to explain a bit more clearly why we chose the Regent."
+    },
+    {
+      "s": "ahmed",
+      "text": "Well, the main reason was what the manager told us at the start, wasn't it? Their audience is getting older, and they're really struggling to attract young people. That made it a good case study for a marketing plan.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "lucy",
+      "text": "Right. And I suppose it helped that my cousin used to work there, so we could get an interview easily. But that wasn't really why we chose it."
+    },
+    {
+      "s": "ahmed",
+      "text": "No. Let's just mention the audience problem."
+    },
+    {
+      "s": "lucy",
+      "text": "OK. Then in the interview section, I think we should make more of what the manager said about the cinema's strengths. She didn't think the prices were particularly low, and she admitted the seats aren't very comfortable."
+    },
+    {
+      "s": "ahmed",
+      "text": "No, she said what makes the Regent special is the atmosphere. It's a nineteen-thirties building, with the original decorations, and people say it feels like going back in time.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "lucy",
+      "text": "Yes, that should be the centre of the marketing plan, really."
+    },
+    {
+      "s": "ahmed",
+      "text": "Agreed. What about the customer survey? I was surprised by the results."
+    },
+    {
+      "s": "lucy",
+      "text": "Me too. I'd expected most of the customers to be retired, but in fact the biggest group were people who live close enough to walk there. Lots of them were families, although not many brought children to the evening shows.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "ahmed",
+      "text": "And everyone complained about the website."
+    },
+    {
+      "s": "lucy",
+      "text": "Yes. The film times were all correct, and there wasn't too much information on it. The problem was that it's almost impossible to book tickets on a phone. The buttons are too small, and the payment page doesn't fit on the screen.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "ahmed",
+      "text": "Which is a big problem if you want young people to come. Now, I had an idea for attracting students, which I'd like to add. What about film quiz nights? A quiz about a famous film, and then the film itself afterwards."
+    },
+    {
+      "s": "lucy",
+      "text": "I like that. It's better than a discount card. Students can get discounts anywhere.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "ahmed",
+      "text": "Exactly. And what about the comments from our tutor on the draft? She said the length was fine, and that we had enough data."
+    },
+    {
+      "s": "lucy",
+      "text": "Yes, but she said our recommendations need to show how much each one would cost. At the moment, we just list ideas.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "ahmed",
+      "text": "Right. I can work out some rough costs tomorrow."
+    },
+    {
+      "s": "lucy",
+      "text": "Thanks. And I'll redo the charts from the survey, because the colours were really hard to tell apart when I printed them."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 27 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 27 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lucy",
+      "text": "So let's go through the marketing ideas one by one and decide what to say about each. First, the short videos on social media."
+    },
+    {
+      "s": "ahmed",
+      "text": "I think that's one they can start straight away. The manager already has the accounts, and anyone with a phone can film a short video of the building. It costs almost nothing.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "lucy",
+      "text": "Good. Then the loyalty card, where you get a free ticket after ten visits."
+    },
+    {
+      "s": "ahmed",
+      "text": "Remember the manager told us they had one a few years ago? Hardly anyone used it, and they stopped it after six months. I don't think we should suggest it again unless we change it a lot.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "lucy",
+      "text": "Fair enough. What about the outdoor screenings in the summer? Showing films in the park."
+    },
+    {
+      "s": "ahmed",
+      "text": "It would be fun, but the screen and the sound equipment would cost thousands of pounds to hire, and the Regent just doesn't have that kind of money. I don't think we can recommend it.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "lucy",
+      "text": "I agree, sadly. And the partnership with the restaurants on the high street? A meal and a film for one price."
+    },
+    {
+      "s": "ahmed",
+      "text": "I really like that one. The restaurants would advertise it too, so it would reach people who don't normally go to the cinema at all. I think that could bring in a lot of new customers.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "lucy",
+      "text": "Some people might worry that it would change the character of the cinema, but I don't think it would. OK, I'll write up that section tonight."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 26,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 21,
+          "text": "Why did the students choose the Regent Cinema for their assignment?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lucy's cousin works there."
+            },
+            {
+              "key": "B",
+              "text": "It is struggling to attract young people."
+            },
+            {
+              "key": "C",
+              "text": "Their tutor recommended it."
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "What did the manager say was the cinema's main strength?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "its low prices"
+            },
+            {
+              "key": "B",
+              "text": "its comfortable seats"
+            },
+            {
+              "key": "C",
+              "text": "its atmosphere"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "The survey showed that most of the cinema's customers",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "live within walking distance."
+            },
+            {
+              "key": "B",
+              "text": "are retired."
+            },
+            {
+              "key": "C",
+              "text": "come with children."
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "What is the problem with the cinema's website?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is difficult to use on a phone."
+            },
+            {
+              "key": "B",
+              "text": "The film times are often wrong."
+            },
+            {
+              "key": "C",
+              "text": "It contains too much information."
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "Ahmed suggests attracting students by",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "offering discount cards."
+            },
+            {
+              "key": "B",
+              "text": "holding film quiz nights."
+            },
+            {
+              "key": "C",
+              "text": "showing classic films."
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "text": "What did the tutor say about the students' draft?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was too long."
+            },
+            {
+              "key": "B",
+              "text": "It needed more data."
+            },
+            {
+              "key": "C",
+              "text": "The recommendations needed costs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "What do the students say about each of the following marketing ideas? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.",
+      "layout": {
+        "boxTitle": "Comments",
+        "title": "Marketing ideas"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It would be too expensive."
+        },
+        {
+          "key": "B",
+          "text": "It has already been tried without success."
+        },
+        {
+          "key": "C",
+          "text": "It could attract new customers."
+        },
+        {
+          "key": "D",
+          "text": "It would need extra staff."
+        },
+        {
+          "key": "E",
+          "text": "It could damage the cinema's image."
+        },
+        {
+          "key": "F",
+          "text": "It could be started immediately."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "text": "short videos on social media",
+          "answer": "F"
+        },
+        {
+          "number": 28,
+          "text": "a loyalty card",
+          "answer": "B"
+        },
+        {
+          "number": 29,
+          "text": "outdoor screenings",
+          "answer": "A"
+        },
+        {
+          "number": 30,
+          "text": "a partnership with restaurants",
+          "answer": "C"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

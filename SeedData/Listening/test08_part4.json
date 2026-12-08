@@ -1,0 +1,257 @@
+{
+  "test": {
+    "title": "Listening Test 8",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 4,
+    "title": "Lecture: how standard time began",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test08/part4.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "lec": {
+      "name": "Lecturer",
+      "voice": "bm_fable",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear a lecture about the history of standard time. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lec",
+      "text": "Good afternoon. In today's lecture, I want to look at something we all take for granted: the fact that clocks across a whole region show the same time. As we'll see, this is a surprisingly recent development, and it was driven largely by one technology, the railway."
+    },
+    {
+      "s": "lec",
+      "text": "Until the middle of the nineteenth century, every town kept its own time, based on the position of the sun. Noon was simply the moment when the sun was highest in the sky. Because the sun appears to move from east to west, noon arrives earlier in places further east.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "In Britain, for example, Bristol was about ten minutes behind London. For most people, this didn't matter at all. A journey between the two cities took a day or more by coach, and a difference of a few minutes was irrelevant.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "In fact, even within a single town, the clocks didn't always agree. Public clocks were usually set by hand, often by a local clockmaker who checked them against a sundial, and in cloudy weather that could be rather difficult. So the idea of a single, exact time shared by everyone simply didn't exist."
+    },
+    {
+      "s": "lec",
+      "text": "The railways changed all that. Trains travelled so fast that the differences in local time caused real confusion. Timetables became very difficult to read, because the departure time at each station was given in that station's own local time. Passengers missed trains, and, more seriously, there was a risk of accidents when two trains were using the same line.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "In 1840, the Great Western Railway became the first company to adopt a single standard time across its whole network. It chose London time, which was based on the observatory at Greenwich. Other companies soon followed, and by 1848 almost all the railways in Britain were using it. To send the correct time to their stations, the companies used a new invention, the electric telegraph, which allowed signals to be sent along the line almost instantly.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Not everyone was happy about this. Many towns resented being told to follow London, and some kept their local time for decades. In Bristol, the clock on the Corn Exchange was given two minute hands, one showing local time and the other showing railway time. And you can still see it there today.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Eventually, the law caught up. In 1880, Parliament finally made Greenwich Mean Time the legal time throughout Great Britain.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The problem was even more serious in large countries. In the United States, the railways were using more than fifty different local times. In 1883, they introduced four time zones across the country, each one hour apart. The change took place at noon on the eighteenth of November, a day that became known as 'the day of two noons', because clocks in many towns had to be put back, so that they showed noon twice.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The following year, delegates from twenty-five countries met in Washington for what was called the International Meridian Conference. They agreed that the line of longitude passing through Greenwich would be the prime meridian, in other words zero degrees, from which all other lines of longitude would be measured. One reason for choosing Greenwich was simply practical: most of the world's ships were already using charts based on it.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Even so, time zones were adopted around the world only gradually. France, for example, continued to use Paris time until 1911. And countries still make very different choices. China, which is almost as wide as the United States, uses a single time zone for the whole country. This means that in the far west of China, the sun may not rise until around ten o'clock in the morning in winter.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Finally, a word about daylight saving time, the practice of moving the clocks forward in summer. It was first widely adopted during the First World War, in 1916, as a way of saving fuel. Today, however, many countries are debating whether to abolish it, partly because of evidence that changing the clocks twice a year disrupts people's sleep, with effects on health and even on road safety.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Next week, we'll look at how time is measured today, using atomic clocks."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "The standardisation of time",
+        "lines": [
+          {
+            "h": "Before the railways"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "h": "Railway time in Britain"
+          },
+          {
+            "q": 33
+          },
+          {
+            "t": "1840: Great Western Railway adopts London time"
+          },
+          {
+            "q": 34
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "h": "International time"
+          },
+          {
+            "q": 37
+          },
+          {
+            "t": "1884: International Meridian Conference in Washington"
+          },
+          {
+            "q": 38
+          },
+          {
+            "q": 39
+          },
+          {
+            "h": "Daylight saving time"
+          },
+          {
+            "t": "first widely adopted in 1916 to save fuel"
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "each town's time based on the position of the ________",
+          "answer": "sun"
+        },
+        {
+          "number": 32,
+          "text": "Bristol: about ________ minutes behind London",
+          "answer": "10",
+          "acceptedAnswers": [
+            "10",
+            "ten"
+          ]
+        },
+        {
+          "number": 33,
+          "text": "different local times made ________ difficult to read",
+          "answer": "timetables",
+          "acceptedAnswers": [
+            "timetables",
+            "timetable"
+          ]
+        },
+        {
+          "number": 34,
+          "text": "the correct time was sent to stations by electric ________",
+          "answer": "telegraph"
+        },
+        {
+          "number": 35,
+          "text": "the Corn Exchange clock in Bristol has two minute ________",
+          "answer": "hands"
+        },
+        {
+          "number": 36,
+          "text": "________: Greenwich Mean Time becomes the legal time in Great Britain",
+          "answer": "1880"
+        },
+        {
+          "number": 37,
+          "text": "1883, USA: 'the day of two ________'",
+          "answer": "noons"
+        },
+        {
+          "number": 38,
+          "text": "Greenwich chosen partly because most ships' ________ were based on it",
+          "answer": "charts"
+        },
+        {
+          "number": 39,
+          "text": "China: one time zone, although the country is very ________",
+          "answer": "wide"
+        },
+        {
+          "number": 40,
+          "text": "daylight saving time: changing the clocks may disrupt people's ________",
+          "answer": "sleep"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

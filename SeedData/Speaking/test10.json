@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 10",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 10",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Emma",
+    "part1": {
+      "topics": [
+        {
+          "name": "Your home town",
+          "intro": "Let's talk about your home town.",
+          "questions": [
+            "Is your home town a big place or a small place?",
+            "What do visitors usually do in your home town?",
+            "What is the best time of year to visit it? Why?",
+            "How could your home town be improved?"
+          ]
+        },
+        {
+          "name": "Handwriting",
+          "intro": "Now let's talk about handwriting.",
+          "questions": [
+            "Do you usually write by hand or type?",
+            "Did you learn to write neatly at school?",
+            "Do you think handwriting will disappear in the future? Why or why not?"
+          ]
+        },
+        {
+          "name": "Birthdays",
+          "intro": "Let's move on to talk about birthdays.",
+          "questions": [
+            "How do you usually celebrate your birthday?",
+            "Which birthday do you remember best?",
+            "Do you think children's birthday parties have become too expensive?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a website or app that you find useful.",
+      "points": [
+        "what it is",
+        "how you found out about it",
+        "what you use it for"
+      ],
+      "ending": "and explain why you find it useful.",
+      "roundingOff": "Would you recommend it to other people?"
+    },
+    "part3": {
+      "theme": "technology in everyday life",
+      "questions": [
+        "What kinds of apps are popular with people in your country?",
+        "Do older people use technology differently from younger people? How?",
+        "At what age should children be allowed to have a smartphone?",
+        "How has the internet changed the way people shop?",
+        "Do you think people spend too much time looking at screens? Why?",
+        "What are the risks of sharing personal information online?",
+        "Should governments control technology companies more strictly?",
+        "How might technology change the way people work in the future?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

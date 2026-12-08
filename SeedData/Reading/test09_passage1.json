@@ -1,0 +1,189 @@
+{
+  "test": {
+    "title": "Academic Reading Test 9",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Measuring the Wind",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Before the nineteenth century, sailors had no standard way of describing the strength of the wind. One captain's 'fresh breeze' might be another's 'strong gale', and the records kept in ships' logs were therefore of limited value to anyone trying to compare conditions at different times or in different places. Observations made on land were hardly more consistent. The problem was not merely academic. Decisions about how much sail a ship could safely carry depended on an accurate judgement of the wind, and a misjudgement could result in torn sails, broken masts or worse. Yet instruments capable of measuring wind speed reliably at sea did not exist, and they would not become common for more than a century."
+      },
+      {
+        "label": "",
+        "text": "The solution that eventually became standard was devised by Francis Beaufort, an Irish-born officer in the Royal Navy. In 1805, while in command of a small ship called HMS Woolwich, Beaufort wrote down in his private journal a scale of thirteen numbers, from 0 for a calm to 12 for a storm so violent that no sails could be carried at all. Similar scales had been proposed before, and Beaufort was probably influenced by one used by the hydrographer Alexander Dalrymple. His version, however, proved to be both simpler and more practical than its predecessors. Crucially, each number was linked not to a wind speed but to its effect on a ship, which meant that any experienced sailor could apply it without special equipment."
+      },
+      {
+        "label": "",
+        "text": "In its original form, the scale described the behaviour of a large warship. Force 5, for example, was the wind in which such a ship could carry all its sails while sailing close to the wind, whereas at force 10 it could carry only a single, heavily reduced sail. Because naval officers were thoroughly familiar with these conditions, the descriptions provided a common reference point that removed much of the guesswork from earlier observations. Beaufort himself continued to refine the wording over the following years, and he used the scale consistently in his own logs. The scale also had the advantage of being easy to remember, since each number corresponded to a stage in the familiar routine of reducing sail as the wind grew stronger."
+      },
+      {
+        "label": "",
+        "text": "Beaufort's career progressed steadily, and in 1829 he was appointed Hydrographer of the Navy, a post he held for more than a quarter of a century. In this position he was responsible for the production of the navy's charts, and he played an important part in organising surveying voyages around the world. It was Beaufort who drew up the instructions for the second voyage of HMS Beagle under Captain Robert FitzRoy, and who helped to find a naturalist to accompany it: the young Charles Darwin. FitzRoy was instructed to record the weather using Beaufort's scale. In 1838, the Admiralty ordered that the scale should be used in the logs of all Royal Navy ships."
+      },
+      {
+        "label": "",
+        "text": "As sailing ships gave way to steamships in the second half of the nineteenth century, descriptions based on sails became increasingly meaningless, and the scale had to be adapted. The new versions described the appearance of the sea instead. At force 4, for instance, small waves become longer and there are fairly frequent white horses, while at force 9 high waves begin to topple over and spray may reduce visibility. Meanwhile, the scale had also been taken up on land. In 1906 the meteorologist George Simpson produced descriptions suited to observers on shore, based on effects such as the movement of smoke, leaves and branches. At force 6, large branches are in motion and umbrellas become difficult to use; at force 8, twigs are broken off trees and walking is generally impeded."
+      },
+      {
+        "label": "",
+        "text": "Simpson's work also addressed the scale's greatest weakness, which was the absence of any link to measured wind speeds. By comparing observations with readings from instruments known as anemometers, meteorologists were able to assign a range of speeds to each number, and these values were eventually agreed internationally. The speeds refer to the wind at a standard height of ten metres above the surface, since the wind generally blows more strongly further from the ground. Force 12, now called hurricane force, was defined as a wind of 64 knots, or about 118 kilometres per hour, and above. Some countries in East Asia later added further numbers, up to force 17, in order to distinguish between the extremely powerful typhoons that affect the region."
+      },
+      {
+        "label": "",
+        "text": "Today, wind speeds can be measured precisely by instruments on ships, buoys and satellites, and it might be assumed that a scale based on visual observation would have become obsolete. In practice, however, it remains in everyday use. Weather forecasts for sailors in many countries, including the shipping forecast broadcast by the BBC, still describe the wind in terms of Beaufort forces, and many people who have never been to sea know what a 'force 10 gale' means. Part of the reason is that the scale describes what the wind actually does, which is often more useful to a sailor or a walker than a figure in kilometres per hour. More than two centuries after Beaufort first wrote it down, his simple scale remains one of the most successful examples of scientific communication."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 7,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "Before the nineteenth century, different sailors described the same wind in different ways.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 2,
+          "text": "Beaufort's scale was the first attempt to classify the strength of the wind.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 3,
+          "text": "Beaufort first published his scale in a scientific journal.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 4,
+          "text": "Merchant ships adopted Beaufort's scale soon after he devised it.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 5,
+          "text": "Charles Darwin recorded the weather during the voyage of the Beagle.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 6,
+          "text": "Descriptions based on sails became less useful as steamships replaced sailing ships.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 7,
+          "text": "The Beaufort scale is no longer used in weather forecasts.",
+          "answer": "FALSE"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 8,
+      "endNumber": 13,
+      "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "Development of the Beaufort scale",
+        "table": {
+          "columns": [
+            "Date",
+            "Event",
+            "Details"
+          ],
+          "rows": [
+            [
+              "1805",
+              "Beaufort writes the scale",
+              "13 numbers, each linked to the wind's effect on a {8}"
+            ],
+            [
+              "1829",
+              "Beaufort becomes Hydrographer of the Navy",
+              "responsible for producing the navy's {9}"
+            ],
+            [
+              "1838",
+              "Admiralty order",
+              "scale to be used in the {10} of all Royal Navy ships"
+            ],
+            [
+              "late 19th century",
+              "adapted for steamships",
+              "describes the appearance of the {11}"
+            ],
+            [
+              "1906",
+              "George Simpson's version",
+              "for land; based on the movement of smoke, leaves and {12}"
+            ],
+            [
+              "later",
+              "speeds agreed internationally",
+              "force 12 = 64 {13} or more"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 8,
+          "text": "1805: each number linked to the wind's effect on a ________",
+          "answer": "ship"
+        },
+        {
+          "number": 9,
+          "text": "1829: Beaufort responsible for producing the navy's ________",
+          "answer": "charts",
+          "acceptedAnswers": [
+            "charts",
+            "chart"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "1838: scale to be used in the ________ of all Royal Navy ships",
+          "answer": "logs",
+          "acceptedAnswers": [
+            "logs",
+            "log"
+          ]
+        },
+        {
+          "number": 11,
+          "text": "later 19th century: scale describes the appearance of the ________",
+          "answer": "sea"
+        },
+        {
+          "number": 12,
+          "text": "1906: land version based on movement of smoke, leaves and ________",
+          "answer": "branches"
+        },
+        {
+          "number": 13,
+          "text": "force 12 defined as 64 ________ or more",
+          "answer": "knots"
+        }
+      ]
+    }
+  ]
+}

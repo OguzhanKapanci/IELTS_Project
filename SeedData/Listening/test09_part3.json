@@ -1,0 +1,416 @@
+{
+  "test": {
+    "title": "Listening Test 9",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "A project on plastic packaging",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test09/part3.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "priya": {
+      "name": "Priya",
+      "voice": "af_nicole",
+      "lang": "en-us"
+    },
+    "tom": {
+      "name": "Tom",
+      "voice": "am_adam",
+      "lang": "en-us"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two business students, Priya and Tom, discussing their research project on plastic packaging in supermarkets. First, you have some time to look at questions 21 and 22."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 and 22."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "tom",
+      "text": "Hi Priya. Have you got a few minutes to go through the packaging project before we meet our tutor tomorrow?"
+    },
+    {
+      "s": "priya",
+      "text": "Sure. I've been looking back at how we collected our data, because she'll definitely ask about our methods."
+    },
+    {
+      "s": "tom",
+      "text": "Right. Well, the main thing was the visits to the supermarkets, where we counted how many items in each section had plastic packaging."
+    },
+    {
+      "s": "priya",
+      "text": "Yes. We did four supermarkets in the end. We'd planned to interview some of the store managers too, but none of them replied to our emails, so we had to drop that idea."
+    },
+    {
+      "s": "tom",
+      "text": "And then there was the online questionnaire for shoppers. We got almost two hundred responses, which was more than I expected."
+    },
+    {
+      "s": "priya",
+      "text": "Me too. We also talked about taking photographs of the shelves, but one of the managers said we weren't allowed to, so we just made notes instead. And watching shoppers to see what they chose would have taken far too long.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "OK. So, counting in the shops and the questionnaire. That's clear."
+    },
+    {
+      "s": "priya",
+      "text": "We should also mention the limitations. The questionnaire was only online, so we probably didn't reach many people who don't use the internet much."
+    },
+    {
+      "s": "tom",
+      "text": "True, although we still got quite a good range of ages, as it turned out."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 23 to 27."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 23 to 27."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "priya",
+      "text": "Now, let's go through what we found for each type of product. Fruit first. I was surprised how much of it was loose."
+    },
+    {
+      "s": "tom",
+      "text": "So was I. Apart from berries, almost all the fruit was sold without any packaging at all. The bananas, the apples, the oranges.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "Bread was different, though. Nearly all of it was in plastic bags."
+    },
+    {
+      "s": "tom",
+      "text": "Yes, and from the questionnaire, shoppers actually seem to want it that way. A lot of people said they don't like buying bread that other customers might have touched. They'd rather it was wrapped.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "Then meat. I don't think anyone would expect that to be sold loose."
+    },
+    {
+      "s": "tom",
+      "text": "No. And the shops really have no choice there. It's a legal requirement for food safety, to stop bacteria spreading. So that's one area where packaging is going to stay.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "What about snacks, like crisps?"
+    },
+    {
+      "s": "tom",
+      "text": "That was interesting. The bags look as if they're made of plastic, but they're actually several layers of different materials stuck together. The council's recycling service won't take them, so they all end up in ordinary rubbish.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "I didn't know that. And finally, cleaning products."
+    },
+    {
+      "s": "tom",
+      "text": "One of the supermarkets had a refill station for washing-up liquid, where you could bring your own bottle. But the assistant told me hardly anyone used it, and they're going to remove it next month.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "That's a shame. I'd have used it."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 28 to 30."
+    },
+    {
+      "pause": 20
+    },
+    {
+      "narrator": "Now listen and answer questions 28 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "priya",
+      "text": "So what about the questionnaire results? Was there anything that surprised you?"
+    },
+    {
+      "s": "tom",
+      "text": "Definitely the age difference. I'd assumed young people would be the ones worrying about plastic, but it was actually the over-sixties who said they cared most about it. A lot of them said they remember shopping before everything was wrapped.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "That surprised me too. I wasn't surprised that most people said price was the most important thing, though."
+    },
+    {
+      "s": "tom",
+      "text": "No, that's what you'd expect."
+    },
+    {
+      "s": "priya",
+      "text": "Now, we need to make some recommendations for supermarkets. I think we should concentrate on fruit and vegetables. They're the easiest things to sell loose, and it's what customers notice first when they walk in."
+    },
+    {
+      "s": "tom",
+      "text": "What about charging more for plastic bags? Or better labelling, so customers know what can be recycled?"
+    },
+    {
+      "s": "priya",
+      "text": "Plastic bags are already charged for, so that's been done. And labelling's useful, but it doesn't actually reduce the amount of plastic. I really think fruit and vegetables are the place to start.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "OK, I'm convinced. So what's left to do? I'd thought I'd start writing the conclusion this evening."
+    },
+    {
+      "s": "priya",
+      "text": "I think it's better to wait until we've talked to the tutor. Could you turn the questionnaire results into charts instead? Then we can show them to her tomorrow."
+    },
+    {
+      "s": "tom",
+      "text": "Good idea. I'll do that tonight, and you can contact the supermarket that had the refill station to ask them why it failed.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "Fine. See you tomorrow."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 21,
+      "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "counting packaged items in shops"
+        },
+        {
+          "key": "B",
+          "text": "interviews with store managers"
+        },
+        {
+          "key": "C",
+          "text": "an online questionnaire"
+        },
+        {
+          "key": "D",
+          "text": "photographs of shelves"
+        },
+        {
+          "key": "E",
+          "text": "observation of shoppers"
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "text": "Which TWO methods did the students use to collect data?",
+          "answer": "A"
+        },
+        {
+          "number": 22,
+          "text": "Which TWO methods did the students use to collect data?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 23,
+      "endNumber": 27,
+      "instructions": "What do the students say about each of the following types of product? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 23–27.",
+      "layout": {
+        "boxTitle": "Comments",
+        "title": "Products"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Most of it is sold without packaging."
+        },
+        {
+          "key": "B",
+          "text": "Customers prefer it to be packaged."
+        },
+        {
+          "key": "C",
+          "text": "Packaging is required by law."
+        },
+        {
+          "key": "D",
+          "text": "Packaging has increased recently."
+        },
+        {
+          "key": "E",
+          "text": "The packaging cannot be recycled locally."
+        },
+        {
+          "key": "F",
+          "text": "A refill system was unsuccessful."
+        },
+        {
+          "key": "G",
+          "text": "The students disagree about why it is packaged."
+        }
+      ],
+      "questions": [
+        {
+          "number": 23,
+          "text": "fruit",
+          "answer": "A"
+        },
+        {
+          "number": 24,
+          "text": "bread",
+          "answer": "B"
+        },
+        {
+          "number": 25,
+          "text": "meat",
+          "answer": "C"
+        },
+        {
+          "number": 26,
+          "text": "snacks",
+          "answer": "E"
+        },
+        {
+          "number": 27,
+          "text": "cleaning products",
+          "answer": "F"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 28,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 28,
+          "text": "What surprised the students most in the questionnaire results?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Older shoppers were the most concerned about plastic."
+            },
+            {
+              "key": "B",
+              "text": "Most shoppers never recycle."
+            },
+            {
+              "key": "C",
+              "text": "Price was the most important factor for shoppers."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "Priya thinks their main recommendation should be about",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "charging for plastic bags."
+            },
+            {
+              "key": "B",
+              "text": "packaging on fruit and vegetables."
+            },
+            {
+              "key": "C",
+              "text": "labelling for recycling."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What will Tom do next?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "start writing the conclusion"
+            },
+            {
+              "key": "B",
+              "text": "contact a supermarket"
+            },
+            {
+              "key": "C",
+              "text": "make charts of the results"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

@@ -1,0 +1,251 @@
+{
+  "test": {
+    "title": "Listening Test 10",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 4,
+    "title": "Lecture: mangrove forests",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test10/part4.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "lec": {
+      "name": "Lecturer",
+      "voice": "am_michael",
+      "lang": "en-us"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear a lecture about mangrove forests. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lec",
+      "text": "Good morning. Today's lecture is about mangroves, the forests that grow along tropical and subtropical coastlines in more than a hundred countries. For a long time, mangroves were seen as useless swamps, and they were cleared without much thought. Today, however, they're recognised as some of the most valuable ecosystems on the planet. Together, they cover roughly a hundred and fifty thousand square kilometres, and Indonesia alone has around a fifth of the world's total."
+    },
+    {
+      "s": "lec",
+      "text": "Let's start with how mangroves survive, because their environment is extremely harsh. They grow in the area between high and low tide, so their roots are flooded with seawater twice a day. Most plants would die in these conditions. Many mangrove species deal with this by filtering the water through their roots, which remove most of the salt before it can enter the plant.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Other species take a different approach. They allow the salt in, but then get rid of it through their leaves. If you lick a leaf of one of these trees, you can actually taste the salt crystals on the surface.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Another problem is that the mud in which mangroves grow contains very little oxygen. Some species solve this with special roots that grow upwards out of the mud, like pencils sticking out of the ground. These roots are able to take in oxygen directly from the air when the tide is out.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Mangroves also reproduce in an unusual way. In most plants, seeds fall to the ground before they start to grow. But many mangrove seeds begin to grow while they are still attached to the tree. When they finally drop, they may land in the mud and take root immediately, or they may float away on the tide, sometimes for months, until they find a suitable place.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "So why do mangroves matter so much? Firstly, they protect coastlines. Their dense roots slow down the movement of water and reduce the height of waves, which helps to protect coastal communities from storms. After the Indian Ocean tsunami in 2004, several studies found that villages behind healthy mangrove forests suffered less damage than those without them. Building concrete sea walls to give the same protection would cost many times more.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Secondly, mangroves are extremely important in the fight against climate change. They store huge amounts of carbon, mainly in the soil beneath them, and some estimates suggest they hold up to four times as much per hectare as tropical rainforests. When mangroves are cleared, much of this carbon is released back into the atmosphere.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Thirdly, they support a great deal of wildlife. The tangle of roots provides shelter for young fish, which can hide there from larger predators until they're big enough to move out to the open sea. Many of the fish caught by coastal fishing communities spend the early part of their lives in mangroves.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Birds, crabs and monkeys depend on them too, and in the Sundarbans, the vast mangrove forest shared by India and Bangladesh, they are even home to tigers."
+    },
+    {
+      "s": "lec",
+      "text": "Despite all this, mangroves have been disappearing at an alarming rate. Since 1980, a substantial proportion of the world's mangroves has been lost. Some has been cleared for coastal development, such as hotels and ports, but in many parts of Asia the biggest cause has been the construction of shrimp farms, which supply markets around the world.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "In recent years, there have been many projects to restore mangrove forests by planting new trees. Unfortunately, many of these projects have failed. Often, the trees were planted in the wrong location, for example on mudflats that are underwater for too long each day, where mangroves would never grow naturally.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The most successful projects have taken a different approach. They focus on restoring the natural flow of water, so that mangroves can return by themselves, and they involve local communities from the start. When local people benefit from the forest, for example through fishing, they're much more likely to protect it in the long term.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "In next week's lecture, we'll look at another coastal ecosystem, seagrass meadows."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Mangrove forests",
+        "lines": [
+          {
+            "h": "Survival"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "q": 33
+          },
+          {
+            "q": 34
+          },
+          {
+            "h": "Importance"
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "q": 37
+          },
+          {
+            "h": "Threats"
+          },
+          {
+            "t": "also cleared for hotels and ports"
+          },
+          {
+            "q": 38
+          },
+          {
+            "h": "Restoration"
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "roots filter out most of the ________ from seawater",
+          "answer": "salt"
+        },
+        {
+          "number": 32,
+          "text": "some species get rid of salt through their ________",
+          "answer": "leaves",
+          "acceptedAnswers": [
+            "leaves",
+            "leaf"
+          ]
+        },
+        {
+          "number": 33,
+          "text": "special roots take in ________ from the air",
+          "answer": "oxygen"
+        },
+        {
+          "number": 34,
+          "text": "seeds begin to grow while still attached to the ________",
+          "answer": "tree"
+        },
+        {
+          "number": 35,
+          "text": "roots reduce the height of ________",
+          "answer": "waves"
+        },
+        {
+          "number": 36,
+          "text": "store large amounts of ________, mainly in the soil",
+          "answer": "carbon"
+        },
+        {
+          "number": 37,
+          "text": "provide shelter for young ________",
+          "answer": "fish"
+        },
+        {
+          "number": 38,
+          "text": "in Asia, many cleared for shrimp ________",
+          "answer": "farms",
+          "acceptedAnswers": [
+            "farms",
+            "farming"
+          ]
+        },
+        {
+          "number": 39,
+          "text": "many planting projects fail because of the wrong ________",
+          "answer": "location"
+        },
+        {
+          "number": 40,
+          "text": "successful projects involve local ________",
+          "answer": "communities"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

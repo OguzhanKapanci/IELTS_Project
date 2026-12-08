@@ -1,0 +1,215 @@
+{
+  "test": {
+    "title": "Academic Reading Test 10",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "Can You Hear Me at the Back?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Most adults can concentrate reasonably well in a noisy environment. We can follow a conversation in a busy café, filling in the words we fail to hear from our knowledge of the language and the context. Children, however, are much less skilled at this, and a growing body of research suggests that the noise levels in many schools may be making learning considerably harder than it needs to be. In many countries, schools were built long before anyone paid attention to acoustics, and old buildings with high ceilings and tiled floors are often among the worst affected. Because the effects are gradual and difficult to see, they have long been overlooked. They are now increasingly attracting the attention of researchers, architects and education authorities."
+      },
+      {
+        "label": "B",
+        "text": "Part of the problem lies in the way hearing and language develop. The ability to separate speech from background noise continues to improve throughout childhood and does not reach adult levels until the early teenage years. A child who is still learning a language, or who is being taught in a second language, has less knowledge with which to fill in gaps, and is therefore more dependent on hearing every word clearly. Young children are also more easily distracted by sudden or irregular sounds, such as a door banging or a voice outside the window, and take longer to return their attention to the task in hand. For this reason, specialists recommend that in classrooms the teacher's voice should be considerably louder than the background noise, a far greater difference than adults need in order to understand speech comfortably."
+      },
+      {
+        "label": "C",
+        "text": "Much of the noise children experience comes from inside the school. Chairs scraping on hard floors, conversations in corridors, ventilation systems and other classes all contribute, and in many rooms the problem is made worse by echo. A classroom with hard walls, a hard floor and a high ceiling reflects sound repeatedly, so that each word a teacher speaks continues to be heard for a fraction of a second, blurring into the next. The time it takes for sound to fade away in a room, known as its reverberation time, is therefore one of the most important measures of a classroom's acoustic quality. The World Health Organization has recommended that it should not exceed 0.6 seconds, yet surveys have found many classrooms in which it is considerably longer."
+      },
+      {
+        "label": "D",
+        "text": "Noise from outside can be just as damaging. The most extensive investigation of this question, known as the RANCH study, examined more than 2,800 children aged nine and ten at schools near major airports in the United Kingdom, the Netherlands and Spain. It found that children exposed to higher levels of aircraft noise performed worse on tests of reading comprehension, even after differences in family background had been taken into account. In the British and Dutch samples, an increase of five decibels in aircraft noise was associated with a delay in reading age of up to two months. A study carried out when the airport serving Munich moved to a new site provided even stronger evidence. The reading skills of children near the old airport improved after it closed, while those of children near the new one declined."
+      },
+      {
+        "label": "E",
+        "text": "Teachers suffer too. Speaking loudly for several hours a day places considerable strain on the voice, and studies in a number of countries have found that teachers are far more likely than people in most other occupations to develop voice disorders. Noisy conditions are also associated with fatigue and stress, which may affect the quality of teaching itself. Teachers in noisy rooms also tend to raise their voices without realising it, a habit that increases the strain over time. In surveys, many teachers report that they regularly finish the school day with a sore throat, and some have had to take time off work as a result."
+      },
+      {
+        "label": "F",
+        "text": "Fortunately, many of the solutions are relatively simple. Fitting sound-absorbing tiles to ceilings is one of the most cost-effective measures, and it can reduce reverberation dramatically. Carpets, curtains, soft furnishings and even displays of pupils' work on the walls also absorb sound, while rubber or felt pads fitted to the legs of chairs prevent scraping. In some schools, teachers wear small microphones connected to loudspeakers placed around the room, so that their voices reach every pupil at a similar level without the need to shout. Such systems have been found to benefit not only pupils with hearing difficulties but entire classes. Many of these changes can be made during routine maintenance, which helps to keep their cost low."
+      },
+      {
+        "label": "G",
+        "text": "Perhaps the most important step, however, is to consider acoustics at the design stage. Fashions in school architecture have sometimes worked against good listening conditions. The open-plan classrooms that became popular in several countries during the 1970s, for example, were frequently abandoned or divided up because noise from neighbouring groups made teaching difficult. Several countries now include acoustic standards in their building regulations for schools, and specialists argue that adapting a building later almost always costs more than getting the acoustics right from the start. Large windows and hard, easily cleaned surfaces, which are attractive to architects and maintenance staff, often make rooms more echoing, so acoustic needs must be weighed against other priorities when a school is first planned."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 14,
+      "endNumber": 17,
+      "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. NB You may use any letter more than once.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "a description of what happened when a facility moved to a different location",
+          "answer": "D"
+        },
+        {
+          "number": 15,
+          "text": "an explanation of why children find it harder than adults to understand speech in noise",
+          "answer": "B"
+        },
+        {
+          "number": 16,
+          "text": "an example of a building design that proved unsuccessful",
+          "answer": "G"
+        },
+        {
+          "number": 17,
+          "text": "a reference to a health problem that affects teachers",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 18,
+      "endNumber": 19,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "chairs moving on hard floors"
+        },
+        {
+          "key": "B",
+          "text": "mobile phones"
+        },
+        {
+          "key": "C",
+          "text": "ventilation systems"
+        },
+        {
+          "key": "D",
+          "text": "school bells"
+        },
+        {
+          "key": "E",
+          "text": "road traffic"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 18,
+          "text": "Which TWO sources of noise inside schools are mentioned in the passage?",
+          "answer": "A"
+        },
+        {
+          "number": 19,
+          "text": "Which TWO sources of noise inside schools are mentioned in the passage?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 20,
+      "endNumber": 21,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "installing double glazing"
+        },
+        {
+          "key": "B",
+          "text": "fitting pads to the legs of chairs"
+        },
+        {
+          "key": "C",
+          "text": "reducing the size of classes"
+        },
+        {
+          "key": "D",
+          "text": "giving teachers microphones"
+        },
+        {
+          "key": "E",
+          "text": "building schools further from roads"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 20,
+          "text": "Which TWO ways of reducing classroom noise are mentioned in the passage?",
+          "answer": "B"
+        },
+        {
+          "number": 21,
+          "text": "Which TWO ways of reducing classroom noise are mentioned in the passage?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 22,
+      "endNumber": 26,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 22,
+          "text": "Echo is a particular problem in classrooms with hard surfaces and a high ________.",
+          "answer": "ceiling",
+          "acceptedAnswers": [
+            "ceiling",
+            "ceilings"
+          ]
+        },
+        {
+          "number": 23,
+          "text": "The time it takes for sound to fade away is called the ________ time.",
+          "answer": "reverberation"
+        },
+        {
+          "number": 24,
+          "text": "The RANCH study found that children exposed to more aircraft noise did worse in tests of reading ________.",
+          "answer": "comprehension"
+        },
+        {
+          "number": 25,
+          "text": "Teachers are more likely than most workers to develop ________ disorders.",
+          "answer": "voice"
+        },
+        {
+          "number": 26,
+          "text": "One of the most cost-effective solutions is to fit sound-absorbing ________ to ceilings.",
+          "answer": "tiles",
+          "acceptedAnswers": [
+            "tiles",
+            "tile"
+          ]
+        }
+      ]
+    }
+  ]
+}

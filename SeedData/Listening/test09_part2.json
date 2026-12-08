@@ -1,0 +1,328 @@
+{
+  "test": {
+    "title": "Listening Test 9",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "A guide to a botanic garden",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test09/part2.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "guide": {
+      "name": "Rachel",
+      "voice": "bf_emma",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a guide talking to a group of visitors at a botanic garden. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "Good morning, everyone, and welcome to the Ashfield Botanic Garden. My name's Rachel, and I'll be giving you a short introduction before you explore the garden on your own. The introduction will take about fifteen minutes. After that, you're free to stay as long as you like, and the toilets are just behind the visitor centre, which is where we're standing now."
+    },
+    {
+      "s": "guide",
+      "text": "The garden is more than two hundred years old. People often assume it was created to show off exotic plants brought back by explorers, and we do have plenty of those now. But it was actually founded by the university so that its medical students could learn to recognise the plants used to make medicines. In those days, of course, most medicines came from plants.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Today the garden is run by a charity. We get a small grant from the city council, and the café and shop help a little, but most of our money comes from our members, who pay an annual fee. So if you enjoy your visit today, please do think about joining.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Members get free entry all year round, as well as invitations to special events, and the money goes towards looking after our collections and running our education programme, which brings in around ten thousand schoolchildren every year."
+    },
+    {
+      "s": "guide",
+      "text": "A couple of things have changed recently. There's still an entry charge, I'm afraid, but from this year we're open until eight in the evening during the summer months, which has been very popular. And while we'd love to welcome everyone's pets, dogs still aren't allowed in the garden, except for assistance dogs.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "One more tip before we look at the map. The glasshouse gets extremely warm by midday, and it's often crowded in the late afternoon, when the school groups come in. So it's best to visit it as early as you can.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "Now, if you look at your map, you'll see the main areas of the garden. Let's start with the glasshouse, which you can see in the top left corner. It has two sections, but the one most people come to see contains cacti and other plants that grow in very dry places, which were collected from Africa and the Americas.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "The other section has tropical plants, including a banana plant that actually produces fruit, which always surprises visitors."
+    },
+    {
+      "s": "guide",
+      "text": "Next to it is the herb garden. That's the oldest part of the garden, and many of the plants there were grown for the medical students I mentioned. Each one has a label explaining how it was used to treat illness.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Please don't pick any of the leaves, by the way, even to smell them, as some of them are poisonous."
+    },
+    {
+      "s": "guide",
+      "text": "If you follow the path south, you'll come to the woodland walk. It's a lovely shady route, and about halfway along you'll find a huge oak tree. It was planted when the garden was founded, which makes it the oldest tree we have.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "At the end of the woodland walk is the lake. We've recently built a wooden platform at the water's edge, so you can look across the lake and, if you're lucky, see the herons that nest on the island. Some of you may have read that we offer boat trips on the lake, but sadly that stopped a few years ago.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "On the other side of the lake is the meadow. We've stopped cutting the grass there in summer, and we've planted a lot of wild flowers. The result is that it's now full of butterflies, so it's a great place for children. There are paths cut through the long grass, so please try to stay on them.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Oh, and the meadow is also where our bee hives are, although they're fenced off, so there's no need to worry."
+    },
+    {
+      "s": "guide",
+      "text": "Finally, back near the entrance is the visitor centre. The café serves lunch from twelve until two, and much of the food is made with vegetables grown here in the garden. As well as the café, there's a gallery, and at the moment it's showing paintings of plants by local artists. That's on until the end of September. By the way, the benches around the centre were made from wood from trees that came down in a storm last winter, so please do take a seat.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Right, I think that's everything. Enjoy your visit!"
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "layout": {
+        "title": "Ashfield Botanic Garden"
+      },
+      "questions": [
+        {
+          "number": 11,
+          "text": "The garden was originally created to",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "help medical students."
+            },
+            {
+              "key": "B",
+              "text": "display plants collected by explorers."
+            },
+            {
+              "key": "C",
+              "text": "supply flowers to the city."
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Most of the garden's money comes from",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "the city council."
+            },
+            {
+              "key": "B",
+              "text": "the café and shop."
+            },
+            {
+              "key": "C",
+              "text": "members' fees."
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "What has changed recently?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Entry is now free."
+            },
+            {
+              "key": "B",
+              "text": "The garden stays open later in summer."
+            },
+            {
+              "key": "C",
+              "text": "Dogs are now allowed."
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "When does the guide suggest visiting the glasshouse?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "early in the day"
+            },
+            {
+              "key": "B",
+              "text": "around midday"
+            },
+            {
+              "key": "C",
+              "text": "late in the afternoon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 15,
+      "endNumber": 20,
+      "instructions": "Which feature does the guide mention for each of the following areas of the garden? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
+      "layout": {
+        "boxTitle": "Features",
+        "title": "Areas of the garden"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "plants that attract butterflies"
+        },
+        {
+          "key": "B",
+          "text": "the oldest tree in the garden"
+        },
+        {
+          "key": "C",
+          "text": "boat trips"
+        },
+        {
+          "key": "D",
+          "text": "plants used to treat illness"
+        },
+        {
+          "key": "E",
+          "text": "a temporary exhibition"
+        },
+        {
+          "key": "F",
+          "text": "a viewing platform"
+        },
+        {
+          "key": "G",
+          "text": "seats made from recycled plastic"
+        },
+        {
+          "key": "H",
+          "text": "plants from dry regions"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "text": "glasshouse",
+          "answer": "H"
+        },
+        {
+          "number": 16,
+          "text": "herb garden",
+          "answer": "D"
+        },
+        {
+          "number": 17,
+          "text": "woodland walk",
+          "answer": "B"
+        },
+        {
+          "number": 18,
+          "text": "lake",
+          "answer": "F"
+        },
+        {
+          "number": 19,
+          "text": "meadow",
+          "answer": "A"
+        },
+        {
+          "number": 20,
+          "text": "visitor centre",
+          "answer": "E"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

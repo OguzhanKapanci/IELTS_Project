@@ -1,0 +1,211 @@
+{
+  "test": {
+    "title": "Academic Reading Test 8",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "The Psychology of Queues",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Every day, millions of people spend part of their lives standing in line: at supermarket checkouts, in airports, outside popular restaurants and on the telephone, listening to recorded music while they wait for an operator. Estimates of the total time involved vary widely, but surveys in several countries suggest that the average adult spends the equivalent of several days a year waiting in one kind of queue or another. For businesses, this matters a great deal. A customer who leaves a shop because the line is too long represents a lost sale, and one who has endured a frustrating wait may decide not to return at all. It is hardly surprising, then, that the study of queues has become a serious field of research, drawing on mathematics, economics and, increasingly, psychology."
+      },
+      {
+        "label": "B",
+        "text": "The mathematical study of queues began in the early twentieth century, when the Danish engineer Agner Krarup Erlang investigated how many lines a telephone exchange needed in order to handle calls without excessive delays. His work laid the foundations of what is now known as queueing theory, which is used to design everything from call centres to computer networks. One of its most useful findings concerns the arrangement of lines. When customers form separate queues in front of several counters, a single slow transaction can hold up everyone behind it while other counters stand idle. A single line that feeds all the counters, by contrast, makes far more efficient use of the staff available. It is for this reason that banks and post offices in many countries have adopted the familiar winding queue."
+      },
+      {
+        "label": "C",
+        "text": "Efficiency, however, is only part of the story. In an influential article published in 1985, the business consultant David Maister argued that the experience of waiting depends less on its actual length than on how it is perceived. Among his observations was that unoccupied time feels longer than occupied time, which is why restaurants hand menus to customers who are waiting for a table and why lifts in many buildings are surrounded by mirrors. Maister also noted that waits feel longer when people are anxious, when they do not know how long the wait will last, and when no explanation is given for a delay. A passenger who is told that a train will be twenty minutes late because of a signal failure is generally calmer than one who is simply left standing on the platform."
+      },
+      {
+        "label": "D",
+        "text": "A frequently quoted example of these principles comes from an airport in the United States. Passengers had complained repeatedly about the time they spent waiting for their luggage, even though the airport had hired additional staff and reduced the average wait to around eight minutes, well within industry standards. Closer analysis showed that passengers walked for only about a minute from their gate to the baggage hall and then spent the remaining seven minutes standing still. The solution was to move the arrival gates further from the baggage hall, so that passengers spent most of the time walking. The total time was unchanged, but complaints fell almost to zero."
+      },
+      {
+        "label": "E",
+        "text": "Perhaps the strongest emotion associated with queuing is a sense of fairness. Richard Larson, a professor at the Massachusetts Institute of Technology who has studied queues for several decades, has argued that people are often more upset by someone pushing in ahead of them than by the length of the wait itself. Research has found that customers in systems with several lines frequently feel aggrieved when a neighbouring line moves faster, even if their own wait is no longer than average. The single winding queue has the advantage of guaranteeing that people are served in the order in which they arrived, which removes this source of frustration entirely. Social norms reinforce the principle. In many cultures, queue-jumping is regarded as a serious breach of good manners, and people who attempt it are likely to be challenged."
+      },
+      {
+        "label": "F",
+        "text": "Technology is now changing the nature of waiting. Theme parks, restaurants and even hospitals increasingly use virtual queues, in which customers receive a time slot or a message on their phone telling them when to return. This allows people to spend the waiting time doing something else, which, in Maister's terms, turns unoccupied time into occupied time. Some theme parks have also been reported to display waiting times that are slightly longer than the real ones, so that visitors are pleasantly surprised when they reach the front sooner than expected. Critics point out, however, that systems which allow customers to pay for priority access may undermine the sense of fairness on which successful queues depend."
+      },
+      {
+        "label": "G",
+        "text": "Ultimately, specialists argue, the aim should not simply be to eliminate queues, which is rarely possible or affordable, but to manage the experience of waiting. Simple measures, such as displaying accurate information about expected delays, explaining the reasons for them and giving customers something to occupy their attention, cost relatively little. Yet they can transform how a wait is remembered, and for many businesses it is this memory, rather than the precise number of minutes involved, that determines whether a customer will come back."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 14,
+      "endNumber": 18,
+      "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. NB You may use any letter more than once.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "the origins of a mathematical approach to waiting",
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "text": "an example of a complaint that was solved without shortening a wait",
+          "answer": "D"
+        },
+        {
+          "number": 16,
+          "text": "a claim that some organisations deliberately give inaccurate information",
+          "answer": "F"
+        },
+        {
+          "number": 17,
+          "text": "a reference to the amount of time people spend waiting each year",
+          "answer": "A"
+        },
+        {
+          "number": 18,
+          "text": "a comparison between reactions to unfairness and reactions to long waits",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 19,
+      "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "playing background music"
+        },
+        {
+          "key": "B",
+          "text": "placing mirrors around lifts"
+        },
+        {
+          "key": "C",
+          "text": "providing comfortable seats"
+        },
+        {
+          "key": "D",
+          "text": "explaining the reason for a delay"
+        },
+        {
+          "key": "E",
+          "text": "offering customers discounts"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 19,
+          "text": "Which TWO ways of making a wait feel shorter are mentioned in the passage?",
+          "answer": "B"
+        },
+        {
+          "number": 20,
+          "text": "Which TWO ways of making a wait feel shorter are mentioned in the passage?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 21,
+      "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It makes better use of staff."
+        },
+        {
+          "key": "B",
+          "text": "It takes up less floor space."
+        },
+        {
+          "key": "C",
+          "text": "It ensures people are served in order of arrival."
+        },
+        {
+          "key": "D",
+          "text": "It requires fewer counters."
+        },
+        {
+          "key": "E",
+          "text": "It is easier for elderly customers."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 21,
+          "text": "Which TWO advantages of a single winding queue are mentioned in the passage?",
+          "answer": "A"
+        },
+        {
+          "number": 22,
+          "text": "Which TWO advantages of a single winding queue are mentioned in the passage?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 23,
+      "endNumber": 26,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 23,
+          "text": "Maister argued that waits feel longer when people are ________,",
+          "answer": "anxious"
+        },
+        {
+          "number": 24,
+          "text": "when they do not know how long they will wait, and when they are given no ________ for a delay.",
+          "answer": "explanation"
+        },
+        {
+          "number": 25,
+          "text": "At one airport in the United States, passengers spent most of their wait for luggage standing ________.",
+          "answer": "still"
+        },
+        {
+          "number": 26,
+          "text": "Complaints almost stopped after the arrival ________ were moved further from the baggage hall.",
+          "answer": "gates",
+          "acceptedAnswers": [
+            "gates",
+            "gate"
+          ]
+        }
+      ]
+    }
+  ]
+}

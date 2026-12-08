@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 9",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 9",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Emma",
+    "part1": {
+      "topics": [
+        {
+          "name": "Gifts",
+          "intro": "Let's talk about gifts.",
+          "questions": [
+            "Do you enjoy giving gifts to people?",
+            "What was the last gift you bought for someone?",
+            "Is it difficult to choose gifts for some people? Why?",
+            "Do people in your country ever give money as a gift?"
+          ]
+        },
+        {
+          "name": "Mobile phones",
+          "intro": "Now let's talk about mobile phones.",
+          "questions": [
+            "How often do you use your phone during the day?",
+            "What do you mainly use your phone for?",
+            "Could you live without your phone for a week? Why or why not?"
+          ]
+        },
+        {
+          "name": "Rain",
+          "intro": "Let's move on to talk about rain.",
+          "questions": [
+            "Does it rain a lot where you live?",
+            "What do you like to do on rainy days?",
+            "Did you enjoy playing in the rain when you were a child?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a place in your town or city where people go to relax.",
+      "points": [
+        "where it is",
+        "what it looks like",
+        "what people do there"
+      ],
+      "ending": "and explain why you think people find it relaxing.",
+      "roundingOff": "How often do you go there yourself?"
+    },
+    "part3": {
+      "theme": "public spaces and city life",
+      "questions": [
+        "Why are parks and public squares important in a city?",
+        "What can be done to make cities less stressful places to live?",
+        "Do cities in your country have enough green spaces?",
+        "Who should pay for public spaces, the government or private companies?",
+        "How have public spaces in your country changed over the last few decades?",
+        "Do young people and elderly people use public spaces differently? How?",
+        "Should cars be banned from city centres? Why or why not?",
+        "What do you think cities will look like in fifty years' time?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

@@ -1,0 +1,69 @@
+{
+  "test": {
+    "title": "Writing Test 8",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The table below shows the number of international students studying in five countries in 2000, 2010 and 2020.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "table",
+      "title": "International students in five countries (thousands)",
+      "yLabel": "Figures show the number of international students in thousands.",
+      "categories": [
+        "Australia",
+        "Canada",
+        "Germany",
+        "Japan",
+        "Netherlands"
+      ],
+      "series": [
+        {
+          "name": "2000",
+          "values": [
+            105,
+            95,
+            187,
+            64,
+            17
+          ]
+        },
+        {
+          "name": "2010",
+          "values": [
+            271,
+            96,
+            200,
+            141,
+            46
+          ]
+        },
+        {
+          "name": "2020",
+          "values": [
+            463,
+            323,
+            325,
+            141,
+            124
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

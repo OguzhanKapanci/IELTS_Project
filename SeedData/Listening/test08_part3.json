@@ -1,0 +1,422 @@
+{
+  "test": {
+    "title": "Listening Test 8",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "A project on picture books",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test08/part3.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "erin": {
+      "name": "Erin",
+      "voice": "bf_lily",
+      "lang": "en-gb"
+    },
+    "sam": {
+      "name": "Sam",
+      "voice": "am_eric",
+      "lang": "en-us"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two education students, Erin and Sam, discussing a project on picture books for young children. First, you have some time to look at questions 21 to 26."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 26."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "erin",
+      "text": "So, Sam, have you finished reading the books we borrowed from the library?"
+    },
+    {
+      "s": "sam",
+      "text": "Most of them. I've got through about twenty. How many did you manage?"
+    },
+    {
+      "s": "erin",
+      "text": "About the same. I must admit I didn't expect it to take so long. They're only thirty pages each, and some of them hardly have any words, but I kept going back to look at the pictures again.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Me too. I think that's the point, though. Our tutor said the pictures often tell a slightly different story from the words."
+    },
+    {
+      "s": "erin",
+      "text": "Right. Shall we start by deciding on our focus? I know we said we'd look at the way the books show families, but I've been wondering whether that's too broad."
+    },
+    {
+      "s": "sam",
+      "text": "I agree. There's so much variety. What about focusing on how the books deal with feelings? Fear, anger, sadness, that kind of thing. Almost every book we read had a character who was worried or upset about something.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "erin",
+      "text": "That's true. And there's quite a lot of research on it, which will make the literature review easier."
+    },
+    {
+      "s": "sam",
+      "text": "Good. Now, what about the age group? The library sorted the books into ones for under-threes and ones for children aged three to six. There was also a shelf for six to eight, but those are really early reading books, not picture books."
+    },
+    {
+      "s": "erin",
+      "text": "I think three to six. The books for babies are mainly about naming objects, aren't they? There isn't really a story to analyse.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Agreed."
+    },
+    {
+      "s": "erin",
+      "text": "Next, how are we going to collect our data? I was thinking we could visit a nursery, read some of the books to the children and then ask them a few questions."
+    },
+    {
+      "s": "sam",
+      "text": "That would be great, but we'd need written permission from all the parents, and the deadline's in five weeks. I really don't think there's time.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "erin",
+      "text": "You're probably right. So maybe we should interview a few nursery teachers instead? They'd know which books children respond to."
+    },
+    {
+      "s": "sam",
+      "text": "Yes, that's much more practical."
+    },
+    {
+      "s": "erin",
+      "text": "And we should include something about the illustrations. I read an article that said young children look at the faces in pictures before anything else."
+    },
+    {
+      "s": "sam",
+      "text": "Hmm, I'm not sure we should go into that. We're not art students. I think we should stick to the language."
+    },
+    {
+      "s": "erin",
+      "text": "But the pictures are half the book! We need at least a short section on them.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "OK, a short section, then. But not more than a page."
+    },
+    {
+      "s": "erin",
+      "text": "Fine. What about the presentation? I'd like to show some pages from the books on the screen."
+    },
+    {
+      "s": "sam",
+      "text": "Can we do that? Wouldn't there be a problem with copyright? Maybe it's simpler just to describe them."
+    },
+    {
+      "s": "erin",
+      "text": "Actually, I asked at the library, and they said showing a few pages for teaching purposes is fine, as long as we name the publisher on each slide.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 27 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 27 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "sam",
+      "text": "So, shall we choose the books we're going to analyse? I really liked The Lion Who Lost His Roar."
+    },
+    {
+      "s": "erin",
+      "text": "So did I, but did you notice some of the vocabulary? Words like 'magnificent' and 'bewildered'. I can't imagine a three-year-old understanding those."
+    },
+    {
+      "s": "sam",
+      "text": "I suppose the adult reading it could explain. But you're right, it's pitched far too high for that age.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "erin",
+      "text": "What did you think of Grandpa's Boat?"
+    },
+    {
+      "s": "sam",
+      "text": "To be honest, I thought the story was rather flat. But the pictures were beautiful. All those watercolours of the sea."
+    },
+    {
+      "s": "erin",
+      "text": "Same. The artist did a much better job than the writer.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "And Milly and the Storm?"
+    },
+    {
+      "s": "erin",
+      "text": "That's the one I'd recommend to parents whose children are frightened of things. Milly is terrified of thunder, and she learns to cope by counting the seconds between the lightning and the noise.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Definitely. I did wonder at first whether it was a bit long, but actually it's about the same as the others."
+    },
+    {
+      "s": "erin",
+      "text": "And finally, The Red Umbrella."
+    },
+    {
+      "s": "sam",
+      "text": "I didn't see the ending coming at all! I was sure the umbrella belonged to the little girl, but it turned out to be the dog's all along.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "erin",
+      "text": "Yes, it made me laugh. Some of the pictures look a bit dated, but children love that kind of twist."
+    },
+    {
+      "s": "sam",
+      "text": "OK, so those are our four. Let's meet again on Thursday to plan the interviews."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 26,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 21,
+          "text": "What surprised Erin about reading the picture books?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "how long it took"
+            },
+            {
+              "key": "B",
+              "text": "how few words they contained"
+            },
+            {
+              "key": "C",
+              "text": "how old some of them were"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "Why do the students decide to focus on feelings?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Their tutor suggested it."
+            },
+            {
+              "key": "B",
+              "text": "It appears in most of the books."
+            },
+            {
+              "key": "C",
+              "text": "Little research has been done on it."
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "The students choose books for children aged",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "under three."
+            },
+            {
+              "key": "B",
+              "text": "three to six."
+            },
+            {
+              "key": "C",
+              "text": "six to eight."
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "Why do they decide not to read the books to children at a nursery?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "The nursery staff are too busy."
+            },
+            {
+              "key": "B",
+              "text": "Getting permission would take too long."
+            },
+            {
+              "key": "C",
+              "text": "The children are too young to answer questions."
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "What do the students disagree about?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "how much to write about the illustrations"
+            },
+            {
+              "key": "B",
+              "text": "which books to include"
+            },
+            {
+              "key": "C",
+              "text": "how to collect their data"
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "text": "What does Erin say about showing pages from the books?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is not allowed."
+            },
+            {
+              "key": "B",
+              "text": "It would take too much time."
+            },
+            {
+              "key": "C",
+              "text": "It is allowed if the publisher is named."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "What do the students think about each of the following books? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.",
+      "layout": {
+        "boxTitle": "Opinions",
+        "title": "Books"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It has a surprising ending."
+        },
+        {
+          "key": "B",
+          "text": "The language is too difficult."
+        },
+        {
+          "key": "C",
+          "text": "It would suit children who are anxious."
+        },
+        {
+          "key": "D",
+          "text": "It is too long for young children."
+        },
+        {
+          "key": "E",
+          "text": "The illustrations are better than the text."
+        },
+        {
+          "key": "F",
+          "text": "It is old-fashioned."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "text": "The Lion Who Lost His Roar",
+          "answer": "B"
+        },
+        {
+          "number": 28,
+          "text": "Grandpa's Boat",
+          "answer": "E"
+        },
+        {
+          "number": 29,
+          "text": "Milly and the Storm",
+          "answer": "C"
+        },
+        {
+          "number": 30,
+          "text": "The Red Umbrella",
+          "answer": "A"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

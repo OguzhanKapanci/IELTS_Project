@@ -1,0 +1,383 @@
+{
+  "test": {
+    "title": "Listening Test 10",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Hiring a stall at a craft market",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test10/part1.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "jenny": {
+      "name": "Jenny",
+      "voice": "af_sarah",
+      "lang": "en-us"
+    },
+    "david": {
+      "name": "David",
+      "voice": "bm_lewis",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a man phoning the organiser of a craft market to ask about hiring a stall. First, you have some time to look at questions 1 to 6."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 6."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "jenny",
+      "text": "Hello, Northgate Craft Market, Jenny speaking."
+    },
+    {
+      "s": "david",
+      "text": "Oh, hi. I saw a poster about the market in a café in town, and I wondered if I could get some information about having a stall."
+    },
+    {
+      "s": "jenny",
+      "text": "Of course. Have you been to the market before?"
+    },
+    {
+      "s": "david",
+      "text": "No, I've only just moved to the area. I used to live in Bristol, and I had a stall at a market there for a couple of years. When is this one held?"
+    },
+    {
+      "s": "jenny",
+      "text": "It's once a month. It used to be on the first Saturday of the month, but a lot of stallholders work during the week and wanted their Saturdays free, so now it's on the first Sunday instead.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "david",
+      "text": "That suits me better, actually. And where is it?"
+    },
+    {
+      "s": "jenny",
+      "text": "It's in the car park behind the library. Not the one next to the station, which a lot of people go to by mistake. It runs from ten until four.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "david",
+      "text": "Is there parking nearby for customers?"
+    },
+    {
+      "s": "jenny",
+      "text": "There's a multi-storey car park on Queen Street, two minutes' walk away, and it's free on Sundays, which helps."
+    },
+    {
+      "s": "david",
+      "text": "Right. And how do I book a stall?"
+    },
+    {
+      "s": "jenny",
+      "text": "I can take some details now and then send you a form. What's your name?"
+    },
+    {
+      "s": "david",
+      "text": "David Pryce. That's P-R-Y-C-E.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "jenny",
+      "text": "Thanks, David. And what sort of things do you make?"
+    },
+    {
+      "s": "david",
+      "text": "I do woodwork. Mostly I make wooden bowls, though I've started doing some small boxes as well.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "jenny",
+      "text": "Bowls. Lovely. We don't have anyone selling those at the moment, so that would be a nice addition. We try not to have too many stalls selling the same kind of thing."
+    },
+    {
+      "s": "david",
+      "text": "Do you get many visitors?"
+    },
+    {
+      "s": "jenny",
+      "text": "Usually around two thousand. More before Christmas, when we also run an extra evening market in December."
+    },
+    {
+      "s": "david",
+      "text": "That's good to hear. How much does a stall cost?"
+    },
+    {
+      "s": "jenny",
+      "text": "A standard stall is thirty-five pounds for the day. The corner stalls are forty, because they get more customers, but I'm afraid those are all taken for the next few months.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "david",
+      "text": "A standard one's fine. Is there anything else I need?"
+    },
+    {
+      "s": "jenny",
+      "text": "Yes, one important thing. All stallholders need to have public liability insurance. That protects you if a customer is injured at your stall. You'll need to send us a copy of the certificate with your form.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "david",
+      "text": "I've already got that from the market in Bristol, so that's no problem."
+    },
+    {
+      "s": "jenny",
+      "text": "Good. And we do ask that everything you sell is made by you. We don't allow people to resell things they've bought elsewhere."
+    },
+    {
+      "s": "david",
+      "text": "That's fine. Everything's my own work."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 7 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "david",
+      "text": "Can I ask about what happens on the day?"
+    },
+    {
+      "s": "jenny",
+      "text": "Sure. We provide a table and a cover for each stall, in case it rains. But you need to bring your own chair. People always forget, and it's a long day if you have to stand.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "david",
+      "text": "I'll remember that. What time do I need to get there?"
+    },
+    {
+      "s": "jenny",
+      "text": "The public come in at ten, so we ask stallholders to arrive by eight o'clock. That gives you plenty of time to unload and set up. Cars have to be moved out of the market area by half past nine.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "david",
+      "text": "OK. Is there electricity? Some of my bowls look much better with a small light on them."
+    },
+    {
+      "s": "jenny",
+      "text": "There is, but only for some stalls, and there's an extra charge of five pounds for the day. Let me know on the form if you need it.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "david",
+      "text": "I will. And how do I pay?"
+    },
+    {
+      "s": "jenny",
+      "text": "We used to take cash on the day, but now we ask everyone to pay in advance by bank transfer. The details will be on the form. And if you need to cancel, just let us know at least two weeks before, and we'll refund the fee.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "david",
+      "text": "That's easy. Is there anything else I should know?"
+    },
+    {
+      "s": "jenny",
+      "text": "Only that we do a bit of advertising for each market on social media, so if you send us a couple of photos of your bowls, we can include them."
+    },
+    {
+      "s": "david",
+      "text": "Great, I'll do that. Thank you."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 6,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Northgate Craft Market",
+        "lines": [
+          {
+            "h": "The market"
+          },
+          {
+            "q": 1
+          },
+          {
+            "q": 2
+          },
+          {
+            "t": "open 10 a.m. – 4 p.m."
+          },
+          {
+            "h": "Booking a stall"
+          },
+          {
+            "q": 3
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "q": 6
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Held on the first ________ of every month",
+          "answer": "Sunday"
+        },
+        {
+          "number": 2,
+          "text": "Location: car park behind the ________",
+          "answer": "library"
+        },
+        {
+          "number": 3,
+          "text": "Name: David ________",
+          "answer": "Pryce"
+        },
+        {
+          "number": 4,
+          "text": "Products: handmade wooden ________",
+          "answer": "bowls",
+          "acceptedAnswers": [
+            "bowls",
+            "bowl"
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Cost of a standard stall: £________ per day",
+          "answer": "35",
+          "acceptedAnswers": [
+            "35",
+            "thirty-five"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Stallholders must have public liability ________",
+          "answer": "insurance"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 10,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "On the day",
+        "lines": [
+          {
+            "t": "table and cover provided"
+          },
+          {
+            "q": 7
+          },
+          {
+            "q": 8
+          },
+          {
+            "q": 9
+          },
+          {
+            "q": 10
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 7,
+          "text": "Stallholders must bring their own ________",
+          "answer": "chair"
+        },
+        {
+          "number": 8,
+          "text": "Arrive by ________ a.m.",
+          "answer": "8",
+          "acceptedAnswers": [
+            "8",
+            "8.00",
+            "eight"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Electricity: extra £________",
+          "answer": "5",
+          "acceptedAnswers": [
+            "5",
+            "five"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Payment in advance by ________ transfer",
+          "answer": "bank"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

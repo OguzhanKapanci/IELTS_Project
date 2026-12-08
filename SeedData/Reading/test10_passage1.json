@@ -1,0 +1,181 @@
+{
+  "test": {
+    "title": "Academic Reading Test 10",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "A Revolution in a Can",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Few inventions are as easy to overlook as the tin can. It sits on kitchen shelves in almost every home in the developed world, and most people give it little thought beyond checking the date printed on its base. Yet the ability to preserve food safely for months or even years transformed diets, made long voyages and military campaigns easier to supply and helped to feed the rapidly growing cities of the industrial age. Its origins lie not in a laboratory but in the kitchen of a French confectioner."
+      },
+      {
+        "label": "",
+        "text": "In 1795, the French government, which was struggling to feed its armies, offered a prize of 12,000 francs to anyone who could devise a practical method of preserving food. Soldiers and sailors at the time depended largely on salted meat and dry biscuits, a diet that was monotonous, often barely edible and frequently responsible for disease. Nicolas Appert, a confectioner and chef in Paris, spent more than a decade experimenting with different techniques. His method was to place food in thick glass bottles, seal them with cork and wire, and then heat them in boiling water for a carefully judged length of time. Food treated in this way remained edible for months, and samples sent to sea with the French navy returned in good condition."
+      },
+      {
+        "label": "",
+        "text": "In 1810, Appert was awarded the prize on condition that he publish a full description of his method, which he did in a book that same year. Ironically, he had no idea why it worked. It was widely believed at the time that the exclusion of air was responsible for preserving the food. It was not until the 1860s that the French scientist Louis Pasteur showed that spoilage is caused by microorganisms, which are destroyed by heat. Appert's achievement, in other words, was entirely practical: through patient trial and error, he had found a method that worked long before anyone could explain it. With the prize money, he expanded the small factory he had already established at Massy, south of Paris."
+      },
+      {
+        "label": "",
+        "text": "Glass, however, had obvious disadvantages. It was heavy and broke easily, which made it poorly suited to life aboard a ship or on a battlefield. Also in 1810, a British merchant named Peter Durand was granted a patent for preserving food in containers made of glass, pottery or tin-plated iron. His patent was broad enough to cover almost any airtight container that could be heated. Durand himself, however, does not appear to have manufactured any. Instead, he sold the patent to an engineer, Bryan Donkin, who set up a factory in London with two partners. By 1813 the factory was supplying canned meat, vegetables and soup to the Royal Navy, and Donkin had arranged for samples to be tasted by members of the royal family, who reportedly approved of them."
+      },
+      {
+        "label": "",
+        "text": "Early cans bore little resemblance to modern ones. Each was made by hand from sheets of tin-plated iron, which were cut, bent into shape and joined with solder, and a skilled worker could produce only around six cans an hour. Food was placed inside through a small hole in the lid, which was then sealed before the can was heated. The cans were also extremely heavy, sometimes weighing more than the food they contained, and opening them was a considerable challenge. Instructions on one early can advised the user to cut around the top with a chisel and hammer, and soldiers are said to have used bayonets or knives. Remarkably, the first patent for a dedicated can opener was not granted until 1858, almost half a century after the first cans were produced, by which time thinner steel cans had become common."
+      },
+      {
+        "label": "",
+        "text": "Canned food remained expensive for many years, and it was initially bought mainly by the armed forces and by explorers. Its reputation also suffered from occasional disasters. Poorly processed cans sometimes spoiled, and the lead in the solder could contaminate the food. Some historians have suggested that lead poisoning contributed to the deaths of the members of a British expedition that set out to find a sea route through the Arctic in 1845, although this theory remains disputed. Gradually, however, improvements in manufacturing reduced both the risks and the costs. Machines capable of producing cans automatically were introduced in the second half of the nineteenth century. By the early twentieth century, cans were being sealed by folding their edges together, which removed the need for solder inside the can."
+      },
+      {
+        "label": "",
+        "text": "These developments turned canned food into an everyday product. Demand rose sharply during wars, when governments needed to supply large armies, and then remained high as soldiers returning home brought their taste for canned goods with them. Canning also allowed fruit, vegetables and fish to be transported to distant markets and eaten out of season, which significantly widened the range of foods available to ordinary families. Cans were also central to the development of new products such as condensed milk and ready-made soups, which became familiar household items in the early twentieth century. Today the industry produces tens of billions of cans each year. Newer methods such as freezing have taken over some of its role, but the basic principle remains exactly the one that Appert discovered more than two centuries ago: seal the food in a container, then heat it thoroughly."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "The French government's prize was a response to difficulties in feeding its armed forces.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 2,
+          "text": "Food preserved by Appert's method was tested at sea.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 3,
+          "text": "Appert understood why his method of preserving food was successful.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 4,
+          "text": "Peter Durand produced large quantities of canned food in his own factory.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 5,
+          "text": "Members of the royal family regularly ate canned food after 1813.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 6,
+          "text": "The first can opener was designed by a soldier.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 13,
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "Early tin cans",
+        "lines": [
+          {
+            "h": "Manufacture"
+          },
+          {
+            "q": 7
+          },
+          {
+            "q": 8
+          },
+          {
+            "t": "about six cans an hour per worker"
+          },
+          {
+            "h": "Problems"
+          },
+          {
+            "q": 9
+          },
+          {
+            "q": 10
+          },
+          {
+            "q": 11
+          },
+          {
+            "h": "Improvements"
+          },
+          {
+            "q": 12
+          },
+          {
+            "q": 13
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 7,
+          "text": "made by hand from sheets of tin-plated ________",
+          "answer": "iron"
+        },
+        {
+          "number": 8,
+          "text": "pieces joined with ________",
+          "answer": "solder"
+        },
+        {
+          "number": 9,
+          "text": "cans were very ________ – sometimes more than their contents",
+          "answer": "heavy"
+        },
+        {
+          "number": 10,
+          "text": "one can advised opening it with a hammer and a ________",
+          "answer": "chisel"
+        },
+        {
+          "number": 11,
+          "text": "________ from the solder could contaminate the food",
+          "answer": "lead"
+        },
+        {
+          "number": 12,
+          "text": "from the late 19th century, cans were produced by ________",
+          "answer": "machines",
+          "acceptedAnswers": [
+            "machines",
+            "machine"
+          ]
+        },
+        {
+          "number": 13,
+          "text": "early 20th century: edges sealed by ________ them together",
+          "answer": "folding"
+        }
+      ]
+    }
+  ]
+}

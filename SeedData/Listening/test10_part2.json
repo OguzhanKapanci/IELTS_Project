@@ -1,0 +1,373 @@
+{
+  "test": {
+    "title": "Listening Test 10",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "Changes to a recycling service",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test10/part2.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "host": {
+      "name": "Presenter",
+      "voice": "bm_george",
+      "lang": "en-gb"
+    },
+    "kate": {
+      "name": "Kate",
+      "voice": "bf_emma",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a council officer talking on local radio about changes to the recycling service. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "host",
+      "text": "And now we're joined by Kate Wilson from the city council, who's here to explain the changes to rubbish and recycling collections that start next month. Kate, welcome."
+    },
+    {
+      "s": "kate",
+      "text": "Thank you. Yes, there are quite a few changes, so I'm glad to have the chance to explain them. Let me start with why we're making them. Some people have suggested it's about saving money, but the new system will actually cost slightly more to run. The real reason is that the government has set every council a target of recycling sixty-five per cent of household waste by 2035, and at the moment we're only at about forty.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "host",
+      "text": "So that's quite a big jump."
+    },
+    {
+      "s": "kate",
+      "text": "It is, and we simply can't get there without everyone's help."
+    },
+    {
+      "s": "kate",
+      "text": "The biggest change is food waste. At the moment, we collect it every two weeks along with garden waste. From April, food waste will be collected separately, every week. That's because, as I'm sure many listeners know, it starts to smell quite quickly in warm weather.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "Every household will need a small food caddy. You don't need to go anywhere to get one. Just fill in the request form on the council website and it'll be delivered free of charge, together with a roll of bags to line it. After that, you can buy the bags at most supermarkets, or simply use newspaper. We did think about handing them out at the council offices, but we decided that would be too inconvenient for most people.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "And one more thing that's changing is glass. We've found that broken glass in the recycling bins was causing injuries to our staff and damaging the sorting machinery. So from April, please don't put glass in your blue bin at all. Instead, take it to one of the bottle banks, which you'll find at all large supermarkets.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "s": "host",
+      "text": "Won't that be difficult for people without cars?"
+    },
+    {
+      "s": "kate",
+      "text": "We've thought about that. Residents who can't get to a bottle bank can apply for a separate glass collection once a month."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "kate",
+      "text": "Now, there's some good news about what you can put in your blue bin. Thanks to new equipment at the sorting centre, we can now accept drinks cartons, like the ones used for milk and fruit juice. And clean aluminium foil can go in too, which is great news after people's Sunday roasts. Unfortunately, we still can't take plastic bags, or takeaway coffee cups, which have a plastic lining. And greasy pizza boxes still need to go in your general rubbish.",
+      "q": [
+        15,
+        16
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "I also want to mention a couple of problems we've been having. The biggest one is people putting the wrong things in their recycling bins. One nappy or a bag of food can spoil a whole lorry load, which then has to be sent to landfill. The other problem is the wind. In the autumn storms last year, hundreds of bins were blown over, and the rubbish spread all over the streets. So on windy days, please put your bin out on the morning of collection rather than the night before. And if our crews find the wrong items in a bin, they'll leave a sticker on it explaining the problem rather than emptying it.",
+      "q": [
+        17,
+        18
+      ]
+    },
+    {
+      "s": "host",
+      "text": "And are there any other services people may not know about?"
+    },
+    {
+      "s": "kate",
+      "text": "Yes, a couple. If you have large items, such as old sofas or fridges, we can collect them for a small fee, and anything still in good condition goes to a local charity shop. And on the first Saturday of every month, there's a repair café at the community centre on Mill Road, where volunteers will try to fix broken things like toasters, lamps and clothes for free. As for garden waste, that collection continues, but it's a paid service, at forty-five pounds a year.",
+      "q": [
+        19,
+        20
+      ]
+    },
+    {
+      "s": "host",
+      "text": "And where can people find out more?"
+    },
+    {
+      "s": "kate",
+      "text": "Everything's on the council website, and a leaflet will be delivered to every home next week."
+    },
+    {
+      "s": "host",
+      "text": "Kate Wilson, thank you very much."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "layout": {
+        "title": "Changes to the recycling service"
+      },
+      "questions": [
+        {
+          "number": 11,
+          "text": "Why is the council changing the recycling service?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "to save money"
+            },
+            {
+              "key": "B",
+              "text": "to meet a government target"
+            },
+            {
+              "key": "C",
+              "text": "because residents have complained"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "From April, food waste will be collected",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "every week."
+            },
+            {
+              "key": "B",
+              "text": "every two weeks."
+            },
+            {
+              "key": "C",
+              "text": "every month."
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "How can residents get a food caddy?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "by requesting one online"
+            },
+            {
+              "key": "B",
+              "text": "from the council offices"
+            },
+            {
+              "key": "C",
+              "text": "from a supermarket"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What should residents do with glass?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "put it in the blue bin"
+            },
+            {
+              "key": "B",
+              "text": "take it to a bottle bank"
+            },
+            {
+              "key": "C",
+              "text": "leave it next to their bin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 15,
+      "endNumber": 16,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "drinks cartons"
+        },
+        {
+          "key": "B",
+          "text": "plastic bags"
+        },
+        {
+          "key": "C",
+          "text": "aluminium foil"
+        },
+        {
+          "key": "D",
+          "text": "coffee cups"
+        },
+        {
+          "key": "E",
+          "text": "pizza boxes"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "text": "Which TWO items can now be put in the blue bin?",
+          "answer": "A"
+        },
+        {
+          "number": 16,
+          "text": "Which TWO items can now be put in the blue bin?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 17,
+      "endNumber": 18,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "bins left on the street for days"
+        },
+        {
+          "key": "B",
+          "text": "the wrong items being put in bins"
+        },
+        {
+          "key": "C",
+          "text": "bins being blown over"
+        },
+        {
+          "key": "D",
+          "text": "damage to bin lids"
+        },
+        {
+          "key": "E",
+          "text": "bins being stolen"
+        }
+      ],
+      "questions": [
+        {
+          "number": 17,
+          "text": "Which TWO problems does the speaker mention?",
+          "answer": "B"
+        },
+        {
+          "number": 18,
+          "text": "Which TWO problems does the speaker mention?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 19,
+      "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "collection of large items"
+        },
+        {
+          "key": "B",
+          "text": "free garden waste collection"
+        },
+        {
+          "key": "C",
+          "text": "a place where things can be repaired"
+        },
+        {
+          "key": "D",
+          "text": "cheap compost bins"
+        },
+        {
+          "key": "E",
+          "text": "battery collection from homes"
+        }
+      ],
+      "questions": [
+        {
+          "number": 19,
+          "text": "Which TWO services does the council offer?",
+          "answer": "A"
+        },
+        {
+          "number": 20,
+          "text": "Which TWO services does the council offer?",
+          "answer": "C"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

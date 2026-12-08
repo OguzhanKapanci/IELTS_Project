@@ -1,0 +1,414 @@
+{
+  "test": {
+    "title": "Listening Test 9",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Booking a summer camp",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test09/part1.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "staff": {
+      "name": "Martin",
+      "voice": "bm_george",
+      "lang": "en-gb"
+    },
+    "mum": {
+      "name": "Helen",
+      "voice": "bf_alice",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a woman phoning a summer camp to book a place for her son. First, you have some time to look at questions 1 to 6."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 6."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "staff",
+      "text": "Hillside Summer Camp, Martin speaking."
+    },
+    {
+      "s": "mum",
+      "text": "Oh, hello. I'm calling about your camp for children this summer. A friend of mine sent her daughter last year, and she said it was excellent."
+    },
+    {
+      "s": "staff",
+      "text": "That's nice to hear. Are you thinking of booking a place?"
+    },
+    {
+      "s": "mum",
+      "text": "Yes, for my son, if you still have room."
+    },
+    {
+      "s": "staff",
+      "text": "We've still got a few places in some weeks. Can I take your name first?"
+    },
+    {
+      "s": "mum",
+      "text": "It's Helen Castell. That's C-A-S-T-E-L-L.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "staff",
+      "text": "Two Ls at the end?"
+    },
+    {
+      "s": "mum",
+      "text": "That's right."
+    },
+    {
+      "s": "staff",
+      "text": "Thank you, Mrs Castell. And your son's name?"
+    },
+    {
+      "s": "mum",
+      "text": "Leo."
+    },
+    {
+      "s": "staff",
+      "text": "And how old is Leo?"
+    },
+    {
+      "s": "mum",
+      "text": "He'll be ten in September, so he's nine at the moment.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "staff",
+      "text": "And has Leo been to a camp like this before?"
+    },
+    {
+      "s": "mum",
+      "text": "Only a day camp at his school last year. He enjoyed it, but it was mainly football, and he's more interested in outdoor activities now."
+    },
+    {
+      "s": "staff",
+      "text": "That's fine. The camp is for children from seven to twelve, and we put them in groups by age. Which week were you thinking of?"
+    },
+    {
+      "s": "mum",
+      "text": "I was hoping for the week starting the fourteenth of July."
+    },
+    {
+      "s": "staff",
+      "text": "I'm afraid that one's full. The week after, starting on the twenty-first, still has places, though."
+    },
+    {
+      "s": "mum",
+      "text": "The twenty-first. Yes, that should work. We're away at the start of August, so that's ideal.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "staff",
+      "text": "Great. Let me tell you how the days work. We start at nine, but you can drop children off from quarter past eight. Please don't use the main entrance, because the car park there is very busy. Use the north entrance instead, next to the tennis courts.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "mum",
+      "text": "The north entrance. OK. And what time do they finish?"
+    },
+    {
+      "s": "staff",
+      "text": "At half past four. If you need to collect him later, there's an after-camp club until six, but that costs an extra ten pounds a day."
+    },
+    {
+      "s": "mum",
+      "text": "I don't think we'll need that. Do the children get lunch?"
+    },
+    {
+      "s": "staff",
+      "text": "No, they need to bring a packed lunch every day. We provide drinks and a snack in the afternoon, usually fruit. And please don't put any nuts in the lunch box, as we have several children with allergies.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "mum",
+      "text": "Of course."
+    },
+    {
+      "s": "mum",
+      "text": "That's fine. And what's the cost for the week?"
+    },
+    {
+      "s": "staff",
+      "text": "The standard price is a hundred and sixty pounds, but if you book before the end of this month, it's a hundred and forty-five.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "mum",
+      "text": "Well, I'll book today, then! Is there also a discount for brothers and sisters? Leo's sister might come next year."
+    },
+    {
+      "s": "staff",
+      "text": "Yes, there's ten per cent off for a second child, but I'm afraid that can't be combined with the early booking price."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 7 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "mum",
+      "text": "Could you tell me a bit about the activities?"
+    },
+    {
+      "s": "staff",
+      "text": "Of course. Every day is different. On Monday, the children go swimming at the leisure centre in the morning. They should bring their swimming things, of course, and a towel. They always forget the towel.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "mum",
+      "text": "I'll make sure he packs one."
+    },
+    {
+      "s": "staff",
+      "text": "On Tuesday, it's climbing. We use the indoor wall at the sports centre, and there are qualified instructors, so it's completely safe.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "mum",
+      "text": "Leo will love that. He's always climbing trees in the garden."
+    },
+    {
+      "s": "staff",
+      "text": "On Wednesday, we go on a trip. In the past we've been to the zoo, but this year we're visiting a farm, where the children can feed the animals and see how cheese is made. The coach leaves at nine, so please don't be late that day.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "mum",
+      "text": "And Thursday?"
+    },
+    {
+      "s": "staff",
+      "text": "Thursday is arts and crafts. All the materials are provided, but he should wear old clothes, because it can get quite messy."
+    },
+    {
+      "s": "mum",
+      "text": "Oh, I'm sure it will."
+    },
+    {
+      "s": "staff",
+      "text": "And then on Friday the children put on a short performance for their parents in the hall at three o'clock. It's usually songs and a short play that they've written themselves during the week.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "mum",
+      "text": "That sounds lovely. I'll try to get the afternoon off work."
+    },
+    {
+      "s": "staff",
+      "text": "Most parents do. Now, I'll send you a booking form by email. Could you fill it in and return it by Friday? There's also a short medical form, which asks about allergies and any medicines Leo takes."
+    },
+    {
+      "s": "mum",
+      "text": "Yes, of course. Thank you very much for your help."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 6,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Hillside Summer Camp",
+        "lines": [
+          {
+            "h": "Booking details"
+          },
+          {
+            "q": 1
+          },
+          {
+            "t": "Child's name: Leo"
+          },
+          {
+            "q": 2
+          },
+          {
+            "q": 3
+          },
+          {
+            "h": "Daily information"
+          },
+          {
+            "t": "starts at 9 a.m."
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "q": 6
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Parent's surname: ________",
+          "answer": "Castell"
+        },
+        {
+          "number": 2,
+          "text": "Child's age: ________",
+          "answer": "9",
+          "acceptedAnswers": [
+            "9",
+            "nine"
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Week starting ________ July",
+          "answer": "21",
+          "acceptedAnswers": [
+            "21",
+            "21st",
+            "twenty-first"
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Drop-off from 8.15 at the ________ entrance",
+          "answer": "north"
+        },
+        {
+          "number": 5,
+          "text": "Children must bring a packed ________",
+          "answer": "lunch"
+        },
+        {
+          "number": 6,
+          "text": "Cost (if booked this month): £________",
+          "answer": "145"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 10,
+      "wordLimit": 1,
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Weekly activities",
+        "table": {
+          "columns": [
+            "Day",
+            "Activity",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Monday",
+              "swimming",
+              "bring swimming things and a {7}"
+            ],
+            [
+              "Tuesday",
+              "{8}",
+              "indoor wall at the sports centre"
+            ],
+            [
+              "Wednesday",
+              "trip to a {9}",
+              "coach leaves at 9 a.m."
+            ],
+            [
+              "Friday",
+              "performance for {10}",
+              "3 p.m. in the hall"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 7,
+          "text": "Monday: bring a ________",
+          "answer": "towel"
+        },
+        {
+          "number": 8,
+          "text": "Tuesday: ________",
+          "answer": "climbing"
+        },
+        {
+          "number": 9,
+          "text": "Wednesday: trip to a ________",
+          "answer": "farm"
+        },
+        {
+          "number": 10,
+          "text": "Friday: performance for ________",
+          "answer": "parents"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

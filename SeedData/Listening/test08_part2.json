@@ -1,0 +1,340 @@
+{
+  "test": {
+    "title": "Listening Test 8",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "Volunteering at a city marathon",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test08/part2.mp3"
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "bm_daniel",
+      "lang": "en-gb"
+    },
+    "laura": {
+      "name": "Laura",
+      "voice": "bf_alice",
+      "lang": "en-gb"
+    }
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a volunteer coordinator talking to people who are going to help at a city marathon. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "laura",
+      "text": "Good evening, everyone, and thank you all for coming to this briefing. My name's Laura Kent, and I'm the volunteer coordinator for the Riverton Marathon. Some of you have helped us before, but quite a lot of you are new this year, so I'll go through everything carefully."
+    },
+    {
+      "s": "laura",
+      "text": "First, a few words about the event itself. This is the twelfth Riverton Marathon, and we're expecting around eight thousand runners. As some of you will know, we've had to change the route this year. Plenty of runners have told us they'd like a flatter course, and to be honest, we'd have liked that too. But Victoria Bridge is closed for repairs until the summer, so the route now crosses the river further north, at Mill Bridge. It does mean the course is slightly hillier than before, but the runners have all been told.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "Most of you will be working at the water stations, and there are nine of those along the route. Now, you might imagine that your main job will be handing out water. In fact, the bottles are placed on long tables and most runners simply grab one as they go past. What really takes up the volunteers' time is clearing up. Thousands of empty bottles end up on the road, and they're a real danger to the runners, who can easily slip on them. So please keep the area around your station clear at all times.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "The race starts at half past eight. The team leaders will be there from half past six to put up the tables, but we don't need the rest of you quite that early. The roads close at seven, though, and we need everyone in position by then. A few of you asked whether you could arrive at half past seven instead, but by that time you simply won't be able to get through.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "Now, a really important point. Occasionally a runner will look unwell. They might seem dizzy, or confused. You're not expected to give medical help yourselves, and please don't try to phone the medical team directly, because those lines get very busy on the day. Instead, tell the nearest marshal. They're the people in orange jackets, and they'll use their radios to call the medical team. And please don't tell a runner to stop, because that's a decision for the doctors.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "laura",
+      "text": "Right. On the day, every volunteer will receive a T-shirt, which you must wear so that the runners and the public can see who you are. Last year we also gave out medals to the volunteers, but a lot of people said they'd rather have something more useful. So this year you'll each get a voucher for a hot meal in the finish area instead. Sadly, we can't offer free places in next year's race, much as we'd like to.",
+      "q": [
+        15,
+        16
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "There are a few things we'd ask you not to do. Please don't give runners any food or drink of your own, even if they ask, because some runners have allergies and we've no way of checking what's in it. And however tempting it is, please don't stand in the road to cheer the runners on, because they need every bit of space. You're very welcome to chat to spectators, of course, and you can use your phone whenever you need to. Oh, and do bring a waterproof jacket of your own, because the forecast isn't great.",
+      "q": [
+        17,
+        18
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "Finally, I want to mention a couple of things that are different from last year. Lots of runners complained that there weren't enough toilets, so we've doubled the number along the route. And many volunteers told us it was difficult to get to their positions so early in the morning, so this year we're running free shuttle buses from the railway station to each water station. Some of you also asked whether the race could start later, but unfortunately the police won't allow the roads to be closed for any longer than they are now. We also looked at introducing online check-in for volunteers, but in the end we decided to keep the paper sign-in sheets, because they're more reliable.",
+      "q": [
+        19,
+        20
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "That's everything for now. If you have any questions, I'll be at the back of the hall for the next half an hour."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "layout": {
+        "title": "Riverton Marathon"
+      },
+      "questions": [
+        {
+          "number": 11,
+          "text": "Why has the route of the marathon changed this year?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Runners wanted a flatter course."
+            },
+            {
+              "key": "B",
+              "text": "A bridge on the old route is closed."
+            },
+            {
+              "key": "C",
+              "text": "The old route was too crowded."
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "What takes up most of the volunteers' time at the water stations?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "handing out bottles of water"
+            },
+            {
+              "key": "B",
+              "text": "putting bottles on the tables"
+            },
+            {
+              "key": "C",
+              "text": "clearing bottles from the road"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Volunteers must be in position by",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "6.30 a.m."
+            },
+            {
+              "key": "B",
+              "text": "7.00 a.m."
+            },
+            {
+              "key": "C",
+              "text": "7.30 a.m."
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What should volunteers do if a runner looks unwell?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "phone the medical team"
+            },
+            {
+              "key": "B",
+              "text": "tell a marshal"
+            },
+            {
+              "key": "C",
+              "text": "ask the runner to stop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 15,
+      "endNumber": 16,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "a T-shirt"
+        },
+        {
+          "key": "B",
+          "text": "a meal voucher"
+        },
+        {
+          "key": "C",
+          "text": "a medal"
+        },
+        {
+          "key": "D",
+          "text": "a free place in next year's race"
+        },
+        {
+          "key": "E",
+          "text": "a waterproof jacket"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "text": "Which TWO things will volunteers receive?",
+          "answer": "A"
+        },
+        {
+          "number": 16,
+          "text": "Which TWO things will volunteers receive?",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 17,
+      "endNumber": 18,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "give runners food or drink"
+        },
+        {
+          "key": "B",
+          "text": "talk to spectators"
+        },
+        {
+          "key": "C",
+          "text": "use their phones"
+        },
+        {
+          "key": "D",
+          "text": "stand in the road"
+        },
+        {
+          "key": "E",
+          "text": "wear their own jackets"
+        }
+      ],
+      "questions": [
+        {
+          "number": 17,
+          "text": "Which TWO things are volunteers asked not to do?",
+          "answer": "A"
+        },
+        {
+          "number": 18,
+          "text": "Which TWO things are volunteers asked not to do?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 19,
+      "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "more toilets along the route"
+        },
+        {
+          "key": "B",
+          "text": "a later start time"
+        },
+        {
+          "key": "C",
+          "text": "transport for volunteers"
+        },
+        {
+          "key": "D",
+          "text": "a shorter route"
+        },
+        {
+          "key": "E",
+          "text": "online check-in"
+        }
+      ],
+      "questions": [
+        {
+          "number": 19,
+          "text": "Which TWO changes have been made since last year?",
+          "answer": "A"
+        },
+        {
+          "number": 20,
+          "text": "Which TWO changes have been made since last year?",
+          "answer": "C"
+        }
+      ]
+    }
+  ],
+  "speed": 1.1
+}

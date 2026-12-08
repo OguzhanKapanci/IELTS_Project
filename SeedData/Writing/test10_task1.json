@@ -1,0 +1,73 @@
+{
+  "test": {
+    "title": "Writing Test 10",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The line graph below shows the number of passengers using three airports in one country between 2000 and 2020.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "line",
+      "title": "Annual passengers at three airports, 2000–2020",
+      "yLabel": "Passengers (millions)",
+      "categories": [
+        "2000",
+        "2004",
+        "2008",
+        "2012",
+        "2016",
+        "2020"
+      ],
+      "series": [
+        {
+          "name": "Northfield",
+          "values": [
+            22,
+            25,
+            27,
+            26,
+            31,
+            12
+          ]
+        },
+        {
+          "name": "Bayport",
+          "values": [
+            8,
+            11,
+            15,
+            20,
+            26,
+            9
+          ]
+        },
+        {
+          "name": "Kingsbridge",
+          "values": [
+            14,
+            13,
+            11,
+            9,
+            8,
+            3
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

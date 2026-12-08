@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 8",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 8",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Emma",
+    "part1": {
+      "topics": [
+        {
+          "name": "Work or studies",
+          "intro": "Let's talk about what you do.",
+          "questions": [
+            "Do you work or are you a student?",
+            "What do you like most about your job or your course?",
+            "Is there anything you would like to change about it?",
+            "Do you think you will be doing the same kind of work in five years' time? Why or why not?"
+          ]
+        },
+        {
+          "name": "Sleep",
+          "intro": "Now let's talk about sleep.",
+          "questions": [
+            "How many hours do you usually sleep at night?",
+            "Do you ever have a nap during the day? Why or why not?",
+            "Has the amount you sleep changed since you were a child?"
+          ]
+        },
+        {
+          "name": "Plants",
+          "intro": "Let's move on to talk about plants.",
+          "questions": [
+            "Do you keep any plants in your home?",
+            "Did you grow anything when you were a child?",
+            "Do you think people in cities need more green spaces? Why or why not?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a time when you had to wait for something.",
+      "points": [
+        "what you were waiting for",
+        "where you were",
+        "how long you had to wait"
+      ],
+      "ending": "and explain how you felt while you were waiting.",
+      "roundingOff": "Are you usually a patient person?"
+    },
+    "part3": {
+      "theme": "patience and the speed of modern life",
+      "questions": [
+        "In what situations do people in your country often have to wait?",
+        "Why do some people find it hard to be patient?",
+        "Are young people today less patient than people were fifty years ago? Why or why not?",
+        "How has technology changed people's expectations about speed?",
+        "Should companies do more to reduce waiting times for their customers?",
+        "Is fast service always good service? Why or why not?",
+        "Should governments spend more money to reduce waiting times in public services such as hospitals?",
+        "Do you think life will become even faster in the future?"
+      ]
+    }
+  },
+  "questionGroups": []
+}
