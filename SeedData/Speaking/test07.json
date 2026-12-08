@@ -18,13 +18,13 @@
     "part1": {
       "topics": [
         {
-          "name": "Clothes",
-          "intro": "Let's talk about clothes.",
+          "name": "Where you live",
+          "intro": "Let's talk about where you live.",
           "questions": [
-            "What kind of clothes do you usually wear?",
-            "Do you prefer comfortable clothes or fashionable ones?",
-            "How often do you buy new clothes?",
-            "Have your tastes in clothes changed since you were younger?"
+            "Where do you live at the moment?",
+            "Do you live alone or with other people?",
+            "Is your area a good place for young people? Why or why not?",
+            "Has the area changed since you moved there?"
           ]
         },
         {

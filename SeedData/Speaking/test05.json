@@ -18,13 +18,13 @@
     "part1": {
       "topics": [
         {
-          "name": "Weekends",
-          "intro": "Let's talk about weekends.",
+          "name": "Your home town",
+          "intro": "Let's talk about your home town.",
           "questions": [
-            "What do you usually do at the weekend?",
-            "Do you prefer to spend your weekends at home or going out?",
-            "What did you do last weekend?",
-            "Are your weekends different now from when you were a child?"
+            "Where is your home town?",
+            "Can you describe your home town?",
+            "What facilities are there for young people in your home town?",
+            "Is your home town a good place to bring up children? Why or why not?"
           ]
         },
         {

@@ -18,13 +18,13 @@
     "part1": {
       "topics": [
         {
-          "name": "Reading",
-          "intro": "Let's talk about reading.",
+          "name": "Your home",
+          "intro": "Let's talk about where you live.",
           "questions": [
-            "Do you enjoy reading?",
-            "What kinds of things do you usually read?",
-            "Do you prefer reading on paper or on a screen?",
-            "Did you read a lot when you were a child?"
+            "Can you describe the place where you live?",
+            "How long have you lived there?",
+            "What do you like most about your neighbourhood?",
+            "Would you prefer to live in a big city or a small town? Why?"
           ]
         },
         {

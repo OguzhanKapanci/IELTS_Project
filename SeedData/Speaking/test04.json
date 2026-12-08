@@ -18,13 +18,13 @@
     "part1": {
       "topics": [
         {
-          "name": "Shopping",
-          "intro": "Let's talk about shopping.",
+          "name": "Work or studies",
+          "intro": "Let's talk about what you do.",
           "questions": [
-            "Do you enjoy going shopping?",
-            "Do you prefer shopping online or in shops? Why?",
-            "What was the last thing you bought for yourself?",
-            "Is there a shop in your area that you like a lot?"
+            "Do you work or are you a student?",
+            "Why did you choose this job or this subject?",
+            "What is the most useful thing you have learned in your work or studies?",
+            "Would you like to change your job or subject in the future? Why or why not?"
           ]
         },
         {
