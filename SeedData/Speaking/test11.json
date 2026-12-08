@@ -1,0 +1,76 @@
+{
+  "test": {
+    "title": "Speaking Test 11",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 11",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Emma",
+    "part1": {
+      "topics": [
+        {
+          "name": "Work or studies",
+          "intro": "Let's talk about what you do.",
+          "questions": [
+            "Do you work or are you a student?",
+            "Why did you choose that job or subject?",
+            "What do you like most about it?",
+            "Is there anything you would like to change about it?"
+          ]
+        },
+        {
+          "name": "Colours",
+          "intro": "Now let's talk about colours.",
+          "questions": [
+            "What is your favourite colour? Why?",
+            "Are there any colours you never wear?",
+            "Did you like the same colours when you were a child?",
+            "Do colours change the way you feel? How?"
+          ]
+        },
+        {
+          "name": "Shopping",
+          "intro": "Let's move on to talk about shopping.",
+          "questions": [
+            "Do you enjoy going shopping? Why or why not?",
+            "Do you prefer shopping alone or with other people?",
+            "Have your shopping habits changed in recent years?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a family celebration that you enjoyed.",
+      "points": [
+        "what the celebration was",
+        "where and when it took place",
+        "who was there"
+      ],
+      "ending": "and explain why you enjoyed it.",
+      "roundingOff": "Do you often have celebrations like this in your family?"
+    },
+    "part3": {
+      "theme": "traditions and celebrations",
+      "questions": [
+        "What are the most important celebrations in your country?",
+        "How have family celebrations changed compared with fifty years ago?",
+        "Why do some people spend so much money on weddings and parties?",
+        "Are young people as interested in traditional festivals as older people?",
+        "Do you think big companies have made festivals too commercial?",
+        "Should governments spend money on public celebrations? Why or why not?",
+        "What can people learn from the traditions of other countries?",
+        "Do you think traditional celebrations will survive in the future?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

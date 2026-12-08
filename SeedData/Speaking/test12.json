@@ -1,0 +1,76 @@
+{
+  "test": {
+    "title": "Speaking Test 12",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 12",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Emma",
+    "part1": {
+      "topics": [
+        {
+          "name": "Where you live",
+          "intro": "Let's talk about where you live.",
+          "questions": [
+            "Do you live in a house or an apartment?",
+            "What do you like about the area you live in?",
+            "Is it a good place for families with children? Why or why not?",
+            "Would you like to move somewhere else in the future?"
+          ]
+        },
+        {
+          "name": "Museums",
+          "intro": "Now let's talk about museums.",
+          "questions": [
+            "How often do you visit museums?",
+            "Did you go to museums with your school when you were a child?",
+            "What kind of museum do you find most interesting? Why?"
+          ]
+        },
+        {
+          "name": "Snacks",
+          "intro": "Let's move on to talk about snacks.",
+          "questions": [
+            "What snacks do you usually eat?",
+            "Do you prefer sweet or salty snacks? Why?",
+            "Did you eat the same snacks when you were younger?",
+            "Do you think snacks are bad for your health?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a person you know who is very good at their job.",
+      "points": [
+        "who this person is",
+        "what job they do",
+        "how you know them"
+      ],
+      "ending": "and explain why you think they are good at their job.",
+      "roundingOff": "Would you like to do the same job as this person?"
+    },
+    "part3": {
+      "theme": "work and careers",
+      "questions": [
+        "What jobs are most respected in your country?",
+        "Is it more important to enjoy your job or to earn a high salary?",
+        "How has the way people work changed in the last thirty years?",
+        "Do you think it is good for people to stay in the same job for many years?",
+        "Should schools do more to prepare young people for work?",
+        "Why do some people choose to start their own business?",
+        "What can employers do to keep their workers happy?",
+        "Which jobs do you think will disappear in the future? Why?"
+      ]
+    }
+  },
+  "questionGroups": []
+}
