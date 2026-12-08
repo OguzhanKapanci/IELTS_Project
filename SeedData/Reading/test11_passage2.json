@@ -1,0 +1,215 @@
+{
+  "test": {
+    "title": "Academic Reading Test 11",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "A Safe for the World's Seeds",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "On a remote island in the Arctic Ocean, roughly halfway between mainland Norway and the North Pole, a narrow concrete entrance projects from the side of a snow-covered mountain. Behind it, a tunnel more than a hundred metres long leads to three chambers cut deep into the rock. Together they form the Svalbard Global Seed Vault, which opened in 2008 and now holds well over a million samples of seeds from almost every country in the world. Its purpose is simple: to keep a back-up copy of the world's crop diversity, so that varieties lost elsewhere can be recovered."
+      },
+      {
+        "label": "B",
+        "text": "The idea of collecting and storing seeds is far older than the vault itself. In the early twentieth century, the Russian scientist Nikolai Vavilov travelled across five continents gathering the seeds of cultivated plants and their wild relatives, building up what was then the largest collection in the world at his institute in Leningrad. During the long siege of the city in the Second World War, the scientists who looked after the collection protected it from both soldiers and starving residents. Several of them died of hunger while surrounded by packets of rice, wheat and potatoes that they refused to eat. Their sacrifice is often recalled as an early example of the belief that seed collections are worth protecting whatever the cost."
+      },
+      {
+        "label": "C",
+        "text": "Today there are around 1,700 seed banks around the world, run by governments, universities and research organisations. Many of them, however, are vulnerable. Some have lost material through equipment failure, inadequate funding or simple mismanagement, while others have been damaged by floods, fires or armed conflict. Svalbard was designed to be the last line of defence against such losses. Its location was chosen with great care. The surrounding rock is permanently frozen, so that even if the electricity supply failed, the temperature inside would rise only slowly and would remain below freezing for many years. The vault is also built around 130 metres above sea level, high enough to stay dry even in the most extreme predictions of rising seas."
+      },
+      {
+        "label": "D",
+        "text": "Before seeds arrive at the vault, they must be prepared by the institutions that send them. Most are dried until they contain only a small percentage of water, then sealed in airtight foil packets and packed in boxes. Inside the vault, cooling equipment keeps the chambers at around minus eighteen degrees Celsius, a temperature at which the activity inside a seed slows down almost completely. Under these conditions, the seeds of many crops can remain capable of growing for decades, and some, it is estimated, for centuries. The boxes are never opened by staff at Svalbard. The institutions that deposit them keep ownership of their seeds, and only they can ask for them to be returned. Each sample is a duplicate of material held in the depositor's own collection, and storage is provided free of charge."
+      },
+      {
+        "label": "E",
+        "text": "Not every important plant can be protected in this way. The seeds of some species, including cocoa, coconut and many tropical fruit trees, are damaged by drying and die if they are frozen, so they cannot be stored in a conventional seed bank. Other crops, such as bananas and many varieties of potato, are usually grown from cuttings or tubers rather than seeds, because seeds would not reproduce the characteristics of the parent plant. These crops have to be conserved in other ways: as living plants in collections known as field gene banks, or as small pieces of tissue stored in liquid nitrogen, a technique that is effective but expensive and technically demanding."
+      },
+      {
+        "label": "F",
+        "text": "The vault has not been entirely free of problems. In the winter of 2016 to 2017, unusually high temperatures caused permafrost near the entrance to melt, and water flowed into the start of the access tunnel, where it froze. None of the seeds was affected, as the water did not come close to the storage chambers, but the incident attracted considerable attention, since a facility intended to survive a changing climate had itself been affected by warming. The Norwegian government responded by spending millions on improvements, including a new waterproof entrance tunnel and a separate building for the equipment that had previously been housed inside."
+      },
+      {
+        "label": "G",
+        "text": "The value of the vault was demonstrated in 2015, when it received its first request for a withdrawal. It came from an international agricultural research centre whose gene bank had been located near Aleppo in Syria, where the civil war had made it impossible to continue its work. Using the duplicates stored in the Arctic, the centre planted the seeds at new sites in Morocco and Lebanon, harvested fresh seeds and later sent new copies back to Svalbard. For supporters, this was proof that the vault works as a kind of insurance policy. Critics accept its usefulness but point out that seeds in a freezer cannot adapt to new pests and changing conditions in the way that crops grown by farmers do. Conserving diversity in fields, they argue, is just as important as keeping it frozen in a mountain."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 14,
+      "endNumber": 17,
+      "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. NB You may use any letter more than once.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "an example of people protecting a seed collection at great personal cost",
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "text": "a description of how seeds are prepared before being stored",
+          "answer": "D"
+        },
+        {
+          "number": 16,
+          "text": "an explanation of why certain plants cannot be kept as frozen seeds",
+          "answer": "E"
+        },
+        {
+          "number": 17,
+          "text": "a reference to damage to a facility caused by unusual weather",
+          "answer": "F"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 18,
+      "endNumber": 19,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "The surrounding ground stays frozen all year."
+        },
+        {
+          "key": "B",
+          "text": "It is close to major research institutions."
+        },
+        {
+          "key": "C",
+          "text": "It is unlikely to be affected by rising sea levels."
+        },
+        {
+          "key": "D",
+          "text": "Building costs on the island were low."
+        },
+        {
+          "key": "E",
+          "text": "It is easy for depositors to reach."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 18,
+          "text": "Which TWO advantages of the vault's location are mentioned in the passage?",
+          "answer": "A"
+        },
+        {
+          "number": 19,
+          "text": "Which TWO advantages of the vault's location are mentioned in the passage?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 20,
+      "endNumber": 21,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Depositors remain the owners of their seeds."
+        },
+        {
+          "key": "B",
+          "text": "Staff at the vault test the seeds regularly."
+        },
+        {
+          "key": "C",
+          "text": "Each sample is a copy of seeds kept elsewhere."
+        },
+        {
+          "key": "D",
+          "text": "Seeds may be given to any country that requests them."
+        },
+        {
+          "key": "E",
+          "text": "Depositors pay an annual fee for storage."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 20,
+          "text": "Which TWO statements about the seeds stored in the vault are true?",
+          "answer": "A"
+        },
+        {
+          "number": 21,
+          "text": "Which TWO statements about the seeds stored in the vault are true?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 22,
+      "endNumber": 26,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 22,
+          "text": "In 2015, a research centre that had been forced to stop its work by the ________ in Syria asked for its seeds to be returned.",
+          "answer": "war",
+          "acceptedAnswers": [
+            "war",
+            "civil war"
+          ]
+        },
+        {
+          "number": 23,
+          "text": "The seeds were planted in Morocco and ________, and new copies were later sent back to the vault.",
+          "answer": "Lebanon"
+        },
+        {
+          "number": 24,
+          "text": "Supporters saw the episode as evidence that the vault acts like an ________ policy.",
+          "answer": "insurance"
+        },
+        {
+          "number": 25,
+          "text": "Critics, however, note that frozen seeds cannot ________ to new pests or conditions ...",
+          "answer": "adapt"
+        },
+        {
+          "number": 26,
+          "text": "... and believe that protecting diversity in farmers' ________ matters just as much.",
+          "answer": "fields",
+          "acceptedAnswers": [
+            "fields",
+            "field"
+          ]
+        }
+      ]
+    }
+  ]
+}

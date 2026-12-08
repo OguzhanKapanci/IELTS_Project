@@ -84,36 +84,6 @@
                 }
             </div>
 
-            @if (f.Strengths.Count > 0 || f.Weaknesses?.Count > 0)
-            {
-                <div class="w-lists">
-                    @if (f.Strengths.Count > 0)
-                    {
-                        <div>
-                            <h3>Güçlü yönlerin</h3>
-                            <ul>
-                                @foreach (var s in f.Strengths)
-                                {
-                                    <li>@s</li>
-                                }
-                            </ul>
-                        </div>
-                    }
-                    @if (f.Weaknesses?.Count > 0)
-                    {
-                        <div>
-                            <h3>Geliştirmen gerekenler</h3>
-                            <ul>
-                                @foreach (var s in f.Weaknesses)
-                                {
-                                    <li>@s</li>
-                                }
-                            </ul>
-                        </div>
-                    }
-                </div>
-            }
-
             @if (partNumbers.Count > 0)
             {
                 <h3 class="w-subhead">Bölüm bölüm</h3>
@@ -162,89 +132,6 @@
                 }
             }
 
-            @if (f.ModelAnswers?.Count > 0)
-            {
-                <h3 class="w-subhead">Örnek cevap</h3>
-                <p class="muted sp-section-intro">En zayıf cevabının, kendi fikirlerinle daha üst seviyede nasıl söylenebileceği.</p>
-                <div class="sp-models">
-                    @foreach (var m in f.ModelAnswers)
-                    {
-                        <article class="sp-model">
-                            <p class="sp-model-q"><span>Part @m.Part</span> @m.Question</p>
-                            @if (!string.IsNullOrWhiteSpace(m.Original))
-                            {
-                                <p class="sp-model-label">Senin cevabın</p>
-                                <p class="sp-model-original">@m.Original</p>
-                            }
-                            <p class="sp-model-label">Daha güçlü hali</p>
-                            <p class="sp-model-improved" lang="en">@m.Improved</p>
-                            @if (!string.IsNullOrWhiteSpace(m.Note))
-                            {
-                                <p class="sp-model-note">@m.Note</p>
-                            }
-                        </article>
-                    }
-                </div>
-            }
-
-            @if (f.GoodPhrases?.Count > 0 || f.Upgrades?.Count > 0 || f.RepeatedPhrases?.Count > 0)
-            {
-                <h3 class="w-subhead">Kelimelerin</h3>
-                <div class="sp-words">
-                    @if (f.GoodPhrases?.Count > 0)
-                    {
-                        <section class="sp-word-box is-good">
-                            <p class="sp-part-label">İyi kullandığın ifadeler</p>
-                            <ul>
-                                @foreach (var g in f.GoodPhrases)
-                                {
-                                    <li><strong lang="en">@g.Phrase</strong><span>@g.Note</span></li>
-                                }
-                            </ul>
-                        </section>
-                    }
-                    @if (f.Upgrades?.Count > 0)
-                    {
-                        <section class="sp-word-box">
-                            <p class="sp-part-label">Kelimeni yükselt</p>
-                            <ul>
-                                @foreach (var u in f.Upgrades)
-                                {
-                                    <li><strong lang="en"><s>@u.Used</s> &rarr; @u.Better</strong><span>@u.Note</span></li>
-                                }
-                            </ul>
-                        </section>
-                    }
-                    @if (f.RepeatedPhrases?.Count > 0)
-                    {
-                        <section class="sp-word-box is-warn">
-                            <p class="sp-part-label">Çok tekrar ettiklerin</p>
-                            <ul>
-                                @foreach (var r in f.RepeatedPhrases)
-                                {
-                                    <li><strong lang="en">@r.Phrase</strong><span>@r.Advice</span></li>
-                                }
-                            </ul>
-                        </section>
-                    }
-                </div>
-            }
-
-            @if (f.Corrections.Count > 0)
-            {
-                <h3 class="w-subhead">Düzeltmeler</h3>
-                <ul class="w-corrections">
-                    @foreach (var c in f.Corrections)
-                    {
-                        <li>
-                            <p class="w-original"><span class="visually-hidden">Senin söylediğin: </span>@c.Original</p>
-                            <p class="w-corrected"><span class="visually-hidden">Düzeltilmiş: </span>@c.Corrected</p>
-                            <p class="w-explain">@c.Explanation</p>
-                        </li>
-                    }
-                </ul>
-            }
-
             @if (!string.IsNullOrWhiteSpace(f.Conclusion) || f.Improvements.Count > 0)
             {
                 <div class="sp-conclusion">
@@ -263,7 +150,23 @@
                             }
                         </ul>
                     }
+                    <p class="sp-conclusion-links">Yeni kelimeler için: <a asp-controller="Vocabulary" asp-action="Topics">Speaking konuları</a> · <a asp-controller="Vocabulary" asp-action="Words">Kelime listeleri</a></p>
                 </div>
+            }
+
+            @if (f.Corrections.Count > 0)
+            {
+                <h3 class="w-subhead">Düzeltmeler</h3>
+                <ul class="w-corrections">
+                    @foreach (var c in f.Corrections)
+                    {
+                        <li>
+                            <p class="w-original"><span class="visually-hidden">Senin söylediğin: </span>@c.Original</p>
+                            <p class="w-corrected"><span class="visually-hidden">Düzeltilmiş: </span>@c.Corrected</p>
+                            <p class="w-explain">@c.Explanation</p>
+                        </li>
+                    }
+                </ul>
             }
         </section>
     }

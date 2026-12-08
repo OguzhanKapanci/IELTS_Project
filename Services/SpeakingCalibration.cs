@@ -57,16 +57,6 @@ namespace IELTS_Project.Services
                         Console.WriteLine($"   Özet: {f.Summary}");
                         Console.WriteLine($"   Sonuç: {f.Conclusion}");
                         foreach (var i in f.Improvements) Console.WriteLine($"   > {i}");
-                        foreach (var m in f.ModelAnswers ?? new())
-                        {
-                            Console.WriteLine($"   ÖRNEK P{m.Part} [{m.Question}]");
-                            Console.WriteLine($"      önce: {m.Original}");
-                            Console.WriteLine($"      sonra: {m.Improved}");
-                            Console.WriteLine($"      not: {m.Note}");
-                        }
-                        foreach (var g in f.GoodPhrases ?? new()) Console.WriteLine($"   İYİ: {g.Phrase} - {g.Note}");
-                        foreach (var u in f.Upgrades ?? new()) Console.WriteLine($"   YÜKSELT: {u.Used} -> {u.Better} - {u.Note}");
-                        foreach (var r in f.RepeatedPhrases ?? new()) Console.WriteLine($"   TEKRAR: {r.Phrase} - {r.Advice}");
                     }
                     Console.WriteLine();
                 }

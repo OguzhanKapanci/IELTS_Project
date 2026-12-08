@@ -1,0 +1,125 @@
+{
+  "test": {
+    "title": "Listening Test 11",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "ranger": { "name": "Ranger", "voice": "bf_alice", "lang": "en-gb" }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 2,
+    "title": "A welcome talk at Hartley Country Park",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test11/part2.mp3"
+  },
+  "script": [
+    { "narrator": "Part 2. You will hear a ranger welcoming a group of visitors to a country park. First, you have some time to look at questions 11 to 14." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 11 to 14." },
+    { "pause": 1.5 },
+    { "s": "ranger", "text": "Good morning, everyone, and welcome to Hartley Country Park. My name's Helen, and I'm one of the rangers here. Before you set off to explore, I'd like to tell you a little about the park and what you can see today." },
+    { "s": "ranger", "text": "First, a bit of history. Many people assume the park was once the grounds of a large country house, and it's true there was a house here, but it was quite small. Most of the land was actually used for quarrying stone until the nineteen-sixties. When the quarry closed, the local council bought the site, and it was opened to the public as a park in nineteen seventy-four.", "q": [11] },
+    { "s": "ranger", "text": "Today the park covers about two hundred hectares, and it's looked after by a team of six full-time rangers. We couldn't manage without our volunteers, though. There are around eighty of them, and they do everything from repairing paths to counting birds. Most of them come for one day a week, and we're always looking for more, so do ask at the visitor centre if you're interested. You don't need any experience, because we provide all the training.", "q": [12] },
+    { "s": "ranger", "text": "Now, a few practical points. Entry to the park is free, but there's a charge for the car park, which pays for most of our conservation work. Please keep your ticket on the dashboard where it can be seen. We've had a problem recently with people leaving cars in the field next to the entrance, which isn't part of the car park at all, and the farmer who owns it isn't very happy about it, so please don't park there.", "q": [13] },
+    { "s": "ranger", "text": "And one more thing. A lot of visitors ask us about feeding the ducks on the lake. We used to sell bags of special food at the visitor centre, but we've stopped doing that. The real problem is that people were throwing in far too much, and the food that wasn't eaten was polluting the water. So we're asking visitors not to feed the birds at all, I'm afraid.", "q": [14] },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 15 to 20." },
+    { "pause": 1.5 },
+    { "s": "ranger", "text": "Right, let me tell you about the different areas of the park. If you look at the map in your leaflet, you'll see the visitor centre right in the middle. As well as the shop and the toilets, it's where you'll find our new café, which only opened this spring. It's been very popular, and the cakes are all made locally.", "q": [15] },
+    { "s": "ranger", "text": "To the north of the visitor centre is the lake. It's an excellent place to see birds, especially in winter, and there's a wooden hide on the eastern shore where you can watch them without disturbing them. You might also see people on the water, but please note that you can't just turn up and hire a boat. The boats are only available to groups who've reserved them in advance, usually schools and youth clubs.", "q": [16] },
+    { "s": "ranger", "text": "West of the lake is the woodland trail. It's about three kilometres long and it's quite steep in places, so it isn't suitable for wheelchairs or pushchairs. It is, however, the only part of the park where dogs must be kept on a lead at all times, because of the deer that live in the woods.", "q": [17] },
+    { "s": "ranger", "text": "If you need a route that's easier underfoot, I'd recommend the walled garden, to the south of the visitor centre. The paths there were all relaid last year with a smooth surface, so they're perfect for wheelchairs, and there are plenty of benches. In summer it's full of flowers, and it's a lovely quiet place to sit.", "q": [18] },
+    { "s": "ranger", "text": "Next to the garden is the adventure playground. It's designed for children up to the age of twelve, and it's always busy at weekends. I'm sorry to say that the zip wire, which is the most popular attraction, is closed at the moment while it's being repaired. We expect it to reopen by the end of the month.", "q": [19] },
+    { "s": "ranger", "text": "Finally, in the far south-east corner of the park, you'll find the old quarry itself. It's now a nature reserve, and it's home to some very rare plants. To protect them, visitors can only go in as part of a guided walk. These walks are led by one of the rangers every Sunday afternoon, and they're free, but numbers are limited, so it's a good idea to put your name down at the visitor centre.", "q": [20] },
+    { "s": "ranger", "text": "OK, that's everything from me. Enjoy your visit, and do come and find one of us if you have any questions." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2." },
+    { "pause": 30 }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "layout": { "title": "Hartley Country Park" },
+      "questions": [
+        {
+          "number": 11,
+          "text": "What was most of the park's land used for in the past?",
+          "answer": "C",
+          "options": [
+            { "key": "A", "text": "the gardens of a large house" },
+            { "key": "B", "text": "farming" },
+            { "key": "C", "text": "taking stone from the ground" }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "What does the speaker say about the park's volunteers?",
+          "answer": "B",
+          "options": [
+            { "key": "A", "text": "They must have some previous experience." },
+            { "key": "B", "text": "They are given training by the park." },
+            { "key": "C", "text": "They work there several days a week." }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Visitors are asked not to",
+          "answer": "A",
+          "options": [
+            { "key": "A", "text": "leave their cars in the field by the entrance." },
+            { "key": "B", "text": "park without buying a ticket." },
+            { "key": "C", "text": "arrive before the car park opens." }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "Why has the park stopped selling food for the ducks?",
+          "answer": "B",
+          "options": [
+            { "key": "A", "text": "The food was making the birds ill." },
+            { "key": "B", "text": "Uneaten food was harming the lake." },
+            { "key": "C", "text": "There were too many ducks on the lake." }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 15,
+      "endNumber": 20,
+      "instructions": "What information does the speaker give about each of the following places in the park? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
+      "layout": { "boxTitle": "Information", "title": "Places in the park" },
+      "optionList": [
+        { "key": "A", "text": "must be booked beforehand" },
+        { "key": "B", "text": "has a facility that opened recently" },
+        { "key": "C", "text": "can only be visited with a guide" },
+        { "key": "D", "text": "has an entrance fee" },
+        { "key": "E", "text": "dogs must be controlled" },
+        { "key": "F", "text": "part of it is temporarily unavailable" },
+        { "key": "G", "text": "suitable for wheelchair users" },
+        { "key": "H", "text": "closed in winter" }
+      ],
+      "questions": [
+        { "number": 15, "text": "visitor centre", "answer": "B" },
+        { "number": 16, "text": "lake", "answer": "A" },
+        { "number": 17, "text": "woodland trail", "answer": "E" },
+        { "number": 18, "text": "walled garden", "answer": "G" },
+        { "number": 19, "text": "adventure playground", "answer": "F" },
+        { "number": 20, "text": "old quarry", "answer": "C" }
+      ]
+    }
+  ]
+}

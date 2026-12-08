@@ -11,11 +11,13 @@ namespace IELTS_Project.Services
     {
         private readonly HttpClient _http;
         private readonly IConfiguration _config;
+        private readonly ILogger<OpenAIClient> _logger;
 
-        public OpenAIClient(HttpClient http, IConfiguration config)
+        public OpenAIClient(HttpClient http, IConfiguration config, ILogger<OpenAIClient> logger)
         {
             _http = http;
             _config = config;
+            _logger = logger;
         }
 
         private string ApiKey
@@ -56,7 +58,28 @@ namespace IELTS_Project.Services
             };
 
             var json = await PostJsonAsync("v1/responses", body, ct);
+            LogUsage(schemaName, json);
             return ReadOutputText(json);
+        }
+
+        // Her değerlendirmenin token kullanımı loga yazılır (maliyeti ölçmek için)
+        private void LogUsage(string schemaName, string json)
+        {
+            try
+            {
+                using var doc = JsonDocument.Parse(json);
+                if (!doc.RootElement.TryGetProperty("usage", out var u)) return;
+                static int Get(JsonElement e, string a, string? b = null)
+                {
+                    if (!e.TryGetProperty(a, out var v)) return 0;
+                    if (b == null) return v.ValueKind == JsonValueKind.Number ? v.GetInt32() : 0;
+                    return v.ValueKind == JsonValueKind.Object && v.TryGetProperty(b, out var w) && w.ValueKind == JsonValueKind.Number ? w.GetInt32() : 0;
+                }
+                _logger.LogInformation("OpenAI kullanımı ({Schema}): girdi {Input} (önbellekten {Cached}), çıktı {Output} (düşünme {Reasoning})",
+                    schemaName, Get(u, "input_tokens"), Get(u, "input_tokens_details", "cached_tokens"),
+                    Get(u, "output_tokens"), Get(u, "output_tokens_details", "reasoning_tokens"));
+            }
+            catch (JsonException) { }
         }
 
         // Ham /v1/responses yanıtında metin: output[] -> type "message" -> content[] -> type "output_text" -> text

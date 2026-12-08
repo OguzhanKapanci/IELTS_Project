@@ -1,0 +1,27 @@
+{
+  "test": {
+    "title": "Writing Test 12",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 2,
+    "title": "Writing Task 2",
+    "estimatedMinutes": 40,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 250,
+    "suggestedMinutes": 40,
+    "prompt": [
+      "Some people think that the number of tourists allowed to visit remote natural areas, such as mountains, forests and islands, should be strictly limited. Others believe that everyone should have the right to visit these places.",
+      "Discuss both these views and give your own opinion.",
+      "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+    ],
+    "chart": null
+  },
+  "questionGroups": []
+}

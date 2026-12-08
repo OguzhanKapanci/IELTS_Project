@@ -12,8 +12,9 @@
     bool IsChoiceList(QuestionType t) => t is QuestionType.TrueFalseNotGiven or QuestionType.YesNoNotGiven;
 
     // Boşluğa yerleşen cevap kutusu; gerçek sınavdaki gibi soru numarası kutunun önünde durur
+    // autocomplete="ielts-answer": tarayıcının "Name:", "address" gibi yazılara bakıp kayıtlı ad/adres önermesini engeller
     string BlankInput(QuestionVm q) =>
-        $"<span class=\"q-num q-num-inline\">{q.Number}</span><input type=\"text\" id=\"q{q.Number}\" name=\"answers[{q.Id}]\" class=\"q-input\" data-number=\"{q.Number}\" maxlength=\"60\" spellcheck=\"false\" aria-label=\"Question {q.Number}\" />";
+        $"<span class=\"q-num q-num-inline\">{q.Number}</span><input type=\"text\" id=\"q{q.Number}\" name=\"answers[{q.Id}]\" class=\"q-input\" data-number=\"{q.Number}\" maxlength=\"60\" spellcheck=\"false\" autocomplete=\"ielts-answer\" autocapitalize=\"off\" autocorrect=\"off\" data-lpignore=\"true\" data-1p-ignore aria-label=\"Question {q.Number}\" />";
 
     // "Name: Peter ________" -> "Name: Peter [1 ____]" (metin HTML olarak kodlanır, sadece kutu ham HTML)
     IHtmlContent WithBlank(QuestionVm q)
@@ -249,7 +250,7 @@
                 else
                 {
                     var parts = SplitBlank(q.Text);
-                    var input = $"<input type=\"text\" id=\"{inputId}\" name=\"{name}\" class=\"q-input\" data-number=\"{q.Number}\" maxlength=\"60\" spellcheck=\"false\" aria-label=\"Question {q.Number}\" />";
+                    var input = $"<input type=\"text\" id=\"{inputId}\" name=\"{name}\" class=\"q-input\" data-number=\"{q.Number}\" maxlength=\"60\" spellcheck=\"false\" autocomplete=\"ielts-answer\" autocapitalize=\"off\" autocorrect=\"off\" data-lpignore=\"true\" data-1p-ignore aria-label=\"Question {q.Number}\" />";
 
                     <div class="q-body">
                         @if (parts.Length == 2)

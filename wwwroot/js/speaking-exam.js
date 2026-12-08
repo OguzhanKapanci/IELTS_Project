@@ -1,13 +1,16 @@
 // Speaking canlı sınav.
-// Sınavı bu sayfa yönetir; yapay zekâ sadece görevlinin sesidir (her cümleyi "[EXAMINER NOTE] Say exactly ..." ile alır).
+// Sınavı bu sayfa yönetir. Görevlinin cümleleri önceden seslendirilmiş dosyalardan çalınır (script.clips);
+// dosyası olmayan cümleyi canlı model okur ("[EXAMINER NOTE] Say exactly ..."). Canlı bağlantı adayı dinler ve yazıya döker.
+//   - Görevli konuşurken mikrofon kapalıdır: hoparlörden çıkan görevli sesi adayın cevabı sanılmaz.
 //   - Başlamadan önce mikrofon testi: aday konuşup sesinin geldiği görülmeden "Sınava gir" açılmaz.
 //   - Sorular senaryodan sırayla sorulur (data-script): Part 1, Part 2 (kart, 1 dk hazırlık, en fazla 2 dk konuşma,
 //     gerekirse tek kapanış sorusu), Part 3, kapanış.
-//   - Aday sustuğunda (konuşma algılama) ya da "Cevabım bitti"ye basınca sıradaki soruya geçilir.
+//   - Aday 3 sn sustuğunda (konuşma algılama) ya da "Cevabım bitti"ye basınca sıradaki soruya geçilir.
 //   - Cevap süresi üst sınırı: Part 1'de 35, Part 3'te 45 sn (ölçü süre değil cümle sayısı ve doluluğu); aşılırsa görevli kibarca sözü keser.
 //   - Part 2: aday 1:46'dan önce bitirirse bir kapanış sorusu sorulur; konuşma + kapanış cevabı en fazla 2:10.
 //     2 dakika dolarsa ya da aday 1:46 ve üstü konuştuysa ek soru sorulmaz.
-//   - "Tekrar eder misiniz?" isteğinde soru bir kez tekrarlanır; Türkçe kısa cevapta İngilizce cevap istenir.
+//   - "Tekrar eder misiniz?" isteğinde soru iki kez tekrarlanır; üçüncü istekte sıradaki soruya geçilir.
+//   - Türkçe sözler cevap sayılmaz (yazıya dökmede [non-English]); görevli buna bir şey demez.
 // Bitince konuşma dökümü ve cevap süreleri sunucuya gönderilir ve puanlanır.
 (function () {
     'use strict';
@@ -29,7 +32,8 @@
         part2MinTalk: 30,       // bundan önce kısa sessizlik "bitti" sayılmaz
         part2SilenceEnd: 8,     // Part 2'de bu kadar sessizlik = aday bitirdi
         noAnswerTimeout: 15,    // soru sonrası hiç konuşmazsa sıradakine geç
-        endOfAnswerPause: 1.2,  // aday sustuktan sonra bu kadar bekle (devam ederse geçme)
+        stuckSilence: 6,        // yedek: konuşma algılama "sustu" demese de mikrofon bu kadar (sn) sessizse cevap bitti say
+        endOfAnswerPause: 3,    // aday sustuktan sonra bu kadar (sn) sessizlik olunca geç; nefes alıp devam ederse geçme
         voiceLevel: 0.15,       // mikrofon testi: bu seviyenin üstü "ses var"
         voiceNeededMs: 600,     // mikrofon testi: toplam bu kadar ses duyulunca başarılı
         voiceTestMs: 8000,      // mikrofon testi: bu sürede ses gelmezse başarısız
@@ -38,10 +42,14 @@
         maxTotal: Number(app.dataset.maxSeconds) || 1080
     };
 
-    const ACKS = ['Thank you.', 'OK.', 'Right.', 'Thank you.'];
+    // Görevlinin kalıp cümleleri sunucudan gelir (hazır ses dosyaları da aynı metinlerle üretilir)
+    const PH = script.phrases;
+    const ACKS = PH.acks;
     // Süre aşılınca sözü kesme cümleleri (sırayla, aynı cümle art arda tekrarlanmasın)
-    const INTERRUPTS = ["Thank you, that's fine.", 'OK, thank you.', 'Right, thank you.'];
+    const INTERRUPTS = PH.interrupts;
     let interruptIndex = 0;
+    // Metin -> hazır ses dosyası (bu denemenin görevlisinin sesiyle)
+    const CLIPS = script.clips || {};
 
     const $ = id => document.getElementById(id);
     const ui = {
@@ -63,14 +71,25 @@
     let state = 'idle';
     let part = 1, p1 = 0, p3 = 0, ackIndex = 0;
     let current = null;                 // { text, cap } şu an cevaplanan soru
-    let repeated = false, askedEnglish = false;
-    let notAnswered = false;            // ikinci kez tekrar istendi: görevli sıradakine geçer, süre ortalamaya girmez
+    let repeats = 0;                    // bu soru için kaç kez tekrar istendi (en fazla 2 kez tekrarlanır)
+    // Yazıya dökme modelinin kendi talimatını geri yazdığı satırlar
+    const PROMPT_ECHO_RE = /transcribe (the|only)|exactly as spoken|\[non-english\] (for|instead)|turkish learner of english|keep (place )?names|an english speaking exam/i;
+    const REPEAT_RE = /\b(repeat|again|pardon|didn'?t (understand|catch|get)|don'?t (understand|get it)|one more time|say that|last word|what does .+ mean)\b/i;
+    let notAnswered = false;            // üçüncü kez tekrar istendi: görevli sıradakine geçer, süre ortalamaya girmez
     let afterExaminer = null;           // görevli konuşmayı bitirince çalışacak adım
     let testStartedAt = 0, partStartedAt = 0, prepStartedAt = 0;
     let listenSince = 0, answerStartedAt = 0, gotAnswer = false;
     let talkStartedAt = 0;
     let examinerSpeaking = false, candidateSpeaking = false, lastSilenceAt = 0;
+    // Konuşma algılama "sustu" sinyalini adayın gerçekten sustuğu andan biraz sonra gönderir.
+    // Olaylardaki ses zamanı (audio_*_ms, oturumun başından beri) ile saatimiz arasındaki fark: gerçek susma anını hesaplamak için
+    let audioClockOffset = null;
+    let speechStartMs = 0, lastUtteranceMs = 0;   // son konuşma parçasının uzunluğu (ses zamanıyla)
+    let vadSilenceAt = 0;               // konuşma algılamanın bildirdiği susma anı (temkinli tahmin)
+    let lastLoudAt = 0;                 // cevap sırasında mikrofonda son ses duyulan an (yedek kontrol)
     let advanceTimer = 0, prepTimer = 0, tickTimer = 0, examinerSince = 0, voiceTimer = 0;
+    let examinerMax = 45;               // görevlinin "bitti" sinyali gelmezse en fazla bu kadar (sn) beklenir
+    let speakSeq = 0, localSeq = 0;
     // Dinleme bittikten hemen sonra gelen kayıtlar (düğme / süre sınırı ile bitirilen cevap) da adaya ait sayılır
     let listenEndedAt = 0, listenPart = 1;
     let finishing = false;
@@ -79,6 +98,9 @@
 
     // Cevap süreleri (puanlamada kısa cevap kesintisi ve sonuç sayfası için)
     const timing = { answers: [], part2TalkSeconds: null, part2FollowUp: false, part2FollowUpSeconds: null, part2Pauses: 0 };
+    // OpenAI kullanımı (token): sınavın maliyetini ölçmek için sonuçla birlikte kaydedilir
+    const usage = { responses: 0, realtimeInput: 0, realtimeCachedInput: 0, realtimeAudioInput: 0, realtimeOutput: 0, realtimeAudioOutput: 0, transcriptionInput: 0, transcriptionOutput: 0 };
+    timing.usage = usage;
 
     // Döküm: item_id -> { seq, role, part, text }
     const items = new Map();
@@ -119,8 +141,49 @@
         ui.cardTimerValue.textContent = fmt(seconds);
     }
 
-    // Görevliye bir cümle söylet; bitince next() çalışır
-    function speak(text, next) {
+    // ---------- Görevlinin hazır sesleri ----------
+    // Sayfa açılınca bu denemenin ses dosyaları arka planda indirilir; sınavda beklemeden çalınır.
+    const clipAudio = new Audio();
+    clipAudio.preload = 'auto';
+    const clipBlobs = new Map();        // adres -> Promise<blob adresi>
+    function loadClip(url) {
+        if (!clipBlobs.has(url)) {
+            clipBlobs.set(url, fetch(url)
+                .then(r => { if (!r.ok) throw new Error(r.status); return r.blob(); })
+                .then(b => URL.createObjectURL(b))
+                .catch(() => url));     // indirilemezse doğrudan adresten çalmayı dene
+        }
+        return clipBlobs.get(url);
+    }
+    Object.values(CLIPS).forEach(loadClip);
+
+    // iPhone/iPad: ses ancak kullanıcı dokunduktan sonra çalabilir. "Sınava gir"e basılınca oynatıcıyı aç.
+    function unlockClipAudio() {
+        clipAudio.muted = true;
+        clipAudio.src = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';
+        clipAudio.play().then(() => { clipAudio.pause(); clipAudio.muted = false; }).catch(() => { clipAudio.muted = false; });
+    }
+
+    function playClip(url) {
+        return loadClip(url).then(src => new Promise((resolve, reject) => {
+            clipAudio.onended = () => resolve();
+            clipAudio.onerror = () => reject(new Error('clip'));
+            clipAudio.muted = false;
+            clipAudio.src = src;
+            clipAudio.play().catch(reject);
+        }));
+    }
+
+    function stopClip() {
+        clipAudio.onended = clipAudio.onerror = null;
+        try { clipAudio.pause(); } catch { }
+    }
+
+    // Görevliye bir cümle söylet; bitince next() çalışır.
+    // segments: sırayla söylenecek parçalar (örn. ["Thank you.", "soru"]); her parçanın hazır ses dosyası varsa o çalınır.
+    function speak(segments, next) {
+        segments = (Array.isArray(segments) ? segments : [segments]).map(t => (t || '').trim()).filter(Boolean);
+        const text = segments.join(' ');
         clearTimeout(advanceTimer);
         markListenEnd();
         state = 'examiner';
@@ -132,8 +195,45 @@
         ui.doneBtn.hidden = true;
         ui.answerInfo.hidden = true;
         setExaminer('speaking', 'Konuşuyor…');
-        send({ type: 'conversation.item.create', item: { type: 'message', role: 'user', content: [{ type: 'input_text', text: '[EXAMINER NOTE] Say exactly: "' + text + '"' }] } });
-        send({ type: 'response.create' });
+        const mySeq = ++speakSeq;
+        examinerMax = 45;
+
+        const urls = segments.map(t => CLIPS[t]);
+        if (urls.length && urls.every(Boolean)) {
+            // Hazır ses: dökümde görevlinin cümlesi olarak yazılır; canlı model hiç konuşmaz (maliyet yok)
+            const entry = registerItem('clip-' + (++localSeq), 'examiner');
+            entry.text = text;
+            examinerMax = 120;          // uzun konu kartı da sığsın; çalma bitince zaten geçilir
+            (async () => {
+                for (const url of urls) {
+                    if (mySeq !== speakSeq || finishing) return;
+                    await playClip(url);
+                }
+                await new Promise(r => setTimeout(r, 200));   // hoparlördeki son yankı sönsün, sonra mikrofon açılsın
+                if (mySeq === speakSeq && state === 'examiner') examinerFinished();
+            })().catch(() => {
+                // Çalınamadı (dosya bozuk, tarayıcı engelledi): aynı cümleyi canlı model okusun
+                if (mySeq !== speakSeq || state !== 'examiner') return;
+                entry.ignored = true;
+                speakLive(text);
+            });
+            return;
+        }
+        speakLive(text);
+    }
+
+    function speakLive(text) {
+        examinerMax = 45;
+        examinerSince = now();
+        // Konuşmanın dışında (conversation: none) yanıt: model önceki bütün sesleri her seferinde yeniden okumaz.
+        // Görevli zaten sadece verilen cümleyi okuyor; geçmişe ihtiyacı yok, maliyet de sınav boyunca katlanarak artmaz.
+        send({
+            type: 'response.create',
+            response: {
+                conversation: 'none',
+                input: [{ type: 'message', role: 'user', content: [{ type: 'input_text', text: '[EXAMINER NOTE] Say exactly: "' + text + '"' }] }]
+            }
+        });
     }
 
     // Aday dinlenirken çağrılırsa: dinlemenin bittiği anı ve o anki bölümü sakla.
@@ -164,9 +264,8 @@
     // ---------- Senaryo akışı ----------
     function ask(step, prefix) {
         current = step;
-        repeated = false;
-        askedEnglish = false;
-        speak((prefix ? prefix + ' ' : '') + step.text, startAnswering);
+        repeats = 0;
+        speak([prefix, step.text], startAnswering);
     }
 
     function startAnswering() {
@@ -177,6 +276,7 @@
         notAnswered = false;
         pauses = 0;
         quietSince = 0;
+        lastLoudAt = 0;
         ui.doneBtn.hidden = false;
         ui.answerCap.textContent = fmt(current.cap);
         setExaminer('listening', 'Seni dinliyor');
@@ -189,7 +289,9 @@
         recordAnswer(interrupted);
         markListenEnd();                        // bölüm değişmeden önce
         // Teşekkür sözü sadece gerçekten söylenecekse seçilir (açılış cümlesinde sıra harcanmasın)
-        const prefix = () => interrupted ? INTERRUPTS[interruptIndex++ % INTERRUPTS.length] : ack();
+        // İkinci kez anlaşılmayan soru: gerçek sınavdaki gibi "geçelim" denir, cevap verilmiş gibi teşekkür edilmez
+        const prefix = () => interrupted ? INTERRUPTS[interruptIndex++ % INTERRUPTS.length]
+            : notAnswered ? PH.moveOn : ack();
 
         if (part === 1) {
             if (p1 === 0) {
@@ -217,7 +319,7 @@
         ui.cueCard.hidden = false;
         ui.cardStatus.textContent = 'Görevli konu kartını okuyor.';
         ui.hint.textContent = 'Konu kartını oku. Görevli kartı okuduktan sonra 1 dakikalık hazırlık süren başlayacak.';
-        speak(prefix + ' ' + script.part2Intro, startPreparation);
+        speak([prefix, script.part2Intro], startPreparation);
     }
 
     // Hazırlık süresi görevli kartı okumayı bitirince başlar ve ekranda geri sayar
@@ -269,13 +371,13 @@
 
         // 2 dakika doldu ya da aday 1:46 ve üstü konuştu: ek soru yok
         if (reason === 'time' || talked >= CFG.part2FollowUpFrom) {
-            startPart3('Thank you.');
+            startPart3(PH.thanks);
             return;
         }
         // Tek kapanış sorusu; cevabı da dahil Part 2 toplamı en fazla 2:10
         timing.part2FollowUp = true;
         const cap = Math.max(15, Math.round(CFG.part2WithFollowUp - talked));
-        ask({ text: script.part2Rounding.text, cap }, 'Thank you.');
+        ask({ text: script.part2Rounding.text, cap }, PH.thanks);
     }
 
     function startPart3(prefix) {
@@ -290,15 +392,41 @@
 
     function endTest(prefix) {
         part = 3;
-        speak(prefix + ' ' + script.closing, () => setTimeout(finish, 600));
+        speak([prefix, script.closing], () => setTimeout(finish, 600));
     }
 
     // Aday cevabını bitirdi mi? Kısa bir bekleme: tekrar konuşmaya başlarsa geçme
-    function scheduleAdvance() {
+    // Bekleme adayın sustuğu andan sayılır (yazıya dökmenin gecikmesi bekleme süresine eklenmez).
+    // quick: üçüncü tekrar isteğinden sonra beklemeden geç
+    // Sayaç adayın sustuğu anda başlar (yazıya dökmeyi beklemez). Süre dolduğunda son sözün yazısı
+    // henüz gelmediyse onu bekler (tekrar isteği mi, cevap mı bilmek için); yazı gelince hemen karar verilir.
+    function scheduleAdvance(quick) {
         clearTimeout(advanceTimer);
+        const silentFor = lastSilenceAt ? now() - lastSilenceAt : 0;
+        const wait = quick ? 400 : Math.max(150, CFG.endOfAnswerPause * 1000 - silentFor);
         advanceTimer = setTimeout(() => {
-            if (state === 'answering' && !candidateSpeaking) next(false);
-        }, CFG.endOfAnswerPause * 1000);
+            if (state !== 'answering' || candidateSpeaking) return;
+            // Sessizlik başladıktan sonra mikrofonda yeniden ses var: aday duraklayıp devam ediyor olabilir.
+            // Mikrofon tahminini bırak, konuşma algılamanın (daha geç) susma anına göre yeniden bekle.
+            if (lastLoudAt > lastSilenceAt + 300 && lastSilenceAt < vadSilenceAt) {
+                lastSilenceAt = vadSilenceAt;
+                scheduleAdvance();
+                return;
+            }
+            // Tekrar isteği kısadır; 5 sn'den uzun konuşma yazısı gelmeden de cevap sayılır (uzun konuşmanın yazısı geç gelir)
+            if (transcriptPending()) {
+                if (lastUtteranceMs < 5000) return;   // yazı gelince onCandidateText karar verir
+                gotAnswer = true;
+            }
+            if (gotAnswer) next(false);
+        }, wait);
+    }
+
+    // Bu cevapta yazıya dökülmesi beklenen bir söz var mı?
+    function transcriptPending() {
+        for (const e of items.values())
+            if (e.role === 'candidate' && !e.done && e.at >= listenSince - 1000) return true;
+        return false;
     }
 
     // Adayın söylediğine bak: tekrar isteği, başka dil, gürültü, ya da gerçek cevap
@@ -307,24 +435,25 @@
         const text = entry.text || '';
         const n = words(text);
 
-        if (!gotAnswer && n <= 12 && /\b(repeat|again|pardon|didn'?t (understand|catch|get)|one more time|say that)\b/i.test(text) && !repeated) {
-            repeated = true;
-            speak('Of course. ' + current.text, startAnswering);
-            return;
-        }
-        // İkinci tekrar isteği: soru bir daha okunmaz, sıradakine geçilir; bu cevap süresi hesaba katılmaz
-        if (!gotAnswer && n <= 12 && repeated && /(repeat|again|pardon|didn'?t (understand|catch|get)|one more time|say that)/i.test(text)) {
+        // Tekrar isteği: soru iki kez tekrarlanır (sadece soru, konu girişi olmadan).
+        // Üçüncü istekte görevli "geçelim" der; soru cevapsız kalır ve puanlamada cevapsız soru olarak değerlendirilir.
+        if (!gotAnswer && n <= 12 && REPEAT_RE.test(text)) {
+            if (repeats < 2) {
+                repeats++;
+                speak([PH.repeat[(repeats - 1) % PH.repeat.length], current.repeat || current.text], startAnswering);
+                return;
+            }
             notAnswered = true;
-        }
-        // Türkçe cevap: harflere değil Türkçe kelimelere bakılır (isimlerde ğ, ı, ş olabilir); isim sorusunda bakılmaz
-        const turkish = (text.toLocaleLowerCase('tr').match(/(?:^|[\s,.?!])(ne|bir|ve|bu|evet|hayır|nasıl|anlamadım|tekrar|benim|adım|soru|detaylısı|sence|yani|şey)(?=[\s,.?!]|$)/g) || []).length;
-        if (!gotAnswer && current !== script.part1[0] && n <= 10 && turkish >= 1 && turkish * 3 >= n && !askedEnglish) {
-            askedEnglish = true;
-            speak('Could you answer in English, please? ' + current.text, startAnswering);
+            entry.ignored = true;              // üçüncü istek cevap değil: dökümde görevlinin "geçelim" cümlesi kalır
+            gotAnswer = true;
+            if (!candidateSpeaking) scheduleAdvance(true);
             return;
         }
-        if (n < 2 && !gotAnswer) {
-            entry.ignored = true;              // "OK", "E?" gibi gürültü: cevap sayılmaz
+        // Türkçe (ya da başka dilde) sözler yazıya dökülürken [non-English] diye işaretlenir.
+        // Görevli bir şey demez; sadece İngilizce kısım cevap sayılır ("Antalya" gibi yer adları İngilizce cümlede kalır).
+        const englishWords = words(text.replace(/\[non-english\]/gi, ' '));
+        if (englishWords < 2 && !gotAnswer) {
+            entry.ignored = true;              // "OK", "E?" ya da yalnızca Türkçe: cevap sayılmaz, dinlemeye devam
             return;
         }
 
@@ -438,6 +567,7 @@
     async function start() {
         if (!stream) return;
         ensureAudio();
+        unlockClipAudio();
         clearInterval(voiceTimer);
         ui.startBtn.disabled = true;
         ui.gateError.hidden = true;
@@ -521,12 +651,28 @@
                 break;
             }
 
+            case 'response.done': {
+                const u = ev.response && ev.response.usage;
+                if (u) {
+                    usage.responses++;
+                    usage.realtimeInput += u.input_tokens || 0;
+                    usage.realtimeOutput += u.output_tokens || 0;
+                    const inD = u.input_token_details || {}, outD = u.output_token_details || {};
+                    usage.realtimeCachedInput += inD.cached_tokens || 0;
+                    usage.realtimeAudioInput += inD.audio_tokens || 0;
+                    usage.realtimeAudioOutput += outD.audio_tokens || 0;
+                }
+                break;
+            }
+
             case 'output_audio_buffer.stopped':
             case 'output_audio_buffer.cleared':   // ses yarıda kesildiyse de "bitti" say
                 if (state === 'examiner') examinerFinished();
                 break;
 
             case 'input_audio_buffer.speech_started':
+                noteAudioClock(ev.audio_start_ms);
+                if (typeof ev.audio_start_ms === 'number') speechStartMs = ev.audio_start_ms;
                 candidateSpeaking = true;
                 clearTimeout(advanceTimer);
                 if (state === 'answering' && !answerStartedAt) answerStartedAt = now();
@@ -535,7 +681,14 @@
 
             case 'input_audio_buffer.speech_stopped':
                 candidateSpeaking = false;
-                lastSilenceAt = now();
+                lastSilenceAt = vadSilenceAt = speechEndedAt(ev.audio_end_ms);
+                noteAudioClock(ev.audio_end_ms);
+                lastUtteranceMs = typeof ev.audio_end_ms === 'number' ? ev.audio_end_ms - speechStartMs : 0;
+                // Mikrofonda son sesin duyulduğu an daha kesin: algılama "sustu"yu ~2–3 sn geç bildirir
+                // (+250 ms: seviye 250 ms'de bir okunur, cümle sonundaki kısık ses de konuşmaya dahil)
+                if (state === 'answering' && lastLoudAt && lastLoudAt + 250 < lastSilenceAt && lastSilenceAt - lastLoudAt < 4000)
+                    lastSilenceAt = lastLoudAt + 250;
+                if (state === 'answering') scheduleAdvance();
                 break;
 
             case 'input_audio_buffer.committed':
@@ -557,11 +710,25 @@
                 break;
 
             case 'conversation.item.input_audio_transcription.completed': {
+                if (ev.usage) {
+                    usage.transcriptionInput += ev.usage.input_tokens || 0;
+                    usage.transcriptionOutput += ev.usage.output_tokens || 0;
+                }
                 const entry = items.get(ev.item_id);
                 if (entry) {
+                    entry.done = true;
                     entry.text = (ev.transcript || '').trim();
+                    // Sessizlik ya da gürültüde yazıya dökme modeli bazen kendi talimatını geri yazar; bu cevap değildir
+                    if (PROMPT_ECHO_RE.test(entry.text)) entry.text = '';
                     onCandidateText(entry);
                 }
+                break;
+            }
+
+            case 'conversation.item.input_audio_transcription.failed': {
+                const entry = items.get(ev.item_id);
+                if (entry) entry.done = true;
+                if (state === 'answering' && !candidateSpeaking && gotAnswer) scheduleAdvance();
                 break;
             }
 
@@ -569,6 +736,19 @@
                 console.warn('Realtime:', ev.error && ev.error.message);
                 break;
         }
+    }
+
+    // Olay ne kadar geç gelirse (now - audio_ms) o kadar büyük olur; en küçük değer gerçek farka en yakın olandır.
+    // Tahmin hep gerçeğe eşit ya da biraz geç kalır: görevli adayın sözünü hiçbir zaman erken kesmez.
+    function noteAudioClock(ms) {
+        if (typeof ms !== 'number') return;
+        const off = now() - ms;
+        if (audioClockOffset === null || off < audioClockOffset) audioClockOffset = off;
+    }
+
+    function speechEndedAt(ms) {
+        if (typeof ms !== 'number' || audioClockOffset === null) return now();
+        return Math.min(now(), Math.max(audioClockOffset + ms, now() - 5000));   // en fazla 5 sn geriye
     }
 
     function examinerFinished() {
@@ -601,9 +781,10 @@
         }
 
         trackPauses();
+        if (state === 'answering' && micLevelNow >= CFG.pauseLevel) lastLoudAt = now();
 
         // Yedek: görevlinin "bitti" sinyali gelmezse takılı kalma
-        if (state === 'examiner' && secs(examinerSince) > 45) { examinerFinished(); return; }
+        if (state === 'examiner' && secs(examinerSince) > examinerMax) { speakSeq++; stopClip(); examinerFinished(); return; }
 
         if (state === 'answering') {
             if (answerStartedAt) {
@@ -614,6 +795,12 @@
                 if (elapsed >= current.cap) {
                     send({ type: 'input_audio_buffer.commit' });
                     next(true);
+                } else if (lastLoudAt && secs(lastLoudAt) >= (candidateSpeaking ? CFG.stuckSilence + 4 : CFG.stuckSilence)) {
+                    // Yedek: konuşma algılama ya da yazıya dökme takıldı ama aday çoktan sustu ("Cevabım bitti" gibi)
+                    candidateSpeaking = false;
+                    lastSilenceAt = lastLoudAt;     // cevap süresi sessizliği saymasın
+                    send({ type: 'input_audio_buffer.commit' });
+                    next(false);
                 }
             } else if (!candidateSpeaking && secs(listenSince) >= CFG.noAnswerTimeout) {
                 next(false);                    // hiç cevap gelmedi
@@ -656,6 +843,8 @@
         }
         finishing = true;
         state = 'done';
+        speakSeq++;
+        stopClip();
         clearInterval(tickTimer);
         clearTimeout(prepTimer);
         clearTimeout(advanceTimer);

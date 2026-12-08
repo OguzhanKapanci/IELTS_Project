@@ -1,0 +1,125 @@
+{
+  "test": {
+    "title": "Listening Test 12",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "ruth": { "name": "Ruth", "voice": "af_nicole", "lang": "en-us" },
+    "colin": { "name": "Colin", "voice": "bm_lewis", "lang": "en-gb" }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 1,
+    "title": "Joining a community choir",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test12/part1.mp3"
+  },
+  "script": [
+    { "narrator": "Part 1. You will hear a woman phoning the secretary of a community choir to ask about joining. First, you have some time to look at questions 1 to 7." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 1 to 7." },
+    { "pause": 1.5 },
+    { "s": "colin", "text": "Hello, Colin Barker speaking." },
+    { "s": "ruth", "text": "Oh, hello. I got your number from the website of the Riverside Community Choir. I'm interested in joining, and I wondered if you could tell me a bit about it." },
+    { "s": "colin", "text": "Of course. I'm the choir's secretary, so I'm the right person to ask. What would you like to know?" },
+    { "s": "ruth", "text": "Well, first of all, when do you rehearse?" },
+    { "s": "colin", "text": "We meet once a week. It used to be on Tuesdays, but a lot of members had other commitments that night, so since September we've been meeting on Wednesday evenings instead.", "q": [1] },
+    { "s": "ruth", "text": "Wednesday is fine for me. And where do you meet? The website mentions the community centre." },
+    { "s": "colin", "text": "That's out of date, I'm afraid. The community centre is being rebuilt, so we've moved to the hall next to St Peter's church, on Mill Lane. It's actually much better for us, because it's bigger and the sound is lovely.", "q": [2] },
+    { "s": "ruth", "text": "And what time do rehearsals start?" },
+    { "s": "colin", "text": "We start at a quarter to eight and finish at about half past nine. Most people arrive at around half past seven, though, to have a cup of tea and a chat first.", "q": [3] },
+    { "s": "ruth", "text": "That sounds nice. Is it easy to park there?" },
+    { "s": "colin", "text": "There's a small car park behind the hall, but it fills up very quickly, so quite a few members come by bus. The number twelve stops almost outside the door, and it runs until late in the evening." },
+    { "s": "ruth", "text": "Good, I'll probably take the bus then. What kind of music do you sing?" },
+    { "s": "colin", "text": "A real mixture. We do some classical pieces, a lot of folk songs from different countries, and a few pop songs that have been arranged for choirs. We try to choose things that everyone will enjoy." },
+    { "s": "ruth", "text": "I should tell you that I haven't sung in a choir since I was at school. Is that a problem?" },
+    { "s": "colin", "text": "Not at all. We're a very friendly group, and lots of our members are beginners. You don't need to be able to read music either, because we learn most pieces by ear, and we give out recordings so you can practise at home.", "q": [4] },
+    { "s": "ruth", "text": "That's a relief. Do I need to do an audition?" },
+    { "s": "colin", "text": "No, we don't have auditions. But before your first rehearsal, the conductor likes to have a quick chat with new members, just to find out which part would suit your voice. Her name is Helen Penrose. That's P-E-N-R-O-S-E. I'll give you her number.", "q": [5] },
+    { "s": "ruth", "text": "Thanks. And is there a membership fee?" },
+    { "s": "colin", "text": "Yes. It was eighty pounds a year, but we've had to put it up to ninety pounds this year because the rent for the hall is higher. You can pay it in three instalments if you prefer.", "q": [6] },
+    { "s": "ruth", "text": "Are there any reductions? I'm doing a part-time course at the college at the moment." },
+    { "s": "colin", "text": "Yes, students pay half price, so that would be forty-five pounds. Just bring your student card along.", "q": [7] },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 8 to 10." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 8 to 10." },
+    { "pause": 1.5 },
+    { "s": "ruth", "text": "Does the choir give many concerts?" },
+    { "s": "colin", "text": "We do three a year. The first one is in December, in the town hall. It's always our biggest concert, and this year all the money we raise will go to the local hospital, which is trying to buy new equipment for its children's ward.", "q": [8] },
+    { "s": "ruth", "text": "That's a good cause. What about the others?" },
+    { "s": "colin", "text": "In March, we're doing something quite special. We've been invited to sing in the cathedral, together with a choir from one of the secondary schools. It'll be the first time we've performed there, so we're all very excited about it.", "q": [9] },
+    { "s": "ruth", "text": "And the third concert?" },
+    { "s": "colin", "text": "That's in June, and it's much more relaxed. We sing outdoors, in the park by the river, and the audience bring picnics. If it rains, we move into the bandstand, but we've been lucky with the weather so far.", "q": [10] },
+    { "s": "ruth", "text": "It all sounds wonderful. Could I come along this Wednesday?" },
+    { "s": "colin", "text": "Yes, please do. I'll send you Helen's number by text, and you can arrange to speak to her before the rehearsal." },
+    { "s": "ruth", "text": "Thank you so much. See you on Wednesday." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1." },
+    { "pause": 30 }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 7,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Riverside Community Choir",
+        "lines": [
+          { "h": "Rehearsals" },
+          { "q": 1 },
+          { "q": 2 },
+          { "q": 3 },
+          { "h": "New members" },
+          { "t": "beginners welcome" },
+          { "q": 4 },
+          { "q": 5 },
+          { "h": "Fees" },
+          { "q": 6 },
+          { "q": 7 }
+        ]
+      },
+      "questions": [
+        { "number": 1, "text": "Day: ________ evening", "answer": "Wednesday", "acceptedAnswers": ["Wednesday", "Wednesdays"] },
+        { "number": 2, "text": "Place: the hall next to St Peter's ________, Mill Lane", "answer": "church" },
+        { "number": 3, "text": "Start time: ________ p.m.", "answer": "7.45", "acceptedAnswers": ["7.45", "7:45", "quarter to eight"] },
+        { "number": 4, "text": "No need to be able to read ________", "answer": "music" },
+        { "number": 5, "text": "Short chat with the conductor, Helen ________", "answer": "Penrose" },
+        { "number": 6, "text": "Annual fee: £________", "answer": "90", "acceptedAnswers": ["90", "ninety"] },
+        { "number": 7, "text": "Half price for ________", "answer": "students", "acceptedAnswers": ["students", "student"] }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 8,
+      "endNumber": 10,
+      "wordLimit": 1,
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Concerts this year",
+        "table": {
+          "columns": ["Month", "Place", "Details"],
+          "rows": [
+            ["December", "town hall", "money raised for the local {8}"],
+            ["March", "the {9}", "with a secondary school choir"],
+            ["June", "outdoors in the {10}", "audience bring picnics"]
+          ]
+        }
+      },
+      "questions": [
+        { "number": 8, "text": "December: money raised for the local ________", "answer": "hospital" },
+        { "number": 9, "text": "March: concert in the ________", "answer": "cathedral" },
+        { "number": 10, "text": "June: outdoors in the ________", "answer": "park" }
+      ]
+    }
+  ]
+}

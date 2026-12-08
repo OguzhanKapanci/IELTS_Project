@@ -32,9 +32,11 @@ namespace IELTS_Project.Controllers
         private readonly OpenAIClient _openAI;
         private readonly IConfiguration _config;
         private readonly ILogger<SpeakingController> _logger;
+        private readonly IWebHostEnvironment _env;
 
-        public SpeakingController(AppDbContext db, GradingQueue queue, OpenAIClient openAI, IConfiguration config, ILogger<SpeakingController> logger)
+        public SpeakingController(AppDbContext db, GradingQueue queue, OpenAIClient openAI, IConfiguration config, ILogger<SpeakingController> logger, IWebHostEnvironment env)
         {
+            _env = env;
             _db = db;
             _queue = queue;
             _openAI = openAI;
@@ -50,7 +52,6 @@ namespace IELTS_Project.Controllers
         {
             var tests = await _db.ExamTests
                 .Where(t => t.Skill == ExamSkill.Speaking && t.Passages.Any() && t.Passages.All(p => p.IsApproved))
-                .OrderBy(t => t.Title)
                 .Select(t => new TestListItemVm
                 {
                     TestId = t.Id,
@@ -61,6 +62,7 @@ namespace IELTS_Project.Controllers
                     PartCount = 3
                 })
                 .ToListAsync();
+            tests = tests.ByTestNumber(t => t.Title);
 
             if (User.Identity?.IsAuthenticated == true)
             {
@@ -127,13 +129,15 @@ namespace IELTS_Project.Controllers
             var passage = await _db.ExamPassages.AsNoTracking().FirstAsync(p => p.ExamTestId == attempt.ExamTestId);
 
             var def = SpeakingSessionBuilder.ForAttempt(ParseTask(passage.ContentJson), attempt.Id);
+            var script = SpeakingSessionBuilder.Script(def);
+            script = script with { Clips = SpeakingClips.Existing(script, SpeakingSessionBuilder.ExaminerFor(attempt.Id).Kokoro, _env.WebRootPath) };
             MockLink.SetStep(ViewData, attempt, ExamSkill.Speaking);
             return View(new SpeakingTakeVm
             {
                 AttemptId = attempt.Id,
                 Title = attempt.ExamTest.Title,
                 Def = def,
-                Script = SpeakingSessionBuilder.Script(def),
+                Script = script,
                 MaxSeconds = MaxTestSeconds
             });
         }
@@ -264,6 +268,36 @@ namespace IELTS_Project.Controllers
             return RedirectToAction(nameof(Result), new { id });
         }
 
+        // GET /Speaking/ClipTexts  (yalnızca geliştirmede) -> seslendirilecek bütün görevli cümleleri.
+        // tools/tts/generate_speaking.py bunu okuyup eksik ses dosyalarını üretir.
+        [AllowAnonymous]
+        [HttpGet]
+        public async Task<IActionResult> ClipTexts()
+        {
+            if (!_env.IsDevelopment()) return NotFound();
+            var passages = await _db.ExamPassages.AsNoTracking()
+                .Where(p => p.ExamTest.Skill == ExamSkill.Speaking)
+                .Select(p => new { p.ExamTest.Title, p.ContentJson })
+                .ToListAsync();
+
+            var clips = new List<object>();
+            var seen = new HashSet<string>();
+            foreach (var p in passages)
+            {
+                var task = ParseTask(p.ContentJson);
+                foreach (var ex in SpeakingSessionBuilder.Examiners)
+                {
+                    var script = SpeakingSessionBuilder.Script(task with { ExaminerName = ex.Name });
+                    foreach (var text in SpeakingSessionBuilder.Segments(script).Select(t => t.Trim()))
+                    {
+                        var path = SpeakingClips.RelativePath(ex.Kokoro, text);
+                        if (seen.Add(path)) clips.Add(new { test = p.Title, voice = ex.Kokoro, text, path });
+                    }
+                }
+            }
+            return Json(clips);
+        }
+
         private Task<TestAttempt?> LoadOpenAttemptAsync(int id) =>
             _db.TestAttempts.Include(a => a.ExamTest)
                 .FirstOrDefaultAsync(a => a.Id == id && a.UserId == UserId && a.ExamTest.Skill == ExamSkill.Speaking);
@@ -286,7 +320,8 @@ namespace IELTS_Project.Controllers
                     t.Part2TalkSeconds is int talk ? Math.Clamp(talk, 0, 120) : null,
                     t.Part2FollowUp,
                     t.Part2FollowUpSeconds is int f ? Math.Clamp(f, 0, 130) : null,
-                    Math.Clamp(t.Part2Pauses, 0, 60));
+                    Math.Clamp(t.Part2Pauses, 0, 60),
+                    t.Usage);
             }
             catch (JsonException)
             {

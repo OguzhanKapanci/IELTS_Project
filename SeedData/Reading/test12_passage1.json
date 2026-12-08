@@ -1,0 +1,190 @@
+{
+  "test": {
+    "title": "Academic Reading Test 12",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "A Penny for Every Letter",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Sending a letter is now such an ordinary act that few people stop to consider how it is paid for. The system familiar today, in which the sender buys a stamp and the price depends mainly on weight rather than distance, was introduced in Britain in 1840. Before then, the postal service worked on entirely different principles, and the reforms that replaced them are often described as one of the most important changes in the history of communication."
+      },
+      {
+        "label": "",
+        "text": "Under the old system, the cost of a letter was calculated according to the distance it travelled and the number of sheets of paper it contained, and the charge was normally paid not by the sender but by the person who received it. Prices were high. Sending a single sheet from London to Edinburgh cost more than a shilling, a significant proportion of a labourer's daily wage, and a letter containing two sheets cost twice as much. Members of Parliament and certain officials, by contrast, were entitled to send letters free of charge, a privilege that was widely abused, since they often signed letters on behalf of friends and relatives."
+      },
+      {
+        "label": "",
+        "text": "The high charges encouraged a great deal of ingenuity. Because the receiver paid, it was possible to send information simply by writing on the outside of a letter. A common trick was for the sender to make small agreed marks on the cover, which the receiver would examine before politely refusing to accept the letter and pay for it. In this way a family could learn, for example, that a relative was in good health without spending any money at all. Others avoided the post altogether, sending letters with travellers, coach drivers or carriers, even though this was officially illegal. As a result, the Post Office carried a much smaller number of letters than might have been expected in a country of Britain's size and wealth."
+      },
+      {
+        "label": "",
+        "text": "The man responsible for change was Rowland Hill, a former schoolteacher with an interest in social reform. In 1837 he published a pamphlet arguing that the real cost of carrying a letter lay not in the journey itself but in the complicated process of calculating and collecting charges. Once a letter was on its way, he pointed out, it cost almost the same to carry it a hundred miles as to carry it ten. He therefore proposed a single low rate of one penny for letters up to half an ounce in weight, regardless of distance, to be paid in advance by the sender. He also argued that the lower price would lead to such a large increase in the number of letters that the Post Office would lose little or no money, and that the time saved by no longer collecting payment on delivery would make the service considerably faster. Payment would be shown by an adhesive label attached to the letter, which Hill described as a small piece of paper covered at the back with a glutinous wash."
+      },
+      {
+        "label": "",
+        "text": "Senior officials at the Post Office were strongly opposed to the plan. They argued that the reduced charges would lead to an enormous loss of income and that the service would be overwhelmed by the increase in letters. Merchants and many members of the public, however, campaigned enthusiastically in its favour, and in 1839 Parliament approved the reform. The uniform penny rate came into force in January 1840, initially with payment in cash at the post office, and the first adhesive stamp, printed in black and showing the head of the young Queen Victoria, went on sale in May of that year. A design for prepaid envelopes was introduced at the same time, but it was widely mocked and quickly withdrawn."
+      },
+      {
+        "label": "",
+        "text": "The immediate effect on the volume of post was dramatic. The number of letters delivered more than doubled in the first year, and it continued to rise steadily in the decades that followed. The rapid expansion of the railways, which were spreading across the country at the same time, made it possible to carry this growing volume of mail quickly and cheaply, and from the 1850s, roadside pillar boxes allowed people to post letters without visiting a post office at all. The financial results were less impressive. Hill had predicted that the increase in letters would soon make up for the lower price, but it took many years for the Post Office's income to return to its former level. Critics regarded this as proof that the reform had been a mistake. Its supporters replied that cheap postage brought benefits that could not be measured in the accounts of a single government department."
+      },
+      {
+        "label": "",
+        "text": "Those benefits were considerable. Businesses could send bills, orders and advertisements cheaply, and families separated by the movement of workers to the new industrial towns could stay in contact. The growth of letter writing is also thought to have encouraged literacy, since there was now a practical reason for ordinary people to learn to read and write. Other countries soon followed the British example, with Switzerland and Brazil issuing their own stamps within a few years. The principle that Hill established, a single price paid in advance, remains the basis of postal systems around the world."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "Before 1840, the person who sent a letter usually paid for it.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 2,
+          "text": "Some people used the right to free postage for purposes other than official business.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 3,
+          "text": "Post Office workers were trained to detect marks on the outside of letters.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 4,
+          "text": "Sending letters with coach drivers was permitted by law.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 5,
+          "text": "Hill's pamphlet was read by members of the government before it was published.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 6,
+          "text": "According to Hill, distance had little effect on the cost of carrying a letter.",
+          "answer": "TRUE"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 13,
+      "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "The postal reform of 1840",
+        "table": {
+          "columns": [
+            "Topic",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Hill's proposal",
+              "one penny for letters up to half an ounce; payment shown by an adhesive {7}"
+            ],
+            [
+              "Opposition",
+              "senior Post Office officials feared a large loss of {8}"
+            ],
+            [
+              "Support",
+              "{9} and members of the public campaigned for the plan"
+            ],
+            [
+              "First stamp",
+              "printed in {10}; on sale from May 1840"
+            ],
+            [
+              "Failure",
+              "prepaid {11} were mocked and withdrawn"
+            ],
+            [
+              "Results",
+              "number of letters more than doubled in the first year; families in industrial {12} kept in contact"
+            ],
+            [
+              "Wider effects",
+              "may have encouraged {13}; copied by Switzerland and Brazil"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 7,
+          "text": "Hill's proposal: payment shown by an adhesive ________",
+          "answer": "label"
+        },
+        {
+          "number": 8,
+          "text": "Opposition: officials feared a large loss of ________",
+          "answer": "income"
+        },
+        {
+          "number": 9,
+          "text": "Support: ________ and members of the public campaigned for the plan",
+          "answer": "merchants",
+          "acceptedAnswers": [
+            "merchants",
+            "merchant"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "First stamp: printed in ________",
+          "answer": "black"
+        },
+        {
+          "number": 11,
+          "text": "Failure: prepaid ________ were mocked and withdrawn",
+          "answer": "envelopes",
+          "acceptedAnswers": [
+            "envelopes",
+            "envelope"
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Results: families in industrial ________ kept in contact",
+          "answer": "towns",
+          "acceptedAnswers": [
+            "towns",
+            "town"
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Wider effects: may have encouraged ________",
+          "answer": "literacy"
+        }
+      ]
+    }
+  ]
+}

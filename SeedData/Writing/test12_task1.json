@@ -1,0 +1,79 @@
+{
+  "test": {
+    "title": "Writing Test 12",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The table below shows the main ways in which people travelled to work in five cities in 2023.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "table",
+      "title": "Main method of travelling to work in five cities, 2023 (%)",
+      "yLabel": "Figures show the percentage of workers using each method.",
+      "categories": [
+        "Ashton",
+        "Brennick",
+        "Calder",
+        "Dunmore",
+        "Elvale"
+      ],
+      "series": [
+        {
+          "name": "Car",
+          "values": [
+            22,
+            26,
+            27,
+            78,
+            12
+          ]
+        },
+        {
+          "name": "Public transport",
+          "values": [
+            25,
+            21,
+            50,
+            8,
+            62
+          ]
+        },
+        {
+          "name": "Bicycle",
+          "values": [
+            38,
+            45,
+            5,
+            1,
+            14
+          ]
+        },
+        {
+          "name": "Walking",
+          "values": [
+            15,
+            8,
+            18,
+            13,
+            12
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

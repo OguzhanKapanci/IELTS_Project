@@ -1,0 +1,243 @@
+{
+  "test": {
+    "title": "Academic Reading Test 12",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Should We Trust First Impressions?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Most of us have been told at some point not to judge a book by its cover, and most of us ignore the advice almost every day. Within moments of meeting a stranger, or even of seeing a photograph of one, we form opinions about whether that person is friendly, trustworthy, intelligent or competent. These impressions are formed so rapidly and so automatically that we are often unaware of having made them at all. Over the last few decades, psychologists have studied them in considerable detail, and their findings present a curious picture: first impressions turn out to be remarkably consistent, but considerably less accurate than most people assume."
+      },
+      {
+        "label": "",
+        "text": "The speed of these judgements is now well established. In one frequently cited study, Janine Willis and Alexander Todorov showed volunteers photographs of unfamiliar faces for just one tenth of a second and asked them to rate qualities such as likeability and trustworthiness. The ratings were very similar to those made by a separate group who were allowed to look at the same faces for as long as they wished. Giving people more time, it seemed, did not change their opinion so much as make them more confident in it. The researchers concluded that a fraction of a second is enough for the brain to reach a judgement that additional information does little to alter."
+      },
+      {
+        "label": "",
+        "text": "Remarkably brief observations can also predict how others will judge a person over a much longer period. In a study carried out in the early 1990s, Nalini Ambady and Robert Rosenthal showed volunteers silent video clips, lasting only a few seconds each, of university teachers giving classes. The volunteers' ratings of the teachers' confidence and enthusiasm were closely related to the evaluations given by students who had attended the teachers' courses for an entire term. Findings like these are sometimes presented as evidence that first impressions are a kind of wisdom, a rapid reading of genuine qualities that conscious thought struggles to put into words."
+      },
+      {
+        "label": "",
+        "text": "Such a conclusion, however, does not necessarily follow. The fact that strangers agree with students does not prove that either group is correct about a teacher's actual ability; it may simply mean that both are influenced by the same superficial signals, such as an energetic manner or an expressive voice. This distinction matters because first impressions can have real consequences. In research led by Todorov, volunteers were shown pairs of photographs of candidates in elections for the United States Congress and asked which looked more competent. Their choices, made in about a second and without any knowledge of the candidates' policies, correctly identified the winner in roughly two thirds of the contests. Appearance, it seems, may influence voters far more than they would care to admit."
+      },
+      {
+        "label": "",
+        "text": "There are good reasons to doubt that such judgements tell us much about character. When researchers have compared impressions of trustworthiness based on faces with evidence of how people actually behave, the relationship has generally been weak or absent. Moreover, the impression created by a face is far less stable than it appears. In a study by Todorov and Jenny Porter, different photographs of the same individual, taken on different occasions, produced very different ratings, sometimes varying as much as the ratings given to entirely different people. A slight change in expression, lighting or angle was enough to transform a person who seemed trustworthy into one who seemed untrustworthy. If a judgement depends so heavily on the particular photograph chosen, it can hardly be a reliable guide to a stable personality."
+      },
+      {
+        "label": "",
+        "text": "Why, then, do we rely on such judgements so readily? One explanation is that they were useful to our ancestors, for whom the ability to decide quickly whether a stranger was a threat may have mattered more than accuracy. A false alarm cost relatively little, whereas a failure to recognise real danger could be fatal. Another is that first impressions tend to confirm themselves. If we expect someone to be unfriendly, we may behave coldly towards them, provoking exactly the response that seems to prove us right. In this way an impression that began as a guess can gradually come to feel like knowledge."
+      },
+      {
+        "label": "",
+        "text": "None of this means that first impressions should be ignored entirely; they can be valuable when we have nothing else to go on. The problem arises when they are allowed to override better evidence. Employers who choose candidates partly on the basis of a photograph, or interviewers who decide within the first minute of a meeting, are likely to be influenced by exactly the kinds of superficial cues that research has shown to be unreliable. Structured interviews, in which every candidate is asked the same questions and assessed against the same criteria, are one way of reducing this effect. Perhaps the most useful lesson, though, is a simple one: the confidence we feel in our impressions of others is not, in itself, a reason to believe that they are correct."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 27,
+      "endNumber": 31,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "People are often not aware that they have formed an impression of someone.",
+          "answer": "YES"
+        },
+        {
+          "number": 28,
+          "text": "Agreement between different observers proves that their judgements are accurate.",
+          "answer": "NO"
+        },
+        {
+          "number": 29,
+          "text": "Voters are more influenced by appearance in national elections than in local ones.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 30,
+          "text": "Women are generally better at judging character from faces than men.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 31,
+          "text": "First impressions are of no use in any situation.",
+          "answer": "NO"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 32,
+      "endNumber": 35,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
+          "text": "What does the writer say about first impressions in the first paragraph?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Most people now follow the advice not to rely on them."
+            },
+            {
+              "key": "B",
+              "text": "They have only recently been studied by psychologists."
+            },
+            {
+              "key": "C",
+              "text": "They are more consistent than they are accurate."
+            },
+            {
+              "key": "D",
+              "text": "They are usually based on what a person says."
+            }
+          ]
+        },
+        {
+          "number": 33,
+          "text": "Why does the writer mention an energetic manner and an expressive voice?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "to suggest a reason why different observers might reach the same view"
+            },
+            {
+              "key": "B",
+              "text": "to describe the qualities of the most popular teachers"
+            },
+            {
+              "key": "C",
+              "text": "to show what students value most in a course"
+            },
+            {
+              "key": "D",
+              "text": "to explain how teachers can improve their evaluations"
+            }
+          ]
+        },
+        {
+          "number": 34,
+          "text": "According to the sixth paragraph, first impressions may confirm themselves because",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "people remember only the information that supports them."
+            },
+            {
+              "key": "B",
+              "text": "the people being judged are usually aware of them."
+            },
+            {
+              "key": "C",
+              "text": "they are shared by most members of a group."
+            },
+            {
+              "key": "D",
+              "text": "they affect the way we treat other people."
+            }
+          ]
+        },
+        {
+          "number": 35,
+          "text": "What does the writer recommend in the final paragraph?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Employers should never meet candidates before interviewing them."
+            },
+            {
+              "key": "B",
+              "text": "All candidates should be judged in the same way."
+            },
+            {
+              "key": "C",
+              "text": "Interviews should last longer than they do at present."
+            },
+            {
+              "key": "D",
+              "text": "Photographs should be required with every job application."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Look at the following findings and the list of researchers below. Match each finding with the correct researcher or researchers, A–D. Write the correct letter, A–D. NB You may use any letter more than once.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Willis and Todorov"
+        },
+        {
+          "key": "B",
+          "text": "Ambady and Rosenthal"
+        },
+        {
+          "key": "C",
+          "text": "a team led by Todorov"
+        },
+        {
+          "key": "D",
+          "text": "Todorov and Porter"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "Judgements of people's faces can predict the results of elections.",
+          "answer": "C"
+        },
+        {
+          "number": 37,
+          "text": "Extra viewing time increases confidence in a judgement without greatly changing it.",
+          "answer": "A"
+        },
+        {
+          "number": 38,
+          "text": "A short silent recording can produce similar judgements to long experience of a person.",
+          "answer": "B"
+        },
+        {
+          "number": 39,
+          "text": "The impression created by one person can change greatly from one image to another.",
+          "answer": "D"
+        },
+        {
+          "number": 40,
+          "text": "A face shown for a fraction of a second is enough for a judgement to be made.",
+          "answer": "A"
+        }
+      ]
+    }
+  ]
+}

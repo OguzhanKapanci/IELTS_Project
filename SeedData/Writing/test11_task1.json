@@ -1,0 +1,65 @@
+{
+  "test": {
+    "title": "Writing Test 11",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The bar chart below shows the percentage of households in one country that owned four types of device in 2005, 2015 and 2025.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "bar",
+      "title": "Household ownership of devices, 2005–2025",
+      "yLabel": "% of households",
+      "categories": [
+        "Desktop computer",
+        "Laptop",
+        "Tablet",
+        "Smart speaker"
+      ],
+      "series": [
+        {
+          "name": "2005",
+          "values": [
+            68,
+            22,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "2015",
+          "values": [
+            57,
+            63,
+            41,
+            4
+          ]
+        },
+        {
+          "name": "2025",
+          "values": [
+            24,
+            78,
+            56,
+            47
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

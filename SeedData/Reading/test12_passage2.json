@@ -1,0 +1,228 @@
+{
+  "test": {
+    "title": "Academic Reading Test 12",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "Sleeping with One Eye Open",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Sleep is one of the most puzzling of animal behaviours. For several hours every day, an animal becomes largely unaware of its surroundings, unable to search for food or to respond quickly to a predator. From an evolutionary point of view, such a vulnerable state would seem difficult to justify, and yet almost every animal that has been studied sleeps in some form. One possible solution to this puzzle has been found in a number of species that have developed a remarkable ability: they can allow one half of the brain to sleep while the other half remains awake. Known as unihemispheric sleep, this ability appears to let animals obtain at least some of the benefits of rest without becoming completely defenceless."
+      },
+      {
+        "label": "B",
+        "text": "The best-known examples are dolphins and whales. Unlike land mammals, these animals cannot breathe automatically while unconscious, because they must rise to the surface and open their blowhole to take each breath. If both halves of the brain were to fall deeply asleep at the same time, they would risk drowning. Recordings of brain activity in captive bottlenose dolphins have shown that one hemisphere enters deep sleep while the other stays alert enough to control breathing and swimming, and that the two halves take turns several times during the night. While it rests, a dolphin often swims slowly in circles or floats near the surface, and the eye connected to the waking half of the brain usually remains open."
+      },
+      {
+        "label": "C",
+        "text": "Some animals change the way they sleep depending on where they are. Fur seals spend part of their lives on land and part at sea, and studies of their brain activity have revealed a striking difference between the two. On land, they sleep much as other mammals do, with both halves of the brain resting together. In the water, however, they switch almost entirely to unihemispheric sleep, often floating on one side with one flipper moving to keep the nose above the surface. Researchers believe this flexibility allows them to remain alert to predators such as sharks and killer whales while they are most exposed, and to make up for lost sleep when they return to the safety of the shore."
+      },
+      {
+        "label": "D",
+        "text": "Birds provide some of the clearest evidence that the ability is linked to the threat of predators. In a well-known experiment, researchers filmed groups of mallard ducks sleeping in a row. The birds in the middle of the row, protected on both sides by other ducks, mostly slept with both eyes closed. Those at the ends were much more likely to keep one eye open, and the open eye was usually the one facing away from the group, towards the direction from which danger was most likely to come. When the researchers recorded brain activity, they found that the half of the brain connected to the open eye was indeed awake. The ducks, it seemed, could adjust their sleep according to how exposed they were."
+      },
+      {
+        "label": "E",
+        "text": "For a long time, it was suggested that some birds might even sleep while flying, but this was extremely difficult to prove, since it is almost impossible to observe an animal's brain activity while it is flying far out at sea. The question was finally addressed by a team who attached small devices to frigatebirds, large seabirds that can remain in the air for weeks while hunting over the ocean. The devices recorded the electrical activity of the birds' brains together with their movements, and they were collected when the birds returned to their nests. The recordings showed that the birds did sleep in flight, mostly with one half of the brain at a time, although they occasionally slept with both halves for a few seconds while gliding. What surprised the researchers was how little they slept: less than an hour a day in the air, compared with more than twelve hours a day when the same birds were on land. Exactly how they cope with such a small amount of sleep remains unclear."
+      },
+      {
+        "label": "F",
+        "text": "Humans are not capable of true unihemispheric sleep, but there are signs that our brains retain a trace of the same strategy. Many people sleep badly on their first night in an unfamiliar place, a phenomenon well known to researchers who study sleep in laboratories. A study in which volunteers' brain activity was measured during their first night in a sleep laboratory found that the left hemisphere remained more alert than the right during the deepest stage of sleep. It also responded more strongly to unusual sounds played through headphones, and volunteers woke more quickly when those sounds were played into the right ear, which is connected to the left side of the brain. The researchers suggest that one half of the brain acts as a kind of night watchman in new surroundings, an echo of an ability that some other animals have developed much further. Interestingly, the difference between the two hemispheres largely disappeared on the second night, once the volunteers had become used to their surroundings, which helps to explain why researchers often ignore the results of a volunteer's first night in a laboratory."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_HEADINGS",
+      "startNumber": 14,
+      "endNumber": 19,
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii. There are more headings than paragraphs.",
+      "optionList": [
+        {
+          "key": "i",
+          "text": "Resting while travelling through the air"
+        },
+        {
+          "key": "ii",
+          "text": "Protection that depends on position"
+        },
+        {
+          "key": "iii",
+          "text": "A possible answer to a biological mystery"
+        },
+        {
+          "key": "iv",
+          "text": "Different behaviour in two environments"
+        },
+        {
+          "key": "v",
+          "text": "Why young animals need more sleep"
+        },
+        {
+          "key": "vi",
+          "text": "A limited form of the ability in our own species"
+        },
+        {
+          "key": "vii",
+          "text": "The need to stay conscious in order to breathe"
+        },
+        {
+          "key": "viii",
+          "text": "The harmful effects of losing sleep"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "Paragraph A",
+          "answer": "iii"
+        },
+        {
+          "number": 15,
+          "text": "Paragraph B",
+          "answer": "vii"
+        },
+        {
+          "number": 16,
+          "text": "Paragraph C",
+          "answer": "iv"
+        },
+        {
+          "number": 17,
+          "text": "Paragraph D",
+          "answer": "ii"
+        },
+        {
+          "number": 18,
+          "text": "Paragraph E",
+          "answer": "i"
+        },
+        {
+          "number": 19,
+          "text": "Paragraph F",
+          "answer": "vi"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 20,
+      "endNumber": 21,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "One eye usually stays open while they sleep."
+        },
+        {
+          "key": "B",
+          "text": "They sleep for longer periods than land mammals."
+        },
+        {
+          "key": "C",
+          "text": "They rest without moving on the sea floor."
+        },
+        {
+          "key": "D",
+          "text": "They can keep swimming while they sleep."
+        },
+        {
+          "key": "E",
+          "text": "Each half of the brain sleeps only once a night."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 20,
+          "text": "Which TWO statements about sleeping dolphins are made in the passage?",
+          "answer": "A"
+        },
+        {
+          "number": 21,
+          "text": "Which TWO statements about sleeping dolphins are made in the passage?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 22,
+      "endNumber": 23,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "The birds slept far less in the air than on land."
+        },
+        {
+          "key": "B",
+          "text": "Both halves of the brain sometimes slept at the same time."
+        },
+        {
+          "key": "C",
+          "text": "Young birds slept more than adults."
+        },
+        {
+          "key": "D",
+          "text": "The birds slept only while flapping their wings."
+        },
+        {
+          "key": "E",
+          "text": "The birds flew closer to the water while asleep."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 22,
+          "text": "Which TWO findings of the frigatebird study are mentioned?",
+          "answer": "A"
+        },
+        {
+          "number": 23,
+          "text": "Which TWO findings of the frigatebird study are mentioned?",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 24,
+      "endNumber": 26,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 24,
+          "text": "Many people do not sleep well on their first night in an ________ place.",
+          "answer": "unfamiliar"
+        },
+        {
+          "number": 25,
+          "text": "In one study, the left side of the brain stayed more ________ than the right during deep sleep ...",
+          "answer": "alert"
+        },
+        {
+          "number": 26,
+          "text": "... and the researchers compare it to a night ________ keeping guard in new surroundings.",
+          "answer": "watchman"
+        }
+      ]
+    }
+  ]
+}

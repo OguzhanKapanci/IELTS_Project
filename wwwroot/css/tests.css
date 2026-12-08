@@ -608,6 +608,12 @@
     border-left: 3px solid var(--clay-deep);
     border-radius: var(--radius);
     background: var(--surface);
+    margin-bottom: 2rem;
+}
+
+.sp-conclusion-links {
+    margin: .75rem 0 0;
+    font-size: .9375rem;
 }
 
 .sp-conclusion .w-subhead {
@@ -647,129 +653,4 @@
 
 .sp-transcript-part:first-child {
     margin-top: 0;
-}
-
-/* Speaking sonucu: örnek cevap ve kelime kutuları */
-.sp-section-intro {
-    margin: -.25rem 0 .75rem;
-    font-size: .9375rem;
-}
-
-.sp-models {
-    display: grid;
-    gap: 1rem;
-    margin-bottom: 1.75rem;
-}
-
-.sp-model {
-    padding: 1.1rem 1.25rem;
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    background: var(--surface);
-}
-
-.sp-model-q {
-    margin: 0 0 .75rem;
-    font-weight: 600;
-    color: var(--ink);
-}
-
-.sp-model-q span {
-    display: inline-block;
-    margin-right: .375rem;
-    padding: .05rem .5rem;
-    border-radius: 999px;
-    background: var(--cream);
-    border: 1px solid var(--sand);
-    font-size: .75rem;
-    font-weight: 600;
-    color: var(--ink-soft);
-    vertical-align: 1px;
-}
-
-.sp-model-label {
-    margin: .5rem 0 .2rem;
-    font-size: .8125rem;
-    font-weight: 600;
-    color: var(--ink-soft);
-}
-
-.sp-model-original {
-    margin: 0;
-    font-style: italic;
-    color: var(--ink-soft);
-    line-height: 1.55;
-}
-
-.sp-model-improved {
-    margin: 0;
-    padding-left: .75rem;
-    border-left: 3px solid var(--ok);
-    line-height: 1.65;
-    color: var(--ink);
-}
-
-.sp-model-note {
-    margin: .75rem 0 0;
-    font-size: .9375rem;
-    color: var(--ink-soft);
-}
-
-.sp-words {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1rem;
-    margin-bottom: 1.75rem;
-}
-
-.sp-word-box {
-    padding: 1rem 1.1rem;
-    border: 1px solid var(--line);
-    border-top: 3px solid var(--clay-deep);
-    border-radius: var(--radius);
-    background: var(--surface);
-}
-
-.sp-word-box.is-good { border-top-color: var(--ok); }
-.sp-word-box.is-warn { border-top-color: var(--bad); }
-
-.sp-word-box ul {
-    list-style: none;
-    margin: .5rem 0 0;
-    padding: 0;
-}
-
-.sp-word-box li {
-    display: flex;
-    flex-direction: column;
-    gap: .15rem;
-    padding: .5rem 0;
-    border-top: 1px solid var(--line);
-    font-size: .9375rem;
-    line-height: 1.5;
-}
-
-.sp-word-box li:first-child {
-    border-top: 0;
-    padding-top: 0;
-}
-
-.sp-word-box strong {
-    color: var(--ink);
-    font-weight: 600;
-}
-
-.sp-word-box s {
-    color: var(--ink-soft);
-    font-weight: 400;
-}
-
-.sp-word-box span {
-    color: var(--ink-soft);
-}
-
-@media (max-width: 960px) {
-    .sp-words {
-        grid-template-columns: 1fr;
-    }
 }

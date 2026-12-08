@@ -1,0 +1,122 @@
+{
+  "test": {
+    "title": "Listening Test 11",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "anna": { "name": "Anna", "voice": "bf_lily", "lang": "en-gb" },
+    "mark": { "name": "Mark", "voice": "am_michael", "lang": "en-us" }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 1,
+    "title": "Booking swimming lessons for a child",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test11/part1.mp3"
+  },
+  "script": [
+    { "narrator": "Part 1. You will hear a man phoning a leisure centre to ask about swimming lessons for his daughter. First, you have some time to look at questions 1 to 6." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 1 to 6." },
+    { "pause": 1.5 },
+    { "s": "anna", "text": "Good morning, Westbrook Leisure Centre, Anna speaking. How can I help?" },
+    { "s": "mark", "text": "Oh, hello. I'm calling about swimming lessons for my daughter. We've just moved to the area, and a neighbour told me you run classes for children." },
+    { "s": "anna", "text": "Yes, we do, on several days a week. Can I ask how old your daughter is?" },
+    { "s": "mark", "text": "She's six. Oh, sorry, no, she had her birthday last month, so she's seven now. I keep forgetting." },
+    { "s": "anna", "text": "That's fine. Seven is a good age to start properly. And has she had any lessons before?", "q": [1] },
+    { "s": "mark", "text": "She had a few at her old school, but they stopped when we moved. She's quite confident in the water. She can't swim a whole length yet, but she can manage a width of the pool without stopping." },
+    { "s": "anna", "text": "OK, so she can already swim a width. That's helpful, because it means she won't need to go in our beginners' group, which we call Starfish. That's really for children who aren't comfortable putting their faces in the water. For a child who can swim a width, we'd recommend the next group up, which is called Dolphins.", "q": [2, 3] },
+    { "s": "mark", "text": "Dolphins. She'll like that name. When do the Dolphins classes take place?" },
+    { "s": "anna", "text": "There are two classes a week. One's on Thursday afternoons, at a quarter past four, but I'm afraid that one's completely full at the moment. There's a waiting list, but it's quite long. The other one is on Saturday mornings, and that has a few spaces left." },
+    { "s": "mark", "text": "Saturday would actually suit us better anyway, because I work late on Thursdays. What time does it start?", "q": [4] },
+    { "s": "anna", "text": "The Saturday class starts at half past nine and lasts forty-five minutes. There's an earlier class at half past eight, but that's for the older children." },
+    { "s": "mark", "text": "Half past nine is perfect. And how much do the lessons cost?", "q": [5] },
+    { "s": "anna", "text": "It depends whether you're members of the centre. For non-members, a term of twelve lessons costs seventy-two pounds. But if you join as a family, it comes down to sixty-four pounds a term, and of course you also get cheaper entry to the pool and the gym." },
+    { "s": "mark", "text": "We were planning to join anyway, so it would be sixty-four.", "q": [6] },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 7 to 10." },
+    { "pause": 1.5 },
+    { "s": "anna", "text": "Is there anything else you'd like to know before I book her in?" },
+    { "s": "mark", "text": "Yes, does she need any special equipment? She's got a swimsuit and goggles." },
+    { "s": "anna", "text": "Goggles are optional, so she can use them if she likes. But all children have to wear a swimming cap. That's a rule for all our classes, mainly because it keeps hair out of the filters. You can buy one at reception if she hasn't got one.", "q": [7] },
+    { "s": "mark", "text": "OK, I'll make sure she has one. And can I stay and watch?" },
+    { "s": "anna", "text": "Parents aren't allowed on the side of the pool during lessons, because it distracts the children. But there's a balcony above the pool with seats, and you can watch from there. A lot of parents do.", "q": [8] },
+    { "s": "mark", "text": "That's great. I think she'd like to know I'm there for the first few weeks." },
+    { "s": "anna", "text": "Right, let me take some details. What's your daughter's name?" },
+    { "s": "mark", "text": "Her first name's Lily, and her surname is Harcourt. That's H-A-R-C-O-U-R-T." },
+    { "s": "anna", "text": "Lily Harcourt. And is that the same surname for you?", "q": [9] },
+    { "s": "mark", "text": "Yes, I'm Mark Harcourt." },
+    { "s": "anna", "text": "Thanks. Now, one more thing. Do you have any other children who might be interested in lessons? I ask because we offer a ten per cent discount on the second child in the same family.", "q": [10] },
+    { "s": "mark", "text": "Actually, yes, her little brother is four. Is that too young?" },
+    { "s": "anna", "text": "Not at all, we have a parent and toddler class for children under five. If you book a place for him as well, you'd get ten per cent off his lessons." },
+    { "s": "mark", "text": "That's worth knowing. I'll talk to my wife and call you back about him." },
+    { "s": "anna", "text": "No problem. I've booked Lily in for this Saturday. Just come to reception about ten minutes before the class starts, and we'll show you where to go." },
+    { "s": "mark", "text": "Brilliant. Thanks very much for your help." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1." },
+    { "pause": 30 }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 6,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Westbrook Leisure Centre – junior swimming",
+        "lines": [
+          { "h": "The child" },
+          { "q": 1 },
+          { "q": 2 },
+          { "h": "Recommended class" },
+          { "q": 3 },
+          { "q": 4 },
+          { "q": 5 },
+          { "t": "each lesson lasts 45 minutes" },
+          { "q": 6 }
+        ]
+      },
+      "questions": [
+        { "number": 1, "text": "Age: ________", "answer": "7", "acceptedAnswers": ["7", "seven"] },
+        { "number": 2, "text": "Can already swim a ________ of the pool", "answer": "width" },
+        { "number": 3, "text": "Group name: ________", "answer": "Dolphins", "acceptedAnswers": ["Dolphins", "the Dolphins"] },
+        { "number": 4, "text": "Day: ________", "answer": "Saturday", "acceptedAnswers": ["Saturday", "Saturdays"] },
+        { "number": 5, "text": "Start time: ________ a.m.", "answer": "9.30", "acceptedAnswers": ["9.30", "9:30", "half past nine"] },
+        { "number": 6, "text": "Cost for members: £________ per term", "answer": "64", "acceptedAnswers": ["64", "sixty-four"] }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 10,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Before the first lesson",
+        "lines": [
+          { "t": "goggles are optional" },
+          { "q": 7 },
+          { "q": 8 },
+          { "q": 9 },
+          { "q": 10 }
+        ]
+      },
+      "questions": [
+        { "number": 7, "text": "All children must wear a swimming ________", "answer": "cap" },
+        { "number": 8, "text": "Parents can watch from the ________", "answer": "balcony" },
+        { "number": 9, "text": "Child's name: Lily ________", "answer": "Harcourt" },
+        { "number": 10, "text": "10% discount when booking for a second ________ in the family", "answer": "child" }
+      ]
+    }
+  ]
+}

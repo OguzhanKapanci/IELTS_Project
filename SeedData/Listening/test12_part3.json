@@ -1,0 +1,153 @@
+{
+  "test": {
+    "title": "Listening Test 12",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "mei": { "name": "Mei", "voice": "af_sarah", "lang": "en-us" },
+    "jack": { "name": "Jack", "voice": "bm_george", "lang": "en-gb" }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 3,
+    "title": "A project on traffic outside schools",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test12/part3.mp3"
+  },
+  "script": [
+    { "narrator": "Part 3. You will hear two urban planning students, Mei and Jack, discussing a project on traffic outside primary schools. First, you have some time to look at questions 21 to 26." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 21 to 26." },
+    { "pause": 1.5 },
+    { "s": "mei", "text": "So, Jack, we need to finalise the plan for our project. Have you decided which school to focus on?" },
+    { "s": "jack", "text": "I think Hillside Primary would be best. I know there's a lot of traffic outside other schools too, but Hillside is on a narrow road with no proper pavement on one side, so the safety issue is much more obvious there. And the head teacher has already said she'd be happy to help us.", "q": [21] },
+    { "s": "mei", "text": "OK, Hillside it is. Now, for collecting data, I was thinking we could just count the cars at the start and end of the school day." },
+    { "s": "jack", "text": "We should do that, but numbers alone won't tell us very much. What we really need to know is why parents drive. So I think a short questionnaire for parents is essential. The school said it could send it out with the weekly newsletter.", "q": [22] },
+    { "s": "mei", "text": "Good. What did you find when you looked at the research on this?" },
+    { "s": "jack", "text": "The thing that surprised me most was how short most of the journeys are. In one study, over half of the children driven to school lived less than a kilometre away. You'd expect most of them to walk." },
+    { "s": "mei", "text": "So why don't they?" },
+    { "s": "jack", "text": "Well, parents often say it's the weather, or that the children are too young. But the main reason given in most studies is that parents are driving on to work afterwards, so it's simply convenient.", "q": [23, 24] },
+    { "s": "mei", "text": "That makes sense. And I read that the traffic itself puts other parents off walking, because they think the roads are too dangerous. So it becomes a kind of vicious circle." },
+    { "s": "jack", "text": "Exactly. Now, the other thing we have to decide is how to present our findings. Our tutor said a written report is fine, but I think a short video would have much more impact, especially if we want the school to share it with parents.", "q": [25] },
+    { "s": "mei", "text": "I agree, but I've never made a video. Could we ask someone from the media department to help?" },
+    { "s": "jack", "text": "I'm sure we could. And we should still write a summary of the data to go with it." },
+    { "s": "mei", "text": "Fine. When should we finish the data collection? The deadline is the end of term, but I'd like to have it done before the half-term holiday, so we have time to analyse it properly.", "q": [26] },
+    { "s": "jack", "text": "Yes, let's aim for that." },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 27 to 30." },
+    { "pause": 1.5 },
+    { "s": "mei", "text": "Let's think about the possible solutions we'll discuss in the project. The first one is closing the road outside the school to cars at the start and end of the day." },
+    { "s": "jack", "text": "Some councils have already done this, and it seems to work well. But it wouldn't be easy at Hillside, because the shops further along the road depend on passing trade, and I'm sure the owners would be strongly against it.", "q": [27] },
+    { "s": "mei", "text": "True. What about a walking bus? That's where a group of children walk to school together along a fixed route, with parent volunteers." },
+    { "s": "jack", "text": "I like that idea, and it would cost almost nothing. The school already has a list of parents who've offered to help, so it could probably be set up within a few weeks.", "q": [28] },
+    { "s": "mei", "text": "Then there's encouraging more children to cycle. The school only has space for about ten bikes at the moment." },
+    { "s": "jack", "text": "Better facilities would help, but I'm not convinced they'd make much difference on their own. We don't really know how many children would cycle if they could, so we'd need to find out more before recommending it.", "q": [29] },
+    { "s": "mei", "text": "And the last option is changing the school's start and finishing times, so that classes arrive at different times and the traffic is spread out." },
+    { "s": "jack", "text": "That's been tried at a school in another part of the city, and the head teacher there told me it hadn't worked very well. Parents with children in different classes ended up making two journeys instead of one.", "q": [30] },
+    { "s": "mei", "text": "Interesting. We should mention that in the report. Right, shall we start on the questionnaire?" },
+    { "s": "jack", "text": "Sure. I'll draft the questions tonight and send them to you, and then we can show them to the head teacher before they go out." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3." },
+    { "pause": 30 }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 26,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 21,
+          "text": "Why does Jack want to focus on Hillside Primary School?",
+          "answer": "A",
+          "options": [
+            { "key": "A", "text": "The road outside is particularly unsafe." },
+            { "key": "B", "text": "It has more traffic than other schools." },
+            { "key": "C", "text": "He has a personal connection with the school." }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "What do the students agree is the most important way of collecting data?",
+          "answer": "C",
+          "options": [
+            { "key": "A", "text": "counting cars at the school gates" },
+            { "key": "B", "text": "interviewing the head teacher" },
+            { "key": "C", "text": "asking parents to complete a questionnaire" }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "What surprised Jack about the research he read?",
+          "answer": "B",
+          "options": [
+            { "key": "A", "text": "the number of parents who drive" },
+            { "key": "B", "text": "the short distances that many children travel" },
+            { "key": "C", "text": "the age of the children who are driven to school" }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "According to most studies, the main reason parents drive their children to school is that",
+          "answer": "C",
+          "options": [
+            { "key": "A", "text": "the weather is often bad." },
+            { "key": "B", "text": "their children are too young to walk alone." },
+            { "key": "C", "text": "they continue their journey to work." }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "How does Jack want to present the findings?",
+          "answer": "A",
+          "options": [
+            { "key": "A", "text": "as a video" },
+            { "key": "B", "text": "as a written report only" },
+            { "key": "C", "text": "as a talk to parents" }
+          ]
+        },
+        {
+          "number": 26,
+          "text": "When does Mei want to complete the data collection?",
+          "answer": "B",
+          "options": [
+            { "key": "A", "text": "by the end of term" },
+            { "key": "B", "text": "before the half-term holiday" },
+            { "key": "C", "text": "within the next week" }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "What does Jack say about each of the following possible solutions? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.",
+      "layout": { "boxTitle": "Comments", "title": "Possible solutions" },
+      "optionList": [
+        { "key": "A", "text": "It would be opposed by local businesses." },
+        { "key": "B", "text": "It would be too expensive." },
+        { "key": "C", "text": "It could be introduced quickly." },
+        { "key": "D", "text": "More information is needed." },
+        { "key": "E", "text": "It was unsuccessful elsewhere." },
+        { "key": "F", "text": "It is popular with children." }
+      ],
+      "questions": [
+        { "number": 27, "text": "closing the road to cars", "answer": "A" },
+        { "number": 28, "text": "a walking bus", "answer": "C" },
+        { "number": 29, "text": "more space for bicycles", "answer": "D" },
+        { "number": 30, "text": "different start and finishing times", "answer": "E" }
+      ]
+    }
+  ]
+}

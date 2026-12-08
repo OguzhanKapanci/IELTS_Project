@@ -1,0 +1,85 @@
+{
+  "test": {
+    "title": "Listening Test 12",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "lec": { "name": "Lecturer", "voice": "am_adam", "lang": "en-us" }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: the history of paper",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test12/part4.mp3"
+  },
+  "script": [
+    { "narrator": "Part 4. You will hear a lecture about the history of paper. First, you have some time to look at questions 31 to 40." },
+    { "pause": 45 },
+    { "narrator": "Now listen carefully and answer questions 31 to 40." },
+    { "pause": 1.5 },
+    { "s": "lec", "text": "Good morning. In today's lecture, I'm going to talk about a material that most of us use every day without a second thought: paper. Its history tells us a great deal about how knowledge has been recorded and shared over the last two thousand years." },
+    { "s": "lec", "text": "Let's start by considering what people wrote on before paper existed. In ancient China, the most common material was bamboo. Texts were written on narrow strips of it, which were then tied together. Bamboo was cheap and widely available, but a book made in this way was extremely heavy and took up a great deal of space.", "q": [31] },
+    { "s": "lec", "text": "The alternative was silk, which was light and pleasant to write on. The problem with silk was that it was far too expensive for everyday use, so it was mainly reserved for important documents.", "q": [32] },
+    { "s": "lec", "text": "The invention of paper is traditionally credited to a man called Cai Lun, who was an official at the emperor's court in the early second century. We now know that simpler forms of paper existed before his time, but Cai Lun is thought to have greatly improved the process and to have made it widely known.", "q": [33] },
+    { "s": "lec", "text": "The basic method was simple. Plant material was soaked and beaten until the fibres separated, then mixed with water. A screen was dipped into the mixture and lifted out, leaving a thin layer of fibres, which was pressed and dried. Cai Lun's paper was made from a mixture of materials, including tree bark, hemp, old rags and even worn-out fishing nets, which made it both cheap and strong.", "q": [34] },
+    { "s": "lec", "text": "For several centuries, papermaking remained largely a Chinese secret. It spread slowly to Korea and Japan, and then westwards along the trade routes of Central Asia. According to tradition, the knowledge reached the city of Samarkand in the eighth century, although historians now question the details of that story. What is certain is that by the end of the eighth century there was a paper mill in Baghdad. The papermakers there couldn't obtain the plants used in China, so they used linen instead, and the Islamic world soon became a major centre of paper production.", "q": [35] },
+    { "s": "lec", "text": "Paper arrived in Europe rather late. It was brought by Arab traders and settlers to Spain, where the first European paper mills were established in the twelfth century. From there it spread to Italy, and it was Italian papermakers who made some of the most important improvements.", "q": [36] },
+    { "s": "lec", "text": "One of these was the introduction of watermarks. By adding a design made of wire to the screen, papermakers could create a faint image in the paper that became visible when it was held up to the light. This allowed each mill to identify its own products, rather like a modern brand name.", "q": [37] },
+    { "s": "lec", "text": "The Italians also mechanised part of the process. Instead of beating the fibres by hand, they used heavy hammers driven by water wheels, which made it possible to produce paper much more quickly and in far greater quantities.", "q": [38] },
+    { "s": "lec", "text": "The invention of printing in the fifteenth century greatly increased the demand for paper, and by the eighteenth century, European papermakers faced a serious problem. Paper was still made largely from rags, and there simply weren't enough old clothes to meet demand. Various alternatives were tried, but the solution finally came in the nineteenth century, when methods were developed for making paper from wood pulp. Wood was plentiful, and the price of paper fell dramatically, which helped to make cheap newspapers and books available to ordinary people.", "q": [39] },
+    { "s": "lec", "text": "There was, however, a hidden cost. The chemicals used to process the wood made the paper acidic, and over time this causes it to turn yellow and become brittle. Many books printed in the nineteenth and twentieth centuries are now slowly falling apart, while much older documents made from rag paper are still in excellent condition. Libraries around the world now spend large sums on treating these books to slow down the damage.", "q": [40] },
+    { "s": "lec", "text": "In the next lecture, we'll look at the history of printing itself, and at how it changed the way that ideas spread." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers." }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "The history of paper",
+        "lines": [
+          { "h": "Before paper" },
+          { "q": 31 },
+          { "q": 32 },
+          { "h": "Invention in China" },
+          { "q": 33 },
+          { "t": "fibres soaked, beaten and mixed with water, then lifted on a screen" },
+          { "q": 34 },
+          { "h": "Spread to the west" },
+          { "t": "8th century: paper mill in Baghdad" },
+          { "q": 35 },
+          { "q": 36 },
+          { "h": "Improvements in Italy" },
+          { "q": 37 },
+          { "q": 38 },
+          { "h": "Modern paper" },
+          { "q": 39 },
+          { "q": 40 }
+        ]
+      },
+      "questions": [
+        { "number": 31, "text": "texts written on strips of ________, which were very heavy", "answer": "bamboo" },
+        { "number": 32, "text": "silk was too ________ for everyday use", "answer": "expensive" },
+        { "number": 33, "text": "Cai Lun: an official at the emperor's ________", "answer": "court" },
+        { "number": 34, "text": "made from bark, hemp, fishing nets and old ________", "answer": "rags" },
+        { "number": 35, "text": "papermakers in Baghdad used ________ instead of Chinese plants", "answer": "linen" },
+        { "number": 36, "text": "reached Europe through ________ in the 12th century", "answer": "Spain" },
+        { "number": 37, "text": "Italian mills identified their paper with ________", "answer": "watermarks", "acceptedAnswers": ["watermarks", "watermark"] },
+        { "number": 38, "text": "hammers driven by ________ wheels", "answer": "water" },
+        { "number": 39, "text": "19th century: paper made from wood ________", "answer": "pulp" },
+        { "number": 40, "text": "acidic paper turns yellow and becomes ________", "answer": "brittle" }
+      ]
+    }
+  ]
+}

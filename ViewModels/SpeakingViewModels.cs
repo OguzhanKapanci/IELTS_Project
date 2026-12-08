@@ -19,14 +19,14 @@ namespace IELTS_Project.ViewModels
     // Yapay zekâ değerlendirmesi (FeedbackJson)
     // Parts: bölüm bölüm tahmini band ve öğüt. LengthPenalty: az ya da boş cümleli cevaplar için Akıcılık'tan düşülen puan
     // (FluencyBeforePenalty: düşülmeden önceki band). Conclusion: sonuç paragrafı.
-    // Weaknesses: genel zayıf yönler (Improvements ise bundan sonra ne çalışacağı). Eski kayıtlarda bunlar yoktur (null).
+    // Weaknesses, Strengths, ModelAnswers, GoodPhrases, Upgrades, RepeatedPhrases: yalnızca eski kayıtlarda var; artık üretilmiyor ve gösterilmiyor.
     public record SpeakingFeedback(
         CriterionFeedback Fluency,
         CriterionFeedback Lexical,
         CriterionFeedback Grammar,
         CriterionFeedback Pronunciation,
         string Summary,
-        List<string> Strengths,
+        List<string>? Strengths, // eski sonuçlarda var; yeni değerlendirmelerde güçlü yönler bölüm bölüm veriliyor
         List<string> Improvements,
         List<CorrectionFeedback> Corrections,
         List<PartFeedback>? Parts = null,
@@ -62,7 +62,12 @@ namespace IELTS_Project.ViewModels
         int? Part2TalkSeconds,
         bool Part2FollowUp,
         int? Part2FollowUpSeconds,
-        int Part2Pauses = 0);
+        int Part2Pauses = 0,
+        SpeakingUsage? Usage = null);
+
+    // Sınavın OpenAI kullanımı (tarayıcı realtime olaylarından toplar): maliyeti ölçmek için
+    public record SpeakingUsage(int Responses, int RealtimeInput, int RealtimeCachedInput, int RealtimeAudioInput,
+        int RealtimeOutput, int RealtimeAudioOutput, int TranscriptionInput, int TranscriptionOutput);
 
     public record AnswerTiming(int Part, int Seconds, bool Cut, int Pauses = 0);
 

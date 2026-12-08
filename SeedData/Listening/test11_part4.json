@@ -1,0 +1,85 @@
+{
+  "test": {
+    "title": "Listening Test 11",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "lec": { "name": "Lecturer", "voice": "bf_emma", "lang": "en-gb" }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: bioluminescence",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test11/part4.mp3"
+  },
+  "script": [
+    { "narrator": "Part 4. You will hear a lecture about bioluminescence, the production of light by living things. First, you have some time to look at questions 31 to 40." },
+    { "pause": 45 },
+    { "narrator": "Now listen carefully and answer questions 31 to 40." },
+    { "pause": 1.5 },
+    { "s": "lec", "text": "Good afternoon. Today's topic is bioluminescence, which simply means the production of light by living organisms. If you've ever seen a firefly on a summer evening, or the sea sparkling at night as a boat moves through it, you've seen bioluminescence. It's a remarkable ability, and it has evolved independently dozens of times in very different groups of organisms." },
+    { "s": "lec", "text": "Let's begin with how the light is produced. In almost every case, it's the result of a chemical reaction inside the organism. A substance called luciferin reacts with oxygen, and this reaction is speeded up by an enzyme, known as luciferase. The energy released by the reaction is given off as light.", "q": [31] },
+    { "s": "lec", "text": "What makes this light so unusual is its efficiency. An ordinary light bulb of the old-fashioned kind wastes most of its energy, which is why it becomes hot to the touch. Bioluminescence, by contrast, gives off almost no heat at all, and for that reason it's sometimes described as cold light.", "q": [32] },
+    { "s": "lec", "text": "So where do we find bioluminescent organisms? The answer, overwhelmingly, is in the ocean. On land, the ability is relatively rare. There are fireflies, of course, and glow-worms, and a number of fungi that grow on rotting wood and produce a faint green glow. But in the deep sea it's the rule rather than the exception. One major survey, which used cameras on underwater vehicles, found that roughly three-quarters of the animals it recorded were capable of producing light.", "q": [33, 34] },
+    { "s": "lec", "text": "Why is it so common there? Well, below a depth of about a thousand metres, no sunlight reaches the water at all. In a world of complete darkness, the ability to make light is enormously valuable, and it's used for a number of different purposes." },
+    { "s": "lec", "text": "The first is communication, especially between males and females. Fireflies are the best-known example. Each species has its own pattern of flashes, a bit like a code, and they use these patterns to find a mate of the right species.", "q": [35] },
+    { "s": "lec", "text": "The second purpose is finding food. The anglerfish, which lives in the deep ocean, has a long spine on its head with a glowing tip. It holds this light in front of its mouth as a lure, and small fish that swim towards it are quickly swallowed.", "q": [36] },
+    { "s": "lec", "text": "The third purpose, and probably the most important, is defence. Some of the methods are surprisingly sophisticated. Many fish and squid that live in the middle depths have lights along their undersides. You might think this would make them easier to see, but in fact it does the opposite. A predator looking up from below sees the faint light coming from the surface, and any animal above it appears as a dark shape. By producing light that matches the brightness from above, these animals can hide their silhouette. This is known as counter-illumination.", "q": [37] },
+    { "s": "lec", "text": "Another defensive strategy is sometimes called the burglar alarm. Tiny organisms called dinoflagellates, which are responsible for the glowing waves you see on some beaches, flash when they're disturbed. The theory is that when a small animal starts to eat them, the flashes attract the attention of larger predators, which then attack the animal that was feeding on the dinoflagellates.", "q": [38] },
+    { "s": "lec", "text": "Now, a word about colour. Most bioluminescence in the sea is blue, and there's a good reason for this. Blue light travels further through water than any other colour, so it's the most effective for signalling. There are some interesting exceptions, though. A few species of deep-sea dragonfish produce red light, which most other animals in the deep sea can't detect. They use it rather like a hidden searchlight, which lets them see their prey without being noticed.", "q": [39] },
+    { "s": "lec", "text": "Finally, let's consider how humans have made use of bioluminescence. The most important applications are in medical research. Scientists can take the gene for luciferase and insert it into other organisms, so that particular cells give off light. This allows researchers to track cells inside a living animal, for example to follow how a cancer is spreading, without having to perform an operation. Similar reactions are used in the food industry to check whether surfaces have been properly cleaned.", "q": [40] },
+    { "s": "lec", "text": "Next week, we'll look at another way in which animals use light, by examining how different species see in the dark." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers." }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Bioluminescence",
+        "lines": [
+          { "h": "How light is produced" },
+          { "q": 31 },
+          { "t": "the reaction is speeded up by an enzyme (luciferase)" },
+          { "q": 32 },
+          { "h": "Where it is found" },
+          { "q": 33 },
+          { "q": 34 },
+          { "h": "Purposes" },
+          { "q": 35 },
+          { "q": 36 },
+          { "q": 37 },
+          { "q": 38 },
+          { "h": "Colour" },
+          { "q": 39 },
+          { "t": "dragonfish: red light, like a hidden searchlight" },
+          { "h": "Human uses" },
+          { "q": 40 }
+        ]
+      },
+      "questions": [
+        { "number": 31, "text": "luciferin reacts with ________", "answer": "oxygen" },
+        { "number": 32, "text": "gives off almost no ________, so called 'cold light'", "answer": "heat" },
+        { "number": 33, "text": "about three-quarters of animals in the deep ________ produce light", "answer": "sea", "acceptedAnswers": ["sea", "ocean"] },
+        { "number": 34, "text": "on land: fireflies, glow-worms and some ________", "answer": "fungi", "acceptedAnswers": ["fungi", "funguses", "fungus"] },
+        { "number": 35, "text": "fireflies: flash patterns help them find a ________", "answer": "mate" },
+        { "number": 36, "text": "anglerfish: glowing tip used as a ________ to catch fish", "answer": "lure" },
+        { "number": 37, "text": "counter-illumination: lights on the underside hide the animal's ________", "answer": "silhouette" },
+        { "number": 38, "text": "'burglar alarm': flashes attract larger ________", "answer": "predators", "acceptedAnswers": ["predators", "predator"] },
+        { "number": 39, "text": "most light is blue because blue travels furthest through ________", "answer": "water" },
+        { "number": 40, "text": "luciferase gene allows researchers to track ________ inside living animals", "answer": "cells" }
+      ]
+    }
+  ]
+}

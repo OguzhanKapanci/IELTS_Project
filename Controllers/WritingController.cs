@@ -37,7 +37,6 @@ namespace IELTS_Project.Controllers
         {
             var tests = await _db.ExamTests
                 .Where(t => t.Skill == ExamSkill.Writing && t.Passages.Any() && t.Passages.All(p => p.IsApproved))
-                .OrderBy(t => t.Title)
                 .Select(t => new TestListItemVm
                 {
                     TestId = t.Id,
@@ -48,6 +47,7 @@ namespace IELTS_Project.Controllers
                     PartCount = t.Passages.Count
                 })
                 .ToListAsync();
+            tests = tests.ByTestNumber(t => t.Title);
 
             if (User.Identity?.IsAuthenticated == true)
             {

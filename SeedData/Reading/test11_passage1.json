@@ -1,0 +1,196 @@
+{
+  "test": {
+    "title": "Academic Reading Test 11",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "The Frozen Water Trade",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Today ice is so cheap and so easy to produce that it is difficult to imagine it was once a luxury shipped across oceans. Yet for most of the nineteenth century, natural ice cut from frozen lakes in New England was one of the more unusual exports of the United States, carried in sailing ships to the Caribbean, South America and even India. The trade that made this possible was built almost entirely by one stubborn businessman from Boston, whose early efforts were widely regarded as foolish."
+      },
+      {
+        "label": "",
+        "text": "Frederic Tudor came from a wealthy family, but he chose not to follow his father and brothers to university. In 1805, at a family gathering, it was suggested half as a joke that the ice which covered the ponds around Boston every winter could be sold in hot countries, where cold drinks were almost unknown. Tudor took the idea seriously. The following year he bought a ship and sent around 130 tons of ice to the island of Martinique in the Caribbean. Remarkably, much of the cargo survived the three-week voyage, but the venture still lost money. There was nowhere on the island to store the ice, and local people had no idea what to do with it, so most of it melted within days of its arrival."
+      },
+      {
+        "label": "",
+        "text": "Over the following years, Tudor came to understand that the problem was not transport but storage and demand. He began building insulated ice houses at the ports where he traded, the first of them in Havana, and he experimented with different ways of reducing melting. He also set about creating a market. According to one account, he persuaded bar owners to serve drinks with ice at the same price as warm ones, reasoning that customers who became used to cold drinks would never want to go back. He showed hospitals how ice could cool patients suffering from fever and taught cooks how to make ice cream. These efforts were expensive, and for more than a decade the business made heavy losses. Tudor was imprisoned for debt on more than one occasion, but he refused to give up."
+      },
+      {
+        "label": "",
+        "text": "Two technical developments eventually transformed his fortunes. The first concerned insulation. After testing many materials, including straw and wood shavings, Tudor found that sawdust gave the best protection, and it had the great advantage of costing almost nothing, since it was a waste product of the sawmills of Maine. Packed tightly around blocks of ice in the hold of a ship, it reduced losses on long voyages dramatically. The second development was the work of Nathaniel Wyeth, one of Tudor's suppliers, who in 1825 introduced a horse-drawn cutter that marked out the surface of a frozen pond in a regular grid. Before this, ice had been broken up with axes and saws into irregular lumps that were difficult to stack. The new method produced uniform blocks which could be packed together closely, leaving little air between them, and it greatly reduced the cost of harvesting."
+      },
+      {
+        "label": "",
+        "text": "With these improvements, Tudor attempted his most ambitious voyage. In 1833 a ship called the Tuscany left Boston for Calcutta, a journey of around four months that took it twice across the equator. Of the 180 tons of ice loaded at the start, roughly 100 tons arrived. The British residents of the city were astonished, and a special ice house was built by public subscription to receive future cargoes. For the next few decades, ice was a profitable export to India, and by the time of his death in 1864 Tudor had become one of the richest men in Boston. His success also attracted competitors, and the business that he had started alone became a substantial industry."
+      },
+      {
+        "label": "",
+        "text": "At its height, in the second half of the century, the trade employed thousands of workers during the winter harvest, many of them farmers who had little other work at that time of year. Ponds near Boston, including Walden Pond, where the writer Henry David Thoreau watched teams of ice cutters at work, were harvested on an industrial scale. Ice was stored in huge wooden buildings beside the water and later carried by rail to the ports. Within the United States, too, demand grew rapidly. City households bought ice for their kitchens, and the meat and dairy industries used it to keep their products fresh while they were transported over long distances."
+      },
+      {
+        "label": "",
+        "text": "The decline of the natural ice trade was gradual rather than sudden. Machines that could make ice artificially had been developed by the middle of the nineteenth century, but for many years they were expensive to run and the ice they produced was considered inferior. Natural ice, on the other hand, became increasingly difficult to obtain in a pure state, because many lakes near growing cities were polluted by sewage and industrial waste. Health authorities began to warn against using it, and manufactured ice, made from clean water, gained a reputation for being safer. Warm winters, which occasionally destroyed the harvest altogether, added to the uncertainty. By the 1920s, electric refrigerators were starting to appear in homes, and the trade that Tudor had built disappeared within a generation."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "Tudor studied at university before starting his business.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 2,
+          "text": "Most of the ice sent to Martinique melted during the voyage.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 3,
+          "text": "Tudor's first ice house was built in Havana.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 4,
+          "text": "Bar owners in the Caribbean were reluctant to accept Tudor's offer.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 5,
+          "text": "Tudor continued his business despite being sent to prison.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 6,
+          "text": "Nathaniel Wyeth later became a business rival of Tudor.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 13,
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "The natural ice trade",
+        "lines": [
+          {
+            "h": "Improvements"
+          },
+          {
+            "q": 7
+          },
+          {
+            "q": 8
+          },
+          {
+            "h": "The voyage to India"
+          },
+          {
+            "t": "1833: about 100 of 180 tons of ice reached Calcutta"
+          },
+          {
+            "q": 9
+          },
+          {
+            "h": "The industry at its height"
+          },
+          {
+            "q": 10
+          },
+          {
+            "q": 11
+          },
+          {
+            "h": "Reasons for decline"
+          },
+          {
+            "q": 12
+          },
+          {
+            "q": 13
+          },
+          {
+            "t": "home refrigerators from the 1920s"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 7,
+          "text": "ice packed in ________, a cheap waste product",
+          "answer": "sawdust"
+        },
+        {
+          "number": 8,
+          "text": "a horse-drawn cutter produced ________ blocks that could be stacked closely",
+          "answer": "uniform"
+        },
+        {
+          "number": 9,
+          "text": "an ice house in Calcutta was paid for by public ________",
+          "answer": "subscription"
+        },
+        {
+          "number": 10,
+          "text": "many winter workers were ________",
+          "answer": "farmers",
+          "acceptedAnswers": [
+            "farmers",
+            "farmer"
+          ]
+        },
+        {
+          "number": 11,
+          "text": "ice was taken from storage to the ports by ________",
+          "answer": "rail",
+          "acceptedAnswers": [
+            "rail",
+            "railway",
+            "train"
+          ]
+        },
+        {
+          "number": 12,
+          "text": "lakes near cities became ________",
+          "answer": "polluted"
+        },
+        {
+          "number": 13,
+          "text": "harvests were sometimes lost because of warm ________",
+          "answer": "winters",
+          "acceptedAnswers": [
+            "winters",
+            "winter"
+          ]
+        }
+      ]
+    }
+  ]
+}

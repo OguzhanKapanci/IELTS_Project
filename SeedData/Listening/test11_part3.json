@@ -1,0 +1,140 @@
+{
+  "test": {
+    "title": "Listening Test 11",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "priya": { "name": "Priya", "voice": "bf_isabella", "lang": "en-gb" },
+    "tom": { "name": "Tom", "voice": "bm_fable", "lang": "en-gb" }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 3,
+    "title": "Evaluating a student mentoring scheme",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test11/part3.mp3"
+  },
+  "script": [
+    { "narrator": "Part 3. You will hear two education students, Priya and Tom, discussing a project in which they are evaluating a mentoring scheme for first-year students. First, you have some time to look at questions 21 to 27." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 21 to 27." },
+    { "pause": 1.5 },
+    { "s": "priya", "text": "So, Tom, shall we start with the background section? We need to explain why the university set up the mentoring scheme in the first place." },
+    { "s": "tom", "text": "Right. I went through the documents from the student services office. The main reason they give is that too many students were leaving during their first year. Apparently it was almost one in ten, which is higher than at similar universities." },
+    { "s": "priya", "text": "And the report also mentioned loneliness, didn't it? A lot of first-years said in surveys that they found it hard to make friends, especially those living off campus.", "q": [21, 22] },
+    { "s": "tom", "text": "Yes. Some people assume it was about exam results, but the documents don't really say that. In fact, first-year results had been improving. And there's nothing about complaints from parents either, although I'd half expected there would be." },
+    { "s": "priya", "text": "OK. So the two reasons are students dropping out and students feeling isolated. Now, the main part of our report looks at the different activities the mentors organise. Let's go through what we found for each one." },
+    { "s": "tom", "text": "Let's start with the weekly meetings between each mentor and their group of first-years. From the questionnaire, those were the activity the students valued most. Several people said they wouldn't have got through the first term without them.", "q": [23] },
+    { "s": "priya", "text": "Definitely. What about the online chat group? I thought that would be really successful, but the mentors told us hardly anyone used it after the first couple of weeks.", "q": [24] },
+    { "s": "tom", "text": "I think people just preferred their own social media. Then there's the campus tour at the start of the year. The mentors all said it was a good idea, but quite a few of the first-years told us that by the time it happened, they'd already found their way around. It should really be held in the first few days, not the third week.", "q": [25] },
+    { "s": "priya", "text": "I agree. And the study skills workshops? The comments on those were interesting. The students who went found them useful, but they're optional, and the ones who most needed them often didn't go. A couple of tutors suggested that every first-year should have to attend at least one.", "q": [26] },
+    { "s": "tom", "text": "That makes sense. And finally the social events, like the film nights and the trips. They were well attended, but the mentors complained that they were difficult to arrange, because they had to book rooms, collect money and so on, all on top of their own studies.", "q": [27] },
+    { "s": "priya", "text": "Maybe the student union could help with that. We could mention it in our recommendations." },
+    { "s": "tom", "text": "Good point. We could also suggest that mentors get some kind of recognition for the time they put in, like a certificate. Several of them told us they felt their work wasn't really noticed by the university." },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 28 to 30." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 28 to 30." },
+    { "pause": 1.5 },
+    { "s": "tom", "text": "There's one problem we need to deal with, though. Our questionnaire. We sent it to all three hundred first-years in the scheme, but only forty-two filled it in." },
+    { "s": "priya", "text": "I know. The questions themselves seemed fine, because nobody said they found them confusing. I think the timing was the problem. It went out just before the exams, when everyone was busy revising.", "q": [28] },
+    { "s": "tom", "text": "So what should we do? We could send it out again, but we haven't really got time to wait for more replies." },
+    { "s": "priya", "text": "Our supervisor suggested offering a prize, like a voucher, to encourage people. But I'm not sure that's a good idea. It might mean people just fill it in without thinking." },
+    { "s": "tom", "text": "I agree. What about talking to some of the first-years face to face instead? We could pick ten or twelve, and it would give us much more detailed information than the questionnaire anyway." },
+    { "s": "priya", "text": "Yes, let's do that. We'll need to explain in the report why we changed our approach, though.", "q": [29] },
+    { "s": "tom", "text": "Of course. So what's next? Shall I start writing up the findings?" },
+    { "s": "priya", "text": "Actually, I think we should check that we're allowed to use the student services documents first. Some of them were marked confidential. I'll email the office this afternoon and ask for permission, and then we can decide how much detail to include.", "q": [30] },
+    { "s": "tom", "text": "Good idea. And I'll start contacting the first-years for the interviews." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3." },
+    { "pause": 30 }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 21,
+      "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        { "key": "A", "text": "the number of students leaving in their first year" },
+        { "key": "B", "text": "complaints from parents" },
+        { "key": "C", "text": "students feeling isolated" },
+        { "key": "D", "text": "poor examination results" },
+        { "key": "E", "text": "a shortage of student accommodation" }
+      ],
+      "questions": [
+        { "number": 21, "text": "Which TWO reasons did the university give for setting up the mentoring scheme?", "answer": "A" },
+        { "number": 22, "text": "Which TWO reasons did the university give for setting up the mentoring scheme?", "answer": "C" }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 23,
+      "endNumber": 27,
+      "instructions": "What comment do the students make about each of the following mentoring activities? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 23–27.",
+      "layout": { "boxTitle": "Comments", "title": "Mentoring activities" },
+      "optionList": [
+        { "key": "A", "text": "It was rarely used." },
+        { "key": "B", "text": "It was hard for mentors to organise." },
+        { "key": "C", "text": "Students found it the most helpful." },
+        { "key": "D", "text": "It should be made compulsory." },
+        { "key": "E", "text": "It took place too late." },
+        { "key": "F", "text": "It cost too much to run." },
+        { "key": "G", "text": "It was mainly attended by international students." }
+      ],
+      "questions": [
+        { "number": 23, "text": "weekly group meetings", "answer": "C" },
+        { "number": 24, "text": "online chat group", "answer": "A" },
+        { "number": 25, "text": "campus tour", "answer": "E" },
+        { "number": 26, "text": "study skills workshops", "answer": "D" },
+        { "number": 27, "text": "social events", "answer": "B" }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 28,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 28,
+          "text": "Why do the students think few people completed the questionnaire?",
+          "answer": "C",
+          "options": [
+            { "key": "A", "text": "The questions were difficult to understand." },
+            { "key": "B", "text": "It was too long." },
+            { "key": "C", "text": "It was sent at a busy time." }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "How do the students decide to collect more information?",
+          "answer": "B",
+          "options": [
+            { "key": "A", "text": "by offering a reward for completing the questionnaire" },
+            { "key": "B", "text": "by interviewing a small number of students" },
+            { "key": "C", "text": "by sending the questionnaire again" }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What will Priya do next?",
+          "answer": "A",
+          "options": [
+            { "key": "A", "text": "ask for permission to use some documents" },
+            { "key": "B", "text": "start writing up the findings" },
+            { "key": "C", "text": "contact students for interviews" }
+          ]
+        }
+      ]
+    }
+  ]
+}

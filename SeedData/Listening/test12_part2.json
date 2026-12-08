@@ -1,0 +1,151 @@
+{
+  "test": {
+    "title": "Listening Test 12",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "manager": { "name": "Manager", "voice": "bm_george", "lang": "en-gb" }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 2,
+    "title": "The opening of a new sports centre",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test12/part2.mp3"
+  },
+  "script": [
+    { "narrator": "Part 2. You will hear the manager of a new sports centre talking to a group of local residents. First, you have some time to look at questions 11 to 14." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 11 to 14." },
+    { "pause": 1.5 },
+    { "s": "manager", "text": "Good evening, everyone, and thank you for coming. My name's Daniel Price, and I'm the manager of the new Eastfield Sports Centre, which opens next month. I'd like to tell you about what we'll be offering and answer some of the questions people have been asking." },
+    { "s": "manager", "text": "First of all, I know many of you were worried when the old swimming baths closed three years ago. There were rumours that the land would be sold for housing, and I can understand why people thought that. In fact, the council always planned to build a replacement, but it took longer than expected to find the money. In the end, about half of the cost came from a national sports fund, which is why we've been able to include so many facilities.", "q": [11] },
+    { "s": "manager", "text": "The building itself has been designed to use as little energy as possible. The roof is covered with solar panels, but the most important feature is something you can't see. The heat from the swimming pool, which would normally escape through the roof, is collected and used to warm the rest of the building. That alone should reduce our energy bills by about a third.", "q": [12] },
+    { "s": "manager", "text": "Now, opening hours. We'll be open from six in the morning until ten at night on weekdays, and from eight until eight at weekends. A lot of people asked us to open earlier at weekends, but our surveys showed very few people would actually come before eight, so we've decided against it for now.", "q": [13] },
+    { "s": "manager", "text": "As for membership, we've kept things simple. There's a monthly membership that covers everything, but you don't have to join to use the centre. Anyone can pay for a single visit. What we have introduced is a reduced price for people who live in the borough, which you can get by showing proof of your address when you register.", "q": [14] },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 15 to 20." },
+    { "pause": 1.5 },
+    { "s": "manager", "text": "Let me tell you about the facilities. In addition to the main pool, there's a smaller teaching pool, where the water is kept warmer for young children and for people who are recovering from injuries. The sports hall can be used for basketball, badminton and five-a-side football, and on the first floor we have a large gym. Unfortunately, we weren't able to include squash courts, because there simply wasn't enough space, and the climbing wall that appeared in the early plans had to be dropped to keep the costs down.", "q": [15, 16] },
+    { "s": "manager", "text": "Something that I'm particularly pleased about is the café. Rather than bringing in a large chain, we've given it to a local social enterprise that provides training and jobs for young people who've had difficulty finding work. And there's a crèche, so parents can leave children under five while they use the gym or the pool." },
+    { "s": "manager", "text": "We've also thought carefully about accessibility. All the changing rooms are on the ground floor, and there's a hoist to help wheelchair users get in and out of the pool. Several of our staff have been trained in sign language, too. We did consider providing a minibus to bring people from the outlying villages, but the cost of running it would have been too high. However, we've persuaded the bus company to add a stop right outside the entrance.", "q": [17, 18] },
+    { "s": "manager", "text": "Finally, I'd like to mention the opening day itself, which is on Saturday the fourteenth. Everything will be free that day, and there'll be taster sessions in all kinds of activities. We'll also be holding a competition for local schools in the main pool, with prizes for the winners. An Olympic swimmer who grew up in the town has agreed to open the centre officially, and she'll be signing autographs afterwards. Sadly, we're not able to offer free membership to the first visitors, as some people have suggested, but anyone who signs up on the day will get their first month at half price.", "q": [19, 20] },
+    { "s": "manager", "text": "Right, I'll stop there. There are leaflets with the full timetable on the table by the door, so please take one on your way out. And now I'm happy to take any questions." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2." },
+    { "pause": 30 }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "layout": { "title": "Eastfield Sports Centre" },
+      "questions": [
+        {
+          "number": 11,
+          "text": "Why did it take a long time to build the new sports centre?",
+          "answer": "B",
+          "options": [
+            { "key": "A", "text": "The land was going to be used for housing." },
+            { "key": "B", "text": "It was difficult to obtain enough funding." },
+            { "key": "C", "text": "Local residents objected to the plans." }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "What does the manager say is the most important energy-saving feature?",
+          "answer": "A",
+          "options": [
+            { "key": "A", "text": "reusing heat from the pool" },
+            { "key": "B", "text": "solar panels on the roof" },
+            { "key": "C", "text": "special windows" }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Why will the centre not open before eight o'clock at weekends?",
+          "answer": "C",
+          "options": [
+            { "key": "A", "text": "It would cost too much in staff wages." },
+            { "key": "B", "text": "Residents complained about noise." },
+            { "key": "C", "text": "Few people would use it at that time." }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "Who can get a reduced price?",
+          "answer": "B",
+          "options": [
+            { "key": "A", "text": "people who buy a monthly membership" },
+            { "key": "B", "text": "people who live in the local area" },
+            { "key": "C", "text": "people who visit at quiet times" }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 15,
+      "endNumber": 16,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        { "key": "A", "text": "a teaching pool" },
+        { "key": "B", "text": "squash courts" },
+        { "key": "C", "text": "a climbing wall" },
+        { "key": "D", "text": "a sports hall" },
+        { "key": "E", "text": "an outdoor running track" }
+      ],
+      "questions": [
+        { "number": 15, "text": "Which TWO facilities does the manager say the centre will NOT have?", "answer": "B" },
+        { "number": 16, "text": "Which TWO facilities does the manager say the centre will NOT have?", "answer": "C" }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 17,
+      "endNumber": 18,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        { "key": "A", "text": "a minibus service" },
+        { "key": "B", "text": "equipment for lifting people into the pool" },
+        { "key": "C", "text": "staff who can use sign language" },
+        { "key": "D", "text": "a lift to the first floor" },
+        { "key": "E", "text": "free parking for disabled visitors" }
+      ],
+      "questions": [
+        { "number": 17, "text": "Which TWO things does the manager mention to help disabled visitors?", "answer": "B" },
+        { "number": 18, "text": "Which TWO things does the manager mention to help disabled visitors?", "answer": "C" }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 19,
+      "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        { "key": "A", "text": "free membership for the first visitors" },
+        { "key": "B", "text": "a swimming competition for schools" },
+        { "key": "C", "text": "a talk by a famous coach" },
+        { "key": "D", "text": "an appearance by a well-known athlete" },
+        { "key": "E", "text": "a free meal in the café" }
+      ],
+      "questions": [
+        { "number": 19, "text": "Which TWO things will happen on the opening day?", "answer": "B" },
+        { "number": 20, "text": "Which TWO things will happen on the opening day?", "answer": "D" }
+      ]
+    }
+  ]
+}

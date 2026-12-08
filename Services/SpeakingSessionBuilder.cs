@@ -16,13 +16,22 @@ namespace IELTS_Project.Services
         public const int RoundingAnswerCap = 30; // Part 2 kapanış sorusu (sayfa kalan süreye göre kısaltır, en fazla 2:10)
 
         // Sınav görevlileri: her denemede sırayla biri gelir (kadın ve erkek sesler). Aynı denemede hep aynı görevli.
-        private static readonly Examiner[] Examiners =
+        // Voice: canlı modelin sesi (hazır ses dosyası yoksa); Kokoro: önceden üretilen ses dosyalarının sesi.
+        public static readonly Examiner[] Examiners =
         {
-            new("Emma", "marin"),
-            new("James", "cedar"),
-            new("Sophie", "coral"),
-            new("Daniel", "ash")
+            new("Emma", "marin", "bf_emma"),
+            new("James", "cedar", "bm_george"),
+            new("Sophie", "coral", "bf_isabella"),
+            new("Daniel", "ash", "bm_daniel")
         };
+
+        // Görevlinin sorular dışında söylediği kalıplar (sayfa bunları senaryodan alır)
+        public static readonly SpeakingPhrases Phrases = new(
+            Acks: new() { "Thank you.", "OK.", "Right.", "Thank you." },
+            Interrupts: new() { "Thank you, that's fine.", "OK, thank you.", "Right, thank you." },
+            MoveOn: "That's all right. Let's move on.",
+            Repeat: new() { "Of course.", "Sure." },
+            Thanks: "Thank you.");
 
         public static Examiner ExaminerFor(int attemptId) => Examiners[Math.Abs(attemptId) % Examiners.Length];
 
@@ -46,7 +55,9 @@ namespace IELTS_Project.Services
                         ["transcription"] = new Dictionary<string, object>
                         {
                             ["model"] = config["OpenAI:TranscriptionModel"] ?? "gpt-4o-mini-transcribe",
-                            ["language"] = "en"
+                            ["language"] = "en",
+                            // Sadece İngilizce yazıya dökülsün: Türkçe söz İngilizceye benzetilmesin, işaretlensin
+                            ["prompt"] = "Transcribe the English exactly as spoken, with mistakes. Write [non-English] for Turkish words. Keep place names like Antalya."
                         },
                         // Anlamsal konuşma algılama: sadece adayın cevabının bittiğini bildirir.
                         // create_response false: model kendiliğinden konuşmaz, sıradaki cümleyi sayfa verir.
@@ -92,7 +103,7 @@ namespace IELTS_Project.Services
                         text = topic.Intro + " " + text;
                         if (firstTopic) text = "Now, in this first part, I'd like to ask you some questions about yourself. " + text;
                     }
-                    part1.Add(new SpeakingStep(text, Part1AnswerCap));
+                    part1.Add(new SpeakingStep(text, Part1AnswerCap, i == 0 ? topic.Questions[i] : null));
                 }
                 firstTopic = false;
             }
@@ -103,7 +114,7 @@ namespace IELTS_Project.Services
             var part3 = def.Part3.Questions
                 .Select((q, i) => new SpeakingStep(i == 0
                     ? $"We've been talking about {topicPhrase}, and I'd like to discuss with you one or two more general questions related to this. Let's consider {def.Part3.Theme}. {q}"
-                    : q, Part3AnswerCap))
+                    : q, Part3AnswerCap, i == 0 ? q : null))
                 .ToList();
 
             var card = def.Part2.Topic + " You should say: " + string.Join("; ", def.Part2.Points) + "; " + def.Part2.Ending;
@@ -116,7 +127,24 @@ namespace IELTS_Project.Services
                 Part2Start: "All right? Remember you have one to two minutes for this, so don't worry if I stop you. I'll tell you when the time is up. Can you start speaking now, please?",
                 Part2Rounding: new SpeakingStep(def.Part2.RoundingOff, RoundingAnswerCap),
                 Part3: part3,
-                Closing: "That is the end of the speaking test.");
+                Closing: "That is the end of the speaking test.",
+                Phrases: Phrases);
+        }
+
+        // Görevlinin bu senaryoda söyleyebileceği bütün cümle parçaları (her biri ayrı ses dosyası)
+        public static IEnumerable<string> Segments(SpeakingScript script)
+        {
+            foreach (var step in script.Part1.Concat(script.Part3).Append(script.Part2Rounding))
+            {
+                yield return step.Text;
+                if (step.Repeat != null) yield return step.Repeat;
+            }
+            yield return script.Part2Intro;
+            yield return script.Part2Start;
+            yield return script.Closing;
+            var p = script.Phrases;
+            foreach (var t in p.Acks.Concat(p.Interrupts).Concat(p.Repeat).Append(p.MoveOn).Append(p.Thanks))
+                yield return t;
         }
 
         private static string Instructions(SpeakingTaskDef def) => $"""
@@ -130,9 +158,35 @@ namespace IELTS_Project.Services
             """;
     }
 
-    public record Examiner(string Name, string Voice);
+    public record Examiner(string Name, string Voice, string Kokoro);
 
-    public record SpeakingStep(string Text, int Cap);
+    public record SpeakingPhrases(List<string> Acks, List<string> Interrupts, string MoveOn, List<string> Repeat, string Thanks);
+
+    // Görevlinin önceden seslendirilmiş cümleleri: wwwroot/audio/speaking/{ses}/{metnin özeti}.mp3
+    // Dosyalar tools/tts/generate_speaking.py ile üretilir; dosyası olmayan cümleyi canlı model okur.
+    public static class SpeakingClips
+    {
+        public static string RelativePath(string kokoroVoice, string text)
+        {
+            var hash = Convert.ToHexString(System.Security.Cryptography.SHA1.HashData(System.Text.Encoding.UTF8.GetBytes(text.Trim())));
+            return $"audio/speaking/{kokoroVoice}/{hash[..16].ToLowerInvariant()}.mp3";
+        }
+
+        // Metin -> adres; sadece dosyası olan cümleler
+        public static Dictionary<string, string> Existing(SpeakingScript script, string kokoroVoice, string webRoot)
+        {
+            var clips = new Dictionary<string, string>();
+            foreach (var text in SpeakingSessionBuilder.Segments(script).Select(t => t.Trim()).Distinct())
+            {
+                var rel = RelativePath(kokoroVoice, text);
+                if (File.Exists(Path.Combine(webRoot, rel))) clips[text] = "/" + rel;
+            }
+            return clips;
+        }
+    }
+
+    // Repeat: tekrar istenince okunacak metin (konu girişi olmadan yalnızca soru); boşsa Text okunur
+    public record SpeakingStep(string Text, int Cap, string? Repeat = null);
 
     public record SpeakingScript(
         List<SpeakingStep> Part1,
@@ -140,5 +194,10 @@ namespace IELTS_Project.Services
         string Part2Start,
         SpeakingStep Part2Rounding,
         List<SpeakingStep> Part3,
-        string Closing);
+        string Closing,
+        SpeakingPhrases Phrases)
+    {
+        // Metin -> hazır ses dosyasının adresi (bu denemenin görevlisinin sesiyle)
+        public Dictionary<string, string> Clips { get; init; } = new();
+    }
 }
