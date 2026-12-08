@@ -611,6 +611,11 @@
     margin-bottom: 2rem;
 }
 
+.sp-part2-time {
+    margin: 0 0 .75rem;
+    font-size: .9375rem;
+}
+
 .sp-conclusion-links {
     margin: .75rem 0 0;
     font-size: .9375rem;

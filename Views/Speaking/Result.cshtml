@@ -99,6 +99,16 @@
                                     <span class="w-criterion-band" title="Bu bölümdeki performansına göre tahmini band">@B(pf.Band)</span>
                                 }
                             </header>
+                            @if (n == 2 && Model.Timing?.Part2TalkSeconds is int talk)
+                            {
+                                <p class="sp-part2-time">
+                                    Konuşma süren: <strong>@(talk / 60) dk @(talk % 60) sn</strong> <span class="muted">(en fazla 2 dk)</span>
+                                    @if (Model.Timing.Part2FollowUp && Model.Timing.Part2FollowUpSeconds is int fu)
+                                    {
+                                        <span class="muted"> · kapanış sorusuna cevabın @fu sn</span>
+                                    }
+                                </p>
+                            }
                             @if (!string.IsNullOrWhiteSpace(pf?.DevelopmentNote))
                             {
                                 <p class="sp-part-note @(pf.Development is "thin" or "very_thin" ? "is-warn" : "")">@pf.DevelopmentNote</p>

@@ -39,6 +39,7 @@
         voiceTestMs: 8000,      // mikrofon testi: bu sürede ses gelmezse başarısız
         pauseLevel: 0.06,       // bu seviyenin altı sessizlik sayılır (duraksama ölçümü)
         pauseMin: 2,            // cevabın ortasında bu kadar (sn) sessizlik = uzun duraksama
+        examinerRate: 1.12,     // hazır seslerin çalma hızı (perde değişmez); ses 0.85 hızında üretildi, biraz yavaş geliyordu
         maxTotal: Number(app.dataset.maxSeconds) || 1080
     };
 
@@ -79,7 +80,7 @@
     let afterExaminer = null;           // görevli konuşmayı bitirince çalışacak adım
     let testStartedAt = 0, partStartedAt = 0, prepStartedAt = 0;
     let listenSince = 0, answerStartedAt = 0, gotAnswer = false;
-    let talkStartedAt = 0;
+    let talkStartedAt = 0, talkSpeechAt = 0;   // Part 2: konuşma süresinin başladığı an / adayın ilk konuştuğu an
     let examinerSpeaking = false, candidateSpeaking = false, lastSilenceAt = 0;
     // Konuşma algılama "sustu" sinyalini adayın gerçekten sustuğu andan biraz sonra gönderir.
     // Olaylardaki ses zamanı (audio_*_ms, oturumun başından beri) ile saatimiz arasındaki fark: gerçek susma anını hesaplamak için
@@ -113,6 +114,24 @@
     const send = obj => { if (dc && dc.readyState === 'open') dc.send(JSON.stringify(obj)); };
     const ack = () => ACKS[ackIndex++ % ACKS.length];
     const words = text => (text.match(/[\p{L}\p{N}']+/gu) || []).length;
+
+    // Yazıya dökme modeli Türkçe cümleleri bazen işaretlemeden yazar. Cümlenin çoğu Türkçe ise [non-English] yapılır;
+    // İngilizce cümledeki tek bir Türkçe isim ("My name is Oğuzhan", "Antalya") olduğu gibi kalır.
+    const TR_CHARS = /[çğışöüÇĞİŞÖÜ]/;
+    const TR_WORDS = new Set(('ve bir bu şu o ne mi mı mu mü ben sen biz siz onlar var yok değil çok daha için gibi ama ile de da ki ' +
+        'evet hayır tamam yani şey bakalım buraya burada orada nasıl neden niye hani işte acaba belki şimdi sonra önce ' +
+        'kadar olarak oldu olur en yaptım yapıyorum diyorum biliyorum bilmiyorum anladın anlamadım abi kanka bro').split(' '));
+    function markNonEnglish(text) {
+        if (!text) return text;
+        const parts = text.match(/[^.!?]+[.!?]*\s*/g) || [text];
+        const out = parts.map(sentence => {
+            const tokens = sentence.toLowerCase().match(/[\p{L}']+/gu) || [];
+            if (tokens.length === 0) return sentence;
+            const turkish = tokens.filter(t => TR_CHARS.test(t) || TR_WORDS.has(t)).length;
+            return turkish >= 2 && turkish / tokens.length >= 0.5 ? '[non-English] ' : sentence;
+        });
+        return out.join('').replace(/(\[non-English\]\s*)+/g, '[non-English] ').trim();
+    }
 
     // Konuşmanın bittiği an: aday hâlâ konuşuyorsa şimdi, sustuysa son sessizliğin başladığı an
     function spokenSeconds(startedAt) {
@@ -170,6 +189,8 @@
             clipAudio.onerror = () => reject(new Error('clip'));
             clipAudio.muted = false;
             clipAudio.src = src;
+            clipAudio.preservesPitch = clipAudio.webkitPreservesPitch = true;
+            clipAudio.defaultPlaybackRate = clipAudio.playbackRate = CFG.examinerRate;
             clipAudio.play().catch(reject);
         }));
     }
@@ -316,9 +337,9 @@
         part = 2;
         partStartedAt = now();
         setLabel('Part 2');
-        ui.cueCard.hidden = false;
-        ui.cardStatus.textContent = 'Görevli konu kartını okuyor.';
-        ui.hint.textContent = 'Konu kartını oku. Görevli kartı okuduktan sonra 1 dakikalık hazırlık süren başlayacak.';
+        // Gerçek sınavdaki gibi: kart, görevli konuyu tanıtırken değil hazırlık başlarken verilir
+        ui.cueCard.hidden = true;
+        ui.hint.textContent = 'Görevli konuyu tanıtıyor. Konu kartı 1 dakikalık hazırlık süren başlayınca açılacak.';
         speak([prefix, script.part2Intro], startPreparation);
     }
 
@@ -328,8 +349,9 @@
         prepStartedAt = now();
         setLabel('Part 2 · hazırlık');
         micTrack.enabled = false;              // hazırlıkta mikrofon kapalı
+        ui.cueCard.hidden = false;
         ui.cardStatus.textContent = 'Hazırlık zamanı. İstersen not alabilirsin.';
-        ui.hint.textContent = 'Hazırlık süresi bitince görevli seni konuşmaya davet edecek; sonra 2 dakikalık konuşma süren başlar.';
+        ui.hint.textContent = 'Hazırlık süresi bitince görevli seni konuşmaya davet edecek. Konuşma süresi gerçek sınavdaki gibi ekranda gösterilmez; 2 dakika dolunca görevli seni durdurur.';
         showCardTimer('Hazırlık süresi', CFG.part2Prep);
         setExaminer('idle', 'Hazırlanmanı bekliyor');
         clearTimeout(prepTimer);
@@ -345,15 +367,15 @@
 
     function startTalk() {
         state = 'talk';
-        talkStartedAt = candidateSpeaking ? now() : 0;
+        talkStartedAt = now();                  // 2 dakika görevli "başla" dediği anda başlar (aday konuşmasa da)
+        talkSpeechAt = candidateSpeaking ? now() : 0;
         listenSince = now();
         lastSilenceAt = now();
         pauses = 0;
         quietSince = 0;
         ui.doneBtn.hidden = false;
         ui.cardStatus.textContent = 'Konuşma zamanı.';
-        ui.hint.textContent = 'Konu hakkında konuş; kartın her maddesine dengeli zaman ayır. Süre dolunca görevli seni durduracak; bitirdiğinde "Cevabım bitti"ye basabilirsin.';
-        showCardTimer('Konuşma süresi', CFG.part2Talk);
+        ui.hint.textContent = 'Konu hakkında konuş; kartın her maddesine dengeli zaman ayır. Süreyi kendin ayarla: 2 dakika dolunca görevli seni durduracak. Bitirdiğinde "Cevabım bitti"ye basabilirsin.';
         setExaminer('listening', 'Seni dinliyor');
     }
 
@@ -676,7 +698,7 @@
                 candidateSpeaking = true;
                 clearTimeout(advanceTimer);
                 if (state === 'answering' && !answerStartedAt) answerStartedAt = now();
-                if (state === 'talk' && !talkStartedAt) talkStartedAt = now();
+                if (state === 'talk' && !talkSpeechAt) talkSpeechAt = now();
                 break;
 
             case 'input_audio_buffer.speech_stopped':
@@ -720,6 +742,7 @@
                     entry.text = (ev.transcript || '').trim();
                     // Sessizlik ya da gürültüde yazıya dökme modeli bazen kendi talimatını geri yazar; bu cevap değildir
                     if (PROMPT_ECHO_RE.test(entry.text)) entry.text = '';
+                    entry.text = markNonEnglish(entry.text);
                     onCandidateText(entry);
                 }
                 break;
@@ -772,10 +795,7 @@
             ui.phaseTime.textContent = fmt(left);
             ui.cardTimerValue.textContent = fmt(left);
         } else if (state === 'talk') {
-            const left = CFG.part2Talk - (talkStartedAt ? secs(talkStartedAt) : 0);
-            ui.phaseTime.textContent = fmt(left);
-            ui.cardTimerValue.textContent = fmt(left);
-            ui.cardTimer.classList.toggle('is-low', left <= 15);
+            ui.phaseTime.textContent = '';      // konuşma süresi gösterilmez (gerçek sınavdaki gibi)
         } else {
             ui.phaseTime.textContent = part === 2 ? '' : fmt(secs(partStartedAt));
         }
@@ -816,7 +836,7 @@
     // Aday konuşmaya başladıktan sonra cevabın ortasındaki uzun sessizlikleri say.
     // Sessizlik ancak aday yeniden konuşursa sayılır (cevap sonundaki sessizlik duraksama değildir).
     function trackPauses() {
-        const started = state === 'answering' ? answerStartedAt : state === 'talk' ? talkStartedAt : 0;
+        const started = state === 'answering' ? answerStartedAt : state === 'talk' ? talkSpeechAt : 0;
         if (!started) { quietSince = 0; return; }
         if (micLevelNow < CFG.pauseLevel) {
             if (!quietSince) quietSince = now();
