@@ -34,6 +34,8 @@
         noAnswerTimeout: 15,    // soru sonrası hiç konuşmazsa sıradakine geç
         stuckSilence: 6,        // yedek: konuşma algılama "sustu" demese de mikrofon bu kadar (sn) sessizse cevap bitti say
         endOfAnswerPause: 3,    // aday sustuktan sonra bu kadar (sn) sessizlik olunca geç; nefes alıp devam ederse geçme
+        thinkingPause: 6,       // cevap yarım görünüyorsa (çok kısa ya da "because", "and" gibi bir bağlaçla bitiyorsa) bu kadar bekle
+        shortAnswerWords: 8,    // bu kadar İngilizce kelimeden kısa cevap henüz yarım sayılır
         voiceLevel: 0.15,       // mikrofon testi: bu seviyenin üstü "ses var"
         voiceNeededMs: 600,     // mikrofon testi: toplam bu kadar ses duyulunca başarılı
         voiceTestMs: 8000,      // mikrofon testi: bu sürede ses gelmezse başarısız
@@ -72,11 +74,16 @@
     let state = 'idle';
     let part = 1, p1 = 0, p3 = 0, ackIndex = 0;
     let current = null;                 // { text, cap } şu an cevaplanan soru
-    let repeats = 0;                    // bu soru için kaç kez tekrar istendi (en fazla 2 kez tekrarlanır)
+    let repeats = 0;                    // bu soru için kaç kez tekrar istendi (en fazla MAX_REPEATS kez tekrarlanır)
+    const MAX_REPEATS = 3;              // soru en az 4 kez okunur (ilk okuma + 3 tekrar); 4. istekte sıradakine geçilir
     // Yazıya dökme modelinin kendi talimatını geri yazdığı satırlar
     const PROMPT_ECHO_RE = /transcribe (the|only)|exactly as spoken|\[non-english\] (for|instead)|turkish learner of english|keep (place )?names|an english speaking exam/i;
-    const REPEAT_RE = /\b(repeat|again|pardon|didn'?t (understand|catch|get)|don'?t (understand|get it)|one more time|say that|last word|what does .+ mean)\b/i;
-    let notAnswered = false;            // üçüncü kez tekrar istendi: görevli sıradakine geçer, süre ortalamaya girmez
+    // İngilizce tekrar istekleri ("Can you repeat the question?", "Sorry, I didn't catch that", "Pardon?").
+    // Türkçe sözler yazıya dökülürken [non-English] olur; onlar tekrar isteği sayılmaz.
+    // "again" tek başına aranmaz ("I visit my family again" bir cevaptır): "say it again", "ask again", "again, please?" gibi
+    // Sunucudaki SpeakingLength.RepeatRequest ile aynı kalıp
+    const REPEAT_RE = /\b(repeat|pardon|rephrase|paraphrase|(say|ask|read|tell|explain|put)\b[^.!?]{0,20}\b(again|another way|differently|simpler|more simply)|explain (the question|that question|this question|what you mean|(it|that|this) (again|to me|please))|you (ask|say|read|tell me) (the|that|this|your) question|didn'?t (understand|catch|get|hear)|don'?t (understand|get it)|one more time|once more|say (that|it)|come again|last word|what (was|is) the question|what do you mean|what does .+ mean)\b|\bagain,? ?(please)? ?\?|^\s*(sorry|excuse me|what)\s*\??\s*$/i;
+    let notAnswered = false;            // dördüncü kez tekrar istendi: görevli sıradakine geçer, süre ortalamaya girmez
     let afterExaminer = null;           // görevli konuşmayı bitirince çalışacak adım
     let testStartedAt = 0, partStartedAt = 0, prepStartedAt = 0;
     let listenSince = 0, answerStartedAt = 0, gotAnswer = false;
@@ -307,6 +314,11 @@
     function next(interrupted) {
         clearTimeout(advanceTimer);
         if (finishing) return;
+        // Başka cevap gelmediyse tek kelimelik cevap da cevaptır: dökümden atılmasın (soru cevapsız sayılmasın)
+        if (state === 'answering' && !notAnswered) {
+            for (const e of items.values())
+                if (e.oneWord && e.ignored && e.at >= listenSince - 1000) e.ignored = false;
+        }
         recordAnswer(interrupted);
         markListenEnd();                        // bölüm değişmeden önce
         // Teşekkür sözü sadece gerçekten söylenecekse seçilir (açılış cümlesinde sıra harcanmasın)
@@ -417,6 +429,33 @@
         speak([prefix, script.closing], () => setTimeout(finish, 600));
     }
 
+    // Yazıya dökülemeyen konuşma dökümde böyle görünür; puanlamada cevap sayılır
+    const UNCLEAR = '[unclear speech]';
+    const TRAILING_RE = /(\b(and|but|because|so|or|like|the|a|an|to|of|that|which|when|if|um+|uh+|er+|erm|well|actually|also|then)|,|\.\.\.|…)\s*$/i;
+
+    // Bu cevapta şimdiye kadar söylenenler (yazıya dökülmüş kısımlar)
+    function answerText() {
+        return Array.from(items.values())
+            .filter(e => e.role === 'candidate' && e.at >= listenSince - 1000 && e.text && e.text !== UNCLEAR)
+            .sort((a, b) => a.seq - b.seq)
+            .map(e => e.text.replace(/\[non-english\]/gi, ' ').trim())
+            .join(' ').trim();
+    }
+
+    // Cümle kurarken duraklayan adayı kesme: cevap çok kısaysa ya da bağlaçla / virgülle bitiyorsa daha uzun bekle
+    function endPause() {
+        const text = answerText();
+        const unfinished = words(text) < CFG.shortAnswerWords || TRAILING_RE.test(text);
+        return unfinished ? CFG.thinkingPause : CFG.endOfAnswerPause;
+    }
+
+    // Yedek kural (konuşma algılama takılırsa): mikrofon bu kadar sessiz kalınca geç.
+    // Henüz cevap yoksa hiç konuşmamış aday gibi uzun beklenir.
+    function stuckLimit() {
+        if (!gotAnswer) return CFG.noAnswerTimeout;
+        return endPause() + (candidateSpeaking ? 7 : 3);
+    }
+
     // Aday cevabını bitirdi mi? Kısa bir bekleme: tekrar konuşmaya başlarsa geçme
     // Bekleme adayın sustuğu andan sayılır (yazıya dökmenin gecikmesi bekleme süresine eklenmez).
     // quick: üçüncü tekrar isteğinden sonra beklemeden geç
@@ -425,7 +464,7 @@
     function scheduleAdvance(quick) {
         clearTimeout(advanceTimer);
         const silentFor = lastSilenceAt ? now() - lastSilenceAt : 0;
-        const wait = quick ? 400 : Math.max(150, CFG.endOfAnswerPause * 1000 - silentFor);
+        const wait = quick ? 400 : Math.max(150, endPause() * 1000 - silentFor);
         advanceTimer = setTimeout(() => {
             if (state !== 'answering' || candidateSpeaking) return;
             // Sessizlik başladıktan sonra mikrofonda yeniden ses var: aday duraklayıp devam ediyor olabilir.
@@ -457,16 +496,16 @@
         const text = entry.text || '';
         const n = words(text);
 
-        // Tekrar isteği: soru iki kez tekrarlanır (sadece soru, konu girişi olmadan).
-        // Üçüncü istekte görevli "geçelim" der; soru cevapsız kalır ve puanlamada cevapsız soru olarak değerlendirilir.
+        // Tekrar isteği: soru üç kez tekrarlanır (sadece soru, konu girişi olmadan).
+        // Dördüncü istekte görevli "geçelim" der; soru cevapsız kalır ve puanlamada cevapsız soru olarak değerlendirilir.
         if (!gotAnswer && n <= 12 && REPEAT_RE.test(text)) {
-            if (repeats < 2) {
+            if (repeats < MAX_REPEATS) {
                 repeats++;
                 speak([PH.repeat[(repeats - 1) % PH.repeat.length], current.repeat || current.text], startAnswering);
                 return;
             }
             notAnswered = true;
-            entry.ignored = true;              // üçüncü istek cevap değil: dökümde görevlinin "geçelim" cümlesi kalır
+            entry.ignored = true;              // dördüncü istek cevap değil: dökümde görevlinin "geçelim" cümlesi kalır
             gotAnswer = true;
             if (!candidateSpeaking) scheduleAdvance(true);
             return;
@@ -476,6 +515,8 @@
         const englishWords = words(text.replace(/\[non-english\]/gi, ' '));
         if (englishWords < 2 && !gotAnswer) {
             entry.ignored = true;              // "OK", "E?" ya da yalnızca Türkçe: cevap sayılmaz, dinlemeye devam
+            // Tek İngilizce kelime ("Antalya."): aday devam etmezse cevap olarak dökümde kalır (bkz. next)
+            if (englishWords === 1) entry.oneWord = true;
             return;
         }
 
@@ -750,7 +791,14 @@
 
             case 'conversation.item.input_audio_transcription.failed': {
                 const entry = items.get(ev.item_id);
-                if (entry) entry.done = true;
+                if (entry) {
+                    entry.done = true;
+                    // Aday konuştu ama yazıya dökülemedi: cevap kaybolmasın, soru cevapsız sayılmasın
+                    if (entry.role === 'candidate' && lastUtteranceMs >= 1500) {
+                        entry.text = UNCLEAR;
+                        if (state === 'answering') gotAnswer = true;
+                    }
+                }
                 if (state === 'answering' && !candidateSpeaking && gotAnswer) scheduleAdvance();
                 break;
             }
@@ -815,7 +863,7 @@
                 if (elapsed >= current.cap) {
                     send({ type: 'input_audio_buffer.commit' });
                     next(true);
-                } else if (lastLoudAt && secs(lastLoudAt) >= (candidateSpeaking ? CFG.stuckSilence + 4 : CFG.stuckSilence)) {
+                } else if (lastLoudAt && secs(lastLoudAt) >= stuckLimit()) {
                     // Yedek: konuşma algılama ya da yazıya dökme takıldı ama aday çoktan sustu ("Cevabım bitti" gibi)
                     candidateSpeaking = false;
                     lastSilenceAt = lastLoudAt;     // cevap süresi sessizliği saymasın

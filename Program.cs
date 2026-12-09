@@ -1,4 +1,4 @@
-using IELTS_Project.Data;
+﻿using IELTS_Project.Data;
 using IELTS_Project.Models;
 using IELTS_Project.Services;
 using Microsoft.AspNetCore.HttpOverrides;
@@ -76,6 +76,7 @@ builder.Services.AddHttpClient<OpenAIClient>(client =>
 });
 builder.Services.AddScoped<WritingGrader>();
 builder.Services.AddScoped<SpeakingGrader>();
+builder.Services.AddScoped<MembershipService>();   // üyelik planları ve hakları
 builder.Services.AddScoped<ProgressService>();     // İlerleme paneli
 builder.Services.AddScoped<StudyPlanGenerator>();  // yapay zekâ çalışma planı
 builder.Services.AddScoped<VocabularyService>();   // kelime defteri
@@ -118,6 +119,10 @@ using (var scope = app.Services.CreateScope())
     // Hazır kelime listeleri (IELTS sık kelimeler, Oxford seçkisi, Speaking konu kelimeleri)
     var words = scope.ServiceProvider.GetRequiredService<WordListImporter>();
     await words.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "WordLists"));
+
+    // Geliştirmede her üyelik planından bir test hesabı (appsettings.Development.json, repoya girmez)
+    if (app.Environment.IsDevelopment())
+        await DevAccountSeeder.RunAsync(scope.ServiceProvider, app.Configuration, app.Logger);
 }
 
 // Cloudflare Tunnel / Visual Studio Dev Tunnels gibi bir aracının arkasında: ziyaretçi https ile gelir,

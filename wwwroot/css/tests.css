@@ -635,6 +635,13 @@
     margin-bottom: 2rem;
 }
 
+.sp-cap-note {
+    border-left: 3px solid var(--clay);
+    padding: .5rem 0 .5rem 1rem;
+    font-size: .9375rem;
+    line-height: 1.55;
+}
+
 @media (max-width: 960px) {
     .sp-parts {
         grid-template-columns: 1fr;
@@ -658,4 +665,37 @@
 
 .sp-transcript-part:first-child {
     margin-top: 0;
+}
+
+.sp-part-count {
+    font-size: .875rem;
+    color: var(--clay-deep);
+    margin: 0 0 .75rem;
+}
+
+/* Bir bölümün dört kriter bandı */
+.sp-part-criteria {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: .25rem;
+    margin: 0 0 .75rem;
+    padding: .5rem 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.sp-part-criteria > div {
+    text-align: center;
+}
+
+.sp-part-criteria dt {
+    font-size: .6875rem;
+    font-weight: 500;
+    color: var(--ink-soft);
+}
+
+.sp-part-criteria dd {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
 }

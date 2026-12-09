@@ -1,0 +1,232 @@
+{
+  "test": {
+    "title": "Academic Reading Test 14",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "Walls That Grow",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Plants have been grown on the walls of buildings for thousands of years, from the vines trained across the houses of ancient Rome to the ivy that still covers many old university buildings. The modern living wall, however, is a much more recent invention. Its best-known pioneer, the French botanist Patrick Blanc, was struck by the way that plants in tropical forests grow on rock faces and tree trunks with almost no soil at all. In the 1980s he began to develop a system in which plants grew in layers of synthetic felt fixed to a vertical surface, receiving water and nutrients through a network of pipes. The technique attracted wide attention in the early 2000s, when he covered the exterior of a new museum in Paris with thousands of plants. His walls, which cover the outside of museums, hotels and shopping centres around the world, transformed an old idea into a striking feature of contemporary architecture."
+      },
+      {
+        "label": "B",
+        "text": "Today, the term green wall is used for two quite different kinds of structure. The simpler of the two, usually called a green facade, consists of climbing plants that are rooted in the ground or in large containers at the base of a building and that grow upwards, either directly on the wall or on a framework of wires or mesh. Green facades are relatively cheap to install. However, they may take several years to cover a large surface. A living wall, by contrast, is made up of panels or modules attached to the wall itself, each containing plants in a growing medium. Because the plants have no access to the ground, they depend entirely on an irrigation system. On the other hand, the wall can be planted with a wide variety of species and looks complete as soon as it is installed."
+      },
+      {
+        "label": "C",
+        "text": "The most thoroughly studied benefit of green walls is their effect on temperature. In summer, a layer of vegetation shades the surface of a building. Plants also release water vapour through their leaves, a process known as evapotranspiration, which cools the surrounding air. Measurements have shown that the surface of a wall covered by plants can be more than ten degrees cooler on a hot day than an exposed wall nearby, and that the temperature inside the building may also fall slightly. This can reduce the energy needed for air conditioning, which in turn lowers both running costs and emissions. The effect is greatest in hot, dry climates and on walls that face the sun for much of the day; in cooler, cloudier regions, by contrast, the savings are considerably more modest."
+      },
+      {
+        "label": "D",
+        "text": "Green walls are also frequently promoted as a way of cleaning the air and reducing noise, but here the evidence is less impressive. It is true that leaves capture tiny particles of pollution, and that the growing medium of a living wall absorbs some sound, particularly at higher frequencies. However, the area covered by green walls in most cities is so small in relation to the volume of polluted air that their effect on air quality across a whole street is generally slight. Even the most optimistic estimates suggest that a very large area of planting would be needed to make a noticeable difference. Researchers have warned that exaggerated claims of this kind may lead city authorities to treat green walls as a substitute for measures that would be far more effective, such as reducing the number of vehicles in city centres."
+      },
+      {
+        "label": "E",
+        "text": "Other benefits are harder to measure but no less real. A well-designed wall can provide food and shelter for insects, including bees and butterflies, and nesting sites for small birds, thereby creating patches of habitat in areas where there would otherwise be almost none. There is also evidence that people respond positively to the sight of plants. Office workers with a view of vegetation report lower levels of stress, and some hospitals have installed green walls in waiting areas in the belief that they help to create a calmer atmosphere. Some schools have also installed them, and teachers report that pupils enjoy helping to care for the plants. Such findings are difficult to separate from other factors, but they are consistent with a large body of research on the psychological value of contact with nature."
+      },
+      {
+        "label": "F",
+        "text": "For all their advantages, living walls are not without drawbacks. They are expensive to install, often costing several times as much per square metre as a green facade. They also require regular maintenance, including pruning, replacing dead plants and checking the irrigation system. If the water supply fails during a hot spell, an entire wall can die within a few days, and several well-known installations have had to be replanted after just such a failure. Living walls also use significant amounts of water, which is a serious concern in dry regions. Designers are attempting to address these problems by choosing plants that are native to the local area, which tend to be more resistant to local conditions, and by supplying the walls with rainwater collected from the roof."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_HEADINGS",
+      "startNumber": 14,
+      "endNumber": 19,
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii. There are more headings than paragraphs.",
+      "optionList": [
+        {
+          "key": "i",
+          "text": "Benefits for wildlife and for people"
+        },
+        {
+          "key": "ii",
+          "text": "Rules introduced by city governments"
+        },
+        {
+          "key": "iii",
+          "text": "An old idea given a new form"
+        },
+        {
+          "key": "iv",
+          "text": "Practical problems and possible solutions"
+        },
+        {
+          "key": "v",
+          "text": "Plants that survive without water"
+        },
+        {
+          "key": "vi",
+          "text": "A measurable reduction in heat"
+        },
+        {
+          "key": "vii",
+          "text": "Two different methods of construction"
+        },
+        {
+          "key": "viii",
+          "text": "Benefits that are often overstated"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "Paragraph A",
+          "answer": "iii"
+        },
+        {
+          "number": 15,
+          "text": "Paragraph B",
+          "answer": "vii"
+        },
+        {
+          "number": 16,
+          "text": "Paragraph C",
+          "answer": "vi"
+        },
+        {
+          "number": 17,
+          "text": "Paragraph D",
+          "answer": "viii"
+        },
+        {
+          "number": 18,
+          "text": "Paragraph E",
+          "answer": "i"
+        },
+        {
+          "number": 19,
+          "text": "Paragraph F",
+          "answer": "iv"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 20,
+      "endNumber": 21,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "They are cheaper to install than other kinds of green wall."
+        },
+        {
+          "key": "B",
+          "text": "The plants are held in units fixed to the wall."
+        },
+        {
+          "key": "C",
+          "text": "They take several years to cover a large area."
+        },
+        {
+          "key": "D",
+          "text": "The plants grow from the ground at the base of the building."
+        },
+        {
+          "key": "E",
+          "text": "They can contain many different kinds of plant."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 20,
+          "text": "Which TWO statements about living walls, as opposed to green facades, are made in the passage?",
+          "answer": "B"
+        },
+        {
+          "number": 21,
+          "text": "Which TWO statements about living walls, as opposed to green facades, are made in the passage?",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 22,
+      "endNumber": 23,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "They may damage the structure of the building."
+        },
+        {
+          "key": "B",
+          "text": "They attract insects that are harmful to people."
+        },
+        {
+          "key": "C",
+          "text": "They can be lost quickly if watering stops."
+        },
+        {
+          "key": "D",
+          "text": "They block natural light from entering the building."
+        },
+        {
+          "key": "E",
+          "text": "They need large quantities of water."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 22,
+          "text": "Which TWO disadvantages of living walls are mentioned in the passage?",
+          "answer": "C"
+        },
+        {
+          "number": 23,
+          "text": "Which TWO disadvantages of living walls are mentioned in the passage?",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 24,
+      "endNumber": 26,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 24,
+          "text": "Green walls cool the air around them because their leaves release water ________.",
+          "answer": "vapour",
+          "acceptedAnswers": [
+            "vapour",
+            "vapor"
+          ]
+        },
+        {
+          "number": 25,
+          "text": "Leaves can trap small ________ of pollution ...",
+          "answer": "particles"
+        },
+        {
+          "number": 26,
+          "text": "... but researchers fear that authorities may see green walls as a ________ for more effective measures.",
+          "answer": "substitute"
+        }
+      ]
+    }
+  ]
+}

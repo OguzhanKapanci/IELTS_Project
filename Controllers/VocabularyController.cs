@@ -1,4 +1,4 @@
-using System.Collections.Concurrent;
+﻿using System.Collections.Concurrent;
 using System.Security.Claims;
 using IELTS_Project.Data;
 using IELTS_Project.Models;
@@ -24,9 +24,11 @@ namespace IELTS_Project.Controllers
         private readonly VocabularyService _vocab;
         private readonly WordGameService _game;
         private readonly ILogger<VocabularyController> _logger;
+        private readonly MembershipService _membership;
 
-        public VocabularyController(AppDbContext db, VocabularyService vocab, WordGameService game, ILogger<VocabularyController> logger)
+        public VocabularyController(AppDbContext db, VocabularyService vocab, WordGameService game, ILogger<VocabularyController> logger, MembershipService membership)
         {
+            _membership = membership;
             _db = db;
             _vocab = vocab;
             _game = game;
@@ -222,9 +224,12 @@ namespace IELTS_Project.Controllers
             if (filter == "learning") query = query.Where(v => v.Box < VocabularyService.LearnedBox);
             if (filter == "learned") query = query.Where(v => v.Box >= VocabularyService.LearnedBox);
 
+            var today = await _membership.VocabularyTodayAsync(UserId);
             var vm = new VocabularyIndexVm
             {
                 Filter = filter,
+                AddsToday = today?.Used,
+                AddLimit = today?.Limit,
                 Total = await Mine.CountAsync(),
                 Learned = await Mine.CountAsync(v => v.Box >= VocabularyService.LearnedBox),
                 Due = await Mine.CountAsync(v => v.Meaning != null && v.NextReviewAt <= now),
@@ -259,6 +264,11 @@ namespace IELTS_Project.Controllers
 
             if (await Mine.CountAsync() >= MaxEntriesPerUser)
                 return Json(new { ok = false, message = "Defterin dolu. Öğrendiğin kelimelerden bazılarını silebilirsin." });
+
+            // Üyelik planının günlük hakkı (silinen kelime hakkı geri vermez)
+            var denied = await _membership.UseVocabularyAddAsync(UserId);
+            if (denied != null)
+                return Json(new { ok = false, message = denied });
 
             // Kaynak test: sadece kullanıcının kendi denemesiyse
             var source = attemptId == null ? null : await _db.TestAttempts

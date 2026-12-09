@@ -3,13 +3,6 @@
     var skillName = Model.Skill.ToString();
     ViewData["Title"] = skillName;
     var signedIn = User.Identity?.IsAuthenticated == true;
-    var partWord = Model.Skill switch
-    {
-        ExamSkill.Reading => "passage",
-        ExamSkill.Writing => "görev",
-        _ => "bölüm"
-    };
-    var showQuestions = Model.Skill != ExamSkill.Writing;
 }
 
 <div class="container py-5 rd-page">
@@ -29,6 +22,11 @@
         }
     </header>
 
+    @if (signedIn && TempData["PlanError"] is string planError)
+    {
+        <p class="plan-alert" role="alert">@planError <a asp-controller="Plans" asp-action="Index">Planları gör</a></p>
+    }
+
     @if (Model.Tests.Count == 0)
     {
         <p class="rd-empty">Henüz yayınlanmış bir @skillName testi yok.</p>
@@ -38,11 +36,11 @@
         <ul class="rd-list">
             @foreach (var t in Model.Tests)
             {
-                <li class="rd-item">
+                <li class="rd-item@(signedIn && t.Locked ? " is-locked" : "")">
                     <div class="rd-item-main">
                         <h2>@t.Title</h2>
                         <p class="rd-meta">
-                            @t.Module · @t.PartCount @partWord@(showQuestions ? $" · {t.TotalQuestions} soru" : "") · @t.TotalMinutes dakika
+                            @t.Module
                         </p>
                     </div>
 
@@ -56,6 +54,10 @@
                         {
                             <span class="rd-muted">Henüz çözülmedi</span>
                         }
+                        @if (signedIn && t.RunsLeft is int left && !t.Locked)
+                        {
+                            <span class="rd-runs">@left çözme hakkın kaldı</span>
+                        }
                     </div>
 
                     <div class="rd-item-action">
@@ -67,11 +69,22 @@
                                 <form asp-action="Start" asp-route-id="@t.TestId" method="post">
                                     <button type="submit" class="btn-ink">Kaldığın yerden devam et</button>
                                 </form>
-                                <form asp-action="Start" asp-route-id="@t.TestId" method="post"
-                                      onsubmit="return confirm('Yarım kalan denemedeki cevapların silinecek ve test en baştan, tam süreyle başlayacak. Emin misin?')">
-                                    <input type="hidden" name="fresh" value="true" />
-                                    <button type="submit" class="btn-line">Baştan başla</button>
-                                </form>
+                                @if (!t.Locked)
+                                {
+                                    <form asp-action="Start" asp-route-id="@t.TestId" method="post"
+                                          onsubmit="return confirm('Yarım kalan denemedeki cevapların silinecek ve test en baştan, tam süreyle başlayacak. Bu bir çözme hakkı kullanır. Emin misin?')">
+                                        <input type="hidden" name="fresh" value="true" />
+                                        <button type="submit" class="btn-line">Baştan başla</button>
+                                    </form>
+                                }
+                            }
+                            else if (t.Locked)
+                            {
+                                <span class="plan-lock">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                                    @t.LockReason
+                                </span>
+                                <a asp-controller="Plans" asp-action="Index" class="btn-line">Planları gör</a>
                             }
                             else
                             {

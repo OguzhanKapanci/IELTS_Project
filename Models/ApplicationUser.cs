@@ -9,5 +9,15 @@ namespace IELTS_Project.Models
 
         // Ana sayfadaki "Hedef Puanın" kartı için (ör. 7.5)
         public double? TargetBand { get; set; }
+
+        // Üyelik planı. Sadece sunucu değiştirir (kullanıcının gönderdiği hiçbir form bu alanları bağlamaz).
+        // Süresi dolan ücretli plan kendiliğinden ücretsiz plana döner (MembershipService.PlanOf).
+        public MembershipPlan Plan { get; set; } = MembershipPlan.Free;
+        public DateTime? PlanStartedAt { get; set; }
+        public DateTime? PlanExpiresAt { get; set; }
+
+        // Kelime defterine bugün kaç kelime eklendi (günlük sınır; silinen kelime hakkı geri vermez)
+        public DateTime? VocabAddDay { get; set; }
+        public int VocabAddCount { get; set; }
     }
 }

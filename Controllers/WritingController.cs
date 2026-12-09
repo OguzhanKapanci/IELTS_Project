@@ -22,11 +22,13 @@ namespace IELTS_Project.Controllers
 
         private readonly AppDbContext _db;
         private readonly GradingQueue _queue;
+        private readonly MembershipService _membership;
 
-        public WritingController(AppDbContext db, GradingQueue queue)
+        public WritingController(AppDbContext db, GradingQueue queue, MembershipService membership)
         {
             _db = db;
             _queue = queue;
+            _membership = membership;
         }
 
         private string UserId => User.FindFirstValue(ClaimTypes.NameIdentifier)!;
@@ -67,6 +69,8 @@ namespace IELTS_Project.Controllers
                     t.LastAttemptId = done.OrderByDescending(a => a.SubmittedAt).FirstOrDefault()?.Id;
                     t.HasUnfinished = mine.Any(a => a.MockExamId == null && ExamClock.IsResumable(a, t.TotalMinutes, ExamSkill.Writing));
                 }
+
+                await _membership.DecorateAsync(UserId, tests);
             }
 
             var vm = new SkillIndexVm
@@ -97,20 +101,33 @@ namespace IELTS_Project.Controllers
             if (test == null || test.Passages.Count == 0 || test.Passages.Any(p => !p.IsApproved))
                 return NotFound();
 
+            // Aynı kullanıcının iki başlatma isteği hakları aynı anda sayamasın
+            using var userLock = await MembershipService.LockAsync(UserId);
+
             var unfinished = await _db.TestAttempts
                 .Where(a => a.UserId == UserId && a.ExamTestId == id && a.SubmittedAt == null
                             && a.AbandonedAt == null && a.MockExamId == null)
                 .OrderByDescending(a => a.StartedAt)
                 .ToListAsync();
 
-            if (fresh)
-            {
-                foreach (var a in unfinished) a.AbandonedAt = DateTime.UtcNow;
-            }
-            else
+            // Yarım kalana devam etmek hak kullanmaz
+            if (!fresh)
             {
                 var resume = unfinished.FirstOrDefault(a => ExamClock.IsResumable(a, test.TotalMinutes, ExamSkill.Writing));
                 if (resume != null) return RedirectToAction(nameof(Take), new { id = resume.Id });
+            }
+
+            // Yeni deneme (baştan başlamak dahil) planın hakkından düşer
+            var access = await _membership.TestAccessAsync(UserId, test);
+            if (!access.Allowed)
+            {
+                TempData["PlanError"] = access.Reason;
+                return RedirectToAction(nameof(Index));
+            }
+
+            if (fresh)
+            {
+                foreach (var a in unfinished) a.AbandonedAt = DateTime.UtcNow;
             }
 
             var attempt = new TestAttempt

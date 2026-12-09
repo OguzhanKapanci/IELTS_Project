@@ -1,4 +1,4 @@
-@model ProgressVm
+﻿@model ProgressVm
 @using System.Globalization
 @{
     ViewData["Title"] = "İlerlemem";
@@ -145,16 +145,44 @@
                 </form>
             </header>
 
+            @if ((Model.OutOfRunsSkills.Count > 0 || Model.RetakeOnlySkills.Count > 0) && Model.UpgradeTo != null)
+            {
+                <div class="pg-upgrade" role="note">
+                    @if (Model.OutOfRunsSkills.Count > 0)
+                    {
+                        <p class="pg-upgrade-title">
+                            @(Model.OutOfRunsSkills.Count == 4
+                                ? "Planındaki bütün test haklarını kullandın."
+                                : $"{string.Join(", ", Model.OutOfRunsSkills)} bölümünde test hakkın kalmadı.")
+                        </p>
+                        <p>Bu yüzden çalışma programında @(Model.OutOfRunsSkills.Count == 4 ? "yeni test" : string.Join(", ", Model.OutOfRunsSkills) + " testi") önerilmiyor; onun yerine o bölümün zayıf noktalarına çalışma veriliyor.</p>
+                    }
+                    @if (Model.RetakeOnlySkills.Count > 0)
+                    {
+                        <p class="pg-upgrade-title">@string.Join(", ", Model.RetakeOnlySkills) bölümünde yeni test kalmadı.</p>
+                        <p>Bu bölümde testlerin hepsini bir kez çözdün; tekrar çözme hakkın olduğu için programda testleri baştan çözmen öneriliyor.</p>
+                    }
+                    <p>Yeni testlerle devam etmek için bir üst pakete geçebilirsin: <strong>@Model.UpgradeTo.Name</strong> (@Model.UpgradeTo.Summary.ToLower(new System.Globalization.CultureInfo("tr-TR"))).</p>
+                    <a asp-controller="Plans" asp-action="Index" asp-route-oner="@Model.UpgradeTo.Plan" asp-fragment="oner" class="btn-ink">Paketleri gör</a>
+                </div>
+            }
+
             @if (TempData["PlanError"] is string planError)
             {
                 <div class="w-notice is-error" role="alert"><div><strong>@planError</strong></div></div>
             }
             @if (Model.PlanHint != null)
             {
-                <p class="pg-note pg-plan-hint">@Model.PlanHint</p>
+                <p class="pg-note pg-plan-hint">
+                    @Model.PlanHint
+                    @if (Model.PlanNeedsUpgrade)
+                    {
+                        <a asp-controller="Plans" asp-action="Index" class="rd-link">Planları gör &rarr;</a>
+                    }
+                </p>
             }
 
-            @if (Model.Plan == null && Model.MissingSkills.Count > 0)
+            @if (Model.Plan == null && Model.MissingSkills.Count > 0 && !Model.PlanNeedsUpgrade)
             {
                 <partial name="_PlanRequirements" model="Model" />
             }
@@ -183,7 +211,22 @@
                 <ul class="pg-week">
                     @foreach (var d in plan.Week)
                     {
-                        <li><span class="pg-day">@d.Day</span><span>@d.Task</span></li>
+                        <li>
+                            <span class="pg-day">@d.Day@if (d.Minutes is int min){<span class="pg-day-time">@(min / 60 > 0 ? $"{min / 60} sa " : "")@(min % 60 > 0 ? $"{min % 60} dk" : "")</span>}</span>
+                            @if (d.Tasks?.Count > 0)
+                            {
+                                <ul class="pg-day-tasks">
+                                    @foreach (var t in d.Tasks)
+                                    {
+                                        <li>@t</li>
+                                    }
+                                </ul>
+                            }
+                            else
+                            {
+                                <span>@d.Task</span>
+                            }
+                        </li>
                     }
                 </ul>
 
@@ -208,46 +251,63 @@
                     </div>
                 </header>
 
-                <div class="pg-weak-grid">
-                    @if (Model.QuestionTypes.Count > 0)
-                    {
-                        <div>
-                            <h3 class="pg-subhead">Reading ve Listening: soru türleri</h3>
-                            <ul class="pg-bars">
-                                @foreach (var t in Model.QuestionTypes)
+                @if (Model.QuestionTypes.Count > 0)
+                {
+                    <h3 class="pg-subhead pg-subhead-first">Reading ve Listening: soru türleri</h3>
+                    <div class="pg-weak-grid">
+                        @foreach (var skill in new[] { ExamSkill.Listening, ExamSkill.Reading })
+                        {
+                            var list = Model.QuestionTypes.Where(t => t.Skill == skill).ToList();
+                            <div>
+                                <h4 class="pg-skillhead">@skill</h4>
+                                @if (list.Count == 0)
                                 {
-                                    <li>
-                                        <div class="pg-bar-label">
-                                            <span>@t.Name <span class="pg-tag">@t.Skill</span></span>
-                                            <span class="pg-bar-value">%@t.Percent <span class="muted">(@t.Correct/@t.Total)</span></span>
-                                        </div>
-                                        <div class="pg-bar"><span class="@BarCls(t.Percent)" style="width:@(t.Percent)%"></span></div>
-                                    </li>
+                                    <p class="muted">Henüz @skill testi çözmedin.</p>
                                 }
-                            </ul>
-                        </div>
-                    }
+                                else
+                                {
+                                    <ul class="pg-bars">
+                                        @foreach (var t in list)
+                                        {
+                                            <li>
+                                                <div class="pg-bar-label">
+                                                    <span>@t.Name</span>
+                                                    <span class="pg-bar-value">%@t.Percent <span class="muted">(@t.Correct/@t.Total)</span></span>
+                                                </div>
+                                                <div class="pg-bar"><span class="@BarCls(t.Percent)" style="width:@(t.Percent)%"></span></div>
+                                            </li>
+                                        }
+                                    </ul>
+                                }
+                            </div>
+                        }
+                    </div>
+                }
 
-                    <div>
+                @if (Model.WritingCriteria.Count > 0 || Model.SpeakingCriteria.Count > 0)
+                {
+                    <div class="pg-weak-grid pg-weak-criteria">
                         @foreach (var (title, list) in new[] { ("Writing kriterleri", Model.WritingCriteria), ("Speaking kriterleri", Model.SpeakingCriteria) })
                         {
                             if (list.Count == 0) continue;
-                            <h3 class="pg-subhead">@title <span class="muted">(son @list[0].Count değerlendirme)</span></h3>
-                            <ul class="pg-bars">
-                                @foreach (var c in list)
-                                {
-                                    <li>
-                                        <div class="pg-bar-label">
-                                            <span>@c.English <span class="muted">· @c.Turkish</span></span>
-                                            <span class="pg-bar-value">@B(c.Average)</span>
-                                        </div>
-                                        <div class="pg-bar"><span class="@BandBarCls(c.Average)" style="width:@Pct(c.Average / 9 * 100)%"></span></div>
-                                    </li>
-                                }
-                            </ul>
+                            <div>
+                                <h3 class="pg-subhead">@title <span class="muted">(son @list[0].Count değerlendirme)</span></h3>
+                                <ul class="pg-bars">
+                                    @foreach (var c in list)
+                                    {
+                                        <li>
+                                            <div class="pg-bar-label">
+                                                <span>@c.English <span class="muted">· @c.Turkish</span></span>
+                                                <span class="pg-bar-value">@B(c.Average)</span>
+                                            </div>
+                                            <div class="pg-bar"><span class="@BandBarCls(c.Average)" style="width:@Pct(c.Average / 9 * 100)%"></span></div>
+                                        </li>
+                                    }
+                                </ul>
+                            </div>
                         }
                     </div>
-                </div>
+                }
             </section>
         }
 

@@ -1,0 +1,77 @@
+{
+  "test": {
+    "title": "Writing Test 13",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The line graph below shows the average number of books borrowed per member each year from public libraries in one country, by age group, between 1995 and 2025.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "line",
+      "title": "Books borrowed per library member, 1995–2025",
+      "yLabel": "Books per member per year",
+      "categories": [
+        "1995",
+        "2000",
+        "2005",
+        "2010",
+        "2015",
+        "2020",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "Children (under 12)",
+          "values": [
+            24,
+            26,
+            27,
+            29,
+            31,
+            30,
+            33
+          ]
+        },
+        {
+          "name": "Adults (18–64)",
+          "values": [
+            18,
+            17,
+            14,
+            11,
+            9,
+            8,
+            7
+          ]
+        },
+        {
+          "name": "Older people (65+)",
+          "values": [
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

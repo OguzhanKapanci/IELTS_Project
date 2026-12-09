@@ -1,0 +1,340 @@
+{
+  "test": {
+    "title": "Listening Test 14",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "rachel": {
+      "name": "Rachel",
+      "voice": "af_heart",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 2,
+    "title": "Volunteering at a food bank",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test14/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear the manager of a food bank talking to a group of new volunteers. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "rachel",
+      "text": "Good morning, everyone, and thank you all for coming. I'm Rachel Hughes, and I manage the Eastside Food Bank. Before we show you around, I'd like to tell you a little about how we work."
+    },
+    {
+      "s": "rachel",
+      "text": "A lot of people assume that the food bank was started by the church, because we're based in the church hall. In fact, the church has always been very generous in letting us use the building, but the food bank itself was set up in 2009 by a group of nursing students from the community college, who saw how many of their patients didn't have enough to eat. Some of them still volunteer with us today.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "rachel",
+      "text": "People also tend to think that most of our food comes from the collection bins that you see in stores, where shoppers leave cans and packets. Those donations are really important, but they only make up about a quarter of what we receive. About two-thirds of our food is surplus stock from supermarkets, food that's perfectly good to eat but that they can't sell, and the rest comes from a couple of local farms.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "rachel",
+      "text": "Unfortunately, the number of people we help has gone up sharply this year. When the furniture factory closed last year, we saw an increase, but that's not the main reason now. What we're hearing again and again is that people are struggling with the cost of housing. Rents in this part of the city have risen by almost twenty percent in two years, and that leaves families with very little money for food.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "rachel",
+      "text": "Now, what happens next for you? Some of you will be helping in the kitchen, and you'll need to take a short food safety course before you start. Those of you who'll be driving our delivery van will need a background check. But whatever role you're going to have, your first shift will be spent working alongside one of our experienced volunteers, so that you can see how everything is done.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "rachel",
+      "text": "Let me tell you about what we need at the moment. We're actually quite well supplied with pasta and rice, and we've just had a big donation of breakfast cereal. What we're really short of is canned fish, like tuna and sardines, which is an important source of protein. And people often forget that we give out toiletries, too, things like soap, toothpaste and shampoo. We've almost run out of those, so if you know anyone who wants to help, that's what to suggest. We have enough baby food for now.",
+      "q": [
+        15,
+        16
+      ]
+    },
+    {
+      "s": "rachel",
+      "text": "Next, a few rules about handling food. You don't need to wear gloves for everything, only when you're working with fresh produce in the kitchen. But there are two rules that apply to everyone. Firstly, anything that's past its use-by date has to be thrown away. Not the best-before date, which is just about quality, but the use-by date, which is about safety. And secondly, we can never give out a packet that has been opened, even if it looks fine. Please put anything like that in the red bin.",
+      "q": [
+        17,
+        18
+      ]
+    },
+    {
+      "s": "rachel",
+      "text": "Finally, I'd like to tell you about our open day, which is on the last Saturday of next month. It's a chance for local people to see what we do, and we hope it'll bring in some new donations and volunteers. One of the chefs from the Riverside Hotel has kindly offered to do a cookery demonstration, showing how to make healthy meals on a small budget. We'd hoped the mayor would be able to come, but unfortunately she has another engagement that day. And the band from Eastside Middle School will be playing during the afternoon, which should create a nice atmosphere. We did think about having a prize draw, but in the end we decided it wasn't appropriate.",
+      "q": [
+        19,
+        20
+      ]
+    },
+    {
+      "s": "rachel",
+      "text": "OK, that's enough from me. Let's go and have a look around."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "layout": {
+        "title": "Eastside Food Bank"
+      },
+      "questions": [
+        {
+          "number": 11,
+          "text": "Who set up the food bank?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "a local church"
+            },
+            {
+              "key": "B",
+              "text": "a group of students"
+            },
+            {
+              "key": "C",
+              "text": "the city council"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Where does most of the food bank's food come from?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "supermarkets"
+            },
+            {
+              "key": "B",
+              "text": "donations from shoppers"
+            },
+            {
+              "key": "C",
+              "text": "local farms"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "According to the speaker, why has demand increased this year?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "the closure of a factory"
+            },
+            {
+              "key": "B",
+              "text": "a fall in wages"
+            },
+            {
+              "key": "C",
+              "text": "higher housing costs"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What will all new volunteers do first?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "take a food safety course"
+            },
+            {
+              "key": "B",
+              "text": "work with an experienced volunteer"
+            },
+            {
+              "key": "C",
+              "text": "have a background check"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 15,
+      "endNumber": 16,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "pasta"
+        },
+        {
+          "key": "B",
+          "text": "canned fish"
+        },
+        {
+          "key": "C",
+          "text": "breakfast cereal"
+        },
+        {
+          "key": "D",
+          "text": "baby food"
+        },
+        {
+          "key": "E",
+          "text": "toiletries"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "text": "Which TWO items does the food bank most need at the moment?",
+          "answer": "B"
+        },
+        {
+          "number": 16,
+          "text": "Which TWO items does the food bank most need at the moment?",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 17,
+      "endNumber": 18,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Gloves must be worn at all times."
+        },
+        {
+          "key": "B",
+          "text": "Food past its use-by date must be thrown away."
+        },
+        {
+          "key": "C",
+          "text": "Fresh vegetables must be washed before they are given out."
+        },
+        {
+          "key": "D",
+          "text": "Opened packets must not be given out."
+        },
+        {
+          "key": "E",
+          "text": "Frozen food must be stored separately."
+        }
+      ],
+      "questions": [
+        {
+          "number": 17,
+          "text": "Which TWO rules apply to all volunteers?",
+          "answer": "B"
+        },
+        {
+          "number": 18,
+          "text": "Which TWO rules apply to all volunteers?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 19,
+      "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "a cookery demonstration"
+        },
+        {
+          "key": "B",
+          "text": "a visit from the mayor"
+        },
+        {
+          "key": "C",
+          "text": "free health checks"
+        },
+        {
+          "key": "D",
+          "text": "a prize draw"
+        },
+        {
+          "key": "E",
+          "text": "music by a school band"
+        }
+      ],
+      "questions": [
+        {
+          "number": 19,
+          "text": "Which TWO things will happen at the open day?",
+          "answer": "A"
+        },
+        {
+          "number": 20,
+          "text": "Which TWO things will happen at the open day?",
+          "answer": "E"
+        }
+      ]
+    }
+  ]
+}

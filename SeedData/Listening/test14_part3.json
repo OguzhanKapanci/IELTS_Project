@@ -1,0 +1,383 @@
+{
+  "test": {
+    "title": "Listening Test 14",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "hannah": {
+      "name": "Hannah",
+      "voice": "af_sarah",
+      "lang": "en-us"
+    },
+    "raj": {
+      "name": "Raj",
+      "voice": "bm_george",
+      "lang": "en-gb"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 3,
+    "title": "A research project on sleep and exams",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test14/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two psychology students, Hannah and Raj, planning a research project on sleep and exam performance. First, you have some time to look at questions 21 to 27."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 27."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "hannah",
+      "text": "OK, Raj, we need to write the first section of our proposal, which explains why we chose this topic."
+    },
+    {
+      "s": "raj",
+      "text": "Right. Well, our tutor did say that there's already a lot of research on sleep, so we can't claim it's a new area."
+    },
+    {
+      "s": "hannah",
+      "text": "No. But the main thing for me is that it's relevant to every single student. Everyone we know complains about being tired, especially around exams.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "raj",
+      "text": "True. And the other point is a practical one. It'll be fairly easy for us to collect data, because we're surrounded by students, and most of them are happy to help.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Good. I wouldn't mention that I sleep badly myself, though. That's not really a reason."
+    },
+    {
+      "s": "raj",
+      "text": "Ha, no. Before we get to the methods, how many participants are we aiming for?"
+    },
+    {
+      "s": "hannah",
+      "text": "The tutor said at least thirty, and ideally from different years and different subjects. Otherwise, the results might just tell us something about psychology students."
+    },
+    {
+      "s": "raj",
+      "text": "That makes sense. I can ask people in my engineering lab, and you know lots of people in the music department. OK, so let's go through the methods we discussed."
+    },
+    {
+      "s": "hannah",
+      "text": "First, the sleep diaries. Every participant writes down when they went to bed, when they woke up and how well they think they slept. I think that has to be the core of the study. Everything else is extra.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "raj",
+      "text": "Agreed. Then there were the fitness trackers, the wristbands that measure sleep automatically. I'd love to use them, because they'd give us much more accurate data."
+    },
+    {
+      "s": "hannah",
+      "text": "I know, but have you seen how much they cost? Even if we only had twenty participants, we couldn't possibly afford them. Maybe a future project could use them.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "raj",
+      "text": "Fair enough. What about interviews? I think talking to a few students in depth would give us some really interesting insights into why they sleep badly."
+    },
+    {
+      "s": "hannah",
+      "text": "I agree they'd be interesting, but they take a long time to arrange and to analyse. Let's keep them as an option, and only do them if we finish everything else with time to spare.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "raj",
+      "text": "OK. And the online questionnaire about general sleep habits?"
+    },
+    {
+      "s": "hannah",
+      "text": "I'm a bit worried about that. When people fill in questionnaires about their habits, they tend to say what they think they should say, rather than what they actually do. I just don't think we can trust the answers.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "raj",
+      "text": "Hmm, you're right. Let's leave it out, then. And the last one is the exam results. We obviously need those, because that's what we're comparing sleep with."
+    },
+    {
+      "s": "hannah",
+      "text": "Yes, but we can't just use students' grades without asking. We'll need to get permission from the head of department before we do anything.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 28 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 28 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "raj",
+      "text": "I've been reading that study from Canada that our tutor recommended, the one that found a link between sleep and grades."
+    },
+    {
+      "s": "hannah",
+      "text": "What did you think of it?"
+    },
+    {
+      "s": "raj",
+      "text": "The results were interesting, but there were only about forty participants, which isn't very many. And they were all first-year students. So I'm not sure how much we can generalize from it.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "That's a good point to mention in our literature review. So, what do you think we'll find?"
+    },
+    {
+      "s": "raj",
+      "text": "I'd guess that students who sleep less will get lower grades."
+    },
+    {
+      "s": "hannah",
+      "text": "Maybe, but I actually think the amount of sleep won't matter as much as how regular it is. Students who go to bed at completely different times every night are the ones who'll struggle, even if they get eight hours on average.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "raj",
+      "text": "That's a good point. My flatmate sleeps nine hours, but he goes to bed at two one night and ten the next, and he's always exhausted. That would be an interesting result. OK, so when do we need to hand the proposal in? I thought it was the end of this month."
+    },
+    {
+      "s": "hannah",
+      "text": "It was, but the tutor extended the deadline because of the library closure. It's now the twelfth of next month. But I'd like to send her a draft by next Friday, so she can give us some feedback first.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "raj",
+      "text": "Good idea. I'll start writing up the methods section tonight."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 21,
+      "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Little research has been done on the subject."
+        },
+        {
+          "key": "B",
+          "text": "It affects all students."
+        },
+        {
+          "key": "C",
+          "text": "Their tutor recommended it."
+        },
+        {
+          "key": "D",
+          "text": "Data will be easy to collect."
+        },
+        {
+          "key": "E",
+          "text": "One of them has trouble sleeping."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "text": "Which TWO reasons for choosing the topic will the students give in their proposal?",
+          "answer": "B"
+        },
+        {
+          "number": 22,
+          "text": "Which TWO reasons for choosing the topic will the students give in their proposal?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 23,
+      "endNumber": 27,
+      "instructions": "What do the students decide about each of the following research methods? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 23–27.",
+      "layout": {
+        "boxTitle": "Decisions",
+        "title": "Research methods"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It will be used only if there is enough time."
+        },
+        {
+          "key": "B",
+          "text": "It would cost too much."
+        },
+        {
+          "key": "C",
+          "text": "Permission must be obtained first."
+        },
+        {
+          "key": "D",
+          "text": "It has already been done by other researchers."
+        },
+        {
+          "key": "E",
+          "text": "It will be the main source of data."
+        },
+        {
+          "key": "F",
+          "text": "The information may not be reliable."
+        },
+        {
+          "key": "G",
+          "text": "It will be done by another student."
+        }
+      ],
+      "questions": [
+        {
+          "number": 23,
+          "text": "sleep diaries",
+          "answer": "E"
+        },
+        {
+          "number": 24,
+          "text": "fitness trackers",
+          "answer": "B"
+        },
+        {
+          "number": 25,
+          "text": "interviews",
+          "answer": "A"
+        },
+        {
+          "number": 26,
+          "text": "online questionnaire",
+          "answer": "F"
+        },
+        {
+          "number": 27,
+          "text": "exam results",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 28,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 28,
+          "text": "What does Raj say about the study from Canada?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was based on a small number of people."
+            },
+            {
+              "key": "B",
+              "text": "Its results were surprising."
+            },
+            {
+              "key": "C",
+              "text": "It used the same methods as their project."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "What does Hannah expect the project to show?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Students who sleep less get lower grades."
+            },
+            {
+              "key": "B",
+              "text": "First-year students sleep less than older students."
+            },
+            {
+              "key": "C",
+              "text": "A regular sleep pattern matters more than the amount of sleep."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "When will the students send their tutor a first draft?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "at the end of this month"
+            },
+            {
+              "key": "B",
+              "text": "next Friday"
+            },
+            {
+              "key": "C",
+              "text": "on the twelfth of next month"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

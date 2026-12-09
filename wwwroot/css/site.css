@@ -644,3 +644,31 @@ a:hover {
 @media (max-width: 640px) {
     .leaf-3, .leaf-5, .leaf-fall-2 { display: none; }
 }
+
+/* ---------- Üyelik planı uyarıları (test listeleri, tam deneme, kelime defteri) ---------- */
+.plan-alert {
+    padding: .75rem 1rem;
+    border: 1px solid var(--frame);
+    border-radius: var(--radius);
+    background: var(--cream);
+    margin: 0 0 1.5rem;
+}
+
+.plan-lock {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    color: var(--ink-soft);
+    font-size: .9375rem;
+    line-height: 1.4;
+}
+
+.rd-runs {
+    display: block;
+    color: var(--ink-soft);
+    font-size: .875rem;
+}
+
+.rd-item.is-locked h2 {
+    color: var(--ink-soft);
+}

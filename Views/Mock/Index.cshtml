@@ -1,4 +1,4 @@
-@model MockIndexVm
+﻿@model MockIndexVm
 @using System.Globalization
 @{
     ViewData["Title"] = "Tam deneme sınavı";
@@ -39,6 +39,11 @@
                 <li>Writing yazıların ve Speaking konuşman <strong>yapay zekâ ile ayrıntılı olarak</strong> değerlendirilir.</li>
             </ul>
 
+            @if (signedIn && TempData["PlanError"] is string planError)
+            {
+                <p class="plan-alert" role="alert">@planError <a asp-controller="Plans" asp-action="Index">Planlar</a></p>
+            }
+
             <div class="mk-cta">
                 @if (!signedIn)
                 {
@@ -49,10 +54,19 @@
                     <a asp-action="Continue" asp-route-id="@Model.InProgressId" class="btn-ink">
                         Kaldığın yerden devam et@(Model.InProgressSkill != null ? $" ({Model.InProgressSkill})" : "")
                     </a>
-                    <form asp-action="Start" method="post"
-                          onsubmit="return confirm('Yarım kalan deneme bırakılacak ve en baştan yeni bir deneme başlayacak. Emin misin?')">
-                        <button type="submit" class="btn-line">Baştan yeni deneme</button>
-                    </form>
+                    @if (Model.BlockedReason == null)
+                    {
+                        <form asp-action="Start" method="post"
+                              onsubmit="return confirm('Yarım kalan deneme bırakılacak ve en baştan yeni bir deneme başlayacak. Emin misin?')">
+                            <input type="hidden" name="fresh" value="true" />
+                            <button type="submit" class="btn-line">Baştan yeni deneme</button>
+                        </form>
+                    }
+                }
+                else if (Model.BlockedReason != null)
+                {
+                    <p class="plan-lock">@Model.BlockedReason</p>
+                    <a asp-controller="Plans" asp-action="Index" class="btn-line">Planları gör</a>
                 }
                 else
                 {

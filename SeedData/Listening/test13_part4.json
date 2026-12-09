@@ -1,0 +1,247 @@
+{
+  "test": {
+    "title": "Listening Test 13",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lec": {
+      "name": "Lecturer",
+      "voice": "af_kore",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: the domestication of the cat",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test13/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear a lecture about the domestication of the cat. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lec",
+      "text": "Good afternoon. In the last few weeks, we've been looking at how humans domesticated animals such as dogs, sheep and cattle. Today I want to turn to a rather unusual case, the domestic cat. Unusual, because in many ways the cat seems to have domesticated itself."
+    },
+    {
+      "s": "lec",
+      "text": "Let's begin with origins. For a long time, it was assumed that cats had been domesticated in several different places. But genetic studies have now shown that all domestic cats, wherever they live in the world, are descended from a single wild ancestor, a wildcat found in North Africa and the Middle East. Other kinds of wildcat, such as the European wildcat, played little or no part.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "So how did the relationship begin? The most widely accepted explanation is that it started with the beginnings of farming, around ten thousand years ago. When people began storing grain, those grain stores attracted large numbers of mice, and the mice in turn attracted wildcats. The cats that were least afraid of people found plenty to eat in and around the villages, and they stayed.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "From the farmers' point of view, this was a welcome arrangement, because the cats kept the pests under control. Unlike dogs, though, cats weren't captured and trained. They simply moved in, and people tolerated them."
+    },
+    {
+      "s": "lec",
+      "text": "The earliest clear evidence of a close relationship comes not from the mainland but from the island of Cyprus, where archaeologists found a cat that had been buried with a human about nine thousand five hundred years ago. Wildcats are not native to Cyprus, so the cat, or its ancestors, must have been brought there by boat, which suggests that people already valued them.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Now, the civilization most often associated with cats is, of course, ancient Egypt. Cats appear frequently in Egyptian paintings, often sitting under chairs at family meals. Over time, they became linked with religion, and in particular with a goddess called Bastet, who was often shown with the head of a cat.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "This had some rather grim consequences. At certain temples, cats were bred in enormous numbers, and millions of them were preserved as mummies, which were offered to the goddess by visitors. In the nineteenth century, so many of these mummies were found that some were actually ground up and used as fertilizer on fields in Europe.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Let's move on to the genetic evidence for how cats spread around the world. A large study of ancient cat DNA, published in 2017, found that cats moved out of the Middle East with early farmers, and later spread much more widely along trade routes. Cats were often carried on ships, where they were useful for keeping down rats and mice, and this is how they reached ports across Europe, Asia and Africa.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "One of the most interesting findings of that study concerned appearance. For thousands of years, domestic cats looked almost exactly like their wild ancestors, with a striped coat. The tabby pattern with large dark patches, which is so common today, didn't become widespread until the Middle Ages.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "So why did cats change so little, when domestic dogs, for example, now come in so many shapes and sizes? The main reason is that, for most of history, people didn't breed cats for particular tasks. Dogs were bred to herd sheep, to hunt or to guard property, and each of these jobs favored different physical characteristics. Cats had only one job, catching mice, and they were already very good at it.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Deliberate breeding of cats for their appearance is actually a very recent development. Most of the pedigree breeds that you'll see at cat shows today were developed only from the nineteenth century onwards, when the first cat shows were held.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "And this brings us back to the idea that cats are only partly domesticated. Genetically, domestic cats differ from wildcats in only a small number of genes, mostly related to behavior and their tolerance of humans. Many domestic cats still spend much of their time hunting, and if they are abandoned, they are perfectly able to survive without human help, which is something that very few breeds of dog could do.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Next week, we'll look at the consequences of this, and in particular at the effect that cats have had on wildlife, especially on islands."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "The domestication of the cat",
+        "lines": [
+          {
+            "h": "Origins"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "t": "farmers tolerated cats because they controlled pests"
+          },
+          {
+            "q": 33
+          },
+          {
+            "h": "Ancient Egypt"
+          },
+          {
+            "q": 34
+          },
+          {
+            "q": 35
+          },
+          {
+            "h": "Genetic evidence"
+          },
+          {
+            "q": 36
+          },
+          {
+            "q": 37
+          },
+          {
+            "h": "Why cats changed so little"
+          },
+          {
+            "q": 38
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "all domestic cats descend from a ________ found in North Africa and the Middle East",
+          "answer": "wildcat"
+        },
+        {
+          "number": 32,
+          "text": "early grain stores attracted ________, which attracted cats",
+          "answer": "mice"
+        },
+        {
+          "number": 33,
+          "text": "earliest evidence: a cat buried with a human on the island of ________",
+          "answer": "Cyprus"
+        },
+        {
+          "number": 34,
+          "text": "cats were linked with a ________ called Bastet",
+          "answer": "goddess"
+        },
+        {
+          "number": 35,
+          "text": "millions of cats were preserved as ________",
+          "answer": "mummies"
+        },
+        {
+          "number": 36,
+          "text": "cats spread along trade routes, often carried on ________",
+          "answer": "ships"
+        },
+        {
+          "number": 37,
+          "text": "the modern tabby pattern became common only in the ________ Ages",
+          "answer": "Middle"
+        },
+        {
+          "number": 38,
+          "text": "people did not ________ cats for particular tasks",
+          "answer": "breed"
+        },
+        {
+          "number": 39,
+          "text": "most pedigree breeds date from the ________ century onwards",
+          "answer": "nineteenth",
+          "acceptedAnswers": [
+            "nineteenth",
+            "19th"
+          ]
+        },
+        {
+          "number": 40,
+          "text": "abandoned cats are able to ________ without human help",
+          "answer": "survive"
+        }
+      ]
+    }
+  ]
+}

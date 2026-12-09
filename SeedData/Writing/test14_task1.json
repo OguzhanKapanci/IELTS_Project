@@ -1,0 +1,59 @@
+{
+  "test": {
+    "title": "Writing Test 14",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The pie charts below show how people in one city spent their money on food in 2004 and 2024.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "pie",
+      "title": "Household spending on food",
+      "yLabel": "% of total food spending",
+      "categories": [
+        "Supermarkets",
+        "Small local shops",
+        "Restaurants and cafés",
+        "Takeaway and delivery",
+        "Markets"
+      ],
+      "series": [
+        {
+          "name": "2004",
+          "values": [
+            52,
+            18,
+            16,
+            4,
+            10
+          ]
+        },
+        {
+          "name": "2024",
+          "values": [
+            47,
+            6,
+            19,
+            23,
+            5
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

@@ -210,12 +210,12 @@ namespace IELTS_Project.Services
                 feedback = SpeakingLength.Apply(feedback!);
             }
 
-            var f = feedback!;
+            var (overall, f) = SpeakingLength.Overall(feedback!, transcript);
             sub.FluencyBand = f.Fluency.Band;
             sub.LexicalBand = f.Lexical.Band;
             sub.GrammarBand = f.Grammar.Band;
             sub.PronunciationBand = f.Pronunciation.Band;
-            sub.Band = BandScoring.SpeakingOverall(f.Fluency.Band, f.Lexical.Band, f.Grammar.Band, f.Pronunciation.Band);
+            sub.Band = overall;
             sub.FeedbackJson = JsonSerializer.Serialize(f, JsonOptions);
             sub.Status = GradingStatus.Graded;
             sub.Error = null;

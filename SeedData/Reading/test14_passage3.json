@@ -1,0 +1,255 @@
+{
+  "test": {
+    "title": "Academic Reading Test 14",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "The Myth of Multitasking",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Few habits are as characteristic of modern life as the attempt to do several things at once. We answer emails during meetings, listen to podcasts while cooking and check our phones while watching television, and many of us take some pride in our ability to keep so many activities going at the same time. Job advertisements regularly ask for candidates who can multitask, as though it were a skill like any other. Yet the psychological research on the subject paints a rather different picture, and it suggests that much of what we call multitasking is not what we imagine it to be."
+      },
+      {
+        "label": "",
+        "text": "The central finding is that, for most tasks that require conscious attention, the brain does not genuinely perform two activities simultaneously. Instead, it switches rapidly between them, and each switch carries a cost. In a series of experiments published in 2001, Joshua Rubinstein, David Meyer and Jeffrey Evans asked participants to alternate between different kinds of task, such as solving mathematical problems and classifying geometric shapes. Every time participants changed from one task to another, they lost time, and the loss was greater when the tasks were more complex or less familiar. Individually, these delays amounted to only fractions of a second. Nevertheless, the researchers estimated that frequent switching could substantially reduce productivity over the course of a working day."
+      },
+      {
+        "label": "",
+        "text": "This does not mean that we can never do two things at once. Activities that have become automatic through long practice, such as walking or, for an experienced driver, changing gear, demand little attention and can be combined with other tasks fairly easily. The difficulty arises when two activities compete for the same mental resources. Listening to music while running causes few problems, whereas holding a conversation while writing an email, both of which involve language, is a very different matter. This explains why a driver who talks on a phone is more likely to miss important events on the road even when the phone is hands-free. The problem lies not in the hands but in the attention that the conversation requires."
+      },
+      {
+        "label": "",
+        "text": "A related question is whether people who multitask frequently become better at it. In 2009, a team at Stanford University led by Eyal Ophir, Clifford Nass and Anthony Wagner compared people who reported heavy use of several types of media at the same time with those who rarely did so. Contrary to the researchers' expectations, the heavy multitaskers performed worse on a range of tests, including one that measured how efficiently they could switch between tasks. They also appeared to be more easily distracted by irrelevant information. The study attracted a great deal of public attention, but it is important to recognise that it showed only an association. It could not establish whether multitasking had caused the difficulties, or whether people who are easily distracted are simply more inclined to multitask in the first place."
+      },
+      {
+        "label": "",
+        "text": "There is also evidence that a small minority of people are genuinely good at doing two demanding things at once. In a driving simulator study, Jason Watson and David Strayer found that around two and a half per cent of participants showed no decline in performance when they drove while carrying out a difficult memory task. These so-called supertaskers have attracted considerable interest from researchers, but their rarity is perhaps the most significant finding. For the overwhelming majority of people, the belief that they belong to this group is almost certainly mistaken. Indeed, several studies have found that those who rate their own multitasking ability most highly tend to perform no better, and sometimes worse, than others."
+      },
+      {
+        "label": "",
+        "text": "What, then, should we conclude? I do not believe that the research justifies the more alarmist claims that are sometimes made, for example that digital devices are permanently damaging our capacity to concentrate. The evidence for long-term effects remains limited and inconsistent. However, the immediate costs of switching between tasks are well established, and they are large enough to matter. Organisations that expect employees to respond instantly to messages may be reducing the quality of the work they care about most, and individuals who wish to work efficiently would do well to set aside periods during which notifications are switched off. In education, too, there is a strong case for discouraging students from using their phones during lectures, not least because the distraction affects those sitting nearby as well as the user."
+      },
+      {
+        "label": "",
+        "text": "Perhaps the most useful lesson of the research is a modest one. Multitasking feels productive because it keeps us busy and gives us a constant sense of activity. But being busy is not the same as making progress, and the impression of efficiency that comes from juggling several tasks is, for most of us, largely an illusion. None of this requires us to abandon technology; it simply requires us to use it deliberately, deciding when we wish to be available rather than allowing every message to interrupt whatever we happen to be doing. Concentrating on one thing at a time may seem old-fashioned, yet it remains the most reliable way of doing things well."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 27,
+      "endNumber": 31,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "Many people are proud of being able to do several things at the same time.",
+          "answer": "YES"
+        },
+        {
+          "number": 28,
+          "text": "The time lost in switching between tasks increases when the tasks are more difficult.",
+          "answer": "YES"
+        },
+        {
+          "number": 29,
+          "text": "Using a hands-free phone while driving is as safe as not talking at all.",
+          "answer": "NO"
+        },
+        {
+          "number": 30,
+          "text": "Listening to music helps runners to perform better.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 31,
+          "text": "It has been proved that digital devices cause lasting damage to concentration.",
+          "answer": "NO"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 32,
+      "endNumber": 35,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
+          "text": "What did the experiments by Rubinstein, Meyer and Evans show?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "The delays caused by switching were too small to be important."
+            },
+            {
+              "key": "B",
+              "text": "Switching took longer when the tasks were less familiar."
+            },
+            {
+              "key": "C",
+              "text": "Participants preferred to complete one task before starting another."
+            },
+            {
+              "key": "D",
+              "text": "Mathematical problems caused longer delays than other tasks."
+            }
+          ]
+        },
+        {
+          "number": 33,
+          "text": "According to the third paragraph, two activities are difficult to combine when they",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "both involve physical movement."
+            },
+            {
+              "key": "B",
+              "text": "continue for a long period of time."
+            },
+            {
+              "key": "C",
+              "text": "make demands on the same mental resources."
+            },
+            {
+              "key": "D",
+              "text": "both involve the use of electronic devices."
+            }
+          ]
+        },
+        {
+          "number": 34,
+          "text": "What does the writer say about the study at Stanford University?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "It did not show that multitasking was the cause of the problems."
+            },
+            {
+              "key": "B",
+              "text": "Its results confirmed what the researchers had predicted."
+            },
+            {
+              "key": "C",
+              "text": "It received less attention than it deserved."
+            },
+            {
+              "key": "D",
+              "text": "Its participants were all heavy users of media."
+            }
+          ]
+        },
+        {
+          "number": 35,
+          "text": "What is the writer's main point about supertaskers?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "They deserve more attention from researchers."
+            },
+            {
+              "key": "B",
+              "text": "Most of them are experienced drivers."
+            },
+            {
+              "key": "C",
+              "text": "Their ability can be developed through practice."
+            },
+            {
+              "key": "D",
+              "text": "Few people who think they are supertaskers really are."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Complete each sentence with the correct ending, A–G, below. Write the correct letter, A–G.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "may be harming the quality of important work."
+        },
+        {
+          "key": "B",
+          "text": "were more easily distracted by information that did not matter."
+        },
+        {
+          "key": "C",
+          "text": "are more likely to have accidents on the road."
+        },
+        {
+          "key": "D",
+          "text": "could greatly reduce the amount of work done in a day."
+        },
+        {
+          "key": "E",
+          "text": "may disturb the people around them."
+        },
+        {
+          "key": "F",
+          "text": "should be given training in managing their time."
+        },
+        {
+          "key": "G",
+          "text": "are not usually better at it than other people."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "Rubinstein, Meyer and Evans believed that frequent switching",
+          "answer": "D"
+        },
+        {
+          "number": 37,
+          "text": "In the Stanford study, people who often used several media at once",
+          "answer": "B"
+        },
+        {
+          "number": 38,
+          "text": "People who believe they are very good at multitasking",
+          "answer": "G"
+        },
+        {
+          "number": 39,
+          "text": "Organisations that expect immediate replies to messages",
+          "answer": "A"
+        },
+        {
+          "number": 40,
+          "text": "Students who use their phones during lectures",
+          "answer": "E"
+        }
+      ]
+    }
+  ]
+}

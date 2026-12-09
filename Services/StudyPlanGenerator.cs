@@ -42,7 +42,15 @@ namespace IELTS_Project.Services
             - If the data is thin (few tests, a skill never taken), say so plainly and make taking those tests part of the plan.
             - summary: 2–3 sentences on where the student stands compared with their target (or, if no target is set, compared with a typical university requirement of 6.5) and which skill most limits the overall band.
             - priorities: exactly 3, ordered by how much they would raise the overall band. Each has a short title, a "why" sentence with the evidence, and 2–4 concrete actions (specific techniques, phrases or habits, not vague advice like "practise more").
-            - week: exactly 7 items, day labels "1. gün" … "7. gün". Each task takes 20–60 minutes and is concrete. When recommending a practice test, use its exact title from the list and prefer tests not taken yet; the full mock exam may be suggested at most once, near the end of the week.
+            - week: exactly 7 items, day labels "1. gün" … "7. gün". This is an INTENSIVE programme: each day has 3–5 concrete tasks in "tasks" (each task one sentence starting with its duration, for example "60 dk: ...") and "minutes" is the day's total, 150–210 minutes. Plan it carefully:
+              * The WEAKEST SKILL given in the data gets one full practice test EVERY day (7 per week), each followed the same day by a 20–30 minute review of that test's mistakes or feedback.
+              * Every other skill gets one full practice test every second day (3–4 per week each), spread so that each day has the weakest skill's test plus at most one or two other tests, and no skill is skipped for more than two days in a row.
+              * Full test lengths: Listening 30–40 dk, Reading 60 dk, Writing 60 dk (Task 1 + Task 2), Speaking 15 dk; add review time after each.
+              * Recommend ONLY tests from "TESTS THE STUDENT CAN STILL TAKE", by exact title, never more times than their runs left. Prefer tests "not taken yet". When a skill has no test "not taken yet" but has tests with runs left, recommend re-taking those and say so plainly in Turkish ("Speaking Test 1'i baştan çöz"); spread the re-takes over the runs left and do not repeat the same test more often than needed.
+              * When a skill shows "none left", recommend NO test of that skill at all (not even a re-take): replace each of its test slots with a concrete, equally long drill on that skill's weak points (for example re-writing a Writing task from earlier feedback under time, a Reading question-type drill on a passage already solved, a timed Speaking answer to a Part 2 card recorded on the phone). Do not talk about buying or upgrading a plan; the page already shows that.
+              * If the weakest skill has "none left", still give it a daily drill of 45–60 minutes instead of the daily test.
+              * If the full mock exam is available on the student's plan, put it in EXACTLY ONCE every week, on day 6 or 7 (about 3 hours: Listening, Reading, Writing and Speaking in exam order, then a short review). That day has no other tests, and the mock uses one run of one test in each skill, so leave a run for it when you plan the other days. If it is not available, do not mention it.
+              * Fill the remaining time each day with 20–30 minutes of vocabulary (see "Kelimeler" below) or targeted technique work from the priorities.
             - encouragement: one short, honest sentence. Do not promise a particular score.
             - Keep the whole plan concise; avoid repeating the same advice.
             - The site has a vocabulary section ("Kelimeler") with these tabs: "Defterim" (the student's own notebook of words saved while doing Reading and Listening tests, with spaced review), "Kelime listeleri" (IELTS words and an Oxford 5000 selection, filterable by level B1–C1, with Turkish meanings and example sentences), "Speaking konuları" (word cards for common Speaking topics such as Technology, Environment, Education, Work & Studies, Travel & Holidays, Health, Cities and Idioms), "Favoriler" (starred words) and "Oyun" (a quick word game). When vocabulary is a weakness (low Lexical Resource in Writing or Speaking, or feedback about a narrow range or wrong word choice), make at least one priority action and one day of the week use this section by name, for example "Kelimeler > Speaking konuları bölümünde 'Technology' kartlarına çalış, sonra Oyun'da tekrar et". Name topics that match the student's weak Speaking or Writing topics when the data shows them.
@@ -88,11 +96,12 @@ namespace IELTS_Project.Services
                     {
                         ["type"] = "object",
                         ["additionalProperties"] = false,
-                        ["required"] = new[] { "day", "task" },
+                        ["required"] = new[] { "day", "minutes", "tasks" },
                         ["properties"] = new Dictionary<string, object>
                         {
                             ["day"] = new Dictionary<string, object> { ["type"] = "string" },
-                            ["task"] = new Dictionary<string, object> { ["type"] = "string" }
+                            ["minutes"] = new Dictionary<string, object> { ["type"] = "integer" },
+                            ["tasks"] = StringList
                         }
                     }
                 },

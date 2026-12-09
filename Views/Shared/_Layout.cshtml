@@ -1,4 +1,4 @@
-@using Microsoft.AspNetCore.Identity
+﻿@using Microsoft.AspNetCore.Identity
 @inject SignInManager<ApplicationUser> SignInManager
 @inject UserManager<ApplicationUser> UserManager
 @{
@@ -49,6 +49,7 @@
                         <li><a class="@Active("Writing")" asp-controller="Writing" asp-action="Index">Writing</a></li>
                         <li><a class="@Active("Speaking")" asp-controller="Speaking" asp-action="Index">Speaking</a></li>
                         <li><a class="@Active("Mock")" asp-controller="Mock" asp-action="Index">Tam deneme</a></li>
+                        <li><a class="@Active("Plans")" asp-controller="Plans" asp-action="Index">Planlar</a></li>
                         @if (SignInManager.IsSignedIn(User))
                         {
                             <li><a class="@Active("Progress")" asp-controller="Progress" asp-action="Index">İlerlemem</a></li>

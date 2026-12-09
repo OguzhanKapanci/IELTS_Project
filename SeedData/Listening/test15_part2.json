@@ -1,0 +1,320 @@
+{
+  "test": {
+    "title": "Listening Test 15",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "dan": {
+      "name": "Dan",
+      "voice": "am_adam",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 2,
+    "title": "Joining a hiking club",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test15/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear the leader of a hiking club talking to new members. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "dan",
+      "text": "Hi, everyone, and welcome to the Valley Trails Hiking Club. I'm Dan Kowalski, and I've been leading hikes with the club for about twelve years now. It's great to see so many new faces tonight."
+    },
+    {
+      "s": "dan",
+      "text": "The club was founded more than forty years ago, and for most of that time, our members were mainly retired people. That's changed a lot over the last couple of years. We still do roughly the same number of hikes, and the membership fee hasn't gone up, but we now have far more members in their twenties and thirties, and that's brought a lot of new energy into the club.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "dan",
+      "text": "Speaking of the fee, a lot of people ask what it pays for. You'll still need to get yourselves to the start of each hike, and you should buy your own maps, although the leaders always carry them too. What the fee does cover is insurance, so if anyone is injured on a club hike, the costs are taken care of.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "dan",
+      "text": "Now, equipment. The most important thing is your boots. They don't need to be expensive, and they certainly shouldn't be new. Brand-new boots are the most common cause of blisters. If you don't have any suitable boots yet, don't rush out and buy some. The club has a collection of boots in different sizes that members have donated, and you're welcome to borrow a pair until you know what you need.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "dan",
+      "text": "Finally, the weather. People often ask whether we cancel hikes when it rains. The answer is no. If you only hike when it's sunny, you won't hike very much around here! But we will cancel if there's any chance of thunderstorms, because being on an exposed ridge in a storm is genuinely dangerous. Leaders will send a message by seven a.m. on the day if a hike is called off.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "dan",
+      "text": "All of our leaders have first aid training, and each of them carries a small emergency kit. But please let your leader know before the hike starts if you have any medical conditions, or if you're carrying medication, just in case."
+    },
+    {
+      "s": "dan",
+      "text": "OK, I'd like to tell you about some of the hikes we have coming up over the next couple of months."
+    },
+    {
+      "s": "dan",
+      "text": "First, the Cedar Falls Loop. It's about eight miles, through forest most of the way, and it ends at a beautiful waterfall with a deep pool underneath. If the weather's warm, bring your swimsuit, because most people go for a swim before heading back.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "s": "dan",
+      "text": "Then there's Eagle Ridge. The views from the top are spectacular, but the last part of the trail goes over a section of large rocks, and you'll need to use your hands to climb up in places. It's not technical climbing, but if you're nervous about heights, it might not be for you.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "dan",
+      "text": "The Sunrise Hike on Mount Harlan is always popular. As the name suggests, we aim to reach the top just as the sun comes up, which means starting at about four in the morning. So you'll need to bring a flashlight or a head lamp, because the first two hours are in complete darkness.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "dan",
+      "text": "The Lakeshore Trail is completely flat, and it's only about four miles long, so it's an ideal first hike if you haven't done much walking before. We usually see lots of birds along the shore, too.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "dan",
+      "text": "Bear Creek Canyon is in a state wildlife area, and the rules there are quite strict. You won't be able to bring your dog on that one, I'm afraid, even on a leash. There are plenty of other hikes where dogs are welcome.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "dan",
+      "text": "And last but not least, the Old Mill Path. It's a gentle walk along the river to the old flour mill, which has been turned into a restaurant. We always finish there with lunch, and it's become a bit of a club tradition.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "dan",
+      "text": "You can sign up for any of these on our website. Please register at least two days in advance, so that the leaders know how many people to expect."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "layout": {
+        "title": "Valley Trails Hiking Club"
+      },
+      "questions": [
+        {
+          "number": 11,
+          "text": "How has the club changed in recent years?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It organizes more hikes."
+            },
+            {
+              "key": "B",
+              "text": "The membership fee has increased."
+            },
+            {
+              "key": "C",
+              "text": "It has more young members."
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "What does the membership fee pay for?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "transport to the start of hikes"
+            },
+            {
+              "key": "B",
+              "text": "insurance"
+            },
+            {
+              "key": "C",
+              "text": "maps"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "What does the speaker say about boots?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "New members can borrow them from the club."
+            },
+            {
+              "key": "B",
+              "text": "Members should buy a new pair before their first hike."
+            },
+            {
+              "key": "C",
+              "text": "Expensive boots are less likely to cause blisters."
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "Hikes will be cancelled if",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "rain is forecast."
+            },
+            {
+              "key": "B",
+              "text": "there may be thunderstorms."
+            },
+            {
+              "key": "C",
+              "text": "too few people sign up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 15,
+      "endNumber": 20,
+      "instructions": "What does the speaker say about each of the following hikes? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
+      "layout": {
+        "boxTitle": "Features",
+        "title": "Hikes"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "suitable for beginners"
+        },
+        {
+          "key": "B",
+          "text": "an opportunity to swim"
+        },
+        {
+          "key": "C",
+          "text": "the longest hike"
+        },
+        {
+          "key": "D",
+          "text": "a light is needed"
+        },
+        {
+          "key": "E",
+          "text": "transport is provided"
+        },
+        {
+          "key": "F",
+          "text": "dogs are not allowed"
+        },
+        {
+          "key": "G",
+          "text": "ends with a meal"
+        },
+        {
+          "key": "H",
+          "text": "involves some climbing"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "text": "Cedar Falls Loop",
+          "answer": "B"
+        },
+        {
+          "number": 16,
+          "text": "Eagle Ridge",
+          "answer": "H"
+        },
+        {
+          "number": 17,
+          "text": "Sunrise Hike",
+          "answer": "D"
+        },
+        {
+          "number": 18,
+          "text": "Lakeshore Trail",
+          "answer": "A"
+        },
+        {
+          "number": 19,
+          "text": "Bear Creek Canyon",
+          "answer": "F"
+        },
+        {
+          "number": 20,
+          "text": "Old Mill Path",
+          "answer": "G"
+        }
+      ]
+    }
+  ]
+}

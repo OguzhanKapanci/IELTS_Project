@@ -33,17 +33,15 @@ namespace IELTS_Project.Services
                 try
                 {
                     var raw = await grader.GradeAsync(s.Transcript, s.DurationSeconds, s.Timing, CancellationToken.None);
-                    var f = SpeakingLength.Apply(raw);
-                    var rawBand = BandScoring.SpeakingOverall(raw.Fluency.Band, raw.Lexical.Band, raw.Grammar.Band, raw.Pronunciation.Band);
-                    var band = BandScoring.SpeakingOverall(f.Fluency.Band, f.Lexical.Band, f.Grammar.Band, f.Pronunciation.Band);
+                    // Sitedeki hesabın aynısı: gelişim kesintisi, bölüm bölüm dört kriter, cevapsız soru 0, bölümlerin ortalaması
+                    var (band, f) = SpeakingLength.Overall(SpeakingLength.Apply(raw), s.Transcript);
 
-                    Console.WriteLine($"== {s.Name}: beklenen {s.Expected:0.0} · verilen {band:0.0} (gelişim kesintisi olmadan {rawBand:0.0})");
-                    Console.WriteLine($"   FC {raw.Fluency.Band:0.0}{(f.LengthPenalty > 0 ? $" -> {f.Fluency.Band:0.0} (kesinti {f.LengthPenalty:0.0})" : "")}" +
-                                      $"  LR {f.Lexical.Band:0.0}  GRA {f.Grammar.Band:0.0}  P {f.Pronunciation.Band:0.0}");
+                    Console.WriteLine($"== {s.Name}: beklenen {s.Expected:0.0} · verilen {band:0.0}");
+                    Console.WriteLine($"   FC {f.Fluency.Band:0.0}  LR {f.Lexical.Band:0.0}  GRA {f.Grammar.Band:0.0}  P {f.Pronunciation.Band:0.0}");
                     foreach (var p in f.Parts ?? new())
                     {
-                        var before = raw.Parts?.FirstOrDefault(x => x.Part == p.Part)?.Band;
-                        Console.WriteLine($"   Part {p.Part}: {p.Band:0.0}{(before != null && before != p.Band ? $" (kesintiden önce {before:0.0})" : "")}  [{p.Development}] {p.DevelopmentNote}");
+                        Console.WriteLine($"   Part {p.Part}: {p.Band:0.0} (FC {p.Fluency:0.0} LR {p.Lexical:0.0} GRA {p.Grammar:0.0} P {p.Pronunciation:0.0}; " +
+                                          $"{p.Answered}/{p.Asked} soru)  [{p.Development}] {p.DevelopmentNote}");
                         if (only != null)
                         {
                             foreach (var g in p.Good) Console.WriteLine($"      + {g}");

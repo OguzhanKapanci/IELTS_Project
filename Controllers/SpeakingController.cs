@@ -1,4 +1,4 @@
-using System.Security.Claims;
+﻿using System.Security.Claims;
 using System.Text.Json;
 using IELTS_Project.Data;
 using IELTS_Project.Models;
@@ -33,10 +33,12 @@ namespace IELTS_Project.Controllers
         private readonly IConfiguration _config;
         private readonly ILogger<SpeakingController> _logger;
         private readonly IWebHostEnvironment _env;
+        private readonly MembershipService _membership;
 
-        public SpeakingController(AppDbContext db, GradingQueue queue, OpenAIClient openAI, IConfiguration config, ILogger<SpeakingController> logger, IWebHostEnvironment env)
+        public SpeakingController(AppDbContext db, GradingQueue queue, OpenAIClient openAI, IConfiguration config, ILogger<SpeakingController> logger, IWebHostEnvironment env, MembershipService membership)
         {
             _env = env;
+            _membership = membership;
             _db = db;
             _queue = queue;
             _openAI = openAI;
@@ -82,6 +84,8 @@ namespace IELTS_Project.Controllers
                     // Canlı sınav yarıda bırakılınca devam edilemez; her seferinde yeni sınav başlar
                     t.HasUnfinished = false;
                 }
+
+                await _membership.DecorateAsync(UserId, tests);
             }
 
             var vm = new SkillIndexVm
@@ -111,6 +115,24 @@ namespace IELTS_Project.Controllers
                 .FirstOrDefaultAsync(t => t.Id == id && t.Skill == ExamSkill.Speaking);
             if (test == null || test.Passages.Count == 0 || test.Passages.Any(p => !p.IsApproved))
                 return NotFound();
+
+            using var userLock = await MembershipService.LockAsync(UserId);
+
+            // Görevliye hiç bağlanılmamış, süresi geçmemiş deneme varsa o açılır (sayfayı kapatıp yeniden basmak yeni deneme açmasın)
+            var since = DateTime.UtcNow.AddMinutes(-test.TotalMinutes);
+            var unused = await _db.TestAttempts
+                .Where(a => a.UserId == UserId && a.ExamTestId == id && a.MockExamId == null && a.SubmittedAt == null
+                            && a.AbandonedAt == null && a.RealtimeSessions == 0 && a.StartedAt > since)
+                .OrderByDescending(a => a.StartedAt)
+                .FirstOrDefaultAsync();
+            if (unused != null) return RedirectToAction(nameof(Take), new { id = unused.Id });
+
+            var access = await _membership.TestAccessAsync(UserId, test);
+            if (!access.Allowed)
+            {
+                TempData["PlanError"] = access.Reason;
+                return RedirectToAction(nameof(Index));
+            }
 
             var attempt = new TestAttempt { UserId = UserId, ExamTestId = id, StartedAt = DateTime.UtcNow, TotalQuestions = 3 };
             _db.TestAttempts.Add(attempt);
@@ -147,6 +169,9 @@ namespace IELTS_Project.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Session(int id, CancellationToken ct)
         {
+            // Kilit önce: bağlantı sayısı ve haklar aynı anda gelen iki istekte de doğru sayılsın
+            using var userLock = await MembershipService.LockAsync(UserId);
+
             var attempt = await LoadOpenAttemptAsync(id);
             if (attempt == null || attempt.SubmittedAt != null) return NotFound();
 
@@ -155,6 +180,19 @@ namespace IELTS_Project.Controllers
 
             if (attempt.RealtimeSessions >= MaxSessionsPerAttempt)
                 return BadRequest(new { error = "Bu sınav için bağlantı hakkın doldu. Yeni bir sınav başlat." });
+
+            // İlk bağlantıda deneme hak saymaya başlar: hak hâlâ var mı, yeniden kontrol et
+            // (aynı anda açılmış ikinci bir deneme ya da süresi dolan plan hakkı aşmasın)
+            if (attempt.RealtimeSessions == 0)
+            {
+                var plan = await _membership.GetAsync(UserId);
+                if (attempt.MockExamId == null || plan.Rules.MockCountsPerTest)
+                {
+                    var access = await _membership.TestAccessAsync(UserId, attempt.ExamTest);
+                    if (!access.Allowed)
+                        return BadRequest(new { error = access.Reason });
+                }
+            }
 
             var passage = await _db.ExamPassages.AsNoTracking().FirstAsync(p => p.ExamTestId == attempt.ExamTestId, ct);
             var session = SpeakingSessionBuilder.Build(ParseTask(passage.ContentJson), _config, attempt.Id);

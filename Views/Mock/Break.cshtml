@@ -1,4 +1,4 @@
-@model MockBreakVm
+﻿@model MockBreakVm
 @{
     ViewData["Title"] = "Tam deneme · " + Model.Next;
     var current = MockSteps.StepOf(Model.Next);
@@ -37,11 +37,14 @@
 
             <div class="mk-cta">
                 <a asp-controller="@Model.Next.ToString()" asp-action="Take" asp-route-id="@Model.ResumeAttemptId" class="btn-ink">Kaldığın yerden devam et</a>
-                <form asp-action="Next" asp-route-id="@Model.MockId" method="post"
-                      onsubmit="return confirm('Bu bölümdeki cevapların silinecek ve bölüm en baştan, tam süreyle başlayacak. Emin misin?')">
-                    <input type="hidden" name="fresh" value="true" />
-                    <button type="submit" class="btn-line">Bölümü baştan başlat</button>
-                </form>
+                @if (Model.CanRestart)
+                {
+                    <form asp-action="Next" asp-route-id="@Model.MockId" method="post"
+                          onsubmit="return confirm('Bu bölümdeki cevapların silinecek ve bölüm en baştan, tam süreyle başlayacak. Emin misin?')">
+                        <input type="hidden" name="fresh" value="true" />
+                        <button type="submit" class="btn-line">Bölümü baştan başlat</button>
+                    </form>
+                }
             </div>
         }
         else
@@ -63,7 +66,15 @@
                 <p class="muted">Tarayıcı mikrofon izni isteyecek. Sınav görevlisi konuşurken mikrofonun kapanır, sıra sana gelince açılır.</p>
             }
 
-            if (Model.HasTest)
+            if (Model.BlockedReason != null)
+            {
+                <p class="plan-lock">@Model.BlockedReason</p>
+                <div class="mk-cta">
+                    <a asp-controller="Plans" asp-action="Index" class="btn-line">Planları gör</a>
+                    <a asp-action="Index" class="btn-line">Tam deneme sayfası</a>
+                </div>
+            }
+            else if (Model.HasTest)
             {
                 <form asp-action="Next" asp-route-id="@Model.MockId" method="post" class="mk-cta">
                     <button type="submit" class="btn-ink">@Model.Next bölümünü başlat</button>

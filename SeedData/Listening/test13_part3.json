@@ -1,0 +1,398 @@
+{
+  "test": {
+    "title": "Listening Test 13",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "maya": {
+      "name": "Maya",
+      "voice": "af_sarah",
+      "lang": "en-us"
+    },
+    "leo": {
+      "name": "Leo",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 3,
+    "title": "A presentation on board games in schools",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test13/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two education students, Maya and Leo, discussing a presentation they are preparing on the use of board games in schools. First, you have some time to look at questions 21 to 26."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 26."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "maya",
+      "text": "So, Leo, I think we should start by explaining why we chose this topic. Our tutor will definitely ask."
+    },
+    {
+      "s": "leo",
+      "text": "Right. Well, she did suggest we look at games in general, but she was thinking more of video games. And I know your brother uses board games in his math classes, which got us interested."
+    },
+    {
+      "s": "maya",
+      "text": "True, but for me the main reason was that nobody else in the class is doing anything similar. Everyone else is focusing on technology, so I think we'll stand out."
+    },
+    {
+      "s": "leo",
+      "text": "Yeah, that's what convinced me too. OK, so that goes in the introduction.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "Then there's the background research. Did anything surprise you in what you read?"
+    },
+    {
+      "s": "leo",
+      "text": "Well, I knew board games had a long history. There's that Egyptian game, Senet, which is around five thousand years old. But what really surprised me was how little research there is on whether games actually help children learn. I expected there'd be hundreds of studies, and there are only a handful of good ones.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "I noticed that too. Most of what's out there is teachers describing their own experiences, which is interesting, but it isn't really evidence."
+    },
+    {
+      "s": "leo",
+      "text": "So what do we say is the main benefit? A lot of the articles talk about games improving math skills."
+    },
+    {
+      "s": "maya",
+      "text": "They do, but the results for that are pretty mixed. I think the strongest point is that games get students working together. Even competitive games involve a lot of discussion and negotiation."
+    },
+    {
+      "s": "leo",
+      "text": "I agree. And it's the benefit that teachers mention most often, too. Some articles say games motivate students who don't usually enjoy school, but there isn't much data to support that.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "We should also mention the problems. I mean, there must be a reason more teachers don't use them."
+    },
+    {
+      "s": "leo",
+      "text": "The cost isn't really an issue, because most schools already have some games, and teachers can make simple ones themselves. Noise can be a problem, but it's manageable."
+    },
+    {
+      "s": "maya",
+      "text": "The real difficulty is time. A lot of games take forty-five minutes or more to play properly, and by the time the class has set up and learned the rules, the lesson's almost over.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "leo",
+      "text": "Good point. OK, and for our own data, I was thinking we could do a survey of students."
+    },
+    {
+      "s": "maya",
+      "text": "We don't really have time to get permission for that. But we could talk to a few teachers who use games. My brother could put us in touch with some of his colleagues."
+    },
+    {
+      "s": "leo",
+      "text": "That makes sense. Interviews with teachers, then. Maybe four or five.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "Great. So, what's the next step?"
+    },
+    {
+      "s": "leo",
+      "text": "I'll write to your brother this evening and ask if he can find some teachers who'd be willing to talk to us. Then, once we have some dates, we can plan the questions.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "Perfect. And I'll start working on the slides."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 27 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "maya",
+      "text": "We said we'd talk about four games as examples. Shall we go through them?"
+    },
+    {
+      "s": "leo",
+      "text": "Sure. First, snakes and ladders. It's great for very young children, because they practise counting, but there's no skill involved at all. Whether you win or lose depends entirely on the dice.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "Yes, so it's not really useful beyond the first year or two. What about chess?"
+    },
+    {
+      "s": "leo",
+      "text": "People assume chess is only for older students, but actually lots of primary schools have chess clubs. The problem is that it takes so long to learn all the rules and the basic strategies. You can't just bring it into a lesson.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "Then there's the word-building game, where you make words from letter tiles."
+    },
+    {
+      "s": "leo",
+      "text": "That one's brilliant for language classes. Students have to think of lots of different words, and they often learn new ones from the other players, so it really helps with vocabulary.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "And the last one is the cooperative game, where all the players work together against the game itself."
+    },
+    {
+      "s": "leo",
+      "text": "I love those. They're quite expensive to buy, actually, but they're the best example of what we were saying earlier. Nobody wins unless the whole group cooperates, so it really encourages teamwork.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "OK, I think we've got a good structure now. Let's meet again on Thursday."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 26,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 21,
+          "text": "What was the main reason for choosing the topic?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Their tutor suggested it."
+            },
+            {
+              "key": "B",
+              "text": "No other students had chosen a similar topic."
+            },
+            {
+              "key": "C",
+              "text": "Maya's brother recommended it."
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "What surprised Leo about the research on board games?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "how few reliable studies there are"
+            },
+            {
+              "key": "B",
+              "text": "how old some board games are"
+            },
+            {
+              "key": "C",
+              "text": "how many teachers use games in class"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "What do the students agree is the main benefit of using games in class?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "They improve mathematical skills."
+            },
+            {
+              "key": "B",
+              "text": "They motivate students who dislike school."
+            },
+            {
+              "key": "C",
+              "text": "They encourage students to work together."
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "What do the students think is the biggest problem with using games in class?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "the length of time they take"
+            },
+            {
+              "key": "B",
+              "text": "the cost of buying them"
+            },
+            {
+              "key": "C",
+              "text": "the noise they create"
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "How will the students collect their own data?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "by doing a survey of students"
+            },
+            {
+              "key": "B",
+              "text": "by interviewing teachers"
+            },
+            {
+              "key": "C",
+              "text": "by observing lessons"
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "text": "What will Leo do next?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "write the interview questions"
+            },
+            {
+              "key": "B",
+              "text": "prepare the slides"
+            },
+            {
+              "key": "C",
+              "text": "contact Maya's brother"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "What do the students say about each of the following games? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.",
+      "layout": {
+        "boxTitle": "Comments",
+        "title": "Games"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It takes a long time to learn."
+        },
+        {
+          "key": "B",
+          "text": "It encourages teamwork."
+        },
+        {
+          "key": "C",
+          "text": "It is the cheapest option."
+        },
+        {
+          "key": "D",
+          "text": "It depends too much on luck."
+        },
+        {
+          "key": "E",
+          "text": "It helps students learn new words."
+        },
+        {
+          "key": "F",
+          "text": "It is mainly popular with older students."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "text": "snakes and ladders",
+          "answer": "D"
+        },
+        {
+          "number": 28,
+          "text": "chess",
+          "answer": "A"
+        },
+        {
+          "number": 29,
+          "text": "the word-building game",
+          "answer": "E"
+        },
+        {
+          "number": 30,
+          "text": "the cooperative game",
+          "answer": "B"
+        }
+      ]
+    }
+  ]
+}

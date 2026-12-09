@@ -31,6 +31,8 @@ namespace IELTS_Project.Controllers
 
         private string UserId => User.FindFirstValue(ClaimTypes.NameIdentifier)!;
 
+        private MembershipService Membership => HttpContext.RequestServices.GetRequiredService<MembershipService>();
+
         // GET /Reading, /Listening
         [AllowAnonymous] // Listeyi herkes görebilir
         public async Task<IActionResult> Index()
@@ -70,6 +72,8 @@ namespace IELTS_Project.Controllers
                     t.LastAttemptId = done.OrderByDescending(a => a.SubmittedAt).FirstOrDefault()?.Id;
                     t.HasUnfinished = mine.Any(a => a.MockExamId == null && ExamClock.IsResumable(a, t.TotalMinutes, Skill));
                 }
+
+                await Membership.DecorateAsync(UserId, tests);
             }
 
             var vm = new SkillIndexVm { Skill = Skill, Kicker = Kicker, Description = Description, Tests = tests };
@@ -89,20 +93,33 @@ namespace IELTS_Project.Controllers
             if (test == null || test.Passages.Count == 0 || test.Passages.Any(p => !p.IsApproved))
                 return NotFound();
 
+            // Aynı kullanıcının iki başlatma isteği hakları aynı anda sayamasın
+            using var userLock = await MembershipService.LockAsync(UserId);
+
             var unfinished = await Db.TestAttempts
                 .Where(a => a.UserId == UserId && a.ExamTestId == id && a.SubmittedAt == null
                             && a.AbandonedAt == null && a.MockExamId == null)
                 .OrderByDescending(a => a.StartedAt)
                 .ToListAsync();
 
-            if (fresh)
-            {
-                foreach (var a in unfinished) a.AbandonedAt = DateTime.UtcNow;
-            }
-            else
+            // Yarım kalana devam etmek hak kullanmaz
+            if (!fresh)
             {
                 var resume = unfinished.FirstOrDefault(a => ExamClock.IsResumable(a, test.TotalMinutes, Skill));
                 if (resume != null) return RedirectToAction(nameof(Take), new { id = resume.Id });
+            }
+
+            // Yeni deneme (baştan başlamak dahil) planın hakkından düşer
+            var access = await Membership.TestAccessAsync(UserId, test);
+            if (!access.Allowed)
+            {
+                TempData["PlanError"] = access.Reason;
+                return RedirectToAction(nameof(Index));
+            }
+
+            if (fresh)
+            {
+                foreach (var a in unfinished) a.AbandonedAt = DateTime.UtcNow;
             }
 
             var questionCount = await Db.Questions.CountAsync(q => q.QuestionGroup.ExamPassage.ExamTestId == id);

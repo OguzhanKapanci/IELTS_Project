@@ -29,6 +29,11 @@ namespace IELTS_Project.ViewModels
         public double? BestBand { get; set; }
         public int? LastAttemptId { get; set; }
         public bool HasUnfinished { get; set; }
+
+        // Üyelik planı: test kilitli mi, kaç hak kaldı (null = sınırsız)
+        public bool Locked { get; set; }
+        public string? LockReason { get; set; }
+        public int? RunsLeft { get; set; }
     }
 
     // ---- Çözme ekranı ----

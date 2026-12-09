@@ -1,0 +1,415 @@
+{
+  "test": {
+    "title": "Listening Test 14",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "laura": {
+      "name": "Laura",
+      "voice": "af_bella",
+      "lang": "en-us"
+    },
+    "baker": {
+      "name": "Tony",
+      "voice": "am_adam",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 1,
+    "title": "Ordering a birthday cake",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test14/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a woman phoning a bakery to order a birthday cake. First, you have some time to look at questions 1 to 6."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 6."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "baker",
+      "text": "Sweet Maple Bakery, this is Tony. How can I help you?"
+    },
+    {
+      "s": "laura",
+      "text": "Hi, Tony. I'd like to order a cake for my daughter's birthday party. It's a week from Saturday. Is that enough notice?"
+    },
+    {
+      "s": "baker",
+      "text": "That's plenty of time. Let me just get an order form up on the computer. OK. First of all, how many people will the cake need to serve?"
+    },
+    {
+      "s": "laura",
+      "text": "Well, she's invited her whole class, so that's about twenty-five children. Oh, but some of the parents will probably stay, too. Let's say thirty, to be safe.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "baker",
+      "text": "Thirty, OK. That would be our large round cake, or a medium rectangular one. And what flavor were you thinking of?"
+    },
+    {
+      "s": "laura",
+      "text": "Most kids would choose chocolate, I know, but my daughter doesn't actually like it. She's asked for lemon. Is that possible?"
+    },
+    {
+      "s": "baker",
+      "text": "Of course. Our lemon sponge is very popular. And would you like a filling between the layers? We usually do buttercream, but we can add a layer of fruit jam as well.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "Oh, jam would be nice. What kinds do you have?"
+    },
+    {
+      "s": "baker",
+      "text": "Strawberry is the most popular, but with lemon, I'd honestly recommend raspberry. The sharpness goes really well with it."
+    },
+    {
+      "s": "laura",
+      "text": "Raspberry it is, then.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "baker",
+      "text": "Great. Now, decoration. Did you have anything in mind?"
+    },
+    {
+      "s": "laura",
+      "text": "Yes. She's completely obsessed with horses at the moment. She goes riding every week. Would you be able to make the cake in the shape of a horse? Or is that too complicated?"
+    },
+    {
+      "s": "baker",
+      "text": "No, we can do that. We'd use the rectangular cake and carve it into shape. We made a horse for someone last month, actually, and it came out really well.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "Wonderful. And could you write a message on it?"
+    },
+    {
+      "s": "baker",
+      "text": "Sure. What would you like it to say?"
+    },
+    {
+      "s": "laura",
+      "text": "Just Happy Birthday, Emma. And could the writing be in purple icing? It's her favorite color.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "baker",
+      "text": "No problem. Purple icing. Before I forget, are there any allergies I should know about? With a class of children, there often are."
+    },
+    {
+      "s": "laura",
+      "text": "Good question. One of the boys has a nut allergy. His mom told me it's quite serious."
+    },
+    {
+      "s": "baker",
+      "text": "OK. None of the ingredients in this cake contain nuts, but we do use nuts in other products in the same kitchen. So I can't promise there won't be any traces. You might want to check with his mom whether that's a problem."
+    },
+    {
+      "s": "laura",
+      "text": "I'll ask her. Thanks for telling me."
+    },
+    {
+      "s": "baker",
+      "text": "Sure. And could I take your name for the order?"
+    },
+    {
+      "s": "laura",
+      "text": "It's Laura Prescott. That's P-R-E-S-C-O-T-T.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "baker",
+      "text": "Thanks, Laura."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 7 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "baker",
+      "text": "Now, would you like to collect the cake, or should we deliver it?"
+    },
+    {
+      "s": "laura",
+      "text": "What are the options?"
+    },
+    {
+      "s": "baker",
+      "text": "Well, you're welcome to pick it up from the bakery. There's no charge for that. On weekdays we're open until six, but on Saturdays we close earlier, at four, so you'd need to come before then.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "Four o'clock. Hmm, the party starts at three, so that might be tricky. How much is delivery?"
+    },
+    {
+      "s": "baker",
+      "text": "It depends on the distance. Where do you live?"
+    },
+    {
+      "s": "laura",
+      "text": "On Hillcrest Avenue, near the high school."
+    },
+    {
+      "s": "baker",
+      "text": "That's in our nearest zone, so it'd be fifteen dollars. Further out, it's twenty-five.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "Fifteen is fine. Can you deliver it to the party? It's at a community hall."
+    },
+    {
+      "s": "baker",
+      "text": "I'm afraid we only deliver to private addresses, because the cake has to be handed to someone who can sign for it. So someone would need to be at home to receive it.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "OK, my husband will be at home that morning, so that works."
+    },
+    {
+      "s": "baker",
+      "text": "Perfect. So the total for the cake is sixty-five dollars, plus the delivery. We ask for a deposit when you place the order, and you pay the rest on delivery."
+    },
+    {
+      "s": "laura",
+      "text": "How much is the deposit?"
+    },
+    {
+      "s": "baker",
+      "text": "It's normally twenty percent, but for cakes with special shapes, we ask for twenty-five dollars, because there's a lot of extra work involved.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "That's fine. I'll pay that now by card. Oh, one more thing. Do you sell candles?"
+    },
+    {
+      "s": "baker",
+      "text": "We do. We have plain ones, and we also have number candles. How old will Emma be?"
+    },
+    {
+      "s": "laura",
+      "text": "She'll be nine. Could you add a number nine candle to the order?"
+    },
+    {
+      "s": "baker",
+      "text": "Of course. That's three dollars. I'll put it in the box with the cake, so you'll have everything together."
+    },
+    {
+      "s": "laura",
+      "text": "Great. Thank you so much for your help."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 6,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Cake order: Sweet Maple Bakery",
+        "lines": [
+          {
+            "h": "The cake"
+          },
+          {
+            "q": 1
+          },
+          {
+            "t": "flavor: lemon sponge"
+          },
+          {
+            "q": 2
+          },
+          {
+            "q": 3
+          },
+          {
+            "h": "Decoration"
+          },
+          {
+            "q": 4
+          },
+          {
+            "t": "message: Happy Birthday, Emma"
+          },
+          {
+            "q": 5
+          },
+          {
+            "h": "Customer"
+          },
+          {
+            "q": 6
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Number of people: about ________",
+          "answer": "30",
+          "acceptedAnswers": [
+            "30",
+            "thirty"
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Filling: buttercream and a layer of ________",
+          "answer": "jam"
+        },
+        {
+          "number": 3,
+          "text": "Type of jam: ________",
+          "answer": "raspberry"
+        },
+        {
+          "number": 4,
+          "text": "Shape: a ________",
+          "answer": "horse"
+        },
+        {
+          "number": 5,
+          "text": "Message written in ________ icing",
+          "answer": "purple"
+        },
+        {
+          "number": 6,
+          "text": "Name: Laura ________",
+          "answer": "Prescott"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 10,
+      "wordLimit": 1,
+      "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Collection, delivery and payment",
+        "table": {
+          "columns": [
+            "Option",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Collection",
+              "free; the bakery closes at {7} p.m. on Saturdays"
+            ],
+            [
+              "Delivery",
+              "costs ${8}; someone must be at {9} to sign for the cake"
+            ],
+            [
+              "Deposit",
+              "${10}, paid when ordering"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 7,
+          "text": "Collection: the bakery closes at ________ p.m. on Saturdays",
+          "answer": "4",
+          "acceptedAnswers": [
+            "4",
+            "four"
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Delivery: costs $________",
+          "answer": "15",
+          "acceptedAnswers": [
+            "15",
+            "fifteen"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Delivery: someone must be at ________",
+          "answer": "home"
+        },
+        {
+          "number": 10,
+          "text": "Deposit: $________",
+          "answer": "25",
+          "acceptedAnswers": [
+            "25",
+            "twenty-five"
+          ]
+        }
+      ]
+    }
+  ]
+}

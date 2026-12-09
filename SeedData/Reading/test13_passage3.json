@@ -1,0 +1,263 @@
+{
+  "test": {
+    "title": "Academic Reading Test 13",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "The Value of Getting It Wrong",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "For much of the twentieth century, a powerful assumption shaped the way that many subjects were taught: errors were something to be prevented. Influenced by behaviourist psychology, which held that every response a learner makes is reinforced and therefore more likely to be repeated, educators designed materials that led students through small, carefully sequenced steps so that they would rarely give a wrong answer. The approach, sometimes called errorless learning, had an obvious appeal. It promised efficiency, it protected students from the discouragement of failure, and it allowed teachers to demonstrate steady progress. Yet a growing body of research suggests that, in many circumstances, this instinct to shield learners from mistakes may be misguided."
+      },
+      {
+        "label": "",
+        "text": "Consider what happens when students are tested on material before they have studied it. Common sense suggests that such a test would be pointless, or even harmful, since learners can do little more than guess, and their incorrect guesses might interfere with the correct information they encounter later. In practice, the opposite usually occurs. In a number of experiments, students who attempted to answer questions on a topic before reading about it remembered the material better than students who spent the same amount of time simply studying it, even though almost all of their initial answers were wrong. The effort of generating an answer, it seems, prepares the mind to notice and retain the correct one when it eventually appears."
+      },
+      {
+        "label": "",
+        "text": "Perhaps even more surprising is the finding known as the hypercorrection effect. It might be expected that the errors most difficult to correct would be those that a learner made with great confidence. However, the psychologists Brady Butterfield and Janet Metcalfe found the reverse. When people were told that an answer they had been sure of was wrong, they were more likely to remember the correct answer on a later test than when the original error had been made with little confidence. One explanation is that the surprise of discovering a confident belief to be false captures attention, so that the correction is processed more deeply. Whatever the mechanism, the finding challenges the widespread idea that confident mistakes become fixed and resistant to change."
+      },
+      {
+        "label": "",
+        "text": "Similar conclusions have emerged from studies of problem solving. The educational researcher Manu Kapur has described an approach he calls productive failure, in which students are given complex problems before they have been taught the methods needed to solve them. Most fail to find the correct solution, but in the process they explore the problem, try out different ideas and come to understand which of its features really matter. When the standard method is then explained, these students tend to understand it more deeply, and to apply it more flexibly to unfamiliar problems, than students who were taught the method first and then practised it. Importantly, the benefits appear mainly in conceptual understanding rather than in the ability to carry out routine procedures, where direct instruction remains at least as effective."
+      },
+      {
+        "label": "",
+        "text": "None of this means that errors are valuable in themselves, and enthusiasts sometimes overstate the case. The benefits described above depend on two conditions. First, the mistake must be followed by feedback: an error that goes uncorrected is likely to be remembered as if it were true. Second, the learner must have enough background knowledge to make a reasonable attempt. Asking complete beginners to struggle with problems far beyond their reach is more likely to produce confusion and anxiety than insight. There are also fields, such as surgery or aviation, in which training cannot sensibly be designed around the possibility of real failure, although even there simulators are used precisely so that trainees can make mistakes without serious consequences."
+      },
+      {
+        "label": "",
+        "text": "The research also raises questions about the emotional climate of classrooms. Students who regard mistakes as evidence of a lack of ability are likely to avoid situations in which they might make them, choosing undemanding tasks and giving up quickly when problems become difficult. If errors are to play a useful role in learning, they need to be treated as a normal and expected part of the process rather than as something shameful. Some teachers now deliberately discuss common wrong answers with the whole class, asking students to explain why an answer is tempting and where the reasoning behind it goes wrong. In my view, this is one of the most valuable practices to emerge from the research, because it turns individual mistakes into a shared resource."
+      },
+      {
+        "label": "",
+        "text": "It would be a mistake, however, to replace one simple rule with another. The goal is not to maximise the number of errors that students make, but to design learning so that the errors which do occur are informative. This requires careful judgement about when to let learners struggle and when to intervene, and it places greater demands on teachers than either errorless learning or entirely unguided discovery. Such judgement cannot be reduced to a formula. Nevertheless, the evidence is now strong enough to suggest that a classroom in which nobody ever gets anything wrong is probably one in which relatively little is being learnt."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "What does the writer say about errorless learning in the first paragraph?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was based on a theory about how responses become established."
+            },
+            {
+              "key": "B",
+              "text": "It was rejected by most teachers at the time."
+            },
+            {
+              "key": "C",
+              "text": "It required more time than other methods."
+            },
+            {
+              "key": "D",
+              "text": "It was designed mainly for very young children."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "What was surprising about the results of the experiments described in the second paragraph?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Students guessed correctly more often than expected."
+            },
+            {
+              "key": "B",
+              "text": "Students' wrong answers did not prevent better learning."
+            },
+            {
+              "key": "C",
+              "text": "Students preferred taking tests to reading."
+            },
+            {
+              "key": "D",
+              "text": "Students who studied for longer remembered less."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "According to the third paragraph, errors made with great confidence",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "are difficult for learners to recognise."
+            },
+            {
+              "key": "B",
+              "text": "are usually made by people with expert knowledge."
+            },
+            {
+              "key": "C",
+              "text": "tend to be corrected more successfully than other errors."
+            },
+            {
+              "key": "D",
+              "text": "are likely to be repeated on later tests."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What does the writer say about productive failure?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "It improves students' ability to carry out routine procedures."
+            },
+            {
+              "key": "B",
+              "text": "It produces faster results than direct instruction."
+            },
+            {
+              "key": "C",
+              "text": "It is suitable only for the most able students."
+            },
+            {
+              "key": "D",
+              "text": "Its main advantage lies in developing understanding."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 31,
+      "endNumber": 35,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 31,
+          "text": "A mistake that is never corrected may later be remembered as correct information.",
+          "answer": "YES"
+        },
+        {
+          "number": 32,
+          "text": "Learners with no background knowledge gain the most from struggling with difficult problems.",
+          "answer": "NO"
+        },
+        {
+          "number": 33,
+          "text": "Simulators provide better training for pilots than practice in real aircraft.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 34,
+          "text": "Students who fear making mistakes tend to choose easier tasks.",
+          "answer": "YES"
+        },
+        {
+          "number": 35,
+          "text": "Teachers should avoid discussing incorrect answers in front of the whole class.",
+          "answer": "NO"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Complete the summary using the list of words, A–I, below. Write the correct letter, A–I.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "feedback"
+        },
+        {
+          "key": "B",
+          "text": "speed"
+        },
+        {
+          "key": "C",
+          "text": "confidence"
+        },
+        {
+          "key": "D",
+          "text": "instinct"
+        },
+        {
+          "key": "E",
+          "text": "anxiety"
+        },
+        {
+          "key": "F",
+          "text": "judgement"
+        },
+        {
+          "key": "G",
+          "text": "memory"
+        },
+        {
+          "key": "H",
+          "text": "reward"
+        },
+        {
+          "key": "I",
+          "text": "curiosity"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "Research suggests that the long-standing ________ to protect learners from making mistakes may be wrong.",
+          "answer": "D"
+        },
+        {
+          "number": 37,
+          "text": "Attempting to answer questions before studying a topic can improve later ________ of the material ...",
+          "answer": "G"
+        },
+        {
+          "number": 38,
+          "text": "... and errors made with high ________ are often successfully corrected.",
+          "answer": "C"
+        },
+        {
+          "number": 39,
+          "text": "However, mistakes are only useful when they are followed by ________ ...",
+          "answer": "A"
+        },
+        {
+          "number": 40,
+          "text": "... and making good use of them requires careful ________ from teachers.",
+          "answer": "F"
+        }
+      ]
+    }
+  ]
+}

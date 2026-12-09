@@ -33,7 +33,10 @@ namespace IELTS_Project.Services
             Repeat: new() { "Of course.", "Sure." },
             Thanks: "Thank you.");
 
-        public static Examiner ExaminerFor(int attemptId) => Examiners[Math.Abs(attemptId) % Examiners.Length];
+        // Görevli sırası: Emma, Sophie ve Daniel sık gelir; James 10 denemede bir gelir
+        private static readonly int[] ExaminerRotation = { 0, 2, 3, 0, 2, 3, 0, 2, 3, 1 };
+
+        public static Examiner ExaminerFor(int attemptId) => Examiners[ExaminerRotation[Math.Abs(attemptId) % ExaminerRotation.Length]];
 
         // Testin görevli adını bu denemenin görevlisiyle değiştirir
         public static SpeakingTaskDef ForAttempt(SpeakingTaskDef def, int attemptId) => def with { ExaminerName = ExaminerFor(attemptId).Name };

@@ -289,6 +289,27 @@
     color: var(--clay-deep);
 }
 
+/* Günün süresi ve görev listesi */
+.pg-day-time {
+    display: block;
+    font-family: var(--font-body, inherit);
+    font-style: normal;
+    font-size: .8125rem;
+    color: var(--ink-soft);
+}
+
+.pg-week .pg-day-tasks {
+    margin: 0;
+    padding-left: 1.1rem;
+    list-style: disc;
+}
+
+.pg-week .pg-day-tasks li {
+    display: list-item;
+    padding: 0 0 .25rem;
+    border: 0;
+}
+
 .pg-encourage {
     font-family: var(--font-display);
     font-style: italic;
@@ -364,8 +385,24 @@
     gap: 3rem;
 }
 
-.pg-weak-grid .pg-subhead:first-child {
+.pg-weak-grid .pg-subhead:first-child,
+.pg-subhead-first {
     margin-top: 0;
+}
+
+/* Listening (sol) ve Reading (sağ) sütun başlıkları */
+.pg-skillhead {
+    font-family: var(--font-body, inherit);
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--clay-deep);
+    margin: 0 0 .75rem;
+}
+
+.pg-weak-criteria {
+    margin-top: 2.5rem;
 }
 
 .pg-bars {
@@ -445,4 +482,25 @@
     .pg-checklist { gap: .5rem; }
     .pg-plan { padding: 1.5rem 1.25rem; }
     .pg-week li { grid-template-columns: 1fr; gap: .25rem; }
+}
+
+/* Test hakkı bitince üst paket önerisi */
+.pg-upgrade {
+    margin: 0 0 1.5rem;
+    padding: 1rem 1.25rem;
+    background: var(--surface, #fff);
+    border: 1px solid var(--clay);
+    border-left: 4px solid var(--clay-deep);
+    border-radius: 10px;
+}
+
+.pg-upgrade p {
+    margin: 0 0 .75rem;
+    line-height: 1.5;
+}
+
+.pg-upgrade .pg-upgrade-title {
+    margin-bottom: .25rem;
+    font-weight: 600;
+    color: var(--clay-deep);
 }

@@ -1,0 +1,187 @@
+{
+  "test": {
+    "title": "Academic Reading Test 15",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "The Long Road to the Bicycle",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "The bicycle is so familiar today that it is easy to forget how recently it was invented, and how long it took to reach its present form. Unlike many other machines of the industrial age, it did not depend on a new source of power or a scientific discovery. Its development was instead a matter of trial and error, as inventors in several countries experimented over the course of almost seventy years with different ways of allowing a person to move along a road on two wheels. Many of the problems they faced, such as how to steer, how to stop and how to make riding bearable, now seem obvious, but each of them had to be solved in turn."
+      },
+      {
+        "label": "",
+        "text": "The story usually begins in 1817 with Karl Drais, a civil servant in the German city of Mannheim. His Laufmaschine, or running machine, consisted of a wooden frame mounted on two wheels of equal size, with a simple saddle and a handlebar that allowed the front wheel to be steered. It had no pedals. Instead, the rider sat astride the frame and pushed against the ground with his feet, rather like a child on a modern balance bike. On its first public outing, Drais is said to have covered about thirteen kilometres in less than an hour, considerably faster than walking. Some historians have suggested that he was motivated by a shortage of horses, many of which had died or been slaughtered after the disastrous harvests of 1816, a year in which a volcanic eruption in Indonesia had disrupted the weather across Europe. However, there is no direct evidence that Drais himself had this in mind."
+      },
+      {
+        "label": "",
+        "text": "Versions of the running machine soon appeared in France and Britain, where it was known as the hobby horse or dandy horse. For a year or two it was extremely fashionable among wealthy young men in London, and specialist schools were set up to teach people to ride it. The craze faded almost as quickly as it had arisen. The machines were heavy and uncomfortable, they were of little use on the rough roads of the time, and riders who used the pavement instead were unpopular with pedestrians. Within a few years, the hobby horse had largely become an object of ridicule."
+      },
+      {
+        "label": "",
+        "text": "The next major step did not come until the 1860s, when mechanics in Paris began to attach pedals and cranks directly to the front wheel of a two-wheeled machine. Exactly who was responsible remains a matter of dispute, but the resulting velocipede was manufactured in large numbers and caused a new wave of enthusiasm. It was, however, a difficult machine to ride. Its frame was made of iron, its wheels had wooden spokes and iron tyres, and on the cobbled streets of European cities the vibration was so severe that the British called it the boneshaker."
+      },
+      {
+        "label": "",
+        "text": "Because the pedals turned the front wheel directly, the only way to increase the speed of a velocipede was to make that wheel larger, since each turn of the pedals then carried the rider further. By the 1870s, this had led to the high-wheeled bicycle, later known as the penny-farthing, whose front wheel could be well over a metre in diameter. Lighter and faster than its predecessors, it was popular with athletic young men, and cycling clubs and races flourished. It was also dangerous. The rider sat almost directly above the front wheel, and if the wheel struck a stone or a hole, he was likely to be thrown forward over the handlebars. Women, whose long skirts made it almost impossible to mount such a machine, were largely excluded from riding it."
+      },
+      {
+        "label": "",
+        "text": "The solution was the so-called safety bicycle. The most influential design was the Rover, produced in 1885 by John Kemp Starley in Coventry, an English city that had become a centre of the cycle industry. The Rover had wheels of roughly the same size, and the rider sat between them. The pedals turned a toothed wheel which drove the rear wheel by means of a chain, so that speed no longer depended on the size of the wheels. Three years later came the final essential element: the pneumatic tyre, developed by John Boyd Dunlop, a vet working in Belfast, who was trying to make his young son's tricycle more comfortable. Filled with air, the new tyres absorbed much of the shock of uneven roads and made riding far less tiring."
+      },
+      {
+        "label": "",
+        "text": "The combination proved irresistible, and the 1890s saw a bicycle boom in Europe and North America. For the first time, large numbers of ordinary people had a cheap and independent means of travelling beyond their own neighbourhood. The bicycle was especially significant for women, many of whom adopted loose trousers known as bloomers in order to ride more easily, a change in dress that was widely debated at the time. Cyclists also campaigned for better road surfaces, and their efforts prepared the way for the motorists who followed soon afterwards. Indeed, many of the skills and businesses of the early motor and aircraft industries came from cycling: the Wright brothers, for example, ran a bicycle shop before they built their first aeroplane."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "The rider of Drais's machine moved it by pushing against the ground with his feet.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 2,
+          "text": "It is known that Drais invented his machine because of a shortage of horses.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 3,
+          "text": "The running machine was popular in London for a brief period.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 4,
+          "text": "Drais earned a large amount of money from his invention.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 5,
+          "text": "The pedals of the velocipede were attached to its rear wheel.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 6,
+          "text": "Most riders of the high-wheeled bicycle belonged to cycling clubs.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 10,
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "The safety bicycle",
+        "lines": [
+          {
+            "h": "The Rover (1885)"
+          },
+          {
+            "q": 7
+          },
+          {
+            "q": 8
+          },
+          {
+            "t": "rider sat between the wheels"
+          },
+          {
+            "q": 9
+          },
+          {
+            "h": "The pneumatic tyre (1888)"
+          },
+          {
+            "q": 10
+          },
+          {
+            "t": "filled with air; absorbed shocks from uneven roads"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 7,
+          "text": "produced by John Kemp Starley in the city of ________",
+          "answer": "Coventry"
+        },
+        {
+          "number": 8,
+          "text": "the two wheels were roughly the same ________",
+          "answer": "size"
+        },
+        {
+          "number": 9,
+          "text": "the rear wheel was driven by a ________",
+          "answer": "chain"
+        },
+        {
+          "number": 10,
+          "text": "developed by John Boyd Dunlop, who worked as a ________",
+          "answer": "vet"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "SHORT_ANSWER",
+      "startNumber": 11,
+      "endNumber": 13,
+      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "options": null,
+      "wordLimit": 2,
+      "questions": [
+        {
+          "number": 11,
+          "text": "What type of clothing did many women wear in order to cycle more easily?",
+          "answer": "bloomers",
+          "acceptedAnswers": [
+            "bloomers",
+            "loose trousers"
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Which group of road users benefited from cyclists' campaigns for better roads?",
+          "answer": "motorists"
+        },
+        {
+          "number": 13,
+          "text": "What kind of business did the Wright brothers run before building an aeroplane?",
+          "answer": "bicycle shop",
+          "acceptedAnswers": [
+            "bicycle shop",
+            "a bicycle shop"
+          ]
+        }
+      ]
+    }
+  ]
+}

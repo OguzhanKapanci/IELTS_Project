@@ -1,0 +1,401 @@
+{
+  "test": {
+    "title": "Listening Test 13",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "dana": {
+      "name": "Dana",
+      "voice": "af_heart",
+      "lang": "en-us"
+    },
+    "greg": {
+      "name": "Greg",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 1,
+    "title": "Booking a kayak tour",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test13/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a woman phoning a company that runs kayak tours on a lake. First, you have some time to look at questions 1 to 7."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 7."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "greg",
+      "text": "Good morning, Clearwater Kayak Tours, Greg speaking."
+    },
+    {
+      "s": "dana",
+      "text": "Hi. I'm calling about the guided tours on the lake. I'm thinking of booking one for my family next month, and I just had a few questions."
+    },
+    {
+      "s": "greg",
+      "text": "Sure, go ahead. We run three different tours at the moment. Do you know which one you're interested in?"
+    },
+    {
+      "s": "dana",
+      "text": "Well, I saw the Sunset Tour on your website, and it looked beautiful. But my kids are only eight and eleven, so I wasn't sure if that one's suitable."
+    },
+    {
+      "s": "greg",
+      "text": "You're right to check, actually. The Sunset Tour is for adults only, because it finishes after dark. For families, I'd really recommend the Island Tour. You paddle across to Pine Island, stop there for a picnic, and then come back along the north shore of the lake.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "Oh, that sounds perfect. And where would we meet? Is it at your office?"
+    },
+    {
+      "s": "greg",
+      "text": "No, our office is in town, and a lot of people make that mistake. All the tours start from the boathouse at the south end of the lake. It's right next to the public parking lot, so it's easy to find.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "Is the parking free?"
+    },
+    {
+      "s": "greg",
+      "text": "It's free on weekdays, but there's a five-dollar charge on weekends."
+    },
+    {
+      "s": "dana",
+      "text": "OK, good to know. What should the kids wear? I've never done this before."
+    },
+    {
+      "s": "greg",
+      "text": "Clothes that can get wet, definitely, because you will get splashed. And shoes that you can wear in the water. Please don't come in flip-flops, though. They come off too easily when you're getting in and out of the kayak. Old sneakers are ideal.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "Right. And do we need to bring our own life jackets?"
+    },
+    {
+      "s": "greg",
+      "text": "No, we provide those, and the paddles, of course. But you should all bring sunscreen and a hat, because there's very little shade out on the water. And please make sure everyone has a bottle of water with them. People always underestimate how thirsty they get.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "Do you provide the picnic?"
+    },
+    {
+      "s": "greg",
+      "text": "We used to, but now we ask people to bring their own food. We do have a cooler with cold drinks on the island, though."
+    },
+    {
+      "s": "dana",
+      "text": "That's fine. Is there a minimum age for the Island Tour?"
+    },
+    {
+      "s": "greg",
+      "text": "Children have to be at least seven. And anyone under fourteen has to share a double kayak with an adult. That's mainly for safety, but it also means the kids don't get too tired.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "That works, then. My husband can go with one of them and I'll take the other."
+    },
+    {
+      "s": "greg",
+      "text": "Exactly. Lots of families do that."
+    },
+    {
+      "s": "dana",
+      "text": "And how much does it cost?"
+    },
+    {
+      "s": "greg",
+      "text": "Adults are sixty-five dollars each. For children, it's normally forty dollars, but we're running a family discount this summer, so for your two it would be thirty-five dollars each.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "That's very reasonable. Can I book over the phone?"
+    },
+    {
+      "s": "greg",
+      "text": "Of course. Can I take your name first?"
+    },
+    {
+      "s": "dana",
+      "text": "Yes, it's Dana Whitlock. That's W-H-I-T-L-O-C-K.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "greg",
+      "text": "Thank you, Mrs Whitlock."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 8 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 8 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "greg",
+      "text": "So, which date were you thinking of? In July, we have the Island Tour on the sixth, the thirteenth and the twentieth."
+    },
+    {
+      "s": "dana",
+      "text": "Can you tell me a bit about each one?"
+    },
+    {
+      "s": "greg",
+      "text": "Sure. On the sixth, the guide is Marcus. He's been with us for years, and he's actually a trained biologist, so he's great at pointing out the wildlife. There's a pair of eagles nesting on the island this year, and he knows exactly where to look.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "The kids would love that."
+    },
+    {
+      "s": "greg",
+      "text": "Then on the thirteenth, you'd be with Ellie. That date's a little different, because there's a rowing competition on the lake that afternoon, so the tour starts earlier than usual, at eight in the morning instead of ten.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "Hmm, eight might be a bit early for us. And the twentieth?"
+    },
+    {
+      "s": "greg",
+      "text": "That one's with Sam, but I'm afraid there are only two places left on that tour, and you need four.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "Then I think the sixth is the best option. Marcus sounds great."
+    },
+    {
+      "s": "greg",
+      "text": "Good choice. I'll put you down for four people on the sixth. We ask for a deposit of fifty dollars to hold the booking, and you can pay the rest on the day."
+    },
+    {
+      "s": "dana",
+      "text": "That's fine. I'll give you my card details now."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 7,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Clearwater Kayak Tours",
+        "lines": [
+          {
+            "h": "Tour details"
+          },
+          {
+            "q": 1
+          },
+          {
+            "q": 2
+          },
+          {
+            "t": "parking free on weekdays"
+          },
+          {
+            "h": "What to bring"
+          },
+          {
+            "q": 3
+          },
+          {
+            "q": 4
+          },
+          {
+            "t": "picnic food (cold drinks provided)"
+          },
+          {
+            "h": "Rules and prices"
+          },
+          {
+            "q": 5
+          },
+          {
+            "q": 6
+          },
+          {
+            "h": "Booking"
+          },
+          {
+            "q": 7
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Recommended tour for families: the ________ Tour",
+          "answer": "Island"
+        },
+        {
+          "number": 2,
+          "text": "Meeting point: the ________ at the south end of the lake",
+          "answer": "boathouse"
+        },
+        {
+          "number": 3,
+          "text": "Footwear: old ________ (not flip-flops)",
+          "answer": "sneakers",
+          "acceptedAnswers": [
+            "sneakers",
+            "trainers"
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Also bring: sunscreen, a hat and a bottle of ________",
+          "answer": "water"
+        },
+        {
+          "number": 5,
+          "text": "Children under ________ must share a kayak with an adult",
+          "answer": "14",
+          "acceptedAnswers": [
+            "14",
+            "fourteen"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Price for each child: $________",
+          "answer": "35",
+          "acceptedAnswers": [
+            "35",
+            "thirty-five"
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Name: Dana ________",
+          "answer": "Whitlock"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 8,
+      "endNumber": 10,
+      "wordLimit": 1,
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Island Tour dates in July",
+        "table": {
+          "columns": [
+            "Date",
+            "Guide",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "6 July",
+              "Marcus",
+              "a trained {8}; eagles nesting on the island"
+            ],
+            [
+              "13 July",
+              "Ellie",
+              "starts at 8 a.m. because of a {9} competition"
+            ],
+            [
+              "20 July",
+              "Sam",
+              "only two {10} left"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 8,
+          "text": "6 July: Marcus is a trained ________",
+          "answer": "biologist"
+        },
+        {
+          "number": 9,
+          "text": "13 July: starts early because of a ________ competition",
+          "answer": "rowing"
+        },
+        {
+          "number": 10,
+          "text": "20 July: only two ________ left",
+          "answer": "places",
+          "acceptedAnswers": [
+            "places",
+            "place"
+          ]
+        }
+      ]
+    }
+  ]
+}

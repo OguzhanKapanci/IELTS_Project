@@ -1,0 +1,211 @@
+{
+  "test": {
+    "title": "Academic Reading Test 15",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "Rebuilding the Reef",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Coral reefs cover less than one per cent of the ocean floor, yet they are home to around a quarter of all known marine species, and they provide food, income and protection from storms for hundreds of millions of people. They are also in serious trouble. Rising sea temperatures, pollution, overfishing and coastal development have all taken their toll, and some estimates suggest that the world has lost around half of its living coral since the 1950s. Faced with this decline, scientists and conservation groups have begun not only to protect reefs but to rebuild them, using methods that would have seemed unthinkable a generation ago."
+      },
+      {
+        "label": "B",
+        "text": "To understand both the threat and the response, it is necessary to know something about coral itself. A reef is built by colonies of tiny animals called polyps, each of which produces a hard skeleton of limestone. Living inside the tissues of the polyps are microscopic algae, which use sunlight to produce food through photosynthesis and pass much of it to their hosts. The algae also give corals their colour. When the water becomes too warm for too long, however, the relationship breaks down and the polyps expel the algae, leaving the white skeleton visible through their transparent tissue. This process, known as bleaching, is not immediately fatal, and corals can recover if temperatures fall quickly. If the heat persists, though, they starve."
+      },
+      {
+        "label": "C",
+        "text": "The most widely used restoration technique is known as coral gardening, an approach that deliberately borrows its methods from forestry. Small fragments are cut from healthy corals and grown in underwater nurseries, often hanging from frames that resemble trees or from lines suspended in the water, where they are safe from predators and sediment. Once they have grown large enough, they are transplanted onto damaged areas of reef and attached with cement or plastic ties. Much of this work is carried out by volunteers, including recreational divers, which has the additional benefit of raising public awareness of the problems that reefs face. The technique has been particularly successful with fast-growing branching species in the Caribbean, where hundreds of thousands of corals have now been planted."
+      },
+      {
+        "label": "D",
+        "text": "Slow-growing species presented a much greater problem, since some of the massive, boulder-shaped corals that form the foundations of reefs may grow by only a few millimetres a year. A solution emerged from an accident. A researcher in Florida who was moving corals between tanks noticed that a few tiny pieces which had broken off and been left behind had grown back remarkably quickly. Further experiments showed that cutting corals into fragments of around a centimetre could speed up their growth many times over. Moreover, when fragments from the same colony were placed close together, they grew towards one another and eventually fused into a single, larger colony. This technique, called microfragmentation, makes it possible to produce in a few years a coral that would naturally take decades to reach the same size."
+      },
+      {
+        "label": "E",
+        "text": "Both of these methods rely on copying existing corals, which means that the restored reef has very little genetic variety. A different approach makes use of the natural reproductive cycle. On many reefs, corals release vast quantities of eggs and sperm into the water on just a few nights each year, usually shortly after a full moon. Researchers collect this spawn, rear the resulting larvae in tanks and then release them onto damaged reefs, where they can settle and grow. Rearing larvae is delicate work, however, and only a small proportion of them survive long enough to become established on the reef. Because each larva is the product of sexual reproduction, the new corals are genetically diverse, which may make the reef as a whole better able to survive future changes."
+      },
+      {
+        "label": "F",
+        "text": "Some scientists are going further still. Since rising temperatures are the greatest threat to reefs, they argue, the most useful corals to plant are those that can withstand heat. Some research groups are therefore identifying individual corals that have survived bleaching events and using them as parents, in the hope of breeding populations that can tolerate higher temperatures. Others are experimenting with exposing young corals to gradually increasing heat. These ideas, sometimes described as assisted evolution, are controversial. Critics worry about the unintended consequences of altering wild populations, and point out that corals selected for heat tolerance might prove less able to cope with other stresses."
+      },
+      {
+        "label": "G",
+        "text": "Even the most enthusiastic supporters of restoration acknowledge its limitations. Most projects cover areas of a few hectares at most, a tiny fraction of the world's reefs, and the cost of planting corals by hand is high. Restored areas, moreover, remain vulnerable to the same pressures that damaged them in the first place. For this reason, most researchers regard restoration as a way of buying time rather than as a solution in itself. Unless the emissions that are warming the oceans are reduced, and local threats such as pollution are controlled, the corals that are planted today may simply bleach and die like those that came before them."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 14,
+      "endNumber": 18,
+      "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. NB You may use any letter more than once.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "an explanation of why corals lose their colour",
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "text": "a discovery that was made by chance",
+          "answer": "D"
+        },
+        {
+          "number": 16,
+          "text": "a comparison with a method used on land",
+          "answer": "C"
+        },
+        {
+          "number": 17,
+          "text": "concerns about changing the characteristics of wild corals",
+          "answer": "F"
+        },
+        {
+          "number": 18,
+          "text": "a reference to the timing of coral reproduction",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 19,
+      "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It is cheaper than coral gardening."
+        },
+        {
+          "key": "B",
+          "text": "The small pieces grow much faster than whole corals."
+        },
+        {
+          "key": "C",
+          "text": "It can be used with every species of coral."
+        },
+        {
+          "key": "D",
+          "text": "Separate pieces can join together to form one colony."
+        },
+        {
+          "key": "E",
+          "text": "The new corals are better able to survive high temperatures."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 19,
+          "text": "Which TWO advantages of microfragmentation are mentioned in the passage?",
+          "answer": "B"
+        },
+        {
+          "number": 20,
+          "text": "Which TWO advantages of microfragmentation are mentioned in the passage?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 21,
+      "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Transplanted corals rarely survive for long."
+        },
+        {
+          "key": "B",
+          "text": "Local people often oppose restoration projects."
+        },
+        {
+          "key": "C",
+          "text": "Restoration projects cover only small areas."
+        },
+        {
+          "key": "D",
+          "text": "Too little is known about how corals reproduce."
+        },
+        {
+          "key": "E",
+          "text": "Planting corals by hand is expensive."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 21,
+          "text": "Which TWO limitations of reef restoration are mentioned in the passage?",
+          "answer": "C"
+        },
+        {
+          "number": 22,
+          "text": "Which TWO limitations of reef restoration are mentioned in the passage?",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 23,
+      "endNumber": 26,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 23,
+          "text": "Algae living inside coral polyps produce food by means of ________.",
+          "answer": "photosynthesis"
+        },
+        {
+          "number": 24,
+          "text": "In coral gardening, fragments are grown in underwater ________ before being moved to damaged reefs.",
+          "answer": "nurseries",
+          "acceptedAnswers": [
+            "nurseries",
+            "nursery"
+          ]
+        },
+        {
+          "number": 25,
+          "text": "Another method involves collecting spawn and rearing the larvae in ________.",
+          "answer": "tanks"
+        },
+        {
+          "number": 26,
+          "text": "Some groups hope to breed corals that can tolerate higher ________.",
+          "answer": "temperatures"
+        }
+      ]
+    }
+  ]
+}

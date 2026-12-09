@@ -1,4 +1,4 @@
-@model ProgressVm?
+﻿@model ProgressVm?
 @using System.Globalization
 @{
     ViewData["Title"] = "Ana Sayfa";
@@ -107,7 +107,13 @@
                 <div class="dash-coach">
                     <p class="dash-coach-label">Dijital koçun</p>
 
-                    @if (Model.Plan == null && Model.MissingSkills.Count > 0)
+                    @if (Model.Plan == null && Model.PlanNeedsUpgrade)
+                    {
+                        <h3>Sana özel çalışma planı paketlerde</h3>
+                        <p class="muted">Koçun son testlerine bakıp sana 3 öncelik ve 7 günlük bir program hazırlar. 5'li, 10'lu ve Sınırsız pakette var.</p>
+                        <a asp-controller="Plans" asp-action="Index" class="btn-line">Planları gör</a>
+                    }
+                    else if (Model.Plan == null && Model.MissingSkills.Count > 0)
                     {
                         <h3>Sana özel çalışma planı için her bölümden bir test çöz</h3>
                         <p class="muted">Koçunun seni tanıyabilmesi için dört bölümde de en az bir sonucunu görmesi gerekiyor.</p>

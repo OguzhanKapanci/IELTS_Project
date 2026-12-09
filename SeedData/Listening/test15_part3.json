@@ -1,0 +1,378 @@
+{
+  "test": {
+    "title": "Listening Test 15",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "sofia": {
+      "name": "Sofia",
+      "voice": "af_bella",
+      "lang": "en-us"
+    },
+    "ethan": {
+      "name": "Ethan",
+      "voice": "bm_lewis",
+      "lang": "en-gb"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 3,
+    "title": "A presentation on noise in cities",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test15/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two environmental science students, Sofia and Ethan, discussing a presentation on noise in cities. First, you have some time to look at questions 21 to 26."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 26."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "ethan",
+      "text": "So, Sofia, shall we start with the introduction? We need to say why we picked noise pollution."
+    },
+    {
+      "s": "sofia",
+      "text": "Sure. I know it's connected to our tutor's research, but I don't think we should say that's the reason. For me, it's that noise gets so much less attention than air pollution, even though it affects millions of people. Everyone's heard of smog, but hardly anyone thinks of noise as pollution.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "ethan",
+      "text": "Agreed. Although, to be honest, the building site outside my apartment probably had something to do with my choice."
+    },
+    {
+      "s": "sofia",
+      "text": "Ha, maybe don't mention that. What about health effects? What did you find?"
+    },
+    {
+      "s": "ethan",
+      "text": "I was expecting it to be mostly about hearing damage, but that's actually only a problem at very high levels, like in factories or at concerts. The thing that really stood out was the link with heart disease. Long-term exposure to traffic noise seems to raise blood pressure, partly because it disturbs people's sleep.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "sofia",
+      "text": "Right, I read that, too. OK, so for our own investigation, which source of noise should we focus on? I was thinking aircraft, but we're nowhere near the airport."
+    },
+    {
+      "s": "ethan",
+      "text": "And building work is too temporary. It'd be gone before we finished collecting data. I think it has to be road traffic. It's the biggest source in most cities anyway.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "sofia",
+      "text": "Yes, that makes sense. So how are we going to measure it? There are phone apps that measure noise levels."
+    },
+    {
+      "s": "ethan",
+      "text": "I tested a couple, and they gave completely different readings in the same place. But the department has two proper sound level meters that students can borrow, so I've already asked about those.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "sofia",
+      "text": "Great. And where should we take the measurements? I was thinking of ten different places."
+    },
+    {
+      "s": "ethan",
+      "text": "Ten might be too many if we want to measure each one at different times of day. Maybe six: two main roads, two quieter residential streets and two places near schools, since children are one of the groups most affected."
+    },
+    {
+      "s": "sofia",
+      "text": "Six sounds more realistic. We could measure each place in the morning rush hour, in the middle of the day and in the evening."
+    },
+    {
+      "s": "ethan",
+      "text": "Exactly. That would give us a good picture of how the noise changes during the day."
+    },
+    {
+      "s": "sofia",
+      "text": "OK. Do you think we'll have any problems collecting the data?"
+    },
+    {
+      "s": "ethan",
+      "text": "We'll be measuring on public sidewalks, so we don't need anyone's permission. The main issue is the weather. Even a light wind blowing across the microphone can make the readings much higher than they really are, so we'll have to pick calm days.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "sofia",
+      "text": "OK. And for the presentation itself, I'd really like to play some short recordings of the different places we measure. Numbers on a slide don't really mean much, but if people actually hear the difference between a quiet street and a main road, it'll stay with them.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "ethan",
+      "text": "That's a great idea. Much better than a map."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 27 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "sofia",
+      "text": "For the final section, we need to talk about possible solutions. Shall we go through the ones we found?"
+    },
+    {
+      "s": "ethan",
+      "text": "Sure. First, quieter road surfaces. There are types of asphalt that absorb some of the noise from tyres. They work quite well, but they cost a lot more than ordinary surfaces, and they wear out faster, so cities are reluctant to use them.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "sofia",
+      "text": "Then noise barriers, the walls you see along highways. They're effective, but people who live next to them often hate them, because they block the view and make the area feel closed in.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "ethan",
+      "text": "What about lowering speed limits? Cutting the limit from thirty miles an hour to twenty only reduces noise a little, but it also means fewer and less serious accidents, so there's a double benefit.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "sofia",
+      "text": "And finally, planting trees. Everyone assumes that trees reduce noise, but unless you have a really wide belt of them, the actual reduction is tiny. They do make places feel quieter, though, which is interesting in itself.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "ethan",
+      "text": "That's true. The park near the library always feels peaceful, even though it's right next to a main road. OK, I think we're in good shape. Let's meet again next week once we've got some data."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 26,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 21,
+          "text": "What is Sofia's main reason for choosing the topic?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is related to their tutor's research."
+            },
+            {
+              "key": "B",
+              "text": "She is affected by noise from a building site."
+            },
+            {
+              "key": "C",
+              "text": "It receives less attention than other kinds of pollution."
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "What did Ethan find most significant about the effects of noise on health?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "its connection with heart disease"
+            },
+            {
+              "key": "B",
+              "text": "the damage it causes to hearing"
+            },
+            {
+              "key": "C",
+              "text": "its effect on people at work"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "Which source of noise will the students investigate?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "aircraft"
+            },
+            {
+              "key": "B",
+              "text": "road traffic"
+            },
+            {
+              "key": "C",
+              "text": "building work"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "How will the students measure noise?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "with apps on their phones"
+            },
+            {
+              "key": "B",
+              "text": "with equipment they will buy"
+            },
+            {
+              "key": "C",
+              "text": "with meters borrowed from the department"
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "What problem do the students expect when collecting data?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Wind may affect the readings."
+            },
+            {
+              "key": "B",
+              "text": "They will need permission to take measurements."
+            },
+            {
+              "key": "C",
+              "text": "The equipment may not be available."
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "text": "What does Sofia want to include in the presentation?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "a map of the places they visited"
+            },
+            {
+              "key": "B",
+              "text": "recordings of the noise"
+            },
+            {
+              "key": "C",
+              "text": "tables of their measurements"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "What do the students say about each of the following ways of reducing traffic noise? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.",
+      "layout": {
+        "boxTitle": "Comments",
+        "title": "Ways of reducing noise"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It is less effective than people believe."
+        },
+        {
+          "key": "B",
+          "text": "It has already been tried in their city."
+        },
+        {
+          "key": "C",
+          "text": "It is expensive."
+        },
+        {
+          "key": "D",
+          "text": "It is disliked by people living nearby."
+        },
+        {
+          "key": "E",
+          "text": "It needs further research."
+        },
+        {
+          "key": "F",
+          "text": "It has another advantage as well."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "text": "quieter road surfaces",
+          "answer": "C"
+        },
+        {
+          "number": 28,
+          "text": "noise barriers",
+          "answer": "D"
+        },
+        {
+          "number": 29,
+          "text": "lower speed limits",
+          "answer": "F"
+        },
+        {
+          "number": 30,
+          "text": "planting trees",
+          "answer": "A"
+        }
+      ]
+    }
+  ]
+}

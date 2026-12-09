@@ -1,4 +1,4 @@
-using IELTS_Project.Models;
+﻿using IELTS_Project.Models;
 
 namespace IELTS_Project.ViewModels
 {
@@ -21,7 +21,14 @@ namespace IELTS_Project.ViewModels
         public StudyPlanContent? Plan { get; set; }
         public DateTime? PlanCreatedAt { get; set; }
         public bool CanCreatePlan { get; set; }
+        public bool PlanNeedsUpgrade { get; set; }   // üyelik planında çalışma planı yok
         public string? PlanHint { get; set; }   // neden şu an oluşturulamadığı / ne zaman yenilenebileceği
+
+        // Üyelik planında yeni test hakkı kalmayan bölümler ve önerilecek üst paket
+        public List<ExamSkill> OutOfRunsSkills { get; set; } = new();
+        // Hakkı olan ama hepsi en az bir kez çözülmüş bölümler (sadece tekrar çözülebilir, yeni test yok)
+        public List<ExamSkill> RetakeOnlySkills { get; set; } = new();
+        public PlanRules? UpgradeTo { get; set; }
 
         // İlk plan için hiç test çözülmemiş bölümler (boşsa dört bölüm de tamam)
         public List<ExamSkill> MissingSkills { get; set; } = new();
@@ -64,7 +71,8 @@ namespace IELTS_Project.ViewModels
 
     public record StudyPriority(string Title, string Why, List<string> Actions);
 
-    public record StudyDay(string Day, string Task);
+    // Task: eski planlar (günde tek görev). Yeni planlarda Tasks (günün görevleri) ve Minutes (toplam süre)
+    public record StudyDay(string Day, string? Task = null, List<string>? Tasks = null, int? Minutes = null);
 
     public static class QuestionTypeNames
     {

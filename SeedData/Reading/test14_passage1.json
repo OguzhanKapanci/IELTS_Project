@@ -1,0 +1,178 @@
+{
+  "test": {
+    "title": "Academic Reading Test 14",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "The Tea Clippers",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "In the middle of the nineteenth century, the arrival of the first tea of the season was one of the great events of the London commercial year. Tea had become the national drink of Britain, and almost all of it came from China, where it was harvested in the spring and then carried by sea on a voyage of around sixteen thousand miles. Because tea was thought to lose some of its flavour during long periods in the hold of a ship, the first cargo to reach London could be sold at a considerably higher price than those that followed. This simple commercial fact gave rise to a remarkable period in the history of sailing, in which specially built ships competed each year to be the first home."
+      },
+      {
+        "label": "",
+        "text": "The ships that took part were known as clippers, a name usually explained by the fact that they could 'clip' days off the time taken by ordinary merchant vessels. The first clippers were built in the United States in the 1840s. They were long and narrow, with sharp bows designed to cut through the waves rather than push against them, and they carried an enormous area of sail. What they gained in speed, however, they lost in cargo space. They were therefore expensive to operate, and they made economic sense only for valuable goods that needed to be delivered quickly. Tea, along with passengers and mail, was ideally suited to them."
+      },
+      {
+        "label": "",
+        "text": "Until 1849, foreign ships were prevented from carrying goods between China and Britain by a set of laws known as the Navigation Acts, which had been introduced to protect British shipping from competition. When these laws were repealed, American clippers immediately entered the trade. In 1850, the American ship Oriental arrived in London ninety-seven days after leaving Hong Kong with a cargo of tea, a voyage far faster than any British vessel could manage at the time. Her arrival caused considerable alarm among British shipowners, and the Admiralty was even given permission to make drawings of her hull while she was being repaired in London. Within a few years, shipyards in Britain, particularly in Scotland, were building clippers of their own."
+      },
+      {
+        "label": "",
+        "text": "British clippers soon developed a character of their own. Many were built using a method known as composite construction, in which a frame of iron was covered with planks of wood. The iron frame was stronger than a wooden one and took up less space, leaving more room for cargo. The wooden planks, meanwhile, could be covered with copper sheets, which protected the hull from the marine organisms that would otherwise attach themselves to it and slow the ship down. Captains were selected for their daring as much as for their skill, and a successful captain could earn a substantial bonus. The crews, by contrast, worked in harsh conditions, and on a fast passage they might have little rest for weeks at a time."
+      },
+      {
+        "label": "",
+        "text": "The most famous contest took place in 1866. At the end of May, a group of ships loaded with the new season's tea left the Chinese port of Fuzhou within a few days of one another. After crossing the Indian Ocean and rounding the Cape of Good Hope, three of them were still close together as they approached the English Channel in early September. Two, the Taeping and the Ariel, sailed up the Channel almost side by side, and both docked in London on the same day, ninety-nine days after setting out, with the Serica arriving only a few hours later. Because the result was so close, the owners of the two leading ships agreed to share the premium that had been offered to the winner. The race was followed with enormous interest in the newspapers, and large sums of money were bet on its outcome."
+      },
+      {
+        "label": "",
+        "text": "Ironically, the clippers reached the peak of their development just as their usefulness was coming to an end. Steamships had existed for several decades, but early engines consumed so much coal that long voyages were uneconomical. By the 1860s, however, far more efficient engines had been developed, and in 1869 the opening of the Suez Canal shortened the route between Europe and China by thousands of miles. Steamships could pass through the canal with ease, but sailing ships could not, because the winds in the Red Sea were unreliable and the cost of being towed was high. Within a few years, steamships had taken over most of the tea trade, and the price advantage enjoyed by the first cargo of the season disappeared."
+      },
+      {
+        "label": "",
+        "text": "Many clippers found work in other trades, most notably carrying wool from Australia, where speed still brought a commercial advantage. The best known of them, the Cutty Sark, was launched in Scotland in 1869, the same year in which the canal opened. She made only eight voyages in the tea trade before being transferred to the wool route, on which she set several records. After passing through the hands of various owners, she was eventually placed in a dry dock at Greenwich, in London, where she has been open to the public since 1957. Severely damaged by fire in 2007 during restoration work, she was repaired and reopened in 2012, and she is now the last surviving example of the tea clippers."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "Tea was believed to taste better if it reached Britain quickly.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 2,
+          "text": "The name 'clipper' was first used in a British newspaper.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 3,
+          "text": "Clippers could carry more cargo than ordinary merchant ships.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 4,
+          "text": "The Navigation Acts were intended to support British shipping.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 5,
+          "text": "The Oriental's voyage to London was the fastest ever made by an American ship.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 6,
+          "text": "The British authorities were not allowed to examine the Oriental while she was in London.",
+          "answer": "FALSE"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 13,
+      "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "British tea clippers",
+        "table": {
+          "columns": [
+            "Topic",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Construction",
+              "a frame of {7} covered with planks of wood"
+            ],
+            [
+              "Protecting the hull",
+              "{8} sheets prevented marine organisms from slowing the ship"
+            ],
+            [
+              "Captains",
+              "chosen for their {9} as well as their skill"
+            ],
+            [
+              "The race of 1866",
+              "ships left the port of {10}; two arrived on the same day and their owners shared the {11}"
+            ],
+            [
+              "Decline",
+              "efficient steam engines; Suez Canal opened; sailing ships troubled by unreliable {12} in the Red Sea"
+            ],
+            [
+              "The Cutty Sark",
+              "later carried {13} from Australia; now open to the public at Greenwich"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 7,
+          "text": "Construction: a frame of ________ covered with planks of wood",
+          "answer": "iron"
+        },
+        {
+          "number": 8,
+          "text": "Protecting the hull: ________ sheets",
+          "answer": "copper"
+        },
+        {
+          "number": 9,
+          "text": "Captains: chosen for their ________ as well as their skill",
+          "answer": "daring"
+        },
+        {
+          "number": 10,
+          "text": "The race of 1866: ships left the port of ________",
+          "answer": "Fuzhou"
+        },
+        {
+          "number": 11,
+          "text": "The race of 1866: the owners shared the ________",
+          "answer": "premium"
+        },
+        {
+          "number": 12,
+          "text": "Decline: unreliable ________ in the Red Sea",
+          "answer": "winds",
+          "acceptedAnswers": [
+            "winds",
+            "wind"
+          ]
+        },
+        {
+          "number": 13,
+          "text": "The Cutty Sark: later carried ________ from Australia",
+          "answer": "wool"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "test": {
+    "title": "Listening Test 14",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lec": {
+      "name": "Lecturer",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: the history of glass",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test14/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear a lecture about the history of glass. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lec",
+      "text": "Good morning, everyone. In this series on materials that changed the world, we've looked at bronze, iron and paper. Today, I want to talk about a material that we take so much for granted that we hardly notice it, and that's glass."
+    },
+    {
+      "s": "lec",
+      "text": "Glass actually existed long before humans learned to make it. When certain kinds of rock melt and then cool very quickly, they form natural glass. The best-known example is obsidian, a black glass formed by volcanic activity. Because it breaks into pieces with extremely sharp edges, it was used for tools and weapons for tens of thousands of years.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The first glass made by humans appeared in Mesopotamia, in what is now Iraq, about four thousand five hundred years ago. At first, it wasn't used to make containers. Most of the early glass objects that have been found are beads, which were used in jewelry and were valued almost as highly as precious stones.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Later, people learned to make small glass vessels, mainly for perfumes and oils. The method was slow and difficult. A core of clay was shaped and attached to a metal rod, and then hot glass was wound around it. When the glass had cooled, the clay was scraped out from the inside. As you can imagine, objects made in this way were expensive, and only the wealthy could afford them.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The great breakthrough came in the first century BC, somewhere on the eastern coast of the Mediterranean, with the invention of glassblowing. By blowing air through a hollow tube into a ball of hot glass, a skilled worker could produce a vessel in minutes rather than days. The Romans adopted the technique enthusiastically, and glass became cheap enough for everyday use. The Romans were also the first people to put glass in windows, although it was thick and not very transparent, and it was mostly used in public baths and the houses of the rich.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "After the fall of the Roman Empire, the center of glassmaking in Europe eventually moved to Venice. In 1291, the city authorities ordered all the glassmakers to move their furnaces to the nearby island of Murano. The official reason was the risk of fire, because most of the buildings in Venice at that time were made of wood.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "But there was another reason. Venetian glass was famous and very profitable, and the authorities wanted to protect its secrets. Glassmakers were given a high social status, but they were not allowed to leave the republic, and those who tried to set up workshops elsewhere could be severely punished. In the fifteenth century, the Venetians developed a remarkably clear glass called cristallo, which was in great demand throughout Europe.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The next important development took place in England. In the 1670s, a glassmaker called George Ravenscroft found that adding lead to the mixture produced a glass that was heavier and more brilliant, and that sparkled when it was cut. This lead crystal, as it came to be known, became fashionable for expensive drinking glasses and chandeliers.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "For most of history, though, it was very difficult to make large, flat sheets of glass. Window glass was produced either by spinning or by rolling, and it was usually uneven and had to be ground and polished by hand. That changed in the 1950s, when Alastair Pilkington and his colleagues developed the float glass process. In this method, molten glass is poured onto a bath of liquid tin. The glass floats on the surface of the metal and spreads out into a perfectly flat sheet.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The process made flat glass much cheaper to produce, and it's no exaggeration to say that the glass-covered office buildings in modern cities would not exist without it. Today, almost all the window glass in the world is made in this way.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Finally, glass has taken on a role that its early makers could never have imagined. Fibre-optic cables, which carry most of the world's internet traffic, consist of extremely thin strands of very pure glass. Information is sent through them as pulses of light, which can travel for many kilometres with very little loss.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "In the next lecture, we'll look at the development of plastics, which have replaced glass for many purposes."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "The history of glass",
+        "lines": [
+          {
+            "h": "Natural glass"
+          },
+          {
+            "q": 31
+          },
+          {
+            "h": "Early glassmaking"
+          },
+          {
+            "q": 32
+          },
+          {
+            "q": 33
+          },
+          {
+            "h": "Glassblowing"
+          },
+          {
+            "t": "invented in the 1st century BC; glass became cheap"
+          },
+          {
+            "q": 34
+          },
+          {
+            "h": "Venice"
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "h": "England"
+          },
+          {
+            "q": 37
+          },
+          {
+            "h": "Modern glass"
+          },
+          {
+            "q": 38
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "obsidian: formed by ________ activity; used for tools",
+          "answer": "volcanic"
+        },
+        {
+          "number": 32,
+          "text": "the first human-made glass objects were mostly ________",
+          "answer": "beads",
+          "acceptedAnswers": [
+            "beads",
+            "bead"
+          ]
+        },
+        {
+          "number": 33,
+          "text": "small vessels made by winding glass around a core of ________",
+          "answer": "clay"
+        },
+        {
+          "number": 34,
+          "text": "the Romans were the first to use glass in ________",
+          "answer": "windows",
+          "acceptedAnswers": [
+            "windows",
+            "window"
+          ]
+        },
+        {
+          "number": 35,
+          "text": "glassmakers moved to Murano because of the risk of ________",
+          "answer": "fire"
+        },
+        {
+          "number": 36,
+          "text": "glassmakers were not allowed to ________ the republic",
+          "answer": "leave"
+        },
+        {
+          "number": 37,
+          "text": "Ravenscroft added ________ to the mixture",
+          "answer": "lead"
+        },
+        {
+          "number": 38,
+          "text": "float glass: molten glass poured onto a bath of liquid ________",
+          "answer": "tin"
+        },
+        {
+          "number": 39,
+          "text": "the process made flat glass much ________",
+          "answer": "cheaper"
+        },
+        {
+          "number": 40,
+          "text": "fibre-optic cables send information as pulses of ________",
+          "answer": "light"
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-@model VocabularyIndexVm
+﻿@model VocabularyIndexVm
 @{
     ViewData["Title"] = "Kelime defterim";
     string Tab(string f) => Model.Filter == f ? "is-active" : "";
@@ -12,6 +12,14 @@
             <p class="kicker">Kelime defterim</p>
             <h1>Kelimelerim</h1>
             <p class="muted">Testlerde seçip deftere eklediğin kelimeler. Anlamlarını öğren, kartlarla tekrar et.</p>
+            @if (Model.AddLimit == 0)
+            {
+                <p class="plan-lock">Deftere kelime eklemek ücretsiz planda yok. <a asp-controller="Plans" asp-action="Index">Planları gör</a></p>
+            }
+            else if (Model.AddLimit is int limit)
+            {
+                <p class="rd-runs">Bugün @Model.AddsToday / @limit kelime ekledin. Hak her gece yenilenir.</p>
+            }
         </div>
 
         <dl class="vc-stats">

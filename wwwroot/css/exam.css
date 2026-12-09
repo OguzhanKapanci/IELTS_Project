@@ -1159,6 +1159,15 @@ button {
     margin-bottom: .375rem;
 }
 
+/* Speaking: tekrar isteme kuralı (önemli uyarı) */
+.audio-gate-list li.sp-gate-key {
+    margin: .25rem 0 .625rem;
+    padding: .5rem .75rem;
+    border-left: 3px solid var(--ex-accent-text);
+    background: color-mix(in srgb, var(--ex-accent-text) 8%, transparent);
+    border-radius: 0 6px 6px 0;
+}
+
 .audio-gate-resume {
     margin: 0 0 1.25rem;
     color: var(--ex-accent-text);
@@ -1875,4 +1884,11 @@ mark.hl-note {
 
 .hl-menu button[hidden] {
     display: none;
+}
+
+/* Speaking sınav ekranında yazılacak alan yok: boş bir yere tıklayınca yanıp sönen yazı imleci görünmesin
+   (tarayıcının "imleçle gezinme" özelliği açıkken de) */
+.sp-main,
+.sp-main * {
+    caret-color: transparent;
 }

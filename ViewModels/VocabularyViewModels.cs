@@ -1,4 +1,4 @@
-using IELTS_Project.Models;
+﻿using IELTS_Project.Models;
 
 namespace IELTS_Project.ViewModels
 {
@@ -6,6 +6,10 @@ namespace IELTS_Project.ViewModels
     public class VocabularyIndexVm
     {
         public string Filter { get; set; } = "all";      // all | learning | learned
+
+        // Üyelik planının günlük ekleme hakkı (null = sınırsız; AddLimit 0 = defter planda yok)
+        public int? AddsToday { get; set; }
+        public int? AddLimit { get; set; }
         public List<VocabularyEntryVm> Entries { get; set; } = new();
 
         public int Total { get; set; }

@@ -17,10 +17,12 @@ namespace IELTS_Project.Controllers
     public class MockController : Controller
     {
         private readonly AppDbContext _db;
+        private readonly MembershipService _membership;
 
-        public MockController(AppDbContext db)
+        public MockController(AppDbContext db, MembershipService membership)
         {
             _db = db;
+            _membership = membership;
         }
 
         private string UserId => User.FindFirstValue(ClaimTypes.NameIdentifier)!;
@@ -45,6 +47,7 @@ namespace IELTS_Project.Controllers
                 vm.InProgressId = open.Id;
                 vm.InProgressSkill = CurrentStep(open);
             }
+            vm.BlockedReason = await _membership.MockBlockedReasonAsync(UserId);
 
             foreach (var m in mocks.Where(m => m.CompletedAt != null))
             {
@@ -60,11 +63,29 @@ namespace IELTS_Project.Controllers
             return View(vm);
         }
 
-        // POST /Mock/Start  -> yeni tam deneme açar ve doğrudan Listening'i başlatır
+        // POST /Mock/Start  -> yeni tam deneme açar ve doğrudan Listening'i başlatır.
+        // Yarım kalan deneme varsa ona devam edilir; fresh=true ise ("Baştan yeni deneme") yenisi açılır (bir deneme hakkı kullanır).
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Start()
+        public async Task<IActionResult> Start(bool fresh = false)
         {
+            using var userLock = await MembershipService.LockAsync(UserId);
+
+            // Yarım kalan tam deneme varsa yenisi açılmaz, ona devam edilir
+            var openId = await _db.MockExams
+                .Where(m => m.UserId == UserId && m.CompletedAt == null)
+                .OrderByDescending(m => m.StartedAt)
+                .Select(m => (int?)m.Id)
+                .FirstOrDefaultAsync();
+            if (openId != null && !fresh) return RedirectToAction(nameof(Continue), new { id = openId });
+
+            var blocked = await _membership.MockBlockedReasonAsync(UserId);
+            if (blocked != null)
+            {
+                TempData["PlanError"] = blocked;
+                return RedirectToAction(nameof(Index));
+            }
+
             var mock = new MockExam { UserId = UserId, StartedAt = DateTime.UtcNow };
             _db.MockExams.Add(mock);
             await _db.SaveChangesAsync();
@@ -94,12 +115,17 @@ namespace IELTS_Project.Controllers
             var open = OpenAttempt(mock, next.Value);
 
             var finished = MockSteps.Order.LastOrDefault(s => mock.Attempts.Any(a => a.ExamTest.Skill == s && a.SubmittedAt != null));
+            var (hasTest, blocked) = open != null || UnusedSpeaking(mock, next.Value) != null
+                ? (true, null)
+                : await StepAvailabilityAsync(mock, next.Value);
             return View("Break", new MockBreakVm
             {
                 MockId = mock.Id,
                 Next = next.Value,
                 Finished = MockSteps.StepOf(next.Value) > 1 ? finished : null,
-                HasTest = await PickTestAsync(next.Value) != null,
+                HasTest = hasTest,
+                BlockedReason = blocked,
+                CanRestart = StepAttempts(mock, next.Value) < MembershipService.MaxAttemptsPerMockStep,
                 ResumeAttemptId = open?.Id,
                 ResumeRemainingSeconds = open == null ? 0 : ExamClock.Remaining(open, open.ExamTest.TotalMinutes)
             });
@@ -111,10 +137,16 @@ namespace IELTS_Project.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Next(int id, bool fresh = false)
         {
+            using var userLock = await MembershipService.LockAsync(UserId);
+
             var mock = await LoadAsync(id);
             if (mock == null) return NotFound();
             var step = CurrentStep(mock);
             if (step == null) return RedirectToAction(nameof(Continue), new { id });
+
+            // Baştan başlatma yeni deneme açar: bölüm başına sınır ve plan hakkı aşılmasın
+            if (fresh && StepAttempts(mock, step.Value) >= MembershipService.MaxAttemptsPerMockStep)
+                return RedirectToAction(nameof(Continue), new { id });
 
             if (fresh)
             {
@@ -178,13 +210,47 @@ namespace IELTS_Project.Controllers
                 .FirstOrDefault();
         }
 
+        // Bu tam denemede bu bölüm kaç kez başlatıldı (Speaking'de görevliye bağlanılmamış deneme sayılmaz)
+        private static int StepAttempts(MockExam mock, ExamSkill skill) =>
+            mock.Attempts.Count(a => a.ExamTest.Skill == skill
+                                     && !(skill == ExamSkill.Speaking && a.SubmittedAt == null && a.RealtimeSessions == 0));
+
+        // Speaking: görevliye hiç bağlanılmamış, süresi geçmemiş deneme yeniden açılır (yeni deneme oluşturulmaz)
+        private static TestAttempt? UnusedSpeaking(MockExam mock, ExamSkill skill)
+        {
+            if (skill != ExamSkill.Speaking) return null;
+            return mock.Attempts
+                .Where(a => a.ExamTest.Skill == skill && a.SubmittedAt == null && a.AbandonedAt == null
+                            && a.RealtimeSessions == 0 && a.StartedAt.AddMinutes(a.ExamTest.TotalMinutes) > DateTime.UtcNow)
+                .OrderByDescending(a => a.StartedAt)
+                .FirstOrDefault();
+        }
+
+        // Bölüm başlatılabilir mi; başlatılamıyorsa nedeni
+        private async Task<(bool HasTest, string? Blocked)> StepAvailabilityAsync(MockExam mock, ExamSkill skill)
+        {
+            if (StepAttempts(mock, skill) >= MembershipService.MaxAttemptsPerMockStep)
+                return (true, $"Bu bölümü bu denemede {MembershipService.MaxAttemptsPerMockStep} kez başlattın; tekrar başlatılamıyor. Yeni bir tam deneme açabilirsin.");
+
+            if (await PickTestAsync(skill) != null) return (true, null);
+
+            var published = await _db.ExamTests.AnyAsync(t => t.Skill == skill && t.Passages.Any() && t.Passages.All(p => p.IsApproved));
+            return published
+                ? (true, $"{skill} bölümündeki bütün testlerde çözme hakkın bitti (tam denemede çözdüklerin de hakka sayılır), bu yüzden deneme devam edemiyor.")
+                : (false, null);
+        }
+
         // Sıradaki bölümün denemesini oluşturur ve çözme ekranına yollar
         private async Task<IActionResult> StartStepAsync(MockExam mock)
         {
             var skill = CurrentStep(mock)!.Value;
 
-            var open = OpenAttempt(mock, skill);
+            var open = OpenAttempt(mock, skill) ?? UnusedSpeaking(mock, skill);
             if (open != null) return RedirectToAction("Take", skill.ToString(), new { id = open.Id });
+
+            // Hak kontrolü sunucuda: bölüm başına sınır ve planın test hakları
+            if (StepAttempts(mock, skill) >= MembershipService.MaxAttemptsPerMockStep)
+                return RedirectToAction(nameof(Continue), new { id = mock.Id });
 
             var test = await PickTestAsync(skill);
             if (test == null) return RedirectToAction(nameof(Continue), new { id = mock.Id });
@@ -222,6 +288,8 @@ namespace IELTS_Project.Controllers
             var tests = await _db.ExamTests
                 .Where(t => t.Skill == skill && t.Passages.Any() && t.Passages.All(p => p.IsApproved))
                 .ToListAsync();
+            // Sadece planın açtığı ve hakkı kalan testler
+            tests = await _membership.MockEligibleAsync(userId, tests);
             if (tests.Count == 0) return null;
 
             var attempts = await _db.TestAttempts

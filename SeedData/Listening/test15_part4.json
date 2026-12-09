@@ -1,0 +1,242 @@
+{
+  "test": {
+    "title": "Listening Test 15",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lec": {
+      "name": "Lecturer",
+      "voice": "af_sarah",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: the migration of the monarch butterfly",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test15/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear a lecture about the migration of the monarch butterfly. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lec",
+      "text": "Good morning. Today, I'm going to talk about one of the most remarkable journeys in the animal world. When we think of migration, we usually think of birds, whales or large mammals. But one of the most impressive migrations of all is made by an insect weighing less than a gram, the monarch butterfly."
+    },
+    {
+      "s": "lec",
+      "text": "Monarchs are found in many parts of the world, but the population that has been studied most closely lives in eastern North America. Every fall, these butterflies fly south from Canada and the northern United States, some of them covering up to four thousand five hundred kilometers. Their destination is a small area of forest in central Mexico.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "What's extraordinary is how concentrated they become. The butterflies spend the winter in fir trees high in the mountains, at an altitude of around three thousand meters. The temperatures there are cool enough to slow down their metabolism, so they use very little energy, but not so cold that they freeze. Millions of butterflies cluster together on the branches, sometimes so densely that the branches bend under their weight.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Now, here's something that puzzled scientists for a long time. No individual butterfly makes the whole round trip. In spring, the monarchs leave Mexico and fly north, laying eggs as they go. Those butterflies die, and their offspring continue the journey. In fact, it takes three or four generations to get all the way back to Canada.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Most of these summer butterflies live for only a few weeks. But the generation that hatches at the end of summer is different. These butterflies don't breed straight away. Instead, they fly all the way to Mexico and survive the winter there, and they can live for up to eight months, which is many times longer than their parents.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "So how do butterflies that have never made the journey before find their way to the same few mountains? Part of the answer is that they use the position of the sun to work out which direction to fly.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "But the sun moves across the sky during the day, so to use it as a compass, the butterflies also need to know what time it is. Researchers have discovered that monarchs have an internal clock, and that an important part of it is located in their antennae. When scientists painted the antennae of butterflies so that light couldn't reach them, the butterflies lost their sense of direction.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Let's turn now to the monarch's diet. Adult butterflies feed on nectar from many different flowers, but the caterpillars are much more limited. They feed only on milkweed, a group of plants that grow in fields and along roadsides.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Milkweed contains toxic chemicals, which the caterpillars store in their bodies. These remain in the adult butterflies and make them poisonous to birds. The bright orange color of the monarch's wings is a warning signal, and birds that have eaten one quickly learn to avoid them.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Unfortunately, the number of monarchs spending the winter in Mexico has fallen dramatically since the nineteen nineties. There are several reasons. Logging has damaged parts of the forest in Mexico, although this has now been reduced. But one of the biggest problems is the loss of milkweed across the United States, largely as a result of the use of herbicides on farmland, which kill the plants that the caterpillars depend on.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "A lot of what we know about the migration comes from members of the public. Since the nineteen nineties, thousands of volunteers have caught monarchs during the fall migration and attached tiny numbered stickers to their wings before releasing them. When a tagged butterfly is found later, often in Mexico, the number tells researchers exactly where it started its journey.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "In the next session, we'll compare the monarch with some other migrating insects, including the painted lady butterfly, which makes an even longer journey between Africa and Europe."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "The migration of the monarch butterfly",
+        "lines": [
+          {
+            "h": "The journey south"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "t": "millions of butterflies cluster on the branches"
+          },
+          {
+            "h": "Generations"
+          },
+          {
+            "q": 33
+          },
+          {
+            "q": 34
+          },
+          {
+            "h": "Navigation"
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "h": "Food and defence"
+          },
+          {
+            "q": 37
+          },
+          {
+            "q": 38
+          },
+          {
+            "h": "Threats and research"
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "eastern monarchs fly up to 4,500 km to forests in central ________",
+          "answer": "Mexico"
+        },
+        {
+          "number": 32,
+          "text": "they spend the winter in fir trees high in the ________",
+          "answer": "mountains"
+        },
+        {
+          "number": 33,
+          "text": "the journey north takes three or four ________",
+          "answer": "generations"
+        },
+        {
+          "number": 34,
+          "text": "the generation that flies south can live for up to eight ________",
+          "answer": "months"
+        },
+        {
+          "number": 35,
+          "text": "they use the position of the ________ to find their direction",
+          "answer": "sun"
+        },
+        {
+          "number": 36,
+          "text": "part of their internal clock is in their ________",
+          "answer": "antennae"
+        },
+        {
+          "number": 37,
+          "text": "caterpillars feed only on ________",
+          "answer": "milkweed"
+        },
+        {
+          "number": 38,
+          "text": "chemicals from plants make the butterflies ________ to birds",
+          "answer": "poisonous"
+        },
+        {
+          "number": 39,
+          "text": "milkweed has been lost because of the use of ________ on farmland",
+          "answer": "herbicides"
+        },
+        {
+          "number": 40,
+          "text": "volunteers attach numbered ________ to the butterflies' wings",
+          "answer": "stickers"
+        }
+      ]
+    }
+  ]
+}

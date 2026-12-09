@@ -1,0 +1,247 @@
+{
+  "test": {
+    "title": "Academic Reading Test 15",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Is More Choice Always Better?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Few principles are as deeply embedded in modern economies as the belief that more choice is better. If one kind of breakfast cereal is good, the reasoning goes, then fifty must be better still, since every customer can find exactly what suits them, and anyone who prefers a simpler life can simply ignore the rest. This assumption is rarely questioned by businesses or governments, and it shapes everything from supermarket shelves to the design of public services. Over the past twenty-five years, however, a body of research has emerged that appears to challenge it, suggesting that beyond a certain point, additional options may make people less likely to choose at all, and less happy with the choices they do make."
+      },
+      {
+        "label": "",
+        "text": "The study most often cited in support of this idea was carried out by the psychologists Sheena Iyengar and Mark Lepper and published in 2000. On two Saturdays, the researchers set up a tasting stand in a Californian supermarket, displaying either six or twenty-four varieties of jam. The larger display attracted more attention: sixty per cent of passing shoppers stopped to look, compared with forty per cent for the smaller one. But when it came to buying, the pattern was reversed. Only around three per cent of those who visited the larger display went on to purchase a jar, whereas thirty per cent of those who saw the smaller selection did so. The finding was striking, and for a single study conducted over two days, it proved remarkably influential."
+      },
+      {
+        "label": "",
+        "text": "The psychologist Barry Schwartz developed these ideas into a broader argument about the costs of abundance. Schwartz suggested that a wide range of options raises people's expectations, increases the likelihood of regret and encourages them to dwell on the attractions of the alternatives they rejected. He drew a distinction between two types of decision-maker. Maximisers attempt to find the best possible option and feel compelled to examine every alternative, whereas satisficers, a term first used by the economist Herbert Simon in the 1950s, settle on the first option that meets their requirements. In research carried out by Schwartz and his colleagues, maximisers often achieved better outcomes in objective terms, but they reported feeling less satisfied with them, and they were more prone to regret."
+      },
+      {
+        "label": "",
+        "text": "Yet the case for choice overload is less secure than its popularity might suggest. Several attempts to reproduce the jam study and similar experiments produced different results, with some finding no effect of the number of options and a few finding that larger selections actually increased sales. In 2010, a team led by Benjamin Scheibehenne combined the results of around fifty experiments on the subject and found that, on average, the size of the choice set made almost no difference to whether people chose or how satisfied they were. Some studies had found large effects in one direction, others in the opposite direction, and the overall picture was one of considerable inconsistency."
+      },
+      {
+        "label": "",
+        "text": "This did not necessarily mean that choice overload was imaginary. A later analysis by Alexander Chernev and his colleagues suggested that the effect appears only under particular conditions. People are most likely to be overwhelmed when the decision is complex, when the options are difficult to compare, when they have no clear preferences of their own and when they are under pressure of time. A shopper who knows exactly which kind of jam she likes is unlikely to be troubled by twenty-four varieties; one who is choosing a pension plan for the first time, faced with dozens of funds described in unfamiliar language, may well be paralysed."
+      },
+      {
+        "label": "",
+        "text": "In my view, this more cautious conclusion is also the more useful one. It would be a mistake to conclude from the research that governments should restrict the number of products that companies are allowed to offer, or that consumers would be happier with fewer goods in general. Where choices are simple and preferences clear, variety is a genuine benefit. Where decisions are difficult and important, however, the way in which options are presented matters a great deal. One of the most successful applications of this insight has been the use of default options in pension schemes. When employees are enrolled automatically, with the option of leaving if they wish, far more of them save for retirement than when they are required to make an active decision. Some retailers have applied a similar principle by reducing the size of their product ranges, although the evidence that this reliably increases sales is, once again, rather mixed."
+      },
+      {
+        "label": "",
+        "text": "Perhaps the deeper lesson of the choice overload debate concerns the limits of simple rules. Neither the belief that more choice is always better nor the claim that it is usually worse survives careful examination. What matters is the match between the options available and the knowledge, time and confidence of the person making the decision. Designing choices with that match in mind is less dramatic than declaring a paradox, but it is far more likely to leave people better off."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "In the first paragraph, the writer suggests that the belief that more choice is better",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "was first promoted by advertisers."
+            },
+            {
+              "key": "B",
+              "text": "has been rejected by many governments."
+            },
+            {
+              "key": "C",
+              "text": "is not often challenged."
+            },
+            {
+              "key": "D",
+              "text": "applies mainly to food products."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "What was notable about the results of the jam experiment?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "The larger display attracted more people but led to fewer sales."
+            },
+            {
+              "key": "B",
+              "text": "Most shoppers tasted several varieties before buying."
+            },
+            {
+              "key": "C",
+              "text": "Shoppers bought more jam on the second Saturday."
+            },
+            {
+              "key": "D",
+              "text": "The smaller display attracted more visitors than expected."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "According to Schwartz, a wide range of options can",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "help people to find a product that suits them exactly."
+            },
+            {
+              "key": "B",
+              "text": "encourage people to make decisions more quickly."
+            },
+            {
+              "key": "C",
+              "text": "lower people's expectations of what they will receive."
+            },
+            {
+              "key": "D",
+              "text": "make people more likely to regret their decisions."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What does the writer say about attempts to repeat the jam study?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "They were carried out on a much larger scale."
+            },
+            {
+              "key": "B",
+              "text": "They did not consistently produce the same result."
+            },
+            {
+              "key": "C",
+              "text": "They confirmed the original findings."
+            },
+            {
+              "key": "D",
+              "text": "They were mostly conducted in supermarkets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 31,
+      "endNumber": 35,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 31,
+          "text": "The jam study had a greater influence than might have been expected from its size.",
+          "answer": "YES"
+        },
+        {
+          "number": 32,
+          "text": "Maximisers usually make objectively worse decisions than satisficers.",
+          "answer": "NO"
+        },
+        {
+          "number": 33,
+          "text": "Online shopping has made choice overload more common.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 34,
+          "text": "Governments should limit the number of products that companies can sell.",
+          "answer": "NO"
+        },
+        {
+          "number": 35,
+          "text": "Enrolling employees automatically in pension schemes increases the number who save.",
+          "answer": "YES"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person or people, A–E. Write the correct letter, A–E. NB You may use any letter more than once.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Iyengar and Lepper"
+        },
+        {
+          "key": "B",
+          "text": "Barry Schwartz"
+        },
+        {
+          "key": "C",
+          "text": "Herbert Simon"
+        },
+        {
+          "key": "D",
+          "text": "Benjamin Scheibehenne's team"
+        },
+        {
+          "key": "E",
+          "text": "Alexander Chernev and his colleagues"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "When combined, the results of many studies show that the number of options has little effect.",
+          "answer": "D"
+        },
+        {
+          "number": 37,
+          "text": "A smaller selection can lead to more purchases.",
+          "answer": "A"
+        },
+        {
+          "number": 38,
+          "text": "Choice overload occurs only in certain circumstances.",
+          "answer": "E"
+        },
+        {
+          "number": 39,
+          "text": "People who search for the best option tend to feel less satisfied with the outcome.",
+          "answer": "B"
+        },
+        {
+          "number": 40,
+          "text": "A term was introduced for choosing the first option that is good enough.",
+          "answer": "C"
+        }
+      ]
+    }
+  ]
+}

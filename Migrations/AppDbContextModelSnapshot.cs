@@ -71,6 +71,15 @@ namespace IELTS_Project.Migrations
                     b.Property<bool>("PhoneNumberConfirmed")
                         .HasColumnType("bit");
 
+                    b.Property<int>("Plan")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime?>("PlanExpiresAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime?>("PlanStartedAt")
+                        .HasColumnType("datetime2");
+
                     b.Property<string>("SecurityStamp")
                         .HasColumnType("nvarchar(max)");
 
@@ -83,6 +92,12 @@ namespace IELTS_Project.Migrations
                     b.Property<string>("UserName")
                         .HasMaxLength(256)
                         .HasColumnType("nvarchar(256)");
+
+                    b.Property<int>("VocabAddCount")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime?>("VocabAddDay")
+                        .HasColumnType("datetime2");
 
                     b.HasKey("Id");
 

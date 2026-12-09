@@ -12,7 +12,11 @@
         ("Pronunciation", "Telaffuz (tahmini)", f.Pronunciation)
     };
     var partNames = new Dictionary<int, string> { [1] = "Sorular", [2] = "Konu kartı", [3] = "Tartışma" };
-    var partNumbers = (f?.Parts?.Select(p => p.Part) ?? Enumerable.Empty<int>()).Distinct().OrderBy(n => n).ToList();
+    // Yeni kayıtlarda (soru sayıları var) üç bölüm de gösterilir; ulaşılmayan bölüm 0 olarak görünür
+    var partNumbers = f?.Parts?.Any(p => p.Asked != null) == true
+        ? new List<int> { 1, 2, 3 }
+        : (f?.Parts?.Select(p => p.Part) ?? Enumerable.Empty<int>()).Distinct().OrderBy(n => n).ToList();
+    var perPart = f?.Parts?.Any(p => p.Fluency != null) == true;
 }
 
 <div class="container py-5 rd-page">
@@ -69,6 +73,21 @@
     {
         <section class="rd-part w-task">
             <h2>Değerlendirme <span>Band @B(Model.Band)</span></h2>
+            @if (f.CriteriaOverall != null)
+            {
+                <p class="sp-cap-note">
+                    Cevaplamadığın her soru 0 puan sayılır ve bölüm bandı o bölümdeki bütün soruların ortalamasıdır.
+                    Bu yüzden genel band, bölüm bandlarının ortalamasına indi. Aşağıdaki dört kriter yalnızca cevap verdiğin sorulara göre verildi;
+                    onlardan hesaplanan band @B(f.CriteriaOverall) olurdu.
+                </p>
+            }
+            @if (perPart)
+            {
+                <p class="sp-cap-note">
+                    Genel band, üç bölüm bandının ortalamasıdır. Her bölüm dört kritere göre ayrı puanlanır ve cevaplamadığın her soru 0 sayılır.
+                    Aşağıdaki dört kriter de üç bölümdeki puanlarının ortalamasıdır.
+                </p>
+            }
             <p class="w-summary">@f.Summary</p>
 
             <div class="w-criteria">
@@ -94,11 +113,25 @@
                         <article class="w-criterion sp-part">
                             <header>
                                 <h3>Part @n <span class="muted" style="font-family: var(--font-body); font-size: .8125rem;">(@partNames[n])</span></h3>
-                                @if (pf != null)
-                                {
-                                    <span class="w-criterion-band" title="Bu bölümdeki performansına göre tahmini band">@B(pf.Band)</span>
-                                }
+                                <span class="w-criterion-band" title="Bu bölümdeki bütün soruların ortalaması (cevapsız soru 0)">@B(pf?.Band ?? 0)</span>
                             </header>
+                            @if (pf == null)
+                            {
+                                <p class="sp-part-count">Bu bölüme ulaşılmadı, bu yüzden 0 sayıldı.</p>
+                            }
+                            else if (pf.Fluency != null && pf.Answered > 0)
+                            {
+                                <dl class="sp-part-criteria">
+                                    <div><dt>Akıcılık</dt><dd>@B(pf.Fluency)</dd></div>
+                                    <div><dt>Kelime</dt><dd>@B(pf.Lexical)</dd></div>
+                                    <div><dt>Dil bilgisi</dt><dd>@B(pf.Grammar)</dd></div>
+                                    <div><dt>Telaffuz</dt><dd>@B(pf.Pronunciation)</dd></div>
+                                </dl>
+                            }
+                            @if (pf?.Asked > 0 && pf.Answered == 0)
+                            {
+                                <p class="sp-part-count">@(n == 2 ? "Konu kartı konuşmasını yapmadın, bu yüzden bu bölüm 0 sayıldı." : "Bu bölümdeki sorulara cevap vermedin, bu yüzden bölüm 0 sayıldı.")</p>
+                            }
                             @if (n == 2 && Model.Timing?.Part2TalkSeconds is int talk)
                             {
                                 <p class="sp-part2-time">
@@ -138,7 +171,9 @@
                 </div>
                 @if (f.Parts?.Count > 0)
                 {
-                    <p class="muted sp-parts-note">Bölüm bandları her bölümdeki performansına göre ayrı ayrı tahmin edilir; genel band yukarıdaki dört kriterden hesaplanır.</p>
+                    <p class="muted sp-parts-note">@(perPart
+                        ? "Bölüm bandı, o bölümün dört kriterinden hesaplanır (telaffuz yarım ağırlıkla) ve bölümdeki bütün soruların ortalamasıdır: cevaplamadığın her soru 0 sayılır. Genel band üç bölümün ortalamasıdır."
+                        : "Bölüm bandı, o bölümdeki bütün soruların ortalamasıdır: cevapladığın sorular verdiğin cevapların kalitesine göre, cevaplamadığın her soru 0 olarak sayılır. Genel band dört kriterden hesaplanır ve bölüm bandlarının ortalamasını geçemez.")</p>
                 }
             }
 

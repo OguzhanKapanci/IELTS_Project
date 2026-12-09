@@ -1,0 +1,368 @@
+{
+  "test": {
+    "title": "Listening Test 15",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "peter": {
+      "name": "Peter",
+      "voice": "am_puck",
+      "lang": "en-us"
+    },
+    "agent": {
+      "name": "Nicole",
+      "voice": "af_kore",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 1,
+    "title": "Arranging a home energy check",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test15/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a man phoning a company to arrange a home energy check. First, you have some time to look at questions 1 to 6."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 6."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "agent",
+      "text": "Good afternoon, Greenline Home Energy. This is Nicole. How can I help?"
+    },
+    {
+      "s": "peter",
+      "text": "Hi. I saw an ad for your home energy checks, and I'd like to book one, please."
+    },
+    {
+      "s": "agent",
+      "text": "Of course. I'll just need to take a few details. Could I have your name first?"
+    },
+    {
+      "s": "peter",
+      "text": "Sure. It's Peter Okafor. That's O-K-A-F-O-R.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "Thank you, Mr Okafor. And the address of the property?"
+    },
+    {
+      "s": "peter",
+      "text": "It's twenty-seven Linden Road. That's L-I-N-D-E-N."
+    },
+    {
+      "s": "agent",
+      "text": "Twenty-seven Linden Road. Is that in Westfield?",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "No, it's on the other side of the river, in Brookdale. People often get them mixed up."
+    },
+    {
+      "s": "agent",
+      "text": "Brookdale, OK. And what kind of home is it? A single-family house, an apartment?"
+    },
+    {
+      "s": "peter",
+      "text": "It's a duplex, so we share one wall with the neighbors. It was built in the nineteen sixties, and as far as I know, nothing much has been done to it since then.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "That's very common with homes of that age. So what made you decide to get an energy check?"
+    },
+    {
+      "s": "peter",
+      "text": "Well, mainly it's the cost. Our electricity bills are OK, but our heating bills last winter were enormous. Much higher than our friends', and their house is bigger than ours.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "I see. Have you noticed any other problems?"
+    },
+    {
+      "s": "peter",
+      "text": "Yes, the bedrooms at the back of the house are always colder than the rest. And one of them gets damp in the corners, especially in the winter. We've tried painting over it, but it keeps coming back.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "That's useful to know. Damp is often a sign of poor ventilation, or of cold spots in the walls, so the assessor will look at that carefully."
+    },
+    {
+      "s": "peter",
+      "text": "What exactly does the assessor do?"
+    },
+    {
+      "s": "agent",
+      "text": "They'll go through every room, check the insulation in the walls and the attic, and look at your windows and doors. They also use a thermal camera, which shows exactly where heat is escaping from the house. It's actually quite fascinating to watch.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "That sounds great. Is there anything I need to do to prepare?"
+    },
+    {
+      "s": "agent",
+      "text": "Just make sure the assessor can get into the attic. Some people have boxes piled up under the hatch, and it wastes a lot of time moving them. And if you have any pets, it's best to keep them in one room while the assessor is working."
+    },
+    {
+      "s": "peter",
+      "text": "We have a cat, but she usually hides when strangers come in, so that won't be a problem. Oh, and how did you know the house has an attic?"
+    },
+    {
+      "s": "agent",
+      "text": "Almost all the duplexes in Brookdale were built by the same company, so they have a very similar design. We've checked quite a few of them."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 7 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "peter",
+      "text": "How long does the visit take?"
+    },
+    {
+      "s": "agent",
+      "text": "Our website says about an hour, but to be honest, that's for apartments. For a house like yours, you should allow two hours.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "OK. When's the earliest you could come?"
+    },
+    {
+      "s": "agent",
+      "text": "Let me see. We have an appointment on Tuesday the eleventh, in the morning."
+    },
+    {
+      "s": "peter",
+      "text": "Oh, I'm working that day. Do you have anything later in the week?"
+    },
+    {
+      "s": "agent",
+      "text": "Not that week, I'm afraid. The next one would be Tuesday the eighteenth, at two in the afternoon."
+    },
+    {
+      "s": "peter",
+      "text": "The eighteenth is fine. I can work from home that day.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "Great. Now, about the cost. The standard price for a house is a hundred and fifty dollars. But the city is running a scheme at the moment to encourage people to save energy, and they'll pay part of the cost for homes built before nineteen eighty. So you'd only pay sixty dollars."
+    },
+    {
+      "s": "peter",
+      "text": "Sixty dollars. That's much better than I expected.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "And after the visit, the assessor writes a report with recommendations, with an estimate of how much each improvement would cost and how much you'd save."
+    },
+    {
+      "s": "peter",
+      "text": "Will that be mailed to me?"
+    },
+    {
+      "s": "agent",
+      "text": "We used to send them by mail, but now they're sent by email, usually within a week of the visit. Could I take your email address?",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "Yes, it's peter dot okafor at fastmail dot com."
+    },
+    {
+      "s": "agent",
+      "text": "Thank you. You'll get a confirmation email later today."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 10,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Greenline Home Energy: booking",
+        "lines": [
+          {
+            "h": "Customer details"
+          },
+          {
+            "q": 1
+          },
+          {
+            "q": 2
+          },
+          {
+            "t": "area: Brookdale"
+          },
+          {
+            "q": 3
+          },
+          {
+            "h": "Problems"
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "h": "The visit"
+          },
+          {
+            "q": 6
+          },
+          {
+            "q": 7
+          },
+          {
+            "q": 8
+          },
+          {
+            "q": 9
+          },
+          {
+            "q": 10
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Name: Peter ________",
+          "answer": "Okafor"
+        },
+        {
+          "number": 2,
+          "text": "Address: 27 ________ Road",
+          "answer": "Linden"
+        },
+        {
+          "number": 3,
+          "text": "Type of home: a ________ built in the 1960s",
+          "answer": "duplex"
+        },
+        {
+          "number": 4,
+          "text": "very high ________ bills last winter",
+          "answer": "heating"
+        },
+        {
+          "number": 5,
+          "text": "one bedroom at the back is ________",
+          "answer": "damp"
+        },
+        {
+          "number": 6,
+          "text": "assessor uses a ________ camera to find heat loss",
+          "answer": "thermal"
+        },
+        {
+          "number": 7,
+          "text": "length of visit: ________ hours",
+          "answer": "2",
+          "acceptedAnswers": [
+            "2",
+            "two"
+          ]
+        },
+        {
+          "number": 8,
+          "text": "date: Tuesday ________",
+          "answer": "18",
+          "acceptedAnswers": [
+            "18",
+            "18th",
+            "eighteenth"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "cost: $________",
+          "answer": "60",
+          "acceptedAnswers": [
+            "60",
+            "sixty"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "report sent by ________",
+          "answer": "email",
+          "acceptedAnswers": [
+            "email",
+            "e-mail"
+          ]
+        }
+      ]
+    }
+  ]
+}

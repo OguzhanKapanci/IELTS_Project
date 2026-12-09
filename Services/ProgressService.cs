@@ -1,4 +1,4 @@
-using System.Globalization;
+﻿using System.Globalization;
 using System.Text;
 using System.Text.Json;
 using IELTS_Project.Data;
@@ -13,9 +13,9 @@ namespace IELTS_Project.Services
     public class ProgressService
     {
         // Çalışma planı kuralları (yapay zekâ masrafı kontrol altında kalsın):
+        //  - üyelik planının hakkı: ücretsizde yok, 5'li pakette haftada 1, 10'luda haftada 2, sınırsızda günde 1
         //  - ilk plan: dört bölümün her birinden en az bir test
-        //  - sonraki planlar: son plandan bu yana 7 gün ve en az bir yeni test
-        public static readonly TimeSpan PlanInterval = TimeSpan.FromDays(7);
+        //  - sonraki planlar: son plandan bu yana en az bir yeni test
 
         private const int RecentAttemptsPerSkill = 8;   // zayıf nokta istatistikleri son denemelerden
         private const int RecentGraded = 6;             // kriter ortalamaları son değerlendirmelerden
@@ -31,10 +31,12 @@ namespace IELTS_Project.Services
         public static string SerializePlan(StudyPlanContent plan) => JsonSerializer.Serialize(plan, JsonOptions);
 
         private readonly AppDbContext _db;
+        private readonly MembershipService _membership;
 
-        public ProgressService(AppDbContext db)
+        public ProgressService(AppDbContext db, MembershipService membership)
         {
             _db = db;
+            _membership = membership;
         }
 
         public async Task<ProgressVm> BuildAsync(string userId)
@@ -145,7 +147,34 @@ namespace IELTS_Project.Services
                 vm.Plan = JsonSerializer.Deserialize<StudyPlanContent>(last.ContentJson, JsonOptions);
                 vm.PlanCreatedAt = last.CreatedAt;
             }
-            ApplyPlanRule(vm, last);
+            ApplyPlanRule(vm, last, await _membership.StudyPlanQuotaAsync(userId));
+
+            // ---- Test hakkı bitmiş bölümler: bir üst paket önerilir ----
+            var membership = await _membership.GetAsync(userId);
+            vm.UpgradeTo = Plans.Next(membership.Rules.Plan);
+            if (vm.UpgradeTo != null)
+            {
+                var published = await _db.ExamTests
+                    .Where(t => t.Passages.Any() && t.Passages.All(p => p.IsApproved))
+                    .Select(t => new { t.Id, t.Title, t.Skill })
+                    .ToListAsync();
+                var access = await _membership.AccessMapAsync(userId, published.Select(t => (t.Id, t.Title)));
+                vm.OutOfRunsSkills = published.GroupBy(t => t.Skill)
+                    .Where(g => g.All(t => !access[t.Id].Allowed))
+                    .Select(g => g.Key)
+                    .OrderBy(s => s)
+                    .ToList();
+
+                // Hakkı kalan testlerin hepsi daha önce çözülmüşse o bölümde yeni test yok
+                var taken = await _db.TestAttempts.Where(a => a.UserId == userId && a.SubmittedAt != null)
+                    .Select(a => a.ExamTestId).Distinct().ToListAsync();
+                vm.RetakeOnlySkills = published.GroupBy(t => t.Skill)
+                    .Where(g => !vm.OutOfRunsSkills.Contains(g.Key))
+                    .Where(g => g.Where(t => access[t.Id].Allowed).All(t => taken.Contains(t.Id)))
+                    .Select(g => g.Key)
+                    .OrderBy(s => s)
+                    .ToList();
+            }
 
             // ---- Kelime defteri özeti ----
             var now = DateTime.UtcNow;
@@ -173,9 +202,27 @@ namespace IELTS_Project.Services
             return vm;
         }
 
-        private static void ApplyPlanRule(ProgressVm vm, StudyPlan? last)
+        private static void ApplyPlanRule(ProgressVm vm, StudyPlan? last, (PlanRules Rules, int Used, DateTime? NextAt, DateTime PeriodStart) quota)
         {
             vm.MissingSkills = vm.Skills.Where(s => s.Count == 0).Select(s => s.Skill).ToList();
+
+            if (!quota.Rules.HasStudyPlan)
+            {
+                vm.CanCreatePlan = false;
+                vm.PlanNeedsUpgrade = true;
+                vm.PlanHint = "Çalışma planı ücretsiz planda yok; 5'li, 10'lu ve Sınırsız pakette var.";
+                return;
+            }
+
+            var period = quota.Rules.StudyPlanPeriod.TotalDays >= 7 ? "haftada" : "günde";
+            if (quota.NextAt is DateTime nextAt)
+            {
+                vm.CanCreatePlan = false;
+                vm.NextPlanAt = nextAt;
+                var when = nextAt.ToLocalTime().ToString("d MMMM HH:mm", new CultureInfo("tr-TR"));
+                vm.PlanHint = $"Planında {period} {quota.Rules.StudyPlans} çalışma planı hakkın var ve kullandın. Yeni plan {when} itibarıyla açılır.";
+                return;
+            }
 
             if (last == null)
             {
@@ -185,22 +232,11 @@ namespace IELTS_Project.Services
                 return;
             }
 
-            vm.NextPlanAt = last.CreatedAt + PlanInterval;
             vm.NewTestsSincePlan = Math.Max(0, vm.SubmittedCount - last.BasedOnAttempts);
-            var waitOver = DateTime.UtcNow >= vm.NextPlanAt;
-            var hasNewTest = vm.NewTestsSincePlan > 0;
-
-            vm.CanCreatePlan = waitOver && hasNewTest;
-            if (vm.CanCreatePlan) return;
-
-            var date = vm.NextPlanAt.Value.ToLocalTime().ToString("d MMMM", new CultureInfo("tr-TR"));
-            var days = Math.Max(1, (int)Math.Ceiling((vm.NextPlanAt.Value - DateTime.UtcNow).TotalDays));
-            vm.PlanHint = (waitOver, hasNewTest) switch
-            {
-                (false, false) => $"Yeni analiz {date} tarihinde ({days} gün sonra) açılır; o zamana kadar en az bir test daha çözmelisin.",
-                (false, true) => $"Yeni analiz {date} tarihinde ({days} gün sonra) açılır.",
-                _ => "Bir hafta doldu. Yeni analiz için son planından sonra en az bir test daha çöz."
-            };
+            // Son plandan sonra paket değiştiyse (yükseltme) yeni test çözmeden de yeni plan alınabilir: açılan testler programa girer
+            vm.CanCreatePlan = vm.NewTestsSincePlan > 0 || last.CreatedAt < quota.PeriodStart;
+            if (!vm.CanCreatePlan)
+                vm.PlanHint = "Yeni analiz için son planından sonra en az bir test daha çöz.";
         }
 
         private static double Avg(IEnumerable<double?> values)
@@ -284,11 +320,29 @@ namespace IELTS_Project.Services
                 .Select(t => new { t.Id, t.Title, t.Skill })
                 .ToListAsync();
 
+            // Planın açtığı ve hakkı kalan testler: program sadece bunları önerebilir
+            var access = await _membership.AccessMapAsync(userId, tests.Select(t => (t.Id, t.Title)));
+            var open = tests.Where(t => access[t.Id].Allowed).ToList();
+
+            // En zayıf bölüm: hiç çözülmemiş bölüm, yoksa son bandı en düşük olan (her gün bu bölümden bir test)
+            var weakest = vm.Skills.OrderBy(s => s.Latest == null ? 0 : 1).ThenBy(s => s.Latest ?? 0).First().Skill;
             sb.AppendLine();
-            sb.AppendLine("TESTS AVAILABLE ON THE SITE (use these exact titles when recommending a test):");
-            foreach (var t in tests)
-                sb.AppendLine($"- {t.Title} ({t.Skill}){(solved.Contains(t.Id) ? " — already taken" : " — not taken yet")}");
-            sb.AppendLine("- Full mock exam (all four skills in exam order)");
+            sb.AppendLine($"WEAKEST SKILL (one full test of it every day): {weakest}");
+
+            sb.AppendLine();
+            sb.AppendLine("TESTS THE STUDENT CAN STILL TAKE ON THEIR PLAN (recommend ONLY these, with these exact titles; each listed test at most as many times as its runs left):");
+            foreach (var skill in tests.Select(t => t.Skill).Distinct())
+            {
+                var list = open.Where(t => t.Skill == skill).ToList();
+                sb.AppendLine($"{skill}: {(list.Count == 0 ? "none left" : list.Count + " test(s)")}");
+                foreach (var t in list)
+                {
+                    var left = access[t.Id].RunsLeft;
+                    sb.AppendLine($"- {t.Title}{(solved.Contains(t.Id) ? " — already taken" : " — not taken yet")}{(left == null ? "" : $" — {left} run(s) left")}");
+                }
+            }
+            var mockBlocked = await _membership.MockBlockedReasonAsync(userId);
+            sb.AppendLine(mockBlocked == null ? "- Full mock exam (all four skills in exam order) — available" : "- Full mock exam — NOT available on the student's plan now");
 
             return sb.ToString();
         }

@@ -1,0 +1,316 @@
+{
+  "test": {
+    "title": "Listening Test 13",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "karen": {
+      "name": "Karen",
+      "voice": "af_bella",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 2,
+    "title": "Volunteering at a music festival",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test13/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear the volunteer coordinator of a music festival talking to a group of new volunteers. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "karen",
+      "text": "Hi everyone, and welcome to the Riverbend Music Festival. My name's Karen Ortiz, and I'm the volunteer coordinator, so I'm the person you'll be dealing with most over the next few days. Thanks so much for giving up your time. We really couldn't run the festival without you."
+    },
+    {
+      "s": "karen",
+      "text": "Some of you have worked with us before, so let me start with what's different this year. As you can see, we're still on the same site by the river, and the festival still runs for three days, from Friday to Sunday. But this year, for the first time, we won't be selling any tickets at the gate. Everything has been sold online in advance, so if people turn up without a ticket, please don't argue with them. Just send them to the information tent, and the staff there will explain.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "karen",
+      "text": "Now, a quick word about what you get in return for your work. Everybody gets a festival T-shirt, which is also your uniform, so please wear it whenever you're on duty. You'll also get a free meal during each shift. And if you complete three shifts or more, you'll receive a free ticket for Sunday, which is the final day of the festival and usually has the best line-up.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "karen",
+      "text": "Let me say something about the weather. The forecast for the weekend is dry, which is great news, and you may remember that last year we had a sudden storm on the Saturday night. But actually, what we worry about most is the heat. Last year, our first aid team treated more people for heat exhaustion than for anything else, so if you see anyone who looks unwell, please make sure they get some shade and some water, and call for help if you need to.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "karen",
+      "text": "And one more important thing. Every year, a few children get separated from their parents. If a lost child comes to you, please don't walk them to the information tent, even though that seems like the obvious thing to do. In our experience, parents almost always go back to the place where they last saw their child. So stay exactly where you are with the child, and radio the security team, who'll come to you.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "karen",
+      "text": "OK, now I'd like to go through some of the main areas of the site, so you know what to tell the public."
+    },
+    {
+      "s": "karen",
+      "text": "Let's start with the main stage, which is the big one in the centre of the field. Most of the arrangements there are the same as last year, but we've built a raised viewing platform at the side, so that people in wheelchairs can see the stage clearly over the crowd. If anyone asks about it, it's on the left as you face the stage.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "s": "karen",
+      "text": "Next, the family area. That's where you'll find the craft tent, the storytelling sessions and the small stage for children's bands. It's very popular, and it's free to enter. Just remember that it shuts at seven o'clock each evening, while the rest of the site stays open until midnight, so if families ask, please make sure they know that.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "karen",
+      "text": "The first aid tent is near the main entrance. Because a lot of our visitors are camping, it's staffed all day and all night, so there's always somebody there, even at four in the morning.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "karen",
+      "text": "Then there's the recycling point, which is behind the food court. Our recycling rate last year was the best we've ever had, and we'd like to do even better. But to be honest, we don't have enough people working there at the moment, so if any of you would be willing to swap a shift and help out, please come and see me afterwards.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "karen",
+      "text": "The volunteers' lounge is the green tent next to the car park. You can relax there between shifts, charge your phone and get a cup of coffee. You'll need to show the wristband you've been given to get in, so please don't lose it, because we can't replace them.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "karen",
+      "text": "And finally, the food court. Anyone who came last year will remember that it was right in the middle of the site, which made it very crowded. So this year we've moved it down to the bottom of the field, near the car park, where there's a lot more space.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "karen",
+      "text": "Right, that's everything for now. Please pick up your T-shirts and your wristbands from the desk by the door, and I'll see you all on Friday."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "layout": {
+        "title": "Riverbend Music Festival"
+      },
+      "questions": [
+        {
+          "number": 11,
+          "text": "What is new at this year's festival?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It lasts for four days."
+            },
+            {
+              "key": "B",
+              "text": "It is being held on a different site."
+            },
+            {
+              "key": "C",
+              "text": "No tickets are being sold at the entrance."
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "What do volunteers receive only if they work three shifts?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "a ticket for the last day of the festival"
+            },
+            {
+              "key": "B",
+              "text": "a festival T-shirt"
+            },
+            {
+              "key": "C",
+              "text": "free meals"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "What is the speaker most worried about?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "a storm"
+            },
+            {
+              "key": "B",
+              "text": "hot weather"
+            },
+            {
+              "key": "C",
+              "text": "a shortage of drinking water"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What should volunteers do if they find a lost child?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "take the child to the information tent"
+            },
+            {
+              "key": "B",
+              "text": "ask other visitors for help"
+            },
+            {
+              "key": "C",
+              "text": "stay in the same place and contact security"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 15,
+      "endNumber": 20,
+      "instructions": "What information does the speaker give about each of the following areas of the festival? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
+      "layout": {
+        "boxTitle": "Information",
+        "title": "Areas of the festival"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "has moved to a new location"
+        },
+        {
+          "key": "B",
+          "text": "is open twenty-four hours a day"
+        },
+        {
+          "key": "C",
+          "text": "has an entrance fee"
+        },
+        {
+          "key": "D",
+          "text": "needs more volunteers"
+        },
+        {
+          "key": "E",
+          "text": "closes earlier than the rest of the site"
+        },
+        {
+          "key": "F",
+          "text": "has a new water station"
+        },
+        {
+          "key": "G",
+          "text": "requires a wristband to enter"
+        },
+        {
+          "key": "H",
+          "text": "has a new facility for disabled visitors"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "text": "main stage",
+          "answer": "H"
+        },
+        {
+          "number": 16,
+          "text": "family area",
+          "answer": "E"
+        },
+        {
+          "number": 17,
+          "text": "first aid tent",
+          "answer": "B"
+        },
+        {
+          "number": 18,
+          "text": "recycling point",
+          "answer": "D"
+        },
+        {
+          "number": 19,
+          "text": "volunteers' lounge",
+          "answer": "G"
+        },
+        {
+          "number": 20,
+          "text": "food court",
+          "answer": "A"
+        }
+      ]
+    }
+  ]
+}

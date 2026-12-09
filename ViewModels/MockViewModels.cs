@@ -52,6 +52,9 @@ namespace IELTS_Project.ViewModels
         public int? InProgressId { get; set; }
         public ExamSkill? InProgressSkill { get; set; }
         public List<MockHistoryItemVm> History { get; set; } = new();
+
+        // Üyelik planı yeni tam deneme açmaya izin vermiyorsa nedeni
+        public string? BlockedReason { get; set; }
     }
 
     public class MockHistoryItemVm
@@ -68,6 +71,10 @@ namespace IELTS_Project.ViewModels
         public ExamSkill Next { get; set; }
         public ExamSkill? Finished { get; set; }
         public bool HasTest { get; set; } = true;
+
+        // Plan hakkı ya da bölüm başına sınır yüzünden başlatılamıyorsa nedeni
+        public string? BlockedReason { get; set; }
+        public bool CanRestart { get; set; } = true;
 
         // Bu bölüm yarım kaldıysa: kaldığı yerden devam ya da baştan başlama seçeneği
         public int? ResumeAttemptId { get; set; }

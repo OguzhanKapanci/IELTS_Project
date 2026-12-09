@@ -1,0 +1,79 @@
+{
+  "test": {
+    "title": "Writing Test 15",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The bar chart below shows the percentage of adults in four age groups in one country who took part in different types of physical exercise in 2024.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "bar",
+      "title": "Participation in physical exercise by age group, 2024",
+      "yLabel": "% of adults",
+      "categories": [
+        "Walking",
+        "Swimming",
+        "Gym or fitness classes",
+        "Team sports",
+        "Cycling"
+      ],
+      "series": [
+        {
+          "name": "16–24",
+          "values": [
+            41,
+            22,
+            48,
+            35,
+            18
+          ]
+        },
+        {
+          "name": "25–44",
+          "values": [
+            46,
+            25,
+            39,
+            17,
+            24
+          ]
+        },
+        {
+          "name": "45–64",
+          "values": [
+            58,
+            21,
+            22,
+            6,
+            20
+          ]
+        },
+        {
+          "name": "65+",
+          "values": [
+            63,
+            14,
+            9,
+            2,
+            8
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}
