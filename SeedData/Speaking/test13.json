@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 13",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 13",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Olivia",
+    "part1": {
+      "topics": [
+        {
+          "name": "Work or studies",
+          "intro": "Let's talk about what you do.",
+          "questions": [
+            "Do you work or are you a student?",
+            "Why did you choose that job or subject?",
+            "What is the most difficult part of your work or studies?",
+            "Would you like to change anything about your job or your course in the future?"
+          ]
+        },
+        {
+          "name": "Walking",
+          "intro": "Now let's talk about walking.",
+          "questions": [
+            "How often do you go for a walk?",
+            "Where do you usually like to walk?",
+            "Did you walk more when you were a child? Why or why not?"
+          ]
+        },
+        {
+          "name": "Mirrors",
+          "intro": "Let's move on to talk about mirrors.",
+          "questions": [
+            "How many mirrors do you have in your home?",
+            "Do you look in the mirror often during the day?",
+            "Would you ever buy a mirror as a decoration for your home? Why or why not?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a time when you changed your mind about something.",
+      "points": [
+        "what you changed your mind about",
+        "what you thought at first",
+        "what made you change your mind"
+      ],
+      "ending": "and explain how you felt after you changed your mind.",
+      "roundingOff": "Do you often change your mind about things?"
+    },
+    "part3": {
+      "theme": "opinions and persuasion",
+      "questions": [
+        "Why do people find it difficult to change their opinions?",
+        "Who has more influence on young people's opinions, parents or friends?",
+        "How do advertisements try to change what people think?",
+        "Do you think social media helps people understand different points of view?",
+        "Is it a sign of weakness or strength when a politician changes their mind?",
+        "How are people's opinions formed differently today compared with fifty years ago?",
+        "Should schools teach children how to discuss topics they disagree about?",
+        "Do you think it will become harder or easier to find reliable information in the future?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

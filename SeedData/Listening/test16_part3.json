@@ -1,0 +1,383 @@
+{
+  "test": {
+    "title": "Listening Test 16",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "grace": {
+      "name": "Grace",
+      "voice": "af_bella",
+      "lang": "en-us"
+    },
+    "tom": {
+      "name": "Tom",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 3,
+    "title": "A project on food waste in a university cafeteria",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test16/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two environmental studies students, Grace and Tom, discussing a project on food waste in their university cafeteria. First, you have some time to look at questions 21 to 27."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 27."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "grace",
+      "text": "So, Tom, we need to finish the project proposal by the end of next week. Shall we start with why we chose the topic?"
+    },
+    {
+      "s": "tom",
+      "text": "Sure. I think the main reason is that it's something we can actually measure. A lot of environmental topics are so huge that you can't collect any data yourself, but here we can weigh what's thrown away every day.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "grace",
+      "text": "Right. And the other reason, I suppose, is that the cafeteria manager has already said she'd help us. That makes a big difference. Some groups last year couldn't get permission to do anything.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "Yes. I wouldn't say the topic is new, though. There have been loads of studies of food waste in schools."
+    },
+    {
+      "s": "grace",
+      "text": "No, that's true. We shouldn't claim that. OK, so the next section is about the different things we could try in the cafeteria to reduce the waste. We made a list last week."
+    },
+    {
+      "s": "tom",
+      "text": "Let's go through them. The first was using smaller plates."
+    },
+    {
+      "s": "grace",
+      "text": "I'm keen on that one. The research is really convincing: people take less food when the plates are smaller, and they don't feel any less satisfied. And the manager said they already have smaller plates in storage, so there's no cost involved. I think we should definitely include it.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "Agreed. Then there was the idea of removing trays."
+    },
+    {
+      "s": "grace",
+      "text": "Hmm. It's been tried in other universities, and it does seem to work, because if you can't carry five dishes at once, you take less. But the manager thinks students would complain, and she'd need to discuss it with the university first.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "So we'd need to wait for approval before we could test it. OK. What about posters about food waste?"
+    },
+    {
+      "s": "grace",
+      "text": "I'm not sure they'd make much difference on their own. Most of the studies I read found that people just stop noticing posters after a week or two. But they wouldn't cost much, so maybe we could combine them with something else.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "Fair enough. The next one was letting students choose smaller portions at a lower price."
+    },
+    {
+      "s": "grace",
+      "text": "That was my favorite, actually. But the manager said the cafeteria's computer system can't handle different prices for the same dish, and changing it would be far too expensive.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "That's a shame. And the last idea was giving leftover food to a local charity."
+    },
+    {
+      "s": "grace",
+      "text": "Well, that's already happening. The cafeteria has had an arrangement with a homeless shelter for about two years. So it's not something we can test, though we could mention it in the background section.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 28 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 28 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "tom",
+      "text": "So how are we going to measure the waste? I was thinking we could weigh it at the end of each lunch period."
+    },
+    {
+      "s": "grace",
+      "text": "Yes, but we need to separate what students leave on their plates from what's thrown away in the kitchen. The kitchen waste is mostly vegetable peel and things like that, which can't really be avoided. It's the plate waste that we can actually do something about.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "Good point. And how long should we collect data for? I thought a week might be enough."
+    },
+    {
+      "s": "grace",
+      "text": "I don't think it would be. The amount of waste probably changes a lot depending on what's on the menu, and the menu runs on a three-week cycle. So we'd need at least three weeks before the changes and three weeks after.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "That's longer than I'd hoped, but I see what you mean. Six weeks it is."
+    },
+    {
+      "s": "tom",
+      "text": "We'll also need to keep everything anonymous, won't we? We wouldn't be recording who left what on their plate, just the total weight for each lunch period."
+    },
+    {
+      "s": "grace",
+      "text": "Yes, and that's what the university's ethics form asks for anyway, so it should be approved quite quickly. I'll fill it in tomorrow."
+    },
+    {
+      "s": "grace",
+      "text": "One more thing. Who should we show the results to? I mean, apart from our tutor."
+    },
+    {
+      "s": "tom",
+      "text": "Well, the manager will want to see them, obviously. But I think the people who could really make changes are the student union. They decide which company runs the cafeteria, so they have a lot of influence over what happens."
+    },
+    {
+      "s": "grace",
+      "text": "You're right. Let's arrange to present our findings to them at the end of the semester.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "tom",
+      "text": "Great. I'll write up the methods section tonight."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 21,
+      "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Few studies have been done on the subject."
+        },
+        {
+          "key": "B",
+          "text": "Their tutor suggested it."
+        },
+        {
+          "key": "C",
+          "text": "They can collect their own data."
+        },
+        {
+          "key": "D",
+          "text": "It was popular with students last year."
+        },
+        {
+          "key": "E",
+          "text": "They have support from the cafeteria manager."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "text": "Which TWO reasons for choosing the topic do the students mention?",
+          "answer": "C"
+        },
+        {
+          "number": 22,
+          "text": "Which TWO reasons for choosing the topic do the students mention?",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 23,
+      "endNumber": 27,
+      "instructions": "What do the students say about each of the following ideas for reducing waste? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 23–27.",
+      "layout": {
+        "boxTitle": "Comments",
+        "title": "Ideas"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It is already being done."
+        },
+        {
+          "key": "B",
+          "text": "It would be too costly to introduce."
+        },
+        {
+          "key": "C",
+          "text": "It could be tested at no cost."
+        },
+        {
+          "key": "D",
+          "text": "It needs to be approved first."
+        },
+        {
+          "key": "E",
+          "text": "Students have asked for it."
+        },
+        {
+          "key": "F",
+          "text": "It may only work for a short time."
+        },
+        {
+          "key": "G",
+          "text": "It has failed in other universities."
+        }
+      ],
+      "questions": [
+        {
+          "number": 23,
+          "text": "smaller plates",
+          "answer": "C"
+        },
+        {
+          "number": 24,
+          "text": "removing trays",
+          "answer": "D"
+        },
+        {
+          "number": 25,
+          "text": "posters",
+          "answer": "F"
+        },
+        {
+          "number": 26,
+          "text": "smaller portions at a lower price",
+          "answer": "B"
+        },
+        {
+          "number": 27,
+          "text": "giving food to a charity",
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 28,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 28,
+          "text": "Why does Grace want to measure plate waste separately?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is easier to weigh."
+            },
+            {
+              "key": "B",
+              "text": "It is the waste that can be reduced."
+            },
+            {
+              "key": "C",
+              "text": "The kitchen staff have asked them to."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "Why will the students collect data for six weeks?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "The menu changes over a three-week period."
+            },
+            {
+              "key": "B",
+              "text": "Their tutor said a week was not enough."
+            },
+            {
+              "key": "C",
+              "text": "The cafeteria is closed for part of the semester."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "Who will the students present their findings to at the end of the semester?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "the cafeteria manager"
+            },
+            {
+              "key": "B",
+              "text": "the company that runs the cafeteria"
+            },
+            {
+              "key": "C",
+              "text": "the student union"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

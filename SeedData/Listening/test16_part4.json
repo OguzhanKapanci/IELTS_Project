@@ -1,0 +1,238 @@
+{
+  "test": {
+    "title": "Listening Test 16",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lec": {
+      "name": "Lecturer",
+      "voice": "am_adam",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: bamboo as a building material",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test16/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear a lecture about bamboo as a building material. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lec",
+      "text": "Good morning, everyone. In today's lecture on sustainable materials, I'm going to talk about bamboo, a plant that has been used for building for thousands of years in Asia and South America, and which is now attracting a great deal of interest from architects and engineers around the world."
+    },
+    {
+      "s": "lec",
+      "text": "Let's start with some basic biology. Although bamboo can grow to the height of a tree, it's actually a type of grass. There are more than a thousand species, and the fastest-growing of them can grow almost a meter in a single day. That's not a typical figure, of course, but even ordinary species reach their full height within a few months.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "What's equally important is that bamboo doesn't need to be replanted after it's harvested. When the stems, or culms, are cut, new ones grow from the underground root system, which means the soil isn't disturbed. This also helps to prevent erosion on hillsides, which is a serious problem when forests are cleared for timber.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "So why is bamboo such a good building material? The main reason is its strength. In terms of its ability to resist being pulled apart, known as tensile strength, some species can be compared to steel, at least in relation to their weight. This is because the stem is made up of long fibers running along its length. At the same time, bamboo is very light and flexible, and that has a particular advantage in regions where there are earthquakes. A bamboo house tends to bend rather than collapse, and after earthquakes in Colombia and Costa Rica, bamboo houses were often found standing when concrete buildings nearby had been destroyed.",
+      "q": [
+        33,
+        34
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "However, there are also problems with bamboo, and these explain why it's often seen as a material for poor people rather than a modern one. The biggest is that it doesn't last very long if it isn't treated. Bamboo contains a lot of starch, which attracts insects, especially beetles, and it can also be attacked by fungi when it's exposed to moisture. Untreated bamboo may only last two or three years.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Traditionally, people dealt with this in various ways. In some places, the cut stems were left standing in water for several weeks, so that the starch was washed out. Another method was to heat the bamboo over a fire. Today, the most common treatment is to soak the stems in a solution of a natural mineral called borax, which protects them for decades without being harmful to people.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The other problem is that bamboo is hard to join. Because the stems are hollow and round, and every stem is slightly different in size, you can't simply nail them together as you would with timber; they tend to split. Builders have developed a number of solutions, from tying the stems with rope to filling the ends with cement so that they can be bolted together.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "This variation in size also creates difficulties for engineers. Most countries have building codes which set out the standards that materials must meet, and until recently there were very few codes for bamboo. That meant that architects found it difficult to get permission for bamboo buildings. Fortunately, an international standard was published in the early two thousands, and several countries have now developed their own regulations.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Now let's look at some of the newer ways bamboo is being used. One of the most interesting is engineered bamboo. The stems are cut into thin strips, which are then glued together under pressure to form boards and beams of a standard size, rather like the engineered timber products that are now common in Europe and North America. These products are already widely used for floors, and they're increasingly being used for the structure of buildings as well.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "A number of striking buildings have shown what's possible. One of the best known is a school on the island of Bali, in Indonesia, where almost the entire structure, including the roof, is made of bamboo. It has attracted visitors from all over the world and has become a model for other projects."
+    },
+    {
+      "s": "lec",
+      "text": "Finally, what about the environmental benefits? Bamboo grows so quickly that it absorbs large amounts of carbon dioxide, and because it can be harvested every few years, it can supply material far more rapidly than a forest. But we need to be careful. If bamboo is grown in Asia and then shipped to Europe, the emissions from transport can cancel out much of the benefit. So many researchers argue that it makes most sense to use bamboo in the regions where it grows naturally.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "In the next lecture, we'll look at another traditional material, earth, and the techniques used to build with it."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Bamboo as a building material",
+        "lines": [
+          {
+            "h": "Biology"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "h": "Advantages"
+          },
+          {
+            "q": 33
+          },
+          {
+            "q": 34
+          },
+          {
+            "h": "Problems and solutions"
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "q": 37
+          },
+          {
+            "q": 38
+          },
+          {
+            "h": "New uses and the environment"
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "bamboo is a kind of ________",
+          "answer": "grass"
+        },
+        {
+          "number": 32,
+          "text": "harvesting does not disturb the soil and helps to prevent ________",
+          "answer": "erosion"
+        },
+        {
+          "number": 33,
+          "text": "its strength comes from long ________ along the stem",
+          "answer": "fibers",
+          "acceptedAnswers": [
+            "fibers",
+            "fibres"
+          ]
+        },
+        {
+          "number": 34,
+          "text": "bamboo houses often survive ________",
+          "answer": "earthquakes"
+        },
+        {
+          "number": 35,
+          "text": "the starch in bamboo attracts insects such as ________",
+          "answer": "beetles"
+        },
+        {
+          "number": 36,
+          "text": "today stems are usually soaked in a mineral called ________",
+          "answer": "borax"
+        },
+        {
+          "number": 37,
+          "text": "stems cannot be nailed because they may ________",
+          "answer": "split"
+        },
+        {
+          "number": 38,
+          "text": "architects found it hard to get ________ for bamboo buildings",
+          "answer": "permission"
+        },
+        {
+          "number": 39,
+          "text": "engineered bamboo: thin strips are ________ together under pressure",
+          "answer": "glued"
+        },
+        {
+          "number": 40,
+          "text": "emissions from ________ can cancel out the environmental benefits",
+          "answer": "transport"
+        }
+      ]
+    }
+  ]
+}

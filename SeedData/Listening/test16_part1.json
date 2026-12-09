@@ -1,0 +1,380 @@
+{
+  "test": {
+    "title": "Listening Test 16",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "mark": {
+      "name": "Mark",
+      "voice": "am_puck",
+      "lang": "en-us"
+    },
+    "staff": {
+      "name": "Receptionist",
+      "voice": "af_kore",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 1,
+    "title": "Enrolling on a cooking course",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test16/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a man phoning a community center to ask about a cooking course. First, you have some time to look at questions 1 to 6."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 6."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "staff",
+      "text": "Good morning, Riverside Community Center. How can I help you?"
+    },
+    {
+      "s": "mark",
+      "text": "Hi, good morning. I'm calling about the cooking courses I saw on your website. I'd like to find out a bit more before I sign up."
+    },
+    {
+      "s": "staff",
+      "text": "Of course. We have quite a few running this fall. Which one were you interested in?"
+    },
+    {
+      "s": "mark",
+      "text": "The one for beginners. I've never really cooked properly. I mostly live on takeout, and I'd like to change that."
+    },
+    {
+      "s": "staff",
+      "text": "Then Cooking Basics is the one you want. It's designed for people who've never had any training at all. It runs for six weeks, on Saturday mornings."
+    },
+    {
+      "s": "mark",
+      "text": "Six weeks. And what time does it start?"
+    },
+    {
+      "s": "staff",
+      "text": "The sessions used to start at nine, but a lot of people found that too early, so this fall they start at ten and finish at twelve thirty.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "Ten o'clock. That's much better for me. What kind of things will we learn?"
+    },
+    {
+      "s": "staff",
+      "text": "Well, the first week is all about knife skills, so how to chop vegetables safely and quickly. After that, each week focuses on a different type of dish. There's a week on soups, one on pasta, one on rice dishes, and one on cooking fish, which a lot of people are nervous about."
+    },
+    {
+      "s": "mark",
+      "text": "And the last week?"
+    },
+    {
+      "s": "staff",
+      "text": "In the final session, everyone cooks a three-course meal for their family or friends, who are invited to come and eat it. It's always very popular.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "That sounds like fun. Do I need to bring anything with me?"
+    },
+    {
+      "s": "staff",
+      "text": "We provide all the equipment, the pans, knives and so on. And the ingredients are included in the price, too. The only thing we ask is that you bring an apron. Oh, and some containers, if you want to take food home, because there's usually some left over.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "An apron. OK, I'll have to buy one. Who teaches the course?"
+    },
+    {
+      "s": "staff",
+      "text": "This fall it's Carla Benedetti. She used to run her own restaurant downtown, and she's a great teacher, very patient."
+    },
+    {
+      "s": "mark",
+      "text": "How do you spell her surname?"
+    },
+    {
+      "s": "staff",
+      "text": "It's B-E-N-E-D-E-T-T-I.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "Thanks. And how big are the classes? I don't want to be in a group of thirty people."
+    },
+    {
+      "s": "staff",
+      "text": "No, we keep them small so that everyone gets attention. The kitchen has space for sixteen, but we limit each class to twelve.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "That's good. Is there any parking at the center?"
+    },
+    {
+      "s": "staff",
+      "text": "There's a small lot behind the building, but it fills up very quickly on Saturdays because of the farmers' market. Most people park in the garage on Elm Street, which is free on weekends.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 7 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "mark",
+      "text": "So what does the course cost?"
+    },
+    {
+      "s": "staff",
+      "text": "The full price is two hundred and ten dollars for the six weeks."
+    },
+    {
+      "s": "mark",
+      "text": "Hmm, that's a bit more than I expected."
+    },
+    {
+      "s": "staff",
+      "text": "Well, if you're a member of the community center, you get a discount, so you'd pay one hundred and eighty. Membership is free for anyone who lives in the city. Do you live in the city?"
+    },
+    {
+      "s": "mark",
+      "text": "Yes, I do. So I'd pay a hundred and eighty."
+    },
+    {
+      "s": "staff",
+      "text": "That's right, once you've registered as a member.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "And how do I register for the course? Can I do it over the phone?"
+    },
+    {
+      "s": "staff",
+      "text": "Unfortunately not. You need to fill in a form on our website. We used to take bookings by phone, but it caused too many mistakes."
+    },
+    {
+      "s": "mark",
+      "text": "OK, the website. Is there a deadline?"
+    },
+    {
+      "s": "staff",
+      "text": "Yes. The course begins on the fourth of October, and the deadline for registration is the twentieth of September. That gives us time to order the ingredients.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "The twentieth. Got it. One more thing: I have an allergy to nuts. Is that going to be a problem?"
+    },
+    {
+      "s": "staff",
+      "text": "Not at all. There's a box on the registration form where you can tell us about any allergies, and Carla will make sure there are no nuts in anything you cook. We have quite a few people with allergies.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "That's a relief. And if I have to miss a week, is there any way to catch up?"
+    },
+    {
+      "s": "staff",
+      "text": "Carla sends out the recipes by email after every session, so you can try them at home. And you could also join the Wednesday evening class for that week, if there's space.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "That's really helpful. Thank you very much."
+    },
+    {
+      "s": "staff",
+      "text": "You're welcome. We hope to see you in October."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 10,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Riverside Community Center: Cooking Basics",
+        "lines": [
+          {
+            "h": "Course details"
+          },
+          {
+            "t": "six weeks, on Saturday mornings"
+          },
+          {
+            "q": 1
+          },
+          {
+            "q": 2
+          },
+          {
+            "q": 3
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "q": 6
+          },
+          {
+            "h": "Booking"
+          },
+          {
+            "q": 7
+          },
+          {
+            "t": "register using a form on the website"
+          },
+          {
+            "q": 8
+          },
+          {
+            "q": 9
+          },
+          {
+            "q": 10
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "classes start at ________ a.m.",
+          "answer": "10",
+          "acceptedAnswers": [
+            "10",
+            "ten"
+          ]
+        },
+        {
+          "number": 2,
+          "text": "in the final week, students cook a meal for family or ________",
+          "answer": "friends"
+        },
+        {
+          "number": 3,
+          "text": "students should bring an ________",
+          "answer": "apron"
+        },
+        {
+          "number": 4,
+          "text": "teacher: Carla ________",
+          "answer": "Benedetti"
+        },
+        {
+          "number": 5,
+          "text": "maximum class size: ________",
+          "answer": "12",
+          "acceptedAnswers": [
+            "12",
+            "twelve"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "best place to park: garage on ________ Street",
+          "answer": "Elm"
+        },
+        {
+          "number": 7,
+          "text": "price for members: $________",
+          "answer": "180"
+        },
+        {
+          "number": 8,
+          "text": "registration deadline: ________ September",
+          "answer": "20",
+          "acceptedAnswers": [
+            "20",
+            "20th",
+            "twentieth"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "tell the center about any ________ on the form",
+          "answer": "allergies",
+          "acceptedAnswers": [
+            "allergies",
+            "allergy"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "recipes are sent by ________ after each session",
+          "answer": "email",
+          "acceptedAnswers": [
+            "email",
+            "e-mail"
+          ]
+        }
+      ]
+    }
+  ]
+}

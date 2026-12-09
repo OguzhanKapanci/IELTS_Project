@@ -1,0 +1,79 @@
+{
+  "test": {
+    "title": "Writing Test 16",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The table below shows the average number of hours per week that men and women in one country spent on five household tasks in 1995 and 2020.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "table",
+      "title": "Average hours per week spent on household tasks, 1995 and 2020",
+      "yLabel": "Figures show hours per week.",
+      "categories": [
+        "Cooking",
+        "Cleaning",
+        "Laundry",
+        "Shopping",
+        "Childcare"
+      ],
+      "series": [
+        {
+          "name": "Men 1995",
+          "values": [
+            2.1,
+            1.8,
+            0.4,
+            1.5,
+            2.6
+          ]
+        },
+        {
+          "name": "Men 2020",
+          "values": [
+            4.3,
+            2.9,
+            1.2,
+            1.9,
+            5.8
+          ]
+        },
+        {
+          "name": "Women 1995",
+          "values": [
+            9.6,
+            7.4,
+            3.8,
+            2.7,
+            8.9
+          ]
+        },
+        {
+          "name": "Women 2020",
+          "values": [
+            6.8,
+            5.1,
+            2.6,
+            2.2,
+            9.4
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

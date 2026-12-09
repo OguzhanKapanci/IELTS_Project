@@ -1,0 +1,255 @@
+{
+  "test": {
+    "title": "Academic Reading Test 16",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Should Countries Measure Happiness?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "For most of the past century, governments have judged their own success largely by a single number: gross domestic product, or GDP, the total value of the goods and services produced in a country over a year. When GDP rises, politicians claim the credit; when it falls, they are blamed. Yet the economist who did more than anyone to develop the measure, Simon Kuznets, warned the United States Congress in 1934 that the welfare of a nation could scarcely be inferred from a measurement of national income. In recent decades, a growing number of economists, psychologists and political leaders have taken up his warning and asked whether countries should be trying to measure something quite different: how satisfied their citizens are with their lives."
+      },
+      {
+        "label": "",
+        "text": "The criticisms of GDP are familiar. It counts activities that most people would regard as harmful, such as the cleaning up of an oil spill or the treatment of illnesses caused by pollution, as additions to national wealth. It ignores work that is not paid for, including the care of children and elderly relatives, which is still carried out mainly by women. It says nothing about how income is distributed, so that a country in which the richest tenth of the population takes most of the gains can appear just as successful as one in which they are widely shared. And it takes no account of the depletion of natural resources, so that a nation can increase its GDP in the short term by cutting down its forests."
+      },
+      {
+        "label": "",
+        "text": "An influential challenge to the assumption that economic growth brings greater happiness came from the economist Richard Easterlin in the 1970s. Within a single country at a given moment, he found, richer people did tend to report higher levels of happiness than poorer ones. But over time, as whole countries became richer, average happiness did not seem to rise. Easterlin suggested that people judge their own situation largely by comparing it with that of others around them, so that when everyone's income increases, nobody feels much better off. This finding, which became known as the Easterlin paradox, has been fiercely debated ever since. Later studies using larger sets of data, notably those of Betsey Stevenson and Justin Wolfers, have argued that richer countries are in fact happier on average, and that the link between income and satisfaction does not disappear as countries develop."
+      },
+      {
+        "label": "",
+        "text": "Whatever the precise relationship, there has been a steady increase in official interest in measuring wellbeing directly. The small Himalayan kingdom of Bhutan declared as early as the 1970s that gross national happiness was more important than gross national product, and it later developed a detailed index covering areas such as health, education, culture and the environment. In 2010 the British government asked its national statistics office to begin collecting information on personal wellbeing, and similar surveys are now carried out in many countries. New Zealand went further in 2019, introducing what it called a wellbeing budget, in which spending decisions were supposed to be guided by their expected effect on people's lives rather than on economic growth alone."
+      },
+      {
+        "label": "",
+        "text": "Measuring happiness, however, raises difficult questions. Most surveys rely on asking people to rate their satisfaction with life on a scale from nought to ten, and critics argue that such answers are unreliable. They can be influenced by the weather on the day of the survey, by the order in which questions are asked and by cultural attitudes towards expressing emotion. People in some countries may be reluctant to describe themselves as very happy, while in others it is considered impolite to complain. Supporters of these measures reply that, although individual answers may vary, the averages for large groups are remarkably stable and are closely linked to things that can be measured objectively, such as health, employment and the strength of people's social relationships."
+      },
+      {
+        "label": "",
+        "text": "In my view, the case for abandoning GDP is weaker than its critics suggest, but the case for supplementing it is very strong. Economic growth remains essential for many of the things that make lives better, from hospitals to pensions, and in poorer countries it is still the most reliable route out of hardship. What GDP cannot do is tell governments whether growth is actually improving the lives of the people it is meant to serve. Surveys of wellbeing, for all their imperfections, can draw attention to problems that economic figures conceal, such as loneliness among the elderly or rising anxiety among the young. A government that pays attention to both is likely to make better decisions than one that watches only the rate of growth."
+      },
+      {
+        "label": "",
+        "text": "The danger lies in treating any single measure, whether of income or of happiness, as the sole test of a country's success. Once a number becomes a target, there is always a temptation to improve the number rather than the reality it is supposed to describe. A government that promised to raise national happiness scores might be tempted to influence how the questions are asked, just as governments have sometimes been accused of presenting economic figures in a misleadingly favourable light. The most useful approach is probably a range of indicators, published openly and examined critically, which together give a fuller picture than any one of them could provide alone."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "What does the writer say about Simon Kuznets in the first paragraph?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "He believed GDP should be replaced by a measure of happiness."
+            },
+            {
+              "key": "B",
+              "text": "He doubted that GDP showed how well people were living."
+            },
+            {
+              "key": "C",
+              "text": "He persuaded Congress to stop using GDP."
+            },
+            {
+              "key": "D",
+              "text": "He was the first economist to measure wellbeing."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "Which criticism of GDP is mentioned in the second paragraph?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is calculated differently in different countries."
+            },
+            {
+              "key": "B",
+              "text": "It exaggerates the value of work done by women."
+            },
+            {
+              "key": "C",
+              "text": "It is published too late to be useful."
+            },
+            {
+              "key": "D",
+              "text": "It treats some harmful events as adding to a nation's wealth."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "According to Easterlin, average happiness did not rise as countries grew richer because",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "people compare their income with that of others."
+            },
+            {
+              "key": "B",
+              "text": "wealth was shared unequally within each country."
+            },
+            {
+              "key": "C",
+              "text": "people in richer countries worked longer hours."
+            },
+            {
+              "key": "D",
+              "text": "surveys of happiness were not carried out regularly."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What was distinctive about New Zealand's wellbeing budget?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was the first official survey of personal wellbeing."
+            },
+            {
+              "key": "B",
+              "text": "It was based on the index developed in Bhutan."
+            },
+            {
+              "key": "C",
+              "text": "It aimed to base spending on its expected effect on people's lives."
+            },
+            {
+              "key": "D",
+              "text": "It replaced GDP as the main measure of the economy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 31,
+      "endNumber": 35,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 31,
+          "text": "Countries should stop using GDP as a measure of economic activity.",
+          "answer": "NO"
+        },
+        {
+          "number": 32,
+          "text": "Economic growth is still important for reducing poverty in poorer countries.",
+          "answer": "YES"
+        },
+        {
+          "number": 33,
+          "text": "Surveys of wellbeing can reveal problems that are hidden by economic data.",
+          "answer": "YES"
+        },
+        {
+          "number": 34,
+          "text": "Wellbeing surveys are more expensive to carry out than economic surveys.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 35,
+          "text": "A government that measures happiness is less likely to present misleading figures.",
+          "answer": "NO"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Complete each sentence with the correct ending, A–G, below. Write the correct letter, A–G.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "are affected by factors such as the weather on the day."
+        },
+        {
+          "key": "B",
+          "text": "found that richer countries are happier on average."
+        },
+        {
+          "key": "C",
+          "text": "were more satisfied than people in neighbouring countries."
+        },
+        {
+          "key": "D",
+          "text": "point out that averages for large groups remain stable."
+        },
+        {
+          "key": "E",
+          "text": "developed an index covering health, education and culture."
+        },
+        {
+          "key": "F",
+          "text": "should be published openly and examined critically."
+        },
+        {
+          "key": "G",
+          "text": "has recently stopped collecting information on wellbeing."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "Stevenson and Wolfers",
+          "answer": "B"
+        },
+        {
+          "number": 37,
+          "text": "The government of Bhutan",
+          "answer": "E"
+        },
+        {
+          "number": 38,
+          "text": "Critics of happiness surveys argue that people's answers",
+          "answer": "A"
+        },
+        {
+          "number": 39,
+          "text": "Supporters of happiness surveys",
+          "answer": "D"
+        },
+        {
+          "number": 40,
+          "text": "According to the writer, a range of indicators",
+          "answer": "F"
+        }
+      ]
+    }
+  ]
+}

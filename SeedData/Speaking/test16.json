@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 16",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 16",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Olivia",
+    "part1": {
+      "topics": [
+        {
+          "name": "Your home",
+          "intro": "Let's talk about your home.",
+          "questions": [
+            "What kind of home do you live in?",
+            "Which room in your home do you spend the most time in? Why?",
+            "Is there anything you would like to change about your home?",
+            "Do you think you will live in the same home in five years' time?"
+          ]
+        },
+        {
+          "name": "Drinking water",
+          "intro": "Now let's talk about drinking water.",
+          "questions": [
+            "Do you drink a lot of water every day?",
+            "Do you prefer tap water or bottled water? Why?",
+            "Did your parents encourage you to drink water when you were a child?"
+          ]
+        },
+        {
+          "name": "Public holidays",
+          "intro": "Let's move on to talk about public holidays.",
+          "questions": [
+            "What is your favorite public holiday? Why?",
+            "How do people in your country usually spend public holidays?",
+            "Would you like to have more public holidays? Why or why not?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a time when you learned something useful from an older person.",
+      "points": [
+        "who the person was",
+        "what you learned from them",
+        "how they taught you"
+      ],
+      "ending": "and explain why this was useful to you.",
+      "roundingOff": "Do you still see this person often?"
+    },
+    "part3": {
+      "theme": "older and younger generations",
+      "questions": [
+        "What can young people learn from older people?",
+        "Do you think older people can also learn from younger people? In what ways?",
+        "Why do some young people find it difficult to talk to their grandparents?",
+        "How has the relationship between generations changed in the last fifty years?",
+        "Should elderly people live with their families or in special care homes?",
+        "What can governments do to help older people stay active?",
+        "Do you think technology brings generations closer together or pushes them apart?",
+        "How do you think the role of older people in society will change in the future?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 14",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 14",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Olivia",
+    "part1": {
+      "topics": [
+        {
+          "name": "Your home town",
+          "intro": "Let's talk about your home town.",
+          "questions": [
+            "Where is your home town?",
+            "What is your home town famous for?",
+            "Has your home town changed a lot since you were a child?",
+            "Do you think your home town is a good place for young people? Why or why not?"
+          ]
+        },
+        {
+          "name": "Daily routine",
+          "intro": "Now let's talk about your daily routine.",
+          "questions": [
+            "What part of the day do you like best? Why?",
+            "Is your routine on weekdays different from your routine on weekends?",
+            "Would you like to change anything about your daily routine?"
+          ]
+        },
+        {
+          "name": "Movies",
+          "intro": "Let's move on to talk about movies.",
+          "questions": [
+            "What kind of movies do you enjoy watching?",
+            "Do you prefer watching movies at home or at the movie theater? Why?",
+            "Is there a movie you have watched more than once?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe an interesting old building you have visited.",
+      "points": [
+        "where the building is",
+        "what it looks like",
+        "what it was used for in the past"
+      ],
+      "ending": "and explain why you found this building interesting.",
+      "roundingOff": "Would you like to visit this building again?"
+    },
+    "part3": {
+      "theme": "history and heritage",
+      "questions": [
+        "Why do people like visiting historic buildings?",
+        "Should governments spend money on protecting old buildings? Why or why not?",
+        "Is it better to repair old buildings or to replace them with modern ones?",
+        "How have cities in your country changed in the last fifty years?",
+        "Do young people today care about history as much as older people do?",
+        "What can a country's old buildings tell us about its past?",
+        "Can large numbers of tourists damage historic places?",
+        "What do you think buildings in cities will look like in the future?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

@@ -1,0 +1,228 @@
+{
+  "test": {
+    "title": "Academic Reading Test 16",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "The World Is Running Short of Sand",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Sand seems to be the most abundant material on Earth. It covers vast deserts, lines the shores of every continent and fills the beds of countless rivers. It is therefore surprising to learn that many experts now describe it as a resource under pressure. After water, sand and gravel are the materials that humans extract in the largest quantities, and the amount used each year has roughly tripled over the past two decades. According to estimates published by the United Nations, around fifty billion tonnes are taken from the natural environment annually, enough to build a wall twenty-seven metres high and twenty-seven metres wide around the entire equator. The figure becomes even more striking when it is compared with the rate at which rivers deliver fresh sand to coasts and deltas, which in many regions is now far lower than the rate of extraction. In effect, sand is being removed much faster than natural processes can replace it, and in that sense it is no longer the inexhaustible material it appears to be."
+      },
+      {
+        "label": "B",
+        "text": "The main reason for this enormous demand is the growth of cities. Sand is the principal ingredient of concrete, which is mixed from sand, gravel, water and cement, and it is also used to make glass, to produce the asphalt that covers roads and to create the foundations on which buildings stand. A typical house may require around two hundred tonnes of sand, a hospital several thousand tonnes, and a kilometre of motorway as much as thirty thousand tonnes. In countries such as China and India, where hundreds of millions of people have moved from the countryside to cities in recent decades, construction has consumed sand at a rate never seen before. Demand is expected to keep rising: by the middle of the century, according to projections by the United Nations, around two thirds of the world's population will live in urban areas, and much of the housing, transport and infrastructure they will need has not yet been built. Land reclamation adds further pressure. Singapore, for instance, has increased its land area by roughly a quarter since the 1960s, largely by depositing imported sand along its coastline."
+      },
+      {
+        "label": "C",
+        "text": "It might be assumed that the world's deserts could easily meet this demand, but desert sand is of little use to the construction industry. Shaped for thousands of years by the wind, its grains have become smooth and round, and as a result they do not bind together well when mixed with cement. Builders need sand with rough, angular grains, which is found mainly in rivers, lakes, coastlines and the sea floor. This explains why even a country with abundant desert sand, such as the United Arab Emirates, has imported sand from Australia to complete some of its most ambitious building projects. Sand from the sea floor is suitable in shape, but it also has a drawback, since it contains salt that must be washed out before use; otherwise it can corrode the steel bars that are used to reinforce concrete."
+      },
+      {
+        "label": "D",
+        "text": "Removing sand from rivers and coasts has serious consequences for the environment, and these are often felt many kilometres away from the place where the digging actually took place. When sand is dredged from a riverbed, the river can become deeper and flow faster, which may erode its banks, damage bridges and lower the level of groundwater on which farmers depend. In the Mekong delta in Vietnam, scientists have linked large-scale extraction upstream to the sinking of the delta and to the intrusion of salt water into rice fields. Along coastlines, the loss of sand can leave beaches and the communities behind them more exposed to storms, while dredging the sea floor disturbs the habitats of fish and other marine life."
+      },
+      {
+        "label": "E",
+        "text": "Because sand is so valuable and the trade is so difficult to monitor, illegal extraction has become common in many parts of the world. In some countries, criminal groups known as sand mafias control the removal of sand from rivers and beaches, often at night, and those who try to report them have been threatened or attacked. Even where extraction is legal, governments often lack reliable information about how much sand is being removed, and international trade statistics are incomplete. Several researchers have pointed out that, despite its importance, sand receives far less attention from policymakers than other natural resources such as oil, timber or fish."
+      },
+      {
+        "label": "F",
+        "text": "There are, however, ways in which demand for natural sand could be reduced. One is to make use of the concrete from demolished buildings, which can be recycled and crushed so that it replaces some of the sand and gravel in new construction. Another is manufactured sand, produced by crushing rock in a controlled way so that the grains have the right shape and size; in India its use has grown rapidly as river sand has become scarce and expensive. Researchers are also experimenting with materials such as glass waste, ash from power stations and even plastic as partial substitutes. Some engineers argue that the most effective solution would be to design buildings that need less concrete in the first place, or to use alternatives such as timber where they are suitable."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_HEADINGS",
+      "startNumber": 14,
+      "endNumber": 19,
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii. There are more headings than paragraphs.",
+      "optionList": [
+        {
+          "key": "i",
+          "text": "A trade that operates outside the law"
+        },
+        {
+          "key": "ii",
+          "text": "Why one type of sand is unsuitable"
+        },
+        {
+          "key": "iii",
+          "text": "The damage caused by removing sand"
+        },
+        {
+          "key": "iv",
+          "text": "A material used on a remarkable scale"
+        },
+        {
+          "key": "v",
+          "text": "New regulations introduced by governments"
+        },
+        {
+          "key": "vi",
+          "text": "Possible ways of using less natural sand"
+        },
+        {
+          "key": "vii",
+          "text": "Construction as the driving force behind demand"
+        },
+        {
+          "key": "viii",
+          "text": "How sand is formed over time"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "Paragraph A",
+          "answer": "iv"
+        },
+        {
+          "number": 15,
+          "text": "Paragraph B",
+          "answer": "vii"
+        },
+        {
+          "number": 16,
+          "text": "Paragraph C",
+          "answer": "ii"
+        },
+        {
+          "number": 17,
+          "text": "Paragraph D",
+          "answer": "iii"
+        },
+        {
+          "number": 18,
+          "text": "Paragraph E",
+          "answer": "i"
+        },
+        {
+          "number": 19,
+          "text": "Paragraph F",
+          "answer": "vi"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 20,
+      "endNumber": 21,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It can reduce the amount of water available underground."
+        },
+        {
+          "key": "B",
+          "text": "It makes rivers shallower and slower."
+        },
+        {
+          "key": "C",
+          "text": "It may allow salt water to reach farmland."
+        },
+        {
+          "key": "D",
+          "text": "It increases the number of fish in coastal areas."
+        },
+        {
+          "key": "E",
+          "text": "It is the main cause of flooding in cities."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 20,
+          "text": "Which TWO effects of removing sand from rivers and coasts are mentioned in the passage?",
+          "answer": "A"
+        },
+        {
+          "number": 21,
+          "text": "Which TWO effects of removing sand from rivers and coasts are mentioned in the passage?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 22,
+      "endNumber": 23,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Sand is cheaper to transport than other resources."
+        },
+        {
+          "key": "B",
+          "text": "People who report illegal extraction have been put in danger."
+        },
+        {
+          "key": "C",
+          "text": "Most countries have banned the export of sand."
+        },
+        {
+          "key": "D",
+          "text": "Official figures on the sand trade are not complete."
+        },
+        {
+          "key": "E",
+          "text": "Illegal extraction happens only in a few countries."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 22,
+          "text": "Which TWO statements about the sand trade are made in the passage?",
+          "answer": "B"
+        },
+        {
+          "number": 23,
+          "text": "Which TWO statements about the sand trade are made in the passage?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 24,
+      "endNumber": 26,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 24,
+          "text": "Concrete from old buildings can be ________ and crushed to replace some sand in new construction.",
+          "answer": "recycled"
+        },
+        {
+          "number": 25,
+          "text": "Manufactured sand is made by crushing ________ so that the grains have the right shape.",
+          "answer": "rock"
+        },
+        {
+          "number": 26,
+          "text": "Some engineers suggest using ________ instead of concrete where suitable.",
+          "answer": "timber"
+        }
+      ]
+    }
+  ]
+}

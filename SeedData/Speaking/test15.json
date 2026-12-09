@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 15",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 15",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Olivia",
+    "part1": {
+      "topics": [
+        {
+          "name": "Weekends",
+          "intro": "Let's talk about weekends.",
+          "questions": [
+            "What do you usually do on weekends?",
+            "Do you prefer busy weekends or relaxing weekends? Why?",
+            "How were your weekends different when you were a child?",
+            "Is there anything you would like to do on weekends but don't have time for?"
+          ]
+        },
+        {
+          "name": "Clothes",
+          "intro": "Now let's talk about clothes.",
+          "questions": [
+            "What kind of clothes do you usually wear?",
+            "Do you spend a lot of time choosing what to wear?",
+            "Have your favorite clothes changed since you were a teenager?"
+          ]
+        },
+        {
+          "name": "Concentration",
+          "intro": "Let's move on to talk about concentration.",
+          "questions": [
+            "When do you find it hard to concentrate?",
+            "What do you do to help yourself focus?",
+            "Do you think it is easier to concentrate in the morning or in the evening? Why?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a goal you hope to achieve in the future.",
+      "points": [
+        "what the goal is",
+        "when you decided on this goal",
+        "what you are doing to achieve it"
+      ],
+      "ending": "and explain why this goal is important to you.",
+      "roundingOff": "Do you think you will achieve this goal soon?"
+    },
+    "part3": {
+      "theme": "ambition and success",
+      "questions": [
+        "Why do some people have more ambitious goals than others?",
+        "Is it important for children to set goals at school? Why or why not?",
+        "What does success mean to most people in your country?",
+        "Do you think people today put too much pressure on themselves to succeed?",
+        "Is it more important to earn a lot of money or to have a job you enjoy?",
+        "How have young people's ambitions changed compared with their parents' generation?",
+        "Should famous successful people be role models for young people?",
+        "Do you think technology will make it easier for people to reach their goals in the future?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

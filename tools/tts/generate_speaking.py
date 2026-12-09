@@ -57,7 +57,7 @@ def main() -> None:
 
     started = time.time()
     for i, c in enumerate(todo, 1):
-        samples, sr = kokoro().create(c["text"], voice=c["voice"], speed=SPEED, lang=LANG)
+        samples, sr = kokoro().create(c["text"], voice=c["voice"], speed=SPEED, lang=c.get("lang", LANG))
         if sr != SAMPLE_RATE:
             raise RuntimeError(f"Beklenmeyen örnekleme hızı: {sr}")
         audio = np.concatenate([samples.astype(np.float32), np.zeros(int(SAMPLE_RATE * TAIL), dtype=np.float32)])

@@ -150,9 +150,9 @@ namespace IELTS_Project.Controllers
 
             var passage = await _db.ExamPassages.AsNoTracking().FirstAsync(p => p.ExamTestId == attempt.ExamTestId);
 
-            var def = SpeakingSessionBuilder.ForAttempt(ParseTask(passage.ContentJson), attempt.Id);
+            var def = SpeakingSessionBuilder.ForAttempt(ParseTask(passage.ContentJson), attempt.Id, attempt.ExamTest.Title);
             var script = SpeakingSessionBuilder.Script(def);
-            script = script with { Clips = SpeakingClips.Existing(script, SpeakingSessionBuilder.ExaminerFor(attempt.Id).Kokoro, _env.WebRootPath) };
+            script = script with { Clips = SpeakingClips.Existing(script, SpeakingSessionBuilder.ExaminerFor(attempt.Id, attempt.ExamTest.Title).Kokoro, _env.WebRootPath) };
             MockLink.SetStep(ViewData, attempt, ExamSkill.Speaking);
             return View(new SpeakingTakeVm
             {
@@ -195,7 +195,7 @@ namespace IELTS_Project.Controllers
             }
 
             var passage = await _db.ExamPassages.AsNoTracking().FirstAsync(p => p.ExamTestId == attempt.ExamTestId, ct);
-            var session = SpeakingSessionBuilder.Build(ParseTask(passage.ContentJson), _config, attempt.Id);
+            var session = SpeakingSessionBuilder.Build(ParseTask(passage.ContentJson), _config, attempt.Id, attempt.ExamTest.Title);
 
             try
             {
@@ -323,13 +323,13 @@ namespace IELTS_Project.Controllers
             foreach (var p in passages)
             {
                 var task = ParseTask(p.ContentJson);
-                foreach (var ex in SpeakingSessionBuilder.Examiners)
+                foreach (var ex in SpeakingSessionBuilder.ExaminersFor(p.Title))
                 {
                     var script = SpeakingSessionBuilder.Script(task with { ExaminerName = ex.Name });
                     foreach (var text in SpeakingSessionBuilder.Segments(script).Select(t => t.Trim()))
                     {
                         var path = SpeakingClips.RelativePath(ex.Kokoro, text);
-                        if (seen.Add(path)) clips.Add(new { test = p.Title, voice = ex.Kokoro, text, path });
+                        if (seen.Add(path)) clips.Add(new { test = p.Title, voice = ex.Kokoro, lang = ex.Lang, text, path });
                     }
                 }
             }

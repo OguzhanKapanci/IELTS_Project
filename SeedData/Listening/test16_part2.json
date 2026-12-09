@@ -1,0 +1,352 @@
+{
+  "test": {
+    "title": "Listening Test 16",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "guide": {
+      "name": "Laura",
+      "voice": "af_heart",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 2,
+    "title": "A new city library",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test16/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a library manager talking to a group of visitors about a new city library. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "Good afternoon, everyone, and welcome to the new Harbor Street Library. My name's Laura, and I'm the manager here. Before we start the tour, I'd like to tell you a little about the building and the services we offer."
+    },
+    {
+      "s": "guide",
+      "text": "As some of you may know, the old library was in a building on Main Street that was almost a hundred years old. It was a lovely building, but it was far too small, and it wasn't accessible for people in wheelchairs. The city looked at several options, including extending it, but in the end they decided it would be cheaper to build a completely new library here, on the site of an old warehouse by the harbor.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "The building took just under two years to complete, and it opened in March. One thing we're particularly proud of is that it uses very little energy. The roof is covered in solar panels, and most of the light inside comes from these large windows, so we rarely need to switch on the lights during the day.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Now, I'm often asked how the library is being used. When we planned it, we expected that most visitors would come to borrow books, and of course many people do. But what has surprised us is how many people come to study or work here. On weekday mornings, almost every desk is taken, and many of those people are not students, but adults who work from home and want a quiet place away from distractions.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Membership is free for anyone who lives, works or studies in the city. To join, you just need to bring some proof of your address, like a utility bill, to the front desk. You used to need a photograph as well, but we've stopped asking for that, since your card is now linked to your phone.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "Let me tell you about some of the services we offer, apart from lending books."
+    },
+    {
+      "s": "guide",
+      "text": "The library has a large collection of digital material, including e-books, audiobooks and online newspapers, which members can access from home using their card number. We also lend some unusual items. You can borrow tools such as drills and ladders, for instance, and that service has been extremely popular. We're also hoping to start lending musical instruments next year, but we haven't found the funding for that yet.",
+      "q": [
+        15,
+        16
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "On the second floor, there's a children's area with story sessions every morning. And for teenagers, we have a space with computers and a recording studio, where young people can record music or podcasts. It's free to use, but it has to be booked in advance, because demand is very high."
+    },
+    {
+      "s": "guide",
+      "text": "We also run a range of free classes for adults. The most popular is our English conversation group for people who are learning the language, which meets twice a week. We also offer help with computers and smartphones, which is mainly attended by older people. There used to be a writing group as well, but unfortunately the volunteer who ran it has moved away."
+    },
+    {
+      "s": "guide",
+      "text": "Now, there are two things I'd particularly like to mention about the rules here. Firstly, unlike in the old library, food and drink are allowed in most areas of the building, apart from the special collections room. We felt it was unrealistic to ask people to spend several hours here without a coffee. And secondly, we've removed late fees. Many libraries have found that fines discourage people, especially families with lower incomes, from using the library at all, and since we got rid of them, the number of books returned has actually gone up.",
+      "q": [
+        17,
+        18
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Finally, a few words about the future. We're very keen to hear what people think of the library, so there's a short questionnaire on our website, and we'd be very grateful if you could fill it in. We're also looking for volunteers to help with a number of things, in particular reading with children who are finding it difficult, and helping to deliver books to people who can't leave their homes. Those are the areas where we most need help. If you're interested, please speak to me after the tour.",
+      "q": [
+        19,
+        20
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Right, let's start with the ground floor."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "layout": {
+        "title": "Harbor Street Library"
+      },
+      "questions": [
+        {
+          "number": 11,
+          "text": "Why was a new library built?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "The old building was badly damaged."
+            },
+            {
+              "key": "B",
+              "text": "Building a new library cost less than extending the old one."
+            },
+            {
+              "key": "C",
+              "text": "The city wanted to sell the building on Main Street."
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "What does the speaker say about the new building?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was finished ahead of schedule."
+            },
+            {
+              "key": "B",
+              "text": "It was designed by a local architect."
+            },
+            {
+              "key": "C",
+              "text": "It needs little artificial light during the day."
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "What has surprised the library staff?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "the number of adults who come to work there"
+            },
+            {
+              "key": "B",
+              "text": "the number of books that are borrowed"
+            },
+            {
+              "key": "C",
+              "text": "the number of students who visit in the evening"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "To become a member, people need to bring",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "proof of their address."
+            },
+            {
+              "key": "B",
+              "text": "a photograph."
+            },
+            {
+              "key": "C",
+              "text": "a letter from their employer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 15,
+      "endNumber": 16,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "musical instruments"
+        },
+        {
+          "key": "B",
+          "text": "tools"
+        },
+        {
+          "key": "C",
+          "text": "board games"
+        },
+        {
+          "key": "D",
+          "text": "digital material"
+        },
+        {
+          "key": "E",
+          "text": "laptops"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "text": "Which TWO things can members currently borrow, apart from books?",
+          "answer": "B"
+        },
+        {
+          "number": 16,
+          "text": "Which TWO things can members currently borrow, apart from books?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 17,
+      "endNumber": 18,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Food and drink are allowed in most areas."
+        },
+        {
+          "key": "B",
+          "text": "Visitors must leave their bags at the entrance."
+        },
+        {
+          "key": "C",
+          "text": "The building closes later on weekdays."
+        },
+        {
+          "key": "D",
+          "text": "There are no longer fines for late books."
+        },
+        {
+          "key": "E",
+          "text": "Members can borrow more books at one time."
+        }
+      ],
+      "questions": [
+        {
+          "number": 17,
+          "text": "Which TWO differences from the old library does the speaker mention?",
+          "answer": "A"
+        },
+        {
+          "number": 18,
+          "text": "Which TWO differences from the old library does the speaker mention?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 19,
+      "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "taking books to people at home"
+        },
+        {
+          "key": "B",
+          "text": "running the writing group"
+        },
+        {
+          "key": "C",
+          "text": "teaching computer skills"
+        },
+        {
+          "key": "D",
+          "text": "working at the front desk"
+        },
+        {
+          "key": "E",
+          "text": "helping children with reading"
+        }
+      ],
+      "questions": [
+        {
+          "number": 19,
+          "text": "Which TWO kinds of help does the library most need from volunteers?",
+          "answer": "A"
+        },
+        {
+          "number": 20,
+          "text": "Which TWO kinds of help does the library most need from volunteers?",
+          "answer": "E"
+        }
+      ]
+    }
+  ]
+}
