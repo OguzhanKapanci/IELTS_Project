@@ -811,6 +811,19 @@ button {
     margin: 0 auto;
 }
 
+/* Dar ekranda harita küçülüp yazılar okunmaz olmasın: okunur boyutta kalır, yana kaydırılır */
+@media (max-width: 600px) {
+    .q-map {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .q-map img {
+        width: 560px;
+        max-width: none;
+    }
+}
+
 .q-box {
     margin: 0 0 1.25rem;
     padding: 1rem 1.25rem;

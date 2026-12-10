@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" width="700" height="470" font-family="Work Sans, Arial, sans-serif">
+  <title>Cedar Lake Park</title>
+  <rect x="1" y="1" width="698" height="468" fill="#fffcf8" stroke="#1e180d" stroke-width="2"/>
+
+  <!-- Woods (top left) -->
+  <rect x="14" y="14" width="236" height="200" rx="18" fill="#e6ead2"/>
+  <g fill="#b9c39a" stroke="#7f8a5e" stroke-width="1">
+    <circle cx="40" cy="40" r="11"/><circle cx="75" cy="32" r="10"/><circle cx="112" cy="44" r="11"/>
+    <circle cx="150" cy="30" r="10"/><circle cx="190" cy="40" r="11"/><circle cx="228" cy="32" r="9"/>
+    <circle cx="35" cy="85" r="10"/><circle cx="70" cy="110" r="11"/><circle cx="110" cy="90" r="10"/>
+    <circle cx="150" cy="75" r="10"/><circle cx="40" cy="150" r="11"/><circle cx="85" cy="160" r="10"/>
+    <circle cx="120" cy="135" r="10"/><circle cx="35" cy="195" r="9"/><circle cx="215" cy="85" r="9"/>
+    <circle cx="125" cy="190" r="9"/>
+  </g>
+  <text x="70" y="62" font-size="15" font-style="italic" fill="#5c6440">Woods</text>
+
+  <!-- Marsh (top right) -->
+  <rect x="588" y="18" width="96" height="150" rx="16" fill="#e3ebe4"/>
+  <g stroke="#7f9a8a" stroke-width="1.3">
+    <path d="M605 60 v-10 M611 60 v-14 M617 60 v-9"/><path d="M640 95 v-10 M646 95 v-14 M652 95 v-9"/>
+    <path d="M610 140 v-10 M616 140 v-14 M622 140 v-9"/><path d="M655 150 v-10 M661 150 v-14 M667 150 v-9"/>
+  </g>
+  <text x="612" y="40" font-size="14" font-style="italic" fill="#4f6a5c">Marsh</text>
+
+  <!-- Wildflower area tint (south east) -->
+  <rect x="470" y="330" width="214" height="88" rx="14" fill="#f6ead8"/>
+
+  <!-- Mill Creek -->
+  <path d="M400 0 C392 30, 410 55, 400 80 S392 115, 400 135" fill="none" stroke="#9cc3cc" stroke-width="10"/>
+  <text x="352" y="22" font-size="13" font-style="italic" fill="#3f6f7a" text-anchor="end">Mill Creek</text>
+
+  <!-- Lake -->
+  <ellipse cx="400" cy="215" rx="140" ry="85" fill="#cfe3e8" stroke="#7fa9b3" stroke-width="2"/>
+  <text x="400" y="222" font-size="20" font-style="italic" fill="#3f6f7a" text-anchor="middle">Cedar Lake</text>
+
+  <!-- Path around the lake -->
+  <ellipse cx="400" cy="215" rx="205" ry="140" fill="none" stroke="#bd8274" stroke-width="5" stroke-dasharray="10 6"/>
+  <!-- Footbridge -->
+  <rect x="384" y="67" width="32" height="16" fill="#dfbd9c" stroke="#1e180d" stroke-width="1.5"/>
+  <text x="400" y="104" font-size="11" fill="#1e180d" text-anchor="middle">footbridge</text>
+
+  <!-- Road and entrance -->
+  <rect x="14" y="428" width="672" height="28" fill="#ece4d6"/>
+  <text x="560" y="447" font-size="13" fill="#1e180d">Lake Road</text>
+  <path d="M210 456 V390 H345" fill="none" stroke="#c9b9a0" stroke-width="12"/>
+  <path d="M201 468 L210 456 L219 468 Z" fill="#1e180d"/>
+  <text x="228" y="448" font-size="12" font-weight="600" fill="#1e180d">Main entrance</text>
+
+  <!-- Parking lot -->
+  <rect x="34" y="340" width="158" height="78" fill="#f1ece4" stroke="#1e180d" stroke-width="1.5"/>
+  <g stroke="#b8ab96" stroke-width="1.2"><path d="M60 340 v22 M86 340 v22 M112 340 v22 M138 340 v22 M164 340 v22 M60 418 v-22 M86 418 v-22 M112 418 v-22 M138 418 v-22 M164 418 v-22"/></g>
+  <text x="113" y="384" font-size="13" font-weight="600" fill="#1e180d" text-anchor="middle">Parking lot</text>
+
+  <!-- Small building near parking (A) -->
+  <rect x="232" y="401" width="30" height="22" fill="#ffffff" stroke="#1e180d" stroke-width="1.5"/>
+
+  <!-- Visitor center -->
+  <path d="M400 355 V368" stroke="#bd8274" stroke-width="5"/>
+  <rect x="345" y="368" width="110" height="44" fill="#ffffff" stroke="#1e180d" stroke-width="2"/>
+  <text x="400" y="387" font-size="13" font-weight="600" fill="#1e180d" text-anchor="middle">Visitor Center</text>
+  <text x="400" y="403" font-size="11" fill="#1e180d" text-anchor="middle">(You are here)</text>
+
+  <!-- Old mill on the west shore (B) -->
+  <rect x="224" y="226" width="22" height="18" fill="#ffffff" stroke="#1e180d" stroke-width="1.2"/>
+
+  <!-- Compass -->
+  <g transform="translate(655 225)">
+    <circle r="17" fill="#fffcf8" stroke="#1e180d" stroke-width="1.2"/>
+    <path d="M0 -13 L5 4 L0 0 L-5 4 Z" fill="#1e180d"/>
+    <text y="-20" font-size="12" font-weight="700" text-anchor="middle" fill="#1e180d">N</text>
+  </g>
+
+  <!-- Letter markers -->
+  <g font-size="15" font-weight="700" text-anchor="middle" fill="#1e180d">
+    <g transform="translate(284 410)"><circle r="13" fill="#fffcf8" stroke="#1e180d" stroke-width="2"/><text y="5">A</text></g>
+    <g transform="translate(235 212)"><circle r="13" fill="#fffcf8" stroke="#1e180d" stroke-width="2"/><text y="5">B</text></g>
+    <g transform="translate(165 172)"><circle r="13" fill="#fffcf8" stroke="#1e180d" stroke-width="2"/><text y="5">C</text></g>
+    <g transform="translate(362 46)"><circle r="13" fill="#fffcf8" stroke="#1e180d" stroke-width="2"/><text y="5">D</text></g>
+    <g transform="translate(440 46)"><circle r="13" fill="#fffcf8" stroke="#1e180d" stroke-width="2"/><text y="5">E</text></g>
+    <g transform="translate(400 320)"><circle r="13" fill="#fffcf8" stroke="#1e180d" stroke-width="2"/><text y="5">F</text></g>
+    <g transform="translate(585 378)"><circle r="13" fill="#fffcf8" stroke="#1e180d" stroke-width="2"/><text y="5">G</text></g>
+    <g transform="translate(615 120)"><circle r="13" fill="#fffcf8" stroke="#1e180d" stroke-width="2"/><text y="5">H</text></g>
+  </g>
+</svg>

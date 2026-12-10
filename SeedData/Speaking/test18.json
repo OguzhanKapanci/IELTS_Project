@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 18",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 18",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Olivia",
+    "part1": {
+      "topics": [
+        {
+          "name": "Where you live",
+          "intro": "Let's talk about where you live. Do you live in a house or an apartment?",
+          "questions": [
+            "What do you like most about the area you live in?",
+            "Is there anything you would like to change about your neighborhood?",
+            "Do you think you will live there for a long time? Why or why not?"
+          ]
+        },
+        {
+          "name": "Breakfast",
+          "intro": "Now let's talk about breakfast.",
+          "questions": [
+            "What do you usually have for breakfast?",
+            "Is breakfast an important meal in your country?",
+            "Did you eat the same kind of breakfast when you were a child?",
+            "Do you prefer to have breakfast at home or in a café? Why?"
+          ]
+        },
+        {
+          "name": "Letters and messages",
+          "intro": "Let's move on to talk about letters and messages.",
+          "questions": [
+            "When did you last write a letter by hand?",
+            "Do you prefer to send text messages or make phone calls? Why?",
+            "Do you think people will still write letters in the future?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a journey you made that took longer than you expected.",
+      "points": [
+        "where you were going",
+        "how you traveled",
+        "why it took so long"
+      ],
+      "ending": "and explain how you felt about the journey.",
+      "roundingOff": "Do you usually plan your journeys carefully?"
+    },
+    "part3": {
+      "theme": "transport and the future of travel",
+      "questions": [
+        "What are the most common ways of getting around in your country?",
+        "Why do some people prefer to drive rather than use public transport?",
+        "How has the way people travel changed compared with fifty years ago?",
+        "What can governments do to reduce traffic in big cities?",
+        "Should drivers have to pay to enter city centers? Why or why not?",
+        "Do you think long journeys are less stressful than they used to be?",
+        "How might technology such as self-driving cars change the way we travel?",
+        "In the future, do you think people will travel more or less than they do now?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

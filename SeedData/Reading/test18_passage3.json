@@ -1,0 +1,255 @@
+{
+  "test": {
+    "title": "Academic Reading Test 18",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Is Nostalgia Good for Us?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "In 1688, a Swiss medical student named Johannes Hofer invented the word 'nostalgia', combining the Greek words for 'homecoming' and 'pain', to describe a disease he had observed among Swiss soldiers serving abroad. Its symptoms, he reported, included sadness, loss of appetite, fever and, in severe cases, death. For the next two centuries, doctors treated it as a genuine and potentially dangerous illness. Physicians disagreed about its cause: some blamed the constant ringing of cowbells in the Alps, which they believed damaged the brain, while others concluded that the soldiers were simply weak. By the twentieth century nostalgia was no longer considered a physical disease, but psychologists continued to regard it with suspicion, as a form of depression or as a sign that a person was unable to cope with the present."
+      },
+      {
+        "label": "",
+        "text": "That view has changed dramatically over the past twenty years, largely as a result of research by the psychologist Constantine Sedikides and his colleagues at the University of Southampton. In a series of studies, they asked people to write about a nostalgic memory and then compared their mood and attitudes with those of people who had written about an ordinary event from their past. Again and again, the nostalgic group reported feeling more loved, more confident and more optimistic about the future. Nostalgic memories, it turned out, rarely focus on the self alone. They usually involve close relationships and important occasions such as family celebrations. Although they often contain a note of sadness, the overall feeling they produce is positive."
+      },
+      {
+        "label": "",
+        "text": "Further research has suggested that nostalgia may serve a practical purpose. People tend to become nostalgic when they are lonely, anxious or uncertain about the meaning of their lives, and recalling the past appears to counteract these feelings. In one experiment, participants who were made to feel lonely, by being told that they had scored highly on a test of loneliness, subsequently reported more nostalgia. Those who were more nostalgic also felt greater social support. Other studies found that people sitting in a cold room were more likely to have nostalgic thoughts, and that having such thoughts made them feel physically warmer. If confirmed, this finding would suggest a surprisingly close connection between emotional and bodily comfort."
+      },
+      {
+        "label": "",
+        "text": "I find much of this evidence persuasive, but I am less convinced by some of the claims made on nostalgia's behalf. Many of the studies depend on asking university students to write about their memories in a laboratory, which is hardly the way most people experience nostalgia in everyday life. Moreover, the effects measured are often small and short-lived. It is one thing to show that a nostalgic writing exercise makes someone feel slightly more positive for a few minutes; it is quite another to claim, as some popular articles have done, that nostalgia is a cure for depression. The researchers themselves have generally been careful to avoid such exaggeration, but their findings have not always been reported with the same care."
+      },
+      {
+        "label": "",
+        "text": "There is also a darker side to nostalgia that deserves attention. The past that people long for is frequently one that never existed in quite the form they remember. Memory is selective, and people tend to forget the boredom and hardship of earlier times while recalling their pleasures. This is harmless enough when it concerns a childhood holiday, but collective nostalgia for a supposedly better era, a time when communities were closer, streets were safer or the nation was more powerful, can become a powerful political tool. Surveys in several European countries have found that people who believe their society was better in the past are more likely to hold negative attitudes towards immigrants. It is not clear, however, whether nostalgia causes these attitudes or simply accompanies them."
+      },
+      {
+        "label": "",
+        "text": "Businesses, too, have learned to exploit the feeling. Advertisers have long used images of the past to sell products. Research by the marketing scholar Jannine Lasaleta and her colleagues suggests why this may work. In a series of experiments, people who had been made to feel nostalgic were willing to pay more for a range of items, apparently because feeling connected to others made money seem less important. Food companies relaunch sweets that were discontinued decades ago, and film studios produce endless remakes of the films their audiences watched as children. Record companies even sell vinyl albums to young listeners who grew up with digital music and have no memories of the format at all. This is sometimes described as nostalgia for a past one never experienced."
+      },
+      {
+        "label": "",
+        "text": "None of this means that nostalgia should be avoided. Looking back on cherished memories is a normal part of human experience, and it seems likely that, for most people, it does more good than harm. What matters, perhaps, is how it is used. Some psychologists now distinguish between nostalgia that helps people draw strength from the past in order to face the future, and nostalgia that encourages them to withdraw from the present altogether. The first may be worth cultivating: some care homes already use music and old photographs to help residents with dementia recall their earlier lives, with encouraging results. The second, like the homesickness of Hofer's soldiers, may be a sign that something in a person's present life needs attention."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 27,
+      "endNumber": 31,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "Many nostalgia studies take place in conditions unlike those of everyday life.",
+          "answer": "YES"
+        },
+        {
+          "number": 28,
+          "text": "The effects reported in nostalgia research are usually large and long-lasting.",
+          "answer": "NO"
+        },
+        {
+          "number": 29,
+          "text": "Researchers such as Sedikides have overstated the importance of their results.",
+          "answer": "NO"
+        },
+        {
+          "number": 30,
+          "text": "Nostalgia for an imagined past can be used for political purposes.",
+          "answer": "YES"
+        },
+        {
+          "number": 31,
+          "text": "Nostalgia for a past that people never experienced is likely to become more common.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 32,
+      "endNumber": 35,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
+          "text": "What does the writer say about early views of nostalgia?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was believed to affect only soldiers."
+            },
+            {
+              "key": "B",
+              "text": "Doctors did not agree about what caused it."
+            },
+            {
+              "key": "C",
+              "text": "It was rarely treated as a serious condition."
+            },
+            {
+              "key": "D",
+              "text": "It was regarded as a type of depression from the start."
+            }
+          ]
+        },
+        {
+          "number": 33,
+          "text": "What did the studies by Sedikides show about nostalgic memories?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "They mostly concern personal achievements."
+            },
+            {
+              "key": "B",
+              "text": "They are less accurate than ordinary memories."
+            },
+            {
+              "key": "C",
+              "text": "They usually involve other people."
+            },
+            {
+              "key": "D",
+              "text": "They tend to leave people feeling sad."
+            }
+          ]
+        },
+        {
+          "number": 34,
+          "text": "The writer mentions the experiment with a cold room as an example of",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "a link between feelings and physical sensations."
+            },
+            {
+              "key": "B",
+              "text": "a weakness in the way the research was designed."
+            },
+            {
+              "key": "C",
+              "text": "a method used to make participants feel lonely."
+            },
+            {
+              "key": "D",
+              "text": "the uncomfortable conditions of laboratory studies."
+            }
+          ]
+        },
+        {
+          "number": 35,
+          "text": "Why does the writer mention vinyl albums in the sixth paragraph?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "to show that the music industry has recovered"
+            },
+            {
+              "key": "B",
+              "text": "to suggest that young people prefer older technology"
+            },
+            {
+              "key": "C",
+              "text": "to criticise the prices charged by record companies"
+            },
+            {
+              "key": "D",
+              "text": "to show that nostalgia does not depend on personal memories"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Complete each sentence with the correct ending, A–G, below. Write the correct letter, A–G.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "was first used to describe an illness."
+        },
+        {
+          "key": "B",
+          "text": "tend to experience more nostalgia."
+        },
+        {
+          "key": "C",
+          "text": "have sometimes exaggerated its benefits."
+        },
+        {
+          "key": "D",
+          "text": "were prepared to spend more money."
+        },
+        {
+          "key": "E",
+          "text": "use reminders of the past to help the people they care for."
+        },
+        {
+          "key": "F",
+          "text": "has been shown to cure depression in the long term."
+        },
+        {
+          "key": "G",
+          "text": "were less interested in buying new products."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "Hofer's term 'nostalgia'",
+          "answer": "A"
+        },
+        {
+          "number": 37,
+          "text": "People who feel lonely",
+          "answer": "B"
+        },
+        {
+          "number": 38,
+          "text": "Popular articles about nostalgia",
+          "answer": "C"
+        },
+        {
+          "number": 39,
+          "text": "Participants who felt nostalgic in Lasaleta's experiments",
+          "answer": "D"
+        },
+        {
+          "number": 40,
+          "text": "Some care homes",
+          "answer": "E"
+        }
+      ]
+    }
+  ]
+}

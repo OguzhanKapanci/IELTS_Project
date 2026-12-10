@@ -1,0 +1,177 @@
+{
+  "test": {
+    "title": "Academic Reading Test 18",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Seeing Clearly: A Short History of Spectacles",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "For most of human history, people whose eyesight weakened with age had little choice but to accept it. The condition now known as presbyopia, in which the lens of the eye gradually loses its ability to focus on nearby objects, typically begins in a person's forties. In the ancient world it could bring an early end to the working life of a scribe, a weaver or a jeweller. Some help was available. The Roman writer Seneca is said to have read small letters by looking at them through a glass globe filled with water, and polished crystals were occasionally used to enlarge images. Yet none of these devices could be worn, and for many centuries the idea of correcting vision with lenses held in front of the eyes does not seem to have occurred to anyone."
+      },
+      {
+        "label": "",
+        "text": "The first important step came from the Arab scholar Ibn al-Haytham, who completed his Book of Optics in about 1021. Rejecting the ancient Greek belief that the eye sends out rays which touch the objects it sees, he argued that vision occurs when light reflected from objects enters the eye. He also described in considerable detail how curved pieces of glass bend light. His work was translated into Latin around 1200 and was studied by many European scholars. Among them was the English friar Roger Bacon, who suggested in the 1260s that a segment of a glass sphere laid on a page would make the letters appear larger and could therefore be useful to older people with weak eyes."
+      },
+      {
+        "label": "",
+        "text": "Wearable spectacles appeared in northern Italy towards the end of the thirteenth century, although the name of their inventor has been lost. The earliest clear reference comes from a sermon given in Florence in 1306 by a monk called Giordano da Pisa. He told his audience that it was not yet twenty years since the art of making eyeglasses had been discovered, and that he himself had spoken to the man who first made them. His remark suggests that the invention can be dated to the 1280s, although no surviving document records the event itself. The craft seems to have developed among the glassmakers of Venice, whose guild issued rules in 1300 forbidding its members to pass off ordinary glass as more valuable rock crystal when making what were described as 'reading discs'."
+      },
+      {
+        "label": "",
+        "text": "These early spectacles were very different from those worn today. They consisted of two convex lenses, each set in a round frame of bone, metal or leather, joined by a rivet above the nose. The wearer therefore had to hold them in place by hand or balance them carefully on the face. Because they enlarged nearby objects, they helped only people who were long-sighted. Those who could not see distant objects clearly had to wait until the middle of the fifteenth century, when concave lenses, which correct short sight, began to be produced. Pope Leo X, who was famously short-sighted, is shown holding such a lens in a portrait painted by Raphael in about 1517."
+      },
+      {
+        "label": "",
+        "text": "The invention of printing in the fifteenth century greatly increased demand. As cheap books spread across Europe, more people learned to read and many of them discovered that their eyes were not good enough to do so comfortably. Spectacle-making became an established trade in cities such as Nuremberg, where craftsmen produced large numbers of inexpensive glasses that were carried from town to town by travelling salesmen. Buyers generally chose a pair simply by trying on several until they found one that seemed to help, since there was as yet no scientific method of measuring a person's eyesight."
+      },
+      {
+        "label": "",
+        "text": "Keeping spectacles on the face remained a problem for centuries. Some wearers tied them on with ribbons that looped around the ears, while others used frames that gripped the nose so tightly that they were painful to wear for long. Rigid side-pieces that rested on the ears were advertised by a London optician, Edward Scarlett, in the 1720s, and over the following decades they gradually became standard. Later in the same century, the American statesman Benjamin Franklin, who was tired of constantly switching between two pairs of glasses, had the lenses of each pair cut in half and fitted together in a single frame, creating what are now called bifocals. He may not have been the first person to think of the idea, but his enthusiasm for it certainly helped to make it popular."
+      },
+      {
+        "label": "",
+        "text": "The nineteenth century brought a more scientific approach. In 1825 the British astronomer George Airy designed lenses to correct his own astigmatism, a condition in which the surface of the eye is unevenly curved. In 1862 the Dutch eye doctor Herman Snellen published his famous chart of letters in decreasing sizes, which allowed eyesight to be measured accurately for the first time. During the twentieth century, plastic lenses, which were lighter and less likely to break, gradually replaced glass, and contact lenses offered an alternative to frames altogether. Even so, the basic principle behind the spectacles worn by Giordano's contemporaries has hardly changed. Meanwhile, international health organisations estimate that around a billion people still live with poor vision simply because they cannot obtain a suitable pair of glasses."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 7,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "Presbyopia usually begins when people are in their forties.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 2,
+          "text": "Seneca invented a device for making written text look larger.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 3,
+          "text": "Ibn al-Haytham accepted the Greek explanation of how the eye sees.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 4,
+          "text": "Roger Bacon used a glass lens to help him read in old age.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 5,
+          "text": "Giordano da Pisa said he had met the first maker of eyeglasses.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 6,
+          "text": "Most early spectacle frames were made of metal.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 7,
+          "text": "The earliest spectacles could correct short sight.",
+          "answer": "FALSE"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 8,
+      "endNumber": 13,
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "Later developments in spectacles",
+        "lines": [
+          {
+            "h": "Fifteenth century"
+          },
+          {
+            "q": 8
+          },
+          {
+            "q": 9
+          },
+          {
+            "t": "glasses were sold cheaply by travelling salesmen"
+          },
+          {
+            "h": "Eighteenth century"
+          },
+          {
+            "q": 10
+          },
+          {
+            "q": 11
+          },
+          {
+            "h": "Nineteenth and twentieth centuries"
+          },
+          {
+            "t": "Airy corrected his own astigmatism"
+          },
+          {
+            "q": 12
+          },
+          {
+            "q": 13
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 8,
+          "text": "lenses with a ________ shape were made for people with short sight",
+          "answer": "concave"
+        },
+        {
+          "number": 9,
+          "text": "the spread of ________ led to many more people needing glasses",
+          "answer": "printing"
+        },
+        {
+          "number": 10,
+          "text": "Scarlett advertised side-pieces that rested on the ________",
+          "answer": "ears"
+        },
+        {
+          "number": 11,
+          "text": "Franklin had lenses cut in ________ to make bifocals",
+          "answer": "half"
+        },
+        {
+          "number": 12,
+          "text": "Snellen's ________ made it possible to measure eyesight accurately",
+          "answer": "chart"
+        },
+        {
+          "number": 13,
+          "text": "lenses made of ________ were lighter and broke less easily",
+          "answer": "plastic"
+        }
+      ]
+    }
+  ]
+}

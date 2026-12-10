@@ -1,0 +1,386 @@
+{
+  "test": {
+    "title": "Listening Test 18",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "leah": {
+      "name": "Leah",
+      "voice": "af_bella",
+      "lang": "en-us"
+    },
+    "marcus": {
+      "name": "Marcus",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 3,
+    "title": "A project on food waste",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test18/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two students, Leah and Marcus, discussing a project on food waste in their university's dining halls. First, you have some time to look at questions 21 to 26."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 26."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "leah",
+      "text": "So, Marcus, we need to get the report finished by next week. Shall we go through what we've got?"
+    },
+    {
+      "s": "marcus",
+      "text": "Sure. I was thinking we should start the introduction by explaining why we chose the topic. Our tutor gave us a list of suggestions, but food waste wasn't actually on it, was it?"
+    },
+    {
+      "s": "leah",
+      "text": "No. It was really because of my job. When I started working in the dining hall last year, I couldn't believe how much food was thrown away at the end of every meal. That's what got me interested.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "marcus",
+      "text": "Right, and there wasn't much published research on universities specifically, so we can say we're filling a gap."
+    },
+    {
+      "s": "leah",
+      "text": "Then the methods section. We should explain why we weighed the plates instead of photographing them."
+    },
+    {
+      "s": "marcus",
+      "text": "Yes. Photographs seemed like a good idea at first, but it took far too long to analyze them. Weighing what was left on every plate as it came back to the kitchen was much quicker, and more accurate too. And we used the questionnaire separately, to find out students' attitudes.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "leah",
+      "text": "So, the results. What surprised me most was the vegetables. I really expected them to be the biggest category, because everyone says students don't eat their greens."
+    },
+    {
+      "s": "marcus",
+      "text": "But they came in well below bread and pasta. I was surprised too. The amount of bread was more or less what I expected, though.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "leah",
+      "text": "And the questionnaire. We got over two hundred replies, so the numbers aren't a problem. The interesting thing was that so many students said they didn't see food waste as a serious issue at all."
+    },
+    {
+      "s": "marcus",
+      "text": "Over half of them, wasn't it? Even though most of them said they cared about the environment. We should definitely discuss that.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "leah",
+      "text": "So what do you think is the main reason for all this waste? Some students complained about the quality of the food."
+    },
+    {
+      "s": "marcus",
+      "text": "A few did, but I don't think that's it. The food's mostly fine. I think the real problem is that the portions are simply too big. The staff put the same amount on every plate, whether you're a big football player or someone who just wants a snack.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "leah",
+      "text": "Maybe. Though I also think people take more dishes than they need, because it's all included in the meal plan."
+    },
+    {
+      "s": "marcus",
+      "text": "That's true, but the plate weights suggest it's mainly portion size."
+    },
+    {
+      "s": "leah",
+      "text": "OK. And then the next step. I don't think we need to repeat the measurements, we've got enough data. But it would be good to talk to the catering manager before we make our recommendations, to see what's realistic.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "marcus",
+      "text": "Agreed. I'll email her today and ask for a meeting."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 27 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "leah",
+      "text": "Now, the possible solutions. Let's go through them one by one. First, getting rid of trays."
+    },
+    {
+      "s": "marcus",
+      "text": "The idea being that if you can only carry one plate, you take less food. I know it's worked at other universities, but it's actually been done here already. North Hall tried it two years ago, and apparently students hated it, so they brought the trays back.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "leah",
+      "text": "Oh, I didn't know that. OK, what about the app that lets students buy leftover meals cheaply at the end of the day?"
+    },
+    {
+      "s": "marcus",
+      "text": "I think that one would go down really well. In the questionnaire, lots of students said they'd use something like that, especially near the end of the semester when they've got no money.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "leah",
+      "text": "Then there's the composting machine, which turns food waste into fertilizer for the university gardens."
+    },
+    {
+      "s": "marcus",
+      "text": "It's a lovely idea, but have you seen the price? The kind of machine the dining halls would need costs more than the whole sustainability budget for a year. I can't see it happening.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "leah",
+      "text": "No. And finally, posters in the dining halls showing how much food is wasted each week."
+    },
+    {
+      "s": "marcus",
+      "text": "They're cheap, which is good, but the problem is we'd never really know if they were working. Waste goes up and down anyway, depending on the menu, so it would be almost impossible to tell what effect the posters had.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "leah",
+      "text": "Good point. OK, let's write that up and then look at the conclusion."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 26,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 21,
+          "text": "Why did the students choose food waste as their topic?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was suggested by their tutor."
+            },
+            {
+              "key": "B",
+              "text": "Leah had noticed the problem at work."
+            },
+            {
+              "key": "C",
+              "text": "There was a lot of research available on it."
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "How did the students measure the amount of food wasted?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "by weighing the food left on plates"
+            },
+            {
+              "key": "B",
+              "text": "by taking photographs of the plates"
+            },
+            {
+              "key": "C",
+              "text": "by asking students in a questionnaire"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "What surprised the students about their results?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "the large amount of bread that was wasted"
+            },
+            {
+              "key": "B",
+              "text": "the amount of pasta that was eaten"
+            },
+            {
+              "key": "C",
+              "text": "the small amount of vegetables that was wasted"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "What did the questionnaire show?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Too few students had replied to it."
+            },
+            {
+              "key": "B",
+              "text": "Many students did not think food waste mattered."
+            },
+            {
+              "key": "C",
+              "text": "Most students were not interested in the environment."
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "According to Marcus, what is the main cause of food waste?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "The portions are too large."
+            },
+            {
+              "key": "B",
+              "text": "The food is of poor quality."
+            },
+            {
+              "key": "C",
+              "text": "Students take too many dishes."
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "text": "What will the students do next?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "repeat their measurements"
+            },
+            {
+              "key": "B",
+              "text": "send a second questionnaire"
+            },
+            {
+              "key": "C",
+              "text": "speak to the catering manager"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "What do the students say about each of the following possible solutions? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.",
+      "layout": {
+        "boxTitle": "Comments",
+        "title": "Possible solutions"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "would cost too much"
+        },
+        {
+          "key": "B",
+          "text": "has already been tried at the university"
+        },
+        {
+          "key": "C",
+          "text": "would be popular with students"
+        },
+        {
+          "key": "D",
+          "text": "would be difficult to evaluate"
+        },
+        {
+          "key": "E",
+          "text": "should be tested in one hall first"
+        },
+        {
+          "key": "F",
+          "text": "would need the support of kitchen staff"
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "text": "removing trays",
+          "answer": "B"
+        },
+        {
+          "number": 28,
+          "text": "an app for buying leftover meals",
+          "answer": "C"
+        },
+        {
+          "number": 29,
+          "text": "a composting machine",
+          "answer": "A"
+        },
+        {
+          "number": 30,
+          "text": "posters about food waste",
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}
