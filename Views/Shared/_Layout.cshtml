@@ -42,6 +42,13 @@
                     Menü
                 </button>
 
+                @{
+                    // Planlar menüde: giriş yapmayan ve ücretsiz plandaki kullanıcıya görünür; ücretli üyede hesap menüsünde kalır
+                    var signedIn = SignInManager.IsSignedIn(User);
+                    var currentUser = signedIn ? await UserManager.GetUserAsync(User) : null;
+                    var showPlans = currentUser == null
+                        || IELTS_Project.Services.MembershipService.PlanOf(currentUser, DateTime.UtcNow).Rules.Plan == MembershipPlan.Free;
+                }
                 <div class="nav-collapse" id="navCollapse">
                     <ul class="nav-links">
                         <li><a class="@Active("Listening")" asp-controller="Listening" asp-action="Index">Listening</a></li>
@@ -49,24 +56,34 @@
                         <li><a class="@Active("Writing")" asp-controller="Writing" asp-action="Index">Writing</a></li>
                         <li><a class="@Active("Speaking")" asp-controller="Speaking" asp-action="Index">Speaking</a></li>
                         <li><a class="@Active("Mock")" asp-controller="Mock" asp-action="Index">Tam deneme</a></li>
-                        <li><a class="@Active("Plans")" asp-controller="Plans" asp-action="Index">Planlar</a></li>
-                        @if (SignInManager.IsSignedIn(User))
+                        @if (signedIn)
                         {
                             <li><a class="@Active("Progress")" asp-controller="Progress" asp-action="Index">İlerlemem</a></li>
                             <li><a class="@Active("Vocabulary")" asp-controller="Vocabulary" asp-action="Index">Kelimelerim</a></li>
                         }
+                        @if (showPlans)
+                        {
+                            <li><a class="@Active("Plans")" asp-controller="Plans" asp-action="Index">Planlar</a></li>
+                        }
                     </ul>
 
                     <div class="nav-user">
-                        @if (SignInManager.IsSignedIn(User))
+                        @if (signedIn)
                         {
-                            var currentUser = await UserManager.GetUserAsync(User);
                             var displayName = string.IsNullOrWhiteSpace(currentUser?.FullName) ? User.Identity?.Name : currentUser!.FullName;
-                            <span class="nav-hello">Merhaba, @displayName</span>
-
-                            <form asp-controller="Account" asp-action="Logout" method="post">
-                                <button type="submit" class="btn-line btn-logout">Çıkış yap</button>
-                            </form>
+                            @* Hesap menüsü: ad, paketler ve çıkış tek düğmede toplanır *@
+                            <details class="nav-account">
+                                <summary class="nav-account-btn">
+                                    <span class="nav-account-name">@displayName</span>
+                                    <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
+                                </summary>
+                                <div class="nav-account-menu">
+                                    <a class="@Active("Plans")" asp-controller="Plans" asp-action="Index">Paketler</a>
+                                    <form asp-controller="Account" asp-action="Logout" method="post">
+                                        <button type="submit" class="nav-account-logout">Çıkış yap</button>
+                                    </form>
+                                </div>
+                            </details>
                         }
                         else
                         {

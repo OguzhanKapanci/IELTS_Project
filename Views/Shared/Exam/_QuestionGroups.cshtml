@@ -62,6 +62,16 @@
             var hasTable = layout?.Table is { Rows.Count: > 0 };
         }
 
+        @if (!string.IsNullOrEmpty(layout?.Image))
+        {
+            @* Harita / plan soruları: görsel soruların üstünde durur, büyütmek için yeni sekmede açılır *@
+            <figure class="q-map">
+                <a href="@layout.Image" target="_blank" rel="noopener">
+                    <img src="@layout.Image" alt="@(layout.ImageAlt ?? layout.Title ?? "Map")" loading="lazy" />
+                </a>
+            </figure>
+        }
+
         @if (hasNotes)
         {
             @* Not kağıdı: başlıklı kutu, ara başlıklar, soru olmayan maddeler ve boşluklu satırlar *@

@@ -1,0 +1,707 @@
+/* =========================================================
+   IELTS rehberi: uzun, okunaklı bir sayfa.
+   Solda sabit içindekiler, sağda tek sütun metin.
+   Önemli yerler iki kutuyla öne çıkar:
+   "Dikkat" (kil çizgili) ve "Bu sitede" (krem, çift çerçeve).
+   ========================================================= */
+
+.g-page {
+    padding-bottom: 5rem;
+}
+
+/* ---------- Başlık ---------- */
+.g-hero {
+    padding: 4rem 0 3rem;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 3rem;
+}
+
+.g-hero h1 {
+    font-size: clamp(2.25rem, 5vw, 3.5rem);
+    line-height: 1.05;
+    margin: 0 0 1.25rem;
+    max-width: 18ch;
+}
+
+.g-hero-lead {
+    font-size: 1.1875rem;
+    line-height: 1.65;
+    color: var(--ink-soft);
+    max-width: 44rem;
+    margin: 0;
+}
+
+/* ---------- Düzen ---------- */
+.g-layout {
+    display: grid;
+    grid-template-columns: 13rem minmax(0, 1fr);
+    gap: 4rem;
+    align-items: start;
+}
+
+.g-body {
+    max-width: 46rem;
+}
+
+/* ---------- İçindekiler ---------- */
+.g-toc {
+    position: sticky;
+    top: 1.5rem;
+}
+
+.g-toc-title {
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--clay-deep);
+    margin: 0 0 .75rem;
+}
+
+.g-toc ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-left: 1px solid var(--line);
+}
+
+.g-toc a {
+    display: flex;
+    gap: .75rem;
+    padding: .45rem 0 .45rem 1rem;
+    margin-left: -1px;
+    border-left: 2px solid transparent;
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+    color: var(--ink-soft);
+    text-decoration: none;
+    transition: color .15s, border-color .15s;
+}
+
+.g-toc a span {
+    font-style: italic;
+    color: var(--clay);
+    min-width: .9rem;
+}
+
+.g-toc a:hover,
+.g-toc a.is-current {
+    color: var(--ink);
+    border-left-color: var(--clay);
+}
+
+/* ---------- Bölümler ---------- */
+.g-section {
+    padding-bottom: 3.5rem;
+    margin-bottom: 3.5rem;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 1.5rem;
+    line-height: 1.7;
+}
+
+.g-section:last-child {
+    border-bottom: 0;
+    margin-bottom: 0;
+}
+
+.g-num {
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--clay-deep);
+    margin: 0 0 .25rem;
+}
+
+.g-section h2 {
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    line-height: 1.1;
+    margin: 0 0 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--ink);
+}
+
+.g-section h3 {
+    font-size: 1.5rem;
+    margin: 2.5rem 0 .85rem;
+}
+
+/* Task 1 / Task 2 gibi bölüm içi büyük ara başlıklar */
+.g-section .g-h3-big {
+    font-size: 1.875rem;
+    margin-top: 3.25rem;
+    padding-top: 1.5rem;
+    border-top: 4px double var(--line);
+}
+
+.g-h4 {
+    font-size: 1.25rem;
+    margin: 2rem 0 .75rem;
+}
+
+.g-lead {
+    font-size: 1.1875rem;
+    line-height: 1.65;
+    margin: 0 0 1.5rem;
+}
+
+.g-section p {
+    margin: 0 0 1rem;
+}
+
+.g-section strong {
+    font-weight: 600;
+}
+
+.g-small {
+    font-size: .875rem;
+    color: var(--ink-soft);
+}
+
+/* ---------- Listeler ---------- */
+.g-list {
+    margin: 0 0 1.25rem;
+    padding-left: 1.15rem;
+}
+
+.g-list li {
+    margin-bottom: .65rem;
+    padding-left: .25rem;
+}
+
+.g-list li::marker {
+    color: var(--clay);
+}
+
+/* Kontrol listesi: işaretli kutu görünümü */
+.g-check {
+    list-style: none;
+    padding-left: 0;
+}
+
+.g-check li {
+    position: relative;
+    padding-left: 1.75rem;
+}
+
+.g-check li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .45rem;
+    width: .8rem;
+    height: .8rem;
+    border: 1.5px solid var(--clay);
+    border-radius: 2px;
+}
+
+/* Numaralı adımlar: büyük italik rakam */
+.g-steps {
+    list-style: none;
+    counter-reset: gstep;
+    margin: 0 0 1.25rem;
+    padding: 0;
+}
+
+.g-steps li {
+    counter-increment: gstep;
+    position: relative;
+    padding: 0 0 .9rem 2.75rem;
+}
+
+.g-steps li::before {
+    content: counter(gstep);
+    position: absolute;
+    left: 0;
+    top: -.15rem;
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.5rem;
+    color: var(--clay);
+    line-height: 1.4;
+}
+
+/* ---------- Tablolar ---------- */
+.g-table-wrap {
+    overflow-x: auto;
+    margin: 0 0 1.5rem;
+}
+
+.g-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .9375rem;
+    line-height: 1.5;
+}
+
+.g-table th {
+    text-align: left;
+    font-weight: 600;
+    padding: .65rem .75rem;
+    border-bottom: 1px solid var(--ink);
+    white-space: nowrap;
+}
+
+.g-table td {
+    padding: .7rem .75rem;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+}
+
+.g-table td:first-child {
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+    white-space: nowrap;
+}
+
+.g-outline td:first-child {
+    white-space: normal;
+    min-width: 8rem;
+}
+
+/* ---------- Kutular ---------- */
+.g-callout {
+    margin: 1.75rem 0;
+    padding: 1.25rem 1.5rem;
+    border-radius: var(--radius);
+}
+
+.g-callout p:last-child,
+.g-callout ul:last-child {
+    margin-bottom: 0;
+}
+
+.g-callout-title {
+    font-family: var(--font-display);
+    font-size: 1.1875rem;
+    margin: 0 0 .4rem !important;
+}
+
+/* Dikkat: kil renginde kalın sol çizgi */
+.g-callout-warn {
+    background: var(--wrong-bg);
+    border-left: 4px solid var(--clay);
+    border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.g-callout-warn .g-callout-title {
+    color: var(--clay-deep);
+}
+
+/* Bu sitede: ana sayfadaki sınav günü kartı gibi çift çerçeveli krem kutu */
+.g-callout-site {
+    background: var(--cream);
+    border: 1px solid var(--frame);
+    outline: 1px solid var(--frame);
+    outline-offset: -6px;
+    padding: 1.5rem 1.75rem;
+}
+
+.g-callout-site .g-callout-title {
+    font-style: italic;
+    color: var(--clay-deep);
+}
+
+.g-callout-site ul {
+    margin: 0;
+    padding-left: 1.1rem;
+}
+
+.g-callout-site li {
+    margin-bottom: .55rem;
+}
+
+.g-callout-site li::marker {
+    color: var(--clay);
+}
+
+/* Örnek: kâğıt üstüne iliştirilmiş not gibi */
+.g-example {
+    margin: 1.5rem 0;
+    padding: 1.1rem 1.35rem;
+    border: 1px dashed var(--sand);
+    border-radius: var(--radius);
+    background: var(--surface);
+}
+
+.g-example-title {
+    font-size: .8125rem;
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--clay-deep);
+    margin: 0 0 .5rem !important;
+}
+
+.g-example-note {
+    font-size: .9375rem;
+    color: var(--ink-soft);
+    margin: .75rem 0 0 !important;
+}
+
+/* İngilizce örnek cümleler: başlık fontunda, sakin */
+.g-en {
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+}
+
+.g-blank {
+    font-family: var(--font-body);
+    font-size: .875rem;
+    color: var(--ink-soft);
+    border-bottom: 1px solid var(--sand);
+    padding: 0 .35rem;
+}
+
+.g-tr {
+    font-family: var(--font-body);
+    font-size: .9375rem;
+    color: var(--ink-soft);
+}
+
+.g-numbered-en {
+    margin: 0;
+    padding-left: 1.4rem;
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+}
+
+.g-numbered-en li {
+    margin-bottom: .45rem;
+}
+
+.g-numbered-en li::marker {
+    font-style: italic;
+    color: var(--clay);
+}
+
+/* Kalıp ve iskeletler: solda adım adı, sağda açıklama */
+.g-template {
+    margin: 1.25rem 0 1.5rem;
+    border-top: 1px solid var(--ink);
+}
+
+.g-template p {
+    display: grid;
+    grid-template-columns: 9.5rem minmax(0, 1fr);
+    gap: 1.25rem;
+    margin: 0 !important;
+    padding: .85rem 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.g-template-step {
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--clay-deep);
+    font-size: 1.0625rem;
+}
+
+/* İngilizce kalıp cümleleri */
+.g-phrases {
+    list-style: none;
+    margin: .5rem 0 1.5rem;
+    padding: 0;
+}
+
+.g-phrases li {
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+    padding: .5rem 0 .5rem 1.1rem;
+    border-left: 2px solid var(--sand);
+    margin-bottom: .35rem;
+}
+
+.g-phrases li span {
+    font-family: var(--font-body);
+    font-size: .875rem;
+    color: var(--ink-soft);
+}
+
+.g-svo u {
+    text-decoration-color: var(--clay);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+
+.g-svo em {
+    font-weight: 600;
+    color: var(--clay-deep);
+}
+
+/* ---------- Speaking bölümleri ---------- */
+.g-parts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    margin: 1.5rem 0 2rem;
+    border-top: 1px solid var(--ink);
+}
+
+.g-part {
+    padding: 1.25rem 1.25rem 1.25rem 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.g-part + .g-part {
+    padding-left: 1.25rem;
+    border-left: 1px solid var(--line);
+}
+
+.g-part-label {
+    font-size: .8125rem;
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--clay-deep);
+    margin: 0 0 .35rem !important;
+}
+
+.g-section .g-part h3 {
+    font-size: 1.25rem;
+    margin: 0 0 .6rem;
+}
+
+.g-part p {
+    font-size: .9375rem;
+    line-height: 1.6;
+}
+
+.g-part-tip {
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--clay-deep);
+    margin: 0 !important;
+}
+
+/* ---------- Writing soru tipleri ---------- */
+.g-types {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0 2rem;
+}
+
+.g-type {
+    position: relative;
+    padding: 1.25rem 1.35rem 1.1rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+}
+
+.g-type:last-child {
+    grid-column: 1 / -1;
+}
+
+.g-type h4 {
+    font-size: 1.1875rem;
+    margin: 0 0 .65rem;
+    padding-right: 2.5rem;
+}
+
+.g-type p {
+    font-size: .9375rem;
+    line-height: 1.6;
+    margin-bottom: .6rem;
+}
+
+.g-type p:last-child {
+    margin-bottom: 0;
+}
+
+.g-type-key {
+    display: inline-grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    border: 1px solid var(--clay);
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--clay-deep);
+    font-size: 1.0625rem;
+    line-height: 1;
+}
+
+.g-type > .g-type-key {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    margin: 0 !important;
+}
+
+.g-type-q {
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--ink-soft);
+    padding-left: .85rem;
+    border-left: 2px solid var(--sand);
+}
+
+/* ---------- Kalıplar (açılır kapanır) ---------- */
+.g-accordion {
+    border-top: 1px solid var(--ink);
+    margin: 1rem 0 1.75rem;
+}
+
+.g-accordion details {
+    border-bottom: 1px solid var(--line);
+}
+
+.g-accordion summary {
+    display: flex;
+    align-items: center;
+    gap: .85rem;
+    padding: .95rem 0;
+    cursor: pointer;
+    list-style: none;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+}
+
+.g-accordion summary::-webkit-details-marker {
+    display: none;
+}
+
+.g-accordion summary::after {
+    content: "+";
+    margin-left: auto;
+    font-family: var(--font-body);
+    font-size: 1.375rem;
+    color: var(--clay);
+    line-height: 1;
+}
+
+.g-accordion details[open] summary::after {
+    content: "−";
+}
+
+.g-accordion summary:hover {
+    color: var(--clay-deep);
+}
+
+.g-acc-body {
+    padding: 0 0 1.25rem 2.85rem;
+}
+
+/* ---------- Diğer ---------- */
+.g-resources {
+    margin: 0 0 2rem;
+    border-top: 1px solid var(--ink);
+}
+
+.g-resources div {
+    display: grid;
+    grid-template-columns: 14rem minmax(0, 1fr);
+    gap: 1.25rem;
+    padding: .9rem 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.g-resources dt {
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+    font-weight: 500;
+}
+
+.g-resources dd {
+    margin: 0;
+    color: var(--ink-soft);
+}
+
+.g-closing {
+    font-family: var(--font-display);
+    font-size: 1.375rem;
+    line-height: 1.4;
+}
+
+.g-cta {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* ---------- Dar ekranlar ---------- */
+@media (max-width: 1100px) {
+    .g-layout {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    /* İçindekiler sayfanın üstünde yatay bir şerit olur */
+    .g-toc {
+        position: static;
+        margin-bottom: 2.5rem;
+    }
+
+    .g-toc ol {
+        display: flex;
+        flex-wrap: wrap;
+        gap: .5rem;
+        border-left: 0;
+    }
+
+    .g-toc a {
+        padding: .4rem .85rem;
+        margin: 0;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        font-size: 1rem;
+    }
+
+    .g-toc a:hover,
+    .g-toc a.is-current {
+        border-color: var(--clay);
+    }
+
+    .g-body {
+        max-width: none;
+    }
+}
+
+@media (max-width: 760px) {
+    .g-hero {
+        padding: 2.5rem 0 2rem;
+        margin-bottom: 2rem;
+    }
+
+    .g-hero-lead,
+    .g-lead {
+        font-size: 1.0625rem;
+    }
+
+    .g-parts {
+        grid-template-columns: 1fr;
+    }
+
+    .g-part,
+    .g-part + .g-part {
+        padding: 1.1rem 0;
+        border-left: 0;
+    }
+
+    .g-types {
+        grid-template-columns: 1fr;
+    }
+
+    .g-template p {
+        grid-template-columns: 1fr;
+        gap: .2rem;
+    }
+
+    .g-resources div {
+        grid-template-columns: 1fr;
+        gap: .25rem;
+    }
+
+    .g-acc-body {
+        padding-left: 0;
+    }
+
+    .g-callout,
+    .g-callout-site {
+        padding: 1.1rem 1.15rem;
+    }
+
+    .g-table td:first-child {
+        white-space: normal;
+    }
+}

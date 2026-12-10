@@ -124,6 +124,63 @@
     border-top: 1px solid var(--sand);
 }
 
+.timetable-intro {
+    text-align: center;
+    font-size: .9375rem;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    margin: -.5rem 0 1rem;
+}
+
+/* Rehber düğmesi: kartın en dikkat çeken yeri; kil renginin daha doygun, terrakota hali */
+:root {
+    --guide-btn: #b4532f;
+    --guide-btn-hover: #963f20;
+}
+
+[data-theme="dark"] {
+    --guide-btn: #c2603b;
+    --guide-btn-hover: #d4714b;
+}
+
+.timetable-guide {
+    position: relative;
+    z-index: 1;
+    display: block;
+    margin-top: 1.25rem;
+    padding: 1rem 1.25rem;
+    border-radius: var(--radius);
+    background: var(--guide-btn);
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: 0 8px 20px -8px var(--guide-btn);
+    transition: background .15s, transform .15s, box-shadow .15s;
+}
+
+.timetable-guide:hover,
+.timetable-guide:focus-visible {
+    background: var(--guide-btn-hover);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px -8px var(--guide-btn);
+}
+
+.timetable-guide-kicker {
+    display: block;
+    font-size: .8125rem;
+    letter-spacing: .04em;
+    opacity: .9;
+    margin-bottom: .15rem;
+}
+
+.timetable-guide-title {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.3125rem;
+    line-height: 1.25;
+}
+
 /* ---------- Bölüm başlıkları ---------- */
 .section-head {
     margin-bottom: 2.5rem;
@@ -477,6 +534,106 @@
     color: var(--ink-soft);
     line-height: 1.6;
     margin: 0;
+}
+
+/* ---------- IELTS rehberi şeridi ---------- */
+.guide-band {
+    padding: 0 0 4rem;
+}
+
+/* Sınav günü kartı gibi çift çerçeveli krem kutu: bütün kart tıklanır */
+.guide-band-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 2.5rem;
+    padding: 2.25rem 2.5rem;
+    background: var(--cream);
+    border: 1px solid var(--frame);
+    outline: 1px solid var(--frame);
+    outline-offset: -7px;
+    border-radius: var(--radius);
+    color: var(--ink);
+    text-decoration: none;
+    transition: border-color .15s, background-color .15s;
+}
+
+.guide-band-card:hover {
+    color: var(--ink);
+    border-color: var(--clay);
+}
+
+.guide-band-text .kicker {
+    margin-bottom: .35rem;
+}
+
+.guide-band-text h2 {
+    font-size: 1.875rem;
+    line-height: 1.2;
+    margin: 0 0 .75rem;
+}
+
+.guide-band-text p:last-child {
+    margin: 0;
+    color: var(--ink-soft);
+    line-height: 1.6;
+}
+
+.guide-band-list {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 2rem;
+    border-left: 1px solid var(--frame);
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+}
+
+.guide-band-list li {
+    display: flex;
+    align-items: baseline;
+    gap: .75rem;
+    padding: .3rem 0;
+}
+
+.guide-band-list span {
+    font-style: italic;
+    color: var(--clay);
+    min-width: 1rem;
+}
+
+.guide-band-go {
+    font-weight: 600;
+    white-space: nowrap;
+    padding: .75rem 1.4rem;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--paper);
+}
+
+.guide-band-card:hover .guide-band-go {
+    background: var(--btn-hover);
+}
+
+@media (max-width: 960px) {
+    .guide-band-card {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 1.75rem 1.5rem;
+    }
+
+    .guide-band-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: .25rem 1.25rem;
+        padding: 1rem 0 0;
+        border-left: 0;
+        border-top: 1px solid var(--frame);
+        font-size: 1rem;
+    }
+
+    .guide-band-go {
+        justify-self: start;
+    }
 }
 
 /* ---------- Tam deneme ---------- */

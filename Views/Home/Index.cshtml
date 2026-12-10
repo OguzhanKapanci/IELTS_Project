@@ -39,9 +39,10 @@
                 </div>
             </div>
 
-            <!-- Sınav tarifesi: IELTS'in dört bölümünü bir bakışta gösterir -->
-            <aside class="timetable" aria-label="IELTS sınav bölümleri">
+            <!-- Sınav tarifesi + IELTS rehberi: dört bölüm bir bakışta, ayrıntısı rehberde -->
+            <aside class="timetable" aria-label="IELTS sınav bölümleri ve rehber">
                 <p class="timetable-title">Sınav günü</p>
+                <p class="timetable-intro">IELTS dört bölümden oluşur; ilk üçü aynı oturumda bu sırayla yapılır, Speaking genellikle aynı gün öğleden sonradır. Formatı, puanlamayı ve her bölümün taktiklerini rehberde anlattık.</p>
                 <ol class="timetable-list">
                     <li>
                         <span class="tt-name">Listening</span>
@@ -65,6 +66,10 @@
                     </li>
                 </ol>
                 <p class="timetable-foot">Toplam yaklaşık 2 saat 45 dakika</p>
+                <a class="timetable-guide" asp-controller="Guide" asp-action="Index">
+                    <span class="timetable-guide-kicker">Yeni başlıyorsan önce bunu oku</span>
+                    <span class="timetable-guide-title">IELTS rehberi: sınavı tanı <span aria-hidden="true">→</span></span>
+                </a>
             </aside>
         </div>
     </div>
@@ -144,7 +149,7 @@
 }
 
 <!-- Bölümler -->
-<section class="sections">
+<section class="sections" id="bolumler">
     <div class="container">
         <header class="section-head">
             <h2>Bugün hangi bölümü çalışalım?</h2>
@@ -184,6 +189,27 @@
                 <a class="btn-clay skill-btn" asp-controller="Speaking" asp-action="Index">Teste başla <span aria-hidden="true">→</span></a>
             </article>
         </div>
+    </div>
+</section>
+
+<!-- IELTS rehberi: herkes görsün diye bölümlerin hemen altında -->
+<section class="guide-band" aria-labelledby="guideBandTitle">
+    <div class="container">
+        <a class="guide-band-card" asp-controller="Guide" asp-action="Index">
+            <div class="guide-band-text">
+                <p class="kicker">Başlamadan önce oku</p>
+                <h2 id="guideBandTitle">IELTS rehberi: sınav nasıl işler, nasıl çalışılır?</h2>
+                <p>Sınavın formatı, puanlama ve dört bölümün taktikleri tek sayfada. Writing kalıpları, Speaking'in üç bölümü, Reading'de zaman yönetimi, Listening'de tuzaklar; her birinde bu sitede nasıl çalışacağın da yazıyor.</p>
+            </div>
+            <ol class="guide-band-list" aria-label="Rehberin bölümleri">
+                <li><span>1</span>IELTS nedir?</li>
+                <li><span>2</span>Speaking</li>
+                <li><span>3</span>Writing</li>
+                <li><span>4</span>Reading</li>
+                <li><span>5</span>Listening</li>
+            </ol>
+            <span class="guide-band-go">Rehberi aç <span aria-hidden="true">→</span></span>
+        </a>
     </div>
 </section>
 

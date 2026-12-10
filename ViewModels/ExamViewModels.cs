@@ -82,6 +82,8 @@ namespace IELTS_Project.ViewModels
     {
         public string? Title { get; set; }
         public string? BoxTitle { get; set; }
+        public string? Image { get; set; }     // harita / plan sorusu görseli (wwwroot altındaki yol)
+        public string? ImageAlt { get; set; }
         public List<LayoutLineVm>? Lines { get; set; }
         public LayoutTableVm? Table { get; set; }
     }

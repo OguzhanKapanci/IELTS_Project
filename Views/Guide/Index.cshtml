@@ -1,0 +1,619 @@
+<div class="g-page">
+    <header class="g-hero">
+        <div class="container">
+            <p class="kicker">Rehber</p>
+            <h1>IELTS'i tanı, sonra doğru çalış.</h1>
+            <p class="g-hero-lead">Bu rehber önce IELTS'in yapısını anlatır: hangi becerileri, ne kadar sürede ve nasıl ölçtüğünü. Ardından dört bölümü tek tek ele alır ve puanı en çok etkileyen Speaking ile Writing'den başlar. Her bölümün sonunda o bölüme bu sitede nasıl hazırlanacağını bulacaksın.</p>
+        </div>
+    </header>
+
+    <div class="container g-layout">
+        <nav class="g-toc" aria-label="Rehberin bölümleri">
+            <p class="g-toc-title">İçindekiler</p>
+            <ol>
+                <li><a href="#ielts"><span>1</span>IELTS nedir?</a></li>
+                <li><a href="#speaking"><span>2</span>Speaking</a></li>
+                <li><a href="#writing"><span>3</span>Writing</a></li>
+                <li><a href="#reading"><span>4</span>Reading</a></li>
+                <li><a href="#listening"><span>5</span>Listening</a></li>
+                <li><a href="#kaynaklar"><span>6</span>Kaynaklar</a></li>
+            </ol>
+        </nav>
+
+        <article class="g-body">
+
+            <!-- ================= 1. IELTS nedir ================= -->
+            <section class="g-section" id="ielts" aria-labelledby="h-ielts">
+                <p class="g-num">Bölüm 1</p>
+                <h2 id="h-ielts">IELTS nedir, nasıl işler?</h2>
+                <p class="g-lead">IELTS, İngilizceni dört beceride ölçen uluslararası bir sınav: dinleme, okuma, yazma ve konuşma. Yurt dışında üniversite, iş ve göç başvurularında istenir. Üniversiteler <strong>Academic</strong> modülünü ister; bu sitedeki testler de Academic formatında.</p>
+
+                <h3>Sınav günü</h3>
+                <p>İlk üç bölüm aynı oturumda, aradan mola vermeden yapılır. Speaking genellikle aynı gün, öğleden sonra ayrı bir oturumda yapılır.</p>
+                <div class="g-table-wrap">
+                    <table class="g-table">
+                        <thead>
+                            <tr><th>Sıra</th><th>Bölüm</th><th>Süre</th><th>İçerik</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td>Listening</td><td>Yaklaşık 30 dk</td><td>4 bölüm, 40 soru. Kayıt yalnızca bir kez çalar.</td></tr>
+                            <tr><td>2</td><td>Reading</td><td>60 dk</td><td>3 uzun metin, 40 soru. Ek süre yok.</td></tr>
+                            <tr><td>3</td><td>Writing</td><td>60 dk</td><td>Task 1 (en az 150 kelime) ve Task 2 (en az 250 kelime).</td></tr>
+                            <tr><td>4</td><td>Speaking</td><td>11–14 dk</td><td>Sınav görevlisiyle yüz yüze, 3 bölüm.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>Sınava kâğıtta ya da bilgisayarda girebilirsin. Fark Listening'de: kâğıtta cevapları aktarmak için sonda <strong>10 dakika</strong> verilir, bilgisayarda sadece <strong>2 dakika</strong> kontrol süresi vardır, çünkü cevabı doğrudan yazarsın.</p>
+
+                <h3>Puanlama</h3>
+                <p>Her bölüm 0 ile 9 arasında bir <em>band</em> alır, yarım puanlarla (6.0, 6.5, 7.0 gibi). Genel puan dört bandın ortalamasıdır ve en yakın yarım puana yuvarlanır: ortalama .25 ile biterse yukarı yarım puana, .75 ile biterse bir üst tam puana çıkar.</p>
+                <div class="g-example">
+                    <p class="g-example-title">Örnek hesap</p>
+                    <p>Listening 6.5 · Reading 6.5 · Writing 5.0 · Speaking 7.0 → toplam 25 ÷ 4 = 6.25 → genel puan <strong>6.5</strong></p>
+                </div>
+                <p>Listening ve Reading'de puan doğru sayısından gelir; yanlış cevap puan düşürmez. Kabaca 40 sorudan 30 doğru 7.0 civarına denk gelir. Writing ve Speaking'i ise sınav görevlileri dört kritere göre puanlar; bu kriterleri ilgili bölümlerde anlattık.</p>
+
+                <aside class="g-callout g-callout-warn">
+                    <p class="g-callout-title">Dikkat</p>
+                    <p>Genel puanı en çok aşağı çeken bölümler çoğu öğrencide Writing ve Speaking'dir. Listening ve Reading'de çok soru çözmek yeterli olabilir, ama yazma ve konuşmada yapıyı ve taktikleri bilmek gerekir. Bu yüzden rehber onlarla başlıyor.</p>
+                </aside>
+
+                <h3>Bu sitede nasıl çalışırsın?</h3>
+                <ol class="g-steps">
+                    <li><strong>Seviyeni ölç.</strong> Ana sayfadaki <a asp-controller="Mock" asp-action="Index">tam deneme sınavı</a> dört bölümü sınav günündeki sırayla sorar ve genel bandını hesaplar.</li>
+                    <li><strong>Zayıf bölümünü bul.</strong> <a asp-controller="Progress" asp-action="Index">İlerlemem</a> sayfası bölüm bazında puanlarını, Reading ve Listening'de hangi soru tipinde zorlandığını gösterir.</li>
+                    <li><strong>Plana göre çalış.</strong> Dijital koç sonuçlarına bakarak haftalık bir çalışma programı hazırlar; en zayıf bölümüne her gün bir test koyar.</li>
+                    <li><strong>Kelimeni büyüt.</strong> Okurken ya da dinlerken bilmediğin kelimeyi seçip <a asp-controller="Vocabulary" asp-action="Index">kelime defterine</a> ekle, kartlarla tekrar et.</li>
+                </ol>
+            </section>
+
+            <!-- ================= 2. Speaking ================= -->
+            <section class="g-section" id="speaking" aria-labelledby="h-speaking">
+                <p class="g-num">Bölüm 2</p>
+                <h2 id="h-speaking">Speaking</h2>
+                <p class="g-lead">Sınavın son bölümü. 11–14 dakika süren, sınav görevlisiyle yüz yüze bir görüşme; konuşman kaydedilir. Üç bölümden oluşur ve her bölümde konuşma biraz daha uzar, sorular biraz daha genelleşir.</p>
+
+                <div class="g-parts">
+                    <div class="g-part">
+                        <p class="g-part-label">Part 1 · 4–5 dk</p>
+                        <h3>Tanışma ve günlük konular</h3>
+                        <p>Önce adını sorar. İlk üç soru aynı konudan gelir (memleketin, işin ya da okulun gibi); ardından görevli birden, hiç bağlantısız başka bir konuya geçer ve iki üç soru daha sorar.</p>
+                        <p class="g-part-tip">Soru başına en fazla 45 saniye civarı.</p>
+                    </div>
+                    <div class="g-part">
+                        <p class="g-part-label">Part 2 · 3–4 dk</p>
+                        <h3>Konu kartı</h3>
+                        <p>Görevli ana konuyu ve altındaki 3–4 soruyu önceden verir. <strong>1 dakika</strong> hazırlanırsın, kâğıt kalemle not alabilirsin. Sonra soruları sırayla cevaplayarak ortalama <strong>1 dakika 45 saniye</strong>, en fazla 2 dakika konuşursun.</p>
+                        <p class="g-part-tip">Sonunda bir iki ek soru gelebilir.</p>
+                    </div>
+                    <div class="g-part">
+                        <p class="g-part-label">Part 3 · 4–5 dk</p>
+                        <h3>Tartışma</h3>
+                        <p>Part 1 gibi soru cevaba döner, ama sorular Part 2'deki konuyla bağlantılı ve daha geneldir. Kartta bir filmi anlattıysan "Why do you think people still go to the cinema?" ya da "How has technology changed the way people watch films?" gibi.</p>
+                        <p class="g-part-tip">4–5 soru, soru başına yaklaşık 45 saniye.</p>
+                    </div>
+                </div>
+
+                <h3>Dört kriter</h3>
+                <p>Konuşmanı dört eşit kriter belirler: <strong>akıcılık ve tutarlılık</strong> (takılmadan, mantıklı bağlantılarla konuşmak), <strong>kelime bilgisi</strong> (konuya uygun, ileri seviye kelimeler), <strong>dil bilgisi</strong> (farklı yapıları doğru kullanmak) ve <strong>telaffuz</strong> (anlaşılır olmak; aksan değil). Sorulan soruya "doğru" cevabı vermekten çok, soruyu doğru anlaman ve doğru bir gramerle, zengin kelimelerle akıcı konuşman önemlidir.</p>
+
+                <h3>Part 1 ve genel taktikler</h3>
+                <ul class="g-list">
+                    <li><strong>Kibar ol.</strong> Sınav saatine göre "Good morning" ya da "Good afternoon" diyerek, gerekirse "sir" ya da "ma'am" ekleyerek selamla; iyi bir ilk izlenim bırakır.</li>
+                    <li><strong>Seni susturana kadar konuş.</strong> Görevli cümleni bitirtmeden başka bir soruya geçiyorsa her şey iyi gidiyor demektir. Önemli olan takılmamak.</li>
+                    <li><strong>Basit ve monoton cevaplardan uzak dur.</strong> Bu bir İngilizce sınavı, hayatının doğruluk testi değil. Gerçeğin "Pek bir şey yapmıyorum" ise orada kalma: aklına daha ileri seviye kelimeler getirecek, anlatması zengin bir cevap seç. Kelime bulmakta zorlanıyorsan anlattığını biraz süsle, ayrıntı ekle.</li>
+                    <li><strong>Olumlu cevap ver.</strong> Olumlu bir cevap sana bir sürü malzeme çıkarır: "No, not really." deyip susmak yerine "Yes, I really enjoy it, especially ..." diye devam et.</li>
+                    <li><strong>Soruya cevap ver, sonra açıkla.</strong> Cevabı çeşitlendirmek liste saymak değildir: "What are your hobbies?" sorusuna "I play basketball, guitar, football, swimming." demek doğru değil. Bir hobini seç, neden sevdiğini ve ne zaman yaptığını anlat.</li>
+                    <li><strong>Sorunun zamanına dikkat et.</strong> Soru geçmiş zamanla mı geniş zamanla mı soruldu, ona göre cevap ver.</li>
+                    <li><strong>Sorunun dışına çok çıkma</strong> ve cümleleri bağlaçlarla birbirine bağla.</li>
+                    <li><strong>Hep aynı bağlacı kullanma.</strong> Özellikle "because" yerine <em>since</em>, <em>as</em>, <em>for</em> kullan; <em>whereas</em>, <em>on the other hand</em>, <em>that's why</em> ile çeşitlendir.</li>
+                    <li><strong>İleri seviye kelimeler kullan.</strong> "Good" yerine <em>beneficial</em>, "very big" yerine <em>enormous</em> gibi.</li>
+                    <li><strong>"Like" ile sorulana "love" ile cevap ver.</strong> "Do you like ...?" sorusuna "I absolutely love ..." demek ekstra puan getirir.</li>
+                </ul>
+
+                <h3>Part 2: konu kartı</h3>
+                <ul class="g-list">
+                    <li><strong>1 dakikalık hazırlıkta anahtar kelimeleri yaz.</strong> Tam cümle yazmaya vaktin yok; her soru için iki üç kelime yeter.</li>
+                    <li><strong>Soruları bölmeden, aklında genel bir konsept belirle.</strong> Hepsini tek bir hikâyeye bağla.</li>
+                    <li><strong>Soruların sırasını asla bozma.</strong> Başa dönemezsin.</li>
+                    <li><strong>Soru kalıplarını alarak net geçişler yap:</strong> "As for when it was, ..." · "Moving on to what I had to do, ...".</li>
+                    <li><strong>Kompozisyon eşitliği kuralı:</strong> her soru için aşağı yukarı aynı sayıda cümle kur; aradaki fark en fazla iki cümle olsun.</li>
+                    <li><strong>Cümle sayısı:</strong> kartta 3 soru varsa her soruya 6–7 cümle, 4 soru varsa 5–6 cümle yeterlidir. Her cümlede bir nokta olsun; gereksiz cümleleri çıkar.</li>
+                    <li><strong>Hikâyeni zenginleştirmekten çekinme.</strong> Anlatacağın olay sıradansa ona renk kat: daha ilginç bir ayrıntı, daha güçlü bir duygu, daha zengin bir kelime.</li>
+                    <li><strong>İleri seviye bağlaçlar kullan.</strong></li>
+                    <li><strong>Erken susma.</strong> Görevli sonunda bir iki ek soru sorabilir; bunun bir sebebi erken susmandır ve erken susmak puanını epey düşürür. Sen konuşurken araya girip soru sorarsa puanın kırılmaz.</li>
+                </ul>
+                <div class="g-example">
+                    <p class="g-example-title">Başlarken</p>
+                    <p class="g-en">Thank you. I'm going to talk about <span class="g-blank">(ana konu)</span>.</p>
+                </div>
+
+                <h3>Part 3: cevap iskeleti</h3>
+                <p>Görevli Part 2 ile bağlantılı ama daha genel sorular sorar. Önce kendi cümleni söyle, sonra daha genel konuş.</p>
+                <div class="g-template">
+                    <p><span class="g-template-step">Genel cevap</span> Soruya bir cümlede net cevap ver.</p>
+                    <p><span class="g-template-step">First of all,</span> birinci nokta + bir iki cümle açıklama.</p>
+                    <p><span class="g-template-step">In addition,</span> ikinci nokta + bir iki cümle açıklama.</p>
+                    <p><span class="g-template-step">Örnek</span> Görevli seni susturmazsa son noktaya bir örnek ekle; kaynaklı bir bilgi olursa daha iyi.</p>
+                </div>
+
+                <h3>Soruyu anlamazsan</h3>
+                <ul class="g-phrases">
+                    <li>Could you repeat the question, please?</li>
+                    <li>Could you paraphrase the question, please? <span>(sorudaki bir kelimeyi anlamadıysan)</span></li>
+                </ul>
+                <aside class="g-callout g-callout-warn">
+                    <p class="g-callout-title">Dikkat</p>
+                    <p>Soruyu tekrar istemek ya da açıklatmak puanını düşürmez; anlamadığın bir soruya tahminle cevap vermekten iyidir. Part 1'de görevli soruyu yalnızca tekrar eder, açıklamaz; Part 3'te farklı kelimelerle yeniden sorabilir.</p>
+                </aside>
+
+                <h3>Zaman kazandıran cümleler</h3>
+                <ul class="g-phrases">
+                    <li>That's an interesting question. I haven't really thought about it before, but ...</li>
+                    <li>It depends on the situation, to be honest. On the one hand ..., on the other hand ...</li>
+                    <li>Off the top of my head, I'd say ...</li>
+                </ul>
+
+                <aside class="g-callout g-callout-site">
+                    <p class="g-callout-title">Bu sitede</p>
+                    <ul>
+                        <li>Speaking testleri gerçek sınav gibi sesli: görevli soruları okur, sen mikrofona cevap verirsin. Part 2'de 1 dakika hazırlık süren var.</li>
+                        <li>Anlamadığın soruyu "Could you repeat the question?" diyerek üç kez tekrar ettirebilirsin; dördüncü istekte sıradaki soruya geçilir ve o soru cevaplanmadı sayılır. Türkçe sorarsan görevli anlamaz.</li>
+                        <li>Sonuçta her bölümün dört kriter puanı ayrı ayrı çıkar; neyi iyi yaptığını ve neyi düzeltmen gerektiğini bölüm bölüm görürsün.</li>
+                        <li>Kelime bilgin zayıfsa <a asp-controller="Vocabulary" asp-action="Topics">Kelimeler › Speaking konuları</a> sayfasında sık çıkan konuların (teknoloji, çevre, eğitim, iş, seyahat ...) kelime kartları var. Basit kelimelerin yerine buradaki ileri seviye kelimeleri kullanmaya çalış, sonra Oyun'da tekrar et.</li>
+                    </ul>
+                </aside>
+            </section>
+
+            <!-- ================= 3. Writing ================= -->
+            <section class="g-section" id="writing" aria-labelledby="h-writing">
+                <p class="g-num">Bölüm 3</p>
+                <h2 id="h-writing">Writing</h2>
+                <p class="g-lead">60 dakikada iki görev yazarsın. Task 2 puanın yaklaşık üçte ikisini, Task 1 üçte birini oluşturur; zamanının çoğunu Task 2'ye ayır.</p>
+
+                <div class="g-table-wrap">
+                    <table class="g-table">
+                        <thead>
+                            <tr><th></th><th>En az</th><th>Süre</th><th>Hedef kelime</th><th>Puandaki payı</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Task 1</td><td>150 kelime</td><td>20 dk</td><td>150–200</td><td>%30–40</td></tr>
+                            <tr><td>Task 2</td><td>250 kelime</td><td>40 dk</td><td>270–320</td><td>%60–70</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <aside class="g-callout g-callout-warn">
+                    <p class="g-callout-title">Dikkat</p>
+                    <p>En az kelime sayısının altında kalma; bu doğrudan puan kaybettirir. Hedef aralığa ulaşmaya çalış, ama her cümlede bir nokta olsun: sayıyı doldurmak için yazılan cümleler puan getirmez.</p>
+                </aside>
+
+                <h3>Dört kriter</h3>
+                <p><strong>Görevin yerine getirilmesi</strong> (sorunun her parçasını cevapladın mı?), <strong>tutarlılık</strong> (paragraflar ve bağlaçlar), <strong>kelime bilgisi</strong> ve <strong>dil bilgisi</strong>. Her biri puanın dörtte biri.</p>
+
+                <!-- Task 1 -->
+                <h3 class="g-h3-big">Task 1: görseli kelimelere dökmek</h3>
+                <p>Sana görsel olarak verilen bir bilgiyi kelimelere dökersin ve bunu açık bir şekilde tasvir etmen gerekir. Beş türü var: <strong>çizgi grafik</strong>, <strong>çubuk grafik</strong>, <strong>pasta grafik</strong>, <strong>tablo</strong> ve <strong>diyagram</strong> (bir süreç ya da bir harita). Burada önemli bir detay, kişisel yorumdan uzak durmaktır: bilgiyi özetlersin, gerekli karşılaştırmaları yaparsın ve sonra sonuç paragrafını yazarsın.</p>
+
+                <div class="g-template">
+                    <p><span class="g-template-step">Giriş</span> Sadece ve sadece görselin etrafındaki bilgileri (başlık, eksenler, birimler, yıllar) bir cümle haline getir; mümkünse tek, en fazla iki cümle. Geniş zaman ve şu fiiller: <em>shows, demonstrates, points out, indicates, illustrates</em>.</p>
+                    <p><span class="g-template-step">Gelişme 1</span> Bir grubu anlat: başlangıç ve bitiş değerlerini kesin ver, genel eğilimin değiştiği yerleri ve çok sert çıkış ve inişleri göster.</p>
+                    <p><span class="g-template-step">Gelişme 2</span> Diğer grubu aynı şekilde anlat, ilk grupla karşılaştır.</p>
+                    <p><span class="g-template-step">Sonuç</span> Görselin dışına çık ve ona kuş bakışı bak: üzerindeki yazıları unut, çizgilerin genel eğilimini değerlendir. Belli bir nokta sayısı yok.</p>
+                </div>
+
+                <div class="g-example">
+                    <p class="g-example-title">Örnek giriş</p>
+                    <p class="g-en">The graph shows the rates of smoking per 1,000 people among men and women in Someland between 1960 and 2000.</p>
+                </div>
+
+                <h4 class="g-h4">Gelişme paragraflarında dikkat edilecekler</h4>
+                <ol class="g-steps">
+                    <li><strong>Önemli noktaları tespit et (outline çalışması).</strong> Başlangıçlar ve bitişler kesin verilir. Bunun dışında genel eğilimin değiştiği yerler, çok ciddi sert çıkışlar ve inişler.</li>
+                    <li><strong>Uygun terminolojiyi kullan:</strong> <em>increased sharply, declined gradually, remained constant, peaked at</em>.</li>
+                    <li><strong>Datalarda her sayısal veriye dikkat et</strong> ve yaklaşık ifadeler kullan: <em>almost, around, about, nearly, approximately</em>.</li>
+                    <li><strong>Zaman:</strong> görselde zaman yoksa geniş zaman. Zaman varsa görselin zamanına gidilir; geçmiş yıllar için geçmiş zaman.</li>
+                    <li><strong>Organizasyon hatası yapma.</strong> Öğeler birbirine karıştırılmadan anlatılır: erkeklerin durumunu bir yerde, kadınlarınkini başka bir yerde anlat.</li>
+                    <li><strong>Karşılaştırma ve üstünlük yapılarını kullan:</strong> <em>twice as high as, the highest, considerably lower than</em>.</li>
+                    <li><strong>Anlatımda renkli ol,</strong> çeşitli kelimeler kullan. Eksen başlığını ve birimi dikkatle oku: yüzde mi, kişi sayısı mı, hangi yaş grubu?</li>
+                </ol>
+
+                <div class="g-example">
+                    <p class="g-example-title">Örnek gelişme</p>
+                    <p class="g-en">To begin with, around 600 men per 1,000 were smoking in Someland in 1960. However, this number decreased slowly to almost 250 in 2000. On the other hand, only about 100 women per 1,000 were smoking in 1960. This figure increased sharply and nearly doubled by 1965, and it remained constant for the following five years. After 1970, the rate escalated dramatically and reached a peak of 300 in 1975. Afterwards, it began to decline gradually until 2000.</p>
+                </div>
+
+                <h4 class="g-h4">Sonuç paragrafı</h4>
+                <ul class="g-list">
+                    <li>Genel değerlendirme yap, detaya girme; görselin bütününe yönelik konuş.</li>
+                    <li>Çizginin genel eğilimini söyle: artıyor mu, azalıyor mu, dalgalı mı?</li>
+                    <li>Zaman: geniş zaman ya da görselin zamanı.</li>
+                    <li>Görselde görmediğin hiçbir şeyi yazma.</li>
+                </ul>
+                <div class="g-example">
+                    <p class="g-example-title">Örnek sonuç</p>
+                    <p class="g-en">In conclusion, a large gap is seen between men and women at the beginning of the period, but it narrows considerably by the end. While there is a continuous fall in the men's line, the women's line follows a wavy pattern. Overall, men smoked more than women throughout the period.</p>
+                </div>
+                <ul class="g-phrases">
+                    <li>throughout the period</li>
+                    <li>remained relatively constant</li>
+                    <li>despite some fluctuations</li>
+                    <li>... was the most commonly used</li>
+                    <li>the two lines diverged after ...</li>
+                </ul>
+
+                <!-- Task 2 -->
+                <h3 class="g-h3-big">Task 2: kompozisyon</h3>
+                <p>40 dakikada en az 250 kelimelik bir kompozisyon yazarsın. Soru tipini doğru tanımak işin yarısıdır, çünkü gelişme paragraflarının ne anlatacağını soru tipi belirler. Beş tip var:</p>
+
+                <div class="g-types">
+                    <div class="g-type">
+                        <p class="g-type-key">A</p>
+                        <h4>Opinion-led (Agree / Disagree)</h4>
+                        <p class="g-type-q">Some people believe that television programmes are of no real value for children. How far do you agree or disagree?</p>
+                        <p class="g-type-q">Some people like living in small towns. Others like living in big cities. Which do you prefer and why?</p>
+                        <p>İki şekilde sorulabilir. Bu tarz sorularda <strong>bir taraf seçilmeli</strong>.</p>
+                    </div>
+                    <div class="g-type">
+                        <p class="g-type-key">B</p>
+                        <h4>Argument-led (Discuss both views)</h4>
+                        <p class="g-type-q">Some people think that a sense of competition in children should be encouraged. Others believe that children who are taught to co-operate become more useful adults. Discuss both these views and give your own opinion.</p>
+                        <p>İki ayrı argümanı savunan gruplar vardır: birinci gelişme birinci argümanı, ikinci gelişme ikinci argümanı savunur.</p>
+                    </div>
+                    <div class="g-type">
+                        <p class="g-type-key">C</p>
+                        <h4>Advantages / Disadvantages</h4>
+                        <p class="g-type-q">After graduating from high school, some young people decide to start working right away instead of going to university. What are the advantages and disadvantages for young people who decide to do this?</p>
+                        <p>Tek bir durum verilir ve durumun artılarından ve eksilerinden söz etmen istenir.</p>
+                    </div>
+                    <div class="g-type">
+                        <p class="g-type-key">D</p>
+                        <h4>Problem / Issue</h4>
+                        <p class="g-type-q">Housing and accommodation has become a major problem in many countries around the world. What are some of the main factors that have contributed to this problem? What can be done to help reduce the number of homeless people?</p>
+                        <p>Bir paragraf sebepler, bir paragraf çözümler.</p>
+                    </div>
+                    <div class="g-type">
+                        <p class="g-type-key">E</p>
+                        <h4>Mixed type (değişken)</h4>
+                        <p class="g-type-q">Universities should provide students with the skills they will require in order to succeed at their future jobs. How far do you agree or disagree with the above opinion? What are some of the job skills that employers look for in new employees?</p>
+                        <p>İki ayrı soru var ve her soru farklı bir tipe ait olur. Standart bir şablon yoktur: gelen soruya göre yazılır, her paragraf kendi sorusunun tipine göre.</p>
+                    </div>
+                </div>
+
+                <h4 class="g-h4">Outline çalışması: önce destekleyici noktalar</h4>
+                <p>Yazmaya başlamadan iki gelişme paragrafının noktalarını belirle. Bunu birçok soru için sadece plan çıkararak da çalışabilirsin.</p>
+                <div class="g-table-wrap">
+                    <table class="g-table g-outline">
+                        <thead><tr><th>Tip</th><th>Gelişme 1</th><th>Gelişme 2</th></tr></thead>
+                        <tbody>
+                            <tr><td>A · Opinion-led</td><td>X noktası (ör. sosyal aktiviteler)</td><td>Y noktası (ör. eğitim)</td></tr>
+                            <tr><td>B · Argument-led</td><td>Birinci görüş (ör. rekabet): savunanların 2 olumlu noktası</td><td>İkinci görüş (ör. iş birliği): savunanların 2 olumlu noktası</td></tr>
+                            <tr><td>C · Adv / Disadv</td><td>Avantajlar: X ve Y (+)</td><td>Dezavantajlar: X ve Y (−)</td></tr>
+                            <tr><td>D · Problem / Issue</td><td>Sebepler: X ve Y</td><td>Çözümler: X ve Y</td></tr>
+                            <tr><td>E · Mixed</td><td>Birinci soru (ör. katılıyor musun?)</td><td>İkinci soru (ör. iş becerileri: X ve Y)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>Argument-led sorularda ele aldığın tarafların pozitif yönlerini masaya yatırırsın. Advantages/Disadvantages'ta ise formata uymak için ele aldığın şeyin hem pozitif hem negatif taraflarını anlatırsın.</p>
+
+                <h4 class="g-h4">Giriş: genelden özele</h4>
+                <p>Giriş ters bir üçgen gibidir: genelden başlar, özele iner. Ana fikri bulmak için sorunun ifade kısmını oku, ayrıntıların üstünü kapat ve kendine sor: "Bu soru genel olarak neyle alakalı?" Kendine verdiğin cevap ana fikirdir.</p>
+                <div class="g-template">
+                    <p><span class="g-template-step">1. Ana fikir</span> Konuyla ilgili çekici bir soruyla başla (hook sentence). Soru sorarak başlamak çok kullanılan bir yöntemdir.</p>
+                    <p><span class="g-template-step">2. Ara bağlantı</span> Bu sorunun bugün herkesi ilgilendirdiğini söyleyen bir cümle.</p>
+                    <p><span class="g-template-step">3. Statement</span> "In this regard," ile soruyu kendi kelimelerinle yeniden yaz; bu kısmı ileri seviye kelimelerle yaz.</p>
+                    <p><span class="g-template-step">4. Tez</span> Kompozisyonun formatını ya da senin tarafını bildiren cümle (tipine göre aşağıda).</p>
+                </div>
+                <div class="g-example">
+                    <p class="g-example-title">Örnek giriş (Opinion-led)</p>
+                    <ol class="g-numbered-en">
+                        <li>Where would you like to spend your whole life?</li>
+                        <li>This is an ongoing debate that affects everyone in the modern world today.</li>
+                        <li>In this regard, some individuals prefer to live in big cities, whereas others tend to reside in small villages.</li>
+                        <li>In my opinion, the former is a better choice for people.</li>
+                    </ol>
+                    <p class="g-example-note"><em>The former</em> ilk söyleneni (büyük şehirler), <em>the latter</em> ikinciyi (küçük köyler) seçtiğini anlatır.</p>
+                </div>
+                <aside class="g-callout g-callout-warn">
+                    <p class="g-callout-title">Kalıp iskelettir, cümleyi sen kurarsın</p>
+                    <p>Ara bağlantı cümlesini her kompozisyonda kelimesi kelimesine aynı yazma; konuya göre uyarla. Sınav görevlileri her soruya yapıştırılmış ezber cümleleri tanır ve onlardan kelime puanı vermez. Bu yüzden kalıpları ezberlemek yerine anlayıp kendi cümlelerini kurmak en iyisidir.</p>
+                </aside>
+
+                <h4 class="g-h4">Gelişme paragrafı</h4>
+                <div class="g-template">
+                    <p><span class="g-template-step">Konu cümlesi</span> "To begin with," (ikinci paragrafta "Moreover,") ile paragrafın konusunu net belli eden bir cümle.</p>
+                    <p><span class="g-template-step">Detay</span> Ne demek istediğini açıklayan 3–4 genelleme cümlesi.</p>
+                    <p><span class="g-template-step">Örnek</span> "For example," / "For instance," ile spesifik bir örnek: genelleme ya da farazi bir anlatım olmamalı ve iki cümle sürmeli. Özel isim ve belirli bilgiler ver, kaynağını belirt (ör. "According to a 1997 study by Hacettepe University, ...").</p>
+                    <p><span class="g-template-step">Kapanış</span> Paragrafı toparlayan bir kapanış cümlesi. Avantaj ve problem paragraflarında <em>may, might, can</em> ile yumuşak bir kapanış yapılabilir.</p>
+                </div>
+
+                <h4 class="g-h4">Her tipin kalıbı</h4>
+                <div class="g-accordion">
+                    <details open>
+                        <summary><span class="g-type-key">A</span> Agree / Disagree</summary>
+                        <div class="g-acc-body">
+                            <p><strong>Tez:</strong> <span class="g-en">I personally agree / disagree with the opinion that ... · I prefer ...</span></p>
+                            <p><strong>Gelişme:</strong> <span class="g-en">To begin with, ...</span> (X) · <span class="g-en">Moreover, ...</span> (Y). Bağlaçları aynen kullan.</p>
+                            <p><strong>Sonuç:</strong></p>
+                            <ol class="g-numbered-en">
+                                <li>To sum up, <span class="g-tr">(savunduğun tarafı bir kez daha belirt)</span></li>
+                                <li>The reasons for my decision are X and Y. <span class="g-tr">(gelişme paragraflarının konularını isim formatında özetle)</span></li>
+                                <li><span class="g-tr">İddialı, güçlü bir kapanış cümlesi.</span></li>
+                            </ol>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="g-type-key">B</span> Discuss both views</summary>
+                        <div class="g-acc-body">
+                            <p><strong>Tez:</strong> <span class="g-en">Both views have valid points to discuss.</span></p>
+                            <p><strong>Gelişme 1:</strong> <span class="g-en">Those who agree with the view that ... provide several arguments to support their view. Firstly, ... Secondly, ...</span> + örnek + kapanış. Kendi görüşünü değil, tarafların görüşünü anlatırsın; cümleye "According to the supporters of this view, ..." diye de başlayabilirsin.</p>
+                            <p><strong>Gelişme 2:</strong> <span class="g-en">However, those who argue that ... present their own points, too. First, ... In addition, ...</span> + örnek + kapanış.</p>
+                            <p><strong>Sonuç:</strong></p>
+                            <ol class="g-numbered-en">
+                                <li>In conclusion, the supporters of these two views have their own opinions.</li>
+                                <li>From my personal point of view, I support / oppose the idea that ... The reason for my decision is ... <span class="g-tr">(sadece fikrin soruluyorsa; gelişmelerde kullandığın noktalardan farklı, yeni bir sebep)</span></li>
+                                <li><span class="g-tr">Tarafsız bir kapanış cümlesi.</span></li>
+                            </ol>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="g-type-key">C</span> Advantages &amp; Disadvantages</summary>
+                        <div class="g-acc-body">
+                            <p><strong>Tez:</strong> <span class="g-en">This essay aims to discuss both the benefits and drawbacks of this approach.</span></p>
+                            <p><strong>Gelişme 1:</strong> <span class="g-en">When we examine the positive sides of this issue, firstly, ... Secondly, ...</span> + örnek + <em>may / might / can</em> ile yumuşak kapanış.</p>
+                            <p><strong>Gelişme 2:</strong> <span class="g-en">On the other hand, this idea also has some negative sides. First of all, ... Moreover, ...</span> + örnek + kapanış. Kapanışta yukarıdaki noktaların önemli taraflarını dikkate al ya da "şu durumlarda bir adım geri düşünülebilir" gibi bir cümle kur.</p>
+                            <p><strong>Sonuç:</strong></p>
+                            <ol class="g-numbered-en">
+                                <li>To sum up, this topic has some beneficial and detrimental impacts.</li>
+                                <li>I strongly support / oppose the idea that ... The reason for my decision is ... <span class="g-tr">(sadece soruluyorsa; gelişmelerdekinden farklı bir nokta)</span></li>
+                                <li><span class="g-tr">Tarafsız bir kapanış cümlesi.</span></li>
+                            </ol>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="g-type-key">D</span> Problem &amp; Solution</summary>
+                        <div class="g-acc-body">
+                            <p><strong>Tez:</strong> <span class="g-en">The goal of this essay is to explain the reasons behind this issue and also propose a number of solutions.</span></p>
+                            <p><strong>Gelişme 1 (sebepler):</strong> <span class="g-en">The factor which has contributed to this problem is, firstly, ... Secondly, ...</span> + örnek + yumuşak kapanış (olasılık cümlesi olabilir).</p>
+                            <p><strong>Gelişme 2 (çözümler):</strong> <span class="g-en">The proposal to solve the issue is, firstly, ... Secondly, ...</span> + örnek + kapanış.</p>
+                            <p><strong>Sonuç:</strong></p>
+                            <ol class="g-numbered-en">
+                                <li>To sum up, this essay discussed the causes of the problem, which are X and Y. <span class="g-tr">(noktaları isim formatında)</span></li>
+                                <li>Besides, some solutions such as X and Y are introduced in this essay.</li>
+                                <li>... is a crucial issue, so action must be taken immediately. <span class="g-tr">(boşluğa problemi yaz, ör. homelessness)</span></li>
+                            </ol>
+                            <p class="g-example-note">"The fact that" kalıbını boşuna ekleme.</p>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="g-type-key">E</span> Mixed type</summary>
+                        <div class="g-acc-body">
+                            <p><strong>Tez:</strong> noktaları burada verme, sadece ne yapacağını söyle: <span class="g-en">This essay will give my own opinion on this topic, and it will also propose some job skills for workers.</span></p>
+                            <p><strong>Gelişme:</strong> sabit bir şablon yok; her paragraf kendi sorusunun tipine göre yazılır. Örnek soruda: <span class="g-en">To begin with, ...</span> (katıldığını söyle, açıkla, örnek, kapanış) · <span class="g-en">Moreover, ... First of all, ... In addition, ...</span> (iki iş becerisi, açıklama, örnek, kapanış).</p>
+                            <p><strong>Sonuç:</strong></p>
+                            <ol class="g-numbered-en">
+                                <li>To sum up, <span class="g-tr">1. gelişme paragrafını içerik olarak özetleyen cümle (ör. katıldığını söyle)</span></li>
+                                <li><span class="g-tr">2. gelişme paragrafını özetleyen cümle (ör. "skills such as X and Y")</span></li>
+                                <li><span class="g-tr">Genel, tarafsız bir kapanış cümlesi.</span></li>
+                            </ol>
+                        </div>
+                    </details>
+                </div>
+
+                <aside class="g-callout g-callout-warn">
+                    <p class="g-callout-title">Fikrini nerede söylersin?</p>
+                    <p><strong>Opinion-led</strong> soruda baştan sona bir tarafı savunursun. <strong>Discuss both views</strong> ve <strong>Advantages/Disadvantages</strong> sorularında kompozisyon boyunca tarafsızsın; soruda "give your own opinion" gibi bir ifade varsa fikrini beyan edeceğin <strong>tek yer sonuç paragrafıdır</strong> ve orada gelişmelerde yazmadığın, yeni bir sebep sunarsın. Soru fikrini hiç sormuyorsa hiç fikrini söyleme.</p>
+                </aside>
+
+                <h4 class="g-h4">Kontrol listesi</h4>
+                <ul class="g-list g-check">
+                    <li><strong>Süre:</strong> 5 dakika outline, 30 dakika yazma, 5 dakika kontrol.</li>
+                    <li><strong>Kelime sayısı</strong> ve <strong>format</strong>: paragraflar net ayrılmış mı?</li>
+                    <li><strong>Gramer yapıları:</strong> relative clause, noun clause, passive voice (örneklerde), comparative/superlative (örnek ve detaylarda), if cümleleri.</li>
+                    <li><strong>Özne fiil uyumu.</strong></li>
+                    <li><strong>Kısaltma yok:</strong> <em>don't</em> değil <em>do not</em>.</li>
+                    <li><strong>Kelime ve ifade tekrarı yok:</strong> her kelime kendini tekrar etmemeli.</li>
+                    <li><strong>İleri seviye kelimeler:</strong> sık çıkan konuların (eğitim, çevre, teknoloji, sağlık ...) ileri seviye kelimeleri ezberlenebilir.</li>
+                    <li><strong>Noktalama ve imla kuralları:</strong> çok önemli.</li>
+                    <li><strong>Zaman ve bağlaç kullanımı.</strong></li>
+                    <li><strong>El yazısı:</strong> sınava kâğıtta giriyorsan yazının okunaklı olması lazım.</li>
+                </ul>
+                <p>Kaliteli noktalar bulmak için "Ideas for IELTS Topics" gibi konu fikirleri derleyen kaynaklara bakabilirsin.</p>
+
+                <aside class="g-callout g-callout-site">
+                    <p class="g-callout-title">Bu sitede</p>
+                    <ul>
+                        <li>Writing testlerinde yazarken kelime sayın canlı görünür; Task 1 ve Task 2 arasında istediğin gibi geçebilirsin. Task 1 görselleri çizgi, çubuk, pasta grafik ve tablo olarak dönüşümlü gelir.</li>
+                        <li>Yazın gönderildiğinde dört resmi kritere göre ayrı ayrı puanlanır; en önemli hataların düzeltilmiş halleriyle gösterilir.</li>
+                        <li>Puanlamayı gerçek sınav görevlilerinin puanladığı örnek kompozisyonlarla karşılaştırarak ayarlıyoruz ve geliştirmeye devam ediyoruz.</li>
+                    </ul>
+                </aside>
+            </section>
+
+            <!-- ================= 4. Reading ================= -->
+            <section class="g-section" id="reading" aria-labelledby="h-reading">
+                <p class="g-num">Bölüm 4</p>
+                <h2 id="h-reading">Reading</h2>
+                <p class="g-lead">60 dakikada 3 uzun akademik metin ve 40 soru. Metinler sırayla zorlaşır. Reading'de en büyük düşman zamandır: her metne yaklaşık 20 dakika düşer ve cevapları aktarmak için ek süre verilmez. Bu yüzden teknikler çok önemli.</p>
+
+                <h3>Soru tipleri</h3>
+                <ul class="g-list">
+                    <li><strong>True / False / Not Given</strong> (bilgi) ve <strong>Yes / No / Not Given</strong> (yazarın görüşü).</li>
+                    <li><strong>Başlık eşleştirme</strong>: her paragrafa listeden bir başlık.</li>
+                    <li><strong>Eşleştirme ve sınıflandırma</strong> ("match", "classify"): bir bilginin hangi paragrafta geçtiği, bir görüşün kime ait olduğu.</li>
+                    <li><strong>Keyword boşluk doldurma</strong>: not, özet, tablo ya da cümle tamamlama.</li>
+                    <li><strong>Cümle yarısı tamamlama</strong>: şıklı ya da "Complete each sentence with the correct ending" kutusuyla.</li>
+                    <li><strong>Çoktan seçmeli</strong> ve <strong>"Choose TWO"</strong> soruları.</li>
+                </ul>
+
+                <h3>Başlık eşleştirme tekniği</h3>
+                <ol class="g-steps">
+                    <li>Hangi paragrafın başlığını arıyorsan <strong>o paragrafın ilk iki cümlesini</strong> oku.</li>
+                    <li>Bu iki cümleden anladığın genel anlamı <strong>2–3 kelimeyle</strong> özetleyerek yanına not al.</li>
+                    <li>Kutudaki başlıklardan aynı anlamı taşıyanla eşleştir.</li>
+                    <li>Ne olursa olsun ilk iki cümleden aşağıya inme. Geniş okuma yaparsan hem zamanın biter hem bir tuzağa düşebilirsin.</li>
+                    <li>Bir paragraf ötekilere göre orantısal olarak kısaysa ilk iki cümlesini değil, tamamını oku.</li>
+                </ol>
+
+                <h3>Bu dört bağlaca dikkat</h3>
+                <p>Cümlenin asıl söylemek istediği çoğu zaman bağlaçtan sonraki ana cümlededir. Altı çizili kısımlar dikkat etmen gereken cümlelerdir:</p>
+                <ul class="g-phrases g-svo">
+                    <li><em>Although</em> SVO, <u>SVO</u>.</li>
+                    <li><em>Despite</em> + isim, <u>SVO</u>.</li>
+                    <li>SVO, <em>but</em> <u>SVO</u>.</li>
+                    <li>SVO <em>whereas</em> <u>SVO</u>.</li>
+                </ul>
+                <p class="g-small">SVO: özne, fiil, nesne; yani tam bir cümle.</p>
+
+                <h3>True / False / Not Given</h3>
+                <aside class="g-callout g-callout-warn">
+                    <p class="g-callout-title">Üç cevabın farkı</p>
+                    <p><strong>True</strong>: ifade metne göre doğru. <strong>False</strong>: metne göre yanlış, metin tersini söylüyor. <strong>Not Given</strong>: metinde bu konuda bilgi yok. Kendi bildiklerini değil, sadece metni esas al.</p>
+                </aside>
+                <ul class="g-list">
+                    <li>Kelime bilgisi çok önemli; dikkatsizlik yapma.</li>
+                    <li>Talimatlara (instructions) dikkat et.</li>
+                    <li>Öbek şeklinde çıkar ve sorular arka arkaya, metindeki sırayla gelir.</li>
+                    <li>Sorularda genellikle metindeki ifadelerin eş anlamlılarla yeniden yazılmış (paraphrase edilmiş) halleri kullanılır.</li>
+                </ul>
+
+                <h3>Sıralı ve dağınık sorular</h3>
+                <ul class="g-list">
+                    <li><strong>Öbek soru tipleri</strong> (True/False, cümle yarısı tamamlama, keyword boşluk doldurma) metinde sırayla gelir. Bu tipler metnin başında geliyorsa direkt baştan okumaya ve cevaplamaya başla.</li>
+                    <li><strong>Dağınık soru tipleri:</strong> sorunun başında "match" ya da "classify" çıkıyorsa teknik olarak cevaplar metnin her yerine dağılmıştır.</li>
+                    <li><strong>Keyword boşluk doldurmada</strong> anahtar kelimeler bazen dip dibe çıkmayabilir; cevaplar metinde aralıklı olabilir, buna dikkat et.</li>
+                    <li><strong>Kelime sınırını oku.</strong> "NO MORE THAN TWO WORDS" yazıyorsa üç kelime yazmak, doğru bilgi olsa bile yanlıştır.</li>
+                    <li><strong>Takıldığın soruda bekleme.</strong> İşaretle, devam et, sonra dön. Boş bırakma: yanlış cevap puan düşürmez.</li>
+                </ul>
+
+                <aside class="g-callout g-callout-site">
+                    <p class="g-callout-title">Bu sitede</p>
+                    <ul>
+                        <li>Reading testleri gerçek bilgisayar sınavındaki gibi: metin solda, sorular sağda. Metinde istediğin yeri işaretleyip not alabilirsin.</li>
+                        <li>Bilmediğin bir kelimeyi seçip <strong>Deftere ekle</strong> dersen geçtiği cümleyle kaydedilir; Türkçe anlamı ve örnek cümlesiyle kartlarla tekrar edersin. <a asp-controller="Vocabulary" asp-action="Words">Kelime listelerinde</a> IELTS metinlerinde sık geçen kelimeler de var.</li>
+                        <li>Testler sınavın uzunluğunda ve soru dağılımında hazırlandı. İlerlemem sayfasında hangi soru tipinde kaç doğru yaptığını görürsün.</li>
+                    </ul>
+                </aside>
+
+                <h3>Sınav dışında</h3>
+                <p>Her gün İngilizce bir şey oku: bir kitap, bir makale. <strong>BBC News</strong>'i ve <strong>BBC News Türkçe</strong>'yi açıp aynı haberin hem İngilizcesini hem Türkçesini okumak Reading'i geliştirir. Bilmediğin kelimenin anlamını, yakın anlamlılarını ve cümle içinde bir kullanımını bir yapay zekâ asistanından öğrenerek kelime bilgini büyütebilirsin.</p>
+            </section>
+
+            <!-- ================= 5. Listening ================= -->
+            <section class="g-section" id="listening" aria-labelledby="h-listening">
+                <p class="g-num">Bölüm 5</p>
+                <h2 id="h-listening">Listening</h2>
+                <p class="g-lead">Sınava Listening ile başlarsın. Yaklaşık 30 dakika, 4 bölüm, toplam 40 soru. Her kaydı <strong>yalnızca bir kez</strong> dinlersin; her dinlemeden önce sorulara bakman için zaman verilir.</p>
+
+                <div class="g-table-wrap">
+                    <table class="g-table">
+                        <thead>
+                            <tr><th>Bölüm</th><th>Ne dinlersin?</th><th>Sık çıkan soru tipleri</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Part 1</td><td>İki kişi arasında günlük bir diyalog</td><td>Alfabetik (harf harf söylenen isimler), rakam, harita, keyword, şıklı, matching</td></tr>
+                            <tr><td>Part 2</td><td>Sosyal hayat hakkında tek kişinin konuşması (monolog)</td><td>Şıklı, matching, harita ya da plan</td></tr>
+                            <tr><td>Part 3</td><td>Dört kişiye kadar, eğitim konulu bir konuşma</td><td>Matching, keyword, şıklı</td></tr>
+                            <tr><td>Part 4</td><td>Akademik bir konuda monolog</td><td>Keyword not tamamlama</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <aside class="g-callout g-callout-warn">
+                    <p class="g-callout-title">Zor bölüme geçiş: Part 3</p>
+                    <p>Sorular gitgide zorlaşır ve asıl sıçrama Part 2'den Part 3'e geçerken olur. Bu yüzden ilk 20 sorudan 16 doğru yapmak iyi bir hedeftir.</p>
+                </aside>
+
+                <h3>Cevabı yazarken</h3>
+                <ul class="g-list">
+                    <li><strong>Alfabe sorulursa söylediği harfleri not al.</strong> İsimler ve adresler harf harf söylenir.</li>
+                    <li><strong>Ne duyuyorsan onu yaz.</strong> Duymadığın bir "s" takısını asla ekleyemezsin; cevabın yazımı da tam doğru olmalı.</li>
+                    <li><strong>Tarihler:</strong> "the 24th of December" derse sadece <em>24th December</em> ya da <em>24 December</em> yazılır.</li>
+                    <li><strong>Sayılar:</strong> "double five" diyorsa <em>55</em> yazarsın; ama "two five" derse <em>25</em> yazılır. "Double" sadece çift yaptırır.</li>
+                    <li><strong>Aralıklar:</strong> "5 to 10" derse <em>5–10</em> de yazılabilir, <em>5 to 10</em> de. Ama burada talimat farkı var: <em>5 to 10</em> yazabilmek için talimatta iki sayı ve bir kelimeye izin verilmesi gerekir.</li>
+                    <li><strong>Düzeltmelere dikkat.</strong> "It's 2296. Oh sorry, no, 2269." gibi düzeltmeler çok yaygın bir tuzaktır; son söyleneni yaz.</li>
+                    <li><strong>"r" harfine dikkat:</strong> İngiliz aksanında "r" çoğu zaman okunmaz; "or" yerine "a" gibi duyulur, "car" kelimesi "kaa" gibi gelir.</li>
+                </ul>
+
+                <h3>Soru tiplerine göre</h3>
+                <ul class="g-list">
+                    <li><strong>Keyword sorularında</strong> sorular paraphrase edilerek sorulabilir; aynı kelimeyi değil, aynı anlamı bekle.</li>
+                    <li><strong>Matching</strong> soruları sırayla gelir; özellikle 11–20 arasında çıkarsa zor olmaz. 20'den sonra da sırayla gelir ama paragraflar daha uzundur.</li>
+                    <li><strong>Harita soruları</strong>, soruların sırasını bozma olasılığı olan nadir sorulardandır. Yön ifadelerini iyi dinle.</li>
+                    <li><strong>Şıklı sorular</strong> nispeten zordur; konuşmacılar genelde bütün şıklardan bahseder, dikkat etmek gerekir.</li>
+                </ul>
+
+                <h3>Doğru teknik</h3>
+                <ul class="g-list">
+                    <li><strong>Dinleyip çevirmek yerine</strong> hem dinleyip işaretle hem de 2–3 kelimelik küçük notlar al (note taking).</li>
+                    <li><strong>Okuma sürelerini iyi kullan.</strong> Birinci bölümde verilen süreleri arka sayfalardaki sorulara bakmak ya da not almak için kullan; anahtar kelimelerin altını çiz ve boşluğa ne geleceğini tahmin et: sayı mı, isim mi, yer mi?</li>
+                    <li><strong>Süre:</strong> kâğıtla giriyorsan cevapları aktarmak için sonda 10 dakika, bilgisayarda 2 dakika verilir.</li>
+                </ul>
+
+                <h3>Harita sorularında yön ifadeleri</h3>
+                <ul class="g-phrases">
+                    <li>opposite · next to · beside · between ... and ...</li>
+                    <li>on your left / on your right · straight ahead</li>
+                    <li>at the far end of · in the corner · just past · beyond</li>
+                    <li>north / south / east / west of ...</li>
+                </ul>
+
+                <aside class="g-callout g-callout-site">
+                    <p class="g-callout-title">Bu sitede</p>
+                    <ul>
+                        <li>Kayıtlar gerçek sınavdaki gibi bir kez çalar; her bölümden önce soruları okuma süren var. Konuşmacılar hem İngiliz hem Amerikan aksanıyla konuşur.</li>
+                        <li>Testler yeni sınav formatında: form ve not doldurma, tablolar, şıklı ve matching soruları.</li>
+                        <li>Dinlerken bilmediğin kelimeyi deftere ekleyip sonra tekrar edebilirsin.</li>
+                    </ul>
+                </aside>
+
+                <h3>Sınav dışında</h3>
+                <p>Kulağını geliştirmelisin. Her gün bir podcast ya da kısa video dinle; bir dakikalık bir bölümü yazıya dökmeye çalışmak kaçırdığın sesleri bulmanın en etkili yoludur.</p>
+            </section>
+
+            <!-- ================= 6. Kaynaklar ================= -->
+            <section class="g-section" id="kaynaklar" aria-labelledby="h-kaynaklar">
+                <p class="g-num">Bölüm 6</p>
+                <h2 id="h-kaynaklar">Sitenin dışında işe yarayan kaynaklar</h2>
+                <dl class="g-resources">
+                    <div><dt>IELTS Liz</dt><dd>YouTube kanalı. Sınavın konseptini anlamak ve Reading teknikleri için.</dd></div>
+                    <div><dt>Cambridge IELTS kitapları</dt><dd>Resmi sınav kitapları. Listening ve Reading için gerçek sınav pratiği. Bunun yanında her gün İngilizce bir kitap okuyabilirsin.</dd></div>
+                    <div><dt>BBC News ve BBC News Türkçe</dt><dd>Aynı haberi iki dilde okuyarak Reading ve kelime çalışması.</dd></div>
+                    <div><dt>IELTS Speaking for Success</dt><dd>Spotify'da podcast, web sitesi de var. Sorulan soruyu "doğru" cevaplamaktan çok, soruyu doğru anlamanın ve doğru bir gramerle, zengin kelimelerle akıcı konuşmanın önemini gösterir.</dd></div>
+                    <div><dt>Lunchclub</dt><dd>İnsanlarla İngilizce konuşabileceğin bir site; Speaking pratiği için.</dd></div>
+                    <div><dt>IELTS-up Online Lessons</dt><dd>YouTube kanalı. Writing için kaynak.</dd></div>
+                    <div><dt>IELTS Jacky</dt><dd>Listening çalışmak için.</dd></div>
+                    <div><dt>Voscreen</dt><dd>İngilizceni geliştirmek için film ve dizi sahneleriyle kısa alıştırmalar.</dd></div>
+                </dl>
+                <p class="g-closing">Hazırsan bir bölüm seç ve başla. En iyi ölçüm, sınavın kendisi gibi bir deneme.</p>
+                <div class="g-cta">
+                    <a class="btn-ink" asp-controller="Mock" asp-action="Index">Tam deneme sınavını başlat</a>
+                    <a class="btn-line" asp-controller="Home" asp-action="Index" asp-fragment="bolumler">Bölüm seç</a>
+                </div>
+            </section>
+        </article>
+    </div>
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/guide.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script>
+        // İçindekiler: ekranda okunan bölüm işaretlensin
+        (function () {
+            var links = document.querySelectorAll('.g-toc a');
+            if (!('IntersectionObserver' in window) || !links.length) return;
+            var byId = {};
+            links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+            var obs = new IntersectionObserver(function (entries) {
+                entries.forEach(function (e) {
+                    if (!e.isIntersecting) return;
+                    links.forEach(function (a) { a.classList.remove('is-current'); });
+                    var a = byId[e.target.id];
+                    if (a) a.classList.add('is-current');
+                });
+            }, { rootMargin: '-20% 0px -70% 0px' });
+            document.querySelectorAll('.g-section').forEach(function (s) { obs.observe(s); });
+        })();
+    </script>
+}

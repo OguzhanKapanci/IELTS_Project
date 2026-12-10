@@ -194,6 +194,87 @@ a:hover {
     color: #1e180d;
 }
 
+/* Hesap menüsü: adın yazdığı tek düğme; açılınca Paketler ve Çıkış yap */
+.nav-account {
+    position: relative;
+}
+
+.nav-account-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    list-style: none;
+    cursor: pointer;
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.0625rem;
+    color: var(--clay-deep);
+    padding: .45rem .95rem;
+    border: 1px solid var(--sand);
+    border-radius: 999px;
+    white-space: nowrap;
+    max-width: 16rem;
+    transition: border-color .15s, background-color .15s;
+}
+
+.nav-account-btn::-webkit-details-marker { display: none; }
+
+.nav-account-btn:hover,
+.nav-account[open] .nav-account-btn {
+    border-color: var(--clay);
+    background: var(--cream);
+}
+
+.nav-account-name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.nav-account[open] .nav-account-btn svg {
+    transform: rotate(180deg);
+}
+
+.nav-account-menu {
+    position: absolute;
+    right: 0;
+    top: calc(100% + .5rem);
+    min-width: 11rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: 0 8px 24px rgba(30, 24, 13, .08);
+    padding: .4rem;
+    z-index: 10;
+}
+
+.nav-account-menu a,
+.nav-account-logout {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: .55rem .75rem;
+    border-radius: 6px;
+    font: inherit;
+    font-size: .9375rem;
+    color: var(--ink);
+    text-decoration: none;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.nav-account-menu a:hover,
+.nav-account-logout:hover {
+    background: var(--cream);
+}
+
+.nav-account-logout {
+    color: var(--clay-deep);
+    border-top: 1px solid var(--line);
+    border-radius: 0 0 6px 6px;
+    margin-top: .25rem;
+}
+
 /* Gece/gündüz düğmesi: sadece ikon */
 .theme-toggle {
     display: inline-grid;
@@ -282,6 +363,13 @@ a:hover {
     .nav-user {
         margin-left: 0;
         flex-wrap: wrap;
+    }
+
+    /* Telefonda hesap menüsü açılır kutu değil, sayfanın akışında açılır */
+    .nav-account-menu {
+        position: static;
+        box-shadow: none;
+        margin-top: .5rem;
     }
 }
 

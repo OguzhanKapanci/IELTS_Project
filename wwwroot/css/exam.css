@@ -794,6 +794,23 @@ button {
     outline-offset: 2px;
 }
 
+/* Harita / plan soruları */
+.q-map {
+    margin: 0 0 1.25rem;
+    padding: .75rem;
+    border: 1px solid var(--ex-sand);
+    border-radius: 10px;
+    background: #fff;
+}
+
+.q-map img {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    margin: 0 auto;
+}
+
 .q-box {
     margin: 0 0 1.25rem;
     padding: 1rem 1.25rem;
