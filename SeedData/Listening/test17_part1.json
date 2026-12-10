@@ -1,0 +1,386 @@
+{
+  "test": {
+    "title": "Listening Test 17",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "emma": {
+      "name": "Jenna",
+      "voice": "af_sky",
+      "lang": "en-us"
+    },
+    "agent": {
+      "name": "Agent",
+      "voice": "am_adam",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 1,
+    "title": "Renting an apartment for the summer",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test17/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a woman phoning a rental agency about an apartment for the summer. First, you have some time to look at questions 1 to 6."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 6."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "agent",
+      "text": "Good morning, Harbor View Rentals. How can I help you?"
+    },
+    {
+      "s": "emma",
+      "text": "Hi. I'm looking for a furnished apartment for the summer. I'm doing an internship in the city from June to August, and I saw a few places listed on your website."
+    },
+    {
+      "s": "agent",
+      "text": "Sure, I can help with that. Can I start by taking your name?"
+    },
+    {
+      "s": "emma",
+      "text": "Yes, it's Jenna Whitlock. That's W-H-I-T-L-O-C-K.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "Thanks, Jenna. And what's the best number to reach you on?"
+    },
+    {
+      "s": "emma",
+      "text": "It's 415 708 2296."
+    },
+    {
+      "s": "agent",
+      "text": "Let me read that back: 415 708 2296?"
+    },
+    {
+      "s": "emma",
+      "text": "Oh, sorry, no. It's 2269 at the end. I always mix those up.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "No problem. 415 708 2269. So, which apartments were you interested in?"
+    },
+    {
+      "s": "emma",
+      "text": "There was one on Grant Avenue that looked nice. A studio, I think."
+    },
+    {
+      "s": "agent",
+      "text": "Ah, I'm afraid that one was rented last week. But we have a couple of similar places. There's a one-bedroom apartment on Clement Street, which is about twenty minutes from downtown by bus."
+    },
+    {
+      "s": "emma",
+      "text": "What's the rent?"
+    },
+    {
+      "s": "agent",
+      "text": "It's two thousand one hundred a month, and that includes all utilities, so electricity, water and heating. Internet is extra, though, about fifty dollars a month."
+    },
+    {
+      "s": "emma",
+      "text": "Two thousand one hundred. That's a little more than I was hoping to spend, but if the bills are included, it's not too bad.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "It's a really nice place. It's on the third floor, and the building has an elevator, which not all the older buildings do. The kitchen's quite small, but it was completely renovated last year."
+    },
+    {
+      "s": "emma",
+      "text": "And is there a washing machine?"
+    },
+    {
+      "s": "agent",
+      "text": "Not in the apartment itself, but there's a laundry room in the basement that tenants share.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "emma",
+      "text": "That's fine. What about the neighborhood? Is it noisy?"
+    },
+    {
+      "s": "agent",
+      "text": "It's pretty quiet, actually. The street is mostly residential. The one thing I'd mention is that it's right next to a park, so you might hear children playing in the mornings, but most people see that as a plus.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "emma",
+      "text": "Oh, I'd love to be near a park. I like to run before work."
+    },
+    {
+      "s": "agent",
+      "text": "Then you'll like it. The park has a running track around the lake."
+    },
+    {
+      "s": "emma",
+      "text": "Is it possible to have a bike there? I was planning to bring mine."
+    },
+    {
+      "s": "agent",
+      "text": "Yes, there's a storage room on the ground floor where tenants can keep bicycles.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "emma",
+      "text": "And how far is the nearest grocery store?"
+    },
+    {
+      "s": "agent",
+      "text": "There's a small one on the corner, and a bigger supermarket about ten minutes' walk away. There's also a farmers' market in the park on Sunday mornings."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 7 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "emma",
+      "text": "So what would I need to do if I wanted to rent it?"
+    },
+    {
+      "s": "agent",
+      "text": "Well, first, we'd ask you to fill in an application form, which you can do online. We'll also need a reference."
+    },
+    {
+      "s": "emma",
+      "text": "A reference from my employer?"
+    },
+    {
+      "s": "agent",
+      "text": "Usually, yes, but for students and interns, we accept a letter from a previous landlord instead. Do you have one?"
+    },
+    {
+      "s": "emma",
+      "text": "Yes, I rented a room during my second year at college. I'm sure the landlord would write something for me.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "Great. Then there's the deposit, which is equal to one month's rent. You'd get that back at the end of your stay, as long as there's no damage."
+    },
+    {
+      "s": "emma",
+      "text": "OK. And when could I see the apartment? I'm not in the city right now."
+    },
+    {
+      "s": "agent",
+      "text": "We can do a video tour, if you like. One of our agents walks around the apartment with a phone, and you can ask questions as you go. We find a lot of people prefer that to looking at photographs."
+    },
+    {
+      "s": "emma",
+      "text": "That sounds perfect. Could we do it this week?"
+    },
+    {
+      "s": "agent",
+      "text": "Let me check. Thursday afternoon is booked up, but I could do Friday at eleven a.m."
+    },
+    {
+      "s": "emma",
+      "text": "Friday at eleven works for me.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "Good. And just so you know, the earliest move-in date is the first of June, and the minimum stay is ten weeks."
+    },
+    {
+      "s": "emma",
+      "text": "Ten weeks. That's fine, my internship is twelve weeks.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "Perfect. One last thing: how did you hear about us? We're doing a survey."
+    },
+    {
+      "s": "emma",
+      "text": "A friend of mine rented through you last year, actually. She recommended you.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "agent",
+      "text": "That's great to hear. I'll send you a link for Friday's tour by email."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 10,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Harbor View Rentals: enquiry",
+        "lines": [
+          {
+            "h": "Customer"
+          },
+          {
+            "q": 1
+          },
+          {
+            "q": 2
+          },
+          {
+            "t": "needs a furnished apartment from June to August"
+          },
+          {
+            "h": "Apartment on Clement Street"
+          },
+          {
+            "q": 3
+          },
+          {
+            "t": "internet costs about $50 a month extra"
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "q": 6
+          },
+          {
+            "h": "Renting"
+          },
+          {
+            "q": 7
+          },
+          {
+            "q": 8
+          },
+          {
+            "q": 9
+          },
+          {
+            "q": 10
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Name: Jenna ________",
+          "answer": "Whitlock"
+        },
+        {
+          "number": 2,
+          "text": "Phone number: 415 708 ________",
+          "answer": "2269"
+        },
+        {
+          "number": 3,
+          "text": "rent: $________ a month, including utilities",
+          "answer": "2100",
+          "acceptedAnswers": [
+            "2100",
+            "2,100"
+          ]
+        },
+        {
+          "number": 4,
+          "text": "shared laundry room in the ________",
+          "answer": "basement"
+        },
+        {
+          "number": 5,
+          "text": "the building is next to a ________",
+          "answer": "park"
+        },
+        {
+          "number": 6,
+          "text": "bicycles can be kept in a ________ room",
+          "answer": "storage"
+        },
+        {
+          "number": 7,
+          "text": "reference: a letter from a previous ________",
+          "answer": "landlord"
+        },
+        {
+          "number": 8,
+          "text": "video tour: ________ at 11 a.m.",
+          "answer": "Friday"
+        },
+        {
+          "number": 9,
+          "text": "minimum stay: ________ weeks",
+          "answer": "10",
+          "acceptedAnswers": [
+            "10",
+            "ten"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "heard about the agency from a ________",
+          "answer": "friend"
+        }
+      ]
+    }
+  ]
+}

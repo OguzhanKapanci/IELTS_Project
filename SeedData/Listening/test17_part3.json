@@ -1,0 +1,402 @@
+{
+  "test": {
+    "title": "Listening Test 17",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "nina": {
+      "name": "Nina",
+      "voice": "af_kore",
+      "lang": "en-us"
+    },
+    "sam": {
+      "name": "Sam",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 3,
+    "title": "Evaluating a language exchange program",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test17/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two education students, Nina and Sam, discussing a study they carried out on a language exchange program. First, you have some time to look at questions 21 to 26."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 26."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "sam",
+      "text": "So, Nina, we need to decide what goes in the findings section of our report. Shall we start with the participants?"
+    },
+    {
+      "s": "nina",
+      "text": "Yes. So, we had forty students in the program, twenty international students learning English and twenty American students learning other languages. Each one was paired with a partner, and they were supposed to meet for an hour a week for ten weeks."
+    },
+    {
+      "s": "sam",
+      "text": "And the first thing we found was that only about half the pairs actually kept meeting for the whole ten weeks."
+    },
+    {
+      "s": "nina",
+      "text": "Right. And when we asked why, the main reason wasn't that people lost interest, which is what I'd expected. It was mostly that their schedules didn't match. Their classes and part-time jobs kept changing, so it got harder and harder to find a time to meet.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "That's an important point. We should suggest that the program matches people according to their timetables, not just their languages."
+    },
+    {
+      "s": "nina",
+      "text": "Definitely. Now, what about the pairs that did keep going? What did they say they'd gained?"
+    },
+    {
+      "s": "sam",
+      "text": "Well, the thing most people mentioned was confidence. Almost everyone said they felt much less nervous about speaking. Surprisingly few mentioned grammar or vocabulary.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "Which makes sense. The meetings were very informal. Nobody was correcting anyone's mistakes."
+    },
+    {
+      "s": "sam",
+      "text": "Mm. And another thing that came up quite a lot was that they'd learned about each other's cultures. Several of the American students said they'd never really talked to an international student before."
+    },
+    {
+      "s": "nina",
+      "text": "I think that's actually one of the most interesting findings. We should make more of it in the report.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Agreed. Then there's the question of where the meetings took place. We gave them a list of suggestions, didn't we?"
+    },
+    {
+      "s": "nina",
+      "text": "Yes. Most pairs met in the campus café at first, but a lot of them said it was too noisy to hear each other properly, so they moved to the library.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "And some of them met online, especially later in the semester when they were busy with exams. But the ones who met online seemed to stop meeting sooner than the others.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "That's true, although we only had a few online pairs, so we can't really draw any firm conclusions from that."
+    },
+    {
+      "s": "sam",
+      "text": "Good point. We'll need to mention that as a limitation."
+    },
+    {
+      "s": "nina",
+      "text": "And the last thing in this section is the topic cards. The program gave every pair a set of cards with suggested topics to talk about."
+    },
+    {
+      "s": "sam",
+      "text": "Hardly anyone used them after the first couple of weeks. Most people said they preferred to talk about whatever came up naturally.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 27 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "nina",
+      "text": "OK, so now we need to write the recommendations. What do you think we should say about the length of the program?"
+    },
+    {
+      "s": "sam",
+      "text": "I think ten weeks is about right, actually. But it should start earlier in the semester, before the workload gets heavy."
+    },
+    {
+      "s": "nina",
+      "text": "I agree. Starting in the second week instead of the fifth would make a big difference.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "What about pairing? Should students choose their own partners?"
+    },
+    {
+      "s": "nina",
+      "text": "I'm not sure that's a good idea. Some people would end up without a partner. I'd rather the coordinator matched them, but using a short questionnaire about their interests as well as their timetables.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "That makes sense. And I think there should be some kind of event at the start where everyone meets, so the first meeting isn't so awkward."
+    },
+    {
+      "s": "nina",
+      "text": "Yes, a welcome party, maybe. Several people said the first meeting was the hardest part."
+    },
+    {
+      "s": "sam",
+      "text": "One more thing. Should we recommend that the meetings are counted for credit? Some universities do that."
+    },
+    {
+      "s": "nina",
+      "text": "I don't think so. The students we interviewed liked the fact that it was voluntary and relaxed. If it were assessed, it might feel more like a class.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Fair enough. So who should we send the report to? Our tutor, obviously, but anyone else?"
+    },
+    {
+      "s": "nina",
+      "text": "I think the international office should see it. They're the ones who run the program, so they're the people who can actually make changes.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Good. Let's aim to have a draft ready by Friday."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 26,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 21,
+          "text": "Why did many pairs stop meeting?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "They lost interest in the program."
+            },
+            {
+              "key": "B",
+              "text": "They had difficulty finding a time to meet."
+            },
+            {
+              "key": "C",
+              "text": "They did not get on with their partners."
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "What did most participants say they had gained?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "more confidence in speaking"
+            },
+            {
+              "key": "B",
+              "text": "a wider vocabulary"
+            },
+            {
+              "key": "C",
+              "text": "better grammar"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "What do the students agree to emphasize in the report?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "the informal style of the meetings"
+            },
+            {
+              "key": "B",
+              "text": "the number of students who took part"
+            },
+            {
+              "key": "C",
+              "text": "what participants learned about other cultures"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "Why did many pairs stop meeting in the campus café?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was too expensive."
+            },
+            {
+              "key": "B",
+              "text": "It was too noisy."
+            },
+            {
+              "key": "C",
+              "text": "It closed early."
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "What do the students say about pairs who met online?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "They tended to stop meeting earlier."
+            },
+            {
+              "key": "B",
+              "text": "They met more often than other pairs."
+            },
+            {
+              "key": "C",
+              "text": "They preferred it to meeting in person."
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "text": "What happened to the topic cards?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Students found them very helpful."
+            },
+            {
+              "key": "B",
+              "text": "Students asked for more of them."
+            },
+            {
+              "key": "C",
+              "text": "Students soon stopped using them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "What do the students recommend for each of the following aspects of the program? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.",
+      "layout": {
+        "boxTitle": "Recommendations",
+        "title": "Aspects of the program"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "should be decided by the coordinator"
+        },
+        {
+          "key": "B",
+          "text": "should begin sooner"
+        },
+        {
+          "key": "C",
+          "text": "should be shorter"
+        },
+        {
+          "key": "D",
+          "text": "should not change"
+        },
+        {
+          "key": "E",
+          "text": "should go to the international office"
+        },
+        {
+          "key": "F",
+          "text": "should be made compulsory"
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "text": "start date",
+          "answer": "B"
+        },
+        {
+          "number": 28,
+          "text": "choice of partners",
+          "answer": "A"
+        },
+        {
+          "number": 29,
+          "text": "credit for the program",
+          "answer": "D"
+        },
+        {
+          "number": 30,
+          "text": "the final report",
+          "answer": "E"
+        }
+      ]
+    }
+  ]
+}

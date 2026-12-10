@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 17",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 17",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Olivia",
+    "part1": {
+      "topics": [
+        {
+          "name": "Work or studies",
+          "intro": "Let's talk about what you do. Do you work or are you a student?",
+          "questions": [
+            "What do you like most about your job or your studies?",
+            "Is there anything you find difficult about it?",
+            "Would you like to change your job or subject in the future? Why or why not?"
+          ]
+        },
+        {
+          "name": "Bicycles",
+          "intro": "Now let's talk about bicycles.",
+          "questions": [
+            "How often do you ride a bicycle?",
+            "Did you learn to ride a bicycle when you were a child?",
+            "Is your city a good place for cyclists? Why or why not?",
+            "Do you think more people should cycle to work?"
+          ]
+        },
+        {
+          "name": "The sky and stars",
+          "intro": "Let's move on to talk about the sky and stars.",
+          "questions": [
+            "Do you often look at the sky?",
+            "Can you see the stars clearly where you live?",
+            "Would you like to learn more about the stars and planets?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a time when you were very busy.",
+      "points": [
+        "when it was",
+        "what you had to do",
+        "how you managed your time"
+      ],
+      "ending": "and explain how you felt during that time.",
+      "roundingOff": "Do you often have busy periods like this?"
+    },
+    "part3": {
+      "theme": "work-life balance and stress",
+      "questions": [
+        "Why do people today often feel that they have too little time?",
+        "Do you think people work harder now than in the past?",
+        "What are the main causes of stress for young people in your country?",
+        "Should employers be responsible for their workers' mental health?",
+        "Is it a good idea for people to check their work emails in the evening?",
+        "How can people find a better balance between work and free time?",
+        "Do you think a four-day working week would be good for society?",
+        "In the future, will technology give people more free time or less?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

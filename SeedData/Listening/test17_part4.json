@@ -1,0 +1,228 @@
+{
+  "test": {
+    "title": "Listening Test 17",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lec": {
+      "name": "Lecturer",
+      "voice": "af_sarah",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: echolocation in bats",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test17/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear a lecture about how bats use sound to find their way. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lec",
+      "text": "Good afternoon. Today we're going to look at one of the most remarkable abilities in the animal kingdom: echolocation, the way bats use sound to find their way and catch their food in complete darkness."
+    },
+    {
+      "s": "lec",
+      "text": "Bats are a surprisingly large group. There are more than fourteen hundred species, which means that around one in five of all mammal species is a bat. They range in size from the bumblebee bat of Thailand, which weighs about two grams, to fruit bats with a wingspan of more than a meter and a half. Not all bats echolocate, by the way. Most of the large fruit bats find their food using their eyesight and sense of smell, but the great majority of smaller species depend on sound."
+    },
+    {
+      "s": "lec",
+      "text": "Let's begin with a little history. In the seventeen nineties, an Italian scientist called Lazzaro Spallanzani carried out a series of experiments to find out how bats could fly at night without crashing into things. He found that blinded bats could still fly perfectly well, but when he blocked their ears, they became completely lost. He concluded that bats somehow used their hearing to navigate, but he couldn't explain how, because the sounds they make are mostly too high for humans to hear.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The mystery wasn't solved until the nineteen thirties, when an American student, Donald Griffin, used a special microphone that could detect these high-frequency sounds. He showed that bats produce rapid calls and listen for the echoes that bounce back from objects around them. Griffin was the one who invented the word 'echolocation'.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "So how does it work? A bat produces a call, usually from its larynx, the same organ we use for speaking, and the sound travels out until it hits an object, such as a tree or an insect. Part of the sound is reflected back, and the bat's brain uses the time it takes for the echo to return to calculate how far away the object is. It can also tell the size of the object and the direction it's moving in. Some species produce their calls through the nose rather than the mouth, and these bats often have very strangely shaped noses that help to focus the sound into a narrow beam.",
+      "q": [
+        33,
+        34
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "These calls are extremely loud. In fact, some bats produce calls of up to a hundred and forty decibels, which is louder than a jet engine at close range. So how do they avoid deafening themselves? The answer is that a tiny muscle in the ear contracts just before each call, which reduces their hearing for a fraction of a second, and then relaxes in time to hear the echo.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "When a bat is searching for food, it calls about ten times a second. But when it detects an insect and moves in to catch it, the rate increases dramatically, to as many as two hundred calls a second. Researchers call this final burst of sound the 'feeding buzz', and it gives the bat a constantly updated picture of exactly where its prey is.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Of course, insects haven't simply accepted this situation. Over millions of years, many of them have developed defenses against bats. Some moths have ears that can detect bat calls, and when they hear one, they fold their wings and drop suddenly towards the ground. Others, such as the tiger moth, actually produce their own clicking sounds, which seem to confuse the bat or warn it that the moth tastes unpleasant. And some moths have wings covered in tiny scales that absorb sound, so that they produce a much weaker echo, a little like the stealth technology used in military aircraft.",
+      "q": [
+        37,
+        38
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Finally, let's think about why this matters to us. Research on echolocation has inspired a number of technologies. Engineers have studied bat calls to improve sonar systems, and there are now devices that help blind people to move around by sending out sound and converting the echoes into vibrations they can feel. Some blind people have even taught themselves to echolocate by making clicking sounds with their tongue.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "But bats themselves face serious threats. Many species are declining because of the loss of their habitat, and in North America millions of bats have died from a disease called white-nose syndrome, which is caused by a fungus that grows on the bats while they are hibernating in caves. Wind turbines are another danger, and researchers are now testing devices that emit sound to keep bats away from the blades.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Next week, we'll look at how dolphins and whales use echolocation underwater, and how it differs from what we've seen in bats."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Echolocation in bats",
+        "lines": [
+          {
+            "h": "History"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "h": "How it works"
+          },
+          {
+            "q": 33
+          },
+          {
+            "q": 34
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "h": "Defenses of insects"
+          },
+          {
+            "q": 37
+          },
+          {
+            "q": 38
+          },
+          {
+            "h": "Applications and threats"
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "Spallanzani found that bats could not navigate when their ________ were blocked",
+          "answer": "ears"
+        },
+        {
+          "number": 32,
+          "text": "Griffin detected the calls using a special ________",
+          "answer": "microphone"
+        },
+        {
+          "number": 33,
+          "text": "the bat calculates distance from the ________ the echo takes to return",
+          "answer": "time"
+        },
+        {
+          "number": 34,
+          "text": "some bats produce calls through the ________",
+          "answer": "nose"
+        },
+        {
+          "number": 35,
+          "text": "a small ________ in the ear protects the bat's hearing",
+          "answer": "muscle"
+        },
+        {
+          "number": 36,
+          "text": "the 'feeding buzz' gives the bat an updated picture of its ________",
+          "answer": "prey"
+        },
+        {
+          "number": 37,
+          "text": "some moths fold their ________ and drop towards the ground",
+          "answer": "wings"
+        },
+        {
+          "number": 38,
+          "text": "some moths have tiny ________ that absorb sound",
+          "answer": "scales"
+        },
+        {
+          "number": 39,
+          "text": "devices for blind people turn echoes into ________",
+          "answer": "vibrations"
+        },
+        {
+          "number": 40,
+          "text": "white-nose syndrome is caused by a ________",
+          "answer": "fungus"
+        }
+      ]
+    }
+  ]
+}

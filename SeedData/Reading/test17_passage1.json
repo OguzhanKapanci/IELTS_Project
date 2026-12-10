@@ -1,0 +1,187 @@
+{
+  "test": {
+    "title": "Academic Reading Test 17",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "From Bitter Drink to Sweet Bar: The Story of Chocolate",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Few foods are as widely loved today as chocolate, yet for most of its long history it was not eaten at all. It was drunk, and it tasted nothing like the sweet bars that fill the shelves of modern supermarkets. The story of how a bitter drink prepared in the forests of Central America became one of the world's favourite treats involves ancient civilisations, European royalty, a series of technical inventions and, less happily, the labour of millions of people who never tasted the product they helped to create."
+      },
+      {
+        "label": "",
+        "text": "Chocolate is made from the seeds of the cacao tree, a small tree that grows only in hot, humid regions within about twenty degrees of the equator. The seeds, which are usually called beans, grow inside large pods that sprout directly from the trunk. Each pod contains between thirty and fifty beans surrounded by a sweet, sticky pulp, and the beans develop their characteristic flavour only after they have been fermented, dried and roasted. Archaeologists have found traces of cacao on pottery in Ecuador that is more than five thousand years old, but it was the peoples of Mesoamerica, the region that now includes Mexico and much of Central America, who turned it into something special. The Maya and later the Aztecs roasted and ground the beans, mixed them with water and spices such as chilli, and poured the liquid from one vessel to another to create a layer of foam, which was regarded as the best part of the drink."
+      },
+      {
+        "label": "",
+        "text": "For the Aztecs, cacao was far more than a drink. The beans were so valuable that they were used as a form of money: according to one record from the sixteenth century, a rabbit could be bought for ten beans, and a turkey for a hundred. Because cacao trees could not be grown in the dry highlands around the Aztec capital, the beans had to be brought from lowland regions as a form of tax. Drinking chocolate was largely restricted to rulers, warriors and wealthy merchants, and it was often served at the end of a feast in highly decorated cups."
+      },
+      {
+        "label": "",
+        "text": "The first Europeans to encounter cacao were the Spanish, who arrived in Mexico in 1519. At first many of them disliked the bitter drink, but they gradually adapted it to their own tastes, replacing the chilli with sugar and adding cinnamon and vanilla. By the end of the century, chocolate was being shipped regularly to Spain, where it became fashionable among the nobility. Physicians of the period frequently recommended it as a medicine, claiming that it strengthened the stomach, relieved exhaustion and improved digestion, although there was little scientific evidence for these beliefs. From there it spread to Italy, France and England. In London, the first chocolate house opened in 1657, and these establishments soon became popular meeting places where wealthy men gathered to drink, gamble and discuss politics. However, because the beans had to be imported and ground by hand, chocolate remained an expensive luxury."
+      },
+      {
+        "label": "",
+        "text": "The transformation of chocolate from a drink into a food began in the nineteenth century, when a number of inventions made it cheaper and easier to produce. In 1828, the Dutch chemist Coenraad van Houten developed a press that removed most of the fat, known as cocoa butter, from the roasted beans. What remained could be ground into a fine powder that mixed easily with water, and this cocoa powder made the drink far more affordable. Just as importantly, the cocoa butter that had been removed could be added back to ground cacao and sugar to produce a paste that set into a solid. In 1847, the British company Fry's used this method to make what is generally considered to be the first chocolate bar."
+      },
+      {
+        "label": "",
+        "text": "Two further developments took place in Switzerland. In 1875, Daniel Peter combined chocolate with condensed milk, which had recently been invented by his neighbour Henri Nestlé, to produce the first milk chocolate. Peter had experimented for several years, because the water in ordinary milk caused the chocolate to go mouldy. Then, in 1879, Rodolphe Lindt invented a machine called a conche, which slowly stirred the chocolate for many hours, sometimes for several days. This process removed bitter flavours and produced the smooth texture that consumers now take for granted. Lindt kept his method secret for many years, which gave his company a considerable advantage over its rivals."
+      },
+      {
+        "label": "",
+        "text": "As chocolate became a product for ordinary people rather than the rich, demand for cacao grew enormously. Production gradually moved from the Americas to West Africa, which today supplies around two-thirds of the world's cacao, most of it from Côte d'Ivoire and Ghana. Nearly all of it is grown on small family farms, and many farmers earn very little from their crop; investigations have also found that large numbers of children work on cacao farms, often in dangerous conditions. In recent years, chocolate companies have promised to improve conditions, and certification schemes allow consumers to choose chocolate whose producers have been paid a fairer price. Whether these efforts will bring lasting change remains to be seen, but they are a reminder that the history of chocolate is not only a story of pleasure."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "The oldest evidence of cacao use has been found in Mexico.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 2,
+          "text": "The Maya and the Aztecs valued the foam on top of their chocolate drink.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 3,
+          "text": "Cacao trees grew well in the area around the Aztec capital.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 4,
+          "text": "Women in Aztec society were not permitted to drink chocolate.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 5,
+          "text": "The Spanish changed the recipe for the drink by adding sugar.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 6,
+          "text": "The first chocolate house in London was opened by a Spanish merchant.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 10,
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "Chocolate in the nineteenth century",
+        "lines": [
+          {
+            "h": "Van Houten (1828)"
+          },
+          {
+            "q": 7
+          },
+          {
+            "t": "cocoa powder made the drink cheaper"
+          },
+          {
+            "h": "Fry's (1847)"
+          },
+          {
+            "q": 8
+          },
+          {
+            "h": "Switzerland"
+          },
+          {
+            "q": 9
+          },
+          {
+            "q": 10
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 7,
+          "text": "invented a ________ that removed most of the cocoa butter",
+          "answer": "press"
+        },
+        {
+          "number": 8,
+          "text": "produced the first chocolate ________",
+          "answer": "bar"
+        },
+        {
+          "number": 9,
+          "text": "Peter used condensed milk because ordinary milk made chocolate go ________",
+          "answer": "mouldy"
+        },
+        {
+          "number": 10,
+          "text": "Lindt's conche stirred chocolate to give it a smooth ________",
+          "answer": "texture"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "SHORT_ANSWER",
+      "startNumber": 11,
+      "endNumber": 13,
+      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "options": null,
+      "wordLimit": 2,
+      "questions": [
+        {
+          "number": 11,
+          "text": "What could an Aztec buy for ten cacao beans?",
+          "answer": "rabbit",
+          "acceptedAnswers": [
+            "rabbit",
+            "a rabbit"
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Which region now produces about two-thirds of the world's cacao?",
+          "answer": "West Africa"
+        },
+        {
+          "number": 13,
+          "text": "What kind of farms grow nearly all of this cacao?",
+          "answer": "family farms",
+          "acceptedAnswers": [
+            "family farms",
+            "small family farms"
+          ]
+        }
+      ]
+    }
+  ]
+}

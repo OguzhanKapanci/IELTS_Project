@@ -1,0 +1,324 @@
+{
+  "test": {
+    "title": "Listening Test 17",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "mgr": {
+      "name": "Daniel",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 2,
+    "title": "Plans for a new youth center",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test17/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a town official talking at a public meeting about a new youth center. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "mgr",
+      "text": "Good evening, everyone, and thank you for coming. I'm Daniel Ortiz, and I'm in charge of the Maple Grove Youth Center project. I know many of you have questions, so I'll give you an update on where we are, and then there'll be time for discussion."
+    },
+    {
+      "s": "mgr",
+      "text": "First, a little background. The idea for a youth center came originally from a survey we carried out in local high schools two years ago. We expected students to ask for more sports facilities, but in fact the most common complaint was that there was simply nowhere for young people to meet in the evenings without spending money. That's really what this project is about.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "mgr",
+      "text": "The center will be built on the site of the old bus depot on River Road. Some people suggested we use the empty school building on Hill Street instead, but it would have cost almost as much to repair as to build something new, and the River Road site has the advantage of being right next to the main bus routes, so young people from all parts of town can get there easily.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "mgr",
+      "text": "As for the cost, the total budget is just under four million dollars. Around half of that is coming from the state, and a quarter from the town. The rest has been raised by local businesses and from a crowdfunding campaign, which has been far more successful than we ever expected.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "mgr",
+      "text": "Building work will start in March. We had hoped to begin in January, but the contractor needed more time to remove some old fuel tanks from the site. We're now expecting the center to open at the end of next year, although the skate park outside will be finished first, probably in the summer.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "mgr",
+      "text": "Before I describe the building, a word about who can use it. The center will be open to anyone aged thirteen to nineteen who lives or goes to school in Maple Grove. Membership will be free, but young people will need to register, and anyone under sixteen will need a parent to sign the form. The center will open at three in the afternoon on weekdays, when the schools finish, and at ten in the morning on weekends."
+    },
+    {
+      "s": "mgr",
+      "text": "We'll employ four full-time youth workers, and we're also hoping to recruit a team of adult volunteers, so if that's something you'd be interested in, please leave your details at the table by the door."
+    },
+    {
+      "s": "mgr",
+      "text": "Now let me tell you about the different parts of the building. I'll start on the ground floor."
+    },
+    {
+      "s": "mgr",
+      "text": "As you come in, the first area you'll reach is the café. This will be run by young people themselves, as part of a training program, so they'll learn skills like food preparation and customer service. Prices will be kept very low.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "s": "mgr",
+      "text": "Behind the café is the main hall, which will be used for sports such as basketball and badminton, but also for concerts and other events. We've designed it so that it can be divided into two smaller spaces with a sliding wall.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "mgr",
+      "text": "Next to the hall there's a music studio. This was something students asked for again and again in the survey. It'll be soundproofed, so bands can practice as loudly as they like, and it'll have recording equipment. Because it's so popular, it'll need to be reserved in advance.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "mgr",
+      "text": "Upstairs, there's a study room with computers and printers. Many young people in town don't have a quiet place to do their homework, and this room will be open until ten every evening, which is later than any other part of the building.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "mgr",
+      "text": "Also on the first floor is the art room. We were lucky enough to receive a donation from a local artist, who has paid for all the equipment, including a pottery kiln.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "mgr",
+      "text": "And finally, there's the roof terrace. Originally, we planned to put a garden up there, but for safety reasons, it will only be open when a member of staff is present. It'll be used for outdoor activities in the summer, like film screenings.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "mgr",
+      "text": "OK, I'm sure you have lots of questions, so let's open it up."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "layout": {
+        "title": "Maple Grove Youth Center"
+      },
+      "questions": [
+        {
+          "number": 11,
+          "text": "What did the survey of high school students show?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "They wanted more sports facilities."
+            },
+            {
+              "key": "B",
+              "text": "They felt unsafe in the town center."
+            },
+            {
+              "key": "C",
+              "text": "They had no free place to meet in the evenings."
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Why was the River Road site chosen?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is easy to reach by public transport."
+            },
+            {
+              "key": "B",
+              "text": "The building there could be repaired cheaply."
+            },
+            {
+              "key": "C",
+              "text": "It is close to the high schools."
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "What does the speaker say about the crowdfunding campaign?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It provided half of the budget."
+            },
+            {
+              "key": "B",
+              "text": "It raised more money than expected."
+            },
+            {
+              "key": "C",
+              "text": "It was organized by local businesses."
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "Why has the start of building work been delayed?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "The state funding arrived late."
+            },
+            {
+              "key": "B",
+              "text": "The weather was too cold in January."
+            },
+            {
+              "key": "C",
+              "text": "Some old tanks had to be removed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 15,
+      "endNumber": 20,
+      "instructions": "What does the speaker say about each of the following parts of the center? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
+      "layout": {
+        "boxTitle": "Features",
+        "title": "Parts of the center"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "must be booked"
+        },
+        {
+          "key": "B",
+          "text": "has the longest opening hours"
+        },
+        {
+          "key": "C",
+          "text": "will be staffed by young people"
+        },
+        {
+          "key": "D",
+          "text": "can be split into two"
+        },
+        {
+          "key": "E",
+          "text": "was paid for by a donor"
+        },
+        {
+          "key": "F",
+          "text": "can only be used with supervision"
+        },
+        {
+          "key": "G",
+          "text": "will be finished first"
+        },
+        {
+          "key": "H",
+          "text": "is free for members only"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "text": "café",
+          "answer": "C"
+        },
+        {
+          "number": 16,
+          "text": "main hall",
+          "answer": "D"
+        },
+        {
+          "number": 17,
+          "text": "music studio",
+          "answer": "A"
+        },
+        {
+          "number": 18,
+          "text": "study room",
+          "answer": "B"
+        },
+        {
+          "number": 19,
+          "text": "art room",
+          "answer": "E"
+        },
+        {
+          "number": 20,
+          "text": "roof terrace",
+          "answer": "F"
+        }
+      ]
+    }
+  ]
+}

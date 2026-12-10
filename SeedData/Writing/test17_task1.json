@@ -1,0 +1,65 @@
+{
+  "test": {
+    "title": "Writing Test 17",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The bar chart below shows the percentage of people in three age groups in one country who used four different sources to get news in 2024.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "bar",
+      "title": "Main sources of news by age group, 2024",
+      "yLabel": "% of people",
+      "categories": [
+        "Television",
+        "Social media",
+        "News websites",
+        "Printed newspapers"
+      ],
+      "series": [
+        {
+          "name": "18–34",
+          "values": [
+            28,
+            71,
+            46,
+            6
+          ]
+        },
+        {
+          "name": "35–54",
+          "values": [
+            52,
+            44,
+            51,
+            15
+          ]
+        },
+        {
+          "name": "55+",
+          "values": [
+            79,
+            18,
+            30,
+            38
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

@@ -1,0 +1,236 @@
+{
+  "test": {
+    "title": "Academic Reading Test 17",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "The Wood Wide Web",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Walk through any forest and you will see trees, shrubs and perhaps a few mushrooms. What you will not see is the vast network of fungal threads that lies beneath your feet. These threads, called hyphae, are often far thinner than a human hair, but they form a dense web known as a mycelium that can extend for kilometres through the soil. Scientists estimate that a single teaspoon of healthy forest soil may contain several kilometres of hyphae. The mushrooms that appear above ground in autumn are simply the reproductive organs of these organisms, rather like the fruit on an apple tree; the main body of the fungus remains hidden underground throughout the year."
+      },
+      {
+        "label": "B",
+        "text": "Many of these fungi live in close partnership with plants. They wrap themselves around the plants' roots or even grow inside the root cells, forming structures known as mycorrhizas, from the Greek words for fungus and root. The arrangement benefits both partners. The fungal threads are able to reach into tiny spaces in the soil that roots cannot enter, and they are particularly good at absorbing water and minerals such as phosphorus and nitrogen, which they pass on to the plant. In return, the plant supplies the fungus with sugars that it produces through photosynthesis. Researchers believe that around ninety per cent of plant species form partnerships of this kind, and fossil evidence suggests that such relationships may have helped the first plants to colonise dry land more than four hundred million years ago."
+      },
+      {
+        "label": "C",
+        "text": "In the 1990s, the Canadian forest ecologist Suzanne Simard carried out a series of experiments that changed how many scientists think about forests. Simard supplied birch and fir trees with carbon dioxide containing different forms of carbon, which could be traced as it moved through the plants. She found that carbon was passing from one tree to another through the fungal network, and that the amount and direction of the flow changed with the seasons. In summer, when the fir trees were shaded by the leaves of the birch, they received more carbon; in autumn, after the birch had lost its leaves, the flow reversed. Simard's work was initially met with considerable scepticism, partly because it contradicted the established view that trees in a forest compete fiercely with one another for light, water and nutrients. Her findings, published in the journal Nature in 1997, led to the popular description of fungal networks as a 'wood wide web'."
+      },
+      {
+        "label": "D",
+        "text": "Since then, a number of studies have suggested that these networks may do more than share food. Experiments with tomato plants have indicated that when one plant is attacked by insects, neighbouring plants connected to it by fungi begin to produce defensive chemicals before they are attacked themselves, as if they had received a warning. Other researchers have reported that large, old trees, sometimes called 'mother trees', are connected to many younger trees around them and may help seedlings to survive in the deep shade of the forest floor. If this is correct, it would have significant implications for forestry, since removing the largest trees could weaken the whole community of plants around them. Some researchers have even compared the network to a brain, although most biologists regard this comparison as misleading, because there is no evidence that fungi or trees make decisions in any meaningful sense."
+      },
+      {
+        "label": "E",
+        "text": "These ideas have captured the public imagination, appearing in best-selling books and documentaries, but some scientists have urged caution. In 2023, a review of the published research by Justine Karst and her colleagues concluded that the evidence for several of the most popular claims was weak. They pointed out that many experiments had been carried out in laboratories or with very young plants, that some results had not been repeated, and that it is extremely difficult to prove that a substance has travelled through fungal threads rather than through the soil itself. In particular, they found little firm evidence that mature trees deliberately send resources to their own offspring. The reviewers did not deny that fungal networks exist or that they are important; their concern was that the popular story had moved well ahead of the science."
+      },
+      {
+        "label": "F",
+        "text": "Whatever the outcome of this debate, there is no doubt that soil fungi matter, and that human activity can damage them. Intensive farming, with its heavy use of fertilisers and frequent ploughing, tends to break up fungal networks and reduce the variety of species in the soil. Some farmers are now experimenting with methods that protect fungi, such as reducing ploughing and planting cover crops between harvests, while foresters are reconsidering the practice of clearing all the trees from an area at once. Meanwhile, an international project launched in 2021 is mapping underground fungal networks around the world, in the hope of identifying the areas where they are richest and most in need of protection. Its organisers argue that fungi have long been neglected by conservationists, who have tended to concentrate on animals and plants that are easy to see. Yet without the organisms that live in the soil, they point out, the forests and grasslands that people value so highly could not exist at all."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_HEADINGS",
+      "startNumber": 14,
+      "endNumber": 19,
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii. There are more headings than paragraphs.",
+      "optionList": [
+        {
+          "key": "i",
+          "text": "Doubts about some popular claims"
+        },
+        {
+          "key": "ii",
+          "text": "An exchange that helps both sides"
+        },
+        {
+          "key": "iii",
+          "text": "How mushrooms spread their spores"
+        },
+        {
+          "key": "iv",
+          "text": "Evidence that plants may send signals"
+        },
+        {
+          "key": "v",
+          "text": "A hidden structure on a huge scale"
+        },
+        {
+          "key": "vi",
+          "text": "Threats to fungi and efforts to protect them"
+        },
+        {
+          "key": "vii",
+          "text": "An experiment that tracked shared resources"
+        },
+        {
+          "key": "viii",
+          "text": "Why fungi cannot survive without trees"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "Paragraph A",
+          "answer": "v"
+        },
+        {
+          "number": 15,
+          "text": "Paragraph B",
+          "answer": "ii"
+        },
+        {
+          "number": 16,
+          "text": "Paragraph C",
+          "answer": "vii"
+        },
+        {
+          "number": 17,
+          "text": "Paragraph D",
+          "answer": "iv"
+        },
+        {
+          "number": 18,
+          "text": "Paragraph E",
+          "answer": "i"
+        },
+        {
+          "number": 19,
+          "text": "Paragraph F",
+          "answer": "vi"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 20,
+      "endNumber": 21,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "The fungi provide plants with sugars."
+        },
+        {
+          "key": "B",
+          "text": "Fungal threads can reach places that roots cannot."
+        },
+        {
+          "key": "C",
+          "text": "Most plant species are involved in such partnerships."
+        },
+        {
+          "key": "D",
+          "text": "The partnerships began only after plants reached dry land."
+        },
+        {
+          "key": "E",
+          "text": "Fungi absorb water less efficiently than roots."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 20,
+          "text": "Which TWO statements about partnerships between fungi and plants are made in the passage?",
+          "answer": "B"
+        },
+        {
+          "number": 21,
+          "text": "Which TWO statements about partnerships between fungi and plants are made in the passage?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 22,
+      "endNumber": 23,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Some results have not been repeated."
+        },
+        {
+          "key": "B",
+          "text": "Fungal networks probably do not exist in most forests."
+        },
+        {
+          "key": "C",
+          "text": "The experiments were too expensive to continue."
+        },
+        {
+          "key": "D",
+          "text": "Many studies used very young plants."
+        },
+        {
+          "key": "E",
+          "text": "Soil samples had been collected incorrectly."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 22,
+          "text": "Which TWO criticisms of earlier research were made in the 2023 review?",
+          "answer": "A"
+        },
+        {
+          "number": 23,
+          "text": "Which TWO criticisms of earlier research were made in the 2023 review?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 24,
+      "endNumber": 26,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 24,
+          "text": "Intensive farming uses large amounts of ________ and breaks up fungal networks.",
+          "answer": "fertilisers",
+          "acceptedAnswers": [
+            "fertilisers",
+            "fertilizers"
+          ]
+        },
+        {
+          "number": 25,
+          "text": "Some farmers protect fungi by reducing ________ and planting cover crops.",
+          "answer": "ploughing",
+          "acceptedAnswers": [
+            "ploughing",
+            "plowing"
+          ]
+        },
+        {
+          "number": 26,
+          "text": "An international project launched in 2021 is ________ underground fungal networks around the world.",
+          "answer": "mapping"
+        }
+      ]
+    }
+  ]
+}
