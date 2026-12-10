@@ -171,6 +171,16 @@ namespace IELTS_Project.Controllers
             {
                 return LoginWithError("Hesabın geçici olarak kilitli. 15 dakika sonra tekrar dene.", returnUrl);
             }
+            else if (!user.EmailConfirmed)
+            {
+                // E-postası hiç doğrulanmamış hesabı başkası, bu e-postayı kullanarak önceden açmış olabilir.
+                // Google adresin sahibini doğruladığı için hesap ona geçer: o şifre silinir, e-posta onaylanır.
+                if (await _userManager.HasPasswordAsync(user))
+                    await _userManager.RemovePasswordAsync(user);
+                user.EmailConfirmed = true;
+                await _userManager.UpdateAsync(user);
+                await _userManager.UpdateSecurityStampAsync(user);
+            }
 
             var linked = await _userManager.AddLoginAsync(user, info);
             if (!linked.Succeeded)

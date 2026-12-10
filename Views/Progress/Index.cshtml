@@ -145,6 +145,17 @@
                 </form>
             </header>
 
+            @if (Model.PlanHint != null)
+            {
+                <p class="pg-note pg-plan-hint">
+                    @Model.PlanHint
+                    @if (Model.PlanNeedsUpgrade)
+                    {
+                        <a asp-controller="Plans" asp-action="Index" class="rd-link">Planları gör &rarr;</a>
+                    }
+                </p>
+            }
+
             @if ((Model.OutOfRunsSkills.Count > 0 || Model.RetakeOnlySkills.Count > 0) && Model.UpgradeTo != null)
             {
                 <div class="pg-upgrade" role="note">
@@ -170,16 +181,6 @@
             @if (TempData["PlanError"] is string planError)
             {
                 <div class="w-notice is-error" role="alert"><div><strong>@planError</strong></div></div>
-            }
-            @if (Model.PlanHint != null)
-            {
-                <p class="pg-note pg-plan-hint">
-                    @Model.PlanHint
-                    @if (Model.PlanNeedsUpgrade)
-                    {
-                        <a asp-controller="Plans" asp-action="Index" class="rd-link">Planları gör &rarr;</a>
-                    }
-                </p>
             }
 
             @if (Model.Plan == null && Model.MissingSkills.Count > 0 && !Model.PlanNeedsUpgrade)

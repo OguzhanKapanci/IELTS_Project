@@ -144,7 +144,9 @@ namespace IELTS_Project.Services
                 .FirstOrDefaultAsync();
             if (last != null)
             {
-                vm.Plan = JsonSerializer.Deserialize<StudyPlanContent>(last.ContentJson, JsonOptions);
+                var saved = JsonSerializer.Deserialize<StudyPlanContent>(last.ContentJson, JsonOptions);
+                // Eski planlarda deneme gününe test adı yazılmış olabilir; gösterirken de düzeltilir
+                vm.Plan = saved == null ? null : StudyPlanGenerator.FixMockDay(saved);
                 vm.PlanCreatedAt = last.CreatedAt;
             }
             ApplyPlanRule(vm, last, await _membership.StudyPlanQuotaAsync(userId));

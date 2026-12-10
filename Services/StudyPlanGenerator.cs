@@ -23,13 +23,38 @@ namespace IELTS_Project.Services
             var json = await _openAI.CreateStructuredAsync(Instructions, studentSummary, "ielts_study_plan", Schema, ct, reasoningEffort: "low");
             try
             {
-                return JsonSerializer.Deserialize<StudyPlanContent>(json, ReadOptions) ?? throw new JsonException("null");
+                var content = JsonSerializer.Deserialize<StudyPlanContent>(json, ReadOptions) ?? throw new JsonException("null");
+                return FixMockDay(content);
             }
             catch (JsonException ex)
             {
                 _logger.LogWarning(ex, "Çalışma planı JSON olarak okunamadı");
                 throw new GradingException("Planın yanıtı okunamadı.", retryable: true);
             }
+        }
+
+        // Tam denemede testleri site seçer; model o güne test adı yazarsa öğrenci yanılır.
+        // Bu yüzden deneme günü modelin yazdığı haliyle bırakılmaz, sabit metinle değiştirilir.
+        private static readonly string[] MockWords = { "tam deneme", "deneme sınav", "mock" };
+
+        public static StudyPlanContent FixMockDay(StudyPlanContent plan)
+        {
+            var week = plan.Week.ToList();
+            var i = week.FindIndex(d => (d.Tasks ?? new List<string> { d.Task ?? "" })
+                .Any(t => MockWords.Any(w => t.Contains(w, StringComparison.OrdinalIgnoreCase))));
+            if (i < 0) return plan;
+
+            week[i] = week[i] with
+            {
+                Task = null,
+                Minutes = 200,
+                Tasks = new List<string>
+                {
+                    "170 dk: Menüdeki Tam deneme bölümünden tam deneme sınavına gir. Listening, Reading, Writing ve Speaking sınavdaki sırayla gelir; hangi testlerin çıkacağını site kendisi seçer.",
+                    "30 dk: Deneme sonucunda dört bölümün puanına ve geri bildirimlerine bak; en çok puan kaybettiğin bölümden gelecek haftaya taşıyacağın bir hatayı not al."
+                }
+            };
+            return plan with { Week = week };
         }
 
         private const string Instructions = """
