@@ -214,6 +214,32 @@ namespace IELTS_Project.Services
             return System.Text.RegularExpressions.Regex.Matches(t, @"[\p{L}\p{N}']+").Count <= 12 && RepeatRequest.IsMatch(t);
         }
 
+        // İngilizce cevaptan hemen sonra gelen, İngilizce kelimesi olmayan parça (ör. süre dolup söz kesilince
+        // yarım kalan son kelimeler "[non-English]" diye yazıya dökülür) dökümden çıkarılır; cevabın sonundaki
+        // "[non-English]" işareti de silinir. Aday konuşmuş ve cevap vermiştir: bu parça hiçbir puanı etkilememeli.
+        // Yalnızca Türkçe verilen cevaplar (öncesinde İngilizce cevap yoksa) olduğu gibi kalır ve cevapsız sayılır.
+        public static List<TranscriptEntry> DropTrailingFragments(List<TranscriptEntry> transcript)
+        {
+            var result = new List<TranscriptEntry>(transcript.Count);
+            foreach (var e in transcript)
+            {
+                if (e.Role == "candidate")
+                {
+                    var prev = result.Count > 0 ? result[^1] : null;
+                    bool afterAnswer = prev != null && prev.Role == "candidate" && prev.Part == e.Part && IsAnswer(prev.Text);
+                    if (afterAnswer && !IsAnswer(e.Text)) continue;
+
+                    var text = TrailingNonEnglish.Replace(e.Text, "").TrimEnd();
+                    if (text.Length > 0 && IsAnswer(text)) { result.Add(e with { Text = text }); continue; }
+                }
+                result.Add(e);
+            }
+            return result;
+        }
+
+        private static readonly System.Text.RegularExpressions.Regex TrailingNonEnglish = new(
+            @"(\s*\[non-english\][\s.,!?]*)+$", System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+
         // Gerçek İngilizce kelime sayısı (yazıya dökülemeyen konuşma yeterince uzun sayılır)
         private static int ContentWords(string? text)
         {

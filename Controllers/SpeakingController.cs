@@ -374,11 +374,11 @@ namespace IELTS_Project.Controllers
             try
             {
                 var items = JsonSerializer.Deserialize<List<TranscriptEntry>>(json, JsonOptions) ?? new();
-                return items
+                return SpeakingLength.DropTrailingFragments(items
                     .Where(e => (e.Role == "examiner" || e.Role == "candidate") && !string.IsNullOrWhiteSpace(e.Text))
                     .Take(400)
                     .Select(e => new TranscriptEntry(e.Role, Math.Clamp(e.Part, 1, 3), e.Text.Trim().Length > 4000 ? e.Text.Trim()[..4000] : e.Text.Trim()))
-                    .ToList();
+                    .ToList());
             }
             catch (JsonException)
             {

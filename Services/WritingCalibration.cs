@@ -37,7 +37,7 @@ namespace IELTS_Project.Services
                 try
                 {
                     var f = await grader.GradeAsync(s.Task, def, s.Text, words, CancellationToken.None);
-                    var band = BandScoring.WritingTaskBand(f.Task.Band, f.Coherence.Band, f.Lexical.Band, f.Grammar.Band);
+                    var band = BandScoring.WritingTaskBand(f.Task.Band, f.Coherence.Band, f.Lexical.Band, f.Grammar.Band, f.LengthPenalty);
                     diffs.Add(band - s.Expected);
                     Console.WriteLine($"{s.Name,-28} beklenen {s.Expected,4:0.0}  verilen {band,4:0.0}  (fark {band - s.Expected,4:+0.0;-0.0;0.0})" +
                                       $"   TA/TR {f.Task.Band}  CC {f.Coherence.Band}  LR {f.Lexical.Band}  GRA {f.Grammar.Band}  · {words} kelime");

@@ -37,8 +37,21 @@ namespace IELTS_Project.Services
         public static double RoundHalf(double value) => Math.Floor(value * 2 + 0.5) / 2;
 
         // Bir Writing görevinin bandı: dört kriterin ortalaması
-        public static double WritingTaskBand(double task, double coherence, double lexical, double grammar)
-            => RoundHalf((task + coherence + lexical + grammar) / 4);
+        public static double WritingTaskBand(double task, double coherence, double lexical, double grammar, double lengthPenalty = 0)
+            => Math.Max(0, RoundHalf((task + coherence + lexical + grammar) / 4) - lengthPenalty);
+
+        // Kelime sınırının altındaki yazıya görevin bandından kesin kesinti (sorudan kopyalanan kelimeler sayılmaz).
+        // Eksik oranı: %10'a kadar 0.5 · %20'ye kadar 1 · üçte bire kadar 1.5 · daha fazlası 2 band.
+        // Task 2 (250): 225–249 → 0.5, 200–224 → 1, 167–199 → 1.5, altı → 2. Task 1 (150): 135–149, 120–134, 100–119, altı.
+        public static double WritingLengthPenalty(int countedWords, int minWords)
+        {
+            if (minWords <= 0 || countedWords >= minWords) return 0;
+            var shortfall = (minWords - countedWords) / (double)minWords;
+            return shortfall <= 0.10 ? 0.5
+                 : shortfall <= 0.20 ? 1.0
+                 : shortfall <= 1.0 / 3 + 1e-9 ? 1.5
+                 : 2.0;
+        }
 
         // Genel Speaking bandı. Resmi IELTS'te dört kriter eşit ağırlıklıdır; biz telaffuzu yarım ağırlıkla sayıyoruz,
         // çünkü sesi değil yazıya dökülmüş metni değerlendiriyoruz ve telaffuz puanı sadece tahmindir.

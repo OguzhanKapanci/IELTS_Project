@@ -29,7 +29,13 @@ namespace IELTS_Project.Services
             try
             {
                 var feedback = JsonSerializer.Deserialize<WritingFeedback>(json, ReadOptions) ?? throw new JsonException("null");
-                return Normalize(feedback);
+                // Kelime eksikliği kesintisi modele bırakılmaz; burada sabit kuralla hesaplanır
+                var counted = Math.Max(0, wordCount - CopiedWordCount(text, string.Join(" ", task.Prompt)));
+                return Normalize(feedback) with
+                {
+                    LengthPenalty = BandScoring.WritingLengthPenalty(counted, task.MinWords),
+                    CountedWords = counted
+                };
             }
             catch (JsonException ex)
             {
@@ -120,7 +126,7 @@ namespace IELTS_Project.Services
                 - Task 1: the overview is essential. Without a clear overview of the main features, Task Achievement is normally 5 or below; an overview may appear at the start or the end. Listing every item mechanically, or giving descriptions without supporting figures, points to 6 at most. Omitting whole categories of the data is a serious gap. Explanations, opinions or speculation beyond the data, letter-style openings and personal comments are irrelevant and limit Task Achievement (a linguistically excellent Task 1 was held to 7 for this reason).
                 - Task 2: a position that is clear from the introduction to the conclusion is the key to 7+. Ideas that are listed rather than extended keep Task Response at 5–6. Considering and rebutting an opposing view is a strength, not a requirement.
                 - Language copied from the question earns no credit, does not count towards the word count, and shows a lack of paraphrase (Lexical Resource).
-                - Under-length responses lose marks for Task Achievement/Response because they cannot develop the content: a response clearly short of the minimum rarely scores above 5 for that criterion, and one under about two thirds of the minimum rarely above 4.
+                - Under-length responses: the system applies a fixed deduction to the task band for every response below the minimum word count. Do NOT lower Task Achievement/Response (or any other criterion) for the word count itself, or it will be counted twice; judge the content that is there, including whether ideas are developed enough. If the response is under the minimum, say so in the task comment.
                 - Bullet points or note form are penalised (task criterion and Coherence and Cohesion).
                 - Some overuse of sequencers ("Firstly… Also… Another reason… Yet…") or one overlong paragraph is compatible with band 7 Coherence and Cohesion when the progression is clear throughout; drop to 6 only when linking is mechanical or faulty across the response, or paragraphing is often illogical.
                 - Hedging and softening ("tend to", "appears to", "might") and precise collocations are features of band 7+ Lexical Resource. When the range is wide and includes less common items used naturally, a few spelling slips or awkward word choices do NOT hold Lexical Resource at 6: band 7 explicitly allows inappropriacies, and band 8 allows occasional inaccuracies.

@@ -422,6 +422,18 @@
     border-top: 1px solid var(--ink);
 }
 
+/* Kelime sınırının altında kalındığında görev bandından düşülen kesinti */
+.w-length-note {
+    border-left: 3px solid var(--bad);
+    background: var(--wrong-bg);
+    color: var(--ink);
+    padding: .75rem 1rem;
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-size: .9375rem;
+    line-height: 1.55;
+    margin-bottom: 1.25rem;
+}
+
 .w-summary {
     font-size: 1.0625rem;
     line-height: 1.65;

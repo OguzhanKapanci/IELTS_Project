@@ -1413,6 +1413,7 @@ button {
     color: var(--ex-accent-text);
 }
 
+    gap: .75rem;
 /* Sınav görevlisi kartı */
 .sp-examiner {
     display: flex;
@@ -1420,6 +1421,11 @@ button {
     gap: 1.5rem;
     padding: 2rem;
     border: 1px solid var(--ex-sand);
+    white-space: nowrap;   /* telefonda "0 / kelime" diye bölünmesin */
+}
+
+.w-min {
+    text-align: right;
     border-radius: 16px;
     background: var(--ex-paper);
 }

@@ -38,7 +38,9 @@ namespace IELTS_Project.ViewModels
         string Summary,
         List<string> Strengths,
         List<string> Improvements,
-        List<CorrectionFeedback> Corrections);
+        List<CorrectionFeedback> Corrections,
+        double LengthPenalty = 0,      // kelime sınırının altında kalındığı için görev bandından düşülen (sistem hesaplar)
+        int? CountedWords = null);     // kesinti hesabındaki kelime sayısı (sorudan kopyalananlar hariç)
 
     // ---- Sonuç sayfası ----
     public class WritingResultVm

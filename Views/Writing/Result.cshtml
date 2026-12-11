@@ -60,6 +60,7 @@
 
     <p class="rd-note">
         Bandlar, yazılarının IELTS'in dört resmi kriterine göre yapay zekâ ile değerlendirilmesiyle hesaplanır ve tahminidir; resmi IELTS puanı değildir.
+        Puandan çok aşağıdaki önerilere ve düzeltmelere odaklan: seni gerçek sınavda ilerletecek olan, bir sonraki yazında bunları uygulamandır.
         Genel Writing bandında Task 2 iki kat ağırlıklı sayılır.
     </p>
 
@@ -90,6 +91,13 @@
             }
             else if (f != null)
             {
+                @if (f.LengthPenalty > 0)
+                {
+                    <p class="w-length-note">
+                        Kelime sınırının altında kaldın (@(f.CountedWords ?? t.WordCount) / @t.Def.MinWords kelime).
+                        Gerçek sınavdaki gibi bu görevin puanı düşürüldü; bir sonraki yazında en az @t.Def.MinWords kelime yazmaya dikkat et.
+                    </p>
+                }
                 <p class="w-summary">@f.Summary</p>
 
                 <div class="w-criteria">

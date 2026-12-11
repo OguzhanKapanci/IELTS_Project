@@ -164,7 +164,7 @@ namespace IELTS_Project.Services
             sub.CoherenceBand = f.Coherence.Band;
             sub.LexicalBand = f.Lexical.Band;
             sub.GrammarBand = f.Grammar.Band;
-            sub.Band = BandScoring.WritingTaskBand(f.Task.Band, f.Coherence.Band, f.Lexical.Band, f.Grammar.Band);
+            sub.Band = BandScoring.WritingTaskBand(f.Task.Band, f.Coherence.Band, f.Lexical.Band, f.Grammar.Band, f.LengthPenalty);
             sub.FeedbackJson = JsonSerializer.Serialize(f, JsonOptions);
             sub.Status = GradingStatus.Graded;
             sub.Error = null;
