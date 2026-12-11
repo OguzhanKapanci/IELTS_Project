@@ -1,301 +1,74 @@
 {
-  "test": {
-    "title": "Listening Test 3",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 21,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 2,
-    "title": "A guide to the new city library",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test03/part2.mp3"
-  },
+  "test": { "title": "Listening Test 3", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 2, "title": "A visit to the Kelvale Steam Railway", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test03/part2.mp3" },
   "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "bm_daniel",
-      "lang": "en-gb"
-    },
-    "lib": {
-      "name": "Librarian",
-      "voice": "bf_isabella",
-      "lang": "en-gb"
-    }
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "guide": { "name": "Guide", "voice": "bf_isabella", "lang": "en-gb" }
   },
+  "speed": 1.0,
   "script": [
-    {
-      "narrator": "Part 2. You will hear a librarian talking to a group of new members about the city's new central library. First, you have some time to look at questions 11 to 15."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 11 to 15."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "lib",
-      "text": "Good evening, everyone, and welcome to Westbury Central Library. My name's Helen, and I'm going to tell you a little about the building and the services we offer before we take a short walk around."
-    },
-    {
-      "s": "lib",
-      "text": "Many people think this building was always a library, but in fact it was built in the eighteen-nineties as the city's main post office. When the post office moved out about twenty years ago, the building stood empty for a long time, until the council decided to turn it into the new library.",
-      "q": [
-        11
-      ]
-    },
-    {
-      "s": "lib",
-      "text": "The work took nearly three years. The architects wanted to keep as much of the original building as possible, so the beautiful stone front and the old clock tower have been restored. The part that's completely new is the glass roof over the central hall, which lets in a great deal of natural light.",
-      "q": [
-        12
-      ]
-    },
-    {
-      "s": "lib",
-      "text": "Now, as members, you can borrow up to twelve items at a time. That includes books, DVDs and audiobooks. Most items can be kept for three weeks, and you can renew them online as long as nobody else has reserved them.",
-      "q": [
-        13
-      ]
-    },
-    {
-      "s": "lib",
-      "text": "We don't charge fines for books that are returned late anymore. We found that fines were stopping people, especially families, from coming back to the library. However, if an item is lost or damaged, you will be asked to pay for a replacement.",
-      "q": [
-        14
-      ]
-    },
-    {
-      "s": "lib",
-      "text": "Opening hours are nine till eight from Monday to Friday, and nine till five on Saturdays. We used to close on Sundays, but from next month we'll be open on Sunday afternoons as well, from twelve until four, which a lot of you asked for.",
-      "q": [
-        15
-      ]
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen and answer questions 16 to 20."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "lib",
-      "text": "So, let me tell you where everything is. We're standing now in the central hall on the ground floor. The children's library is just through those doors on your left, also on the ground floor, so parents with pushchairs don't have to use the lift.",
-      "q": [
-        16
-      ]
-    },
-    {
-      "s": "lib",
-      "text": "Up on the first floor you'll find the adult fiction and non-fiction, and also the quiet study room. That room is for silent study only, so no phones or conversations, please.",
-      "q": [
-        17
-      ]
-    },
-    {
-      "s": "lib",
-      "text": "The computers used to be on the first floor too, but we've moved them up to the second floor, where there's more space. There are forty computers there, and you can book one for up to two hours a day.",
-      "q": [
-        18
-      ]
-    },
-    {
-      "s": "lib",
-      "text": "The local history collection, which includes old maps, photographs and newspapers going back two hundred years, is kept in the basement, because the documents need to be stored at a constant temperature.",
-      "q": [
-        19
-      ]
-    },
-    {
-      "s": "lib",
-      "text": "And finally, the café. A lot of visitors expect to find it on the ground floor, but it's actually right at the top of the building, on the second floor, and it has wonderful views across the city. It's well worth a visit.",
-      "q": [
-        20
-      ]
-    },
-    {
-      "s": "lib",
-      "text": "Right, if you'd all like to follow me, we'll start with the children's library."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
-    },
-    {
-      "pause": 30
-    }
+    { "narrator": "Part 2. You will hear a guide talking to a group of visitors at a heritage steam railway. First, you have some time to look at questions 11 to 14." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 11 to 14." },
+    { "pause": 1.5 },
+    { "s": "guide", "text": "Good morning, everyone, and welcome to the Kelvale Steam Railway. My name's Ruth, and I'll be showing you around the main station before your train leaves at half past eleven. I'll tell you a bit about the railway first, and then explain what you can see along the line." },
+    { "s": "guide", "text": "The line was originally built in the eighteen-sixties to carry wool from the mills in the valley down to the coast. When the mills closed, the railway lost most of its business, and in nineteen sixty-four it was shut down. The local council was asked to buy it, but they said it would cost too much to repair. In the end, it was a group of local volunteers who raised the money to save it, and many of the people working here today, including me, are still volunteers. A businessman did invest in the railway later, but that wasn't until the nineteen-nineties.", "q": [11] },
+    { "s": "guide", "text": "People are often surprised to learn where our money comes from. You might expect most of it to come from tickets, and of course they're important, and so is the gift shop. But the biggest part of our income actually comes from private hire. We hold more than sixty weddings a year here, and companies hire whole trains for parties. That's what pays for most of the repairs.", "q": [12] },
+    { "s": "guide", "text": "We have five steam engines. Some were built in Scotland and some in England, and you'll see their stories on the boards on the platform. Our oldest engine is a hundred and twenty years old. It was found in a scrapyard in South Wales in nineteen seventy-five, very badly damaged, and the volunteers spent eleven years putting it back together. It's pulling your train today.", "q": [13] },
+    { "s": "guide", "text": "Just a few safety points before we move on. Please feel free to take as many photos as you like, but when an engine is coming into the station, you must stand behind the white line, and please keep children well back from the edge of the platform. The engines are much bigger and hotter than people expect. You don't need to show your tickets again, by the way. The guard checked them all as you came in.", "q": [14] },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 15 to 20." },
+    { "pause": 1.5 },
+    { "s": "guide", "text": "Now, let me tell you about some of the places you can visit today. We're standing in the ticket hall, which still has its original Victorian tiles and wooden benches. Some of you might recognise it, because it appeared in a very successful film about the Second World War. In the film, it's supposed to be a station in London. People come from all over the world just to see it.", "q": [15] },
+    { "s": "guide", "text": "At the end of the platform, you'll see the signal box. This controls all the trains coming in and out of the station. It's still in use, so please don't go in while a train is approaching. But between trains, the signalman will be very happy to show you how the levers work, and you can even have a go at pulling one yourself. They're much heavier than they look.", "q": [16] },
+    { "s": "guide", "text": "Behind the signal box is the engine shed, where we repair and maintain the engines. It's a working area, so during the week, when the engineers are busy, it's closed to the public. But on Saturdays and Sundays you can go in and see the engines being cleaned and prepared.", "q": [17] },
+    { "s": "guide", "text": "If you're hungry, the tea room is next to the car park. It was the old waiting room, and it still has the original fireplace. Everything on the menu comes from farms in the valley, and you can also buy honey, cheese and jam that are produced here, which make good presents.", "q": [18] },
+    { "s": "guide", "text": "Now, once you're on the train, the first stop is Hill Top. It's a tiny station, with just one platform, but it's very popular, because from there you can look down over the whole of the Kelvale valley, all the way to the sea. If you only get off once today, I'd recommend doing it there. The footpath from the station was closed for repairs last year, but it's open again now.", "q": [19] },
+    { "s": "guide", "text": "The last place I want to mention is the goods shed at Low Bridge, the final stop. It's a lovely old brick building, but it wasn't actually built here. It originally stood in a town about forty miles away, and when it was going to be knocked down, our volunteers took it apart brick by brick and rebuilt it here. Inside, there's an exhibition about the history of the line. We used to have craft activities for children in there, but those are now in a big tent on the grass behind the station.", "q": [20] },
+    { "s": "guide", "text": "Right, I think that's everything. Your train will be arriving in about ten minutes, so if you'd like to follow me out to the platform." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2." },
+    { "pause": 30 }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 11,
-      "endNumber": 15,
+      "order": 1, "type": "MULTIPLE_CHOICE", "startNumber": 11, "endNumber": 14,
       "instructions": "Choose the correct letter, A, B or C.",
+      "layout": { "title": "Kelvale Steam Railway" },
       "questions": [
-        {
-          "number": 11,
-          "text": "Before it became a library, the building was",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "a school."
-            },
-            {
-              "key": "B",
-              "text": "a town hall."
-            },
-            {
-              "key": "C",
-              "text": "a post office."
-            }
-          ]
-        },
-        {
-          "number": 12,
-          "text": "Which part of the building is new?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "the glass roof"
-            },
-            {
-              "key": "B",
-              "text": "the stone front"
-            },
-            {
-              "key": "C",
-              "text": "the clock tower"
-            }
-          ]
-        },
-        {
-          "number": 13,
-          "text": "How many items can members borrow at one time?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "three"
-            },
-            {
-              "key": "B",
-              "text": "twelve"
-            },
-            {
-              "key": "C",
-              "text": "twenty"
-            }
-          ]
-        },
-        {
-          "number": 14,
-          "text": "What does the librarian say about late returns?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "Members no longer have to pay a fine."
-            },
-            {
-              "key": "B",
-              "text": "Fines are lower for families."
-            },
-            {
-              "key": "C",
-              "text": "Items must be renewed in person."
-            }
-          ]
-        },
-        {
-          "number": 15,
-          "text": "What change will be made to the opening hours next month?",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "The library will open earlier on weekdays."
-            },
-            {
-              "key": "B",
-              "text": "The library will stay open later on Saturdays."
-            },
-            {
-              "key": "C",
-              "text": "The library will open on Sunday afternoons."
-            }
-          ]
-        }
+        { "number": 11, "text": "Who saved the railway when it closed?", "answer": "B",
+          "options": [ { "key": "A", "text": "the local council" }, { "key": "B", "text": "a group of local people" }, { "key": "C", "text": "a businessman" } ] },
+        { "number": 12, "text": "Most of the railway's income comes from", "answer": "C",
+          "options": [ { "key": "A", "text": "ticket sales." }, { "key": "B", "text": "the gift shop." }, { "key": "C", "text": "private events." } ] },
+        { "number": 13, "text": "What does the guide say about the railway's oldest engine?", "answer": "A",
+          "options": [ { "key": "A", "text": "It was rescued from a scrapyard." }, { "key": "B", "text": "It was built in Scotland." }, { "key": "C", "text": "It is not used to pull trains." } ] },
+        { "number": 14, "text": "What are visitors asked to do?", "answer": "C",
+          "options": [ { "key": "A", "text": "avoid taking photos on the platform" }, { "key": "B", "text": "show their tickets to the guard" }, { "key": "C", "text": "keep away from the platform edge" } ] }
       ]
     },
     {
-      "order": 2,
-      "type": "MATCHING_INFORMATION",
-      "startNumber": 16,
-      "endNumber": 20,
-      "instructions": "Where in the library is each of the following? Choose the correct letter, A–D, next to questions 16–20. You may use any letter more than once.",
+      "order": 2, "type": "MATCHING_INFORMATION", "startNumber": 15, "endNumber": 20,
+      "instructions": "What does the guide say about each of the following places? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
+      "layout": { "boxTitle": "Features", "title": "Places" },
       "optionList": [
-        {
-          "key": "A",
-          "text": "basement"
-        },
-        {
-          "key": "B",
-          "text": "ground floor"
-        },
-        {
-          "key": "C",
-          "text": "first floor"
-        },
-        {
-          "key": "D",
-          "text": "second floor"
-        }
+        { "key": "A", "text": "It was moved from somewhere else." },
+        { "key": "B", "text": "It has the best view." },
+        { "key": "C", "text": "It has activities for children." },
+        { "key": "D", "text": "It can only be visited at weekends." },
+        { "key": "E", "text": "It has been used in a film." },
+        { "key": "F", "text": "It sells local products." },
+        { "key": "G", "text": "Visitors can try using equipment there." },
+        { "key": "H", "text": "It is closed for repairs at present." }
       ],
       "questions": [
-        {
-          "number": 16,
-          "text": "children's library",
-          "answer": "B"
-        },
-        {
-          "number": 17,
-          "text": "quiet study room",
-          "answer": "C"
-        },
-        {
-          "number": 18,
-          "text": "computers",
-          "answer": "D"
-        },
-        {
-          "number": 19,
-          "text": "local history collection",
-          "answer": "A"
-        },
-        {
-          "number": 20,
-          "text": "café",
-          "answer": "D"
-        }
+        { "number": 15, "text": "the ticket hall", "answer": "E" },
+        { "number": 16, "text": "the signal box", "answer": "G" },
+        { "number": 17, "text": "the engine shed", "answer": "D" },
+        { "number": 18, "text": "the tea room", "answer": "F" },
+        { "number": 19, "text": "Hill Top station", "answer": "B" },
+        { "number": 20, "text": "the goods shed", "answer": "A" }
       ]
     }
   ]

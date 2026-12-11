@@ -1,382 +1,85 @@
 {
-  "test": {
-    "title": "Listening Test 4",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 21,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 3,
-    "title": "A research project on museum visitors",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test04/part3.mp3"
-  },
+  "test": { "title": "Listening Test 4", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 3, "title": "Discussing a work placement", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test04/part3.mp3" },
   "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "bm_daniel",
-      "lang": "en-gb"
-    },
-    "hannah": {
-      "name": "Hannah",
-      "voice": "bf_emma",
-      "lang": "en-gb"
-    },
-    "sam": {
-      "name": "Sam",
-      "voice": "bm_lewis",
-      "lang": "en-gb"
-    }
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "nadia": { "name": "Nadia", "voice": "bf_emma", "lang": "en-gb" },
+    "ben": { "name": "Ben", "voice": "bm_lewis", "lang": "en-gb" }
   },
+  "speed": 1.0,
   "script": [
-    {
-      "narrator": "Part 3. You will hear two students, Hannah and Sam, discussing a research project about museum visitors. First, you have some time to look at questions 21 to 25."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 21 to 25."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "hannah",
-      "text": "So, Sam, we need to agree on a research question for our project on museums. Have you had any more thoughts?"
-    },
-    {
-      "s": "sam",
-      "text": "Well, I was interested in why people visit museums in the first place. But then I realised there's already a huge amount written about that."
-    },
-    {
-      "s": "hannah",
-      "text": "True. What about looking at how long people actually spend in front of each exhibit? I read that it's often less than thirty seconds."
-    },
-    {
-      "s": "sam",
-      "text": "Oh, that's interesting. And we could actually measure it ourselves. Let's go with that.",
-      "q": [
-        21
-      ]
-    },
-    {
-      "s": "hannah",
-      "text": "Great. Now, which museum should we use? The Science Museum is the biggest."
-    },
-    {
-      "s": "sam",
-      "text": "It is, but it gets so crowded that it'd be really hard to follow individual visitors. I think the City Art Gallery would be better. It's smaller, and the rooms are laid out in a simple line.",
-      "q": [
-        22
-      ]
-    },
-    {
-      "s": "hannah",
-      "text": "Good point. And I know the education officer there, so getting permission should be easy."
-    },
-    {
-      "s": "sam",
-      "text": "How shall we record the data? I thought about filming the visitors."
-    },
-    {
-      "s": "hannah",
-      "text": "We'd never get permission for that. People don't like being filmed. I think we should just observe them and note the times on a chart. It's less accurate, but it's much simpler.",
-      "q": [
-        23
-      ]
-    },
-    {
-      "s": "sam",
-      "text": "Fair enough. And should we interview people as well?"
-    },
-    {
-      "s": "hannah",
-      "text": "Maybe a few short ones at the exit. But our tutor said the observation should be the main focus."
-    },
-    {
-      "s": "sam",
-      "text": "What about the ethics form? Do we need one?"
-    },
-    {
-      "s": "hannah",
-      "text": "Yes, even though we're not recording names. And it has to be approved before we start, which can take up to two weeks, so we should send it off as soon as possible.",
-      "q": [
-        24
-      ]
-    },
-    {
-      "s": "sam",
-      "text": "I'll fill it in tonight, then."
-    },
-    {
-      "s": "hannah",
-      "text": "And what's the main thing you're hoping to find out?"
-    },
-    {
-      "s": "sam",
-      "text": "Personally, I want to know whether the information labels make any difference. Do people stay longer at pictures that have longer labels, or do they just ignore them?",
-      "q": [
-        25
-      ]
-    },
-    {
-      "s": "hannah",
-      "text": "That would be a really useful finding for the gallery, too."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen and answer questions 26 to 30."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "hannah",
-      "text": "Let's go through the sources we've found so far. First, there's that government report on museum attendance."
-    },
-    {
-      "s": "sam",
-      "text": "It's got some useful figures, but it's from two thousand and five, so the numbers are really out of date now.",
-      "q": [
-        26
-      ]
-    },
-    {
-      "s": "hannah",
-      "text": "Then there's the book by Professor Grant on visitor behaviour."
-    },
-    {
-      "s": "sam",
-      "text": "That's the one that's hard to read. I had to go over some chapters three times. The ideas are good, but the language is really difficult to understand.",
-      "q": [
-        27
-      ]
-    },
-    {
-      "s": "hannah",
-      "text": "What about the article in the museum journal, the one by Lewis and Park?"
-    },
-    {
-      "s": "sam",
-      "text": "That's the most useful one, I think. It has detailed statistics on how long visitors spend in each room, which we can compare with our own results.",
-      "q": [
-        28
-      ]
-    },
-    {
-      "s": "hannah",
-      "text": "And the gallery's own visitor survey?"
-    },
-    {
-      "s": "sam",
-      "text": "I was a bit disappointed. It only asks very broad questions, like whether people enjoyed their visit. It's too general to help us much.",
-      "q": [
-        29
-      ]
-    },
-    {
-      "s": "hannah",
-      "text": "Finally, there's the documentary we watched in class."
-    },
-    {
-      "s": "sam",
-      "text": "That was good. The best part was the interviews with gallery staff, talking about what visitors do. We could quote some of them.",
-      "q": [
-        30
-      ]
-    },
-    {
-      "s": "hannah",
-      "text": "OK. I think we've got a good start."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
-    },
-    {
-      "pause": 30
-    }
+    { "narrator": "Part 3. You will hear two business students, Nadia and Ben, talking about the work placements they have just completed at a marketing company. First, you have some time to look at questions 21 to 26." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 21 to 26." },
+    { "pause": 1.5 },
+    { "s": "nadia", "text": "Hi, Ben. So we both survived our placements. We need to start on the report, so I thought it would help to compare our experiences first." },
+    { "s": "ben", "text": "Good idea. You know, I nearly applied to one of the big agencies in London, like most people on our course. The tutors were recommending them, and it would have looked good on my CV. But a friend of mine went to one last year and said he spent most of his time making coffee. At a small company like Brightline, I knew I'd be given real responsibility from the first week, and that's what I wanted.", "q": [21] },
+    { "s": "nadia", "text": "And it's not as if it was close to home for either of us. It took me an hour to get there every morning. What surprised me most at the start, though, wasn't the hours, or the fact that everyone wore jeans. It was that there was hardly any training. They just gave me a laptop and a list of tasks, and expected me to get on with it.", "q": [22] },
+    { "s": "ben", "text": "Yes, I found that hard too. What was your main project in the end?" },
+    { "s": "nadia", "text": "I was helping with the launch of a new range of sports drinks. What about you? Didn't you say they were going to put you on the website team?" },
+    { "s": "ben", "text": "That was the plan, but the website was finished before I started. So instead I spent most of my time going through comments from customers, thousands of them, and trying to find patterns in what people were complaining about.", "q": [23] },
+    { "s": "nadia", "text": "That sounds useful. I was involved with a customer survey for the drinks launch. The questions were actually quite good, because my manager had spent ages on them, and it didn't take people long to do. But we sent it to five thousand people, and only about two hundred replied. So we couldn't really rely on the results.", "q": [24] },
+    { "s": "ben", "text": "That's a shame. So what do you think was the most valuable thing you learnt? I'd been expecting to say working in a team, but in fact we did most things on our own." },
+    { "s": "nadia", "text": "And I was already good at organising my time. For me, it was having to present our ideas to clients. I'd never done that before, and I was terrified the first time." },
+    { "s": "ben", "text": "Exactly the same for me. I'm much more confident at that now. I think that's the most important thing I'm taking away.", "q": [25] },
+    { "s": "nadia", "text": "So what does Dr Hughes want in the report? Do we need to include all the figures from our projects?" },
+    { "s": "ben", "text": "No, she said she didn't want too much financial detail, and we don't need photos. The main thing is that at the end, we each say whether we'd recommend the company to next year's students, and why.", "q": [26] },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 27 to 30." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 27 to 30." },
+    { "pause": 1.5 },
+    { "s": "nadia", "text": "We should also comment on the different parts of the placement. Let's start with the induction week. What did you think of it?" },
+    { "s": "ben", "text": "Well, the idea was good, but nobody seemed to know what was happening. On the first day, they'd forgotten to book a room for us, and two of the talks were cancelled at the last minute." },
+    { "s": "nadia", "text": "I know. And no one told us what time to arrive. It wasn't difficult, but it was badly planned. I think we should say that.", "q": [27] },
+    { "s": "ben", "text": "What about the weekly team meetings on Monday mornings?" },
+    { "s": "nadia", "text": "I'm sure they're useful for the managers, but I found them really dull. They went on for an hour and a half, and nothing that was discussed had anything to do with me." },
+    { "s": "ben", "text": "I agree. I nearly fell asleep a couple of times. I suppose it might be different if you worked there full time.", "q": [28] },
+    { "s": "nadia", "text": "And then there was the visit to the client's factory. That was the best part for me. I'd always thought of marketing as an office job, just people sitting at computers. But seeing how much we needed to understand about how the products were made completely changed the way I think about the industry." },
+    { "s": "ben", "text": "Me too. I'd never realised marketing people needed to know so much about manufacturing. I'd always thought marketing was just about advertising, but now I see it completely differently.", "q": [29] },
+    { "s": "nadia", "text": "Finally, there was our final presentation to the directors. I thought that would be easy, after presenting to clients so many times." },
+    { "s": "ben", "text": "So did I. But the directors asked much harder questions than the clients ever did, and they wanted figures for everything. I really struggled with some of them.", "q": [30] },
+    { "s": "nadia", "text": "So did I. Some people said the presentations should be longer, but I was glad mine was only ten minutes! Right, shall we start writing?" },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3." },
+    { "pause": 30 }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 21,
-      "endNumber": 25,
+      "order": 1, "type": "MULTIPLE_CHOICE", "startNumber": 21, "endNumber": 26,
       "instructions": "Choose the correct letter, A, B or C.",
       "questions": [
-        {
-          "number": 21,
-          "text": "What will the students investigate?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "why people visit museums"
-            },
-            {
-              "key": "B",
-              "text": "how long visitors look at each exhibit"
-            },
-            {
-              "key": "C",
-              "text": "which exhibits are the most popular"
-            }
-          ]
-        },
-        {
-          "number": 22,
-          "text": "Why do they choose the City Art Gallery?",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "It is the largest museum in the city."
-            },
-            {
-              "key": "B",
-              "text": "Hannah knows someone who works there."
-            },
-            {
-              "key": "C",
-              "text": "It will be easier to follow visitors there."
-            }
-          ]
-        },
-        {
-          "number": 23,
-          "text": "How will the students collect their data?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "by watching visitors and recording times"
-            },
-            {
-              "key": "B",
-              "text": "by filming visitors"
-            },
-            {
-              "key": "C",
-              "text": "by interviewing visitors at the exit"
-            }
-          ]
-        },
-        {
-          "number": 24,
-          "text": "What does Hannah say about the ethics form?",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "It is not needed for this project."
-            },
-            {
-              "key": "B",
-              "text": "It must include visitors' names."
-            },
-            {
-              "key": "C",
-              "text": "It may take a long time to be approved."
-            }
-          ]
-        },
-        {
-          "number": 25,
-          "text": "What does Sam most want to find out?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "whether visitors prefer modern art"
-            },
-            {
-              "key": "B",
-              "text": "whether labels affect how long people look"
-            },
-            {
-              "key": "C",
-              "text": "whether visitors read the gallery guide"
-            }
-          ]
-        }
+        { "number": 21, "text": "Why did Ben choose to work at a small company?", "answer": "A",
+          "options": [ { "key": "A", "text": "He wanted to be given more responsibility." }, { "key": "B", "text": "It was near his home." }, { "key": "C", "text": "His tutors recommended it." } ] },
+        { "number": 22, "text": "What surprised Nadia most at the start of her placement?", "answer": "C",
+          "options": [ { "key": "A", "text": "how long the working day was" }, { "key": "B", "text": "how informally people dressed" }, { "key": "C", "text": "how little training she was given" } ] },
+        { "number": 23, "text": "Ben's main task during the placement was", "answer": "B",
+          "options": [ { "key": "A", "text": "working on the company website." }, { "key": "B", "text": "analysing comments from customers." }, { "key": "C", "text": "helping to launch a new product." } ] },
+        { "number": 24, "text": "What problem was there with the customer survey Nadia worked on?", "answer": "A",
+          "options": [ { "key": "A", "text": "Not enough people responded." }, { "key": "B", "text": "The questions were unclear." }, { "key": "C", "text": "It took too long to complete." } ] },
+        { "number": 25, "text": "The students agree that the most useful skill they developed was", "answer": "C",
+          "options": [ { "key": "A", "text": "working in a team." }, { "key": "B", "text": "managing their time." }, { "key": "C", "text": "giving presentations." } ] },
+        { "number": 26, "text": "In their report, their tutor wants them to include", "answer": "B",
+          "options": [ { "key": "A", "text": "financial details of their projects." }, { "key": "B", "text": "a recommendation for other students." }, { "key": "C", "text": "photographs of the company." } ] }
       ]
     },
     {
-      "order": 2,
-      "type": "MATCHING_INFORMATION",
-      "startNumber": 26,
-      "endNumber": 30,
-      "instructions": "What do the students say about each source? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 26–30.",
+      "order": 2, "type": "MATCHING_INFORMATION", "startNumber": 27, "endNumber": 30,
+      "instructions": "What opinion do the students give about each of the following parts of the placement? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.",
+      "layout": { "boxTitle": "Opinions", "title": "Parts of the placement" },
       "optionList": [
-        {
-          "key": "A",
-          "text": "contains useful statistics"
-        },
-        {
-          "key": "B",
-          "text": "is out of date"
-        },
-        {
-          "key": "C",
-          "text": "is too general"
-        },
-        {
-          "key": "D",
-          "text": "includes helpful interviews"
-        },
-        {
-          "key": "E",
-          "text": "is difficult to understand"
-        },
-        {
-          "key": "F",
-          "text": "is too short"
-        },
-        {
-          "key": "G",
-          "text": "was recommended by their tutor"
-        }
+        { "key": "A", "text": "It was more difficult than they expected." },
+        { "key": "B", "text": "It was not well organised." },
+        { "key": "C", "text": "It will be useful in a future job." },
+        { "key": "D", "text": "They both found it boring." },
+        { "key": "E", "text": "It changed their view of their subject." },
+        { "key": "F", "text": "It should have been longer." }
       ],
       "questions": [
-        {
-          "number": 26,
-          "text": "the government report",
-          "answer": "B"
-        },
-        {
-          "number": 27,
-          "text": "Professor Grant's book",
-          "answer": "E"
-        },
-        {
-          "number": 28,
-          "text": "the journal article by Lewis and Park",
-          "answer": "A"
-        },
-        {
-          "number": 29,
-          "text": "the gallery's visitor survey",
-          "answer": "C"
-        },
-        {
-          "number": 30,
-          "text": "the documentary",
-          "answer": "D"
-        }
+        { "number": 27, "text": "the induction week", "answer": "B" },
+        { "number": 28, "text": "the team meetings", "answer": "D" },
+        { "number": 29, "text": "the visit to a client", "answer": "E" },
+        { "number": 30, "text": "the final presentation", "answer": "A" }
       ]
     }
   ]

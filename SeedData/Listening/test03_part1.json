@@ -1,325 +1,94 @@
 {
-  "test": {
-    "title": "Listening Test 3",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 21,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 1,
-    "title": "Booking a holiday cottage",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test03/part1.mp3"
-  },
+  "test": { "title": "Listening Test 3", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 1, "title": "Booking a children's holiday club", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test03/part1.mp3" },
   "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "bm_daniel",
-      "lang": "en-gb"
-    },
-    "agent": {
-      "name": "Agent",
-      "voice": "bf_emma",
-      "lang": "en-gb"
-    },
-    "mark": {
-      "name": "Mark",
-      "voice": "bm_lewis",
-      "lang": "en-gb"
-    }
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "staff": { "name": "Club manager", "voice": "bm_fable", "lang": "en-gb" },
+    "grace": { "name": "Grace", "voice": "bf_alice", "lang": "en-gb" }
   },
+  "speed": 1.0,
   "script": [
-    {
-      "narrator": "Part 1. You will hear a telephone conversation between a man and a woman who works for a holiday cottage company. First, you have some time to look at questions 1 to 5."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 1 to 5."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "agent",
-      "text": "Good morning, Coastline Cottages, Jenny speaking. How can I help you?"
-    },
-    {
-      "s": "mark",
-      "text": "Hello. I'm hoping to rent one of your cottages for a week in August."
-    },
-    {
-      "s": "agent",
-      "text": "Lovely. Can I start with your name, please?"
-    },
-    {
-      "s": "mark",
-      "text": "Yes, it's Mark Fenwick."
-    },
-    {
-      "s": "agent",
-      "text": "Is that F, E, N, W, I, C, K?"
-    },
-    {
-      "s": "mark",
-      "text": "That's right.",
-      "q": [
-        1
-      ]
-    },
-    {
-      "s": "agent",
-      "text": "Thank you, Mr Fenwick. Did you have a particular cottage in mind?"
-    },
-    {
-      "s": "mark",
-      "text": "I was looking at Orchard Cottage on your website. It looked perfect."
-    },
-    {
-      "s": "agent",
-      "text": "I'm afraid Orchard Cottage is fully booked for the whole of August. But Willow Cottage, right next door, is very similar, and it's actually a little closer to the beach."
-    },
-    {
-      "s": "mark",
-      "text": "Oh, all right. Willow Cottage, then. As long as it's big enough.",
-      "q": [
-        2
-      ]
-    },
-    {
-      "s": "agent",
-      "text": "How many of you will there be?"
-    },
-    {
-      "s": "mark",
-      "text": "Well, it was going to be four of us, my wife, our two children and me, but my mother has decided to come as well, so that makes five.",
-      "q": [
-        3
-      ]
-    },
-    {
-      "s": "agent",
-      "text": "That's fine. Willow Cottage sleeps up to six. And which week were you thinking of?"
-    },
-    {
-      "s": "mark",
-      "text": "We'd like to arrive on Saturday the ninth of August. Oh, actually, no, sorry. My son has a football tournament that weekend. Could we arrive on the sixteenth instead?",
-      "q": [
-        4
-      ]
-    },
-    {
-      "s": "agent",
-      "text": "Saturday the sixteenth. Yes, that week is free."
-    },
-    {
-      "s": "mark",
-      "text": "And how much would that be?"
-    },
-    {
-      "s": "agent",
-      "text": "In July the price is seven hundred and twenty pounds a week, but August is our busiest month, so it's eight hundred and forty.",
-      "q": [
-        5
-      ]
-    },
-    {
-      "s": "mark",
-      "text": "Eight hundred and forty. OK, that's within our budget."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen and answer questions 6 to 10."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "mark",
-      "text": "Can I ask a few questions about the cottage? We'd like to bring our dog. Is that allowed?"
-    },
-    {
-      "s": "agent",
-      "text": "Yes, dogs are welcome. We just ask that they're kept downstairs, so they mustn't go upstairs, especially into the bedrooms.",
-      "q": [
-        6
-      ]
-    },
-    {
-      "s": "mark",
-      "text": "That's fine. What about shops? Is there a supermarket nearby?"
-    },
-    {
-      "s": "agent",
-      "text": "The nearest supermarket is in town, about fifteen minutes by car. But there's a very good bakery in the village, just a five-minute walk away, and they sell milk and newspapers too.",
-      "q": [
-        7
-      ]
-    },
-    {
-      "s": "mark",
-      "text": "Great. And is there somewhere to park?"
-    },
-    {
-      "s": "agent",
-      "text": "There's a private drive with room for two cars. You can't park on the lane itself, I'm afraid, because it's too narrow.",
-      "q": [
-        8
-      ]
-    },
-    {
-      "s": "mark",
-      "text": "Two is fine. We'll only have one car anyway."
-    },
-    {
-      "s": "mark",
-      "text": "Do we need to bring our own sheets?"
-    },
-    {
-      "s": "agent",
-      "text": "No, beds will be made up with clean sheets when you arrive. But we don't provide towels, so you'll need to bring those.",
-      "q": [
-        9
-      ]
-    },
-    {
-      "s": "mark",
-      "text": "OK. And how do I pay?"
-    },
-    {
-      "s": "agent",
-      "text": "To confirm the booking, we ask for a deposit of two hundred pounds now, and the rest four weeks before you arrive.",
-      "q": [
-        10
-      ]
-    },
-    {
-      "s": "mark",
-      "text": "Two hundred. I can pay that by card now."
-    },
-    {
-      "s": "agent",
-      "text": "Perfect. I'll take the details in a moment."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
-    },
-    {
-      "pause": 30
-    }
+    { "narrator": "Part 1. You will hear a woman phoning a holiday club to ask about activities for her son during the summer. First, you have some time to look at questions 1 to 6." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 1 to 6." },
+    { "pause": 1.5 },
+    { "s": "staff", "text": "Good afternoon, Greenfield Holiday Club. Simon speaking." },
+    { "s": "grace", "text": "Oh, hello. I'm calling about the summer holiday club. My son's eight, and a friend of mine said her children went last year and loved it. I'd like to find out a bit more before I book." },
+    { "s": "staff", "text": "Of course. Well, the club is for children from five to twelve, so he's the right age. We run for six weeks over the summer, from Monday to Friday." },
+    { "s": "grace", "text": "And where is it exactly? My friend said it was at the leisure centre." },
+    { "s": "staff", "text": "It used to be, but the leisure centre is being rebuilt, so this year we've moved to Parkside School. We use the playing fields when the weather's good, and the sports hall when it isn't. Actually, we'll be based in the sports hall every day, because it has its own entrance and toilets, which makes things easier.", "q": [1] },
+    { "s": "grace", "text": "That's fine. Parkside's quite near us. What are the hours?" },
+    { "s": "staff", "text": "We open at half past eight in the morning. Last year we closed at half past five, but a lot of parents told us that was too early for them to get here from work, so this year we stay open until a quarter to six.", "q": [2] },
+    { "s": "grace", "text": "That's really helpful. I don't usually finish work until five. And how much does it cost?" },
+    { "s": "staff", "text": "It's thirty-two pounds a day. If you book a whole week, it works out a bit cheaper, at a hundred and forty pounds. And there's a ten percent discount for brothers and sisters.", "q": [3] },
+    { "s": "grace", "text": "It's just my son, so I'll probably book by the day. He'll be away with his grandparents for some of the holiday. What does he need to bring with him?" },
+    { "s": "staff", "text": "We provide drinks and snacks during the day, but the children need to bring a packed lunch. We spend a lot of time outside, so please make sure he has some sun cream on before he arrives, and he should bring a hat, because we won't let children play outdoors without one when it's sunny.", "q": [4] },
+    { "s": "grace", "text": "Right. Anything else?" },
+    { "s": "staff", "text": "We do a lot of water games in the afternoons, so it's a good idea to pack spare socks. The children always seem to get their feet wet, and it's surprising how unhappy that makes them. They don't need swimming things, though, as we don't go to the pool.", "q": [5] },
+    { "s": "grace", "text": "Spare socks. I wouldn't have thought of that. And how do I book?" },
+    { "s": "staff", "text": "You fill in the form on our website. Places are going quite quickly, so I'd recommend doing it soon. The deadline for booking is Thursday the fourteenth of July, but we're often full before then. You can pay any time before the club starts.", "q": [6] },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 7 to 10." },
+    { "pause": 1.5 },
+    { "s": "grace", "text": "My friend mentioned that each week has a different theme. Could you tell me about those?" },
+    { "s": "staff", "text": "Yes, the children enjoy that. The first week's theme is pirates. They make their own pirate hats and flags, and there's a treasure hunt. On the Friday, we have a visit from a magician. We'd hoped to get a puppet show that week, but the company was fully booked, so the magician's coming instead, and he's very good.", "q": [7] },
+    { "s": "grace", "text": "My son would love that. He's always doing card tricks." },
+    { "s": "staff", "text": "Then he'll have a great time. In the second week, the theme is space. The children build rockets out of plastic bottles, and on the Wednesday we take them on a trip to the planetarium. We go by coach, so there's no extra cost for that.", "q": [8] },
+    { "s": "grace", "text": "Is it the planetarium at the science museum?" },
+    { "s": "staff", "text": "No, it's the one at the university. They do a special show for children. That's P-L-A-N-E-T-A-R-I-U-M, if you want to look it up." },
+    { "s": "grace", "text": "Thanks. And the third week?" },
+    { "s": "staff", "text": "Week three is the one I'm most excited about. We were planning a jungle week, like we had last year, but we decided to do something new, so the theme will be dinosaurs. The children will make dinosaur models and learn about how they lived.", "q": [9] },
+    { "s": "grace", "text": "Will they go to the natural history museum? That has a lot of dinosaur bones." },
+    { "s": "staff", "text": "We thought about it, but the museum's closed for repairs this summer. So instead, we're going on a fossil hunt at the beach at Kingsbay. A geologist from the university is coming with us to explain what the children find. You'd be amazed how many fossils there are in the rocks there.", "q": [10] },
+    { "s": "grace", "text": "That sounds wonderful. I think I'll book him in for weeks one and three, then, and maybe a couple of days in week two." },
+    { "s": "staff", "text": "Lovely. You'll find all the details on the website, and if you have any more questions, just give us a ring." },
+    { "s": "grace", "text": "I will. Thanks very much, Simon." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1." },
+    { "pause": 30 }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 1,
-      "endNumber": 5,
-      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": 1,
-      "layout": {"title": "Booking a holiday cottage", "lines": [{"q": 1}, {"q": 2}, {"q": 3}, {"q": 4}, {"q": 5}]},
+      "order": 1, "type": "SENTENCE_COMPLETION", "startNumber": 1, "endNumber": 6, "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Greenfield Holiday Club",
+        "lines": [
+          { "h": "General information" }, { "t": "For children aged 5–12, Monday to Friday" }, { "q": 1 }, { "q": 2 }, { "q": 3 },
+          { "h": "What to bring" }, { "t": "a packed lunch" }, { "q": 4 }, { "q": 5 },
+          { "h": "Booking" }, { "t": "Fill in the form on the website" }, { "q": 6 }
+        ]
+      },
       "questions": [
-        {
-          "number": 1,
-          "text": "Name: Mark ________",
-          "answer": "Fenwick"
-        },
-        {
-          "number": 2,
-          "text": "Cottage: ________ Cottage",
-          "answer": "Willow"
-        },
-        {
-          "number": 3,
-          "text": "Number of people: ________",
-          "answer": "5",
-          "acceptedAnswers": [
-            "5",
-            "five"
-          ]
-        },
-        {
-          "number": 4,
-          "text": "Arrival date: Saturday ________ August",
-          "answer": "16",
-          "acceptedAnswers": [
-            "16",
-            "16th",
-            "sixteenth"
-          ]
-        },
-        {
-          "number": 5,
-          "text": "Price for one week: £________",
-          "answer": "840",
-          "acceptedAnswers": [
-            "840",
-            "£840",
-            "840.00"
-          ]
-        }
+        { "number": 1, "text": "Location: the sports ________ at Parkside School", "answer": "hall" },
+        { "number": 2, "text": "Open from 8.30 a.m. until ________ p.m.", "answer": "5.45", "acceptedAnswers": ["5.45", "5:45", "quarter to six"] },
+        { "number": 3, "text": "Cost: £________ per day", "answer": "32", "acceptedAnswers": ["32", "£32", "thirty-two"] },
+        { "number": 4, "text": "a ________ for sunny days", "answer": "hat" },
+        { "number": 5, "text": "spare ________ for water games", "answer": "socks" },
+        { "number": 6, "text": "Deadline: ________ 14th July", "answer": "Thursday" }
       ]
     },
     {
-      "order": 2,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 6,
-      "endNumber": 10,
-      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": 1,
-      "layout": {"lines": [{"q": 6}, {"q": 7}, {"q": 8}, {"q": 9}, {"q": 10}]},
-      "questions": [
-        {
-          "number": 6,
-          "text": "Dogs are allowed but must not go ________",
-          "answer": "upstairs"
-        },
-        {
-          "number": 7,
-          "text": "There is a ________ in the village, five minutes' walk away",
-          "answer": "bakery"
-        },
-        {
-          "number": 8,
-          "text": "Parking: space for ________ cars",
-          "answer": "2",
-          "acceptedAnswers": [
-            "2",
-            "two"
-          ]
-        },
-        {
-          "number": 9,
-          "text": "Guests must bring their own ________",
-          "answer": "towels",
-          "acceptedAnswers": [
-            "towels",
-            "towel"
-          ]
-        },
-        {
-          "number": 10,
-          "text": "Deposit: £________",
-          "answer": "200",
-          "acceptedAnswers": [
-            "200",
-            "£200",
-            "200.00"
+      "order": 2, "type": "SENTENCE_COMPLETION", "startNumber": 7, "endNumber": 10, "wordLimit": 1,
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Weekly themes",
+        "table": {
+          "columns": ["Week", "Theme", "Special event"],
+          "rows": [
+            ["1", "pirates", "visit from a {7}"],
+            ["2", "space", "trip to the {8} at the university"],
+            ["3", "{9}", "fossil hunt at the {10}"]
           ]
         }
+      },
+      "questions": [
+        { "number": 7, "text": "Week 1: visit from a ________", "answer": "magician" },
+        { "number": 8, "text": "Week 2: trip to the ________ at the university", "answer": "planetarium" },
+        { "number": 9, "text": "Week 3 theme: ________", "answer": "dinosaurs", "acceptedAnswers": ["dinosaurs", "dinosaur"] },
+        { "number": 10, "text": "Week 3: fossil hunt at the ________", "answer": "beach" }
       ]
     }
   ]

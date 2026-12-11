@@ -1,335 +1,102 @@
 {
-  "test": {
-    "title": "Listening Test 5",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 21,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 3,
-    "title": "Planning a survey on students' part-time jobs",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test05/part3.mp3"
-  },
+  "test": { "title": "Listening Test 5", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 3, "title": "A presentation on clothing waste", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test05/part3.mp3" },
   "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "bm_daniel",
-      "lang": "en-gb"
-    },
-    "mia": {
-      "name": "Mia",
-      "voice": "bf_lily",
-      "lang": "en-gb"
-    },
-    "omar": {
-      "name": "Omar",
-      "voice": "am_adam",
-      "lang": "en-us"
-    }
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "harriet": { "name": "Harriet", "voice": "bf_alice", "lang": "en-gb" },
+    "kwame": { "name": "Kwame", "voice": "am_michael", "lang": "en-us" }
   },
+  "speed": 1.0,
   "script": [
-    {
-      "narrator": "Part 3. You will hear two students, Mia and Omar, planning a survey for their sociology course. First, you have some time to look at questions 21 to 25."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 21 to 25."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "mia",
-      "text": "OK, Omar, we need to finalise the plan for our survey on part-time jobs. Shall we start with the aim?"
-    },
-    {
-      "s": "omar",
-      "text": "Sure. I know we talked about looking at how much students earn, but I think that's less interesting than whether working affects their studies."
-    },
-    {
-      "s": "mia",
-      "text": "I agree. Let's focus on the effect on their academic work, then.",
-      "q": [
-        21
-      ]
-    },
-    {
-      "s": "omar",
-      "text": "Now, who should we survey? We could include everyone at the university."
-    },
-    {
-      "s": "mia",
-      "text": "That's far too many. And first-year students have only been here a few weeks, so many of them haven't found jobs yet. I think we should just survey second-year students.",
-      "q": [
-        22
-      ]
-    },
-    {
-      "s": "omar",
-      "text": "Makes sense. How are we going to reach them? Paper questionnaires in lectures?"
-    },
-    {
-      "s": "mia",
-      "text": "Lecturers don't really like that. An online form would be easier, and we can send the link through the student union's newsletter, which goes to everyone.",
-      "q": [
-        23
-      ]
-    },
-    {
-      "s": "omar",
-      "text": "Good. Now, how many questions? I've drafted about thirty."
-    },
-    {
-      "s": "mia",
-      "text": "Thirty's too many. People give up halfway. Our tutor said fifteen at most, so we'll need to cut some."
-    },
-    {
-      "s": "omar",
-      "text": "Fair enough. Which ones should go? I think the questions about the type of job are important."
-    },
-    {
-      "s": "mia",
-      "text": "They are. But the ones asking about family income are a problem. People might find them too personal, and they might not answer honestly. Let's remove those.",
-      "q": [
-        24
-      ]
-    },
-    {
-      "s": "omar",
-      "text": "OK. And should we offer a prize to encourage people to take part?"
-    },
-    {
-      "s": "mia",
-      "text": "I thought about that, but it could attract people who just want the prize and don't answer carefully. Let's just explain clearly why the research matters.",
-      "q": [
-        25
-      ]
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen and answer questions 26 to 30."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "omar",
-      "text": "Let's write down the timetable. First, we need to test the questionnaire with a small group."
-    },
-    {
-      "s": "mia",
-      "text": "Yes, a pilot study. Let's try it with about ten friends next week and see if any questions are confusing.",
-      "q": [
-        26
-      ]
-    },
-    {
-      "s": "omar",
-      "text": "Then the survey itself will be open for two weeks."
-    },
-    {
-      "s": "mia",
-      "text": "Right. After that, we'll analyse the results. I suggest we use a spreadsheet. We don't really need special statistics software for a survey this size.",
-      "q": [
-        27
-      ]
-    },
-    {
-      "s": "omar",
-      "text": "And for the presentation of results, I'd like to include some charts, especially comparing students who work more than fifteen hours a week with those who work less.",
-      "q": [
-        28
-      ]
-    },
-    {
-      "s": "mia",
-      "text": "Good idea. And we need to discuss the limitations of the study. The main one is that our sample is from only one university.",
-      "q": [
-        29
-      ]
-    },
-    {
-      "s": "omar",
-      "text": "True. Finally, the deadline for the report is the twentieth of May, so we should aim to finish the first draft a week earlier."
-    },
-    {
-      "s": "mia",
-      "text": "And we'll ask our tutor for feedback on the draft before we submit it.",
-      "q": [
-        30
-      ]
-    },
-    {
-      "s": "omar",
-      "text": "Perfect. I'll send you the revised questions tonight."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
-    },
-    {
-      "pause": 30
-    }
+    { "narrator": "Part 3. You will hear two environmental science students, Harriet and Kwame, preparing a presentation about clothing waste. First, you have some time to look at questions 21 and 22." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 21 and 22." },
+    { "pause": 1.5 },
+    { "s": "harriet", "text": "OK, Kwame, I've been going through the statistics we collected, and some of them are quite shocking. Did you know it takes about seven and a half thousand litres of water to make one pair of jeans?" },
+    { "s": "kwame", "text": "I saw that. I had no idea it was so much. That's what one person drinks in about seven years. I knew that clothes are often thrown away rather than recycled, so the figure for recycling didn't really surprise me." },
+    { "s": "harriet", "text": "No, everyone knows that's low. But what really amazed me was how rarely people wear things. One survey found that the average item of clothing is worn only seven times before it's thrown away." },
+    { "s": "kwame", "text": "That's incredible. Seven times. I'd never have guessed it was that few. We should definitely use both of those figures in the presentation.", "q": [21, 22] },
+    { "s": "harriet", "text": "Agreed. The figures on prices and online shopping were what I expected, so we can leave those out." },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 23 to 27." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 23 to 27." },
+    { "pause": 1.5 },
+    { "s": "kwame", "text": "Right. The second half of the presentation is about possible solutions. Let's start with repair cafés, where volunteers help people mend their clothes for free. There's one in the town centre." },
+    { "s": "harriet", "text": "There is, but hardly anyone knows about it. I only found out by accident. I think they're a great idea, but they need to be advertised much more widely, maybe through the university." },
+    { "s": "kwame", "text": "I agree. Most students would use one if they knew it existed.", "q": [23] },
+    { "s": "harriet", "text": "What about clothes rental services, where you pay a monthly fee to borrow clothes?" },
+    { "s": "kwame", "text": "I looked into those. They're quite expensive, so I can't see people using them for everyday clothes. But for a wedding or a formal dinner, when you'd only wear something once, they make a lot of sense." },
+    { "s": "harriet", "text": "Yes, I'd use one for a ball or a party. Not for jeans and T-shirts, though.", "q": [24] },
+    { "s": "kwame", "text": "Then there's the idea of putting a tax on new clothes. Some politicians have suggested that." },
+    { "s": "harriet", "text": "I think it would really work. If clothes cost more, people would buy fewer and look after them better." },
+    { "s": "kwame", "text": "I'm not convinced. I think people would just buy cheaper brands, or order from abroad. It wouldn't change how much they buy.", "q": [25] },
+    { "s": "harriet", "text": "Well, we can present both arguments. What about second-hand shops? When I was at school, nobody wanted to be seen in one." },
+    { "s": "kwame", "text": "That's really changed, though. My younger sister and her friends love them. And there are all those apps for selling used clothes now. Buying second-hand is almost fashionable among people our age.", "q": [26] },
+    { "s": "harriet", "text": "That's true. And finally, labels that show the environmental impact of each item, like the energy labels on fridges." },
+    { "s": "kwame", "text": "I like the idea, but I read that the big clothing companies are strongly against it. They say it would be too complicated to calculate, but I suspect they're worried it would put customers off.", "q": [27] },
+    { "s": "harriet", "text": "I'm sure you're right. They'd fight it all the way." },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 28 to 30." },
+    { "pause": 20 },
+    { "narrator": "Now listen and answer questions 28 to 30." },
+    { "pause": 1.5 },
+    { "s": "kwame", "text": "We also need to talk about our own survey of students. I was expecting to find that students buy less than older people, but we didn't ask about that, did we?" },
+    { "s": "harriet", "text": "No. What came out most clearly was the contradiction. Nearly everyone said they were worried about the environment, but most of them still bought cheap clothes from fast fashion shops every few weeks.", "q": [28] },
+    { "s": "kwame", "text": "That's the key finding. Now, how should we start the presentation? I was thinking of beginning with the water figure. It's very striking." },
+    { "s": "harriet", "text": "It is, but everyone starts with a statistic. And I don't think a video is a good idea, because the projector in that room never works. I'd like to begin by telling the story of the dress I bought for a party last year, wore once, and then forgot about. People will recognise themselves in it.", "q": [29] },
+    { "s": "kwame", "text": "Good idea. And then the statistics will have more impact. One more thing. Dr Allen suggested we interview someone for the presentation. I tried to contact a fashion designer, but she never replied." },
+    { "s": "harriet", "text": "What about the manager of the charity shop on the high street? She said she'd be happy to talk to us, and she must know a lot about what people throw away.", "q": [30] },
+    { "s": "kwame", "text": "Perfect. I'll call her this afternoon. The council officer I emailed said she was too busy anyway." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3." },
+    { "pause": 30 }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 21,
-      "endNumber": 25,
-      "instructions": "Choose the correct letter, A, B or C.",
+      "order": 1, "type": "CHOOSE_MULTIPLE", "startNumber": 21, "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        { "key": "A", "text": "the amount of water used to make jeans" }, { "key": "B", "text": "the number of times clothes are worn" },
+        { "key": "C", "text": "the proportion of clothes that are recycled" }, { "key": "D", "text": "the falling price of clothes" },
+        { "key": "E", "text": "the amount of clothing bought online" }
+      ],
       "questions": [
-        {
-          "number": 21,
-          "text": "What will be the main focus of the survey?",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "how much students earn"
-            },
-            {
-              "key": "B",
-              "text": "what kind of jobs students do"
-            },
-            {
-              "key": "C",
-              "text": "how jobs affect students' studies"
-            }
-          ]
-        },
-        {
-          "number": 22,
-          "text": "Which students will be surveyed?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "all students at the university"
-            },
-            {
-              "key": "B",
-              "text": "second-year students only"
-            },
-            {
-              "key": "C",
-              "text": "first-year students only"
-            }
-          ]
-        },
-        {
-          "number": 23,
-          "text": "How will the survey be distributed?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "through a newsletter"
-            },
-            {
-              "key": "B",
-              "text": "in lectures"
-            },
-            {
-              "key": "C",
-              "text": "by the students' tutor"
-            }
-          ]
-        },
-        {
-          "number": 24,
-          "text": "Why will the students remove some questions?",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "They are difficult to understand."
-            },
-            {
-              "key": "B",
-              "text": "They are not relevant to the aim."
-            },
-            {
-              "key": "C",
-              "text": "They may seem too personal."
-            }
-          ]
-        },
-        {
-          "number": 25,
-          "text": "Why do the students decide not to offer a prize?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "It might lead to careless answers."
-            },
-            {
-              "key": "B",
-              "text": "It would be too expensive."
-            },
-            {
-              "key": "C",
-              "text": "Their tutor does not allow it."
-            }
-          ]
-        }
+        { "number": 21, "text": "Which TWO statistics surprised the students?", "answer": "A" },
+        { "number": 22, "text": "Which TWO statistics surprised the students?", "answer": "B" }
       ]
     },
     {
-      "order": 2,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 26,
-      "endNumber": 30,
-      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
-      "wordLimit": 1,
-      "layout": {"title": "Planning a survey on students' part-time jobs", "lines": [{"q": 26}, {"q": 27}, {"q": 28}, {"q": 29}, {"q": 30}]},
+      "order": 2, "type": "MATCHING_INFORMATION", "startNumber": 23, "endNumber": 27,
+      "instructions": "What do the students say about each of the following possible solutions? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 23–27.",
+      "layout": { "boxTitle": "Comments", "title": "Possible solutions" },
+      "optionList": [
+        { "key": "A", "text": "They agree it would be easy to introduce." },
+        { "key": "B", "text": "They agree it is only suitable for special occasions." },
+        { "key": "C", "text": "It is becoming popular among young people." },
+        { "key": "D", "text": "They disagree about whether it would be effective." },
+        { "key": "E", "text": "Companies are likely to oppose it." },
+        { "key": "F", "text": "It needs more publicity." },
+        { "key": "G", "text": "It has failed in other countries." }
+      ],
       "questions": [
-        {
-          "number": 26,
-          "text": "Next week: a ________ study with about ten friends",
-          "answer": "pilot"
-        },
-        {
-          "number": 27,
-          "text": "Analyse the results using a ________",
-          "answer": "spreadsheet"
-        },
-        {
-          "number": 28,
-          "text": "Present the results in ________",
-          "answer": "charts",
-          "acceptedAnswers": [
-            "charts",
-            "chart",
-            "graphs"
-          ]
-        },
-        {
-          "number": 29,
-          "text": "Main limitation: the sample comes from only one ________",
-          "answer": "university"
-        },
-        {
-          "number": 30,
-          "text": "Ask the tutor for ________ before submitting",
-          "answer": "feedback"
-        }
+        { "number": 23, "text": "repair cafés", "answer": "F" },
+        { "number": 24, "text": "rental services", "answer": "B" },
+        { "number": 25, "text": "a tax on new clothes", "answer": "D" },
+        { "number": 26, "text": "second-hand shops", "answer": "C" },
+        { "number": 27, "text": "environmental labels", "answer": "E" }
+      ]
+    },
+    {
+      "order": 3, "type": "MULTIPLE_CHOICE", "startNumber": 28, "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        { "number": 28, "text": "What was the main finding of the students' own survey?", "answer": "B",
+          "options": [ { "key": "A", "text": "Students buy fewer clothes than older people." }, { "key": "B", "text": "Students' shopping habits do not match their concerns." }, { "key": "C", "text": "Students rarely recycle their clothes." } ] },
+        { "number": 29, "text": "How does Harriet want to begin the presentation?", "answer": "C",
+          "options": [ { "key": "A", "text": "with a surprising figure" }, { "key": "B", "text": "with a short video" }, { "key": "C", "text": "with a personal experience" } ] },
+        { "number": 30, "text": "Who will the students interview?", "answer": "A",
+          "options": [ { "key": "A", "text": "a shop manager" }, { "key": "B", "text": "a fashion designer" }, { "key": "C", "text": "a council officer" } ] }
       ]
     }
   ]

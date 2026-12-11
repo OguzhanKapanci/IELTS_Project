@@ -1,204 +1,56 @@
 {
-  "test": {
-    "title": "Listening Test 5",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 21,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 4,
-    "title": "Lecture: how desert animals survive",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test05/part4.mp3"
-  },
+  "test": { "title": "Listening Test 5", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 4, "title": "Lecture: the history of lighthouses", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test05/part4.mp3" },
   "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "bm_daniel",
-      "lang": "en-gb"
-    },
-    "lec": {
-      "name": "Lecturer",
-      "voice": "bm_fable",
-      "lang": "en-gb"
-    }
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "lec": { "name": "Lecturer", "voice": "bf_emma", "lang": "en-gb" }
   },
+  "speed": 1.0,
   "script": [
-    {
-      "narrator": "Part 4. You will hear part of a lecture about how animals survive in deserts. First, you have some time to look at questions 31 to 40."
-    },
-    {
-      "pause": 45
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 31 to 40."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "lec",
-      "text": "Good afternoon. Today we're looking at one of the harshest environments on Earth, the desert, and at the remarkable ways in which animals have adapted to it."
-    },
-    {
-      "s": "lec",
-      "text": "The two main challenges are heat and a lack of water. And the simplest way to deal with heat is to avoid it. Many desert animals are nocturnal, which means they are active at night and rest during the day.",
-      "q": [
-        31
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Others spend the hottest hours underground. Just half a metre below the surface, the temperature in a burrow can be twenty degrees lower than on the sand above.",
-      "q": [
-        32
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Size and shape matter too. The fennec fox, the smallest fox in the world, has enormous ears. These are not only for hearing. They contain many blood vessels, and they release heat from the body, rather like a radiator.",
-      "q": [
-        33
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Now, water. The kangaroo rat of North America is famous because it may never drink water at all in its whole life. It obtains all the water it needs from the seeds it eats, and from the chemical processes in its own body.",
-      "q": [
-        34
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Its kidneys are extremely efficient, producing urine that is around five times more concentrated than ours, so very little water is lost.",
-      "q": [
-        35
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "The camel, of course, is the best-known desert animal. Contrary to popular belief, its hump does not store water. It stores fat, which provides energy when food is scarce.",
-      "q": [
-        36
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Camels can lose up to a quarter of their body weight through water loss and survive, whereas a loss of around twelve per cent would be fatal for most mammals. And when water is available, a camel can drink over a hundred litres in about ten minutes.",
-      "q": [
-        37
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Some insects have found even more creative solutions. In the Namib Desert, near the coast, there's a beetle that collects water from fog. In the early morning, it stands on top of a sand dune facing the wind, and tiny drops of water gather on its back and run down into its mouth.",
-      "q": [
-        38
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Engineers have studied the surface of this beetle's shell in order to design materials that could collect water in dry regions.",
-      "q": [
-        39
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Finally, a warning. Many of these adaptations work only within certain limits, and climate change is pushing desert temperatures higher. Researchers in the Mojave Desert have found that some bird species there have declined sharply over the last century, probably because they need more water to keep cool than they can find.",
-      "q": [
-        40
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Next week, we'll look at how plants survive in the same conditions. Thank you."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
-    }
+    { "narrator": "Part 4. You will hear a lecture about the history of lighthouses. First, you have some time to look at questions 31 to 40." },
+    { "pause": 45 },
+    { "narrator": "Now listen carefully and answer questions 31 to 40." },
+    { "pause": 1.5 },
+    { "s": "lec", "text": "Good morning. As part of our series on the history of engineering, today I'm going to talk about lighthouses. They may seem rather old-fashioned now, in the age of satellite navigation, but for more than two thousand years, they were essential for keeping ships and sailors safe, and their story involves some remarkable engineering." },
+    { "s": "lec", "text": "The most famous early lighthouse was the Pharos of Alexandria in Egypt, built in about two hundred and eighty BC. It was more than a hundred metres tall, and it was one of the Seven Wonders of the Ancient World. At night, a huge fire burned at the top, and during the day, a column of smoke helped ships to find the harbour. The building survived for more than fifteen hundred years before it was destroyed by earthquakes.", "q": [31] },
+    { "s": "lec", "text": "In Britain, most early lighthouses also used open fires, usually burning coal. This created several problems. They needed huge amounts of fuel, which had to be carried up the tower by hand, and in wet or windy weather the fire was difficult to keep alight. But the biggest complaint from sailors was that coal fires produced so much smoke that the light was often hidden, which defeated the whole purpose.", "q": [32] },
+    { "s": "lec", "text": "The greatest challenge for engineers was building lighthouses on rocks out at sea, where the danger to ships was greatest. The most famous example is the Eddystone Rocks, off the south-west coast of England. The first two lighthouses there were made of wood. One was swept away by a storm, and the other burned down. Then, in the seventeen-fifties, an engineer called John Smeaton was asked to design a new one. Smeaton based his design on the shape of an oak tree, which is wide at the base and narrower higher up, and which can stand up to strong winds.", "q": [33] },
+    { "s": "lec", "text": "He also had to find a way of stopping the waves from pulling the stones apart. His solution was to cut each block of granite so that it locked into the blocks around it, just like the pieces of a jigsaw. He also developed a new kind of cement that would set underwater. His tower stood for over a hundred years, and it was only replaced because the rock underneath it began to wear away.", "q": [34] },
+    { "s": "lec", "text": "The next big step forward was in the brightness of the light. In the eighteen-twenties, a French scientist called Augustin Fresnel invented a new type of lens. Instead of one thick, heavy lens, his design used many rings of glass, arranged around the lamp. Each ring bent the light so that almost all of it was sent out in a single powerful beam.", "q": [35] },
+    { "s": "lec", "text": "With these lenses, a lamp could be seen from more than thirty kilometres away. But the lenses were very large, and some weighed several tonnes. To make them turn smoothly, engineers floated them on a bath of mercury, a heavy liquid metal. This allowed a huge lens to be turned by a small mechanism, rather like a clock, which had to be wound up by hand every few hours. Of course, we now know that mercury is very harmful to health, and many keepers suffered from poisoning.", "q": [36] },
+    { "s": "lec", "text": "As the number of lighthouses grew, there was a new problem. How could sailors tell which lighthouse they were looking at? The answer was that each lighthouse was given its own pattern of flashes. One might flash twice every ten seconds, for example, and another three times every fifteen. Sailors could then check the pattern in a book and work out exactly where they were.", "q": [37] },
+    { "s": "lec", "text": "Let's turn now to the people who worked in lighthouses, the keepers. Their most important job was keeping the light burning all night. Before electricity, lamps burned oil, and the keepers had to trim the wick regularly to stop the lamp from smoking. They also cleaned the lens and the windows every morning.", "q": [38] },
+    { "s": "lec", "text": "On lighthouses far out at sea, the keepers worked in teams of three. This was decided after an accident in eighteen-oh-one, when one of only two keepers on a remote lighthouse died, and the other was left alone with the body for weeks until help arrived. With three keepers, there was always someone to share the work if one became ill.", "q": [39] },
+    { "s": "lec", "text": "So what has happened to lighthouses today? In Britain, the last keepers left in nineteen ninety-eight, and all the lighthouses are now automated. The lights are monitored by computer from a control centre, and engineers visit only when repairs are needed. Although ships now rely mainly on satellite systems, many sailors say they still feel safer when they can see a lighthouse.", "q": [40] },
+    { "s": "lec", "text": "Next week, we'll look at the history of bridges. Thank you." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers." }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 31,
-      "endNumber": 40,
-      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": 1,
-      "layout": {"title": "How desert animals survive", "lines": [{"q": 31}, {"q": 32}, {"q": 33}, {"q": 34}, {"q": 35}, {"q": 36}, {"q": 37}, {"q": 38}, {"q": 39}, {"q": 40}]},
+      "order": 1, "type": "SENTENCE_COMPLETION", "startNumber": 31, "endNumber": 40, "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "The history of lighthouses",
+        "lines": [
+          { "h": "Early lighthouses" }, { "q": 31 }, { "q": 32 },
+          { "h": "Building at sea: the Eddystone Rocks" }, { "t": "First two wooden lighthouses destroyed" }, { "q": 33 }, { "q": 34 },
+          { "h": "Improving the light" }, { "q": 35 }, { "q": 36 }, { "q": 37 },
+          { "h": "Lighthouse keepers" }, { "q": 38 }, { "q": 39 },
+          { "h": "Today" }, { "q": 40 }
+        ]
+      },
       "questions": [
-        {
-          "number": 31,
-          "text": "Many desert animals are ________, so they are active at night",
-          "answer": "nocturnal"
-        },
-        {
-          "number": 32,
-          "text": "Temperatures in a burrow can be ________ degrees lower than on the surface",
-          "answer": "20",
-          "acceptedAnswers": [
-            "20",
-            "twenty"
-          ]
-        },
-        {
-          "number": 33,
-          "text": "The fennec fox's ears release ________ from its body",
-          "answer": "heat"
-        },
-        {
-          "number": 34,
-          "text": "The kangaroo rat gets its water from the ________ it eats",
-          "answer": "seeds",
-          "acceptedAnswers": [
-            "seeds",
-            "seed"
-          ]
-        },
-        {
-          "number": 35,
-          "text": "The kangaroo rat has very efficient ________",
-          "answer": "kidneys",
-          "acceptedAnswers": [
-            "kidneys",
-            "kidney"
-          ]
-        },
-        {
-          "number": 36,
-          "text": "A camel's hump is used to store ________",
-          "answer": "fat"
-        },
-        {
-          "number": 37,
-          "text": "Camels can survive losing a ________ of their body weight",
-          "answer": "quarter"
-        },
-        {
-          "number": 38,
-          "text": "A beetle in the Namib Desert collects water from ________",
-          "answer": "fog"
-        },
-        {
-          "number": 39,
-          "text": "Engineers have studied the beetle's ________",
-          "answer": "shell"
-        },
-        {
-          "number": 40,
-          "text": "Some ________ species in the Mojave Desert have declined",
-          "answer": "bird",
-          "acceptedAnswers": [
-            "bird",
-            "birds"
-          ]
-        }
+        { "number": 31, "text": "Pharos of Alexandria: a ________ burned at the top at night", "answer": "fire" },
+        { "number": 32, "text": "Coal fires produced too much ________", "answer": "smoke" },
+        { "number": 33, "text": "Smeaton's design was based on the shape of an oak ________", "answer": "tree" },
+        { "number": 34, "text": "Granite blocks locked together like a ________", "answer": "jigsaw" },
+        { "number": 35, "text": "Fresnel's lens used many rings of ________", "answer": "glass" },
+        { "number": 36, "text": "Large lenses floated on ________", "answer": "mercury" },
+        { "number": 37, "text": "Each lighthouse had its own pattern of ________", "answer": "flashes" },
+        { "number": 38, "text": "Keepers had to trim the ________ of the lamp", "answer": "wick" },
+        { "number": 39, "text": "At sea, keepers worked in teams of ________", "answer": "three", "acceptedAnswers": ["three", "3"] },
+        { "number": 40, "text": "All British lighthouses are now ________", "answer": "automated" }
       ]
     }
   ]

@@ -1,313 +1,75 @@
 {
-  "test": {
-    "title": "Listening Test 4",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 21,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 2,
-    "title": "The Riverside Food Festival",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test04/part2.mp3"
-  },
+  "test": { "title": "Listening Test 4", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 2, "title": "Tours at a chocolate factory", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test04/part2.mp3" },
   "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "bm_daniel",
-      "lang": "en-gb"
-    },
-    "org": {
-      "name": "Organiser",
-      "voice": "bf_alice",
-      "lang": "en-gb"
-    }
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "host": { "name": "Visitor manager", "voice": "bf_alice", "lang": "en-gb" }
   },
+  "speed": 1.0,
   "script": [
-    {
-      "narrator": "Part 2. You will hear an organiser talking on local radio about a food festival. First, you have some time to look at questions 11 to 15."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 11 to 15."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "org",
-      "text": "Hello, and thanks for having me on the programme. I'm Claire, and I'm one of the organisers of the Riverside Food Festival, which takes place on the last weekend of this month."
-    },
-    {
-      "s": "org",
-      "text": "For the past six years the festival has been held in the town centre, but it's grown so much that the streets just couldn't cope with the crowds. So this year, for the first time, we're moving to the park beside the river, which gives us three times as much space.",
-      "q": [
-        11
-      ]
-    },
-    {
-      "s": "org",
-      "text": "People often ask whether we're raising money for charity. We do have a charity collection, but that's not really the point of the festival. Our main aim has always been to support the farmers and small food producers in this region, and to give them a chance to sell directly to the public.",
-      "q": [
-        12
-      ]
-    },
-    {
-      "s": "org",
-      "text": "Tickets cost five pounds per adult. That's the same whether you buy online or on the gate, so there's no need to book in advance. And children under twelve get in free.",
-      "q": [
-        13
-      ]
-    },
-    {
-      "s": "org",
-      "text": "We've had live music every year, of course, and the cookery demonstrations for children are back as well. But what's new this year is a baking competition for amateurs. Anyone can enter a cake, and the winner will be chosen by a well-known pastry chef.",
-      "q": [
-        14
-      ]
-    },
-    {
-      "s": "org",
-      "text": "One piece of advice. Parking near the park is very limited, so we strongly recommend you leave the car at home and take the free shuttle bus, which runs every fifteen minutes from the railway station. And you don't need to worry about bringing cash, because nearly all the stalls take cards now.",
-      "q": [
-        15
-      ]
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen and answer questions 16 to 20."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "org",
-      "text": "Let me tell you a little about the different areas of the festival. First, there's the Farmers' Market, where you'll find fresh fruit and vegetables, cheese, bread and meat. Most of the stallholders there will be offering free tastings, so you can try before you buy.",
-      "q": [
-        16
-      ]
-    },
-    {
-      "s": "org",
-      "text": "Next to that is Street Food Avenue. Last year the queues there were enormous, so we've doubled the number of stalls. You'll be able to eat dishes from around the world, from Korean pancakes to Mexican tacos.",
-      "q": [
-        17
-      ]
-    },
-    {
-      "s": "org",
-      "text": "Then there's the Dessert Tent, which is always popular. Unfortunately, because some of the bakers are taking part in another event on Sunday, the tent will only be open on the Saturday this year, so make sure you go then.",
-      "q": [
-        18
-      ]
-    },
-    {
-      "s": "org",
-      "text": "For families, we have the Family Zone, with games, face painting and the children's cookery classes. There's plenty of seating there under a large roof, so it's a good place to eat even if it rains.",
-      "q": [
-        19
-      ]
-    },
-    {
-      "s": "org",
-      "text": "And finally, something we've never had before: the Chef's Stage. Throughout both days, local restaurant chefs will be cooking live and answering questions from the audience.",
-      "q": [
-        20
-      ]
-    },
-    {
-      "s": "org",
-      "text": "So, I hope to see lots of your listeners there."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
-    },
-    {
-      "pause": 30
-    }
+    { "narrator": "Part 2. You will hear the visitor manager of a chocolate factory talking to a group of people who are planning a visit. First, you have some time to look at questions 11 to 15." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 11 to 15." },
+    { "pause": 1.5 },
+    { "s": "host", "text": "Good evening, everyone, and thank you for inviting me to your club. I'm Jenny Price, and I'm the visitor manager at Fenmoor Chocolate. I understand some of you are thinking of coming to visit us next month, so I'll tell you a little about the factory and the different tours we offer." },
+    { "s": "host", "text": "First, a bit of history. Our building is over a hundred and fifty years old. A lot of people think it must have been a flour mill, because it's right next to the river, and there were several mills in the area. It was actually built for a company that printed newspapers and books, and you can still see some of the old printing machines in the entrance hall. The chocolate business moved in about forty years ago.", "q": [11] },
+    { "s": "host", "text": "We make all our chocolate from the bean, which is quite unusual. For many years, we bought most of our cocoa beans from Ghana, in West Africa. But about ten years ago, we started working directly with a group of farmers in Ecuador, and now nearly all our beans come from there. We also buy a very small amount from Madagascar for one special bar, which has a lovely fruity taste.", "q": [12] },
+    { "s": "host", "text": "Of course, everyone wants to know about the shop. I'm afraid our prices are the same as in the shops in town, so you won't save money on our normal bars. However, any chocolate that gets broken during production is sold in bags in the shop at half price, and it tastes exactly the same, so that's very popular. And you don't have to go on a tour to use the shop. It's open to everyone.", "q": [13] },
+    { "s": "host", "text": "There are a few rules for visitors. Everyone who goes into the production area has to wear a hairnet, which we provide, and please don't touch any of the machines, although the guides will let you taste things at several points along the way. We also ask you not to take any photos while you're in the production hall. Some of our machines were specially designed for us, and we don't want other companies to see them.", "q": [14] },
+    { "s": "host", "text": "Children are very welcome on all the tours, and those under five go free. However, the chocolate workshop involves working with hot liquid chocolate, so for safety reasons we don't allow children under eight to take part in that.", "q": [15] },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 16 to 20." },
+    { "pause": 1.5 },
+    { "s": "host", "text": "Now, let me tell you about the three tours. The most popular one is called Bean to Bar. It lasts about forty-five minutes, and it follows the whole process, from the moment the beans arrive in their sacks to the moment the bars are wrapped. At the end, there's a tasting, where you try six different chocolates. We used to offer four, but people always wanted more, so we added a couple. The tour costs twelve pounds per person.", "q": [16] },
+    { "s": "host", "text": "The second option is the chocolate workshop, which takes about two hours. You're given an apron and taught by one of our chocolate makers. Most people expect to make a bar of chocolate, but actually you'll be making truffles, the small round chocolates with a soft centre. You decorate them yourself, and you can take them home in a box at the end.", "q": [17] },
+    { "s": "host", "text": "Because the workshop takes longer, and you're using quite a lot of our ingredients, it's more expensive. It was twenty-five pounds last year, but it's gone up to twenty-eight pounds this year, which I still think is very good value.", "q": [18] },
+    { "s": "host", "text": "Finally, there's the tasting masterclass. This one is aimed at adults, and it's a lot more relaxed. You sit down with our head chocolate maker, who explains how to taste chocolate properly, a bit like tasting wine. Each chocolate is served with a different tea, which brings out different flavours. Some people ask if we could do it with wine instead, but we don't have a licence for that.", "q": [19] },
+    { "s": "host", "text": "The masterclass costs thirty-five pounds, and as it's run by our head chocolate maker, who's very busy during the week, it only takes place on Sundays. There are just twelve places each time, so it's a good idea to book early.", "q": [20] },
+    { "s": "host", "text": "All the tours can be booked on our website. If you book as a group of ten or more, you'll get a discount of ten percent. Right, are there any questions?" },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2." },
+    { "pause": 30 }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 11,
-      "endNumber": 15,
+      "order": 1, "type": "MULTIPLE_CHOICE", "startNumber": 11, "endNumber": 15,
       "instructions": "Choose the correct letter, A, B or C.",
+      "layout": { "title": "Fenmoor Chocolate" },
       "questions": [
-        {
-          "number": 11,
-          "text": "Where will the festival take place this year?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "in the town centre"
-            },
-            {
-              "key": "B",
-              "text": "in a park by the river"
-            },
-            {
-              "key": "C",
-              "text": "in the old market hall"
-            }
-          ]
-        },
-        {
-          "number": 12,
-          "text": "What is the main aim of the festival?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "to raise money for charity"
-            },
-            {
-              "key": "B",
-              "text": "to help local food producers"
-            },
-            {
-              "key": "C",
-              "text": "to attract tourists to the town"
-            }
-          ]
-        },
-        {
-          "number": 13,
-          "text": "What does the speaker say about tickets?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "Young children do not have to pay."
-            },
-            {
-              "key": "B",
-              "text": "They are cheaper if bought online."
-            },
-            {
-              "key": "C",
-              "text": "They must be booked in advance."
-            }
-          ]
-        },
-        {
-          "number": 14,
-          "text": "What is new at this year's festival?",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "live music"
-            },
-            {
-              "key": "B",
-              "text": "cookery classes for children"
-            },
-            {
-              "key": "C",
-              "text": "a competition for amateur bakers"
-            }
-          ]
-        },
-        {
-          "number": 15,
-          "text": "What does the speaker advise visitors to do?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "use the shuttle bus"
-            },
-            {
-              "key": "B",
-              "text": "arrive early in the day"
-            },
-            {
-              "key": "C",
-              "text": "bring cash"
-            }
-          ]
-        }
+        { "number": 11, "text": "What was the factory building originally used for?", "answer": "B",
+          "options": [ { "key": "A", "text": "making flour" }, { "key": "B", "text": "printing" }, { "key": "C", "text": "storing goods from the river" } ] },
+        { "number": 12, "text": "Most of the factory's cocoa beans now come from", "answer": "B",
+          "options": [ { "key": "A", "text": "Ghana." }, { "key": "B", "text": "Ecuador." }, { "key": "C", "text": "Madagascar." } ] },
+        { "number": 13, "text": "What does the speaker say about the factory shop?", "answer": "C",
+          "options": [ { "key": "A", "text": "Its prices are lower than in town." }, { "key": "B", "text": "It is only for people on a tour." }, { "key": "C", "text": "It sells damaged chocolate cheaply." } ] },
+        { "number": 14, "text": "Visitors to the production area must not", "answer": "A",
+          "options": [ { "key": "A", "text": "take photographs." }, { "key": "B", "text": "taste any chocolate." }, { "key": "C", "text": "bring their own hairnets." } ] },
+        { "number": 15, "text": "What does the speaker say about children?", "answer": "A",
+          "options": [ { "key": "A", "text": "Young children cannot join the workshop." }, { "key": "B", "text": "Children under eight go free." }, { "key": "C", "text": "Children are only allowed on one tour." } ] }
       ]
     },
     {
-      "order": 2,
-      "type": "MATCHING_INFORMATION",
-      "startNumber": 16,
-      "endNumber": 20,
-      "instructions": "What does the speaker say about each area of the festival? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 16–20.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "has covered seating"
-        },
-        {
-          "key": "B",
-          "text": "is suitable for people with food allergies"
-        },
-        {
-          "key": "C",
-          "text": "sells food from many countries"
-        },
-        {
-          "key": "D",
-          "text": "offers free samples"
-        },
-        {
-          "key": "E",
-          "text": "will be open on one day only"
-        },
-        {
-          "key": "F",
-          "text": "has moved to a new location"
-        },
-        {
-          "key": "G",
-          "text": "is new this year"
+      "order": 2, "type": "SENTENCE_COMPLETION", "startNumber": 16, "endNumber": 20, "wordLimit": 1,
+      "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Tours at Fenmoor Chocolate",
+        "table": {
+          "columns": ["Tour", "Length", "Details", "Price"],
+          "rows": [
+            ["Bean to Bar", "45 minutes", "follows the whole process; tasting of {16} chocolates", "£12"],
+            ["Chocolate workshop", "2 hours", "make and decorate {17}", "£{18}"],
+            ["Tasting masterclass", "about 1 hour", "each chocolate served with a different {19}; only on {20}", "£35"]
+          ]
         }
-      ],
+      },
       "questions": [
-        {
-          "number": 16,
-          "text": "Farmers' Market",
-          "answer": "D"
-        },
-        {
-          "number": 17,
-          "text": "Street Food Avenue",
-          "answer": "C"
-        },
-        {
-          "number": 18,
-          "text": "Dessert Tent",
-          "answer": "E"
-        },
-        {
-          "number": 19,
-          "text": "Family Zone",
-          "answer": "A"
-        },
-        {
-          "number": 20,
-          "text": "Chef's Stage",
-          "answer": "G"
-        }
+        { "number": 16, "text": "Bean to Bar: tasting of ________ chocolates", "answer": "6", "acceptedAnswers": ["6", "six"] },
+        { "number": 17, "text": "Workshop: make and decorate ________", "answer": "truffles" },
+        { "number": 18, "text": "Workshop price: £________", "answer": "28", "acceptedAnswers": ["28", "£28", "twenty-eight"] },
+        { "number": 19, "text": "Masterclass: each chocolate served with a different ________", "answer": "tea" },
+        { "number": 20, "text": "Masterclass: only on ________", "answer": "Sundays", "acceptedAnswers": ["Sundays", "Sunday"] }
       ]
     }
   ]

@@ -1,215 +1,56 @@
 {
-  "test": {
-    "title": "Listening Test 3",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 21,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 4,
-    "title": "Lecture: how maps changed the world",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test03/part4.mp3"
-  },
+  "test": { "title": "Listening Test 3", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 4, "title": "Lecture: keeping cool in desert cities", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test03/part4.mp3" },
   "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "bm_daniel",
-      "lang": "en-gb"
-    },
-    "lec": {
-      "name": "Lecturer",
-      "voice": "bm_fable",
-      "lang": "en-gb"
-    }
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "lec": { "name": "Lecturer", "voice": "bm_fable", "lang": "en-gb" }
   },
+  "speed": 1.0,
   "script": [
-    {
-      "narrator": "Part 4. You will hear part of a lecture about the history of maps. First, you have some time to look at questions 31 to 40."
-    },
-    {
-      "pause": 45
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 31 to 40."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "lec",
-      "text": "Good afternoon. Today we're going to look at the history of maps, and at how the way people represented the world has changed over the centuries."
-    },
-    {
-      "s": "lec",
-      "text": "The oldest object that many historians accept as a map of the world comes from ancient Babylon, in what is now Iraq. It was made around two and a half thousand years ago, and it isn't drawn on paper at all. It's carved on a small clay tablet.",
-      "q": [
-        31
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Interestingly, it shows Babylon at the centre, surrounded by a ring of water. This tells us something important. Early maps were not only practical tools. They also showed how a society saw its own place in the world.",
-      "q": [
-        32
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "The ancient Greeks took a more scientific approach. The scholar Eratosthenes, who worked in Alexandria, managed to calculate the size of the Earth with remarkable accuracy, using nothing more than the length of shadows in two different cities.",
-      "q": [
-        33
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "In medieval Europe, many world maps had a religious purpose. They were often placed in churches, and were intended to teach people rather than to help travellers find their way.",
-      "q": [
-        34
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Sailors, meanwhile, developed their own, much more practical maps, called portolan charts. These showed coastlines and harbours in great detail, and were criss-crossed with lines showing compass directions.",
-      "q": [
-        35
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "A major change came with the invention of printing in the fifteenth century. Before that, every map had to be copied by hand, and each copy introduced new mistakes. Printing meant that thousands of identical maps could be produced, and errors could be corrected in the next edition.",
-      "q": [
-        36
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "In fifteen sixty-nine, Gerardus Mercator produced his famous projection. It was designed for navigation, because a straight line on the map represented a constant compass direction. However, it greatly exaggerates the size of areas near the poles. Greenland, for example, appears almost as large as Africa, although Africa is in fact around fourteen times bigger.",
-      "q": [
-        37
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Over the following centuries, governments began to see maps as essential. Accurate national surveys were carried out, partly for taxation, and partly for military reasons, since armies needed to know the land they might have to defend.",
-      "q": [
-        38
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "In the twentieth century, aerial photography, taken first from aeroplanes and later from satellites, allowed maps to be made far more quickly than surveyors on foot could manage.",
-      "q": [
-        39
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "And today, of course, most of us carry a map in our pocket. Digital maps on our phones are updated constantly, and they're centred not on a city or a nation, but on the individual user. In a sense, we have come full circle. Just like the Babylonians, we put ourselves at the centre of the world.",
-      "q": [
-        40
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Next week, we'll look more closely at how satellite navigation actually works. Thank you."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
-    }
+    { "narrator": "Part 4. You will hear a lecture about traditional ways of keeping buildings cool in hot desert regions. First, you have some time to look at questions 31 to 40." },
+    { "pause": 45 },
+    { "narrator": "Now listen carefully and answer questions 31 to 40." },
+    { "pause": 1.5 },
+    { "s": "lec", "text": "Good afternoon, everyone. In this part of the course on sustainable architecture, we've been looking at how buildings can use less energy. Today I'd like to go back in time and look at the clever ways people in hot desert regions kept their homes cool for thousands of years, long before anyone had invented air conditioning." },
+    { "s": "lec", "text": "And this isn't just a history lesson. As the world gets hotter, more and more people are installing air conditioning, and this is creating an enormous demand for electricity. In some countries in the Middle East, air conditioning uses more than half of all the power produced in the summer months. So architects are now looking very carefully at these older methods to see what we can learn from them.", "q": [31] },
+    { "s": "lec", "text": "Let's start with the most famous example, the wind tower, which is found across Iran and the countries around the Persian Gulf. A wind tower is a tall, square tower built on the roof of a house, with openings near the top. The idea is simple. The wind is stronger higher up, so the tower catches it and sends it down into the rooms below. And the air up there has another advantage. It contains much less dust than the air at street level, so the house stays cleaner too.", "q": [32] },
+    { "s": "lec", "text": "In some cities, the wind towers were combined with a system of water channels called qanats. These carried water from the mountains, sometimes many kilometres away, under the ground to the city. The air from the tower was directed down and across the cool water in an underground channel before it entered the house, and this could lower its temperature by several degrees.", "q": [33] },
+    { "s": "lec", "text": "What about days when there's no wind at all? Well, the towers still work, because they act like a chimney. Warm air rises, so the hot air inside the house rises up the tower and escapes at the top, and this pulls cooler air in from the courtyard and the rooms at ground level. So there's always some movement of air.", "q": [34] },
+    { "s": "lec", "text": "The second technique I want to talk about is the use of very thick walls. Traditional houses in desert regions were usually built from mud, often mixed with straw, and the walls could be more than half a metre thick. During the day, the walls slowly absorb the heat of the sun, so the rooms inside stay cool.", "q": [35] },
+    { "s": "lec", "text": "Then, at night, when the air outside cools down, the walls slowly release the heat they've stored. This was very useful, because desert nights can be surprisingly cold. But in the hottest months, the rooms could become too warm at night, so families often carried their beds up and slept on the roof, where it was much cooler.", "q": [36] },
+    { "s": "lec", "text": "Now let's look at the layout of houses and streets. Most traditional houses were built around a central courtyard, which was open to the sky. The courtyard usually had a few trees, and in wealthier homes there was a fountain in the middle. As the water evaporated, it cooled the air in the courtyard, and the sound of the water also made people feel cooler, which is an interesting psychological effect.", "q": [37] },
+    { "s": "lec", "text": "The streets themselves were also designed with the heat in mind. Visitors from Europe often complained that the streets in these cities were very narrow and confusing. But there was a good reason for this. Because the buildings on each side were so close together, the streets were in shade for most of the day, and people could walk around without being exposed to the sun.", "q": [38] },
+    { "s": "lec", "text": "So, how are these ideas being used today? A number of modern buildings in the region now have wind towers, though they look very different from the traditional ones. The biggest change is that the openings are controlled automatically. Sensors measure the temperature and the wind direction, and the openings close or open depending on the conditions. Some of these buildings use around a third less energy than similar buildings with ordinary air conditioning.", "q": [39] },
+    { "s": "lec", "text": "So why aren't these techniques more widely used? Some people think it's because they don't work in very humid places, and that's partly true. But the main barrier is the cost. Thick walls and tall towers are much more expensive to build than a standard concrete block with an air conditioning unit, and most developers are only interested in keeping their own costs down, even though the people who live in the building will pay more for electricity in the long term.", "q": [40] },
+    { "s": "lec", "text": "In the next session, we'll look at how some of these ideas are being adapted for cities in Europe, which are facing much hotter summers than they used to. Thank you." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers." }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 31,
-      "endNumber": 40,
+      "order": 1, "type": "SENTENCE_COMPLETION", "startNumber": 31, "endNumber": 40, "wordLimit": 1,
       "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
-      "wordLimit": 1,
-      "layout": {"title": "How maps changed the world", "lines": [{"q": 31}, {"q": 32}, {"q": 33}, {"q": 34}, {"q": 35}, {"q": 36}, {"q": 37}, {"q": 38}, {"q": 39}, {"q": 40}]},
+      "layout": {
+        "title": "Traditional cooling in desert cities",
+        "lines": [
+          { "h": "Why it matters" }, { "q": 31 },
+          { "h": "Wind towers" }, { "t": "Tall towers on the roof catch the stronger wind higher up" }, { "q": 32 }, { "q": 33 }, { "q": 34 },
+          { "h": "Thick walls" }, { "q": 35 }, { "q": 36 },
+          { "h": "Courtyards and streets" }, { "q": 37 }, { "q": 38 },
+          { "h": "Modern use" }, { "q": 39 }, { "q": 40 }
+        ]
+      },
       "questions": [
-        {
-          "number": 31,
-          "text": "The Babylonian world map was carved on a ________ tablet",
-          "answer": "clay"
-        },
-        {
-          "number": 32,
-          "text": "Early maps showed how a society saw its own ________ in the world",
-          "answer": "place"
-        },
-        {
-          "number": 33,
-          "text": "Eratosthenes calculated the size of the Earth by measuring ________",
-          "answer": "shadows",
-          "acceptedAnswers": [
-            "shadows",
-            "shadow"
-          ]
-        },
-        {
-          "number": 34,
-          "text": "Medieval world maps in churches were used to ________ people",
-          "answer": "teach",
-          "acceptedAnswers": [
-            "teach",
-            "educate"
-          ]
-        },
-        {
-          "number": 35,
-          "text": "Portolan charts showed coastlines and ________ in detail",
-          "answer": "harbours",
-          "acceptedAnswers": [
-            "harbours",
-            "harbors",
-            "ports"
-          ]
-        },
-        {
-          "number": 36,
-          "text": "Before printing, copying maps by hand introduced ________",
-          "answer": "mistakes",
-          "acceptedAnswers": [
-            "mistakes",
-            "errors"
-          ]
-        },
-        {
-          "number": 37,
-          "text": "Mercator's projection was designed for ________",
-          "answer": "navigation"
-        },
-        {
-          "number": 38,
-          "text": "National surveys were carried out for military reasons and for ________",
-          "answer": "taxation",
-          "acceptedAnswers": [
-            "taxation",
-            "tax",
-            "taxes"
-          ]
-        },
-        {
-          "number": 39,
-          "text": "Maps were later made using aerial ________",
-          "answer": "photography",
-          "acceptedAnswers": [
-            "photography",
-            "photographs",
-            "photos"
-          ]
-        },
-        {
-          "number": 40,
-          "text": "Digital maps are centred on the individual ________",
-          "answer": "user"
-        }
+        { "number": 31, "text": "Air conditioning creates huge demand for ________", "answer": "electricity" },
+        { "number": 32, "text": "Air higher up contains less ________", "answer": "dust" },
+        { "number": 33, "text": "Air was cooled by passing over water in an underground ________", "answer": "channel" },
+        { "number": 34, "text": "With no wind, the tower works like a ________", "answer": "chimney" },
+        { "number": 35, "text": "Walls were made of ________ mixed with straw", "answer": "mud" },
+        { "number": 36, "text": "On hot nights, families slept on the ________", "answer": "roof" },
+        { "number": 37, "text": "Some courtyards had a ________ that cooled the air", "answer": "fountain" },
+        { "number": 38, "text": "Narrow streets were in ________ for most of the day", "answer": "shade" },
+        { "number": 39, "text": "Modern towers use ________ to open and close automatically", "answer": "sensors" },
+        { "number": 40, "text": "Main barrier to wider use: the ________", "answer": "cost" }
       ]
     }
   ]

@@ -1,124 +1,89 @@
 {
-  "test": {
-    "title": "Listening Test 18",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 22,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 3,
-    "title": "A student survey on travel to campus",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test01/part3.mp3"
-  },
+  "test": { "title": "Listening Test 18", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 3, "title": "A visit to a phone recycling plant", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test18/part3.mp3" },
   "speakers": {
-    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
-    "maya": { "name": "Maya", "voice": "bf_lily", "lang": "en-gb" },
-    "tom": { "name": "Tom", "voice": "am_michael", "lang": "en-us" }
+    "narrator": { "name": "Narrator", "voice": "am_michael", "lang": "en-us" },
+    "nina": { "name": "Nina", "voice": "af_bella", "lang": "en-us" },
+    "jordan": { "name": "Jordan", "voice": "am_fenrir", "lang": "en-us" }
   },
+  "speed": 1.0,
   "script": [
-    { "narrator": "Part 3. You will hear two students, Maya and Tom, discussing a presentation they are preparing about a survey they carried out. First, you have some time to look at questions 21 to 25." },
+    { "narrator": "Part 3. You will hear two engineering students, Nina and Jordan, talking about a visit they made to a plant that recycles mobile phones. First, you have some time to look at questions 21 to 24." },
     { "pause": 30 },
-    { "narrator": "Now listen carefully and answer questions 21 to 25." },
+    { "narrator": "Now listen carefully and answer questions 21 to 24." },
     { "pause": 1.5 },
-
-    { "s": "maya", "text": "So, Tom, shall we go through the presentation from the beginning?" },
-    { "s": "tom", "text": "Sure. I think we should start by explaining why we picked this topic. People will probably ask." },
-    { "s": "maya", "text": "Right. Well, Dr Lewis did give us a list of suggested topics, but travel to campus wasn't actually on it." },
-    { "s": "tom", "text": "No. And I remember you were worried because there wasn't much published research on it." },
-    { "s": "maya", "text": "I was. But in the end, we chose it because pretty much every student has to deal with it, every single day. It affects everyone.", "q": [21] },
-    { "s": "tom", "text": "Exactly. OK, then we describe the survey itself. We sent the questionnaire to two hundred and forty students, didn't we?" },
-    { "s": "maya", "text": "Yes, and we were hoping for at least a hundred and twenty replies. In the end, a hundred and eighty people filled it in, which was much better than we expected.", "q": [22] },
-    { "s": "tom", "text": "And then the results. What was the most surprising thing for you?" },
-    { "s": "maya", "text": "Well, I thought more people would cycle, but the figure of around fifteen per cent was roughly what I'd predicted. What I really didn't expect was that nearly forty per cent of students walk to campus." , "q": [23] },
-    { "s": "tom", "text": "Same here. I had no idea so many people lived close enough to walk." },
-    { "s": "maya", "text": "Should we mention the problems we had with the survey?" },
-    { "s": "tom", "text": "I think we have to. It wasn't too long, most people finished it in about five minutes. And sending it out at the start of term worked well." },
-    { "s": "maya", "text": "The real issue was question six, about people's main form of transport. Students who took a bus and then walked the rest of the way didn't know which one to choose.", "q": [24] },
-    { "s": "tom", "text": "Yeah, the wording wasn't clear enough. We should say that we'd change it next time." },
-    { "s": "maya", "text": "Agreed. Is there anything else we need to change in the presentation itself?" },
-    { "s": "tom", "text": "I was wondering about adding a few more charts." },
-    { "s": "maya", "text": "We've already got six. I think that's plenty. But the introduction is a bit long, isn't it?" },
-    { "s": "tom", "text": "It is. OK, let's cut it down to one slide. What about adding some interviews?" },
-    { "s": "maya", "text": "I'd love to, but we really don't have time before Friday. So, let's just shorten the introduction.", "q": [25] },
-
+    { "s": "nina", "text": "So, Jordan, we should start on the report about the recycling plant while it's still fresh in our minds. I'm really glad we chose that one." },
+    { "s": "jordan", "text": "Me too. Professor Hall suggested the plant near the airport, because it's the biggest in the state, but I think ours was much more interesting. It's one of the only places that uses a robot to take the phones apart, and that was the whole reason we wanted to see it.", "q": [21] },
+    { "s": "nina", "text": "Definitely. What surprised you most?" },
+    { "s": "jordan", "text": "I knew there was gold and copper in phones, so the value of the metals didn't surprise me. And I'd expected it to be noisy. What really shocked me was when the manager said that only about one phone in five ever gets recycled. The rest are thrown away or just sit in a drawer somewhere.", "q": [22] },
+    { "s": "nina", "text": "I know. I've got three old phones at home myself. Why do you think people keep them? I used to think it was because they didn't know where to take them, but there are collection boxes in every store now." },
+    { "s": "jordan", "text": "Some people think they might need a spare one, I suppose." },
+    { "s": "nina", "text": "Maybe, but according to the survey the manager showed us, the main reason is that people are afraid someone might get hold of their photos and messages. They don't trust that their personal information will be deleted.", "q": [23] },
+    { "s": "jordan", "text": "That's a fair point. Anyway, what should the report focus on? We can't cover everything." },
+    { "s": "nina", "text": "I thought the manager explained things really well, too. She didn't just give us facts. She told us about the problems they'd had when they first started, like the robot dropping phones because it couldn't grip the glass properly." },
+    { "s": "jordan", "text": "Yes, I liked that. It made it feel much more real than reading about it in a textbook. And she let us ask as many questions as we wanted." },
+    { "s": "nina", "text": "Everyone writes about the environmental benefits, and Professor Hall said worker safety had been covered well by last year's group. What interested me was how difficult the phones are to take apart, because of the way they're designed. All that glue." },
+    { "s": "jordan", "text": "Yes, let's make that the main focus. We're engineers, after all. We could suggest ways of designing phones that are easier to recycle.", "q": [24] },
     { "pause": 2 },
-    { "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30." },
+    { "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 25 to 30." },
     { "pause": 30 },
-    { "narrator": "Now listen and answer questions 26 to 30." },
+    { "narrator": "Now listen and answer questions 25 to 30." },
     { "pause": 1.5 },
-
-    { "s": "tom", "text": "Now, the main section. Shall we go through each type of transport, and what people said about it?" },
-    { "s": "maya", "text": "Yes. Let's start with the bus. Lots of students use it, but the biggest complaint by far was that it's always late. Of all the options, it was rated the least reliable.", "q": [26] },
-    { "s": "tom", "text": "Then the car. Only a small number drive, mainly because of the cost. When you add up fuel and the parking permit, it works out as the most expensive way to get here.", "q": [27] },
-    { "s": "maya", "text": "And cycling. Some people assume it's the healthiest choice, but a few respondents pointed out that they breathe in a lot of traffic fumes on the main road. The interesting thing is that the number of cyclists has gone up a lot since the new bike lanes opened last year.", "q": [28] },
-    { "s": "tom", "text": "Right. And the train. Not many students live near a station, but for those who do, it's definitely the quickest way in. Nothing else comes close.", "q": [29] },
-    { "s": "maya", "text": "Then finally, walking. What respondents mentioned most was that it really depends on the weather. When it's raining, a lot of walkers switch to the bus instead.", "q": [30] },
-    { "s": "tom", "text": "Great. I think that's a really clear structure. Shall we practise it tomorrow?" },
-    { "s": "maya", "text": "Good idea. Let's meet in the library at ten." },
-
+    { "s": "nina", "text": "We need to describe the process step by step. So, when the phones arrive at the plant, they're sorted first. Was that by weight?" },
+    { "s": "jordan", "text": "They weigh each box when it arrives, but that's just for the records. The actual sorting is done by model, because the robot needs to know exactly how each phone is put together.", "q": [25] },
+    { "s": "nina", "text": "Right. And then a worker removes the battery by hand. The manager said that's the most dangerous part, because if a battery is damaged, it can catch fire.", "q": [26] },
+    { "s": "jordan", "text": "That's why it's done by people, not the robot. They wear special gloves, and the batteries go straight into a metal box filled with sand, just in case. After that, the phone goes to the robot. It takes out the screws, opens the case and removes the screen. The camera and the other small parts stay inside at this stage.", "q": [27] },
+    { "s": "nina", "text": "And then everything that's left goes into the shredder, which breaks it into small pieces about the size of a coin. That was the noisy part!", "q": [28] },
+    { "s": "jordan", "text": "It certainly was. I was glad they gave us ear protection. Apparently the machine can process about two tonnes of phones an hour, which is thousands of phones." },
+    { "s": "jordan", "text": "Then the pieces travel along a belt, and they use magnets to pull out the steel. I thought they'd use water to separate the different materials, like at the plastic recycling plant we visited last term, but they don't.", "q": [29] },
+    { "s": "nina", "text": "And then the last stage doesn't happen at the plant at all, does it? The rest of the metal is sent to a specialist company, where they use extremely high heat to melt it down and extract the gold and copper.", "q": [30] },
+    { "s": "jordan", "text": "Yes. I'd like to visit that place too, actually. Maybe next semester. Right, shall we each write up half of the process and then put it together?" },
+    { "s": "nina", "text": "Sounds good. I'll do the first three steps." },
     { "pause": 2 },
     { "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3." },
     { "pause": 30 }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 21,
-      "endNumber": 25,
+      "order": 1, "type": "MULTIPLE_CHOICE", "startNumber": 21, "endNumber": 24,
       "instructions": "Choose the correct letter, A, B or C.",
       "questions": [
-        {
-          "number": 21, "text": "Why did Maya and Tom choose travel to campus as their topic?",
-          "options": [ { "key": "A", "text": "It affects almost every student." }, { "key": "B", "text": "Their tutor recommended it." }, { "key": "C", "text": "A lot of research had already been done on it." } ],
-          "answer": "A"
-        },
-        {
-          "number": 22, "text": "How many students completed the survey?",
-          "options": [ { "key": "A", "text": "120" }, { "key": "B", "text": "180" }, { "key": "C", "text": "240" } ],
-          "answer": "B"
-        },
-        {
-          "number": 23, "text": "What surprised Maya about the results?",
-          "options": [ { "key": "A", "text": "how few students cycle" }, { "key": "B", "text": "how many students walk" }, { "key": "C", "text": "how long students' journeys are" } ],
-          "answer": "B"
-        },
-        {
-          "number": 24, "text": "What problem did the students have with their survey?",
-          "options": [ { "key": "A", "text": "One of the questions was unclear." }, { "key": "B", "text": "It took too long to complete." }, { "key": "C", "text": "It was sent out at the wrong time." } ],
-          "answer": "A"
-        },
-        {
-          "number": 25, "text": "What do they agree to change in their presentation?",
-          "options": [ { "key": "A", "text": "add more charts" }, { "key": "B", "text": "shorten the introduction" }, { "key": "C", "text": "include some interviews" } ],
-          "answer": "B"
-        }
+        { "number": 21, "text": "Why did the students choose to visit this recycling plant?", "answer": "C",
+          "options": [ { "key": "A", "text": "Their professor recommended it." }, { "key": "B", "text": "It is the largest in the state." }, { "key": "C", "text": "It uses unusual technology." } ] },
+        { "number": 22, "text": "What surprised Jordan most?", "answer": "A",
+          "options": [ { "key": "A", "text": "how few phones are recycled" }, { "key": "B", "text": "how valuable the metals in phones are" }, { "key": "C", "text": "how noisy the plant was" } ] },
+        { "number": 23, "text": "According to the survey, people keep old phones mainly because they", "answer": "B",
+          "options": [ { "key": "A", "text": "might need a spare one." }, { "key": "B", "text": "are worried about their private data." }, { "key": "C", "text": "do not know where to take them." } ] },
+        { "number": 24, "text": "What will the students' report focus on?", "answer": "B",
+          "options": [ { "key": "A", "text": "the benefits for the environment" }, { "key": "B", "text": "the way phones are designed" }, { "key": "C", "text": "the safety of the workers" } ] }
       ]
     },
     {
-      "order": 2,
-      "type": "MATCHING_INFORMATION",
-      "startNumber": 26,
-      "endNumber": 30,
-      "instructions": "What do the students say about each form of transport? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 26–30.",
+      "order": 2, "type": "MATCHING_INFORMATION", "startNumber": 25, "endNumber": 30,
+      "instructions": "Complete the flow-chart below. Choose SIX answers from the box and write the correct letter, A–H, next to questions 25–30.",
+      "layout": {
+        "boxTitle": "Options",
+        "title": "Recycling a mobile phone",
+        "flow": [
+          "Phones are sorted by {25}.",
+          "A worker removes the {26} by hand.",
+          "A robot opens the case and takes out the {27}.",
+          "The remaining parts go into a {28}.",
+          "{29} are used to separate the steel.",
+          "At another company, {30} is used to extract gold and copper."
+        ]
+      },
       "optionList": [
-        { "key": "A", "text": "It is the cheapest option." },
-        { "key": "B", "text": "It is becoming more popular." },
-        { "key": "C", "text": "It depends on the weather." },
-        { "key": "D", "text": "It is the least reliable." },
-        { "key": "E", "text": "It is the most expensive." },
-        { "key": "F", "text": "It is the healthiest." },
-        { "key": "G", "text": "It is the fastest." }
+        { "key": "A", "text": "battery" }, { "key": "B", "text": "screen" }, { "key": "C", "text": "weight" }, { "key": "D", "text": "model" },
+        { "key": "E", "text": "heat" }, { "key": "F", "text": "magnets" }, { "key": "G", "text": "water" }, { "key": "H", "text": "shredder" }
       ],
       "questions": [
-        { "number": 26, "text": "bus", "answer": "D" },
-        { "number": 27, "text": "car", "answer": "E" },
-        { "number": 28, "text": "bicycle", "answer": "B" },
-        { "number": 29, "text": "train", "answer": "G" },
-        { "number": 30, "text": "walking", "answer": "C" }
+        { "number": 25, "text": "Phones are sorted by ________", "answer": "D" },
+        { "number": 26, "text": "A worker removes the ________ by hand", "answer": "A" },
+        { "number": 27, "text": "A robot takes out the ________", "answer": "B" },
+        { "number": 28, "text": "The remaining parts go into a ________", "answer": "H" },
+        { "number": 29, "text": "________ separate the steel", "answer": "F" },
+        { "number": 30, "text": "________ is used to extract gold and copper", "answer": "E" }
       ]
     }
   ]

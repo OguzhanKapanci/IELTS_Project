@@ -1,309 +1,81 @@
 {
-  "test": {
-    "title": "Listening Test 4",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 21,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 1,
-    "title": "Enrolling in an evening pottery class",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test04/part1.mp3"
-  },
+  "test": { "title": "Listening Test 4", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 1, "title": "Ordering a dining table", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test04/part1.mp3" },
   "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "bm_daniel",
-      "lang": "en-gb"
-    },
-    "staff": {
-      "name": "Staff member",
-      "voice": "bm_george",
-      "lang": "en-gb"
-    },
-    "lucy": {
-      "name": "Lucy",
-      "voice": "bf_lily",
-      "lang": "en-gb"
-    }
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "staff": { "name": "Shop assistant", "voice": "bm_george", "lang": "en-gb" },
+    "lucy": { "name": "Lucy", "voice": "bf_lily", "lang": "en-gb" }
   },
+  "speed": 1.0,
   "script": [
-    {
-      "narrator": "Part 1. You will hear a telephone conversation between a woman and a man who works at a community arts centre. First, you have some time to look at questions 1 to 5."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 1 to 5."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "staff",
-      "text": "Good evening, Northgate Arts Centre. How can I help you?"
-    },
-    {
-      "s": "lucy",
-      "text": "Hi. I'm calling about the evening pottery classes. I'd like to sign up, if there are still places."
-    },
-    {
-      "s": "staff",
-      "text": "There are, yes. Let me take some details. What's your name?"
-    },
-    {
-      "s": "lucy",
-      "text": "Lucy Hadley. That's H, A, D, L, E, Y.",
-      "q": [
-        1
-      ]
-    },
-    {
-      "s": "staff",
-      "text": "Thanks, Lucy. Now, we run the class twice a week, on Tuesdays and on Thursdays."
-    },
-    {
-      "s": "lucy",
-      "text": "Tuesday would suit me best."
-    },
-    {
-      "s": "staff",
-      "text": "I'm sorry, the Tuesday group is completely full. There's still room on Thursday, though."
-    },
-    {
-      "s": "lucy",
-      "text": "Oh well, Thursday's fine. I can make that work.",
-      "q": [
-        2
-      ]
-    },
-    {
-      "s": "staff",
-      "text": "And have you done any pottery before? We have a group for beginners and one for people with some experience."
-    },
-    {
-      "s": "lucy",
-      "text": "I did a little at school, but that was nearly twenty years ago. I think I'd better start from the beginning."
-    },
-    {
-      "s": "staff",
-      "text": "So I'll put you in the beginners' class.",
-      "q": [
-        3
-      ]
-    },
-    {
-      "s": "lucy",
-      "text": "How long does the course last?"
-    },
-    {
-      "s": "staff",
-      "text": "It used to be twelve weeks, but we found people preferred something shorter, so now it's ten weeks, starting on the fifth of March.",
-      "q": [
-        4
-      ]
-    },
-    {
-      "s": "lucy",
-      "text": "And what's the fee?"
-    },
-    {
-      "s": "staff",
-      "text": "The full price is a hundred and eighty pounds, but as you live in the area, you get a residents' discount of fifteen pounds. So for you it's a hundred and sixty-five. That includes all your clay and materials.",
-      "q": [
-        5
-      ]
-    },
-    {
-      "s": "lucy",
-      "text": "That's very reasonable."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen and answer questions 6 to 10."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "lucy",
-      "text": "Where exactly do the classes take place? Is it in the main building?"
-    },
-    {
-      "s": "staff",
-      "text": "No, the main building is being repaired at the moment, so the classes are in the studio behind the library. There's a sign on the door.",
-      "q": [
-        6
-      ]
-    },
-    {
-      "s": "lucy",
-      "text": "OK. Do I need to bring anything?"
-    },
-    {
-      "s": "staff",
-      "text": "Not really. Pottery can get quite messy, though, so wear old clothes, or bring an apron to keep your clothes clean.",
-      "q": [
-        7
-      ]
-    },
-    {
-      "s": "lucy",
-      "text": "Right. And what happens to the things we make?"
-    },
-    {
-      "s": "staff",
-      "text": "Once your pieces have dried, we fire them in the kiln. We usually do that once a week, on Saturdays.",
-      "q": [
-        8
-      ]
-    },
-    {
-      "s": "lucy",
-      "text": "So when can I take them home?"
-    },
-    {
-      "s": "staff",
-      "text": "After they've been fired and glazed, they're normally ready for collection about two weeks later.",
-      "q": [
-        9
-      ]
-    },
-    {
-      "s": "lucy",
-      "text": "Great. Oh, and one more thing. Is there anywhere to park?"
-    },
-    {
-      "s": "staff",
-      "text": "Yes, there's a car park next to the centre. During the day you have to pay, but it's free after six p.m., so you won't need to pay for the evening class.",
-      "q": [
-        10
-      ]
-    },
-    {
-      "s": "lucy",
-      "text": "Perfect. Thank you so much."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
-    },
-    {
-      "pause": 30
-    }
+    { "narrator": "Part 1. You will hear a woman phoning a furniture workshop to order a dining table. First, you have some time to look at questions 1 to 5." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 1 to 5." },
+    { "pause": 1.5 },
+    { "s": "staff", "text": "Harwood Furniture, good morning. How can I help?" },
+    { "s": "lucy", "text": "Hello. I came into your workshop last weekend and looked at some of the dining tables, and I've decided I'd like to order one. Is it possible to do that over the phone?" },
+    { "s": "staff", "text": "Yes, of course. I'll just take some details. Could I have your name first?" },
+    { "s": "lucy", "text": "It's Lucy Brennan. That's B-R-E-double N-A-N.", "q": [1] },
+    { "s": "staff", "text": "Thank you, Mrs Brennan. And your address?" },
+    { "s": "lucy", "text": "It's twenty-seven Ferndale Road. That's F-E-R-N-D-A-L-E. It's in Westbury.", "q": [2] },
+    { "s": "staff", "text": "Lovely. And what's the best way to contact you? We usually send an email when the table's ready." },
+    { "s": "lucy", "text": "I'm afraid I hardly ever check my emails, and I'm out at work all day, so phone calls aren't great either. Could you send me a text instead? I always see those straight away.", "q": [3] },
+    { "s": "staff", "text": "No problem at all. Now, which table were you interested in?" },
+    { "s": "lucy", "text": "It was the one called the Farmhouse. I remember there was a version in pine, which was a lot cheaper, and a beautiful one in walnut, but that was well over my budget. So I'd like the one made of oak, please.", "q": [4] },
+    { "s": "staff", "text": "Good choice. Oak lasts for generations. And the Farmhouse comes in two sizes. The smaller one seats six people, and the larger one seats eight." },
+    { "s": "lucy", "text": "We're only a family of four, but we often have people round at weekends, so I think we'd better have the one for eight.", "q": [5] },
+    { "s": "staff", "text": "And for the finish, we normally use a natural oil, which brings out the grain of the wood. Some customers ask for a darker stain, but most people find that once the table's in the room, the natural colour looks best." },
+    { "s": "lucy", "text": "I'll stick with the natural oil, then. Is it difficult to look after?" },
+    { "s": "staff", "text": "Not at all. Just wipe it with a damp cloth, and every six months or so, rub in a little more oil. We'll give you a small bottle with the table. Try not to put hot dishes straight onto the wood, though, because they can leave white marks." },
+    { "s": "lucy", "text": "That's good to know. Our old table is covered in marks like that, mostly from my husband's coffee cups." },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 6 to 10." },
+    { "pause": 1.5 },
+    { "s": "staff", "text": "Would you like chairs to go with it? The large table is usually sold with eight." },
+    { "s": "lucy", "text": "Well, I saw that you also make a long bench. I'd like to have the bench on one side, because the children love sitting on it together, so I'll only need six chairs.", "q": [6] },
+    { "s": "staff", "text": "That works very well. So that's the oak Farmhouse table, the bench and six chairs. Let me work out the price for you. The table is six hundred and fifty, the bench is a hundred and fifty, and the chairs are eighty pounds each. That would come to one thousand, two hundred and eighty, but when you buy a full set, we give a small discount, so the total comes to one thousand, two hundred and forty pounds.", "q": [7] },
+    { "s": "lucy", "text": "That's a bit less than I expected, actually. Do I need to pay it all now?" },
+    { "s": "staff", "text": "No. Because every table is made to order, we ask for a deposit before we start work. That used to be half the price, but we've reduced it, so now it's twenty-five percent. You pay the rest when the table is delivered.", "q": [8] },
+    { "s": "lucy", "text": "That's fine. I can pay the deposit by card now, if that's all right." },
+    { "s": "staff", "text": "Perfect. I'll take those details in a moment. Now, the table will take about six weeks to make. We deliver on Mondays and Thursdays in your area, but I'm afraid Thursdays are fully booked until the end of next month." },
+    { "s": "lucy", "text": "Mondays are a problem for me, as I'm never at home. Isn't there any other day?" },
+    { "s": "staff", "text": "Let me check. Ah, actually, our second van will be in Westbury on Wednesdays from next month. So we could deliver then." },
+    { "s": "lucy", "text": "Wednesday would be ideal. I work from home that day.", "q": [9] },
+    { "s": "staff", "text": "Lovely. We'll send you a text the day before with a two-hour time slot, so you won't have to wait in all day." },
+    { "s": "staff", "text": "Great. Is there anything the driver needs to know? The table's very heavy, so the delivery team will need to carry it right into the house." },
+    { "s": "lucy", "text": "Yes. There's no parking at the front of the house, because it's on a busy main road. But there's a narrow lane behind the houses, and they can park there and come in through the gate at the back. It's painted green, so it's easy to find.", "q": [10] },
+    { "s": "staff", "text": "I'll make a note of that. Right, if you'd like to give me your card details, we can take the deposit now." },
+    { "s": "lucy", "text": "Yes, just a moment while I find my purse." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1." },
+    { "pause": 30 }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 1,
-      "endNumber": 5,
-      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": 1,
-      "layout": {"title": "Enrolling in an evening pottery class", "lines": [{"q": 1}, {"q": 2}, {"q": 3}, {"q": 4}, {"q": 5}]},
-      "questions": [
-        {
-          "number": 1,
-          "text": "Name: Lucy ________",
-          "answer": "Hadley"
-        },
-        {
-          "number": 2,
-          "text": "Day of class: ________",
-          "answer": "Thursday",
-          "acceptedAnswers": [
-            "Thursday",
-            "Thursdays"
-          ]
-        },
-        {
-          "number": 3,
-          "text": "Level: ________",
-          "answer": "beginners",
-          "acceptedAnswers": [
-            "beginners",
-            "beginner"
-          ]
-        },
-        {
-          "number": 4,
-          "text": "Length of course: ________ weeks",
-          "answer": "10",
-          "acceptedAnswers": [
-            "10",
-            "ten"
-          ]
-        },
-        {
-          "number": 5,
-          "text": "Fee: £________ (includes materials)",
-          "answer": "165",
-          "acceptedAnswers": [
-            "165",
-            "£165",
-            "165.00"
-          ]
-        }
-      ]
-    },
-    {
-      "order": 2,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 6,
-      "endNumber": 10,
+      "order": 1, "type": "SENTENCE_COMPLETION", "startNumber": 1, "endNumber": 10, "wordLimit": 1,
       "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": 1,
-      "layout": {"lines": [{"q": 6}, {"q": 7}, {"q": 8}, {"q": 9}, {"q": 10}]},
+      "layout": {
+        "title": "Harwood Furniture – customer order",
+        "lines": [
+          { "h": "Customer details" }, { "q": 1 }, { "q": 2 }, { "t": "Westbury" }, { "q": 3 },
+          { "h": "Order" }, { "t": "Model: Farmhouse table" }, { "q": 4 }, { "q": 5 }, { "t": "One long bench" }, { "q": 6 },
+          { "h": "Payment" }, { "q": 7 }, { "q": 8 }, { "t": "Rest paid on delivery" },
+          { "h": "Delivery" }, { "t": "Ready in about six weeks" }, { "q": 9 }, { "q": 10 }
+        ]
+      },
       "questions": [
-        {
-          "number": 6,
-          "text": "Classes are held in the ________ behind the library",
-          "answer": "studio"
-        },
-        {
-          "number": 7,
-          "text": "Wear old clothes or bring an ________",
-          "answer": "apron"
-        },
-        {
-          "number": 8,
-          "text": "Pieces are fired in the ________ once a week",
-          "answer": "kiln"
-        },
-        {
-          "number": 9,
-          "text": "Finished pieces can be collected about ________ weeks later",
-          "answer": "2",
-          "acceptedAnswers": [
-            "2",
-            "two"
-          ]
-        },
-        {
-          "number": 10,
-          "text": "Parking is free after ________ p.m.",
-          "answer": "6",
-          "acceptedAnswers": [
-            "6",
-            "six",
-            "6pm",
-            "6 pm"
-          ]
-        }
+        { "number": 1, "text": "Name: Lucy ________", "answer": "Brennan" },
+        { "number": 2, "text": "Address: 27 ________ Road", "answer": "Ferndale" },
+        { "number": 3, "text": "Contact by: ________", "answer": "text", "acceptedAnswers": ["text", "texting", "text message"] },
+        { "number": 4, "text": "Wood: ________", "answer": "oak" },
+        { "number": 5, "text": "Size: seats ________ people", "answer": "8", "acceptedAnswers": ["8", "eight"] },
+        { "number": 6, "text": "________ chairs", "answer": "6", "acceptedAnswers": ["6", "six"] },
+        { "number": 7, "text": "Total price: £________", "answer": "1240", "acceptedAnswers": ["1240", "1,240", "£1240", "£1,240"] },
+        { "number": 8, "text": "Deposit: ________ % (paid by card)", "answer": "25", "acceptedAnswers": ["25", "twenty-five"] },
+        { "number": 9, "text": "Delivery day: ________", "answer": "Wednesday" },
+        { "number": 10, "text": "Driver should use the green ________ at the back", "answer": "gate" }
       ]
     }
   ]

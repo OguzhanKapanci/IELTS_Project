@@ -24,7 +24,7 @@
     "title": "Volunteering at Cedar Lake Park",
     "estimatedMinutes": 10,
     "isApproved": true,
-    "audioPath": "/audio/listening/test18/part2.mp3"
+    "audioPath": "/audio/listening/test01/part2.mp3"
   },
   "script": [
     {
@@ -253,7 +253,7 @@
       ],
       "layout": {
         "title": "Cedar Lake Park",
-        "image": "/img/listening/test18_map.svg",
+        "image": "/img/listening/test01_map.svg",
         "imageAlt": "Map of Cedar Lake Park with the lake, a path around it, the visitor center, the parking lot, Mill Creek and the woods. Eight places are marked with the letters A to H."
       },
       "questions": [

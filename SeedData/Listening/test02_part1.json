@@ -1,310 +1,92 @@
 {
-  "test": {
-    "title": "Listening Test 2",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 21,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 1,
-    "title": "Hiring bicycles for a city tour",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test02/part1.mp3"
-  },
+  "test": { "title": "Listening Test 2", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 1, "title": "Renting an allotment garden", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test02/part1.mp3" },
   "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "bm_daniel",
-      "lang": "en-gb"
-    },
-    "staff": {
-      "name": "Staff member",
-      "voice": "bm_george",
-      "lang": "en-gb"
-    },
-    "sarah": {
-      "name": "Sarah",
-      "voice": "bf_alice",
-      "lang": "en-gb"
-    }
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "officer": { "name": "Council officer", "voice": "bf_emma", "lang": "en-gb" },
+    "daniel": { "name": "Daniel", "voice": "bm_lewis", "lang": "en-gb" }
   },
+  "speed": 1.0,
   "script": [
-    {
-      "narrator": "Part 1. You will hear a telephone conversation between a woman and a man who works for a bicycle hire company. First, you have some time to look at questions 1 to 5."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 1 to 5."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "staff",
-      "text": "Good afternoon, Greenway Bike Hire. How can I help?"
-    },
-    {
-      "s": "sarah",
-      "text": "Oh, hello. I'd like to hire a bike for a day next month, and I saw on your website that you also run guided tours."
-    },
-    {
-      "s": "staff",
-      "text": "That's right. Let me take a few details first. Could I have your name, please?"
-    },
-    {
-      "s": "sarah",
-      "text": "Yes, it's Sarah Whitlow."
-    },
-    {
-      "s": "staff",
-      "text": "Is that W, H, I, T, T, L, E?"
-    },
-    {
-      "s": "sarah",
-      "text": "No, it's W, H, I, T, L, O, W.",
-      "q": [
-        1
-      ]
-    },
-    {
-      "s": "staff",
-      "text": "Whitlow. Thank you. And which day were you thinking of?"
-    },
-    {
-      "s": "sarah",
-      "text": "I was hoping for Saturday the fourteenth of June, but I've just realised I'm busy that day. Could we make it the Wednesday after, the eighteenth?",
-      "q": [
-        2
-      ]
-    },
-    {
-      "s": "staff",
-      "text": "The eighteenth of June. No problem, we've got plenty of bikes available then. What kind of bike would you like? We have standard city bikes, mountain bikes and electric bikes."
-    },
-    {
-      "s": "sarah",
-      "text": "I was going to ask for a mountain bike, but the route goes up quite a lot of hills, doesn't it?"
-    },
-    {
-      "s": "staff",
-      "text": "It does, yes. Most people who do the tour choose an electric bike. It makes the hills much easier."
-    },
-    {
-      "s": "sarah",
-      "text": "Then I'll have an electric one, please.",
-      "q": [
-        3
-      ]
-    },
-    {
-      "s": "staff",
-      "text": "Good idea. Now, a standard bike is fifteen pounds a day, and the electric bikes are twenty-two."
-    },
-    {
-      "s": "sarah",
-      "text": "Twenty-two pounds. That's fine.",
-      "q": [
-        4
-      ]
-    },
-    {
-      "s": "staff",
-      "text": "And when you collect the bike, you'll need to bring a credit card. We don't take any money from it unless the bike is damaged, but we do need the details as a deposit.",
-      "q": [
-        5
-      ]
-    },
-    {
-      "s": "sarah",
-      "text": "That's fine. I'll bring my credit card."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen and answer questions 6 to 10."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "sarah",
-      "text": "Could you tell me a bit about the guided tour?"
-    },
-    {
-      "s": "staff",
-      "text": "Of course. The tour used to start from our shop, but because the old town is so busy now, we meet at the lighthouse on the seafront instead. It's easy to find.",
-      "q": [
-        6
-      ]
-    },
-    {
-      "s": "sarah",
-      "text": "The lighthouse. Great. And how long does it take?"
-    },
-    {
-      "s": "staff",
-      "text": "We used to do a four-hour tour, but people found that too long, so now it's three hours, including a break.",
-      "q": [
-        7
-      ]
-    },
-    {
-      "s": "sarah",
-      "text": "And is lunch included?"
-    },
-    {
-      "s": "staff",
-      "text": "It isn't included in the price, but we stop for lunch at the old mill by the river. They do very good sandwiches.",
-      "q": [
-        8
-      ]
-    },
-    {
-      "s": "sarah",
-      "text": "Do I need to bring anything? A helmet, for example?"
-    },
-    {
-      "s": "staff",
-      "text": "No, we provide helmets and locks. But the weather can change quickly on the coast, so I'd recommend bringing a waterproof jacket.",
-      "q": [
-        9
-      ]
-    },
-    {
-      "s": "sarah",
-      "text": "OK, I'll remember that."
-    },
-    {
-      "s": "staff",
-      "text": "Right, you're all booked. Your booking reference is R, T, four, five, nine, oh.",
-      "q": [
-        10
-      ]
-    },
-    {
-      "s": "sarah",
-      "text": "R, T, four, five, nine, zero. Lovely. Thank you very much."
-    },
-    {
-      "s": "staff",
-      "text": "You're welcome. Enjoy the tour."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
-    },
-    {
-      "pause": 30
-    }
+    { "narrator": "Part 1. You will hear a man phoning his local council to ask about renting an allotment, a small piece of land for growing vegetables. First, you have some time to look at questions 1 to 6." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 1 to 6." },
+    { "pause": 1.5 },
+    { "s": "officer", "text": "Good morning, Parks and Allotments, Helen speaking. How can I help?" },
+    { "s": "daniel", "text": "Oh, hello. I'm ringing because I'd like to rent an allotment. I've just moved into a flat with no garden at all, and I really miss growing my own vegetables. A neighbour told me the council has a few sites around the town." },
+    { "s": "officer", "text": "That's right, we have three sites at the moment. Let me take a few details first, and then I can tell you about each of them. Could I have your name, please?" },
+    { "s": "daniel", "text": "Yes, it's Daniel Fenwick." },
+    { "s": "officer", "text": "Is that F-E-N-N-I-C-K?" },
+    { "s": "daniel", "text": "No, it's with a W. F-E-N-W-I-C-K.", "q": [1] },
+    { "s": "officer", "text": "Thanks. And have you had an allotment before, or would this be your first one?" },
+    { "s": "daniel", "text": "I shared one with my father for years when I was younger, so I know how much work it is. That's partly why I don't want anything too big. I work full time, so I was thinking of a quarter plot, but then I'd hardly have room for potatoes." },
+    { "s": "officer", "text": "Most people in your situation go for a half plot. That's about a hundred and twenty-five square metres, which is plenty for a family." },
+    { "s": "daniel", "text": "Yes, I think a half plot is what I'm looking for, then.", "q": [2] },
+    { "s": "officer", "text": "Fine. Now, you'll probably want to know about the cost. A full plot is eighty-five pounds a year. For a half plot, the rent last year was forty-two pounds, but it's gone up slightly, so it's now forty-eight pounds a year.", "q": [3] },
+    { "s": "daniel", "text": "That's still very reasonable. Does that include water?" },
+    { "s": "officer", "text": "It does. There are taps on every site, and the water charge is included in the rent. There's also a discount for older residents. It used to apply to anyone over sixty, but the council changed the rules last spring, so now it's for people aged over sixty-five.", "q": [4] },
+    { "s": "daniel", "text": "Well, I'm a long way off that, unfortunately. Are there many rules I should know about?" },
+    { "s": "officer", "text": "Not too many. You can keep chickens on some sites, as long as you ask us first, and you're welcome to put up a small shed. But you mustn't have bonfires. We had a lot of complaints from people living near the sites about smoke, so they're not allowed anywhere now.", "q": [5] },
+    { "s": "daniel", "text": "That's fair enough. I'd always rather make compost anyway." },
+    { "s": "officer", "text": "The other important rule is that the plot has to be used. People sometimes take one on and then leave it to grow wild. So we ask that at least seventy-five percent of your plot is cultivated, which means dug and planted. We check twice a year, and if it isn't, we send a letter.", "q": [6] },
+    { "s": "daniel", "text": "Seventy-five percent. That sounds sensible." },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 7 to 10." },
+    { "pause": 1.5 },
+    { "s": "daniel", "text": "So how soon could I actually get a plot? I've heard there are long waiting lists in some towns." },
+    { "s": "officer", "text": "There are, and a few years ago ours was very long. People sometimes waited two years. But we opened a new site last year, so things have improved a lot. At the moment, the wait is about six months. It doesn't make any difference what time of year you apply, and everyone on the list has to live in the town anyway, so there's no special priority.", "q": [7] },
+    { "s": "daniel", "text": "Six months isn't bad at all. Could I go and look at the sites before I decide?" },
+    { "s": "officer", "text": "Of course. Riverside is the oldest site. It has very good soil, but it can flood in winter, and it's nearly full. Station Road is the new one, and it has the most free plots, but there's no car park there, and it's quite a walk from the bus stop. And then there's Mill Lane, which is small but very friendly." },
+    { "s": "daniel", "text": "I don't have a car, so parking doesn't really matter to me. I'm more worried about the flooding. I think I'll start with the one with the most space available and see what I think. If I don't like it, I'll go to Mill Lane afterwards.", "q": [8] },
+    { "s": "officer", "text": "That sounds like a good plan. Station Road is open every day from eight until dusk." },
+    { "s": "daniel", "text": "Great. And is there any kind of training for new tenants? It's been a while since I did any serious gardening." },
+    { "s": "officer", "text": "Yes, all new tenants come to an induction session. It's about an hour long, on a Saturday morning. People often expect it to be about growing techniques, like composting or dealing with pests, and there are leaflets about those. But the session itself is mainly about using tools safely, because we've had a few accidents with things like strimmers. The site representative also shows you where everything is.", "q": [9] },
+    { "s": "daniel", "text": "That makes sense. My father once cut his foot quite badly with a spade, actually." },
+    { "s": "officer", "text": "Oh dear. Well, that's exactly what we're trying to avoid." },
+    { "s": "daniel", "text": "Is there anything I need to bring when I visit the site?" },
+    { "s": "officer", "text": "You don't need gloves or anything like that for a first visit. And we already have your address from this call, so you don't need to prove where you live until you sign the agreement. But the site gates are locked, and the representative has to check who you are before letting you in, so please bring something with your photo on it, like a driving licence or a passport.", "q": [10] },
+    { "s": "daniel", "text": "No problem. I'll bring my passport." },
+    { "s": "officer", "text": "Lovely. I'll ask the Station Road representative to call you to arrange a time. Is there anything else I can help with?" },
+    { "s": "daniel", "text": "No, that's everything. Thanks very much for your help." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1." },
+    { "pause": 30 }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 1,
-      "endNumber": 5,
-      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": 1,
-      "layout": {"title": "Hiring bicycles for a city tour", "lines": [{"q": 1}, {"q": 2}, {"q": 3}, {"q": 4}, {"q": 5}]},
+      "order": 1, "type": "SENTENCE_COMPLETION", "startNumber": 1, "endNumber": 6, "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Allotment enquiry",
+        "lines": [
+          { "h": "Applicant" }, { "q": 1 }, { "t": "Has had an allotment before (with his father)" }, { "q": 2 },
+          { "h": "Costs" }, { "t": "Full plot: £85 a year" }, { "q": 3 }, { "t": "Water: included" }, { "q": 4 },
+          { "h": "Rules" }, { "t": "Chickens: ask first" }, { "q": 5 }, { "q": 6 }
+        ]
+      },
       "questions": [
-        {
-          "number": 1,
-          "text": "Name: Sarah ________",
-          "answer": "Whitlow"
-        },
-        {
-          "number": 2,
-          "text": "Date of hire: ________ June",
-          "answer": "18",
-          "acceptedAnswers": [
-            "18",
-            "18th",
-            "eighteenth"
-          ]
-        },
-        {
-          "number": 3,
-          "text": "Type of bike: ________ bike",
-          "answer": "electric"
-        },
-        {
-          "number": 4,
-          "text": "Price per day: £________",
-          "answer": "22",
-          "acceptedAnswers": [
-            "22",
-            "£22",
-            "22.00",
-            "twenty-two",
-            "twenty two"
-          ]
-        },
-        {
-          "number": 5,
-          "text": "Must bring a ________ card for the deposit",
-          "answer": "credit"
-        }
+        { "number": 1, "text": "Name: Daniel ________", "answer": "Fenwick" },
+        { "number": 2, "text": "Wants a ________ plot (about 125 square metres)", "answer": "half" },
+        { "number": 3, "text": "Rent for his plot: £________ a year", "answer": "48", "acceptedAnswers": ["48", "£48", "forty-eight"] },
+        { "number": 4, "text": "Discount for people aged over ________", "answer": "65", "acceptedAnswers": ["65", "sixty-five"] },
+        { "number": 5, "text": "No ________ allowed on any site", "answer": "bonfires", "acceptedAnswers": ["bonfires", "bonfire"] },
+        { "number": 6, "text": "At least ________ % of the plot must be cultivated", "answer": "75", "acceptedAnswers": ["75", "seventy-five"] }
       ]
     },
     {
-      "order": 2,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 6,
-      "endNumber": 10,
-      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": 1,
-      "layout": {"lines": [{"q": 6}, {"q": 7}, {"q": 8}, {"q": 9}, {"q": 10}]},
+      "order": 2, "type": "MULTIPLE_CHOICE", "startNumber": 7, "endNumber": 10,
+      "instructions": "Choose the correct letter, A, B or C.",
       "questions": [
-        {
-          "number": 6,
-          "text": "The tour starts at the ________ on the seafront",
-          "answer": "lighthouse"
-        },
-        {
-          "number": 7,
-          "text": "The tour lasts ________ hours",
-          "answer": "3",
-          "acceptedAnswers": [
-            "3",
-            "three"
-          ]
-        },
-        {
-          "number": 8,
-          "text": "Lunch stop: the old ________ by the river",
-          "answer": "mill"
-        },
-        {
-          "number": 9,
-          "text": "Bring a waterproof ________",
-          "answer": "jacket",
-          "acceptedAnswers": [
-            "jacket",
-            "coat"
-          ]
-        },
-        {
-          "number": 10,
-          "text": "Booking reference: ________",
-          "answer": "RT4590",
-          "acceptedAnswers": [
-            "RT4590",
-            "RT 4590"
-          ]
-        }
+        { "number": 7, "text": "What does the officer say about the waiting list?", "answer": "B",
+          "options": [ { "key": "A", "text": "It is shorter for people who apply in winter." }, { "key": "B", "text": "It is much shorter than it used to be." }, { "key": "C", "text": "Local residents are given priority." } ] },
+        { "number": 8, "text": "Which site will Daniel visit first?", "answer": "C",
+          "options": [ { "key": "A", "text": "Riverside" }, { "key": "B", "text": "Mill Lane" }, { "key": "C", "text": "Station Road" } ] },
+        { "number": 9, "text": "The induction session mainly deals with", "answer": "B",
+          "options": [ { "key": "A", "text": "making compost." }, { "key": "B", "text": "using equipment safely." }, { "key": "C", "text": "controlling pests." } ] },
+        { "number": 10, "text": "What should Daniel bring when he visits the site?", "answer": "A",
+          "options": [ { "key": "A", "text": "photo identification" }, { "key": "B", "text": "a pair of gloves" }, { "key": "C", "text": "proof of his address" } ] }
       ]
     }
   ]

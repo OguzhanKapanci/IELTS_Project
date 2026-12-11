@@ -1,64 +1,56 @@
 {
-  "test": {
-    "title": "Listening Test 18",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 22,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 4,
-    "title": "Lecture: urban heat islands",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test01/part4.mp3"
-  },
+  "test": { "title": "Listening Test 18", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 4, "title": "Lecture: the road network of the Inca Empire", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test18/part4.mp3" },
   "speakers": {
-    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
-    "lec": { "name": "Lecturer", "voice": "bf_alice", "lang": "en-gb" }
+    "narrator": { "name": "Narrator", "voice": "am_michael", "lang": "en-us" },
+    "lec": { "name": "Lecturer", "voice": "af_heart", "lang": "en-us" }
   },
+  "speed": 1.0,
   "script": [
-    { "narrator": "Part 4. You will hear part of a lecture about urban heat islands. First, you have some time to look at questions 31 to 40." },
+    { "narrator": "Part 4. You will hear a lecture about the roads built by the Inca Empire in South America. First, you have some time to look at questions 31 to 40." },
     { "pause": 45 },
     { "narrator": "Now listen carefully and answer questions 31 to 40." },
     { "pause": 1.5 },
-
-    { "s": "lec", "text": "Good afternoon. Today I'm going to talk about a problem that affects almost every large city in the world: the urban heat island. Put simply, this is the tendency for cities to be noticeably warmer than the countryside around them, sometimes by several degrees, and especially at night." },
-    { "s": "lec", "text": "Let's begin with the causes. The first is the materials that cities are built from. Dark surfaces, such as roads and roofs, absorb a great deal of energy from the sun during the day, and then release it slowly as heat after the sun has gone down.", "q": [31] },
-    { "s": "lec", "text": "The second cause is the lack of vegetation. In the countryside, plants release water into the air, and this process of evaporation has a natural cooling effect. In cities, where there are far fewer trees, this cooling largely disappears.", "q": [32] },
-    { "s": "lec", "text": "The third cause is the heat that human activity produces directly. Vehicles, air conditioners and factories all release heat into the surrounding air. In the centre of a busy city, this can make a surprisingly large contribution.", "q": [33] },
-    { "s": "lec", "text": "So, why does this matter? One obvious effect is on energy use. In hot weather, people rely more heavily on fans and air conditioning, so the demand for electricity rises sharply in summer, which puts pressure on power networks.", "q": [34] },
-    { "s": "lec", "text": "There are also serious consequences for health. During heatwaves, cities record more heat-related illnesses than rural areas. Those at greatest risk are the elderly and the very young, whose bodies are less able to control their temperature.", "q": [35] },
-    { "s": "lec", "text": "Fortunately, there are a number of solutions, and many of them are relatively simple. One of the most effective is the so-called cool roof. This simply means painting roofs white, so that they reflect sunlight rather than absorbing it. On a hot day, a white roof can be more than thirty degrees cooler than a dark one.", "q": [36] },
-    { "s": "lec", "text": "Another approach is the green roof, where the roof is covered with soil and plants. As well as keeping buildings cool, green roofs provide valuable habitats for insects, including bees, which are often scarce in city centres.", "q": [37] },
-    { "s": "lec", "text": "Planting trees is also extremely important. Studies have shown that tree-lined streets can be several degrees cooler than similar streets without trees, partly because of the shade the trees provide.", "q": [38] },
-    { "s": "lec", "text": "And when new developments are built, engineers can choose lighter-coloured materials. Pavements, for example, can be made from paler stone or concrete, which stays cooler than traditional dark surfaces.", "q": [39] },
-    { "s": "lec", "text": "However, I want to finish by stressing that none of these measures works well on its own. The cities that have been most successful in reducing their temperatures are those that have combined several approaches. And above all, what they have in common is careful long-term planning. Without that, individual projects tend to have only a limited effect.", "q": [40] },
-    { "s": "lec", "text": "Next week, we'll look at some specific cities in more detail. Thank you." },
-
+    { "s": "lec", "text": "Good afternoon, everyone. Last week we looked at the roads of the Roman Empire. Today I want to stay with the theme of roads, but move to the other side of the world, to South America, and the extraordinary road network built by the Incas in the fifteenth and early sixteenth centuries." },
+    { "s": "lec", "text": "At its height, the Inca Empire stretched more than four thousand kilometers along the Andes mountains, from what is now Colombia in the north to Chile in the south. To hold this huge territory together, the Incas built a network of roads that was nearly forty thousand kilometers long. What makes this even more remarkable is that the Incas did not use the wheel for transportation, and they had no iron tools. Everything was done with stone, bronze and human labor.", "q": [31] },
+    { "s": "lec", "text": "So what were these roads for? Ordinary people actually needed permission to use them. Their main purpose was to allow the emperor to move soldiers quickly to any part of the empire, either to put down rebellions or to defend the borders. Government officials also used them, as we'll see in a moment.", "q": [32] },
+    { "s": "lec", "text": "Let's look at how the roads were built. In flat areas, they were often wide and straight. But in the mountains, the engineers faced enormous challenges. On very steep slopes, they cut stone steps into the hillside. This would have been impossible with carts, of course, but the Incas transported goods on the backs of llamas, which are very sure-footed animals and can climb steps easily.", "q": [33] },
+    { "s": "lec", "text": "The engineers also had to deal with the weather. In the rainy season, water pouring down the mountains could quickly wash a road away. So the Incas built channels at the side of the road and under it, to carry the water away. Many of these drainage systems still work perfectly today, which is why parts of the roads have survived for five hundred years of heavy rain.", "q": [34] },
+    { "s": "lec", "text": "Perhaps the most impressive structures were the bridges. To cross the deep river valleys of the Andes, the Incas built suspension bridges, some of them more than forty meters long. These weren't made of wood or rope as we know it. They were made from grass, which was twisted into thin cords, and then woven together into thick cables, some as wide as a person's body.", "q": [35] },
+    { "s": "lec", "text": "Because grass rots, the bridges didn't last forever. Each bridge was the responsibility of the villages nearby, and every year, people from those villages came together to build a completely new one. Remarkably, this tradition still continues at one bridge in Peru, called Q'eswachaka, where local communities rebuild it every June, using exactly the same methods.", "q": [36] },
+    { "s": "lec", "text": "Now, I mentioned that government officials used the roads. One of the most important systems was the network of messengers, known as chasquis. These were young men who ran in relays. Each runner covered about ten kilometers, then passed the message on to the next runner. In this way, messages could travel up to two hundred and forty kilometers a day. It's said that the runners even carried fresh fish from the coast up to the emperor in the mountains, and it arrived in less than two days.", "q": [37] },
+    { "s": "lec", "text": "But how did they carry messages if the Incas had no writing? Well, they used a system of knotted cords called quipu. The color of each cord, the type of knot and its position all had meanings. Mostly they recorded numbers, such as population figures or taxes, but some researchers believe they may also have recorded stories.", "q": [38] },
+    { "s": "lec", "text": "Along the roads, about a day's walk apart, there were rest stops called tambos. These had places to sleep, and large storehouses. The storehouses were full of food, such as dried potatoes and corn, but also clothing, which was very valuable in the Inca economy. Soldiers marching to a war could pick up everything they needed along the way.", "q": [39] },
+    { "s": "lec", "text": "When the Spanish arrived in the fifteen-thirties, they were amazed by the roads, but they were designed for people and llamas, not for horses and carts, and many of them were abandoned. Today, however, there's a lot of interest in protecting what remains. In twenty fourteen, the network was named a UNESCO World Heritage site, and six countries are now working together to preserve it.", "q": [40] },
+    { "s": "lec", "text": "For next week, please read the article on the reading list about the quipu, as we'll be discussing it in the seminar. Thank you." },
     { "pause": 2 },
     { "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers." }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 31,
-      "endNumber": 40,
+      "order": 1, "type": "SENTENCE_COMPLETION", "startNumber": 31, "endNumber": 40, "wordLimit": 1,
       "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
-      "wordLimit": 1,
-      "layout": {"title": "Urban heat islands", "lines": [{"q": 31}, {"q": 32}, {"q": 33}, {"q": 34}, {"q": 35}, {"q": 36}, {"q": 37}, {"q": 38}, {"q": 39}, {"q": 40}]},
+      "layout": {
+        "title": "Inca roads",
+        "lines": [
+          { "h": "The network" }, { "t": "Nearly 40,000 km long, along the Andes" }, { "q": 31 }, { "q": 32 },
+          { "h": "Construction" }, { "q": 33 }, { "q": 34 }, { "q": 35 }, { "q": 36 },
+          { "h": "Communication" }, { "q": 37 }, { "q": 38 },
+          { "h": "Rest stops (tambos)" }, { "q": 39 },
+          { "h": "Today" }, { "q": 40 }
+        ]
+      },
       "questions": [
-        { "number": 31, "text": "Causes: dark surfaces such as roads and ________ absorb heat", "answer": "roofs" },
-        { "number": 32, "text": "Causes: fewer ________ means less cooling from evaporation", "answer": "trees" },
-        { "number": 33, "text": "Causes: heat from vehicles, air conditioners and ________", "answer": "factories" },
-        { "number": 34, "text": "Effects: higher demand for ________ in summer", "answer": "electricity" },
-        { "number": 35, "text": "Effects: greater risk to the ________ and the very young", "answer": "elderly" },
-        { "number": 36, "text": "Solutions: \"cool roofs\" are painted ________", "answer": "white" },
-        { "number": 37, "text": "Solutions: green roofs provide habitats for ________", "answer": "insects" },
-        { "number": 38, "text": "Solutions: tree-lined ________ can be several degrees cooler", "answer": "streets" },
-        { "number": 39, "text": "Solutions: lighter materials can be used for ________", "answer": "pavements", "acceptedAnswers": [ "pavements", "pavement", "sidewalks" ] },
-        { "number": 40, "text": "Most important factor: careful long-term ________", "answer": "planning" }
+        { "number": 31, "text": "Built without iron tools or the ________", "answer": "wheel" },
+        { "number": 32, "text": "Main purpose: to move ________ quickly", "answer": "soldiers" },
+        { "number": 33, "text": "Steps on steep slopes were suitable for ________", "answer": "llamas" },
+        { "number": 34, "text": "Channels protected roads from ________", "answer": "rain", "acceptedAnswers": ["rain", "water"] },
+        { "number": 35, "text": "Suspension bridges were made from ________", "answer": "grass" },
+        { "number": 36, "text": "Local villages built a new bridge every ________", "answer": "year" },
+        { "number": 37, "text": "Relay runners even carried fresh ________ to the emperor", "answer": "fish" },
+        { "number": 38, "text": "Information was recorded using knotted ________", "answer": "cords", "acceptedAnswers": ["cords", "strings"] },
+        { "number": 39, "text": "Storehouses held food and ________", "answer": "clothing", "acceptedAnswers": ["clothing", "clothes"] },
+        { "number": 40, "text": "Became a World ________ site in 2014", "answer": "Heritage" }
       ]
     }
   ]

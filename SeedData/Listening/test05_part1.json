@@ -1,285 +1,83 @@
 {
-  "test": {
-    "title": "Listening Test 5",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 21,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 1,
-    "title": "Reporting lost property",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test05/part1.mp3"
-  },
+  "test": { "title": "Listening Test 5", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 1, "title": "Becoming a homestay host", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test05/part1.mp3" },
   "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "bm_daniel",
-      "lang": "en-gb"
-    },
-    "staff": {
-      "name": "Staff member",
-      "voice": "bf_isabella",
-      "lang": "en-gb"
-    },
-    "peter": {
-      "name": "Peter",
-      "voice": "am_michael",
-      "lang": "en-us"
-    }
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "officer": { "name": "Agency officer", "voice": "bm_lewis", "lang": "en-gb" },
+    "carol": { "name": "Carol", "voice": "bf_isabella", "lang": "en-gb" }
   },
+  "speed": 1.0,
   "script": [
-    {
-      "narrator": "Part 1. You will hear a man telephoning a railway lost property office. First, you have some time to look at questions 1 to 5."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 1 to 5."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "staff",
-      "text": "Good morning, Central Rail lost property. How can I help?"
-    },
-    {
-      "s": "peter",
-      "text": "Hello. I left a bag on a train yesterday, and I'm hoping someone handed it in."
-    },
-    {
-      "s": "staff",
-      "text": "I'm sorry to hear that. Let me take some details. Could I have your name, please?"
-    },
-    {
-      "s": "peter",
-      "text": "Yes, it's Peter Okafor. That's O, K, A, F, O, R.",
-      "q": [
-        1
-      ]
-    },
-    {
-      "s": "staff",
-      "text": "Thank you, Mr Okafor. What kind of bag was it?"
-    },
-    {
-      "s": "peter",
-      "text": "It's a rucksack, quite a large one, with two side pockets.",
-      "q": [
-        2
-      ]
-    },
-    {
-      "s": "staff",
-      "text": "And what colour is it?"
-    },
-    {
-      "s": "peter",
-      "text": "It's dark green. People sometimes think it's black, but it's definitely green.",
-      "q": [
-        3
-      ]
-    },
-    {
-      "s": "staff",
-      "text": "OK. And when did you lose it?"
-    },
-    {
-      "s": "peter",
-      "text": "Yesterday. That was the eleventh. No, sorry, it was the twelfth of March. I always get the dates confused.",
-      "q": [
-        4
-      ]
-    },
-    {
-      "s": "staff",
-      "text": "The twelfth. And can you remember where on the train you left it?"
-    },
-    {
-      "s": "peter",
-      "text": "I didn't put it under the seat, because there wasn't room. I put it on the luggage rack above my head, and then I just forgot about it when I got off.",
-      "q": [
-        5
-      ]
-    },
-    {
-      "s": "staff",
-      "text": "That happens a lot, believe me."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen and answer questions 6 to 10."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "staff",
-      "text": "Could you tell me what was inside the bag? It helps us to identify it."
-    },
-    {
-      "s": "peter",
-      "text": "Well, my laptop, which is the main thing I'm worried about. And a camera, in a small red case.",
-      "q": [
-        6
-      ]
-    },
-    {
-      "s": "staff",
-      "text": "Anything else?"
-    },
-    {
-      "s": "peter",
-      "text": "Just a book. It's not mine, actually. I borrowed it from the library, so I really need to get it back.",
-      "q": [
-        7
-      ]
-    },
-    {
-      "s": "staff",
-      "text": "And what's the best way to contact you? Is there a phone number?"
-    },
-    {
-      "s": "peter",
-      "text": "That's the problem. My phone was in the bag as well. Could you send me an email instead?",
-      "q": [
-        8
-      ]
-    },
-    {
-      "s": "staff",
-      "text": "Of course. I'll take your email address in a moment. If we find the bag, you'll need to collect it from our office at the main station. We open at eight in the morning and close at six.",
-      "q": [
-        9
-      ]
-    },
-    {
-      "s": "peter",
-      "text": "Eight o'clock. That's fine. Do I need to bring anything?"
-    },
-    {
-      "s": "staff",
-      "text": "Yes, you'll need some photo identification, such as a passport. A driving licence is also fine, but a bank card isn't enough.",
-      "q": [
-        10
-      ]
-    },
-    {
-      "s": "peter",
-      "text": "My driving licence was in the bag too, so I'll bring my passport."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
-    },
-    {
-      "pause": 30
-    }
+    { "narrator": "Part 1. You will hear a woman phoning an agency because she would like to provide accommodation for international students in her home. First, you have some time to look at questions 1 to 6." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 1 to 6." },
+    { "pause": 1.5 },
+    { "s": "officer", "text": "Good morning, Westgate Homestay Agency, Mark speaking." },
+    { "s": "carol", "text": "Hello. I saw your advert in the local paper asking for families to host international students, and I'd like to find out a bit more. We've got a spare room now that our eldest daughter has left home." },
+    { "s": "officer", "text": "That's great. We're always looking for new hosts. Can I take a few details first? What's your name?" },
+    { "s": "carol", "text": "It's Carol Whitlock. W-H-I-T-L-O-C-K.", "q": [1] },
+    { "s": "officer", "text": "Thank you. And tell me about the room. Is it a double room?" },
+    { "s": "carol", "text": "It's a single, but it's quite large, with a desk and plenty of space for clothes. It's on the first floor, and it's right next to the bathroom, so that's convenient. We have a second bathroom downstairs, as well.", "q": [2] },
+    { "s": "officer", "text": "That sounds ideal. Most of our students are studying at Westgate College. How far are you from there?" },
+    { "s": "carol", "text": "It's about fifteen minutes by car, but students wouldn't have a car, would they? There's a bus stop at the end of our road, and the bus takes twenty minutes to the college. Or it's about forty minutes on foot, if they like walking.", "q": [3] },
+    { "s": "officer", "text": "Twenty minutes by bus is fine. Do you have any pets? We need to know because some students have allergies." },
+    { "s": "carol", "text": "We used to have a dog, but he died last year. Now we just have a cat. She's very quiet and spends most of her time asleep in the garden.", "q": [4] },
+    { "s": "officer", "text": "OK. I'll note that down. Now, you'll want to know about payment. We pay our hosts weekly. The amount depends on the meals you provide, but for full board, it's a hundred and eighty-five pounds a week. Some people think that sounds a lot, but it has to cover food, heating and so on.", "q": [5] },
+    { "s": "carol", "text": "What does full board mean exactly?" },
+    { "s": "officer", "text": "It means you provide breakfast and dinner every day, and lunch at weekends. During the week, students usually eat lunch at the college canteen. Dinner should be a proper hot meal, and we ask that the student eats with the family whenever possible, because that's the best way for them to practise their English.", "q": [6] },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 7 to 10." },
+    { "pause": 1.5 },
+    { "s": "officer", "text": "Do you have any preferences about the student? Some hosts prefer younger students, for example, or only want girls." },
+    { "s": "carol", "text": "I don't mind about age or whether it's a boy or a girl. But we've got two younger children, and they get very attached to people. So I'd rather have someone who's going to stay for a whole year, rather than a few weeks. It would upset them to keep saying goodbye.", "q": [7] },
+    { "s": "officer", "text": "That's no problem. Most of our college students stay for at least two terms. Now, before we can add you to our list, there are a few steps. We'll need to see your references, and we'll do the usual police checks, which take about a fortnight. But the first thing is that one of our staff will come and visit your home next week, to see the room and meet the family.", "q": [8] },
+    { "s": "carol", "text": "Of course. Wednesday afternoons are usually best for me. And what happens when the student first arrives? I've never done anything like this before." },
+    { "s": "officer", "text": "Well, you don't need to worry about collecting them from the airport. We have a coach that brings all the new students to the college. And the college helps them with things like opening a bank account. What we ask hosts to do in the first week is to show the student how to get to the college. Some hosts go on the bus with them on the first day, which students really appreciate.", "q": [9] },
+    { "s": "carol", "text": "I could certainly do that. My only real worry is food. My cooking is quite traditional, and I'm not sure what I'd do if the student had very different eating habits, or didn't eat meat.", "q": [10] },
+    { "s": "officer", "text": "That's something a lot of new hosts worry about. But we tell you about any special diet before we match a student with you, and we have a booklet with lots of simple recipes. Most students are happy to try new things, anyway." },
+    { "s": "carol", "text": "That's reassuring. And I'm not concerned about their English. My children will help them with that!" },
+    { "s": "officer", "text": "I'm sure they will. Right, I'll ask my colleague to call you to arrange the visit." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1." },
+    { "pause": 30 }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 1,
-      "endNumber": 5,
-      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": 1,
-      "layout": {"title": "Reporting lost property", "lines": [{"q": 1}, {"q": 2}, {"q": 3}, {"q": 4}, {"q": 5}]},
+      "order": 1, "type": "SENTENCE_COMPLETION", "startNumber": 1, "endNumber": 6, "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Homestay host application",
+        "lines": [
+          { "h": "Host" }, { "q": 1 },
+          { "h": "The room" }, { "t": "Single room, first floor, with a desk" }, { "q": 2 },
+          { "h": "Location" }, { "q": 3 },
+          { "h": "Other information" }, { "q": 4 },
+          { "h": "Payment" }, { "q": 5 }, { "q": 6 }
+        ]
+      },
       "questions": [
-        {
-          "number": 1,
-          "text": "Name: Peter ________",
-          "answer": "Okafor"
-        },
-        {
-          "number": 2,
-          "text": "Item lost: a ________",
-          "answer": "rucksack",
-          "acceptedAnswers": [
-            "rucksack",
-            "backpack"
-          ]
-        },
-        {
-          "number": 3,
-          "text": "Colour: dark ________",
-          "answer": "green"
-        },
-        {
-          "number": 4,
-          "text": "Date lost: ________ March",
-          "answer": "12",
-          "acceptedAnswers": [
-            "12",
-            "12th",
-            "twelfth"
-          ]
-        },
-        {
-          "number": 5,
-          "text": "Left on the luggage ________ above the seat",
-          "answer": "rack"
-        }
+        { "number": 1, "text": "Name: Carol ________", "answer": "Whitlock" },
+        { "number": 2, "text": "Room is next to the ________", "answer": "bathroom" },
+        { "number": 3, "text": "Journey to Westgate College: ________ minutes by bus", "answer": "20", "acceptedAnswers": ["20", "twenty"] },
+        { "number": 4, "text": "Pet: a ________", "answer": "cat" },
+        { "number": 5, "text": "Full board: £________ a week", "answer": "185", "acceptedAnswers": ["185", "£185"] },
+        { "number": 6, "text": "Host provides breakfast and ________ every day", "answer": "dinner" }
       ]
     },
     {
-      "order": 2,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 6,
-      "endNumber": 10,
-      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": 1,
-      "layout": {"lines": [{"q": 6}, {"q": 7}, {"q": 8}, {"q": 9}, {"q": 10}]},
+      "order": 2, "type": "MULTIPLE_CHOICE", "startNumber": 7, "endNumber": 10,
+      "instructions": "Choose the correct letter, A, B or C.",
       "questions": [
-        {
-          "number": 6,
-          "text": "Contents: a laptop and a ________ in a red case",
-          "answer": "camera"
-        },
-        {
-          "number": 7,
-          "text": "Also a book borrowed from the ________",
-          "answer": "library"
-        },
-        {
-          "number": 8,
-          "text": "Contact the owner by ________",
-          "answer": "email",
-          "acceptedAnswers": [
-            "email",
-            "e-mail"
-          ]
-        },
-        {
-          "number": 9,
-          "text": "The office opens at ________ a.m.",
-          "answer": "8",
-          "acceptedAnswers": [
-            "8",
-            "eight",
-            "8.00",
-            "8:00"
-          ]
-        },
-        {
-          "number": 10,
-          "text": "Bring photo ID, for example a ________",
-          "answer": "passport"
-        }
+        { "number": 7, "text": "What kind of student would Carol prefer?", "answer": "C",
+          "options": [ { "key": "A", "text": "a young student" }, { "key": "B", "text": "a female student" }, { "key": "C", "text": "a student staying for a long time" } ] },
+        { "number": 8, "text": "What will happen next week?", "answer": "A",
+          "options": [ { "key": "A", "text": "Someone will visit Carol's home." }, { "key": "B", "text": "The agency will check her references." }, { "key": "C", "text": "The police check will be completed." } ] },
+        { "number": 9, "text": "In the first week, hosts are asked to", "answer": "B",
+          "options": [ { "key": "A", "text": "collect the student from the airport." }, { "key": "B", "text": "show the student the way to college." }, { "key": "C", "text": "help the student open a bank account." } ] },
+        { "number": 10, "text": "What is Carol most worried about?", "answer": "A",
+          "options": [ { "key": "A", "text": "what the student will eat" }, { "key": "B", "text": "the student's level of English" }, { "key": "C", "text": "how her children will behave" } ] }
       ]
     }
   ]

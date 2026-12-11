@@ -1,201 +1,55 @@
 {
-  "test": {
-    "title": "Listening Test 2",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 21,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 4,
-    "title": "Lecture: a short history of salt",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test02/part4.mp3"
-  },
+  "test": { "title": "Listening Test 2", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 4, "title": "Lecture: the secrets of Roman concrete", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test02/part4.mp3" },
   "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "bm_daniel",
-      "lang": "en-gb"
-    },
-    "lec": {
-      "name": "Lecturer",
-      "voice": "bm_george",
-      "lang": "en-gb"
-    }
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "lec": { "name": "Lecturer", "voice": "bm_george", "lang": "en-gb" }
   },
+  "speed": 1.0,
   "script": [
-    {
-      "narrator": "Part 4. You will hear part of a lecture about the history of salt. First, you have some time to look at questions 31 to 40."
-    },
-    {
-      "pause": 45
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 31 to 40."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "lec",
-      "text": "Good morning, everyone. Today I want to look at a substance that we hardly think about, but which has shaped human history in surprising ways: ordinary salt."
-    },
-    {
-      "s": "lec",
-      "text": "For most of history, salt's great value came from its ability to preserve food. Before refrigeration, the only way to keep meat for the winter, or to carry it on long journeys, was to dry it, smoke it or, most effectively, to cover it in salt.",
-      "q": [
-        31
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Because it was so useful, salt was also valuable. Roman soldiers were sometimes given an allowance to buy salt as part of their pay, and it's often claimed that this is where the English word salary comes from, although some historians doubt this.",
-      "q": [
-        32
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Governments soon realised that salt could be taxed, since everyone needed it. In France, a salt tax known as the gabelle was so hated that it became one of the causes of public anger in the years before the revolution.",
-      "q": [
-        33
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Salt taxes also played a role in India. In nineteen thirty, Mahatma Gandhi led a march of nearly four hundred kilometres to the sea, where he and his followers made their own salt in protest against British laws.",
-      "q": [
-        34
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "So how is salt actually produced? There are two main methods. In warm, dry places, sea water is allowed to flow into shallow ponds, where the sun and wind gradually evaporate the water and leave the salt behind.",
-      "q": [
-        35
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "The second method is mining rock salt from deposits underground. Some of these mines are extraordinary places. In one famous mine in Poland, the miners carved entire chapels out of the salt, complete with statues and even chandeliers.",
-      "q": [
-        36
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Now, you might assume that most of the salt produced today ends up on our plates. In fact, only a small fraction is eaten. The largest share is used by the chemical industry, for example in making plastics and glass.",
-      "q": [
-        37
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "And in countries with cold winters, enormous quantities are spread on roads to stop ice from forming.",
-      "q": [
-        38
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Finally, a word about health. Our bodies need some salt, but most people eat far more than they need. And interestingly, the majority of it doesn't come from the salt we add when cooking or at the table. It comes from processed food, such as bread, ready meals and snacks.",
-      "q": [
-        39
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Health organisations recommend that adults eat no more than five grams of salt a day, which is about one teaspoon. In many countries, the average is nearly double that.",
-      "q": [
-        40
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Next week, we'll look at another everyday substance: sugar. Thank you."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
-    }
+    { "narrator": "Part 4. You will hear a lecture about the concrete used by the ancient Romans. First, you have some time to look at questions 31 to 40." },
+    { "pause": 45 },
+    { "narrator": "Now listen carefully and answer questions 31 to 40." },
+    { "pause": 1.5 },
+    { "s": "lec", "text": "Good morning. In today's lecture on the history of building materials, I'm going to talk about one of the great puzzles of engineering, which is why so much Roman concrete is still standing, two thousand years after it was made, when a lot of modern concrete starts to fall apart after just a few decades." },
+    { "s": "lec", "text": "Let's begin with the most famous example. The Pantheon in Rome was completed in around one hundred and twenty-five AD, and it's still in use today. Its roof is the largest dome in the world made of concrete without any steel to support it. That's quite remarkable when you consider that some concrete bridges built in the nineteen-seventies have already had to be replaced.", "q": [31] },
+    { "s": "lec", "text": "So why does modern concrete fail? There are several reasons, but one of the most important is the steel bars that we put inside it to make it stronger. Over time, water gets into the concrete, and the steel begins to rust. As it rusts, the steel expands, and this pushes the concrete apart and causes cracks. The Romans didn't use steel, of course, so they avoided that problem, but that's only part of the story.", "q": [32] },
+    { "s": "lec", "text": "Let's look at what Roman concrete was actually made of. The basic ingredient was lime, which is produced by heating limestone in a very hot fire. The Romans mixed this with pieces of rock and with a special material that came from the area around the Bay of Naples. This was volcanic ash, and the Romans soon realised that it made their concrete much stronger than ordinary sand did. In fact, the material was so valued that it was shipped all over the Mediterranean.", "q": [33] },
+    { "s": "lec", "text": "Even more surprising was the concrete the Romans used for harbours. Most building materials are damaged by the sea, but the Romans actually mixed their harbour concrete with sea water, and then poured it straight into wooden frames under the waves. Studies have shown that the salt water reacts with the volcanic ash to form rare crystals, and these make the concrete stronger over time, rather than weaker.", "q": [34] },
+    { "s": "lec", "text": "Now I want to turn to some recent research, which has finally explained one of the most puzzling features of Roman concrete. If you look closely at a piece of it, you'll see that it's full of small white lumps of lime, usually just a few millimetres across. These can be found in Roman concrete from all over the empire.", "q": [35] },
+    { "s": "lec", "text": "For a long time, archaeologists assumed that these lumps were simply mistakes. They thought the Roman builders had been in a hurry and hadn't spent enough time on mixing the ingredients properly, so some of the lime had been left behind. It seemed like evidence that the builders were rather careless.", "q": [36] },
+    { "s": "lec", "text": "However, a team of researchers in the United States recently studied these lumps in detail, and they came to a very different conclusion. They believe the Romans used a technique now known as hot mixing. Instead of adding lime that had already been mixed with water, the builders added a dry, very reactive form of lime directly to the mixture. When this reacted with the water, it produced a great deal of heat. The heat allowed the concrete to set much more quickly, and it also left behind those small lumps.", "q": [37] },
+    { "s": "lec", "text": "And this is where it gets really interesting. The lumps turn out to be extremely useful. When a crack forms in the concrete, moisture from the air or the ground gets into it. As soon as this reaches one of the lumps, it dissolves some of the lime, which then reacts with the air to form a new mineral, calcium carbonate.", "q": [38] },
+    { "s": "lec", "text": "This new mineral gradually fills the crack. In other words, the concrete heals itself. The researchers tested this by making their own concrete using the Roman method, deliberately cracking it, and then running water through it. Within two weeks, the cracks had completely closed, and water could no longer pass through. Ordinary concrete, tested in the same way, stayed cracked.", "q": [39] },
+    { "s": "lec", "text": "So, does all of this matter today? I think it does. Producing cement for modern concrete is responsible for around eight percent of the world's carbon emissions, which is more than the whole aviation industry. If we could make concrete that lasted for centuries, we'd need to produce far less of it, and that would make an enormous difference to carbon emissions. Several companies are already experimenting with self-healing concrete based on the Roman technique.", "q": [40] },
+    { "s": "lec", "text": "Of course, Roman concrete isn't perfect. It's not as strong as modern concrete when it's first made, so we couldn't build skyscrapers with it. But for some uses, like sea walls, it may be a much better choice. Next week, we'll be looking at the history of glass. Thank you." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers." }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 31,
-      "endNumber": 40,
-      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": 1,
-      "layout": {"title": "A short history of salt", "lines": [{"q": 31}, {"q": 32}, {"q": 33}, {"q": 34}, {"q": 35}, {"q": 36}, {"q": 37}, {"q": 38}, {"q": 39}, {"q": 40}]},
+      "order": 1, "type": "SENTENCE_COMPLETION", "startNumber": 31, "endNumber": 40, "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Roman concrete",
+        "lines": [
+          { "h": "Introduction" }, { "t": "Many Roman structures are still standing after 2,000 years" }, { "q": 31 }, { "q": 32 },
+          { "h": "Ingredients" }, { "t": "Lime: made by heating limestone" }, { "q": 33 }, { "q": 34 },
+          { "h": "Recent research" }, { "q": 35 }, { "q": 36 }, { "q": 37 }, { "q": 38 }, { "q": 39 },
+          { "h": "Importance today" }, { "q": 40 }
+        ]
+      },
       "questions": [
-        {
-          "number": 31,
-          "text": "In the past, salt was mainly used to preserve ________",
-          "answer": "meat"
-        },
-        {
-          "number": 32,
-          "text": "Roman soldiers sometimes received money for salt as part of their ________",
-          "answer": "pay",
-          "acceptedAnswers": [
-            "pay",
-            "wages",
-            "salary"
-          ]
-        },
-        {
-          "number": 33,
-          "text": "In France, the salt tax was one cause of anger before the ________",
-          "answer": "revolution"
-        },
-        {
-          "number": 34,
-          "text": "In 1930, Gandhi led a ________ to the sea to protest against salt laws",
-          "answer": "march"
-        },
-        {
-          "number": 35,
-          "text": "Sea salt is produced in shallow ________ using the sun and wind",
-          "answer": "ponds"
-        },
-        {
-          "number": 36,
-          "text": "In a mine in Poland, miners carved ________ out of the salt",
-          "answer": "chapels",
-          "acceptedAnswers": [
-            "chapels",
-            "chapel"
-          ]
-        },
-        {
-          "number": 37,
-          "text": "Today, most salt is used by the chemical ________",
-          "answer": "industry"
-        },
-        {
-          "number": 38,
-          "text": "In cold countries, salt is spread on ________ in winter",
-          "answer": "roads"
-        },
-        {
-          "number": 39,
-          "text": "Most of the salt people eat comes from ________ food",
-          "answer": "processed"
-        },
-        {
-          "number": 40,
-          "text": "Adults should eat no more than ________ grams of salt a day",
-          "answer": "5",
-          "acceptedAnswers": [
-            "5",
-            "five"
-          ]
-        }
+        { "number": 31, "text": "The Pantheon has the largest concrete ________ in the world with no steel support", "answer": "dome" },
+        { "number": 32, "text": "In modern concrete, steel bars ________ and cause cracks", "answer": "rust" },
+        { "number": 33, "text": "Volcanic ________ from near Naples made the concrete stronger", "answer": "ash" },
+        { "number": 34, "text": "Harbour concrete was mixed with sea ________", "answer": "water" },
+        { "number": 35, "text": "Roman concrete contains small white ________ of lime", "answer": "lumps" },
+        { "number": 36, "text": "These were thought to show that not enough time was spent on ________", "answer": "mixing" },
+        { "number": 37, "text": "'Hot mixing': dry lime produced a lot of ________", "answer": "heat" },
+        { "number": 38, "text": "When a crack forms, ________ gets in and dissolves some lime", "answer": "moisture" },
+        { "number": 39, "text": "A new mineral fills the crack, so the concrete ________ itself", "answer": "heals" },
+        { "number": 40, "text": "Longer-lasting concrete could greatly reduce ________ emissions", "answer": "carbon" }
       ]
     }
   ]

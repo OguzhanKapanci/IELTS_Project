@@ -1,313 +1,69 @@
 {
-  "test": {
-    "title": "Listening Test 5",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 21,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 2,
-    "title": "A tour of Ashcombe House",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test05/part2.mp3"
-  },
+  "test": { "title": "Listening Test 5", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 2, "title": "Welcome to Bramley Farm Park", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test05/part2.mp3" },
   "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "bm_daniel",
-      "lang": "en-gb"
-    },
-    "guide": {
-      "name": "Guide",
-      "voice": "bm_george",
-      "lang": "en-gb"
-    }
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "guide": { "name": "Farm manager", "voice": "bm_george", "lang": "en-gb" }
   },
+  "speed": 1.0,
   "script": [
-    {
-      "narrator": "Part 2. You will hear a guide talking to a group of visitors at a historic house. First, you have some time to look at questions 11 to 15."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 11 to 15."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "guide",
-      "text": "Good morning, everyone, and welcome to Ashcombe House. My name is David, and I'll be your guide this morning."
-    },
-    {
-      "s": "guide",
-      "text": "The house was built in the sixteen-eighties for a wealthy wool merchant. Many visitors assume it was built for a member of the royal family, because of its size, but in fact the family made their money entirely from trade.",
-      "q": [
-        11
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "The family lived here for nearly three hundred years. In the nineteen-fifties, the last owner could no longer afford to maintain the building, and rather than sell it, she gave it to a national heritage charity, which still looks after it today.",
-      "q": [
-        12
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "Before we start, a few practical points. You're welcome to take photographs in most rooms, but please don't use flash, as the light can damage the paintings and fabrics.",
-      "q": [
-        13
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "The tour lasts about an hour. Afterwards, you're free to explore the gardens. The café is in the old stables, and today it's offering a ten per cent discount to anyone with a tour ticket, so do keep your ticket.",
-      "q": [
-        14
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "And one more thing. The house is very popular with school groups on weekday afternoons, so if you'd like to come back and see it more quietly, I'd suggest a weekday morning.",
-      "q": [
-        15
-      ]
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen and answer questions 16 to 20."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "guide",
-      "text": "Let me give you an idea of the rooms we'll see. We'll start in the Great Hall, which is the oldest part of the house. It was actually built about fifty years before the rest of the building, as part of an earlier farmhouse.",
-      "q": [
-        16
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "From there we'll go into the Library. It contains over four thousand books, and the ceiling has just been restored after water damage. The work took two years and was only completed last month.",
-      "q": [
-        17
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "Next is the Music Room. This is the only room where you can actually touch something: there's a piano from seventeen-ninety which visitors are allowed to play, as long as you're gentle with it.",
-      "q": [
-        18
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "Upstairs, we'll visit the Blue Bedroom. Because the silk on the walls is so fragile, the room is kept quite dark, and it's closed completely during the winter months to protect it.",
-      "q": [
-        19
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "And finally, the Kitchen. Here you can see what life was like for the servants, and on Sundays our volunteers dress in historical costume and demonstrate how food was prepared three hundred years ago.",
-      "q": [
-        20
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "Right, if you'd like to follow me into the Great Hall."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
-    },
-    {
-      "pause": 30
-    }
+    { "narrator": "Part 2. You will hear the manager of a farm park welcoming a group of visitors. First, you have some time to look at questions 11 to 14." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 11 to 14." },
+    { "pause": 1.5 },
+    { "s": "guide", "text": "Good morning, everyone, and welcome to Bramley Farm Park. My name's Andrew, and my family has farmed this land for over a hundred years. Before you go off and explore, I'll tell you a little about the farm and explain where everything is." },
+    { "s": "guide", "text": "People often ask why we opened the farm to the public. Some assume the local council asked us to do it, as part of their tourism plans, and it's true that they've been very supportive. And we do now have a lot of school groups, which we enjoy. But honestly, the main reason was money. About twenty years ago, milk prices fell so much that we were losing money on every cow, and my father realised we needed another source of income if the farm was going to survive.", "q": [11] },
+    { "s": "guide", "text": "This year we've added something new, which I hope you'll enjoy. We've always had a café, and you can book tickets online, as I think most of you did. But from this month, we're running tractor rides. A trailer pulled by one of our old tractors leaves from the entrance every hour and goes right round the edge of the farm. It takes about twenty minutes, and it's included in your ticket.", "q": [12] },
+    { "s": "guide", "text": "You're welcome to feed most of the animals. However, many of them have quite sensitive stomachs, and bread in particular can make them ill. So please only give them the special food that we sell in the shop. It comes in paper bags and costs one pound. The only exception is the lambs, which are fed with bottles of milk by our staff at two o'clock.", "q": [13] },
+    { "s": "guide", "text": "Finally, a bit of advice. It's a lovely sunny day today, but it rained heavily last night, and some of the paths are very muddy, especially near the pond. So if you've got boots in your car, I'd strongly recommend putting them on. You won't need to arrive early for any of the activities, and you can buy food in the café if you haven't brought a picnic.", "q": [14] },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 15 to 20." },
+    { "pause": 1.5 },
+    { "s": "guide", "text": "Now, if you look at the map you were given, you'll see that we're standing at the entrance, next to the shop, at the bottom of the map. The main path goes straight up the middle of the farm from here. First of all, the toilets. As soon as you come through the entrance, they're immediately on your left, between the main path and the car park.", "q": [15] },
+    { "s": "guide", "text": "If you walk up the main path, you'll come to a crossroads in the middle of the farm. If you turn left there, the path takes you to the main barn, where you'll find the cows and pigs. Just before you reach the barn, on the left-hand side of the path, you'll see the pony rides. Children under ten can have a ride, and there's no extra charge.", "q": [16] },
+    { "s": "guide", "text": "Behind the barn is our orchard, and that's where the picnic area is. There are tables among the apple trees, and it's lovely and shady on a hot day. Please take all your rubbish home with you, as the goats will eat anything!", "q": [17] },
+    { "s": "guide", "text": "Speaking of goats, they're very popular with children. To find them, go back to the crossroads and go the other way, towards the duck pond. The goat enclosure is on the far side of the pond, away from the path, so you'll need to walk round the edge of the water. There's also a bird hide just to the north of the pond, near the woods, but I'm afraid that's closed this year while we rebuild it.", "q": [18] },
+    { "s": "guide", "text": "If you carry on along the main path past the crossroads, without turning, it leads you up towards the woodland. Right at the very end of the path, at the top of the map, just before the woodland, you'll find our maze. It's made of hedges, and it's quite hard, so allow at least half an hour!", "q": [19] },
+    { "s": "guide", "text": "And for younger children, there's the play area, with swings and a sandpit. That's right next to the crossroads, in the corner between the main path and the path that goes to the barn, on the side nearest the orchard. Parents can sit on the benches there and keep an eye on them.", "q": [20] },
+    { "s": "guide", "text": "Oh, and some of you who've been here before may be looking for the display of old tractors, which used to be on the right of the main path, just past the café. That's been moved inside the barn now, to protect the tractors from the weather. Right, enjoy your day, and do come and find me if you have any questions." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2." },
+    { "pause": 30 }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 11,
-      "endNumber": 15,
+      "order": 1, "type": "MULTIPLE_CHOICE", "startNumber": 11, "endNumber": 14,
       "instructions": "Choose the correct letter, A, B or C.",
+      "layout": { "title": "Bramley Farm Park" },
       "questions": [
-        {
-          "number": 11,
-          "text": "Ashcombe House was originally built for",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "a member of the royal family."
-            },
-            {
-              "key": "B",
-              "text": "a merchant."
-            },
-            {
-              "key": "C",
-              "text": "a farmer."
-            }
-          ]
-        },
-        {
-          "number": 12,
-          "text": "How did the heritage charity obtain the house?",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "It bought it from the family."
-            },
-            {
-              "key": "B",
-              "text": "It took it over after a fire."
-            },
-            {
-              "key": "C",
-              "text": "The last owner gave it away."
-            }
-          ]
-        },
-        {
-          "number": 13,
-          "text": "What are visitors asked not to do?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "use flash photography"
-            },
-            {
-              "key": "B",
-              "text": "take photographs in the gardens"
-            },
-            {
-              "key": "C",
-              "text": "bring food into the house"
-            }
-          ]
-        },
-        {
-          "number": 14,
-          "text": "What does the guide say about the café?",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "It is in the main house."
-            },
-            {
-              "key": "B",
-              "text": "It closes after the tour."
-            },
-            {
-              "key": "C",
-              "text": "Tour visitors can get a discount there."
-            }
-          ]
-        },
-        {
-          "number": 15,
-          "text": "The guide recommends a return visit",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "at the weekend."
-            },
-            {
-              "key": "B",
-              "text": "on a weekday morning."
-            },
-            {
-              "key": "C",
-              "text": "on a weekday afternoon."
-            }
-          ]
-        }
+        { "number": 11, "text": "Why did the farm first open to the public?", "answer": "C",
+          "options": [ { "key": "A", "text": "The local council asked the family to do it." }, { "key": "B", "text": "The family wanted to teach children about farming." }, { "key": "C", "text": "The farm needed to earn more money." } ] },
+        { "number": 12, "text": "What is new at the farm park this year?", "answer": "B",
+          "options": [ { "key": "A", "text": "the café" }, { "key": "B", "text": "tractor rides" }, { "key": "C", "text": "online booking" } ] },
+        { "number": 13, "text": "What does the speaker say about feeding the animals?", "answer": "A",
+          "options": [ { "key": "A", "text": "Visitors must use food from the shop." }, { "key": "B", "text": "Visitors can bring bread for the ducks." }, { "key": "C", "text": "Visitors can feed the lambs at two o'clock." } ] },
+        { "number": 14, "text": "The speaker advises visitors to", "answer": "B",
+          "options": [ { "key": "A", "text": "arrive early for the activities." }, { "key": "B", "text": "wear suitable footwear." }, { "key": "C", "text": "bring their own food." } ] }
       ]
     },
     {
-      "order": 2,
-      "type": "MATCHING_INFORMATION",
-      "startNumber": 16,
-      "endNumber": 20,
-      "instructions": "What does the guide say about each room? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 16–20.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "has recently been repaired"
-        },
-        {
-          "key": "B",
-          "text": "is closed for part of the year"
-        },
-        {
-          "key": "C",
-          "text": "is older than the rest of the house"
-        },
-        {
-          "key": "D",
-          "text": "has activities on a particular day"
-        },
-        {
-          "key": "E",
-          "text": "contains an object visitors may use"
-        },
-        {
-          "key": "F",
-          "text": "can only be seen with a guide"
-        },
-        {
-          "key": "G",
-          "text": "has the best view of the gardens"
-        }
-      ],
+      "order": 2, "type": "MATCHING_INFORMATION", "startNumber": 15, "endNumber": 20,
+      "instructions": "Label the map below. Write the correct letter, A–H, next to questions 15–20.",
+      "options": ["A", "B", "C", "D", "E", "F", "G", "H"],
+      "layout": {
+        "title": "Bramley Farm Park",
+        "image": "/img/listening/test05_map.svg",
+        "imageAlt": "Map of Bramley Farm Park. The entrance and shop are at the bottom, with the car park on the left and the café on the right. A main path goes north to the woodland, with a crossroads in the middle: the left path leads to the main barn, with the orchard behind it, and the right path leads to the duck pond. Eight places are marked with the letters A to H."
+      },
       "questions": [
-        {
-          "number": 16,
-          "text": "the Great Hall",
-          "answer": "C"
-        },
-        {
-          "number": 17,
-          "text": "the Library",
-          "answer": "A"
-        },
-        {
-          "number": 18,
-          "text": "the Music Room",
-          "answer": "E"
-        },
-        {
-          "number": 19,
-          "text": "the Blue Bedroom",
-          "answer": "B"
-        },
-        {
-          "number": 20,
-          "text": "the Kitchen",
-          "answer": "D"
-        }
+        { "number": 15, "text": "Toilets", "answer": "A" },
+        { "number": 16, "text": "Pony rides", "answer": "C" },
+        { "number": 17, "text": "Picnic area", "answer": "D" },
+        { "number": 18, "text": "Goat enclosure", "answer": "F" },
+        { "number": 19, "text": "Maze", "answer": "H" },
+        { "number": 20, "text": "Play area", "answer": "G" }
       ]
     }
   ]

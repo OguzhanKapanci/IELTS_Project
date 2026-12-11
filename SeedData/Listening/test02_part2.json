@@ -1,317 +1,88 @@
 {
-  "test": {
-    "title": "Listening Test 2",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 21,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 2,
-    "title": "Volunteering at Hollins Nature Reserve",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test02/part2.mp3"
-  },
+  "test": { "title": "Listening Test 2", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 2, "title": "The Ashford Summer Arts Festival", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test02/part2.mp3" },
   "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "bm_daniel",
-      "lang": "en-gb"
-    },
-    "guide": {
-      "name": "Warden",
-      "voice": "bm_fable",
-      "lang": "en-gb"
-    }
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "organiser": { "name": "Festival organiser", "voice": "bm_george", "lang": "en-gb" }
   },
+  "speed": 1.0,
   "script": [
-    {
-      "narrator": "Part 2. You will hear the manager of a nature reserve talking to a group of new volunteers. First, you have some time to look at questions 11 to 15."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 11 to 15."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "guide",
-      "text": "Good morning, everyone, and welcome to Hollins Nature Reserve. My name's Peter, and I'm the reserve manager. Thank you all for offering to give up some of your time to help us."
-    },
-    {
-      "s": "guide",
-      "text": "Let me start with a little history. A lot of visitors assume that the reserve used to be farmland, because of the fields around it. In fact, for about a hundred years this whole site was a quarry, where stone was dug out for building. When the quarry closed in the nineteen-seventies, nature gradually took over, and the reserve was officially opened twenty years later.",
-      "q": [
-        11
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "Now, what will you actually be doing? Some of you mentioned that you'd like to lead school groups, and we do have a few of those, mainly in the summer. And we always welcome help with our bird counts. But the job we most urgently need people for is keeping the paths in good condition: clearing branches, repairing steps and so on. We have over twelve kilometres of paths, and that's where most of your time will go.",
-      "q": [
-        12
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "Before you start any of that, though, there's one thing everyone has to do. You don't need any qualifications, and you don't need to buy special boots, as we can lend you a pair. But every new volunteer must attend a short safety talk, which we run on the first Monday of each month.",
-      "q": [
-        13
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "There are a few changes this year that you'll notice. We'd hoped to extend the visitor centre, but that's been put off until next year because of the cost. What we have managed to do is build a tall wooden tower beside the lake, so visitors can watch the birds from above without disturbing them. It's already very popular.",
-      "q": [
-        14
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "And finally, a small thank you. Volunteers who give us twenty hours or more in a year get a free place on one of our weekend wildlife courses. I'm afraid we can't offer free parking, as the car park belongs to the council, but the courses are excellent.",
-      "q": [
-        15
-      ]
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen and answer questions 16 to 20."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "guide",
-      "text": "Let me now tell you a little about the different areas of the reserve."
-    },
-    {
-      "s": "guide",
-      "text": "Starting with the lake. Last year we laid a new flat path all the way round it, with a firm surface, so people using wheelchairs can now get to every part of the lake shore. We did think about adding picnic tables there too, but we decided they would attract too much litter.",
-      "q": [
-        16
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "Next to the lake is the wildflower meadow. This is where skylarks build their nests on the ground, so we close it completely between April and the end of July. Please make sure visitors don't climb over the gate during those months.",
-      "q": [
-        17
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "Then there's the north woodland. Some of you may remember that a storm brought down many of the trees there three years ago. Since then, we've planted more than two thousand young oak and birch trees, so it looks rather different now.",
-      "q": [
-        18
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "The reed beds are at the far end of the lake. Early in the morning you can often see herons and even otters there, so it's the area where you'll find the most people with cameras, sometimes waiting for hours to get the perfect picture.",
-      "q": [
-        19
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "And lastly, the old quarry cliffs. They're the most spectacular part of the reserve, but the rock can be unstable, so visitors aren't allowed to go there on their own. We take small groups up on guided walks twice a week.",
-      "q": [
-        20
-      ]
-    },
-    {
-      "s": "guide",
-      "text": "Right, if there are no questions, let's go and get you some boots."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
-    },
-    {
-      "pause": 30
-    }
+    { "narrator": "Part 2. You will hear the organiser of a summer arts festival talking on a local radio programme. First, you have some time to look at questions 11 to 14." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 11 to 14." },
+    { "pause": 1.5 },
+    { "s": "organiser", "text": "Thanks for having me on the programme again. As many of your listeners will know, the Ashford Summer Arts Festival starts in just under three weeks, and this year is our twenty-fifth festival, so it's a special one for us." },
+    { "s": "organiser", "text": "People often ask me how it all began. A lot of them assume it was set up by the tourist office to bring visitors to the town, and of course it does that now. Others think it started as part of the celebrations for the town's eight hundredth anniversary, but that came a few years later. In fact, the very first festival was organised by a small group of actors who needed to raise money to repair the roof of the old theatre on Bridge Street. It was a huge success, and they decided to do it again the following year.", "q": [11] },
+    { "s": "organiser", "text": "Now, regular visitors will notice some changes this year. For a long time the main stage was in the market square, but the square is being completely resurfaced this summer, so that wasn't possible. Last year we tried the park, but when it rained, the grass turned to mud and we had to cancel two concerts. So this year the main venue is the old wool hall on the high street. It's been beautifully restored, and it holds about six hundred people, so it's ideal.", "q": [12] },
+    { "s": "organiser", "text": "The opening concert is always our most popular event, and I know some people have heard that it's already sold out. That isn't quite true. Most seats have gone, but there are still a few left. You can get them from the box office in the library, but if you book online, the tickets are fifteen percent cheaper, because it saves us a lot of administration.", "q": [13] },
+    { "s": "organiser", "text": "There's one more thing that's new this year. We've been asked for years about getting to the different venues, which are spread out across the town. Some people wanted the shops in the centre to stay open late, but that's up to the shop owners, not us. What we have done is arrange a free bus, which will go round all the venues every twenty minutes from ten in the morning until midnight. Our children's programme, by the way, is back as usual, with lots of activities in the library garden.", "q": [14] },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 15 to 20." },
+    { "pause": 1.5 },
+    { "s": "organiser", "text": "Let me tell you about a few of the events. Most of them are free, and you can just turn up. The street theatre, for example, happens all over the town centre every afternoon, and you'll come across it whether you're looking for it or not. And the river procession on the final evening, with the boats lit up with lanterns, is free for everyone to watch from the bank. The film night in the park doesn't need booking either, but bring a chair." },
+    { "s": "organiser", "text": "However, there are some events with limited places, and you'll need to book those in advance. The poetry walk follows a narrow path along the cliffs, so for safety reasons we can only take twenty people on each walk. And the pottery workshop is very popular, and as each person needs their own wheel, places are limited there too. You can book both on the festival website.", "q": [15, 16] },
+    { "s": "organiser", "text": "Now, we couldn't run the festival without our volunteers, and we're still looking for more. I'm often asked whether volunteers get free tickets. They don't, I'm afraid, but they do get half price on every event. You need to be at least sixteen, so it's a great opportunity for students. Everyone who volunteers has to come to a training evening, which will be held next Thursday at the wool hall. And every volunteer gets a festival T-shirt, which this year has a design by a local schoolgirl who won our competition. I should say that we do have to tell people which shifts they're working, as we need a certain number of people at each event, so you can't really choose your own hours, but we try to be flexible.", "q": [17, 18] },
+    { "s": "organiser", "text": "Finally, a little advice for visitors. The forecast for the festival fortnight looks very good, so you probably won't need waterproofs, although this is England, so you never know. Parking in the town centre will be very difficult, so please use the park-and-ride service from the leisure centre. The buses run every ten minutes, and it's much easier than trying to find a space.", "q": [19] },
+    { "s": "organiser", "text": "People always ask about the fireworks on the last night. There's no need to arrive early, because you can see them from almost anywhere in the town. And in previous years we had a festival app, but not many people used it, so we've stopped doing it, and all the information is on the website instead. One more thing: although the box office takes cards, a lot of the craft and food stalls are run by small local businesses, and some of them can only accept cash, so make sure you bring some with you.", "q": [20] },
+    { "s": "organiser", "text": "So that's it. I hope to see lots of your listeners there, and if anyone would like to volunteer, please do get in touch." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2." },
+    { "pause": 30 }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 11,
-      "endNumber": 15,
+      "order": 1, "type": "MULTIPLE_CHOICE", "startNumber": 11, "endNumber": 14,
       "instructions": "Choose the correct letter, A, B or C.",
+      "layout": { "title": "Ashford Summer Arts Festival" },
       "questions": [
-        {
-          "number": 11,
-          "text": "Before it became a nature reserve, the site was",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "farmland."
-            },
-            {
-              "key": "B",
-              "text": "a quarry."
-            },
-            {
-              "key": "C",
-              "text": "an airfield."
-            }
-          ]
-        },
-        {
-          "number": 12,
-          "text": "Volunteers are most needed to",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "lead school groups."
-            },
-            {
-              "key": "B",
-              "text": "count birds."
-            },
-            {
-              "key": "C",
-              "text": "look after the paths."
-            }
-          ]
-        },
-        {
-          "number": 13,
-          "text": "Before starting work, all new volunteers must",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "attend a safety talk."
-            },
-            {
-              "key": "B",
-              "text": "buy suitable boots."
-            },
-            {
-              "key": "C",
-              "text": "get a qualification."
-            }
-          ]
-        },
-        {
-          "number": 14,
-          "text": "What is new at the reserve this year?",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "a larger visitor centre"
-            },
-            {
-              "key": "B",
-              "text": "a café by the lake"
-            },
-            {
-              "key": "C",
-              "text": "a tower for watching birds"
-            }
-          ]
-        },
-        {
-          "number": 15,
-          "text": "Volunteers who work at least twenty hours a year receive",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "free parking."
-            },
-            {
-              "key": "B",
-              "text": "a free place on a course."
-            },
-            {
-              "key": "C",
-              "text": "a discount in the shop."
-            }
-          ]
-        }
+        { "number": 11, "text": "The first festival was organised in order to", "answer": "A",
+          "options": [ { "key": "A", "text": "pay for repairs to a building." }, { "key": "B", "text": "bring more tourists to the town." }, { "key": "C", "text": "celebrate the town's anniversary." } ] },
+        { "number": 12, "text": "This year the main stage will be in", "answer": "C",
+          "options": [ { "key": "A", "text": "the market square." }, { "key": "B", "text": "the park." }, { "key": "C", "text": "the wool hall." } ] },
+        { "number": 13, "text": "What does the speaker say about tickets for the opening concert?", "answer": "B",
+          "options": [ { "key": "A", "text": "They are all sold." }, { "key": "B", "text": "They cost less if bought online." }, { "key": "C", "text": "They are only available from the box office." } ] },
+        { "number": 14, "text": "What is new at this year's festival?", "answer": "A",
+          "options": [ { "key": "A", "text": "a free transport service" }, { "key": "B", "text": "a programme for children" }, { "key": "C", "text": "shops opening late in the evening" } ] }
       ]
     },
     {
-      "order": 2,
-      "type": "MATCHING_INFORMATION",
-      "startNumber": 16,
-      "endNumber": 20,
-      "instructions": "What does the speaker say about each area of the reserve? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 16–20.",
+      "order": 2, "type": "CHOOSE_MULTIPLE", "startNumber": 15, "endNumber": 16,
+      "instructions": "Choose TWO letters, A–E.",
       "optionList": [
-        {
-          "key": "A",
-          "text": "is closed to visitors for part of the year"
-        },
-        {
-          "key": "B",
-          "text": "can only be visited with a guide"
-        },
-        {
-          "key": "C",
-          "text": "has recently been replanted"
-        },
-        {
-          "key": "D",
-          "text": "is suitable for wheelchair users"
-        },
-        {
-          "key": "E",
-          "text": "has a new picnic area"
-        },
-        {
-          "key": "F",
-          "text": "is popular with photographers"
-        },
-        {
-          "key": "G",
-          "text": "is the oldest part of the reserve"
-        }
+        { "key": "A", "text": "the poetry walk" }, { "key": "B", "text": "the street theatre" }, { "key": "C", "text": "the pottery workshop" },
+        { "key": "D", "text": "the film night" }, { "key": "E", "text": "the river procession" }
       ],
       "questions": [
-        {
-          "number": 16,
-          "text": "the lake",
-          "answer": "D"
-        },
-        {
-          "number": 17,
-          "text": "the wildflower meadow",
-          "answer": "A"
-        },
-        {
-          "number": 18,
-          "text": "the north woodland",
-          "answer": "C"
-        },
-        {
-          "number": 19,
-          "text": "the reed beds",
-          "answer": "F"
-        },
-        {
-          "number": 20,
-          "text": "the quarry cliffs",
-          "answer": "B"
-        }
+        { "number": 15, "text": "Which TWO events must be booked in advance?", "answer": "A" },
+        { "number": 16, "text": "Which TWO events must be booked in advance?", "answer": "C" }
+      ]
+    },
+    {
+      "order": 3, "type": "CHOOSE_MULTIPLE", "startNumber": 17, "endNumber": 18,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        { "key": "A", "text": "They receive free tickets." }, { "key": "B", "text": "They must be over eighteen." },
+        { "key": "C", "text": "They have to attend a training session." }, { "key": "D", "text": "They can choose their own working hours." },
+        { "key": "E", "text": "They are given an item of clothing." }
+      ],
+      "questions": [
+        { "number": 17, "text": "Which TWO things does the speaker say about volunteers?", "answer": "C" },
+        { "number": 18, "text": "Which TWO things does the speaker say about volunteers?", "answer": "E" }
+      ]
+    },
+    {
+      "order": 4, "type": "CHOOSE_MULTIPLE", "startNumber": 19, "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        { "key": "A", "text": "bring waterproof clothing" }, { "key": "B", "text": "use the park-and-ride" },
+        { "key": "C", "text": "arrive early for the fireworks" }, { "key": "D", "text": "bring some cash" },
+        { "key": "E", "text": "download the festival app" }
+      ],
+      "questions": [
+        { "number": 19, "text": "Which TWO pieces of advice does the speaker give to visitors?", "answer": "B" },
+        { "number": 20, "text": "Which TWO pieces of advice does the speaker give to visitors?", "answer": "D" }
       ]
     }
   ]

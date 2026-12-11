@@ -1,101 +1,78 @@
 {
-  "test": {
-    "title": "Listening Test 18",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 22,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 2,
-    "title": "Volunteering at a community garden",
-    "estimatedMinutes": 7,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test01/part2.mp3"
-  },
+  "test": { "title": "Listening Test 18", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 2, "title": "Farmers' markets in Clark County", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test18/part2.mp3" },
   "speakers": {
-    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
-    "ruth": { "name": "Ruth", "voice": "bf_isabella", "lang": "en-gb" }
+    "narrator": { "name": "Narrator", "voice": "am_michael", "lang": "en-us" },
+    "host": { "name": "Market coordinator", "voice": "af_kore", "lang": "en-us" }
   },
+  "speed": 1.0,
   "script": [
-    { "narrator": "Part 2. You will hear a volunteer coordinator talking to a group of new volunteers at a community garden. First, you have some time to look at questions 11 to 15." },
+    { "narrator": "Part 2. You will hear the coordinator of a group of farmers' markets talking on a local radio show. First, you have some time to look at questions 11 to 15." },
     { "pause": 30 },
     { "narrator": "Now listen carefully and answer questions 11 to 15." },
     { "pause": 1.5 },
-
-    { "s": "ruth", "text": "Good morning, everyone, and welcome to Millbrook Community Garden. My name's Ruth, and I coordinate the volunteers here. Thank you all for coming along. I'm going to tell you a little about the garden, and then explain how things work day to day." },
-    { "s": "ruth", "text": "Let me start with some history. Most visitors assume that the site was once a car park, probably because of the old tarmac you can still see near the main gate. In fact, it was part of a railway yard until the nineteen seventies, when the branch line closed and the tracks were taken up. The land was then left empty for nearly thirty years. These days, the primary school next door uses part of the garden for outdoor lessons, which we're very happy about.", "q": [11] },
-    { "s": "ruth", "text": "So, what do we actually do here? Well, we run regular workshops on gardening skills, and lots of local people come in simply to sit and enjoy the peace and quiet. But our main purpose has always been to grow fresh vegetables for families in the area who find it hard to afford them. Everything we harvest goes to them, through the food bank on Station Street.", "q": [12] },
-    { "s": "ruth", "text": "Now, some practical points. Our volunteer sessions officially start at nine o'clock. However, we ask everyone to arrive about half an hour earlier, at half past eight, so that we can give out the jobs for the day and nobody is left standing around. We stop for a tea break at half past ten.", "q": [13] },
-    { "s": "ruth", "text": "You don't need to bring any tools with you. We have plenty, and they're kept in the blue shed beside the compost bins. Some people think they're stored in the greenhouse, but that's only for seedlings. The one rule we're very strict about is that every tool must be cleaned before it goes back in the shed. Muddy tools get rusty very quickly.", "q": [14] },
-    { "s": "ruth", "text": "You may also notice that the pond area is closed off at the moment. We were planning to make the pond a little bigger this winter, and the fence around it does need some work. But the reason it's closed right now is that the frogs are laying their eggs, and we don't want them to be disturbed. It should open again in about six weeks.", "q": [15] },
-
+    { "s": "host", "text": "Thanks for having me on the show. I'm Maria Lopez, and I coordinate the farmers' markets here in Clark County. Summer's our busiest season, so I'm really glad to have the chance to tell your listeners what's going on." },
+    { "s": "host", "text": "Farmers' markets have become incredibly popular around here. Ten years ago, there were only four in the whole county, and people kept telling me there wasn't enough demand for any more. Today there are twelve, so the number has tripled, and we have a waiting list of farmers who'd like to sell at them.", "q": [11] },
+    { "s": "host", "text": "People often ask about our rules for sellers. We don't insist that everything is organic, although many of our farmers do farm that way. And while most of them grow or make everything they sell, some of the smaller farms sell vegetables from their neighbors, too. The one rule we're really strict about is distance. Every seller has to come from within fifty miles of the market, so the food is genuinely local.", "q": [12] },
+    { "s": "host", "text": "There's a common belief that farmers' markets are always more expensive than supermarkets. That can be true for things like cheese or meat, which take a lot of work to produce. But we did a survey last year, and for fruit and vegetables that are in season, like tomatoes right now, the prices were almost exactly the same as in the stores, and the quality's much better.", "q": [13] },
+    { "s": "host", "text": "If you're shopping on a budget, I have one tip. If you come early, you'll get the best choice, but if you come in the last hour before the market closes, a lot of farmers reduce their prices, because they'd rather sell their produce than take it home again.", "q": [14] },
+    { "s": "host", "text": "And there's one more thing I'm really proud of. This year, we've joined a scheme called Double Up. If you receive government food assistance, every dollar you spend at our markets is now worth two dollars when you buy fruit and vegetables. We've been asked about home delivery and online ordering, but we just don't have the staff for that yet.", "q": [15] },
+    { "s": "host", "text": "Oh, and one practical point. We've stopped giving out plastic bags at all our markets this year, so please remember to bring your own bags or baskets. Most of the farmers sell cloth bags for a dollar if you forget." },
     { "pause": 2 },
     { "narrator": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20." },
     { "pause": 30 },
     { "narrator": "Now listen and answer questions 16 to 20." },
     { "pause": 1.5 },
-
-    { "s": "ruth", "text": "Right, let me tell you about the main jobs for this month. First of all, we'll be planting potatoes in the raised beds along the back wall. That's quite heavy work, so we'll share it out.", "q": [16] },
-    { "s": "ruth", "text": "Secondly, we need people to collect coffee grounds from two cafés on the high street. The owners save them for us in buckets, and they make an excellent addition to the compost.", "q": [17] },
-    { "s": "ruth", "text": "We'd also like to get the benches near the entrance painted before the spring. The wood is starting to crack, so a fresh coat will really help.", "q": [18] },
-    { "s": "ruth", "text": "As for clothing, please wear strong boots. Trainers really aren't suitable, especially when the ground is wet. And do bring gloves if you have them, although we keep a few spare pairs.", "q": [19] },
-    { "s": "ruth", "text": "Finally, food. On weekdays, please bring your own lunch. But on Saturdays we have a shared lunch, cooked with vegetables from the garden, and that's completely free for volunteers. It's a lovely way to get to know everyone.", "q": [20] },
-    { "s": "ruth", "text": "OK, that's everything from me. If you'd like to follow me, I'll show you around." },
-
+    { "s": "host", "text": "Now let me tell you about four of our biggest markets. The oldest one is the Riverside market, which is held every Saturday morning. For years it was in the parking lot by the river, but two years ago we moved it into the old fire station downtown. The building's been beautifully restored, and it means we can open even when it rains.", "q": [16] },
+    { "s": "host", "text": "Next is Hillcrest. That one used to be on Tuesdays, but a lot of the farmers had other commitments that day, so it's now on Wednesday afternoons, in the high school parking lot. Hillcrest is known for its live music. There's a different local band playing every week.", "q": [17] },
+    { "s": "host", "text": "Then there's the Lakeview market, which is on Sunday mornings. It takes place in Memorial Park, right next to the lake. It's a lovely setting for a family day out.", "q": [18] },
+    { "s": "host", "text": "What makes Lakeview special is that every week, one of the chefs from a local restaurant comes along and gives cooking demonstrations, using ingredients from the market. People love watching, and they can try the food afterward. Last month, someone made a soup out of the leaves of beets, which most people just throw away, and it was delicious. A lot of people tell me they've discovered vegetables they'd never tried before.", "q": [19] },
+    { "s": "host", "text": "And finally, our newest market is Oak Valley, which is held on Friday evenings in the town square. It's popular with families, because we run free gardening classes for kids there, where they learn how to grow vegetables in pots. They even get to take a plant home with them.", "q": [20] },
+    { "s": "host", "text": "Oak Valley also has a lot of food trucks, so many people come for dinner and stay until the market closes at nine. In the summer, it's a really nice atmosphere, with families sitting on the grass while the sun goes down." },
+    { "s": "host", "text": "You can find the full list of markets on our website. And if you're a farmer and you're interested in selling with us, please get in touch. Thanks again for having me." },
     { "pause": 2 },
     { "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2." },
     { "pause": 30 }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 11,
-      "endNumber": 15,
+      "order": 1, "type": "MULTIPLE_CHOICE", "startNumber": 11, "endNumber": 15,
       "instructions": "Choose the correct letter, A, B or C.",
+      "layout": { "title": "Clark County farmers' markets" },
       "questions": [
-        {
-          "number": 11, "text": "Before it became a garden, the site was used as",
-          "options": [ { "key": "A", "text": "a car park." }, { "key": "B", "text": "a railway yard." }, { "key": "C", "text": "a school playing field." } ],
-          "answer": "B"
-        },
-        {
-          "number": 12, "text": "What is the main aim of the garden today?",
-          "options": [ { "key": "A", "text": "to grow food for local families" }, { "key": "B", "text": "to teach people gardening skills" }, { "key": "C", "text": "to provide a quiet place for residents" } ],
-          "answer": "A"
-        },
-        {
-          "number": 13, "text": "Volunteers are asked to arrive at",
-          "options": [ { "key": "A", "text": "8.30." }, { "key": "B", "text": "9.00." }, { "key": "C", "text": "10.30." } ],
-          "answer": "A"
-        },
-        {
-          "number": 14, "text": "What does Ruth say about tools?",
-          "options": [ { "key": "A", "text": "Volunteers should bring their own." }, { "key": "B", "text": "They must be cleaned after use." }, { "key": "C", "text": "They are kept in the greenhouse." } ],
-          "answer": "B"
-        },
-        {
-          "number": 15, "text": "Why is the pond area closed at the moment?",
-          "options": [ { "key": "A", "text": "The pond is being made bigger." }, { "key": "B", "text": "Frogs are laying eggs there." }, { "key": "C", "text": "The fence is being repaired." } ],
-          "answer": "B"
-        }
+        { "number": 11, "text": "Over the last ten years, the number of farmers' markets in the county has", "answer": "B",
+          "options": [ { "key": "A", "text": "doubled." }, { "key": "B", "text": "tripled." }, { "key": "C", "text": "stayed the same." } ] },
+        { "number": 12, "text": "What is the strictest rule for people selling at the markets?", "answer": "C",
+          "options": [ { "key": "A", "text": "Their food must be organic." }, { "key": "B", "text": "They must produce everything themselves." }, { "key": "C", "text": "They must be based near the market." } ] },
+        { "number": 13, "text": "According to the speaker, seasonal fruit and vegetables at the markets are", "answer": "A",
+          "options": [ { "key": "A", "text": "about the same price as in supermarkets." }, { "key": "B", "text": "cheaper than in supermarkets." }, { "key": "C", "text": "more expensive than in supermarkets." } ] },
+        { "number": 14, "text": "What does the speaker suggest for people who want to save money?", "answer": "C",
+          "options": [ { "key": "A", "text": "arrive as early as possible" }, { "key": "B", "text": "buy large quantities" }, { "key": "C", "text": "shop just before the market closes" } ] },
+        { "number": 15, "text": "What is new at the markets this year?", "answer": "A",
+          "options": [ { "key": "A", "text": "Some shoppers' money goes further." }, { "key": "B", "text": "Food can be delivered to people's homes." }, { "key": "C", "text": "Customers can order online." } ] }
       ]
     },
     {
-      "order": 2,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 16,
-      "endNumber": 20,
-      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
-      "wordLimit": 1,
-      "layout": {"title": "Volunteering at a community garden", "lines": [{"q": 16}, {"q": 17}, {"q": 18}, {"q": 19}, {"q": 20}]},
+      "order": 2, "type": "SENTENCE_COMPLETION", "startNumber": 16, "endNumber": 20, "wordLimit": 1,
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Four farmers' markets",
+        "table": {
+          "columns": ["Market", "When", "Where", "Special feature"],
+          "rows": [
+            ["Riverside", "Saturday morning", "the old {16} station", "open in any weather"],
+            ["Hillcrest", "{17} afternoon", "high school parking lot", "live music"],
+            ["Lakeview", "Sunday morning", "{18} Park", "cooking {19} by local chefs"],
+            ["Oak Valley", "Friday evening", "town square", "free gardening {20} for kids"]
+          ]
+        }
+      },
       "questions": [
-        { "number": 16, "text": "Planting ________ in the raised beds", "answer": "potatoes" },
-        { "number": 17, "text": "Collecting coffee ________ from two cafés", "answer": "grounds" },
-        { "number": 18, "text": "Painting the ________ near the entrance", "answer": "benches" },
-        { "number": 19, "text": "Volunteers should wear strong ________", "answer": "boots" },
-        { "number": 20, "text": "A free shared lunch is provided on ________", "answer": "Saturdays", "acceptedAnswers": [ "Saturdays", "Saturday" ] }
+        { "number": 16, "text": "Riverside: the old ________ station", "answer": "fire" },
+        { "number": 17, "text": "Hillcrest: ________ afternoon", "answer": "Wednesday" },
+        { "number": 18, "text": "Lakeview: ________ Park", "answer": "Memorial" },
+        { "number": 19, "text": "Lakeview: cooking ________ by local chefs", "answer": "demonstrations", "acceptedAnswers": ["demonstrations", "demonstration"] },
+        { "number": 20, "text": "Oak Valley: free gardening ________ for kids", "answer": "classes" }
       ]
     }
   ]

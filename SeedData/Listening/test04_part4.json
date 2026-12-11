@@ -1,201 +1,57 @@
 {
-  "test": {
-    "title": "Listening Test 4",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 21,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 4,
-    "title": "Lecture: learning from nature",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test04/part4.mp3"
-  },
+  "test": { "title": "Listening Test 4", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 4, "title": "Lecture: how plants spread their seeds", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test04/part4.mp3" },
   "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "bm_daniel",
-      "lang": "en-gb"
-    },
-    "lec": {
-      "name": "Lecturer",
-      "voice": "bf_isabella",
-      "lang": "en-gb"
-    }
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "lec": { "name": "Lecturer", "voice": "bf_isabella", "lang": "en-gb" }
   },
+  "speed": 1.0,
   "script": [
-    {
-      "narrator": "Part 4. You will hear part of a lecture about biomimicry, the practice of copying designs from nature. First, you have some time to look at questions 31 to 40."
-    },
-    {
-      "pause": 45
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 31 to 40."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "lec",
-      "text": "Good morning. Today's topic is biomimicry, which means solving human problems by copying ideas from nature. Living things have had millions of years of evolution to find efficient designs, and engineers are increasingly turning to them for inspiration."
-    },
-    {
-      "s": "lec",
-      "text": "One of the best-known examples is Velcro. In the nineteen-forties, a Swiss engineer called George de Mestral went for a walk with his dog and noticed that small seeds, called burrs, kept sticking to the animal's fur. Looking at them under a microscope, he saw that they were covered in tiny hooks.",
-      "q": [
-        31
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "It took him around ten years to turn this observation into a product that could be manufactured, partly because it was so hard to make the hooks out of an artificial material.",
-      "q": [
-        32
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "A more recent example comes from Japan. The country's high-speed trains used to make a loud noise, like an explosion, when they came out of tunnels, because of the way they pushed the air in front of them. An engineer who was also a keen bird-watcher realised that the kingfisher dives into water with hardly a splash. So the front of the train was redesigned to copy the shape of the bird's beak.",
-      "q": [
-        33
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "The new trains were not only quieter, but also used about fifteen per cent less electricity.",
-      "q": [
-        34
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Nature can also teach us about buildings. In Zimbabwe, an office and shopping centre called the Eastgate Centre was designed by studying the mounds built by termites. These insects keep the inside of their mounds at a steady temperature by allowing air to flow through a system of tunnels.",
-      "q": [
-        35
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "The building uses a similar system of natural ventilation, and as a result it needs no conventional air conditioning. It uses less than ten per cent of the energy of a similar building of the same size.",
-      "q": [
-        36
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Another source of ideas is the lotus plant. Its leaves stay clean even in muddy water, because their surface is covered in tiny bumps that make water form drops and roll off, carrying the dirt with it. This idea has been used to develop a kind of paint that keeps the outside walls of buildings clean.",
-      "q": [
-        37
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Researchers have also looked closely at sharks. Their skin is covered in tiny scales that make it difficult for small organisms to attach themselves. Surfaces based on this pattern are now being tested in hospitals, where they could reduce the spread of bacteria.",
-      "q": [
-        38
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Of course, biomimicry has its limits. Copying a natural shape is relatively easy, but natural materials are often extremely complex, and they are produced at normal temperatures, without the heat and chemicals that factories rely on. Spider silk, for example, is stronger than steel of the same weight, but no one has yet managed to produce it in large quantities.",
-      "q": [
-        39
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Nevertheless, many scientists believe that the greatest value of biomimicry may lie not in individual products, but in encouraging designers to think about sustainability, and to create things that, like natural systems, produce no waste.",
-      "q": [
-        40
-      ]
-    },
-    {
-      "s": "lec",
-      "text": "Next time, we'll look at some examples in more detail. Thank you."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
-    }
+    { "narrator": "Part 4. You will hear a lecture about the ways in which plants spread their seeds. First, you have some time to look at questions 31 to 40." },
+    { "pause": 45 },
+    { "narrator": "Now listen carefully and answer questions 31 to 40." },
+    { "pause": 1.5 },
+    { "s": "lec", "text": "Good morning, everyone. Today we're going to look at something that most people never think about, but which is absolutely essential to the survival of plants, and that's seed dispersal, or in other words, how plants manage to send their seeds away from where they're growing." },
+    { "s": "lec", "text": "Unlike animals, of course, plants can't move. So why is it so important for their seeds to travel? Well, imagine what would happen if all the seeds from a large tree simply fell to the ground underneath it. The young plants would have to compete with the parent tree for water and nutrients from the soil, but above all, for light. Under the thick leaves of a mature tree, there's very little sunlight, and most of the seedlings would die. So plants have developed some remarkable ways of getting their seeds as far away as possible.", "q": [31] },
+    { "s": "lec", "text": "The first method is to use the wind. You'll all be familiar with the dandelion, the common yellow flower that turns into a white ball of seeds. Each seed has a tiny structure of fine hairs on top, which works just like a parachute, so the seed can float through the air for long distances. Researchers have found that some dandelion seeds can travel more than a hundred kilometres in the right conditions.", "q": [32] },
+    { "s": "lec", "text": "Some trees use the wind in a different way. The seeds of the sycamore tree have a single wing. When they fall from the tree, they spin round and round, like a helicopter, and this slows down their fall, which gives the wind more time to carry them away from the tree.", "q": [33] },
+    { "s": "lec", "text": "The second method uses water. The best-known example is the coconut. Coconut palms often grow right next to the sea, and their fruits drop onto the beach and are carried away by the tide. The seed itself is protected by a thick outer layer of fibre, which is full of air, so the coconut floats. Coconuts have been known to travel thousands of kilometres across the ocean and still grow when they reach land, which is why they're found on islands all over the tropics.", "q": [34] },
+    { "s": "lec", "text": "The third and probably most common method is to use animals. Some seeds simply stick to animals as they pass. The burdock plant, for example, has seeds covered in tiny hooks that catch in the fur of animals, or in people's clothes. In the nineteen-forties, a Swiss engineer noticed these seeds stuck to his dog after a walk, and he studied them under a microscope. This gave him the idea for Velcro, the fastening that's now used on everything from shoes to spacesuits.", "q": [35] },
+    { "s": "lec", "text": "Many other plants surround their seeds with sweet fruit, which is eaten by birds and mammals. The seeds pass through the animal's body and come out in its droppings, often a long way from the parent plant. What's interesting is that many seeds actually grow better after this journey. The acids in the animal's gut soften the hard outer coat of the seed, which makes it easier for the seed to start growing.", "q": [36] },
+    { "s": "lec", "text": "Some plants use much smaller animals. Around eleven thousand species of plant produce seeds with a small, fatty attachment on the outside. This attracts ants, which carry the seeds back to their nests, eat the fatty part, and then throw the seed away on their rubbish heap, which happens to be an excellent place for it to grow.", "q": [37] },
+    { "s": "lec", "text": "And then there are animals that store food for the winter. Squirrels, for example, bury thousands of nuts and acorns in the autumn. They find a lot of them again, but they forget where many of them are, and these grow into new trees. In fact, a large number of oak forests were probably planted by squirrels.", "q": [38] },
+    { "s": "lec", "text": "The last method is the most dramatic, and that's when the plant does the work itself. Plants such as peas and some kinds of geranium keep their seeds in pods. As the pods dry out in the sun, tension builds up, until eventually they suddenly split open and throw the seeds out. The seeds of one tropical tree, known as the dynamite tree, can be thrown more than forty metres.", "q": [39] },
+    { "s": "lec", "text": "To finish, I'd like to mention why all this is a concern for conservationists today. As the climate changes, many plants need to move to cooler areas to survive. But in many parts of the world, natural habitats are being divided up by roads, farms and towns. This is known as habitat fragmentation, and it means that seeds can't reach the places where they would be able to grow, especially when the animals that used to carry them have disappeared.", "q": [40] },
+    { "s": "lec", "text": "In next week's lecture, we'll look at some of the ways scientists are trying to help plants move, including seed banks. Thank you." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers." }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 31,
-      "endNumber": 40,
-      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": 1,
-      "layout": {"title": "Learning from nature", "lines": [{"q": 31}, {"q": 32}, {"q": 33}, {"q": 34}, {"q": 35}, {"q": 36}, {"q": 37}, {"q": 38}, {"q": 39}, {"q": 40}]},
+      "order": 1, "type": "SENTENCE_COMPLETION", "startNumber": 31, "endNumber": 40, "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Seed dispersal",
+        "lines": [
+          { "h": "Why seeds need to travel" }, { "q": 31 },
+          { "h": "Wind" }, { "q": 32 }, { "q": 33 },
+          { "h": "Water" }, { "q": 34 },
+          { "h": "Animals" }, { "q": 35 }, { "q": 36 }, { "q": 37 }, { "q": 38 },
+          { "h": "The plant itself" }, { "q": 39 },
+          { "h": "Conservation" }, { "t": "Plants need to move to cooler areas as the climate changes" }, { "q": 40 }
+        ]
+      },
       "questions": [
-        {
-          "number": 31,
-          "text": "De Mestral saw that burrs were covered in tiny ________",
-          "answer": "hooks"
-        },
-        {
-          "number": 32,
-          "text": "It took about ________ years to develop Velcro as a product",
-          "answer": "10",
-          "acceptedAnswers": [
-            "10",
-            "ten"
-          ]
-        },
-        {
-          "number": 33,
-          "text": "The front of Japanese trains was based on the ________ of a kingfisher",
-          "answer": "beak"
-        },
-        {
-          "number": 34,
-          "text": "The new trains used less ________",
-          "answer": "electricity",
-          "acceptedAnswers": [
-            "electricity",
-            "energy",
-            "power"
-          ]
-        },
-        {
-          "number": 35,
-          "text": "The Eastgate Centre was inspired by mounds built by ________",
-          "answer": "termites"
-        },
-        {
-          "number": 36,
-          "text": "The building has no conventional air ________",
-          "answer": "conditioning"
-        },
-        {
-          "number": 37,
-          "text": "The lotus leaf inspired a ________ that keeps walls clean",
-          "answer": "paint"
-        },
-        {
-          "number": 38,
-          "text": "Surfaces based on shark skin could be used in ________",
-          "answer": "hospitals",
-          "acceptedAnswers": [
-            "hospitals",
-            "hospital"
-          ]
-        },
-        {
-          "number": 39,
-          "text": "Spider silk is stronger than ________ of the same weight",
-          "answer": "steel"
-        },
-        {
-          "number": 40,
-          "text": "Biomimicry may encourage designers to think about ________",
-          "answer": "sustainability"
-        }
+        { "number": 31, "text": "Seedlings under a parent tree would compete especially for ________", "answer": "light", "acceptedAnswers": ["light", "sunlight"] },
+        { "number": 32, "text": "Dandelion seeds have hairs that work like a ________", "answer": "parachute" },
+        { "number": 33, "text": "Sycamore seeds spin like a ________", "answer": "helicopter" },
+        { "number": 34, "text": "Coconuts float because of a thick layer of ________", "answer": "fibre", "acceptedAnswers": ["fibre", "fiber"] },
+        { "number": 35, "text": "Hooks on burdock seeds led to the invention of ________", "answer": "Velcro" },
+        { "number": 36, "text": "Acids in an animal's ________ soften the seed coat", "answer": "gut" },
+        { "number": 37, "text": "A fatty part on some seeds attracts ________", "answer": "ants" },
+        { "number": 38, "text": "Squirrels ________ where many of their nuts are buried", "answer": "forget" },
+        { "number": 39, "text": "Drying pods suddenly ________ open", "answer": "split" },
+        { "number": 40, "text": "Habitat ________ stops seeds reaching new areas", "answer": "fragmentation" }
       ]
     }
   ]

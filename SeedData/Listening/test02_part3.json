@@ -1,354 +1,90 @@
 {
-  "test": {
-    "title": "Listening Test 2",
-    "skill": "Listening",
-    "module": "Academic",
-    "totalMinutes": 21,
-    "totalQuestions": 40
-  },
-  "passage": {
-    "order": 3,
-    "title": "Writing up a river field trip",
-    "estimatedMinutes": 8,
-    "isApproved": true,
-    "audioPath": "/audio/listening/test02/part3.mp3"
-  },
+  "test": { "title": "Listening Test 2", "skill": "Listening", "module": "Academic", "totalMinutes": 33, "totalQuestions": 40 },
+  "passage": { "order": 3, "title": "Planning an experiment on music and memory", "estimatedMinutes": 10, "isApproved": true, "audioPath": "/audio/listening/test02/part3.mp3" },
   "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "bm_daniel",
-      "lang": "en-gb"
-    },
-    "leah": {
-      "name": "Leah",
-      "voice": "bf_emma",
-      "lang": "en-gb"
-    },
-    "ravi": {
-      "name": "Ravi",
-      "voice": "am_michael",
-      "lang": "en-us"
-    }
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "chloe": { "name": "Chloe", "voice": "bf_lily", "lang": "en-gb" },
+    "sanjay": { "name": "Sanjay", "voice": "bm_lewis", "lang": "en-gb" }
   },
+  "speed": 1.0,
   "script": [
-    {
-      "narrator": "Part 3. You will hear two geography students, Leah and Ravi, talking about the report they are writing on a field trip. First, you have some time to look at questions 21 to 25."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 21 to 25."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "leah",
-      "text": "Shall we start by sorting out the introduction, Ravi? I think we need to make the aim of the trip much clearer."
-    },
-    {
-      "s": "ravi",
-      "text": "Agreed. Some people in our group thought we were there to test the water quality, because we took those samples at the end."
-    },
-    {
-      "s": "leah",
-      "text": "But that was just extra. The main point was to measure how fast the river was flowing at different points along its course, and compare them.",
-      "q": [
-        21
-      ]
-    },
-    {
-      "s": "ravi",
-      "text": "Right. We should say that in the first sentence."
-    },
-    {
-      "s": "leah",
-      "text": "And we need to explain what went wrong at the second site."
-    },
-    {
-      "s": "ravi",
-      "text": "Yes. Our equipment was fine there, and the farmer had moved the cows, so we could get to the bank easily. The trouble was that the water was too deep for us to wade in safely, so we had to take measurements from the bridge instead.",
-      "q": [
-        22
-      ]
-    },
-    {
-      "s": "leah",
-      "text": "Exactly. Now, I had a look at Dr Shaw's comments on our draft. She said the photographs were fine, and our references are OK too. What she really wants is more discussion of the errors in our measurements and how they might have affected the results.",
-      "q": [
-        23
-      ]
-    },
-    {
-      "s": "ravi",
-      "text": "That makes sense. Speaking of results, ours were quite different from last year's group, weren't they?"
-    },
-    {
-      "s": "leah",
-      "text": "They were. At first I thought it was because they used different equipment, but it was exactly the same. And they went in the same month as us. I think it's because there'd been heavy rain the week before our visit, so there was much more water in the river.",
-      "q": [
-        24
-      ]
-    },
-    {
-      "s": "ravi",
-      "text": "Yes, that must be it. What did you think was the most interesting thing we found?"
-    },
-    {
-      "s": "leah",
-      "text": "I expected the river to get wider as it went downstream, and it did, but that wasn't surprising. For me, it was how much faster the water moved on the outside of the bends compared with the inside.",
-      "q": [
-        25
-      ]
-    },
-    {
-      "s": "ravi",
-      "text": "Me too. And it explains why the bank is being worn away there."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 26 to 30."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen and answer questions 26 to 30."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "ravi",
-      "text": "So, how shall we divide up the rest of the work?"
-    },
-    {
-      "s": "leah",
-      "text": "Well, you're much better at drawing than me. Could you do the maps of the three sites?"
-    },
-    {
-      "s": "ravi",
-      "text": "Sure, I'll do the maps.",
-      "q": [
-        26
-      ]
-    },
-    {
-      "s": "ravi",
-      "text": "Then you could write the introduction, since you've already got some ideas for it."
-    },
-    {
-      "s": "leah",
-      "text": "Fine, I'll write the introduction.",
-      "q": [
-        27
-      ]
-    },
-    {
-      "s": "leah",
-      "text": "What about the calculations? I'm a bit worried that we made a mistake with the flow speeds."
-    },
-    {
-      "s": "ravi",
-      "text": "I think we should both check them, separately, and then compare. That's the safest way.",
-      "q": [
-        28
-      ]
-    },
-    {
-      "s": "leah",
-      "text": "Good idea. Someone also needs to email Dr Shaw to ask if we can have an extra week."
-    },
-    {
-      "s": "ravi",
-      "text": "Could you do that? You've been in touch with her already."
-    },
-    {
-      "s": "leah",
-      "text": "OK, I'll contact her this afternoon.",
-      "q": [
-        29
-      ]
-    },
-    {
-      "s": "leah",
-      "text": "And the slides for the presentation?"
-    },
-    {
-      "s": "ravi",
-      "text": "Leave them to me. I've made lots of slides for other courses.",
-      "q": [
-        30
-      ]
-    },
-    {
-      "s": "leah",
-      "text": "Great. Thanks, Ravi."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
-    },
-    {
-      "pause": 30
-    }
+    { "narrator": "Part 3. You will hear two psychology students, Chloe and Sanjay, planning an experiment for their research methods course. First, you have some time to look at questions 21 to 24." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 21 to 24." },
+    { "pause": 1.5 },
+    { "s": "sanjay", "text": "Right, Chloe, we need to send our plan to Dr Morris by Friday, so we'd better get the details sorted out today." },
+    { "s": "chloe", "text": "Yes. I'm glad we changed the topic in the end, though. I think this one's much more interesting. When we were going through the list of suggestions Dr Morris gave us, none of them really appealed to me, and the lecture on memory was quite theoretical." },
+    { "s": "sanjay", "text": "Well, it was your idea. You said you always revise with music on, and your sister says it's impossible to concentrate like that." },
+    { "s": "chloe", "text": "That's right. We've argued about it for years, so I wanted to find out who's right. And I suppose everyone in the class has an opinion on it.", "q": [21] },
+    { "s": "sanjay", "text": "Do you remember why we gave up on our first idea, the one about sleep?" },
+    { "s": "chloe", "text": "Because we would have needed people to stay awake all night. It wouldn't have cost anything, and we could easily have found enough volunteers, but any study that affects people's health has to go to the university's ethics committee, and they only meet once a term. We'd have been waiting until March for an answer.", "q": [22] },
+    { "s": "sanjay", "text": "Exactly. Whereas listening to music for a few minutes doesn't need that kind of approval. Now, about the background reading. I found six studies on music and memory. Some of them are quite old, from the nineteen-nineties, but that doesn't really matter." },
+    { "s": "chloe", "text": "And most of them had quite large samples, which is good. What struck me, though, was that they don't agree at all. Half of them found music helps you remember, and the other half found it makes things worse." },
+    { "s": "sanjay", "text": "Yes, I noticed that too. They really contradict each other. That's actually a good argument for doing our study, isn't it? We can say the question still hasn't been answered.", "q": [23] },
+    { "s": "chloe", "text": "Good point. Now, who should take part? I was thinking we could just ask our friends. That would be quick." },
+    { "s": "sanjay", "text": "I'm not sure. Our friends know what we're studying, and they might try extra hard because they want to help us, or they might guess what we're looking for. It would be better to use people who've never met us. We could put up posters in the library.", "q": [24] },
+    { "s": "chloe", "text": "All right. They'll probably all be students, but I don't think we need to worry about having different age groups for a small study like this." },
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 25 to 30." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 25 to 30." },
+    { "pause": 1.5 },
+    { "s": "sanjay", "text": "OK, so let's go through the procedure step by step. When someone arrives, what do we do first?" },
+    { "s": "chloe", "text": "We need to know about their usual study habits, especially whether they normally listen to music. So I think they should fill in a short questionnaire first. Just five or six questions.", "q": [25] },
+    { "s": "sanjay", "text": "Fine. Then they go into the testing room. The psychology department has a couple of quiet rooms we can book. Should we play the music through speakers?" },
+    { "s": "chloe", "text": "The speakers in those rooms aren't very good, and people outside might hear it. I think it's better if each person wears headphones. Then we can be sure everyone hears the music at exactly the same volume.", "q": [26] },
+    { "s": "sanjay", "text": "Good idea. Then we show them the list of thirty words on the computer screen for two minutes, and the music plays at the same time." },
+    { "s": "chloe", "text": "And this is where we have the three groups. What did we decide in the end? Group C has no music at all, and group B hears instrumental music, just piano." },
+    { "s": "sanjay", "text": "And group A hears songs with lyrics. I think that's the most interesting comparison, because some of the studies found that the words in a song are what really distract people, not the music itself.", "q": [27] },
+    { "s": "chloe", "text": "Right. Then, after the two minutes, we don't want them to write the words down straight away, do we? Otherwise they'll just be remembering what's still in their head." },
+    { "s": "sanjay", "text": "No, we need something in between to stop them repeating the words to themselves. Some studies used simple maths questions, but people who are bad at maths get anxious, and that could affect the results. I'd suggest giving them a puzzle to do for five minutes, like a simple word search.", "q": [28] },
+    { "s": "chloe", "text": "That's better. And then they write down as many of the words as they can remember, in any order." },
+    { "s": "sanjay", "text": "Yes. Then we need to record the results. I was going to write them in a notebook, but it'll be much easier to compare the groups if we put everything straight into a spreadsheet. The software can work out the averages for us.", "q": [29] },
+    { "s": "chloe", "text": "Definitely. And the last step is very important. We can't tell people what we're testing at the beginning, or it might change how they behave. But Dr Morris said that at the end, we must explain the purpose of the study to every participant before they leave, and give them the chance to ask questions.", "q": [30] },
+    { "s": "sanjay", "text": "Of course. Right, I think that's everything. Shall I type it up tonight and send it to you to check?" },
+    { "s": "chloe", "text": "Yes, please. Then we can send it to Dr Morris on Thursday." },
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3." },
+    { "pause": 30 }
   ],
   "questionGroups": [
     {
-      "order": 1,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 21,
-      "endNumber": 25,
+      "order": 1, "type": "MULTIPLE_CHOICE", "startNumber": 21, "endNumber": 24,
       "instructions": "Choose the correct letter, A, B or C.",
       "questions": [
-        {
-          "number": 21,
-          "text": "What was the main aim of the field trip?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "to test the quality of the water"
-            },
-            {
-              "key": "B",
-              "text": "to compare the speed of the river at different points"
-            },
-            {
-              "key": "C",
-              "text": "to study flood defences"
-            }
-          ]
-        },
-        {
-          "number": 22,
-          "text": "What problem did the students have at the second site?",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "Some equipment was broken."
-            },
-            {
-              "key": "B",
-              "text": "Animals blocked the way to the river."
-            },
-            {
-              "key": "C",
-              "text": "The water was too deep to stand in."
-            }
-          ]
-        },
-        {
-          "number": 23,
-          "text": "What does Dr Shaw want the students to add to their report?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "more photographs"
-            },
-            {
-              "key": "B",
-              "text": "more discussion of measurement errors"
-            },
-            {
-              "key": "C",
-              "text": "more references"
-            }
-          ]
-        },
-        {
-          "number": 24,
-          "text": "Why were the students' results different from last year's?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "There had been heavy rain."
-            },
-            {
-              "key": "B",
-              "text": "They used different equipment."
-            },
-            {
-              "key": "C",
-              "text": "They went at a different time of year."
-            }
-          ]
-        },
-        {
-          "number": 25,
-          "text": "What did Leah find most interesting?",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "how the river became wider downstream"
-            },
-            {
-              "key": "B",
-              "text": "how much the bank had been worn away"
-            },
-            {
-              "key": "C",
-              "text": "how the water moved faster on the outside of bends"
-            }
-          ]
-        }
+        { "number": 21, "text": "Why did the students choose music and memory as their topic?", "answer": "C",
+          "options": [ { "key": "A", "text": "It was on the list suggested by their tutor." }, { "key": "B", "text": "It was related to a lecture they enjoyed." }, { "key": "C", "text": "It came from a disagreement in Chloe's family." } ] },
+        { "number": 22, "text": "Why did they reject their first idea?", "answer": "B",
+          "options": [ { "key": "A", "text": "It would have been too expensive." }, { "key": "B", "text": "Getting permission would have taken too long." }, { "key": "C", "text": "They could not have found enough volunteers." } ] },
+        { "number": 23, "text": "What do the students say about the previous studies they read?", "answer": "A",
+          "options": [ { "key": "A", "text": "Their findings are inconsistent." }, { "key": "B", "text": "They used too few participants." }, { "key": "C", "text": "They are out of date." } ] },
+        { "number": 24, "text": "The students decide that the participants should be", "answer": "C",
+          "options": [ { "key": "A", "text": "friends of the researchers." }, { "key": "B", "text": "people from a range of age groups." }, { "key": "C", "text": "strangers to the researchers." } ] }
       ]
     },
     {
-      "order": 2,
-      "type": "MATCHING_INFORMATION",
-      "startNumber": 26,
-      "endNumber": 30,
-      "instructions": "Who will do each of the following tasks? Choose the correct letter, A, B or C, next to questions 26–30.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "Leah"
-        },
-        {
-          "key": "B",
-          "text": "Ravi"
-        },
-        {
-          "key": "C",
-          "text": "both Leah and Ravi"
-        }
-      ],
+      "order": 2, "type": "SENTENCE_COMPLETION", "startNumber": 25, "endNumber": 30, "wordLimit": 1,
+      "instructions": "Complete the flow-chart below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Procedure for the experiment",
+        "flow": [
+          "Each participant completes a short {25} about their study habits.",
+          "In a quiet room, the participant puts on {26}.",
+          "A list of 30 words appears on a screen for two minutes while the music plays.",
+          "Group A hears songs with {27}; Group B hears piano music; Group C hears nothing.",
+          "The participant does a {28} for five minutes.",
+          "The participant writes down all the words they can remember.",
+          "The results are entered into a {29}.",
+          "The researchers explain the {30} of the study."
+        ]
+      },
       "questions": [
-        {
-          "number": 26,
-          "text": "draw the maps",
-          "answer": "B"
-        },
-        {
-          "number": 27,
-          "text": "write the introduction",
-          "answer": "A"
-        },
-        {
-          "number": 28,
-          "text": "check the calculations",
-          "answer": "C"
-        },
-        {
-          "number": 29,
-          "text": "contact the tutor",
-          "answer": "A"
-        },
-        {
-          "number": 30,
-          "text": "make the presentation slides",
-          "answer": "B"
-        }
+        { "number": 25, "text": "Each participant completes a short ________", "answer": "questionnaire" },
+        { "number": 26, "text": "The participant puts on ________", "answer": "headphones" },
+        { "number": 27, "text": "Group A hears songs with ________", "answer": "lyrics" },
+        { "number": 28, "text": "The participant does a ________ for five minutes", "answer": "puzzle" },
+        { "number": 29, "text": "The results are entered into a ________", "answer": "spreadsheet" },
+        { "number": 30, "text": "The researchers explain the ________ of the study", "answer": "purpose" }
       ]
     }
   ]
