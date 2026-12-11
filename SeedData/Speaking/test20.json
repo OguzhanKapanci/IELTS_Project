@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 20",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 20",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Olivia",
+    "part1": {
+      "topics": [
+        {
+          "name": "Your home",
+          "intro": "Let's talk about your home. Do you live in a house or an apartment?",
+          "questions": [
+            "Which room in your home do you spend the most time in?",
+            "What would you like to change about your home?",
+            "Have you lived in the same home for a long time?"
+          ]
+        },
+        {
+          "name": "Singing",
+          "intro": "Now let's talk about singing.",
+          "questions": [
+            "Do you like singing? Why or why not?",
+            "Did you learn to sing at school when you were young?",
+            "Do people in your country often sing together, for example at celebrations?",
+            "Would you like to take singing lessons?"
+          ]
+        },
+        {
+          "name": "Taking a nap",
+          "intro": "Let's move on to talk about taking a nap during the day.",
+          "questions": [
+            "Do you ever take a nap during the day?",
+            "How do you feel after a short nap?",
+            "Is it common for people in your country to sleep in the afternoon?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe something you made by hand that you were proud of.",
+      "points": [
+        "what you made",
+        "when and why you made it",
+        "how you made it"
+      ],
+      "ending": "and explain why you were proud of it.",
+      "roundingOff": "Do you still have the thing you made?"
+    },
+    "part3": {
+      "theme": "handmade products and traditional skills",
+      "questions": [
+        "What kinds of things do people in your country still make by hand?",
+        "Why are handmade products often more expensive than factory-made ones?",
+        "Do you think people valued handmade things more fifty years ago than they do today?",
+        "Should schools teach practical skills such as sewing or woodwork? Why or why not?",
+        "Why do some young people today become interested in traditional crafts?",
+        "What can governments do to protect traditional skills from disappearing?",
+        "How has technology changed the way things are designed and made?",
+        "Do you think machines will one day be able to make everything that people can make by hand?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

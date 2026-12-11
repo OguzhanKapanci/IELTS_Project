@@ -1,0 +1,416 @@
+{
+  "test": {
+    "title": "Listening Test 20",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "laura": {
+      "name": "Laura",
+      "voice": "af_heart",
+      "lang": "en-us"
+    },
+    "mark": {
+      "name": "Mark",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 1,
+    "title": "Renting a car for a weekend",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test20/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a woman phoning a car rental company to book a car for a weekend. First, you have some time to look at questions 1 to 7."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 7."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "mark",
+      "text": "Good afternoon, Coastline Car Rental, Mark speaking."
+    },
+    {
+      "s": "laura",
+      "text": "Hi, I'd like to rent a car for a weekend later this month, please."
+    },
+    {
+      "s": "mark",
+      "text": "Sure, I can help you with that. Can I start with your name?"
+    },
+    {
+      "s": "laura",
+      "text": "Laura Fenwick."
+    },
+    {
+      "s": "mark",
+      "text": "Fenwick. Is that F-E-N-W-I-C-K?",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "That's right."
+    },
+    {
+      "s": "mark",
+      "text": "And when would you like to pick the car up?"
+    },
+    {
+      "s": "laura",
+      "text": "On Friday, May the fifteenth. Oh, wait. Sorry, I'm looking at the wrong week. It's Friday the sixteenth.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "Friday the sixteenth, returning on Sunday?"
+    },
+    {
+      "s": "laura",
+      "text": "Yes, Sunday evening."
+    },
+    {
+      "s": "mark",
+      "text": "And which branch would be best for you? We have one at the airport and one next to the train station."
+    },
+    {
+      "s": "laura",
+      "text": "The airport's a bit far for me. I'll get it from the station, please.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "No problem. The station branch is small, but it's very easy to get to, and there's a parking lot right outside if anyone's dropping you off."
+    },
+    {
+      "s": "mark",
+      "text": "OK. And what are you planning to use the car for? It helps me suggest the right size."
+    },
+    {
+      "s": "laura",
+      "text": "My brother and I are going to the mountains to go cycling, so we'll be taking our bikes. Does the car need anything special for that?"
+    },
+    {
+      "s": "mark",
+      "text": "You'll need a rack on the back for two bicycles. We can fit one for you, and it's free if you book it in advance.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "Oh, great. And will my brother be able to drive as well? We'd like to share the driving."
+    },
+    {
+      "s": "mark",
+      "text": "Yes, you can add your brother as a second driver. He'll need to come with you when you collect the car, and bring his license.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "Can I just check how old he is? Drivers under twenty-five have to pay a young driver fee."
+    },
+    {
+      "s": "laura",
+      "text": "He's twenty-eight, so that's fine. He's actually been driving for longer than I have."
+    },
+    {
+      "s": "laura",
+      "text": "Is there an extra charge for that?"
+    },
+    {
+      "s": "mark",
+      "text": "There is. It used to be twelve dollars a day, but it's now eight dollars a day, so sixteen for the weekend.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "That's fine. Is there anything else I need to bring?"
+    },
+    {
+      "s": "mark",
+      "text": "Just your driver's license and a credit card in your own name. We can't accept a debit card for the security deposit, I'm afraid.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 8 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 8 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "laura",
+      "text": "So what kinds of cars do you have available that weekend?"
+    },
+    {
+      "s": "mark",
+      "text": "Let me check. There are three that would work. The cheapest is a compact car, which is thirty-nine dollars a day. It's fine for two people, but it's got quite a small trunk, so you might find it hard to fit your bags in once the bikes are on the back.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "Hmm. What's the next one?"
+    },
+    {
+      "s": "mark",
+      "text": "That's a station wagon. It's a lot bigger inside, and it's our most popular choice for families. The usual price is fifty-five dollars a day, but there's a spring offer at the moment, so it's fifty-two.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "And the third?"
+    },
+    {
+      "s": "mark",
+      "text": "That's an SUV, at sixty-eight dollars a day. It's very comfortable on mountain roads, but it uses a lot more fuel than the other two, so it'll cost you more to run.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "I think the station wagon sounds like the best choice. We'll have plenty of room for our bags."
+    },
+    {
+      "s": "laura",
+      "text": "What about insurance? Is that included in the price?"
+    },
+    {
+      "s": "mark",
+      "text": "Basic insurance is included in all our prices. You can pay extra to reduce the amount you'd have to pay if the car was damaged, but a lot of people find their credit card already covers that, so it's worth checking before you come in."
+    },
+    {
+      "s": "laura",
+      "text": "I'll check, thanks. And is there a limit on how far we can drive? The mountains are quite a long way."
+    },
+    {
+      "s": "mark",
+      "text": "No, all our weekend rentals have unlimited mileage. Just bring the car back with a full tank. Otherwise we charge for the fuel, and our price is quite a bit higher than at the gas station."
+    },
+    {
+      "s": "mark",
+      "text": "Good choice. So that's a station wagon from the station branch, Friday the sixteenth to Sunday the eighteenth, with a bike rack and a second driver."
+    },
+    {
+      "s": "laura",
+      "text": "Perfect. What time does the branch open on Friday?"
+    },
+    {
+      "s": "mark",
+      "text": "We open at seven thirty, and you'll need to return the car by eight p.m. on Sunday. If you're going to be late, just give us a call."
+    },
+    {
+      "s": "laura",
+      "text": "Great. Thank you very much."
+    },
+    {
+      "s": "mark",
+      "text": "You're welcome. I'll email you a confirmation in the next few minutes."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 7,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Coastline Car Rental: booking",
+        "lines": [
+          {
+            "h": "Customer"
+          },
+          {
+            "q": 1
+          },
+          {
+            "h": "Rental details"
+          },
+          {
+            "q": 2
+          },
+          {
+            "t": "return: Sunday evening"
+          },
+          {
+            "q": 3
+          },
+          {
+            "h": "Extras"
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "q": 6
+          },
+          {
+            "q": 7
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Name: Laura ________",
+          "answer": "Fenwick"
+        },
+        {
+          "number": 2,
+          "text": "Pick-up: Friday, May ________",
+          "answer": "16",
+          "acceptedAnswers": [
+            "16",
+            "16th",
+            "sixteenth"
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Branch: next to the train ________",
+          "answer": "station"
+        },
+        {
+          "number": 4,
+          "text": "Needs a ________ for two bicycles",
+          "answer": "rack",
+          "acceptedAnswers": [
+            "rack",
+            "bike rack"
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Second driver: her ________",
+          "answer": "brother"
+        },
+        {
+          "number": 6,
+          "text": "Cost of second driver: $________ per day",
+          "answer": "8",
+          "acceptedAnswers": [
+            "8",
+            "eight"
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Bring: driver's license and a ________ card",
+          "answer": "credit"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 8,
+      "endNumber": 10,
+      "wordLimit": 1,
+      "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Cars available",
+        "table": {
+          "columns": [
+            "Car",
+            "Price per day",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Compact",
+              "$39",
+              "small {8}"
+            ],
+            [
+              "Station wagon",
+              "${9}",
+              "most popular with families"
+            ],
+            [
+              "SUV",
+              "$68",
+              "uses more {10}"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 8,
+          "text": "Compact: has a small ________",
+          "answer": "trunk"
+        },
+        {
+          "number": 9,
+          "text": "Station wagon: $________ per day",
+          "answer": "52",
+          "acceptedAnswers": [
+            "52",
+            "fifty-two"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "SUV: uses more ________",
+          "answer": "fuel"
+        }
+      ]
+    }
+  ]
+}

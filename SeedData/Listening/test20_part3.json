@@ -1,0 +1,393 @@
+{
+  "test": {
+    "title": "Listening Test 20",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "hannah": {
+      "name": "Hannah",
+      "voice": "af_bella",
+      "lang": "en-us"
+    },
+    "luis": {
+      "name": "Luis",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 3,
+    "title": "Evaluating a field trip to a wind farm",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test20/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two engineering students, Hannah and Luis, discussing a field trip to a wind farm. First, you have some time to look at questions 21 to 27."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 27."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "hannah",
+      "text": "Hi, Luis. Have you got a few minutes to talk about the wind farm trip? We need to send our evaluation to Dr. Patel by Friday."
+    },
+    {
+      "s": "luis",
+      "text": "Sure. I've got my notes here, I wrote quite a lot down on the coach on the way back. Shall we start with what we found most useful?"
+    },
+    {
+      "s": "hannah",
+      "text": "OK. For me, the best part was definitely talking to the engineers. They were really open about the problems they have with maintenance, and you'd never get that from a textbook."
+    },
+    {
+      "s": "luis",
+      "text": "I agree. And the tour of the control room was fascinating. Seeing how they monitor every turbine from one screen really helped me understand how the whole system works.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Yes, it did. The introductory video was a bit basic, though, wasn't it? We'd already covered all of it in lectures."
+    },
+    {
+      "s": "luis",
+      "text": "True. And I was disappointed we couldn't go up inside one of the turbines, but I can understand why not. The visitor center was fine, but we didn't learn much there."
+    },
+    {
+      "s": "hannah",
+      "text": "So for the most useful parts, we'll say the engineers and the control room."
+    },
+    {
+      "s": "luis",
+      "text": "Yes. And maybe we could add a sentence suggesting that the video should be replaced with something more advanced for engineering students."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 23 to 27."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 23 to 27."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "hannah",
+      "text": "Dr. Patel also asked us to comment on any problems with the trip. Let's go through it in order. First, the coach journey."
+    },
+    {
+      "s": "luis",
+      "text": "Well, the journey itself was fine. It wasn't too long, and the coach was comfortable. But we left forty minutes late because the driver went to the wrong building.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "That's right. And then the safety briefing when we arrived."
+    },
+    {
+      "s": "luis",
+      "text": "It was important, of course, but it went on for almost an hour. Most of it could have been covered in fifteen minutes.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Yes, I think that should be mentioned. What about lunch?"
+    },
+    {
+      "s": "luis",
+      "text": "The food in the café was good, but it really wasn't cheap. Ten dollars for a sandwich! A lot of students just didn't eat anything. Next time they should tell people to bring their own.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Definitely. Then there was the noise measurement activity. I thought that was a great idea, actually, measuring the sound at different distances from a turbine."
+    },
+    {
+      "s": "luis",
+      "text": "So did I. The problem was there were only four sound meters for thirty students, so most of us spent the time standing around waiting. Luckily the weather was good, at least.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Yes, we were lucky with that. And finally, the worksheet."
+    },
+    {
+      "s": "luis",
+      "text": "Hmm. It was a sensible length, but some of the questions were really confusing. Nobody could work out what the third question was actually asking us to calculate.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "I had the same problem. OK, so that's the problems section done."
+    },
+    {
+      "s": "luis",
+      "text": "Actually, could we suggest that a student from this year checks the worksheet before next year's trip? We'd notice things like that straight away."
+    },
+    {
+      "s": "hannah",
+      "text": "That's a good idea. I'll add it at the end."
+    },
+    {
+      "s": "luis",
+      "text": "Now, recommendations for next year's trip. I don't think they need to change the site, it was perfect for the course. Do you think the time of year matters?"
+    },
+    {
+      "s": "hannah",
+      "text": "Not really. Dr. Patel said the wind is usually stronger in winter, but the turbines work all year round, so we'd see the same things whenever we went. The main thing, I think, is that the groups were too large. If the class were split into two smaller groups going on different days, everyone would get a chance to use the equipment and ask questions.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "luis",
+      "text": "Good idea. Let's recommend that."
+    },
+    {
+      "s": "hannah",
+      "text": "Did the trip change your views about wind power at all?"
+    },
+    {
+      "s": "luis",
+      "text": "Actually, yes. I'd always believed turbines were really noisy, because that's the main thing people complain about. But when we measured it, even standing a few hundred meters away, the sound was no louder than a normal conversation. The cost of building them was about what I'd expected, though.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "For me it was the size. You know they're big, but standing right next to one, I couldn't believe how tall it was. Anyway, shall I write up a first draft tonight?"
+    },
+    {
+      "s": "luis",
+      "text": "That would be great. Then I'll check it tomorrow, and we can email it to Dr. Patel together on Thursday.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Perfect."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 21,
+      "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "talking to the engineers"
+        },
+        {
+          "key": "B",
+          "text": "going inside a turbine"
+        },
+        {
+          "key": "C",
+          "text": "the tour of the control room"
+        },
+        {
+          "key": "D",
+          "text": "the introductory video"
+        },
+        {
+          "key": "E",
+          "text": "the visit to the visitor center"
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "text": "Which TWO parts of the trip do the students agree were most useful?",
+          "answer": "A"
+        },
+        {
+          "number": 22,
+          "text": "Which TWO parts of the trip do the students agree were most useful?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 23,
+      "endNumber": 27,
+      "instructions": "What problem do the students mention with each of the following parts of the trip? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 23–27.",
+      "layout": {
+        "boxTitle": "Problems",
+        "title": "Parts of the trip"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It took too much time."
+        },
+        {
+          "key": "B",
+          "text": "It started late."
+        },
+        {
+          "key": "C",
+          "text": "There was not enough equipment."
+        },
+        {
+          "key": "D",
+          "text": "Some instructions were unclear."
+        },
+        {
+          "key": "E",
+          "text": "It was too expensive."
+        },
+        {
+          "key": "F",
+          "text": "It was cancelled."
+        },
+        {
+          "key": "G",
+          "text": "It was affected by the weather."
+        }
+      ],
+      "questions": [
+        {
+          "number": 23,
+          "text": "the coach journey",
+          "answer": "B"
+        },
+        {
+          "number": 24,
+          "text": "the safety briefing",
+          "answer": "A"
+        },
+        {
+          "number": 25,
+          "text": "lunch",
+          "answer": "E"
+        },
+        {
+          "number": 26,
+          "text": "the noise measurement activity",
+          "answer": "C"
+        },
+        {
+          "number": 27,
+          "text": "the worksheet",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 28,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 28,
+          "text": "What do the students recommend for next year's trip?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "visiting at a different time of year"
+            },
+            {
+              "key": "B",
+              "text": "dividing the class into smaller groups"
+            },
+            {
+              "key": "C",
+              "text": "going to a different wind farm"
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "What did the trip change Luis's opinion about?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "the noise made by turbines"
+            },
+            {
+              "key": "B",
+              "text": "the cost of building turbines"
+            },
+            {
+              "key": "C",
+              "text": "the amount of electricity turbines produce"
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "When will the students send their evaluation to Dr. Patel?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "tonight"
+            },
+            {
+              "key": "B",
+              "text": "tomorrow"
+            },
+            {
+              "key": "C",
+              "text": "on Thursday"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

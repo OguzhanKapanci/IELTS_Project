@@ -1,0 +1,232 @@
+{
+  "test": {
+    "title": "Academic Reading Test 20",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "Rethinking the Lawn",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "For more than two centuries, a smooth green lawn has been one of the most recognisable symbols of a well-maintained home. The idea originated among the wealthy landowners of eighteenth-century England, whose estates featured extensive stretches of closely cut grass designed to demonstrate that the owner could afford to maintain land that produced nothing of economic value. Before the invention of the lawnmower, such lawns had to be cut by teams of labourers using long-handled blades, or kept short by grazing sheep, which made them a luxury beyond the means of most households. Today lawns cover an extraordinary area: in the United States alone, one widely quoted estimate suggests that they occupy more land than any single irrigated agricultural crop."
+      },
+      {
+        "label": "B",
+        "text": "The spread of the lawn beyond the very wealthy depended on technological progress. The first lawnmower was patented in 1830 by Edwin Budding, an English engineer who is said to have based his design on a machine used for trimming the surface of cloth in textile mills. Budding's machine was initially marketed to the owners of country estates and sporting facilities, who could employ gardeners to operate it. Early mowers were cumbersome and difficult to push, but they improved steadily, and by the end of the nineteenth century they were being sold in considerable numbers to middle-class households. In the decades after the Second World War, the rapid growth of suburbs in North America, Europe and Australia, with each house surrounded by its own front and back garden, turned the lawn into an almost universal characteristic of suburban family life. Petrol-powered mowers, which became widely available during the same period, made the weekly task of cutting the grass considerably quicker."
+      },
+      {
+        "label": "C",
+        "text": "In recent years, however, ecologists have begun to question seriously whether the traditional lawn deserves its place. A lawn consisting of a single grass species, cut short every week, offers remarkably little to wildlife. As one ecologist has put it, for most insects such a lawn is little more than 'a green desert'. It provides virtually no flowers for bees, butterflies and other insects that feed on nectar, and the few insects that live in short grass are of limited nutritional value to the birds that depend on them for food. In many regions, keeping a lawn green throughout the summer also requires substantial quantities of water, and in some cities in the dry western United States, watering gardens accounts for more than half of household water consumption. Fertilisers and pesticides applied to lawns can also be washed into rivers, where they damage fish populations and other aquatic organisms."
+      },
+      {
+        "label": "D",
+        "text": "One straightforward alternative is to mow less frequently. In 2019 the British conservation charity Plantlife launched a campaign called No Mow May, encouraging householders to leave their lawns uncut for the entire month. Participants were then invited to count the flowering plants that appeared. The results astonished many participants: lawns that had seemed to contain nothing but grass turned out to hold dozens of species, including daisies, clover and dandelions, whose seeds had been waiting in the soil. The charity calculated that lawns cut once a month, rather than every week, produced the greatest number of flowers, because the low-growing plants close to the ground were not overshadowed by taller grasses."
+      },
+      {
+        "label": "E",
+        "text": "Other enthusiasts have gone further, replacing part or all of their lawn with a meadow of tall grasses and wildflowers, cut only once or twice a year. Such meadows can support a remarkable range of insects, and they need no fertiliser at all; in fact, wildflowers tend to grow best in poor soil, where vigorous grasses cannot dominate them. Creating a meadow is not quite as straightforward as it sounds, however. If seeds are simply scattered on an existing lawn, the young plants are usually overwhelmed by the grass, so the soil often needs to be prepared carefully first. Some gardeners also sow a plant called yellow rattle, which feeds on the roots of grasses and weakens them, allowing flowers to become established. Specialists generally advise that a new meadow may take three or four years to reach its full diversity."
+      },
+      {
+        "label": "F",
+        "text": "Not everyone welcomes these developments. Some homeowners regard long grass as a sign of laziness, and in a number of towns, local regulations still require front gardens to be kept tidy, with fines for those who allow grass to grow beyond a certain height. Neighbours may complain that uncut lawns attract pests such as ticks and rats, although the scientific evidence for this is inconclusive. Councils that have reduced mowing in parks and along roadsides have occasionally faced objections from residents, and several have responded by cutting a neat strip along the edge of the longer grass, which shows that the area is being managed deliberately rather than neglected."
+      },
+      {
+        "label": "G",
+        "text": "Supporters of wilder lawns argue that attitudes are already changing considerably. They emphasise that individual gardens may be small, but taken together they form a vast network of green space linking parks, nature reserves and the surrounding countryside. If even a fraction of this area were managed with biodiversity in mind, the effect on insect populations could be significant. Some local authorities have already begun to sow wildflowers along roadsides and in public parks, partly to support insects and partly to make these neglected spaces more attractive to residents. At the same time, few commentators suggest that lawns should disappear entirely. Short grass remains the most practical surface for children's games, picnics and many sports, and most specialists recommend a compromise: keeping some areas short for everyday use while allowing others to grow."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 14,
+      "endNumber": 18,
+      "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. NB You may use any letter more than once.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "A"
+        },
+        {
+          "key": "B",
+          "text": "B"
+        },
+        {
+          "key": "C",
+          "text": "C"
+        },
+        {
+          "key": "D",
+          "text": "D"
+        },
+        {
+          "key": "E",
+          "text": "E"
+        },
+        {
+          "key": "F",
+          "text": "F"
+        },
+        {
+          "key": "G",
+          "text": "G"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "the origin of a machine used to cut grass",
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "text": "an example of a rule that may lead to householders being punished",
+          "answer": "F"
+        },
+        {
+          "number": 16,
+          "text": "a reason why some flowering plants grow well in poor soil",
+          "answer": "E"
+        },
+        {
+          "number": 17,
+          "text": "a comparison between the area of lawns and farmland",
+          "answer": "A"
+        },
+        {
+          "number": 18,
+          "text": "a way of showing that long grass has not been left by accident",
+          "answer": "F"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 19,
+      "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "They provide little food for insects."
+        },
+        {
+          "key": "B",
+          "text": "They increase the risk of flooding."
+        },
+        {
+          "key": "C",
+          "text": "They use large amounts of water."
+        },
+        {
+          "key": "D",
+          "text": "They are expensive to look after."
+        },
+        {
+          "key": "E",
+          "text": "They encourage the spread of weeds."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 19,
+          "text": "Which TWO problems with traditional lawns are mentioned in the passage?",
+          "answer": "A"
+        },
+        {
+          "number": 20,
+          "text": "Which TWO problems with traditional lawns are mentioned in the passage?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 21,
+      "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Bees visited lawns more often than in previous years."
+        },
+        {
+          "key": "B",
+          "text": "Most participants continued the campaign in later years."
+        },
+        {
+          "key": "C",
+          "text": "Dandelions spread from lawns into nearby gardens."
+        },
+        {
+          "key": "D",
+          "text": "Lawns contained more plant species than people expected."
+        },
+        {
+          "key": "E",
+          "text": "Cutting lawns once a month produced the most flowers."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 21,
+          "text": "Which TWO findings of the No Mow May campaign are mentioned in the passage?",
+          "answer": "D"
+        },
+        {
+          "number": 22,
+          "text": "Which TWO findings of the No Mow May campaign are mentioned in the passage?",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 23,
+      "endNumber": 26,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 23,
+          "text": "Wildflower meadows are cut only once or twice a year and need no ________.",
+          "answer": "fertiliser",
+          "acceptedAnswers": [
+            "fertiliser",
+            "fertilizer"
+          ]
+        },
+        {
+          "number": 24,
+          "text": "Seeds scattered on an existing lawn are usually overwhelmed by the ________, ...",
+          "answer": "grass"
+        },
+        {
+          "number": 25,
+          "text": "... so the ________ should be prepared carefully first.",
+          "answer": "soil"
+        },
+        {
+          "number": 26,
+          "text": "A plant called yellow rattle weakens grasses by feeding on their ________.",
+          "answer": "roots"
+        }
+      ]
+    }
+  ]
+}

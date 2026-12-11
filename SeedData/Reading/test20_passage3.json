@@ -1,0 +1,263 @@
+{
+  "test": {
+    "title": "Academic Reading Test 20",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Does Praise Help Children Learn?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Few pieces of advice are given to parents and teachers as frequently as the instruction to praise children. Praise, it is widely assumed, builds confidence, and confident children learn more readily. There is some truth in this, but over the past three decades psychologists have discovered that the matter is considerably more complicated than it first appears. The effect of praise depends heavily on what is praised, how it is expressed and to whom it is given, and certain kinds of praise appear to be counterproductive."
+      },
+      {
+        "label": "",
+        "text": "The enthusiasm for praise owes a good deal to the self-esteem movement, which became influential in the United States in the 1970s and 1980s. Its advocates argued that numerous social problems, from poor academic performance to crime, could be traced to people's low opinion of themselves, and that raising children's self-esteem would therefore improve both their behaviour and their achievement. Schools introduced programmes designed to make pupils feel good about themselves, and in some cases teachers were instructed to avoid criticism altogether. When researchers subsequently reviewed the evidence, however, they found that high self-esteem was much more likely to be a consequence of success than a cause of it. Children who performed well academically tended to feel positive about themselves, but making children feel good did little to improve their results."
+      },
+      {
+        "label": "",
+        "text": "The most influential research on praise itself was carried out by the psychologists Claudia Mueller and Carol Dweck in the late 1990s. In a series of experiments, children aged around ten were given a set of relatively straightforward puzzles and then praised in one of two ways. Some were told that they must be very clever; others were told that they must have worked very hard. The children were then offered a choice between a more demanding set of puzzles, from which they could learn something new, and an easier set, on which they were certain to do well. Most of those praised for their intelligence chose the easy puzzles, while a large majority of those praised for their effort chose the more challenging ones."
+      },
+      {
+        "label": "",
+        "text": "The differences became more pronounced when all the children were subsequently given puzzles that were too difficult for them to solve. Those who had been praised for intelligence enjoyed the task less, abandoned it more quickly and, on a final set of easier puzzles, performed worse than they had at the start. Many of them also exaggerated their scores when asked to report them to other children. Dweck's explanation was that praising ability teaches children that intelligence is fixed: if success shows that they are clever, then failure must show that they are not, and so they avoid situations in which they might fail. Praising effort, by contrast, encourages the belief that ability can be developed through practice, an attitude which Dweck later called a 'growth mindset'."
+      },
+      {
+        "label": "",
+        "text": "These findings were enormously influential. Books and training courses for teachers disseminated the message internationally, and in many schools, posters urging pupils to develop a growth mindset appeared on classroom walls. Yet the results of attempts to change children's beliefs on a large scale have been less impressive than the original studies suggested. Several large-scale trials have found that brief growth-mindset programmes produce, on average, only small improvements in school grades, and some have found no measurable effect at all. Dweck herself has expressed concern that her ideas have often been applied superficially, for example by teachers who praise effort even when a child's approach is evidently unsuccessful."
+      },
+      {
+        "label": "",
+        "text": "I would argue that this last point is the most important. Praise for effort is not helpful in itself; what matters is whether it directs children's attention to the processes that lead to improvement. Telling a child who has struggled for an hour without making noticeable progress that they have 'worked really hard' may inadvertently teach them that effort is all that counts. Considerably more valuable is feedback that identifies what the child did well and what they might try next, such as a different strategy, a closer reading of the question or a request for assistance. In this sense, the best praise is hardly praise at all, but information."
+      },
+      {
+        "label": "",
+        "text": "It is also worth remembering that praise is not perceived in the same way by every child. Research by Eddie Brummelman and his colleagues in the Netherlands has found that inflated praise, such as telling a child that an ordinary drawing is 'incredibly beautiful', can make children with low self-esteem less willing to take on challenges, perhaps because they feel obliged to live up to an unrealistic standard. Older children, too, may interpret praise for an undemanding task as an indication that the adult has a low opinion of their ability. Teachers who praise frequently and indiscriminately therefore risk making their praise meaningless."
+      },
+      {
+        "label": "",
+        "text": "None of this means that adults should stop praising children. Warmth and encouragement matter, and children who never hear an appreciative word about their work are unlikely to thrive. Nevertheless, the research does suggest that praise is most effective when it is sincere, specific and connected to something the child can control. The aim is not to make children feel clever, but to help them become better learners, which is a fundamentally different objective."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "What does the writer say about the self-esteem movement?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It led most schools to stop criticising pupils' work."
+            },
+            {
+              "key": "B",
+              "text": "Its main claim was not supported by later research."
+            },
+            {
+              "key": "C",
+              "text": "It began as a response to rising levels of crime."
+            },
+            {
+              "key": "D",
+              "text": "It was more popular among parents than teachers."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "In Mueller and Dweck's experiments, children who were praised for their intelligence",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "solved the first set of puzzles more quickly."
+            },
+            {
+              "key": "B",
+              "text": "asked to be given more difficult puzzles."
+            },
+            {
+              "key": "C",
+              "text": "were more likely to choose the easier puzzles."
+            },
+            {
+              "key": "D",
+              "text": "were older than the children praised for effort."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "According to Dweck, praising children's ability",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "makes them more competitive with other children."
+            },
+            {
+              "key": "B",
+              "text": "leads them to avoid situations where they might fail."
+            },
+            {
+              "key": "C",
+              "text": "has no lasting effect on their behaviour."
+            },
+            {
+              "key": "D",
+              "text": "is more effective with younger children."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What does the writer say about large-scale growth-mindset programmes?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Their effects have been smaller than expected."
+            },
+            {
+              "key": "B",
+              "text": "They have been popular with pupils."
+            },
+            {
+              "key": "C",
+              "text": "They work best when they last a long time."
+            },
+            {
+              "key": "D",
+              "text": "Teachers have generally refused to use them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 31,
+      "endNumber": 36,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 31,
+          "text": "The original praise experiments involved too few children to be reliable.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 32,
+          "text": "Dweck's ideas have sometimes been applied in the wrong way.",
+          "answer": "YES"
+        },
+        {
+          "number": 33,
+          "text": "Praising children's effort is always helpful.",
+          "answer": "NO"
+        },
+        {
+          "number": 34,
+          "text": "Advice about what to try next is more valuable than general praise.",
+          "answer": "YES"
+        },
+        {
+          "number": 35,
+          "text": "Inflated praise is more common in the Netherlands than in other countries.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 36,
+          "text": "Adults should praise children as little as possible.",
+          "answer": "NO"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 37,
+      "endNumber": 40,
+      "instructions": "Complete the summary using the list of words and phrases, A–H, below. Write the correct letter, A–H.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "challenges"
+        },
+        {
+          "key": "B",
+          "text": "developed"
+        },
+        {
+          "key": "C",
+          "text": "information"
+        },
+        {
+          "key": "D",
+          "text": "inflated praise"
+        },
+        {
+          "key": "E",
+          "text": "punishment"
+        },
+        {
+          "key": "F",
+          "text": "fixed"
+        },
+        {
+          "key": "G",
+          "text": "confidence"
+        },
+        {
+          "key": "H",
+          "text": "competition"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 37,
+          "text": "Mueller and Dweck found that children praised for being clever tended to avoid ________ ...",
+          "answer": "A"
+        },
+        {
+          "number": 38,
+          "text": "... while praising effort helps children to see ability as something that can be ________.",
+          "answer": "B"
+        },
+        {
+          "number": 39,
+          "text": "The writer argues that the most useful feedback gives children ________ about how to improve.",
+          "answer": "C"
+        },
+        {
+          "number": 40,
+          "text": "Brummelman's research suggests that ________ may discourage children with low self-esteem.",
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}

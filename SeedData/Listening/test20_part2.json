@@ -1,0 +1,316 @@
+{
+  "test": {
+    "title": "Listening Test 20",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "man": {
+      "name": "Ben",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 2,
+    "title": "Changes at Riverside Shopping Center",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test20/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear the manager of a shopping center talking to local residents about changes to the center. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "man",
+      "text": "Good evening, everyone, and thank you for coming. I'm Ben Torres, the manager of Riverside Shopping Center, and tonight I'd like to tell you about the changes we've been making over the past year, and what's still to come. The work has taken a little longer than we hoped, mainly because we kept the center open throughout, so I'd like to thank you all for your patience with the noise and the dust."
+    },
+    {
+      "s": "man",
+      "text": "Let me begin by explaining why we decided to redevelop the center. It isn't because of new owners; the center has belonged to the same company for twenty years. And it isn't really about the age of the building, either. The simple truth is that, like shopping centers all over the country, we've been losing visitors as more and more people shop online. So we had to give people new reasons to come here.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "man",
+      "text": "That's why the number of shops has gone down from about ninety to sixty-five. We haven't lost those spaces; we've combined some of the smaller units to make room for leisure activities, which I'll come to in a moment.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "man",
+      "text": "We've also tried hard to keep a good mix of shops. The supermarket, the pharmacy and the post office are all staying, because we know those are the places that many residents, and older residents in particular, rely on every week."
+    },
+    {
+      "s": "man",
+      "text": "One of the things I'm most excited about is the new roof garden. Some people assumed it would be a place for concerts and events, but it's actually a working garden. It's already producing vegetables and herbs, which are used by the cafés downstairs.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "man",
+      "text": "We've also been looking hard at our energy use. We did consider collecting rainwater, and we may still do that, and we're not going to switch off the escalators, because people with heavy bags really rely on them. But we have just finished installing solar panels across the whole of the roof, apart from the garden, and those will provide about a third of our electricity. The panels were paid for partly by a grant from the state government, which was very welcome.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "man",
+      "text": "Now let me tell you about some of the individual places in the center. First, the food court. A lot of you told us there were never enough tables at lunchtime, so we've made it larger. It now has room for three hundred people, which is almost double what it had before.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "s": "man",
+      "text": "The cinema is very popular, but it hasn't been modernized for a long time, so it'll be closing temporarily in September for about six weeks while new seats and screens are put in. We're sorry about that, but it'll be worth the wait.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "man",
+      "text": "The children's play area used to charge three dollars per child. Parents told us that was putting them off, so from this month it's now free to use, although children under eight must be with an adult at all times.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "man",
+      "text": "The library used to be on the top floor, which was a bit hidden away. It's now moved to the ground floor, right next to the main entrance, and the city council, which runs it, tells us the number of visitors has already gone up.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "man",
+      "text": "Next, the gym. It's run by a private company, so we don't set its prices, but we've agreed with them that anyone who lives in the local area will get a discount of twenty percent on membership. You just need to bring proof of your address.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "man",
+      "text": "And finally, the parking garage. The number of spaces hasn't changed, and opening hours are the same as before, but drivers coming from the river side were having to wait a long time to get in. So we've built a new entrance on Mill Road, which should make a big difference at busy times.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "man",
+      "text": "Before I finish, there'll be an opening celebration for the roof garden on the twelfth of June, with free tours every hour, so please do come along and bring your families. OK, I think that's everything. I'd be very happy to answer any questions you have."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "layout": {
+        "title": "Riverside Shopping Center"
+      },
+      "questions": [
+        {
+          "number": 11,
+          "text": "Why was the shopping center redeveloped?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It had been bought by new owners."
+            },
+            {
+              "key": "B",
+              "text": "The building had become too old."
+            },
+            {
+              "key": "C",
+              "text": "Fewer people had been visiting it."
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "What has happened to the number of shops?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has been reduced to make space for leisure."
+            },
+            {
+              "key": "B",
+              "text": "It has stayed the same."
+            },
+            {
+              "key": "C",
+              "text": "It has increased slightly."
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "What is the new roof garden used for?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "holding concerts and events"
+            },
+            {
+              "key": "B",
+              "text": "growing food for the cafés"
+            },
+            {
+              "key": "C",
+              "text": "teaching children about plants"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "How has the center reduced its energy use?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "by collecting rainwater"
+            },
+            {
+              "key": "B",
+              "text": "by turning off the escalators"
+            },
+            {
+              "key": "C",
+              "text": "by installing solar panels"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 15,
+      "endNumber": 20,
+      "instructions": "What does the speaker say about each of the following places in the shopping center? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
+      "layout": {
+        "boxTitle": "Changes",
+        "title": "Places in the center"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "now has longer opening hours"
+        },
+        {
+          "key": "B",
+          "text": "has moved to a different floor"
+        },
+        {
+          "key": "C",
+          "text": "will close for a short period"
+        },
+        {
+          "key": "D",
+          "text": "offers a discount to local residents"
+        },
+        {
+          "key": "E",
+          "text": "is now free to use"
+        },
+        {
+          "key": "F",
+          "text": "is run by volunteers"
+        },
+        {
+          "key": "G",
+          "text": "has been made bigger"
+        },
+        {
+          "key": "H",
+          "text": "has a new entrance"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "text": "food court",
+          "answer": "G"
+        },
+        {
+          "number": 16,
+          "text": "cinema",
+          "answer": "C"
+        },
+        {
+          "number": 17,
+          "text": "children's play area",
+          "answer": "E"
+        },
+        {
+          "number": 18,
+          "text": "library",
+          "answer": "B"
+        },
+        {
+          "number": 19,
+          "text": "gym",
+          "answer": "D"
+        },
+        {
+          "number": 20,
+          "text": "parking garage",
+          "answer": "H"
+        }
+      ]
+    }
+  ]
+}

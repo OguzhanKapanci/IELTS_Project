@@ -1,0 +1,59 @@
+{
+  "test": {
+    "title": "Writing Test 19",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The pie charts below show the main reasons why adults in one country took part in sport or exercise in 2005 and 2025.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "pie",
+      "title": "Main reason for taking part in sport or exercise",
+      "yLabel": "% of adults who exercise",
+      "categories": [
+        "To lose weight",
+        "To stay healthy",
+        "To reduce stress",
+        "To meet friends",
+        "Competition"
+      ],
+      "series": [
+        {
+          "name": "2005",
+          "values": [
+            34,
+            29,
+            9,
+            16,
+            12
+          ]
+        },
+        {
+          "name": "2025",
+          "values": [
+            18,
+            36,
+            27,
+            12,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

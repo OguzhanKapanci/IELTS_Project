@@ -1,0 +1,194 @@
+{
+  "test": {
+    "title": "Academic Reading Test 19",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Going Up: The Story of the Lift",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "For most of recorded history, residential and commercial buildings of more than five or six storeys were rare, and the explanation was not simply a matter of engineering. Walls could certainly be built higher, as the magnificent cathedrals of medieval Europe demonstrated, but few occupants were willing to climb dozens of stairs repeatedly every day. In most cities the upper floors of a building were consequently the least desirable, and rooms near the top were usually rented to domestic servants, impoverished students and others who could not afford anything better. The innovation that eventually transformed this pattern was not a new construction material but a safe and dependable method of transporting people vertically: the passenger lift, or elevator, as it is known in North America."
+      },
+      {
+        "label": "",
+        "text": "Mechanical devices for raising heavy loads have an extremely long history. The Roman architect Vitruvius described a lifting platform operated by ropes and pulleys, and he credited the Greek mathematician Archimedes with building one in about 236 BC. In the Colosseum in Rome, wild animals were raised from cages beneath the arena floor by teams of workers turning large wooden wheels. Comparable machines were employed for centuries in mines, warehouses and monasteries. One of the more remarkable examples was built in 1743 at the palace of Versailles for King Louis XV, who wanted to visit a private apartment on an upper floor without being noticed by his courtiers. His so-called 'flying chair' was moved up and down by servants pulling on ropes inside the walls, and it was balanced by heavy weights so that comparatively little effort was required."
+      },
+      {
+        "label": "",
+        "text": "These early lifts shared a fundamental weakness: if the rope broke, the platform simply fell. This risk was considered acceptable for merchandise, but it made the idea of regularly carrying passengers extremely dangerous. The difficulty was eventually overcome by an American mechanic, Elisha Otis, who in 1852 was working in a bed factory in New York State. Asked to design a hoist capable of carrying heavy machinery to an upper floor, he incorporated a powerful spring attached to the top of the platform. As long as the rope was under tension, the spring was held back, but if the rope suddenly went slack, the spring forced two metal arms outwards into toothed rails fixed to the sides of the shaft, stopping the platform almost immediately."
+      },
+      {
+        "label": "",
+        "text": "Otis recognised that the public would need to be persuaded. In 1854, at an exhibition in New York, he stood on an open platform raised high above the crowd and ordered an assistant to cut the only rope holding it. The platform dropped a few centimetres and then stopped, and Otis is said to have taken off his hat and announced to the audience that everything was safe. Orders followed only slowly at first, but in 1857 the first passenger lift using his safety device was installed in a five-storey department store in New York. It was powered by a steam engine in the basement and travelled at a speed of roughly twelve metres per minute, which would seem extraordinarily slow today."
+      },
+      {
+        "label": "",
+        "text": "Steam lifts were noisy and required a considerable amount of space, and over the following decades many were replaced by hydraulic systems, in which water under pressure pushed a long piston up beneath the car. These were smoother and could travel considerably faster, but the piston had to be buried in the ground to a depth equal to the height the car rose, which restricted their usefulness in tall buildings. The decisive breakthrough came with electricity. The German engineer Werner von Siemens demonstrated an electric lift at a trade fair in Mannheim in 1880, and within twenty years electric motors had become the standard method of raising lifts. Combined with the steel frames which allowed buildings to rise much higher than before, they made the modern skyscraper possible."
+      },
+      {
+        "label": "",
+        "text": "For many years every passenger lift had its own operator, who opened and closed the doors, controlled the speed and tried to stop the car level with each floor. Automatic lifts, in which passengers simply pressed a button for the floor they wanted, were commercially available by the early twentieth century, but many people remained suspicious of them. Only after a strike by lift operators in New York in 1945, which left thousands of office employees obliged to climb the stairs, did building owners begin to replace operators on a large scale. To reassure nervous passengers, manufacturers added features such as emergency telephones, so that anyone trapped between floors could call for help, and recorded voices announcing each floor."
+      },
+      {
+        "label": "",
+        "text": "The lift has also transformed the way buildings are valued commercially. Before it was invented, the lower floors were the most desirable part of a building; today the most expensive apartments in a residential tower are often found at the top, where the views are most impressive and the noise of the street is furthest away. Lift technology continues to develop. Modern systems in large office towers ask passengers to choose their destination before they enter, and then group together people travelling to similar floors, which considerably reduces the number of stops. Some engineers are also experimenting with cars that can move sideways as well as up and down, which could one day allow architects to design buildings of entirely unprecedented shapes."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "Before lifts were invented, the height of buildings was limited mainly by the weakness of building materials.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 2,
+          "text": "Vitruvius believed that Archimedes had built a lifting platform.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 3,
+          "text": "The animals in the Colosseum were raised by machines turned by other animals.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 4,
+          "text": "Louis XV's flying chair was also used by other members of the royal family.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 5,
+          "text": "Otis designed his safety device while working for a company that made beds.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 6,
+          "text": "Otis's demonstration in 1854 was watched by several thousand people.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 10,
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 7,
+          "text": "the first passenger lift was driven by a steam engine in the ________",
+          "answer": "basement"
+        },
+        {
+          "number": 8,
+          "text": "________ under pressure pushed a piston up beneath the car",
+          "answer": "water"
+        },
+        {
+          "number": 9,
+          "text": "the piston had to be buried in the ________, so these lifts were unsuitable for tall buildings",
+          "answer": "ground"
+        },
+        {
+          "number": 10,
+          "text": "together with frames made of ________, electric lifts made skyscrapers possible",
+          "answer": "steel"
+        }
+      ],
+      "layout": {
+        "title": "Powering the lift",
+        "lines": [
+          {
+            "h": "Steam lifts (1857)"
+          },
+          {
+            "q": 7
+          },
+          {
+            "t": "noisy and needed a lot of space"
+          },
+          {
+            "h": "Hydraulic lifts"
+          },
+          {
+            "q": 8
+          },
+          {
+            "q": 9
+          },
+          {
+            "h": "Electric lifts"
+          },
+          {
+            "t": "first shown by Siemens at a trade fair in 1880"
+          },
+          {
+            "q": 10
+          }
+        ]
+      }
+    },
+    {
+      "order": 3,
+      "type": "SHORT_ANSWER",
+      "startNumber": 11,
+      "endNumber": 13,
+      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "options": null,
+      "wordLimit": 2,
+      "questions": [
+        {
+          "number": 11,
+          "text": "What event in 1945 led building owners to replace lift operators?",
+          "answer": "strike",
+          "acceptedAnswers": [
+            "strike",
+            "a strike"
+          ]
+        },
+        {
+          "number": 12,
+          "text": "What did manufacturers add so that trapped passengers could call for help?",
+          "answer": "emergency telephones",
+          "acceptedAnswers": [
+            "emergency telephones",
+            "telephones"
+          ]
+        },
+        {
+          "number": 13,
+          "text": "In which part of a residential tower are the most expensive apartments often found today?",
+          "answer": "top",
+          "acceptedAnswers": [
+            "top",
+            "the top"
+          ]
+        }
+      ]
+    }
+  ]
+}

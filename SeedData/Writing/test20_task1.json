@@ -1,0 +1,92 @@
+{
+  "test": {
+    "title": "Writing Test 20",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The table below shows the average price of four basic food items in three cities in 2010 and 2025.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "table",
+      "title": "Average price of four food items, 2010 and 2025 (US dollars)",
+      "yLabel": "Figures show prices in US dollars.",
+      "categories": [
+        "Bread (1 loaf)",
+        "Milk (1 litre)",
+        "Eggs (12)",
+        "Rice (1 kg)"
+      ],
+      "series": [
+        {
+          "name": "Harbourton 2010",
+          "values": [
+            1.25,
+            0.89,
+            2.15,
+            1.39
+          ]
+        },
+        {
+          "name": "Harbourton 2025",
+          "values": [
+            2.45,
+            1.35,
+            3.95,
+            1.65
+          ]
+        },
+        {
+          "name": "Kelsby 2010",
+          "values": [
+            1.55,
+            1.09,
+            2.65,
+            1.85
+          ]
+        },
+        {
+          "name": "Kelsby 2025",
+          "values": [
+            1.79,
+            1.19,
+            2.95,
+            2.79
+          ]
+        },
+        {
+          "name": "Morlow 2010",
+          "values": [
+            0.79,
+            0.69,
+            1.85,
+            1.15
+          ]
+        },
+        {
+          "name": "Morlow 2025",
+          "values": [
+            1.69,
+            1.59,
+            2.25,
+            1.19
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

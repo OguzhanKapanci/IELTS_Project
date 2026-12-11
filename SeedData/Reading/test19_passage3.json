@@ -1,0 +1,259 @@
+{
+  "test": {
+    "title": "Academic Reading Test 19",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Rethinking the Open-Plan Office",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Walk into almost any new office building today and you are likely to find the same scene: long rows of desks without walls between them, a few glass-fronted meeting rooms, perhaps a kitchen area with sofas and a table-tennis table. The open-plan office has become so familiar that it is easy to forget it was once a radical idea. Its supporters have always claimed that removing walls encourages employees to talk to one another, share ideas and work as a team. Its critics have argued, with increasing confidence in recent years, that it achieves almost exactly the opposite. Having spent much of my career studying the way people use workplaces, I have come to believe that both sides have overlooked something important."
+      },
+      {
+        "label": "",
+        "text": "The idea is older than many people realise. In the early twentieth century, large companies arranged their clerks in rows of identical desks, closely supervised by managers who sat at the front, in an arrangement deliberately modelled on the factory floor. The aim was efficiency and control, not creativity. A very different vision emerged in Germany in the late 1950s, when a team of consultants proposed the 'office landscape', in which desks were grouped irregularly according to which employees needed to communicate with each other, separated by plants and low screens. This approach was intended to reflect the actual flow of work in an organisation rather than its hierarchy, and it was widely admired. Yet as the idea spread, it was frequently reduced to its cheapest form: rows of desks packed as closely together as possible."
+      },
+      {
+        "label": "",
+        "text": "That, I believe, is the heart of the matter. Whatever the stated reasons for adopting an open plan, the most persuasive argument for many organisations has been financial. Fitting more people into less space reduces the cost of rent, heating and lighting, and in cities where office space is expensive, the savings can be considerable. There is nothing wrong with saving money, of course, but it is worth being transparent about the motive. When a company announces that it is removing private offices in order to improve collaboration, employees are entitled to be a little sceptical."
+      },
+      {
+        "label": "",
+        "text": "The research evidence certainly gives them substantial grounds for doubt. In one widely reported study, researchers at Harvard Business School used electronic badges to record the interactions of employees at two companies before and after they moved from individual workspaces to an open plan. Contrary to what management had expected, face-to-face conversation fell by around seventy per cent, while the use of email and instant messaging increased. The researchers suggested that when people feel constantly observed, they withdraw into their own work, often wearing headphones as a signal that they do not wish to be disturbed. Other studies have found that noise, particularly overheard conversation, is the most common complaint in open-plan offices, and that it is especially harmful to tasks requiring concentration, such as writing or calculation."
+      },
+      {
+        "label": "",
+        "text": "It would be easy to conclude from this that the open-plan office has simply failed, and that we should return to the corridors of closed rooms that were common in the middle of the twentieth century. I do not accept this conclusion. Private offices have their own disadvantages: they are expensive, they tend to reflect status rather than need, and they can isolate people from their colleagues to an unhealthy degree. Newcomers, in particular, often learn a great deal simply by overhearing how experienced colleagues deal with difficult problems, an advantage that largely disappears behind closed doors."
+      },
+      {
+        "label": "",
+        "text": "The more useful lesson from the research, in my view, is that no single type of space suits every kind of work. Writing a report, negotiating with a client and discussing ideas with colleagues are very different activities, and it makes little sense to expect people to do all of them at the same desk. Some organisations have responded by introducing what is sometimes called 'activity-based' working, in which employees have no fixed desk but choose from a range of spaces, including quiet rooms, small booths for telephone calls and larger areas for group work, depending on what they need to do at a particular moment."
+      },
+      {
+        "label": "",
+        "text": "This approach has real promise, but it is not without problems of its own. Studies of activity-based offices have found that many employees continue to sit in the same place every day, partly from habit and partly because searching for a free desk each morning is tiresome. Others complain that they lose the sense of belonging that comes from having a place of one's own, however small. And if the number of quiet spaces is insufficient, as is often the case when such schemes are introduced primarily to reduce costs, the result is simply an open-plan office with fewer desks than employees."
+      },
+      {
+        "label": "",
+        "text": "What, then, should organisations do? The answer is less dramatic than either side of the debate would like. Before designing a workplace, managers should find out what their employees actually spend their time doing, and provide different spaces in proportion to those needs. They should also give staff a genuine say in how the space is used, since people tolerate a great deal more when they feel they have some control over their environment. Above all, they should stop expecting the layout of an office to transform the culture of an organisation on its own. Walls, or the absence of them, certainly matter; but they matter far less than the way people are managed and the trust that exists between them."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "In the first paragraph, the writer suggests that",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "open-plan offices have only recently been introduced."
+            },
+            {
+              "key": "B",
+              "text": "the debate about open-plan offices has missed an important point."
+            },
+            {
+              "key": "C",
+              "text": "most employees now prefer to work in open-plan offices."
+            },
+            {
+              "key": "D",
+              "text": "critics of open-plan offices have become less certain of their views."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "What does the writer say about the 'office landscape'?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was designed to show which employees were most senior."
+            },
+            {
+              "key": "B",
+              "text": "It was based on the ways in which people needed to communicate."
+            },
+            {
+              "key": "C",
+              "text": "It was rejected by most companies when it was first proposed."
+            },
+            {
+              "key": "D",
+              "text": "It was inspired by the layout of factories."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "According to the writer, many organisations have chosen open-plan offices mainly in order to",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "improve teamwork."
+            },
+            {
+              "key": "B",
+              "text": "supervise staff more closely."
+            },
+            {
+              "key": "C",
+              "text": "reduce their costs."
+            },
+            {
+              "key": "D",
+              "text": "attract younger employees."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What did the Harvard study find?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Employees spoke to each other in person less after the move."
+            },
+            {
+              "key": "B",
+              "text": "Noise made it harder for employees to concentrate."
+            },
+            {
+              "key": "C",
+              "text": "Employees sent fewer emails than before."
+            },
+            {
+              "key": "D",
+              "text": "Managers had correctly predicted the results of the move."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 31,
+      "endNumber": 35,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 31,
+          "text": "Companies should be open about their reasons for choosing an open-plan layout.",
+          "answer": "YES"
+        },
+        {
+          "number": 32,
+          "text": "Wearing headphones is an effective way of reducing the effects of office noise.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 33,
+          "text": "Private offices are a better solution than open-plan offices.",
+          "answer": "NO"
+        },
+        {
+          "number": 34,
+          "text": "People who are new to a job can benefit from hearing colleagues at work.",
+          "answer": "YES"
+        },
+        {
+          "number": 35,
+          "text": "Activity-based working is most successful in small companies.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Complete each sentence with the correct ending, A–G, below. Write the correct letter, A–G.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "were arranged in a similar way to factories."
+        },
+        {
+          "key": "B",
+          "text": "is a particular problem for tasks that need concentration."
+        },
+        {
+          "key": "C",
+          "text": "often choose to sit in the same place each day."
+        },
+        {
+          "key": "D",
+          "text": "may not provide enough quiet places to work."
+        },
+        {
+          "key": "E",
+          "text": "are more willing to accept the disadvantages of their workplace."
+        },
+        {
+          "key": "F",
+          "text": "are less likely to communicate by email."
+        },
+        {
+          "key": "G",
+          "text": "can change the culture of an organisation by itself."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "Offices in the early twentieth century",
+          "answer": "A"
+        },
+        {
+          "number": 37,
+          "text": "Overheard conversation",
+          "answer": "B"
+        },
+        {
+          "number": 38,
+          "text": "Employees in activity-based offices",
+          "answer": "C"
+        },
+        {
+          "number": 39,
+          "text": "Schemes introduced mainly to save money",
+          "answer": "D"
+        },
+        {
+          "number": 40,
+          "text": "Staff who feel they have some control over their surroundings",
+          "answer": "E"
+        }
+      ]
+    }
+  ]
+}

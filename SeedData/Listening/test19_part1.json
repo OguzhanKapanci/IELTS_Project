@@ -1,0 +1,401 @@
+{
+  "test": {
+    "title": "Listening Test 19",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "diane": {
+      "name": "Diane",
+      "voice": "af_kore",
+      "lang": "en-us"
+    },
+    "jake": {
+      "name": "Jake",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 1,
+    "title": "Arranging walks for a dog",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test19/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a woman phoning a company to arrange walks for her dog. First, you have some time to look at questions 1 to 6."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 6."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "jake",
+      "text": "Hello, Happy Paws Dog Walking, this is Jake. How can I help?"
+    },
+    {
+      "s": "diane",
+      "text": "Hi, Jake. I've just started a new job, and I'm going to be out of the house all day, so I'm looking for someone to walk my dog during the week."
+    },
+    {
+      "s": "jake",
+      "text": "Well, that's exactly what we do. Have you used our service before?"
+    },
+    {
+      "s": "diane",
+      "text": "No, never. A neighbor of mine gave me your number."
+    },
+    {
+      "s": "jake",
+      "text": "Great. Then I'll need to take a few details first. Can I have your name?"
+    },
+    {
+      "s": "diane",
+      "text": "Yes, it's Diane Kowalski."
+    },
+    {
+      "s": "jake",
+      "text": "Could you spell the last name for me?"
+    },
+    {
+      "s": "diane",
+      "text": "Sure. Kowalski, K-O-W-A-L-S-K-I.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "jake",
+      "text": "K-O-W-A-L-S-K-I. Thanks. And what's your address, Diane?"
+    },
+    {
+      "s": "diane",
+      "text": "Thirty-seven Chestnut Avenue. That's in the Hillcrest area, just behind the high school.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "jake",
+      "text": "Chestnut Avenue, oh yes, I know it. We already walk a couple of dogs on that street. And what's the best way to contact you? Is it OK to call you at work?"
+    },
+    {
+      "s": "diane",
+      "text": "I'd rather you didn't, actually. I'm in meetings a lot of the time, so I can't always answer. If you need to get in touch, could you send me a text? I'll always see that.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "jake",
+      "text": "No problem, I'll make a note of that. Now, tell me about your dog."
+    },
+    {
+      "s": "diane",
+      "text": "His name's Biscuit. People usually think he's a terrier, because he's quite small, but he's actually a beagle.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "jake",
+      "text": "Oh, beagles are lovely, but they can be very good at escaping, so we'll keep him on the leash. How old is he?"
+    },
+    {
+      "s": "diane",
+      "text": "He's seven. He'll be eight in the spring, but he's still got lots of energy.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "jake",
+      "text": "That's good to hear. And is there anything we should know about him? Some dogs don't get on with other dogs, for example."
+    },
+    {
+      "s": "diane",
+      "text": "No, he loves other dogs, and he's not too bothered by traffic either. But for some reason he gets really nervous around bicycles. If one goes past quickly, he tends to bark and try to chase it.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "jake",
+      "text": "That's quite common. Our walkers are used to it, so they'll keep him close when there are cyclists around."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 7 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "diane",
+      "text": "So, what kinds of walks do you offer?"
+    },
+    {
+      "s": "jake",
+      "text": "There are three main options. The first is a solo walk, where your dog is walked on his own for thirty minutes. That's best for dogs who are nervous or don't like company. It used to cost eighteen dollars, but our prices went up in January, so it's now twenty-two dollars per walk.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "diane",
+      "text": "Twenty-two. OK. And the second option?"
+    },
+    {
+      "s": "jake",
+      "text": "That's our group walk. The walker takes up to six dogs together, and because it's shared, it's cheaper, just fifteen dollars. The walks are longer, too. They used to be forty-five minutes, but customers asked for more time, so now they last sixty minutes. The dogs love it.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "diane",
+      "text": "An hour would be good for Biscuit. Where do the group walks go?"
+    },
+    {
+      "s": "jake",
+      "text": "Most of them start from the park on Oak Street. The walkers used to take the dogs into the woods, but it got very muddy in the winter, so now they go along the path by the river. There's lots of space there, and the dogs can have a drink if they need one.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "diane",
+      "text": "That sounds perfect. Is there anything else?"
+    },
+    {
+      "s": "jake",
+      "text": "Yes, we also offer day care. We pick your dog up in the morning and bring him back in the evening, and that's forty dollars a day. But I think the group walk would probably suit Biscuit best."
+    },
+    {
+      "s": "diane",
+      "text": "I agree. Do you need to meet him first?"
+    },
+    {
+      "s": "jake",
+      "text": "Yes, we always start with a free trial walk, so the walker can get to know your dog. It only takes about twenty minutes. Would Wednesday morning work for you?"
+    },
+    {
+      "s": "diane",
+      "text": "Hmm, I've got a training session on Wednesday. Could you do Thursday instead? I don't start work until ten that day.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "jake",
+      "text": "Thursday morning is fine. Shall we say eight thirty?"
+    },
+    {
+      "s": "diane",
+      "text": "Perfect."
+    },
+    {
+      "s": "jake",
+      "text": "And you'll need to leave a key with us, or a code for a key box, so the walker can let himself in."
+    },
+    {
+      "s": "diane",
+      "text": "I'll sort that out before Thursday. Thanks so much, Jake."
+    },
+    {
+      "s": "jake",
+      "text": "You're welcome, Diane. We'll see you and Biscuit then."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 6,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Happy Paws Dog Walking: new customer",
+        "lines": [
+          {
+            "h": "Customer details"
+          },
+          {
+            "q": 1
+          },
+          {
+            "q": 2
+          },
+          {
+            "q": 3
+          },
+          {
+            "h": "The dog"
+          },
+          {
+            "t": "Name: Biscuit"
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "t": "gets on well with other dogs"
+          },
+          {
+            "q": 6
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Name: Diane ________",
+          "answer": "Kowalski"
+        },
+        {
+          "number": 2,
+          "text": "Address: 37 ________ Avenue, Hillcrest",
+          "answer": "Chestnut"
+        },
+        {
+          "number": 3,
+          "text": "Prefers to be contacted by ________",
+          "answer": "text",
+          "acceptedAnswers": [
+            "text",
+            "text message"
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Breed: ________",
+          "answer": "beagle"
+        },
+        {
+          "number": 5,
+          "text": "Age: ________",
+          "answer": "7",
+          "acceptedAnswers": [
+            "7",
+            "seven"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Becomes nervous around ________",
+          "answer": "bicycles",
+          "acceptedAnswers": [
+            "bicycles",
+            "bikes"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 10,
+      "wordLimit": 1,
+      "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Walking options",
+        "table": {
+          "columns": [
+            "Option",
+            "Details",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Solo walk",
+              "30 minutes; dog walked alone",
+              "${7}"
+            ],
+            [
+              "Group walk",
+              "{8} minutes; up to six dogs; along the path by the {9}",
+              "$15"
+            ],
+            [
+              "Day care",
+              "collected in the morning, returned in the evening",
+              "$40"
+            ],
+            [
+              "Trial walk",
+              "about 20 minutes, on {10} morning",
+              "free"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 7,
+          "text": "Solo walk: $________",
+          "answer": "22",
+          "acceptedAnswers": [
+            "22",
+            "twenty-two"
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Group walk: ________ minutes",
+          "answer": "60",
+          "acceptedAnswers": [
+            "60",
+            "sixty"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Group walk: along the path by the ________",
+          "answer": "river"
+        },
+        {
+          "number": 10,
+          "text": "Trial walk: on ________ morning",
+          "answer": "Thursday"
+        }
+      ]
+    }
+  ]
+}

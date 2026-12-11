@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 19",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 19",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Olivia",
+    "part1": {
+      "topics": [
+        {
+          "name": "Work or studies",
+          "intro": "Let's talk about what you do. Do you work or are you a student?",
+          "questions": [
+            "What do you enjoy most about your work or studies?",
+            "Is there anything you find difficult about it?",
+            "Would you like to change your job or subject in the future? Why or why not?"
+          ]
+        },
+        {
+          "name": "Hats",
+          "intro": "Now let's talk about hats.",
+          "questions": [
+            "Do you ever wear a hat?",
+            "Did you wear hats when you were a child?",
+            "Are hats popular in your country?",
+            "Why do you think some people like wearing hats while others don't?"
+          ]
+        },
+        {
+          "name": "Swimming",
+          "intro": "Let's move on to talk about swimming.",
+          "questions": [
+            "Can you swim?",
+            "Where do people usually go swimming in your country?",
+            "Do you think every child should learn to swim? Why?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a time when you received some good news.",
+      "points": [
+        "what the news was",
+        "how you heard about it",
+        "who you shared it with"
+      ],
+      "ending": "and explain why it was good news for you.",
+      "roundingOff": "Do you usually tell other people about good news straight away?"
+    },
+    "part3": {
+      "theme": "news and the media",
+      "questions": [
+        "How do most people in your country get their news these days?",
+        "Why do you think older and younger people often follow the news in different ways?",
+        "How has the way people receive news changed compared with thirty years ago?",
+        "Do you think news reports focus too much on bad news? Why might that be?",
+        "Is it important for young people to follow the news? Why or why not?",
+        "How can people tell whether a news story is true or false?",
+        "Should governments control what news websites are allowed to publish?",
+        "Do you think newspapers printed on paper will disappear in the future?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

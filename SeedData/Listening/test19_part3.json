@@ -1,0 +1,394 @@
+{
+  "test": {
+    "title": "Listening Test 19",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "priya": {
+      "name": "Priya",
+      "voice": "af_bella",
+      "lang": "en-us"
+    },
+    "daniel": {
+      "name": "Daniel",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 3,
+    "title": "A presentation on birds in cities",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test19/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two ecology students, Priya and Daniel, preparing a presentation on birds in cities. First, you have some time to look at questions 21 to 26."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 26."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "priya",
+      "text": "So, Daniel, we've got about two weeks until the presentation. Shall we go over what we've got so far?"
+    },
+    {
+      "s": "daniel",
+      "text": "Yes, good idea. I was thinking we should start by explaining how we chose the topic. It was your idea originally, wasn't it?"
+    },
+    {
+      "s": "priya",
+      "text": "Well, sort of. It wasn't on the tutor's list, she just told us to pick something in urban ecology, which is pretty broad. And I hadn't read anything about it at that point. But then a pair of blackbirds built a nest on the balcony of my apartment in the spring, and I spent weeks watching them. That's really what made me want to focus on birds.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "daniel",
+      "text": "That's a nice way to begin. People always like a personal story."
+    },
+    {
+      "s": "daniel",
+      "text": "Then I think we should summarize the background reading. One thing that struck me was how much of the research is about just a handful of species: pigeons, house sparrows, starlings. There's hardly anything on less common birds.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "True. Though I thought a lot of it was surprisingly readable. Not as technical as I'd expected, anyway, and the findings were pretty consistent."
+    },
+    {
+      "s": "priya",
+      "text": "I'd like to include a bit about pigeons, because everyone has an opinion about them."
+    },
+    {
+      "s": "daniel",
+      "text": "Mostly negative! People think they spread disease, but the evidence for that is actually quite weak, so I don't think we should go into it. And their numbers seem fairly stable, so there's not much to say there either."
+    },
+    {
+      "s": "priya",
+      "text": "No. I think the interesting point is why they do so well in cities. They're descended from rock doves, which nest on sea cliffs, so to a pigeon, a tall building is basically just another cliff.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "daniel",
+      "text": "Yes, let's use that. It explains a lot."
+    },
+    {
+      "s": "daniel",
+      "text": "Then there's the section on noise. I thought I knew about this already, but I was really surprised that some birds in cities sing at a higher pitch than birds of the same species in the countryside, so that they can be heard over the low sound of traffic.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "Yes, and some sing earlier in the morning, before the traffic starts, although that's less well established, I think. Anyway, after that we come to our own survey."
+    },
+    {
+      "s": "daniel",
+      "text": "Right. Identifying the birds was much easier than I'd expected, thanks to that app, and we didn't have any trouble getting into the sites."
+    },
+    {
+      "s": "priya",
+      "text": "No, the problem was the weather. We were hoping to do ten counting sessions in each area, but with all the rain last month we only managed six.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "daniel",
+      "text": "Still, I think we've got enough data. How should we show the results, though? I've made a table, but it's an awful lot of numbers."
+    },
+    {
+      "s": "priya",
+      "text": "What about a map of the city, with the number of species at each site marked on it? That would make the difference between the park and the shopping streets really obvious.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "daniel",
+      "text": "Good idea, let's do that. I'd like to compare our figures with the national data too, but I don't think we've got time."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 27 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "priya",
+      "text": "So the last section is about what cities could do to help birds. We've got four ideas, haven't we?"
+    },
+    {
+      "s": "daniel",
+      "text": "Yes. The first is green roofs, you know, roofs covered with plants. I was reading that some cities give grants for them, but that's not really enough. I think every new building above a certain size should have to have one by law.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "I agree. It's the only way it'll happen on a large scale. What about nest boxes?"
+    },
+    {
+      "s": "daniel",
+      "text": "Well, they're cheap, and lots of people put them up, but the results are pretty mixed. A lot of boxes are never used at all, because they're put up in the wrong place, facing the sun, or too close to the ground.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "And I suppose they don't help birds that nest in trees or bushes. Then there's lighting at night. Bright lights confuse birds, especially when they're migrating."
+    },
+    {
+      "s": "daniel",
+      "text": "The trouble is, a lot of that light comes from shop windows and office buildings that are left lit up all night. I can't see many companies agreeing to switch them off, because they see it as free advertising.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "No, that'll be a hard one. And the last idea is planting native trees, rather than the foreign species that a lot of cities use."
+    },
+    {
+      "s": "daniel",
+      "text": "That's my favorite, actually. Native trees support far more insects, which means more food for birds. And people get something out of it too: shade in summer, and streets that are much nicer to walk along.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "Definitely. OK, I think we've got a good structure. Shall we meet again on Thursday to practice?"
+    },
+    {
+      "s": "daniel",
+      "text": "Sounds good."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 26,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "number": 21,
+          "text": "Why did Priya want to study birds?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "The topic was on the tutor's list."
+            },
+            {
+              "key": "B",
+              "text": "She had watched birds nesting at her home."
+            },
+            {
+              "key": "C",
+              "text": "She had read an article about it."
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "What does Daniel say about the research they read?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Most of it focused on a small number of species."
+            },
+            {
+              "key": "B",
+              "text": "Much of it was too technical."
+            },
+            {
+              "key": "C",
+              "text": "Several studies had conflicting results."
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "What do the students decide to say about pigeons?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Their numbers are falling."
+            },
+            {
+              "key": "B",
+              "text": "They can spread disease."
+            },
+            {
+              "key": "C",
+              "text": "Buildings are similar to their natural habitat."
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "What surprised Daniel about birdsong in cities?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Some birds sing at a higher pitch."
+            },
+            {
+              "key": "B",
+              "text": "Some birds sing less often."
+            },
+            {
+              "key": "C",
+              "text": "Some birds sing earlier in the morning."
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "What problem did the students have with their own survey?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "They could not identify some species."
+            },
+            {
+              "key": "B",
+              "text": "They could not do as many sessions as planned."
+            },
+            {
+              "key": "C",
+              "text": "They could not get into some of the sites."
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "text": "How do the students decide to present their results?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "in a table"
+            },
+            {
+              "key": "B",
+              "text": "as a map"
+            },
+            {
+              "key": "C",
+              "text": "compared with national data"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "What do the students say about each of the following ways of helping birds? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.",
+      "layout": {
+        "boxTitle": "Comments",
+        "title": "Ways of helping birds"
+      },
+      "optionList": [
+        {
+          "key": "A",
+          "text": "would be cheap to introduce"
+        },
+        {
+          "key": "B",
+          "text": "has already been successful in the city"
+        },
+        {
+          "key": "C",
+          "text": "has had mixed results"
+        },
+        {
+          "key": "D",
+          "text": "should be required by law"
+        },
+        {
+          "key": "E",
+          "text": "would also benefit people"
+        },
+        {
+          "key": "F",
+          "text": "is unlikely to be accepted by businesses"
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "text": "green roofs",
+          "answer": "D"
+        },
+        {
+          "number": 28,
+          "text": "nest boxes",
+          "answer": "C"
+        },
+        {
+          "number": 29,
+          "text": "reducing lighting at night",
+          "answer": "F"
+        },
+        {
+          "number": 30,
+          "text": "planting native trees",
+          "answer": "E"
+        }
+      ]
+    }
+  ]
+}

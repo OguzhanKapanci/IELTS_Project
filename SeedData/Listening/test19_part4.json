@@ -1,0 +1,258 @@
+{
+  "test": {
+    "title": "Listening Test 19",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lec": {
+      "name": "Lecturer",
+      "voice": "af_heart",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: how honeybees communicate",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test19/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear a lecture about how honeybees communicate. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lec",
+      "text": "Good morning, everyone. Today I'm going to talk about one of the most remarkable systems of communication in the animal world, and that's the dance of the honeybee. A honeybee colony may contain fifty thousand bees, and to survive the winter it needs to collect a huge amount of nectar and pollen from flowers which may be spread over a very wide area. So it's essential that a bee which finds a good source of food can tell the others where it is."
+    },
+    {
+      "s": "lec",
+      "text": "Most of what we know about this comes from the work of an Austrian scientist, Karl von Frisch, who studied bees for more than fifty years and shared a Nobel Prize in 1973. Von Frisch began by training bees to feed from small dishes of sugar water placed at different points around the hive.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "He noticed that once one bee had found the food, many others soon arrived, even though the first bee hadn't led them there. He concluded that the bee must be passing on information inside the hive."
+    },
+    {
+      "s": "lec",
+      "text": "But how? Inside a hive it's completely dark, so bees can't communicate by sight. Instead, a returning forager performs a dance on the surface of the honeycomb, and the other bees follow her movements by touch, keeping their antennae in contact with her body.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Von Frisch identified two main types of dance. When food is close to the hive, within about fifty meters, the bee performs what's called the round dance. She simply runs in small circles, first one way, then the other.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "This tells the other bees that there's food nearby, but not exactly where. They find it partly through smell, because the dancer carries the scent of the flowers on her body.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "For food that's further away, the bee performs the waggle dance. She runs in a straight line while shaking her body from side to side, then loops back to the start and repeats the run, sometimes dozens of times. Two features of this waggle run carry information."
+    },
+    {
+      "s": "lec",
+      "text": "The first is direction. The angle of the run, compared with straight up on the comb, shows the angle between the food and the sun. So if the bee runs straight upwards, the food is in the same direction as the sun, and if she runs straight down, it's in the opposite direction.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The second is distance. The duration of the waggle run shows how far away the food is. Roughly speaking, each second of waggling represents about one kilometer, although this varies between populations.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Interestingly, bees don't seem to measure distance by the energy they use. Instead, they judge it by how much the landscape appears to move past their eyes as they fly. In one experiment, bees were trained to fly through narrow tunnels lined with patterns, and when they returned, they danced as if the food was much further away than it really was.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "For many years, von Frisch's ideas were controversial. Some scientists argued that bees found food by smell alone, and that the dance meant nothing. The debate was finally settled in the early two thousands using radar. Researchers attached tiny devices to bees that had just watched a dance and tracked their flights with radar, which showed that they flew directly towards the area the dance had indicated.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Dances aren't only used for food, though. In late spring, when a colony becomes too large, the old queen leaves with thousands of workers. They form a swarm, which hangs from a branch while scout bees search for a new home, usually a hollow in a tree.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Scouts that find a suitable site dance on the surface of the swarm, and the better the site, the more enthusiastically they dance. Over a day or two, more and more scouts visit the most popular site, until a kind of agreement is reached and the whole swarm flies off together."
+    },
+    {
+      "s": "lec",
+      "text": "Finally, why does any of this matter today? Bee populations in many countries are under pressure from disease, pesticides and the loss of flowering plants. By decoding the dances in a hive, researchers can map where the bees are finding food at different times of year. This has shown, for example, that in late summer, bees in some farming areas have to fly much further to find flowers.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "That kind of information can help farmers and local councils decide where planting wildflowers would make the greatest difference. Next week, we'll look at how other insects, particularly ants, share information about food."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "How honeybees communicate",
+        "lines": [
+          {
+            "h": "Von Frisch's research"
+          },
+          {
+            "t": "Nobel Prize in 1973"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "h": "Types of dance"
+          },
+          {
+            "q": 33
+          },
+          {
+            "q": 34
+          },
+          {
+            "t": "waggle dance: used for food further away"
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "h": "Evidence"
+          },
+          {
+            "q": 37
+          },
+          {
+            "q": 38
+          },
+          {
+            "h": "Other uses"
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "von Frisch trained bees to feed from dishes of ________ water",
+          "answer": "sugar"
+        },
+        {
+          "number": 32,
+          "text": "in the dark hive, bees follow the dance by ________",
+          "answer": "touch"
+        },
+        {
+          "number": 33,
+          "text": "round dance: used when food is within about ________ meters",
+          "answer": "50",
+          "acceptedAnswers": [
+            "50",
+            "fifty"
+          ]
+        },
+        {
+          "number": 34,
+          "text": "bees find the food partly by ________",
+          "answer": "smell"
+        },
+        {
+          "number": 35,
+          "text": "the angle of the run shows the direction of the food compared with the ________",
+          "answer": "sun"
+        },
+        {
+          "number": 36,
+          "text": "the ________ of the run shows the distance",
+          "answer": "duration"
+        },
+        {
+          "number": 37,
+          "text": "bees flying through patterned ________ overestimated the distance",
+          "answer": "tunnels"
+        },
+        {
+          "number": 38,
+          "text": "the debate was settled by tracking bees with ________",
+          "answer": "radar"
+        },
+        {
+          "number": 39,
+          "text": "a swarm hangs from a ________ while scouts search for a new home",
+          "answer": "branch"
+        },
+        {
+          "number": 40,
+          "text": "dances show that bees in some farming areas fly further in late ________",
+          "answer": "summer"
+        }
+      ]
+    }
+  ]
+}

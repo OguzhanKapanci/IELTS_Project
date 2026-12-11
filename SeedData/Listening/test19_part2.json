@@ -1,0 +1,340 @@
+{
+  "test": {
+    "title": "Listening Test 19",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "laura": {
+      "name": "Laura",
+      "voice": "af_sky",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 2,
+    "title": "A new bike-share scheme",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test19/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a city transport officer talking on a local radio program about a new bike-share scheme. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "laura",
+      "text": "Thanks for having me. As many of your listeners will know, the city's new bike-share scheme, which we're calling CityCycle, launches on the first of June, and I'd like to explain how it works and answer some of the questions we've been receiving."
+    },
+    {
+      "s": "laura",
+      "text": "First of all, why are we doing this? People sometimes assume it's mainly for tourists, and of course visitors will be very welcome to use it. We're not replacing any bus routes either, whatever you may have heard. The main reason is that around a third of the car journeys made in the city are shorter than three kilometers. Those are exactly the trips that could easily be made by bike, and if even some of those drivers switch, it'll make a real difference to traffic in the center.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "We'll be starting with five hundred bikes at forty stations. That's fewer stations than we originally planned, I have to admit. It isn't a question of money, because the budget is all in place, and residents' groups have been very supportive. The problem is that the company that builds the docking stations has had some delays at its factory, so the last twenty stations won't be ready until the fall.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "Now, the bikes themselves. They're heavier than an ordinary bike, which surprises people, but that's deliberate, because it makes them much harder to damage. They've got three gears, which is fewer than most bikes, but it's enough for the city, and they have lights that come on automatically when you start pedaling. What they don't have yet is electric power. We're hoping to add electric bikes in the second year, mainly because of the hills on the north side of the city.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "As for cost, you can either pay as you go, which is one dollar to unlock a bike plus ten cents a minute, or you can buy an annual membership. That's ninety dollars a year, and it includes the first forty-five minutes of every ride. We did look at reduced prices for people over sixty-five, and for families, but that won't happen this year. However, we've just agreed that anyone with a student card will get half price on the annual membership.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "laura",
+      "text": "So, how do you get started? You'll need to download our app and register. To do that, you'll have to give us your name and a mobile phone number, so that we can send you a security code, and you'll need a bank card, which is how the payments are taken. We don't ask for any ID such as a driver's license, and unlike some schemes in other cities, you don't have to pay a deposit.",
+      "q": [
+        15,
+        16
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "There are a few rules we'd ask everyone to follow. You must be at least sixteen to use the scheme. We strongly recommend wearing a helmet, although that isn't a legal requirement here. Bikes must always be returned to a station. If you leave one anywhere else, you'll be charged a fee of twenty-five dollars. And please don't ride on the sidewalk. The city has added a lot of new bike lanes recently, so there's really no need.",
+      "q": [
+        17,
+        18
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "Finally, what's coming next year? As I said, we hope to introduce electric bikes. We're also going to extend the scheme to the university campus, which is something students have been asking for since we first announced it. People have suggested that we add children's bikes, but for safety reasons we've decided against that, and there are no plans for a station at the airport, because it's simply too far out of town. What we will do is add a small number of cargo bikes, with a large box at the front, so people can use them for their shopping.",
+      "q": [
+        19,
+        20
+      ]
+    },
+    {
+      "s": "laura",
+      "text": "So we really hope your listeners will give CityCycle a try. All the details are on the city's website, and the app is free to download from today."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "layout": {
+        "title": "CityCycle bike-share scheme"
+      },
+      "questions": [
+        {
+          "number": 11,
+          "text": "What is the main reason for introducing the scheme?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "to attract more tourists to the city"
+            },
+            {
+              "key": "B",
+              "text": "to replace some bus routes"
+            },
+            {
+              "key": "C",
+              "text": "to reduce the number of short car journeys"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Why will there be fewer stations than planned at first?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "There is not enough money."
+            },
+            {
+              "key": "B",
+              "text": "A supplier has been delayed."
+            },
+            {
+              "key": "C",
+              "text": "Local residents have objected."
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "What does the speaker say about the bikes?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are designed to be difficult to damage."
+            },
+            {
+              "key": "B",
+              "text": "They have more gears than most bikes."
+            },
+            {
+              "key": "C",
+              "text": "They have electric motors."
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "Who will get a discount on annual membership?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "people over sixty-five"
+            },
+            {
+              "key": "B",
+              "text": "families"
+            },
+            {
+              "key": "C",
+              "text": "students"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 15,
+      "endNumber": 16,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "a driver's license"
+        },
+        {
+          "key": "B",
+          "text": "a mobile phone number"
+        },
+        {
+          "key": "C",
+          "text": "a deposit"
+        },
+        {
+          "key": "D",
+          "text": "a bank card"
+        },
+        {
+          "key": "E",
+          "text": "a photograph"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "text": "Which TWO things are needed in order to register?",
+          "answer": "B"
+        },
+        {
+          "number": 16,
+          "text": "Which TWO things are needed in order to register?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 17,
+      "endNumber": 18,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Riders must wear a helmet."
+        },
+        {
+          "key": "B",
+          "text": "Bikes must be returned to a station."
+        },
+        {
+          "key": "C",
+          "text": "Riders must not use the sidewalk."
+        },
+        {
+          "key": "D",
+          "text": "Each person may only rent one bike."
+        },
+        {
+          "key": "E",
+          "text": "Bikes cannot be used after dark."
+        }
+      ],
+      "questions": [
+        {
+          "number": 17,
+          "text": "Which TWO rules does the speaker mention?",
+          "answer": "B"
+        },
+        {
+          "number": 18,
+          "text": "Which TWO rules does the speaker mention?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 19,
+      "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "bikes for children"
+        },
+        {
+          "key": "B",
+          "text": "stations on the university campus"
+        },
+        {
+          "key": "C",
+          "text": "a station at the airport"
+        },
+        {
+          "key": "D",
+          "text": "cargo bikes"
+        },
+        {
+          "key": "E",
+          "text": "longer opening hours"
+        }
+      ],
+      "questions": [
+        {
+          "number": 19,
+          "text": "Which TWO changes are planned for next year?",
+          "answer": "B"
+        },
+        {
+          "number": 20,
+          "text": "Which TWO changes are planned for next year?",
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}

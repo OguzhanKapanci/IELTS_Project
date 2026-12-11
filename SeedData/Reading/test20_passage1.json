@@ -1,0 +1,183 @@
+{
+  "test": {
+    "title": "Academic Reading Test 20",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Rubber: From Forest to Factory",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Long before Europeans arrived in the Americas, the peoples of Central and South America had discovered the remarkable properties of the milky liquid, known as latex, that flows from certain trees when their bark is cut. The Olmecs, whose civilisation flourished in what is now southern Mexico more than three thousand years ago, combined latex with the juice of a local vine to produce a substance sufficiently firm to be shaped into solid balls. These were used in a ball game that was played across the region for many centuries and which had religious as well as sporting significance. Latex was also employed to manufacture containers, to waterproof clothing and to produce a rudimentary form of footwear by dipping the feet into the liquid and allowing it to dry."
+      },
+      {
+        "label": "",
+        "text": "European explorers who encountered these objects were fascinated, but for a considerable period they made little practical use of the material. In the 1730s the French scientist Charles de la Condamine, who had travelled to South America on an expedition to measure the precise shape of the Earth, sent samples back to Paris and described how indigenous communities used it. European interest developed only gradually. In 1770 the English chemist Joseph Priestley noticed that a small piece of the substance was remarkably effective at removing pencil marks from paper, and it is from this use that the English name 'rubber' comes. For several decades, erasers were among the few commercial products manufactured from it in Europe."
+      },
+      {
+        "label": "",
+        "text": "The principal difficulty was that natural rubber reacted poorly to fluctuations in temperature. In hot weather it became soft and sticky and gave off an unpleasant smell; in cold weather it turned hard and cracked. In 1823 the Scottish chemist Charles Macintosh found a way of making waterproof cloth by placing a layer of rubber dissolved in a liquid between two layers of fabric, and raincoats constructed in this way soon became fashionable in Britain. Even so, they were uncomfortable in summer, and many early rubber products, including shoes and hoses, were eventually discarded after they had melted or disintegrated."
+      },
+      {
+        "label": "",
+        "text": "The solution was found by Charles Goodyear, an American inventor who spent years experimenting with rubber despite repeated financial failure, at one point being sent to prison because he could not pay his debts. In 1839 he accidentally dropped a mixture of rubber and sulphur onto a hot stove. Instead of melting, the material hardened slightly, like leather, and remained flexible. The process, later named vulcanisation after the Roman god of fire, produced rubber that remained durable and elastic over an extensive range of temperatures. Goodyear patented his method in 1844, but he struggled to defend the patent against competitors who copied it, and he died in debt in 1860."
+      },
+      {
+        "label": "",
+        "text": "Vulcanised rubber soon found hundreds of applications, from waterproof boots to parts for steam engines, and demand increased even further after the invention of the pneumatic tyre. John Boyd Dunlop, a Scottish vet living in Ireland, developed an air-filled tyre for his young son's tricycle in 1888, and within a few years such tyres were being fitted to bicycles and then to motor cars. Cyclists quickly discovered that the new tyres made riding far more comfortable on rough roads, and sales of bicycles rose dramatically as a result. Almost all the world's supply still came from wild trees in the Amazon rainforest, where workers collected latex by cutting the bark and attaching small cups to catch the liquid. The trade made enormous fortunes for merchants in cities such as Manaus, which built a magnificent opera house in the middle of the forest, but the labourers themselves were frequently underpaid and trapped in debt."
+      },
+      {
+        "label": "",
+        "text": "The Amazon's domination of the market did not last. In 1876 an Englishman named Henry Wickham collected approximately 70,000 rubber seeds in Brazil and shipped them to the botanical gardens at Kew, near London. Many Brazilians later regarded his action as a kind of theft, although no law at that time prevented the export of seeds. Only a small proportion germinated, but the young plants were sent to British colonies in Asia, where they were grown on large plantations in Ceylon and Malaya. Trees planted in neat rows were considerably easier to tap than those scattered through the rainforest, and they were not affected by a disease that attacked rubber trees in South America. By the 1910s plantation rubber had overtaken wild rubber, and the Amazon trade rapidly collapsed."
+      },
+      {
+        "label": "",
+        "text": "Natural rubber faced a formidable new competitor during the Second World War, when Japan's occupation of South-East Asia cut off most supplies to the United States and its allies. Governments invested heavily in synthetic rubber manufactured from oil, and production expanded at remarkable speed. Today synthetic rubber accounts for slightly more than half of the rubber used worldwide. However, natural rubber remains essential for certain products, particularly the tyres of aircraft and heavy lorries, which must withstand enormous stress. The majority is still cultivated in South-East Asia, much of it on small family farms, and the trees are tapped in much the same way as they were in the Amazon more than a century ago."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 7,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "The Olmecs made rubber by combining latex with the juice of a plant.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 2,
+          "text": "The ball game played with rubber balls was purely a form of entertainment.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 3,
+          "text": "La Condamine travelled to South America in order to study rubber.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 4,
+          "text": "Priestley was the first European to use rubber to remove pencil marks.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 5,
+          "text": "Macintosh's raincoats were more expensive than ordinary coats.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 6,
+          "text": "Goodyear discovered vulcanisation by chance.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 7,
+          "text": "Goodyear became wealthy as a result of his patent.",
+          "answer": "FALSE"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 8,
+      "endNumber": 13,
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 8,
+          "text": "Dunlop's first air-filled tyre was made for a ________",
+          "answer": "tricycle"
+        },
+        {
+          "number": 9,
+          "text": "latex was collected in small ________ attached to the trees",
+          "answer": "cups"
+        },
+        {
+          "number": 10,
+          "text": "merchants in Manaus paid for an ________ house",
+          "answer": "opera"
+        },
+        {
+          "number": 11,
+          "text": "seeds were sent first to ________ before going to Asia",
+          "answer": "Kew"
+        },
+        {
+          "number": 12,
+          "text": "plantation trees were free from a ________ found in South America",
+          "answer": "disease"
+        },
+        {
+          "number": 13,
+          "text": "synthetic rubber is made from ________",
+          "answer": "oil"
+        }
+      ],
+      "layout": {
+        "title": "The growth of the rubber industry",
+        "lines": [
+          {
+            "h": "Tyres"
+          },
+          {
+            "q": 8
+          },
+          {
+            "t": "soon used on bicycles and motor cars"
+          },
+          {
+            "h": "The Amazon trade"
+          },
+          {
+            "q": 9
+          },
+          {
+            "q": 10
+          },
+          {
+            "h": "Asian plantations"
+          },
+          {
+            "q": 11
+          },
+          {
+            "t": "trees in rows were easier to tap"
+          },
+          {
+            "q": 12
+          },
+          {
+            "h": "The Second World War and after"
+          },
+          {
+            "q": 13
+          },
+          {
+            "t": "natural rubber still needed for aircraft and lorry tyres"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "test": {
+    "title": "Listening Test 20",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 25,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lec": {
+      "name": "Lecturer",
+      "voice": "af_kore",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: sleep in animals",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test20/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear a lecture about sleep in animals. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lec",
+      "text": "Good afternoon. Today we're going to look at a question that has puzzled biologists for a very long time: why do animals sleep? Sleep seems, at first, to be a rather dangerous thing to do. A sleeping animal isn't eating, it isn't looking after its young, and it's much more likely to be caught by a predator. And yet almost every animal that has been studied carefully appears to sleep in some form."
+    },
+    {
+      "s": "lec",
+      "text": "First, how do scientists decide whether an animal is sleeping? We can't simply ask it. So researchers look for a few signs. A sleeping animal is less responsive to what's happening around it, it usually adopts a typical position, and, most importantly, if it's prevented from sleeping, it'll sleep for longer afterwards to make up for it.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Using these signs, researchers have found sleep in some surprising places. One example is the upside-down jellyfish, which lives in warm, shallow water. It doesn't have a brain at all, and yet at night it pulses much more slowly and is slower to react, and if it's disturbed during the night, it's less active the next day. That suggests sleep may have appeared very early in the history of animal life.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Animals that live in difficult environments have found some remarkable ways of sleeping. Dolphins, for instance, sleep with only one half of the brain at a time, while the other half stays awake. This allows them to keep swimming and to come up to the surface for air.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Some birds do something similar. Frigatebirds can stay over the ocean for weeks at a time, and in 2016 researchers who recorded their brain activity found that they actually sleep while flying, often with one half of the brain at a time.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "But they don't sleep much. In the air, they slept for an average of less than one hour a day, compared with more than twelve hours a day when they were back on land.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The amount of sleep animals need varies enormously. Giraffes sleep for only a few hours a day, usually in very short periods, and often while standing, so that they can escape quickly from predators such as lions.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "At the other extreme, the little brown bat may sleep for up to twenty hours a day. It's been suggested that this is because the insects it feeds on are only active for a short time around dusk, so there's little point in the bat being awake for the rest of the day.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Large animals in general seem to sleep less than small ones. In one study in Botswana, researchers attached small activity monitors to the trunks of wild elephants. They found that the elephants slept for only about two hours a night, and sometimes went without sleep for up to two days when they were travelling long distances.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "So what is sleep actually for? There are several theories, and they're not mutually exclusive. The oldest is that sleep simply saves energy, by keeping animals still at times when they can't usefully feed. But that doesn't explain why the brain is so active during some stages of sleep."
+    },
+    {
+      "s": "lec",
+      "text": "A more recent theory is that sleep allows the brain to clean itself. Research on mice has shown that during sleep, the spaces between brain cells become larger, allowing fluid to flow through and remove waste that builds up while the animal is awake.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "A third theory concerns learning. Studies on animals as different as rats and fruit flies suggest that sleep helps to strengthen memories, so that what an animal learns during the day is kept for the future.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Most researchers now believe that sleep probably has several functions, and that different animals may rely on it for different reasons. In the next lecture, we'll look more closely at the stages of sleep in mammals, and what happens in the brain during each of them."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers."
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "wordLimit": 1,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "layout": {
+        "title": "Sleep in animals",
+        "lines": [
+          {
+            "h": "Identifying sleep"
+          },
+          {
+            "t": "less responsive; typical position"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "h": "Unusual ways of sleeping"
+          },
+          {
+            "q": 33
+          },
+          {
+            "q": 34
+          },
+          {
+            "q": 35
+          },
+          {
+            "h": "How much sleep?"
+          },
+          {
+            "q": 36
+          },
+          {
+            "q": 37
+          },
+          {
+            "q": 38
+          },
+          {
+            "h": "Why animals sleep"
+          },
+          {
+            "t": "saving energy"
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "animals prevented from sleeping later sleep for ________",
+          "answer": "longer"
+        },
+        {
+          "number": 32,
+          "text": "upside-down jellyfish: has no ________ but shows signs of sleep",
+          "answer": "brain"
+        },
+        {
+          "number": 33,
+          "text": "dolphins: one half of the brain sleeps, so they can come up for ________",
+          "answer": "air"
+        },
+        {
+          "number": 34,
+          "text": "frigatebirds: sleep while ________",
+          "answer": "flying"
+        },
+        {
+          "number": 35,
+          "text": "frigatebirds: sleep less than one ________ a day in the air",
+          "answer": "hour"
+        },
+        {
+          "number": 36,
+          "text": "giraffes: often sleep while ________",
+          "answer": "standing"
+        },
+        {
+          "number": 37,
+          "text": "little brown bat: sleeps up to ________ hours a day",
+          "answer": "20",
+          "acceptedAnswers": [
+            "20",
+            "twenty"
+          ]
+        },
+        {
+          "number": 38,
+          "text": "elephants: monitors were attached to their ________",
+          "answer": "trunks"
+        },
+        {
+          "number": 39,
+          "text": "sleep may allow the brain to remove ________",
+          "answer": "waste"
+        },
+        {
+          "number": 40,
+          "text": "sleep helps to strengthen ________",
+          "answer": "memories"
+        }
+      ]
+    }
+  ]
+}

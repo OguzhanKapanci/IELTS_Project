@@ -1,0 +1,228 @@
+{
+  "test": {
+    "title": "Academic Reading Test 19",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "Harvesting Water from Fog",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "On the coast of the Atacama Desert in northern Chile, one of the driest places on Earth, measurable rainfall may not occur for years at a time. Yet on many mornings the hills above the sea are enveloped in thick fog, carried inland from the Pacific Ocean by the wind. For centuries this fog was simply a feature of the landscape, admired by travellers but of no practical value to the small fishing communities living below, who depended on water delivered by truck at considerable cost. In some villages the price of this water was several times higher than that paid by residents of the nearest city, and supplies could be interrupted for days whenever the coastal road was damaged by landslides. In the last few decades, however, scientists and local inhabitants have begun to regard the fog as a valuable resource, capturing a proportion of the moisture it contains with a surprisingly straightforward technology."
+      },
+      {
+        "label": "B",
+        "text": "A fog collector is essentially a large sheet of fine plastic mesh stretched between two posts and positioned at right angles to the prevailing wind. The mesh is usually made from a type of plastic netting similar to that used to shade crops from the sun, so it is inexpensive and widely available. As fog passes through the mesh, microscopic droplets of water strike the individual fibres and cling to them. Gradually they combine into larger drops, which eventually become sufficiently heavy to run down the mesh into a gutter at the bottom, from where the water flows through a pipe into a storage container. No energy is needed apart from that supplied by the wind itself, and the collectors can be built and maintained with ordinary tools. A standard collector measuring approximately forty square metres can produce several hundred litres of water on a foggy day, although the quantity varies considerably from one location to another and from one season to the next."
+      },
+      {
+        "label": "C",
+        "text": "The idea was inspired partly by observations of the natural world. In the Namib Desert of south-western Africa, a species of beetle obtains drinking water by standing on the crest of sand dunes in the early morning, facing the breeze, and allowing fog to condense on its back, from where the droplets roll towards its mouth. Early travellers to the Canary Islands described trees that seemed to 'rain' in misty weather, as moisture gathered on their leaves and dripped to the ground below, where local inhabitants collected it in pools. Scientists who investigated these examples realised that any surface which interrupts the movement of fog will capture some of its moisture, and that the principal challenge was to identify a material that would do so efficiently."
+      },
+      {
+        "label": "D",
+        "text": "The first large-scale modern project was established in the late 1980s near the Chilean village of Chungungo, where around one hundred collectors on a nearby mountain supplied water to several hundred residents. For a time it was regarded internationally as a model for the rest of the world. Yet the project also revealed the difficulties involved. After some years the village was connected to a conventional water supply, and with less need for the collectors, nobody took responsibility for repairing them. Within a decade most had been abandoned. Researchers concluded that technical success alone was not sufficient: a fog-harvesting scheme needs a community that feels it owns the equipment and is prepared to look after it. As one engineer involved in the scheme later observed, the collectors themselves performed perfectly well; it was the arrangements for maintaining them that failed."
+      },
+      {
+        "label": "E",
+        "text": "One project which has put this lesson into successful practice is in south-western Morocco, where a local organisation called Dar Si Hmad began testing collectors on the slopes of Mount Boutmezguida in 2011. Water from the nets is now piped to more than a dozen villages, saving women and girls, who traditionally fetched water from distant wells, many hours of walking each week. From the outset, villagers were consulted about where the pipes should be installed, and several were trained to monitor the system and carry out repairs. The organisation also runs an educational programme in which children learn about water, weather and the local environment, in the hope that the next generation will continue to value the project. Families who once spent much of their income on water from trucks now pay only a small monthly charge, which is used to keep the infrastructure in good condition."
+      },
+      {
+        "label": "F",
+        "text": "Fog harvesting is not, however, a universal solution for dry regions. It works only where fog is frequent, where the wind carries it steadily in one direction, and where there are hills high enough to intercept it, conditions found principally along certain coastlines and mountain ranges. Because the amount of fog can change considerably from one year to the next, a potential site usually has to be monitored for at least a full year before any permanent collectors are constructed. The water may also require treatment if the fog has passed over polluted industrial areas. Researchers are currently evaluating new mesh designs, some modelled on the surfaces of desert plants and insects, which may collect several times as much water as the traditional plastic net. Others maintain that the principal obstacle is not technology but money, since few of the communities that would benefit can afford even the relatively low cost of establishing a system."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_HEADINGS",
+      "startNumber": 14,
+      "endNumber": 19,
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii. There are more headings than paragraphs.",
+      "optionList": [
+        {
+          "key": "i",
+          "text": "An unexpected resource in a dry landscape"
+        },
+        {
+          "key": "ii",
+          "text": "A device powered by nature alone"
+        },
+        {
+          "key": "iii",
+          "text": "Creatures and plants that pointed the way"
+        },
+        {
+          "key": "iv",
+          "text": "Why a promising scheme came to an end"
+        },
+        {
+          "key": "v",
+          "text": "Putting local people at the centre"
+        },
+        {
+          "key": "vi",
+          "text": "Where the method works and how it may improve"
+        },
+        {
+          "key": "vii",
+          "text": "The rising cost of delivering water by truck"
+        },
+        {
+          "key": "viii",
+          "text": "Government funding for desert research"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "Paragraph A",
+          "answer": "i"
+        },
+        {
+          "number": 15,
+          "text": "Paragraph B",
+          "answer": "ii"
+        },
+        {
+          "number": 16,
+          "text": "Paragraph C",
+          "answer": "iii"
+        },
+        {
+          "number": 17,
+          "text": "Paragraph D",
+          "answer": "iv"
+        },
+        {
+          "number": 18,
+          "text": "Paragraph E",
+          "answer": "v"
+        },
+        {
+          "number": 19,
+          "text": "Paragraph F",
+          "answer": "vi"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 20,
+      "endNumber": 21,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "They need no energy other than the wind."
+        },
+        {
+          "key": "B",
+          "text": "They are expensive to manufacture."
+        },
+        {
+          "key": "C",
+          "text": "They can be repaired using ordinary tools."
+        },
+        {
+          "key": "D",
+          "text": "They work best during periods of heavy rain."
+        },
+        {
+          "key": "E",
+          "text": "They must be moved when the seasons change."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 20,
+          "text": "Which TWO features of fog collectors are mentioned in the passage?",
+          "answer": "A"
+        },
+        {
+          "number": 21,
+          "text": "Which TWO features of fog collectors are mentioned in the passage?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 22,
+      "endNumber": 23,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Farmers are able to grow more crops."
+        },
+        {
+          "key": "B",
+          "text": "Women and girls spend less time collecting water."
+        },
+        {
+          "key": "C",
+          "text": "Tourists have started to visit the area."
+        },
+        {
+          "key": "D",
+          "text": "Local people have learned to maintain the system."
+        },
+        {
+          "key": "E",
+          "text": "The villages sell their surplus water."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 22,
+          "text": "Which TWO benefits of the project in Morocco are mentioned in the passage?",
+          "answer": "B"
+        },
+        {
+          "number": 23,
+          "text": "Which TWO benefits of the project in Morocco are mentioned in the passage?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 24,
+      "endNumber": 26,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 24,
+          "text": "Fog harvesting is only possible where fog is frequent, the wind is steady and there are ________ high enough to catch the fog.",
+          "answer": "hills"
+        },
+        {
+          "number": 25,
+          "text": "If the fog has passed over polluted areas, the water may need ________.",
+          "answer": "treatment"
+        },
+        {
+          "number": 26,
+          "text": "Some experts believe the biggest obstacle is a lack of ________.",
+          "answer": "money"
+        }
+      ]
+    }
+  ]
+}
