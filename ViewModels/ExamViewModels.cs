@@ -86,6 +86,7 @@ namespace IELTS_Project.ViewModels
         public string? ImageAlt { get; set; }
         public List<LayoutLineVm>? Lines { get; set; }
         public LayoutTableVm? Table { get; set; }
+        public List<string>? Flow { get; set; } // akış şeması: yukarıdan aşağı oklarla bağlı kutular, "{25}" boşluk
     }
 
     public class LayoutLineVm
@@ -128,6 +129,8 @@ namespace IELTS_Project.ViewModels
         public List<ResultRowVm> Rows { get; set; } = new();
         public List<TranscriptLineVm> Transcript { get; set; } = new();   // sadece Listening
         public int Correct => Rows.Count(r => r.IsCorrect);
+        // Bu bölüm deneme çözüldükten sonra yeniden yazıldı: sorular ve metin artık farklı, sadece puan gösterilir
+        public bool Revised { get; set; }
     }
 
     public record ResultRowVm(int Number, string Question, string? UserAnswer, string CorrectAnswer, bool IsCorrect);

@@ -42,6 +42,29 @@
         return new HtmlString(html.ToString());
     }
 
+    // Akış şeması kutusundaki boşluk: kutuda harfli seçenek listesi varsa harf seçilir, yoksa kelime yazılır
+    string BlankSelect(QuestionVm q, List<OptionVm> options)
+    {
+        var opts = string.Concat(options.Select(o => $"<option value=\"{o.Key}\">{o.Key}</option>"));
+        return $"<span class=\"q-num q-num-inline\">{q.Number}</span><select id=\"q{q.Number}\" name=\"answers[{q.Id}]\" class=\"q-select q-select-inline\" data-number=\"{q.Number}\" aria-label=\"Question {q.Number}\"><option value=\"\"></option>{opts}</select>";
+    }
+
+    IHtmlContent FlowStep(string text, Dictionary<int, QuestionVm> byNumber, List<OptionVm> options)
+    {
+        var enc = System.Text.Encodings.Web.HtmlEncoder.Default;
+        var html = new System.Text.StringBuilder();
+        var last = 0;
+        foreach (Match m in IELTS_Project.Services.ExamImportService.LayoutToken.Matches(text))
+        {
+            html.Append(enc.Encode(text[last..m.Index]));
+            var q = byNumber[int.Parse(m.Groups[1].Value)];
+            html.Append(options.Count > 0 ? BlankSelect(q, options) : BlankInput(q));
+            last = m.Index + m.Length;
+        }
+        html.Append(enc.Encode(text[last..]));
+        return new HtmlString(html.ToString());
+    }
+
     int? FirstToken(string text)
     {
         var m = IELTS_Project.Services.ExamImportService.LayoutToken.Match(text);
@@ -60,6 +83,7 @@
             var byNumber = g.Questions.ToDictionary(q => q.Number);
             var hasNotes = layout?.Lines is { Count: > 0 };
             var hasTable = layout?.Table is { Rows.Count: > 0 };
+            var hasFlow = layout?.Flow is { Count: > 0 };
         }
 
         @if (!string.IsNullOrEmpty(layout?.Image))
@@ -143,6 +167,48 @@
                         }
                     </tbody>
                 </table>
+            </div>
+        }
+        else if (hasFlow)
+        {
+            @* Akış şeması: adımlar yukarıdan aşağı oklarla bağlı kutular; harfli seçenekler varsa kutu yanda listelenir *@
+            <div class="q-flow-wrap@(g.OptionList.Count > 0 ? " has-box" : "")">
+                @if (g.OptionList.Count > 0)
+                {
+                    <dl class="q-box q-flow-box">
+                        @if (!string.IsNullOrEmpty(layout!.BoxTitle))
+                        {
+                            <div class="q-box-title">@layout.BoxTitle</div>
+                        }
+                        @foreach (var o in g.OptionList)
+                        {
+                            <div class="q-box-row">
+                                <dt>@o.Key</dt>
+                                <dd>@o.Text</dd>
+                            </div>
+                        }
+                    </dl>
+                }
+                <div class="q-flow">
+                    @if (!string.IsNullOrEmpty(layout!.Title))
+                    {
+                        <h3 class="q-flow-title">@layout.Title</h3>
+                    }
+                    <ol class="q-flow-steps">
+                        @foreach (var step in layout.Flow!)
+                        {
+                            var n = FirstToken(step);
+                            if (n is int fn)
+                            {
+                                <li class="q q-flow-step" id="q-@fn" data-number="@fn"><p class="q-text">@FlowStep(step, byNumber, g.OptionList)</p></li>
+                            }
+                            else
+                            {
+                                <li class="q-flow-step"><p class="q-text">@step</p></li>
+                            }
+                        }
+                    </ol>
+                </div>
             </div>
         }
         else

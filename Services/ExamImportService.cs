@@ -106,9 +106,40 @@ namespace IELTS_Project.Services
                     existing.Title = dto.Passage.Title;
                     changed = true;
                 }
+                var contentChanged = changed;
+
+                if (existing.AudioPath != dto.Passage.AudioPath || existing.EstimatedMinutes != dto.Passage.EstimatedMinutes)
+                {
+                    existing.AudioPath = dto.Passage.AudioPath;
+                    existing.EstimatedMinutes = dto.Passage.EstimatedMinutes;
+                    changed = true;
+                }
+                if (test.TotalMinutes != dto.Test.TotalMinutes)
+                {
+                    test.TotalMinutes = dto.Test.TotalMinutes;
+                    changed = true;
+                }
 
                 var groups = await _db.QuestionGroups.Include(g => g.Questions)
                     .Where(g => g.ExamPassageId == existing.Id).ToListAsync();
+
+                // Bölüm yeniden yazıldıysa grupların sınırları değişmiş olabilir (ör. 5+5 yerine 4+6).
+                // Soru numaraları bölüm genelinde aynıysa gruplar yeniden kurulur, soru kayıtları numarasına göre taşınır:
+                // geçmiş denemelerin cevapları aynı numaralı soruya bağlı kalır.
+                if (!SameGrouping(groups, dto.QuestionGroups) && SameNumbers(groups, dto.QuestionGroups))
+                {
+                    RebuildGroups(existing, groups, dto.QuestionGroups);
+                    existing.QuestionsRevisedAt = DateTime.UtcNow;
+                    await _db.SaveChangesAsync();
+                    _logger.LogInformation("{Title} / bölüm {Order}: soru grupları yeniden kuruldu", dto.Test.Title, dto.Passage.Order);
+                    return true;
+                }
+
+                // Cevap anahtarı değiştiyse ya da hem metin hem sorular değiştiyse bölüm yeniden yazılmış sayılır:
+                // eski denemelerin cevapları artık bu sorulara ait değildir (bkz. ExamPassage.QuestionsRevisedAt)
+                if (IsRevision(groups, dto.QuestionGroups, contentChanged))
+                    existing.QuestionsRevisedAt = DateTime.UtcNow;
+
                 foreach (var g in dto.QuestionGroups)
                 {
                     var stored = groups.FirstOrDefault(x => x.Order == g.Order);
@@ -151,6 +182,55 @@ namespace IELTS_Project.Services
             test.Passages.Add(passage);
             await _db.SaveChangesAsync();
             return true;
+        }
+
+        private static bool IsRevision(List<QuestionGroup> stored, List<GroupDto> groups, bool contentChanged)
+        {
+            var byNumber = stored.SelectMany(s => s.Questions).ToDictionary(q => q.Number);
+            var keyChanged = false;
+            var textChanged = false;
+            foreach (var q in groups.SelectMany(g => g.Questions))
+            {
+                if (!byNumber.TryGetValue(q.Number, out var sq)) continue;
+                var fresh = new Question();
+                ApplyQuestion(fresh, q);
+                if (sq.Answer != fresh.Answer || sq.OptionsJson != fresh.OptionsJson) keyChanged = true;
+                if (sq.Text != fresh.Text) textChanged = true;
+            }
+            return keyChanged || (contentChanged && textChanged);
+        }
+
+        // Her grubun (sırasına göre) soru numaraları dosyadakiyle aynı mı
+        private static bool SameGrouping(List<QuestionGroup> stored, List<GroupDto> groups) =>
+            stored.Count == groups.Count && groups.All(g =>
+                stored.FirstOrDefault(s => s.Order == g.Order) is { } s
+                && s.Questions.Select(q => q.Number).OrderBy(n => n).SequenceEqual(g.Questions.Select(q => q.Number).OrderBy(n => n)));
+
+        // Bölümün tüm soru numaraları aynı mı (gruplara dağılımı farklı olabilir)
+        private static bool SameNumbers(List<QuestionGroup> stored, List<GroupDto> groups) =>
+            stored.SelectMany(s => s.Questions.Select(q => q.Number)).OrderBy(n => n)
+                .SequenceEqual(groups.SelectMany(g => g.Questions.Select(q => q.Number)).OrderBy(n => n));
+
+        private void RebuildGroups(ExamPassage passage, List<QuestionGroup> stored, List<GroupDto> groups)
+        {
+            var byNumber = stored.SelectMany(s => s.Questions).ToDictionary(q => q.Number);
+            foreach (var g in groups.OrderBy(g => g.Order))
+            {
+                var group = new QuestionGroup { Order = g.Order, ExamPassage = passage };
+                ApplyGroup(group, g);
+                foreach (var q in g.Questions)
+                {
+                    var question = byNumber[q.Number];
+                    ApplyQuestion(question, q);
+                    question.QuestionGroup = group;
+                    group.Questions.Add(question);
+                }
+                _db.QuestionGroups.Add(group);
+            }
+            // Sorular yeni gruplara geçtikten sonra eski gruplar silinir (silme sorulara yayılmasın)
+            _db.ChangeTracker.DetectChanges();
+            foreach (var s in stored)
+                _db.QuestionGroups.Remove(s);
         }
 
         private static void ApplyGroup(QuestionGroup group, GroupDto g)
@@ -261,7 +341,7 @@ namespace IELTS_Project.Services
                 throw new InvalidDataException("Aynı soru numarası birden fazla kez kullanılmış.");
         }
 
-        // Not kağıdı / tablo düzeninde grubun her sorusu tam bir kez yer almalı
+        // Not kağıdı / tablo / akış şeması düzeninde grubun her sorusu tam bir kez yer almalı
         private static void ValidateLayout(GroupDto g)
         {
             if (g.Layout is not { ValueKind: JsonValueKind.Object } layout) return;
@@ -278,6 +358,12 @@ namespace IELTS_Project.Services
                     foreach (var cell in row.EnumerateArray())
                         foreach (System.Text.RegularExpressions.Match m in LayoutToken.Matches(cell.GetString() ?? ""))
                             refs.Add(int.Parse(m.Groups[1].Value));
+            }
+            if (layout.TryGetProperty("flow", out var flow))
+            {
+                foreach (var step in flow.EnumerateArray())
+                    foreach (System.Text.RegularExpressions.Match m in LayoutToken.Matches(step.GetString() ?? ""))
+                        refs.Add(int.Parse(m.Groups[1].Value));
             }
             if (refs.Count == 0) return; // sadece başlık
 

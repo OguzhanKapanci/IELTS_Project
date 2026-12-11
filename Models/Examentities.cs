@@ -67,6 +67,10 @@ namespace IELTS_Project.Models
         // Metni ve cevap anahtarını kontrol ettikten sonra true yapılır
         public bool IsApproved { get; set; }
 
+        // Bölüm yeniden yazılıp soruları değiştiğinde dolar. Bu tarihten önce çözülmüş denemelerin cevapları
+        // eski sorulara aittir: sonuç sayfasında yeni sorularla yan yana gösterilmez, istatistiklere katılmaz.
+        public DateTime? QuestionsRevisedAt { get; set; }
+
         public List<QuestionGroup> QuestionGroups { get; set; } = new();
     }
 

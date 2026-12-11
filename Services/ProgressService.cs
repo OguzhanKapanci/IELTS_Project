@@ -90,6 +90,9 @@ namespace IELTS_Project.Services
 
             var answers = await _db.AttemptAnswers
                 .Where(x => recentIds.Contains(x.TestAttemptId))
+                // Sonradan yeniden yazılan bölümlerin eski cevapları yeni soru türleriyle karışmasın
+                .Where(x => x.Question.QuestionGroup.ExamPassage.QuestionsRevisedAt == null
+                            || x.Question.QuestionGroup.ExamPassage.QuestionsRevisedAt < x.TestAttempt.SubmittedAt)
                 .Select(x => new { x.TestAttempt.ExamTest.Skill, x.Question.QuestionGroup.Type, x.IsCorrect })
                 .ToListAsync();
 

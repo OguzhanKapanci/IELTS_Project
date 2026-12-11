@@ -6,7 +6,7 @@
     string FormatDuration(TimeSpan? d) => d == null ? "-" : $"{(int)d.Value.TotalMinutes} dk {d.Value.Seconds} sn";
 
     // Transcript'te cevap satırlarını doğru/yanlış rengiyle işaretlemek için
-    var correctNumbers = Model.Parts.SelectMany(p => p.Rows).Where(r => r.IsCorrect).Select(r => r.Number).ToHashSet();
+    var correctNumbers = Model.Parts.Where(p => !p.Revised).SelectMany(p => p.Rows).Where(r => r.IsCorrect).Select(r => r.Number).ToHashSet();
 }
 
 <div class="container py-5 rd-page">
@@ -46,67 +46,79 @@
     @foreach (var part in Model.Parts)
     {
         <section class="rd-part">
-            <h2>
-                @(isListening ? "Part" : "Passage") @part.Order: @part.Title
-                <span>@part.Correct / @part.Rows.Count</span>
-            </h2>
-
-            <table class="rd-table">
-                <thead>
-                    <tr>
-                        <th class="rd-col-num">#</th>
-                        <th>Soru</th>
-                        <th>Senin cevabın</th>
-                        <th>Doğru cevap</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    @foreach (var r in part.Rows)
-                    {
-                        <tr class="@(r.IsCorrect ? "is-correct" : "is-wrong")">
-                            <td class="rd-col-num">@r.Number</td>
-                            <td>@r.Question</td>
-                            <td>
-                                @if (r.UserAnswer == null)
-                                {
-                                    <span class="rd-muted">Boş</span>
-                                }
-                                else
-                                {
-                                    @r.UserAnswer
-                                }
-                                <span class="rd-mark" aria-label="@(r.IsCorrect ? "Doğru" : "Yanlış")">@(r.IsCorrect ? "✓" : "✗")</span>
-                            </td>
-                            <td>@r.CorrectAnswer</td>
-                        </tr>
-                    }
-                </tbody>
-            </table>
-
-            @if (part.Transcript.Count > 0)
+            @if (part.Revised)
             {
-                <details class="transcript">
-                    <summary>Konuşma metnini göster</summary>
-                    <div class="transcript-body">
-                        @foreach (var line in part.Transcript)
+                @* Deneme çözüldükten sonra bu bölüm yeniden yazıldı: eski cevaplar yeni sorularla eşleşmez *@
+                <h2>
+                    @(isListening ? "Part" : "Passage") @part.Order
+                    <span>@part.Correct / @part.Rows.Count</span>
+                </h2>
+                <p class="rd-revised">Bu bölüm sen çözdükten sonra yenilendi. Puanın aynen duruyor, ama soruları ve metni değiştiği için eski cevaplarını burada gösteremiyoruz.</p>
+            }
+            else
+            {
+                <h2>
+                    @(isListening ? "Part" : "Passage") @part.Order: @part.Title
+                    <span>@part.Correct / @part.Rows.Count</span>
+                </h2>
+
+                <table class="rd-table">
+                    <thead>
+                        <tr>
+                            <th class="rd-col-num">#</th>
+                            <th>Soru</th>
+                            <th>Senin cevabın</th>
+                            <th>Doğru cevap</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var r in part.Rows)
                         {
-                            var hasAnswer = line.Q is { Count: > 0 };
-                            <p class="transcript-line @(hasAnswer ? "has-answer" : "")">
-                                <span class="transcript-speaker">@line.Speaker</span>
-                                <span class="transcript-text">
-                                    @line.Text
-                                    @if (hasAnswer)
+                            <tr class="@(r.IsCorrect ? "is-correct" : "is-wrong")">
+                                <td class="rd-col-num">@r.Number</td>
+                                <td>@r.Question</td>
+                                <td>
+                                    @if (r.UserAnswer == null)
                                     {
-                                        foreach (var n in line.Q!)
-                                        {
-                                            <span class="q-tag @(correctNumbers.Contains(n) ? "is-correct" : "is-wrong")" title="Soru @n'in cevabı bu cümlede">@n</span>
-                                        }
+                                        <span class="rd-muted">Boş</span>
                                     }
-                                </span>
-                            </p>
+                                    else
+                                    {
+                                        @r.UserAnswer
+                                    }
+                                    <span class="rd-mark" aria-label="@(r.IsCorrect ? "Doğru" : "Yanlış")">@(r.IsCorrect ? "✓" : "✗")</span>
+                                </td>
+                                <td>@r.CorrectAnswer</td>
+                            </tr>
                         }
-                    </div>
-                </details>
+                    </tbody>
+                </table>
+
+                @if (part.Transcript.Count > 0)
+                {
+                    <details class="transcript">
+                        <summary>Konuşma metnini göster</summary>
+                        <div class="transcript-body">
+                            @foreach (var line in part.Transcript)
+                            {
+                                var hasAnswer = line.Q is { Count: > 0 };
+                                <p class="transcript-line @(hasAnswer ? "has-answer" : "")">
+                                    <span class="transcript-speaker">@line.Speaker</span>
+                                    <span class="transcript-text">
+                                        @line.Text
+                                        @if (hasAnswer)
+                                        {
+                                            foreach (var n in line.Q!)
+                                            {
+                                                <span class="q-tag @(correctNumbers.Contains(n) ? "is-correct" : "is-wrong")" title="Soru @n'in cevabı bu cümlede">@n</span>
+                                            }
+                                        }
+                                    </span>
+                                </p>
+                            }
+                        </div>
+                    </details>
+                }
             }
         </section>
     }

@@ -1061,6 +1061,91 @@ button {
     line-height: 1.5;
 }
 
+/* Akış şeması: adımlar oklarla bağlı kutular; harfli seçenek kutusu varsa geniş ekranda yanda durur */
+.q-flow-wrap.has-box {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+    gap: 1.25rem;
+    align-items: start;
+}
+
+.q-flow-box {
+    margin: 0;
+}
+
+.q-flow-title {
+    font-family: var(--ex-display);
+    font-size: 1.15rem;
+    font-weight: 600;
+    text-align: center;
+    margin: 0 0 .75rem;
+}
+
+.q-flow-steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.q-flow-step {
+    position: relative;
+    border: 1px solid var(--ex-sand);
+    border-radius: 8px;
+    background: var(--ex-paper);
+    padding: .6rem .8rem;
+    text-align: center;
+}
+
+.q-flow-step .q-text {
+    margin: 0;
+    line-height: 1.9;
+}
+
+/* Kutular arasındaki aşağı ok */
+.q-flow-step + .q-flow-step {
+    margin-top: 1.6rem;
+}
+
+.q-flow-step + .q-flow-step::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: -1.45rem;
+    height: 1.05rem;
+    border-left: 2px solid var(--ex-accent);
+    transform: translateX(-1px);
+}
+
+.q-flow-step + .q-flow-step::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: -.5rem;
+    border: 6px solid transparent;
+    border-top: 7px solid var(--ex-accent);
+    border-bottom: 0;
+    transform: translateX(-6px);
+}
+
+.q-flow-step .q-input {
+    width: 7.5rem;
+}
+
+.q-select-inline {
+    width: auto;
+    min-width: 4rem;
+    display: inline-block;
+}
+
+@media (max-width: 768px) {
+    .q-flow-wrap.has-box {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
 .q-table-wrap {
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;

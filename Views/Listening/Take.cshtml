@@ -1,4 +1,6 @@
 @model TakeVm
+@* Ses dosyası aynı adla yeniden üretilirse tarayıcı eskisini çalmasın: adrese dosya sürümü eklenir *@
+@inject Microsoft.AspNetCore.Mvc.ViewFeatures.IFileVersionProvider AudioVersion
 @{
     Layout = "_ExamLayout";
     ViewData["Title"] = Model.Title;
@@ -50,7 +52,7 @@
             </div>
 
             @* Ses dosyası: kontrolsüz (controls yok), sadece listening-audio.js yönetir *@
-            <audio class="part-audio" data-part="@p.Order" src="@p.AudioPath" preload="auto"></audio>
+            <audio class="part-audio" data-part="@p.Order" src="@(p.AudioPath == null ? null : AudioVersion.AddFileVersionToPath(Context.Request.PathBase, p.AudioPath))" preload="auto"></audio>
         </section>
     }
 

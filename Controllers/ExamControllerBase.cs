@@ -317,6 +317,7 @@ namespace IELTS_Project.Controllers
                 {
                     Order = p.Order,
                     Title = p.Title,
+                    Revised = p.QuestionsRevisedAt > attempt.SubmittedAt,
                     Transcript = Skill == ExamSkill.Listening ? Parse<List<TranscriptLineVm>>(p.ContentJson) ?? new() : new(),
                     Rows = p.QuestionGroups
                         .SelectMany(g => g.Questions.Select(q => (Group: g, Question: q)))
