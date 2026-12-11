@@ -34,7 +34,17 @@ namespace IELTS_Project.Controllers
         private string UserId => User.FindFirstValue(ClaimTypes.NameIdentifier)!;
 
         // GET /Progress
-        public async Task<IActionResult> Index() => View(await _progress.BuildAsync(UserId));
+        public async Task<IActionResult> Index()
+        {
+            var vm = await _progress.BuildAsync(UserId);
+            // Plan hâlâ hazırlanıyorsa (ör. kullanıcı sayfadan çıkıp geri döndüyse) düğme kapalı, bilgi notu görünür
+            if (Generating.ContainsKey(UserId))
+            {
+                vm.CanCreatePlan = false;
+                vm.PlanHint = "Planın hazırlanıyor. Birkaç saniye sonra sayfayı yenile; plan hazır olunca burada görünecek.";
+            }
+            return View(vm);
+        }
 
         // POST /Progress/Target  -> hedef band (boş gönderilirse hedef kaldırılır)
         [HttpPost]
@@ -65,8 +75,12 @@ namespace IELTS_Project.Controllers
         // Kural ProgressService'te: ilk plan için her bölümden bir test, sonra 7 gün + en az bir yeni test.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Plan(CancellationToken ct)
+        public async Task<IActionResult> Plan()
         {
+            // İstek, kullanıcı sayfadan çıksa da (bağlantı kopsa da) sonuna kadar çalışır ve plan kaydedilir:
+            // OpenAI iptal edilen isteği de ücretlendirir, yarıda kesmek sadece parayı boşa harcar.
+            // Süre sınırını OpenAIClient'ın HttpClient zaman aşımı koyar.
+            var ct = CancellationToken.None;
             var userId = UserId;
             if (!Generating.TryAdd(userId, 0))
                 return RedirectToAction(nameof(Index), null, "plan");
@@ -80,8 +94,8 @@ namespace IELTS_Project.Controllers
                     return RedirectToAction(nameof(Index), null, "plan");
                 }
 
-                var summary = await _progress.PlanInputAsync(userId, vm);
-                var content = await _planner.CreateAsync(summary, ct);
+                var (summary, testQueue) = await _progress.PlanInputAsync(userId, vm);
+                var content = await _planner.CreateAsync(summary, testQueue, ct);
 
                 _db.StudyPlans.Add(new StudyPlan
                 {

@@ -249,7 +249,8 @@ namespace IELTS_Project.Services
 
         // ---------------------------------------------------------------
         // Yapay zekâ çalışma planı için öğrencinin durumunun düz metin özeti
-        public async Task<string> PlanInputAsync(string userId, ProgressVm vm)
+        // Plan için modele giden özet + her bölümde önerilecek testlerin sırası (program bu sırayla yazılır, bkz. StudyPlanGenerator.AssignTests)
+        public async Task<(string Summary, Dictionary<ExamSkill, List<string>> TestQueue)> PlanInputAsync(string userId, ProgressVm vm)
         {
             string B(double? b) => b == null ? "not yet taken" : b.Value.ToString("0.0", CultureInfo.InvariantCulture);
             var sb = new StringBuilder();
@@ -316,11 +317,12 @@ namespace IELTS_Project.Services
             // Sitedeki testler: plan bunlardan isim vererek öneri yapabilsin (önce çözülmemişler)
             var solved = await _db.TestAttempts.Where(a => a.UserId == userId && a.SubmittedAt != null)
                 .Select(a => a.ExamTestId).Distinct().ToListAsync();
-            var tests = await _db.ExamTests
+            // Numara sırası (alfabetik sıra "Test 10"u "Test 2"den önce koyar ve model listenin başından seçer)
+            var tests = (await _db.ExamTests
                 .Where(t => t.Passages.Any() && t.Passages.All(p => p.IsApproved))
-                .OrderBy(t => t.Skill).ThenBy(t => t.Title)
                 .Select(t => new { t.Id, t.Title, t.Skill })
-                .ToListAsync();
+                .ToListAsync())
+                .OrderBy(t => t.Skill).ThenBy(t => TestTitleOrder.Number(t.Title)).ToList();
 
             // Planın açtığı ve hakkı kalan testler: program sadece bunları önerebilir
             var access = await _membership.AccessMapAsync(userId, tests.Select(t => (t.Id, t.Title)));
@@ -332,21 +334,54 @@ namespace IELTS_Project.Services
             sb.AppendLine($"WEAKEST SKILL (one full test of it every day): {weakest}");
 
             sb.AppendLine();
-            sb.AppendLine("TESTS THE STUDENT CAN STILL TAKE ON THEIR PLAN (recommend ONLY these, with these exact titles; each listed test at most as many times as its runs left):");
+            // Her bölümde önerilecek testler, sırasıyla: önce hiç çözülmemişler (küçük numaradan), sonra hakkı kalanların tekrarı.
+            // Program bu sırayı izler: 1. gün en küçük numaralı çözülmemiş test, sonraki günler bir sonraki.
+            var queues = new Dictionary<ExamSkill, List<string>>();
+            sb.AppendLine("NEXT TESTS FOR EACH SKILL, IN THE ORDER TO USE THEM (the first test of a skill in the week is the first one listed, the second is the second, and so on; recommend ONLY these, never any other title):");
             foreach (var skill in tests.Select(t => t.Skill).Distinct())
             {
                 var list = open.Where(t => t.Skill == skill).ToList();
-                sb.AppendLine($"{skill}: {(list.Count == 0 ? "none left" : list.Count + " test(s)")}");
-                foreach (var t in list)
-                {
-                    var left = access[t.Id].RunsLeft;
-                    sb.AppendLine($"- {t.Title}{(solved.Contains(t.Id) ? " — already taken" : " — not taken yet")}{(left == null ? "" : $" — {left} run(s) left")}");
-                }
+                var queue = BuildTestQueue(list.Select(t => (t.Title, Taken: solved.Contains(t.Id), access[t.Id].RunsLeft)).ToList());
+                queues[skill] = queue;
+                sb.AppendLine($"{skill}: {(queue.Count == 0 ? "none left" : string.Join(" → ", queue.Take(8)) + (queue.Count > 8 ? " → …" : ""))}");
             }
             var mockBlocked = await _membership.MockBlockedReasonAsync(userId);
-            sb.AppendLine(mockBlocked == null ? "- Full mock exam (all four skills in exam order) — available" : "- Full mock exam — NOT available on the student's plan now");
+            sb.AppendLine(mockBlocked == null ? "Full mock exam (all four skills in exam order): available" : "Full mock exam: NOT available on the student's plan now");
 
-            return sb.ToString();
+            return (sb.ToString(), queues);
+        }
+
+        // Bir bölümün test sırası: çözülmemişler numara sırasıyla, sonra kalan haklarla tekrarlar (yine numara sırasıyla).
+        // Hak sınırı yoksa (null) liste birkaç tur tekrarlanır; bir haftalık plana yetecek kadar.
+        public static List<string> BuildTestQueue(List<(string Title, bool Taken, int? RunsLeft)> tests)
+        {
+            const int MaxLength = 30;
+            var queue = new List<string>();
+            var left = tests.ToDictionary(t => t.Title, t => t.RunsLeft);
+
+            foreach (var t in tests.Where(t => !t.Taken))
+            {
+                if (left[t.Title] is <= 0) continue;
+                queue.Add(t.Title);
+                if (left[t.Title] is int n) left[t.Title] = n - 1;
+            }
+
+            // Tekrar turları: önce daha önce çözülmüşler (öğrenci onları zaten bitirmiş), hepsi küçük numaradan
+            var retakeOrder = tests.Where(t => t.Taken).Concat(tests.Where(t => !t.Taken)).Select(t => t.Title).ToList();
+            while (queue.Count < MaxLength)
+            {
+                var added = false;
+                foreach (var title in retakeOrder)
+                {
+                    if (queue.Count >= MaxLength) break;
+                    if (left[title] is <= 0) continue;
+                    queue.Add(title);
+                    if (left[title] is int n) left[title] = n - 1;
+                    added = true;
+                }
+                if (!added) break;
+            }
+            return queue;
         }
     }
 }

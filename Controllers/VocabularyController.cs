@@ -307,8 +307,10 @@ namespace IELTS_Project.Controllers
         // POST /Vocabulary/Meanings  -> anlamı olmayan kelimeleri tek istekte yapay zekâyla doldurur (sadece kullanıcı basınca)
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Meanings(CancellationToken ct)
+        public async Task<IActionResult> Meanings()
         {
+            // Kullanıcı sayfadan çıksa da istek tamamlanır ve anlamlar kaydedilir (iptal edilen istek de ücretlendirilir)
+            var ct = CancellationToken.None;
             var userId = UserId;
             if (!Filling.TryAdd(userId, 0)) return RedirectToAction(nameof(Index));
 
