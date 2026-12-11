@@ -64,11 +64,12 @@
 
         @if (!string.IsNullOrEmpty(layout?.Image))
         {
-            @* Harita / plan soruları: görsel soruların üstünde durur, büyütmek için yeni sekmede açılır *@
+            @* Harita / plan soruları: görsel soruların üstünde durur; tıklanınca aynı sayfada büyütülür (exam.js) *@
             <figure class="q-map">
-                <a href="@layout.Image" target="_blank" rel="noopener">
+                <button type="button" class="q-map-open" aria-label="Haritayı büyüt">
                     <img src="@layout.Image" alt="@(layout.ImageAlt ?? layout.Title ?? "Map")" loading="lazy" />
-                </a>
+                    <span class="q-map-hint" aria-hidden="true">Büyütmek için tıkla</span>
+                </button>
             </figure>
         }
 

@@ -239,6 +239,53 @@
         return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
     }
 
+    // ---------- Harita büyütme ----------
+    // Harita sorularındaki görsel yeni sekmede değil, aynı sayfada tam ekran açılır (sınav sayfasından çıkılmaz).
+    // Açık pencerede görsele tıklamak yakınlaştırır / uzaklaştırır; Esc, kapat düğmesi veya boşluğa tıklamak kapatır.
+    const mapButtons = form.querySelectorAll('.q-map-open');
+    if (mapButtons.length) {
+        const viewer = document.createElement('dialog');
+        viewer.className = 'map-viewer';
+        viewer.setAttribute('aria-label', 'Harita');
+        viewer.innerHTML =
+            '<button type="button" class="map-viewer-close" aria-label="Kapat">&times;</button>' +
+            '<div class="map-viewer-body"><img alt="" /></div>' +
+            '<p class="map-viewer-hint">Yakınlaştırmak için haritaya dokun</p>';
+        document.body.appendChild(viewer);
+
+        const body = viewer.querySelector('.map-viewer-body');
+        const big = body.querySelector('img');
+
+        const close = () => {
+            viewer.classList.remove('is-zoomed');
+            viewer.close();
+        };
+
+        mapButtons.forEach(btn => btn.addEventListener('click', () => {
+            const img = btn.querySelector('img');
+            big.src = img.currentSrc || img.src;
+            big.alt = img.alt;
+            viewer.classList.remove('is-zoomed');
+            viewer.showModal();
+        }));
+
+        const hint = viewer.querySelector('.map-viewer-hint');
+        big.addEventListener('click', e => {
+            e.stopPropagation();
+            const zoomed = viewer.classList.toggle('is-zoomed');
+            hint.textContent = zoomed ? 'Küçültmek için haritaya dokun' : 'Yakınlaştırmak için haritaya dokun';
+        });
+        viewer.querySelector('.map-viewer-close').addEventListener('click', close);
+        // Görselin dışına (karartılmış alana) tıklayınca kapanır
+        viewer.addEventListener('click', e => {
+            if (e.target === viewer || e.target === body) close();
+        });
+        viewer.addEventListener('close', () => {
+            viewer.classList.remove('is-zoomed');
+            hint.textContent = 'Yakınlaştırmak için haritaya dokun';
+        });
+    }
+
     // ---------- Başlangıç ----------
     restore();
     multis.forEach(restoreMulti);
