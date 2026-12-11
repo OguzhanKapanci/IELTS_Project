@@ -3,41 +3,129 @@
     "title": "Listening Test 1",
     "skill": "Listening",
     "module": "Academic",
-    "totalMinutes": 22,
+    "totalMinutes": 25,
     "totalQuestions": 40
   },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lec": {
+      "name": "Lecturer",
+      "voice": "af_sky",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
   "passage": {
     "order": 4,
-    "title": "Lecture: urban heat islands",
-    "estimatedMinutes": 8,
+    "title": "Lecture: what ice cores tell us",
+    "estimatedMinutes": 10,
     "isApproved": true,
-    "audioPath": "/audio/listening/test01/part4.mp3"
-  },
-  "speakers": {
-    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
-    "lec": { "name": "Lecturer", "voice": "bf_alice", "lang": "en-gb" }
+    "audioPath": "/audio/listening/test18/part4.mp3"
   },
   "script": [
-    { "narrator": "Part 4. You will hear part of a lecture about urban heat islands. First, you have some time to look at questions 31 to 40." },
-    { "pause": 45 },
-    { "narrator": "Now listen carefully and answer questions 31 to 40." },
-    { "pause": 1.5 },
-
-    { "s": "lec", "text": "Good afternoon. Today I'm going to talk about a problem that affects almost every large city in the world: the urban heat island. Put simply, this is the tendency for cities to be noticeably warmer than the countryside around them, sometimes by several degrees, and especially at night." },
-    { "s": "lec", "text": "Let's begin with the causes. The first is the materials that cities are built from. Dark surfaces, such as roads and roofs, absorb a great deal of energy from the sun during the day, and then release it slowly as heat after the sun has gone down.", "q": [31] },
-    { "s": "lec", "text": "The second cause is the lack of vegetation. In the countryside, plants release water into the air, and this process of evaporation has a natural cooling effect. In cities, where there are far fewer trees, this cooling largely disappears.", "q": [32] },
-    { "s": "lec", "text": "The third cause is the heat that human activity produces directly. Vehicles, air conditioners and factories all release heat into the surrounding air. In the centre of a busy city, this can make a surprisingly large contribution.", "q": [33] },
-    { "s": "lec", "text": "So, why does this matter? One obvious effect is on energy use. In hot weather, people rely more heavily on fans and air conditioning, so the demand for electricity rises sharply in summer, which puts pressure on power networks.", "q": [34] },
-    { "s": "lec", "text": "There are also serious consequences for health. During heatwaves, cities record more heat-related illnesses than rural areas. Those at greatest risk are the elderly and the very young, whose bodies are less able to control their temperature.", "q": [35] },
-    { "s": "lec", "text": "Fortunately, there are a number of solutions, and many of them are relatively simple. One of the most effective is the so-called cool roof. This simply means painting roofs white, so that they reflect sunlight rather than absorbing it. On a hot day, a white roof can be more than thirty degrees cooler than a dark one.", "q": [36] },
-    { "s": "lec", "text": "Another approach is the green roof, where the roof is covered with soil and plants. As well as keeping buildings cool, green roofs provide valuable habitats for insects, including bees, which are often scarce in city centres.", "q": [37] },
-    { "s": "lec", "text": "Planting trees is also extremely important. Studies have shown that tree-lined streets can be several degrees cooler than similar streets without trees, partly because of the shade the trees provide.", "q": [38] },
-    { "s": "lec", "text": "And when new developments are built, engineers can choose lighter-coloured materials. Pavements, for example, can be made from paler stone or concrete, which stays cooler than traditional dark surfaces.", "q": [39] },
-    { "s": "lec", "text": "However, I want to finish by stressing that none of these measures works well on its own. The cities that have been most successful in reducing their temperatures are those that have combined several approaches. And above all, what they have in common is careful long-term planning. Without that, individual projects tend to have only a limited effect.", "q": [40] },
-    { "s": "lec", "text": "Next week, we'll look at some specific cities in more detail. Thank you." },
-
-    { "pause": 2 },
-    { "narrator": "That is the end of Part 4. That is also the end of the Listening test. You now have two minutes to check all of your answers." }
+    {
+      "narrator": "Part 4. You will hear a lecture about what scientists can learn from ice cores. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lec",
+      "text": "Good afternoon. Today we're going to look at one of the most valuable sources of information about the Earth's past climate, and that's ice cores. An ice core is a long cylinder of ice drilled out of an ice sheet or a glacier, and it can tell us about conditions on our planet going back hundreds of thousands of years."
+    },
+    {
+      "s": "lec",
+      "text": "Let's begin with how ice sheets form. In places like Greenland and Antarctica, it's so cold that the snow which falls in winter doesn't melt in summer. So each year a new layer of snow builds up on top of the last, and over thousands of years the weight of all that snow presses the lower layers into solid ice. That means the deeper you drill, the older the ice.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The first deep ice cores were drilled in Greenland in the 1960s, at a military research base. But the oldest ice we have comes from Antarctica, where the ice sheet is thicker and the snow falls much more slowly. One core drilled there contains ice that's around eight hundred thousand years old.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "So what can ice cores actually tell us? Well, the most remarkable thing is that as snow is pressed into ice, it traps tiny bubbles of air. Each of those bubbles is a sample of the atmosphere as it was when the ice formed. By analyzing them, scientists can measure how much carbon dioxide and methane there was in the air at different points in the past, and compare it with the levels today.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "The ice itself is also informative. Water contains different forms of oxygen, some slightly heavier than others, and the ratio between them depends on the temperature at the time the snow fell. So by measuring that ratio, researchers can work out past temperatures with surprising precision.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Ice cores also record particular events. When a large volcano erupts, it throws material high into the atmosphere, and some of it eventually falls on the ice sheets. So a layer of ash in a core is a sign of a major eruption, and in some cases scientists can even identify which volcano it came from.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "And then there's dust. During ice ages, the amount of dust in the cores increases dramatically. That's because the climate was very dry, with fewer plants to hold the soil in place, so much more dust was blown around the world by the wind.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Now, a few words about how the work is done. Drilling an ice core is slow and expensive, and once the cores are out of the ground, they have to be looked after very carefully. They're cut into sections about a meter long and kept in freezers at around minus thirty-six degrees Celsius. In the United States, for example, there's a national facility that stores thousands of meters of ice.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "To find the age of the ice, scientists can, near the surface, simply count the annual layers, rather like counting the rings of a tree, because summer and winter snow look slightly different. Deeper down, though, the layers are squeezed so thin that this becomes impossible, and computer models are used instead.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Finally, the future of this research. Ice cores don't only come from the polar regions. Glaciers in mountain ranges like the Andes and the Alps also hold valuable records, but many of them are melting fast as the climate warms, and their information could be lost forever. So an international project called Ice Memory is collecting cores from these glaciers and storing them in a specially built cave in Antarctica, where they'll be kept frozen for scientists of the future.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Meanwhile, teams are searching Antarctica for even older ice. If they succeed, they hope to find ice that's more than a million years old, which could help to explain a mysterious change in the pattern of the ice ages that happened around that time.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lec",
+      "text": "Next week, we'll look at another natural archive of past climate, and that's the sediment at the bottom of lakes and oceans."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. You now have thirty seconds to check your answers to Part 4."
+    },
+    {
+      "pause": 30
+    }
   ],
   "questionGroups": [
     {
@@ -45,20 +133,113 @@
       "type": "SENTENCE_COMPLETION",
       "startNumber": 31,
       "endNumber": 40,
-      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
       "wordLimit": 1,
-      "layout": {"title": "Urban heat islands", "lines": [{"q": 31}, {"q": 32}, {"q": 33}, {"q": 34}, {"q": 35}, {"q": 36}, {"q": 37}, {"q": 38}, {"q": 39}, {"q": 40}]},
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "layout": {
+        "title": "Ice cores",
+        "lines": [
+          {
+            "h": "How ice sheets form"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "t": "oldest ice: about 800,000 years old, from Antarctica"
+          },
+          {
+            "h": "What ice cores show"
+          },
+          {
+            "q": 33
+          },
+          {
+            "q": 34
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "h": "Working with cores"
+          },
+          {
+            "q": 37
+          },
+          {
+            "q": 38
+          },
+          {
+            "h": "The future"
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
       "questions": [
-        { "number": 31, "text": "Causes: dark surfaces such as roads and ________ absorb heat", "answer": "roofs" },
-        { "number": 32, "text": "Causes: fewer ________ means less cooling from evaporation", "answer": "trees" },
-        { "number": 33, "text": "Causes: heat from vehicles, air conditioners and ________", "answer": "factories" },
-        { "number": 34, "text": "Effects: higher demand for ________ in summer", "answer": "electricity" },
-        { "number": 35, "text": "Effects: greater risk to the ________ and the very young", "answer": "elderly" },
-        { "number": 36, "text": "Solutions: \"cool roofs\" are painted ________", "answer": "white" },
-        { "number": 37, "text": "Solutions: green roofs provide habitats for ________", "answer": "insects" },
-        { "number": 38, "text": "Solutions: tree-lined ________ can be several degrees cooler", "answer": "streets" },
-        { "number": 39, "text": "Solutions: lighter materials can be used for ________", "answer": "pavements", "acceptedAnswers": [ "pavements", "pavement", "sidewalks" ] },
-        { "number": 40, "text": "Most important factor: careful long-term ________", "answer": "planning" }
+        {
+          "number": 31,
+          "text": "layers of ________ that does not melt are pressed into ice",
+          "answer": "snow"
+        },
+        {
+          "number": 32,
+          "text": "the first deep cores were drilled in ________ in the 1960s",
+          "answer": "Greenland"
+        },
+        {
+          "number": 33,
+          "text": "tiny ________ of air show what the atmosphere was like",
+          "answer": "bubbles"
+        },
+        {
+          "number": 34,
+          "text": "the ratio of different forms of oxygen shows past ________",
+          "answer": "temperatures",
+          "acceptedAnswers": [
+            "temperatures",
+            "temperature"
+          ]
+        },
+        {
+          "number": 35,
+          "text": "a layer of ________ shows that a large volcano erupted",
+          "answer": "ash"
+        },
+        {
+          "number": 36,
+          "text": "high levels of dust show that the climate was very ________",
+          "answer": "dry"
+        },
+        {
+          "number": 37,
+          "text": "cores are stored in ________ at about -36°C",
+          "answer": "freezers"
+        },
+        {
+          "number": 38,
+          "text": "near the surface, age is found by counting ________ layers",
+          "answer": "annual"
+        },
+        {
+          "number": 39,
+          "text": "Ice Memory stores cores from mountain glaciers in a cave in ________",
+          "answer": "Antarctica"
+        },
+        {
+          "number": 40,
+          "text": "scientists hope to find ice more than a ________ years old",
+          "answer": "million"
+        }
       ]
     }
   ]

@@ -14,60 +14,60 @@
     "audioPath": null
   },
   "task": {
-    "examinerName": "Emma",
+    "examinerName": "Olivia",
     "part1": {
       "topics": [
         {
-          "name": "Your home town",
-          "intro": "Let's talk about your home town.",
+          "name": "Where you live",
+          "intro": "Let's talk about where you live. Do you live in a house or an apartment?",
           "questions": [
-            "Can you tell me about your hometown?",
-            "What do you like most about your home town?",
-            "Has your home town changed much in recent years?",
-            "Would you like to live there in the future? Why or why not?"
+            "What do you like most about the area you live in?",
+            "Is there anything you would like to change about your neighborhood?",
+            "Do you think you will live there for a long time? Why or why not?"
           ]
         },
         {
-          "name": "Weather",
-          "intro": "Now let's talk about the weather.",
+          "name": "Breakfast",
+          "intro": "Now let's talk about breakfast.",
           "questions": [
-            "What kind of weather do you like best?",
-            "Does the weather ever affect your mood?",
-            "Is there a season you don't enjoy? Why?"
+            "What do you usually have for breakfast?",
+            "Is breakfast an important meal in your country?",
+            "Did you eat the same kind of breakfast when you were a child?",
+            "Do you prefer to have breakfast at home or in a café? Why?"
           ]
         },
         {
-          "name": "Free time",
-          "intro": "Let's move on to talk about your free time.",
+          "name": "Letters and messages",
+          "intro": "Let's move on to talk about letters and messages.",
           "questions": [
-            "What do you usually do in your free time?",
-            "Do you prefer spending your free time alone or with other people?",
-            "Is there a new hobby you would like to try?"
+            "When did you last write a letter by hand?",
+            "Do you prefer to send text messages or make phone calls? Why?",
+            "Do you think people will still write letters in the future?"
           ]
         }
       ]
     },
     "part2": {
-      "topic": "Describe a skill you learned that you found difficult at first.",
+      "topic": "Describe a journey you made that took longer than you expected.",
       "points": [
-        "what the skill was",
-        "when and how you learned it",
-        "why you found it difficult"
+        "where you were going",
+        "how you traveled",
+        "why it took so long"
       ],
-      "ending": "and explain how you feel about this skill now.",
-      "roundingOff": "Do you still use this skill today?"
+      "ending": "and explain how you felt about the journey.",
+      "roundingOff": "Do you usually plan your journeys carefully?"
     },
     "part3": {
-      "theme": "learning new skills",
+      "theme": "transport and the future of travel",
       "questions": [
-        "Which skills do you think are most important for young people to learn today?",
-        "Is it better to learn a new skill from a teacher or by yourself, for example online?",
-        "Why do some people stop learning new things as they get older?",
-        "Should schools teach more practical skills, such as cooking or managing money?",
-        "Do you think employers value practical skills more than university degrees?",
-        "How has technology changed the way people learn new skills?",
-        "Is it more useful to be very good at one skill or fairly good at many different skills?",
-        "How might the skills people need change over the next twenty years?"
+        "What are the most common ways of getting around in your country?",
+        "Why do some people prefer to drive rather than use public transport?",
+        "How has the way people travel changed compared with fifty years ago?",
+        "What can governments do to reduce traffic in big cities?",
+        "Should drivers have to pay to enter city centers? Why or why not?",
+        "Do you think long journeys are less stressful than they used to be?",
+        "How might technology such as self-driving cars change the way we travel?",
+        "In the future, do you think people will travel more or less than they do now?"
       ]
     }
   },

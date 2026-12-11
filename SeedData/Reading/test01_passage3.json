@@ -8,38 +8,38 @@
   },
   "passage": {
     "order": 3,
-    "title": "The Usefulness of Forgetting",
+    "title": "Is Nostalgia Good for Us?",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
-        "label": "A",
-        "text": "For more than a century, forgetting was regarded by psychologists as a defect: evidence that the brain's storage system was imperfect. The German researcher Hermann Ebbinghaus, who tested his own memory of meaningless syllables in the 1880s, showed that most new information is lost within days unless it is reviewed. His 'forgetting curve' encouraged the view that memory is a container that slowly leaks, and that the purpose of education is to slow the leak. Ebbinghaus deliberately chose material that had no meaning so that his results would not be influenced by previous knowledge, and his methods were so rigorous that later studies have largely confirmed his findings. Yet the conclusion that was drawn from them – that forgetting represents a failure – went largely unquestioned for generations."
+        "label": "",
+        "text": "In 1688, a Swiss medical student named Johannes Hofer invented the word 'nostalgia', combining the Greek words for 'homecoming' and 'pain', to describe a disease he had observed among Swiss soldiers serving abroad. Its symptoms, he reported, included sadness, loss of appetite, fever and, in severe cases, death. For the next two centuries, doctors treated it as a genuine and potentially dangerous illness. Physicians disagreed about its cause: some blamed the constant ringing of cowbells in the Alps, which they believed damaged the brain, while others concluded that the soldiers were simply weak. By the twentieth century nostalgia was no longer considered a physical disease, but psychologists continued to regard it with suspicion, as a form of depression or as a sign that a person was unable to cope with the present."
       },
       {
-        "label": "B",
-        "text": "In recent years, however, a growing number of researchers have argued that forgetting is not simply a weakness but an active and often useful process. I find this argument persuasive. A memory system that stored everything would be not a gift but a burden. Every time we tried to recall where we had parked the car, we would be confronted with every other place we had ever parked it. The idea is not entirely new. In 1890, the philosopher William James observed that if we remembered everything, we should on most occasions be as ill off as if we remembered nothing. What has changed is that the claim can now be tested experimentally."
+        "label": "",
+        "text": "That view has changed dramatically over the past twenty years, largely as a result of research by the psychologist Constantine Sedikides and his colleagues at the University of Southampton. In a series of studies, they asked people to write about a nostalgic memory and then compared their mood and attitudes with those of people who had written about an ordinary event from their past. Again and again, the nostalgic group reported feeling more loved, more confident and more optimistic about the future. Nostalgic memories, it turned out, rarely focus on the self alone. They usually involve close relationships and important occasions such as family celebrations. Although they often contain a note of sadness, the overall feeling they produce is positive."
       },
       {
-        "label": "C",
-        "text": "Part of the evidence for this view comes from studies of the brain at the level of individual cells. Experiments on animals suggest that the brain possesses mechanisms whose job appears to be the removal of memories, and that these mechanisms are particularly active during sleep. If forgetting were merely the result of decay, it would be hard to explain why the brain devotes resources to bringing it about. In some studies, blocking these mechanisms caused the animals to retain memories that would normally have faded, while stimulating them led to faster forgetting. Such results suggest that the brain actively regulates which information is kept and which is discarded."
+        "label": "",
+        "text": "Further research has suggested that nostalgia may serve a practical purpose. People tend to become nostalgic when they are lonely, anxious or uncertain about the meaning of their lives, and recalling the past appears to counteract these feelings. In one experiment, participants who were made to feel lonely, by being told that they had scored highly on a test of loneliness, subsequently reported more nostalgia. Those who were more nostalgic also felt greater social support. Other studies found that people sitting in a cold room were more likely to have nostalgic thoughts, and that having such thoughts made them feel physically warmer. If confirmed, this finding would suggest a surprisingly close connection between emotional and bodily comfort."
       },
       {
-        "label": "D",
-        "text": "A second line of evidence comes from people whose ability to forget is unusually weak. A small number of individuals have been described who can recall almost every day of their adult lives in detail. Such people are sometimes presented as having a kind of superpower, yet many report that their memories are intrusive and difficult to control, and they do not, as a rule, perform better than other people on tests of learning. Researchers who have studied these individuals note that many of them spend a great deal of time dwelling on the past and organising their recollections, which may itself contribute to their remarkable recall."
+        "label": "",
+        "text": "I find much of this evidence persuasive, but I am less convinced by some of the claims made on nostalgia's behalf. Many of the studies depend on asking university students to write about their memories in a laboratory, which is hardly the way most people experience nostalgia in everyday life. Moreover, the effects measured are often small and short-lived. It is one thing to show that a nostalgic writing exercise makes someone feel slightly more positive for a few minutes; it is quite another to claim, as some popular articles have done, that nostalgia is a cure for depression. The researchers themselves have generally been careful to avoid such exaggeration, but their findings have not always been reported with the same care."
       },
       {
-        "label": "E",
-        "text": "Forgetting may also help us to think more flexibly. When circumstances change, for example when a colleague moves to a different office or a friend changes their phone number, outdated information can interfere with the new. By weakening older memories, the brain makes room for updated ones. Some researchers go further, suggesting that forgetting details is what allows us to form general concepts: to recognise a dog as a dog, it may be more useful to remember what dogs have in common than to recall every dog we have ever met. This kind of updating is easy to overlook precisely because, in most cases, it takes place without our noticing it."
+        "label": "",
+        "text": "There is also a darker side to nostalgia that deserves attention. The past that people long for is frequently one that never existed in quite the form they remember. Memory is selective, and people tend to forget the boredom and hardship of earlier times while recalling their pleasures. This is harmless enough when it concerns a childhood holiday, but collective nostalgia for a supposedly better era, a time when communities were closer, streets were safer or the nation was more powerful, can become a powerful political tool. Surveys in several European countries have found that people who believe their society was better in the past are more likely to hold negative attitudes towards immigrants. It is not clear, however, whether nostalgia causes these attitudes or simply accompanies them."
       },
       {
-        "label": "F",
-        "text": "It would be a mistake, though, to conclude that all forgetting is beneficial. Conditions such as dementia show how devastating the loss of memory can be, and a student who forgets the content of a course the day after an examination has gained little from it. The point is not that forgetting is always good, but that it is a normal part of how memory works. Nor is every lapse harmless in everyday life: forgetting to take a prescribed medicine or to lock a door can have serious consequences, however natural the underlying process may be."
+        "label": "",
+        "text": "Businesses, too, have learned to exploit the feeling. Advertisers have long used images of the past to sell products. Research by the marketing scholar Jannine Lasaleta and her colleagues suggests why this may work. In a series of experiments, people who had been made to feel nostalgic were willing to pay more for a range of items, apparently because feeling connected to others made money seem less important. Food companies relaunch sweets that were discontinued decades ago, and film studios produce endless remakes of the films their audiences watched as children. Record companies even sell vinyl albums to young listeners who grew up with digital music and have no memories of the format at all. This is sometimes described as nostalgia for a past one never experienced."
       },
       {
-        "label": "G",
-        "text": "This shift in thinking has practical consequences. If forgetting is natural, teachers should expect it and plan for it, returning to important material at intervals rather than covering it only once. There is good evidence that information which has been partly forgotten and then relearned is retained for longer than information studied repeatedly in a single session. Researchers sometimes describe this as a 'desirable difficulty': the effort required to retrieve half-forgotten information strengthens the memory more effectively than easy repetition does. Students who spread their revision over several weeks typically outperform those who study the same material intensively the night before an examination. In this sense, a certain amount of forgetting may be a necessary step on the way to remembering."
+        "label": "",
+        "text": "None of this means that nostalgia should be avoided. Looking back on cherished memories is a normal part of human experience, and it seems likely that, for most people, it does more good than harm. What matters, perhaps, is how it is used. Some psychologists now distinguish between nostalgia that helps people draw strength from the past in order to face the future, and nostalgia that encourages them to withdraw from the present altogether. The first may be worth cultivating: some care homes already use music and old photographs to help residents with dementia recall their earlier lives, with encouraging results. The second, like the homesickness of Hofer's soldiers, may be a sign that something in a person's present life needs attention."
       }
     ]
   },
@@ -48,7 +48,7 @@
       "order": 1,
       "type": "YES_NO_NOT_GIVEN",
       "startNumber": 27,
-      "endNumber": 32,
+      "endNumber": 31,
       "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
       "options": [
         "YES",
@@ -59,166 +59,195 @@
       "questions": [
         {
           "number": 27,
-          "text": "Ebbinghaus's work led people to think of memory as something that gradually loses its contents.",
+          "text": "Many nostalgia studies take place in conditions unlike those of everyday life.",
           "answer": "YES"
         },
         {
           "number": 28,
-          "text": "Forgetting can serve a useful purpose.",
-          "answer": "YES"
+          "text": "The effects reported in nostalgia research are usually large and long-lasting.",
+          "answer": "NO"
         },
         {
           "number": 29,
-          "text": "The brain's memory-removal mechanisms appear to be especially active during sleep.",
-          "answer": "YES"
+          "text": "Researchers such as Sedikides have overstated the importance of their results.",
+          "answer": "NO"
         },
         {
           "number": 30,
-          "text": "People with exceptional autobiographical memory generally learn new material faster than others.",
-          "answer": "NO"
+          "text": "Nostalgia for an imagined past can be used for political purposes.",
+          "answer": "YES"
         },
         {
           "number": 31,
-          "text": "Media interest in people with exceptional memory has grown in recent years.",
+          "text": "Nostalgia for a past that people never experienced is likely to become more common.",
           "answer": "NOT GIVEN"
-        },
-        {
-          "number": 32,
-          "text": "All forms of forgetting are beneficial.",
-          "answer": "NO"
         }
       ]
     },
     {
       "order": 2,
-      "type": "SUMMARY_COMPLETION",
-      "startNumber": 33,
-      "endNumber": 36,
-      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
-      "options": null,
-      "wordLimit": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 32,
+      "endNumber": 35,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
       "questions": [
         {
+          "number": 32,
+          "text": "What does the writer say about early views of nostalgia?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was believed to affect only soldiers."
+            },
+            {
+              "key": "B",
+              "text": "Doctors did not agree about what caused it."
+            },
+            {
+              "key": "C",
+              "text": "It was rarely treated as a serious condition."
+            },
+            {
+              "key": "D",
+              "text": "It was regarded as a type of depression from the start."
+            }
+          ]
+        },
+        {
           "number": 33,
-          "text": "According to the writer, a memory that kept everything would be a ________ rather than a gift.",
-          "answer": "burden"
+          "text": "What did the studies by Sedikides show about nostalgic memories?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "They mostly concern personal achievements."
+            },
+            {
+              "key": "B",
+              "text": "They are less accurate than ordinary memories."
+            },
+            {
+              "key": "C",
+              "text": "They usually involve other people."
+            },
+            {
+              "key": "D",
+              "text": "They tend to leave people feeling sad."
+            }
+          ]
         },
         {
           "number": 34,
-          "text": "When circumstances change, outdated information can ________ with new information.",
-          "answer": "interfere"
+          "text": "The writer mentions the experiment with a cold room as an example of",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "a link between feelings and physical sensations."
+            },
+            {
+              "key": "B",
+              "text": "a weakness in the way the research was designed."
+            },
+            {
+              "key": "C",
+              "text": "a method used to make participants feel lonely."
+            },
+            {
+              "key": "D",
+              "text": "the uncomfortable conditions of laboratory studies."
+            }
+          ]
         },
         {
           "number": 35,
-          "text": "Forgetting details may enable us to form general ________.",
-          "answer": "concepts"
-        },
-        {
-          "number": 36,
-          "text": "Teachers should therefore return to important material at ________.",
-          "answer": "intervals"
+          "text": "Why does the writer mention vinyl albums in the sixth paragraph?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "to show that the music industry has recovered"
+            },
+            {
+              "key": "B",
+              "text": "to suggest that young people prefer older technology"
+            },
+            {
+              "key": "C",
+              "text": "to criticise the prices charged by record companies"
+            },
+            {
+              "key": "D",
+              "text": "to show that nostalgia does not depend on personal memories"
+            }
+          ]
         }
       ]
     },
     {
       "order": 3,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 37,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 36,
       "endNumber": 40,
-      "instructions": "Choose the correct letter, A, B, C or D.",
+      "instructions": "Complete each sentence with the correct ending, A–G, below. Write the correct letter, A–G.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "was first used to describe an illness."
+        },
+        {
+          "key": "B",
+          "text": "tend to experience more nostalgia."
+        },
+        {
+          "key": "C",
+          "text": "have sometimes exaggerated its benefits."
+        },
+        {
+          "key": "D",
+          "text": "were prepared to spend more money."
+        },
+        {
+          "key": "E",
+          "text": "use reminders of the past to help the people they care for."
+        },
+        {
+          "key": "F",
+          "text": "has been shown to cure depression in the long term."
+        },
+        {
+          "key": "G",
+          "text": "were less interested in buying new products."
+        }
+      ],
       "wordLimit": null,
       "questions": [
         {
+          "number": 36,
+          "text": "Hofer's term 'nostalgia'",
+          "answer": "A"
+        },
+        {
           "number": 37,
-          "text": "Why did Ebbinghaus test his memory using meaningless syllables?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "to make each experiment quicker to carry out"
-            },
-            {
-              "key": "B",
-              "text": "to prevent earlier knowledge from affecting his results"
-            },
-            {
-              "key": "C",
-              "text": "because meaningful words were too easy to remember"
-            },
-            {
-              "key": "D",
-              "text": "to find out how quickly a new language could be learned"
-            }
-          ]
+          "text": "People who feel lonely",
+          "answer": "B"
         },
         {
           "number": 38,
-          "text": "According to paragraph C, what happened when the memory-removal mechanisms in animals were blocked?",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "The animals forgot new information more quickly."
-            },
-            {
-              "key": "B",
-              "text": "The animals needed more sleep than usual."
-            },
-            {
-              "key": "C",
-              "text": "The animals kept memories that would normally have faded."
-            },
-            {
-              "key": "D",
-              "text": "The animals took longer to learn new tasks."
-            }
-          ]
+          "text": "Popular articles about nostalgia",
+          "answer": "C"
         },
         {
           "number": 39,
-          "text": "What does the writer say about people who can recall almost every day of their lives?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "Many of them find their memories hard to control."
-            },
-            {
-              "key": "B",
-              "text": "They usually do better than others on tests of learning."
-            },
-            {
-              "key": "C",
-              "text": "They rarely spend time thinking about the past."
-            },
-            {
-              "key": "D",
-              "text": "They were first described by William James."
-            }
-          ]
+          "text": "Participants who felt nostalgic in Lasaleta's experiments",
+          "answer": "D"
         },
         {
           "number": 40,
-          "text": "What is the writer's main point in paragraph G?",
-          "answer": "D",
-          "options": [
-            {
-              "key": "A",
-              "text": "Students should study intensively just before an examination."
-            },
-            {
-              "key": "B",
-              "text": "Repeating material many times in one session is the most effective method."
-            },
-            {
-              "key": "C",
-              "text": "Teachers should avoid returning to material that students have forgotten."
-            },
-            {
-              "key": "D",
-              "text": "Some forgetting can help people to remember information for longer."
-            }
-          ]
+          "text": "Some care homes",
+          "answer": "E"
         }
       ]
     }

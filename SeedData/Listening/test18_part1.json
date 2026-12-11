@@ -3,348 +3,107 @@
     "title": "Listening Test 18",
     "skill": "Listening",
     "module": "Academic",
-    "totalMinutes": 25,
+    "totalMinutes": 22,
     "totalQuestions": 40
   },
-  "speakers": {
-    "narrator": {
-      "name": "Narrator",
-      "voice": "am_michael",
-      "lang": "en-us"
-    },
-    "megan": {
-      "name": "Megan",
-      "voice": "af_heart",
-      "lang": "en-us"
-    },
-    "tom": {
-      "name": "Tom",
-      "voice": "am_puck",
-      "lang": "en-us"
-    }
-  },
-  "speed": 1.1,
   "passage": {
     "order": 1,
-    "title": "Joining a hiking club",
-    "estimatedMinutes": 10,
+    "title": "Joining a sports centre",
+    "estimatedMinutes": 8,
     "isApproved": true,
-    "audioPath": "/audio/listening/test18/part1.mp3"
+    "audioPath": "/audio/listening/test01/part1.mp3"
+  },
+  "speakers": {
+    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
+    "rec": { "name": "Receptionist", "voice": "bf_emma", "lang": "en-gb" },
+    "dan": { "name": "Daniel", "voice": "bm_george", "lang": "en-gb" }
   },
   "script": [
-    {
-      "narrator": "Part 1. You will hear a woman phoning a hiking club to ask about becoming a member. First, you have some time to look at questions 1 to 6."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen carefully and answer questions 1 to 6."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "tom",
-      "text": "Good morning, Westbrook Hiking Club, Tom speaking."
-    },
-    {
-      "s": "megan",
-      "text": "Oh, hi. I'm calling because I'm interested in joining the club, and I wanted to find out a bit more about how it works."
-    },
-    {
-      "s": "tom",
-      "text": "Of course, I'm the membership secretary, so you've come to the right person. Can I start by taking a few details, and then I'll tell you everything you need to know?"
-    },
-    {
-      "s": "megan",
-      "text": "Sure."
-    },
-    {
-      "s": "tom",
-      "text": "What's your name?"
-    },
-    {
-      "s": "megan",
-      "text": "It's Megan Pruitt. That's P-R-U-I-T-T.",
-      "q": [
-        1
-      ]
-    },
-    {
-      "s": "tom",
-      "text": "P-R-U-I-T-T. Got it. And your address, Megan?"
-    },
-    {
-      "s": "megan",
-      "text": "It's eighty-five Juniper Lane... oh, sorry, no, I've just moved. It's fifty-eight Juniper Lane, here in Westbrook.",
-      "q": [
-        2
-      ]
-    },
-    {
-      "s": "tom",
-      "text": "Fifty-eight Juniper Lane. And can I ask how you heard about the club? We like to know which kind of advertising works."
-    },
-    {
-      "s": "megan",
-      "text": "A friend of mine mentioned it a while ago, but what actually made me call was a poster I saw in the library last week.",
-      "q": [
-        3
-      ]
-    },
-    {
-      "s": "tom",
-      "text": "Oh good, we only put those up a month ago. Now, membership. The annual fee is forty-five dollars. It was sixty last year, but we managed to bring it down because we've got more members now. And if you're a full-time student, it's just thirty.",
-      "q": [
-        4
-      ]
-    },
-    {
-      "s": "megan",
-      "text": "I'm not a student, so forty-five, then. That sounds very reasonable. What does that include?"
-    },
-    {
-      "s": "tom",
-      "text": "Well, all our walks are free for members. Non-members can come along twice to try it out, but after that we ask them to join. You'll also get our newsletter every month by email, with the program of walks and reports from previous trips.",
-      "q": [
-        5
-      ]
-    },
-    {
-      "s": "megan",
-      "text": "Great. Do I need to arrange my own insurance?"
-    },
-    {
-      "s": "tom",
-      "text": "No, the club has insurance that covers every member on our walks, so that's included in the fee as well. And one more thing members really appreciate: Trailside Outfitters on Main Street gives our members fifteen percent off boots. Not on everything in the store, unfortunately, but boots are the most expensive item for most people anyway.",
-      "q": [
-        6
-      ]
-    },
-    {
-      "s": "megan",
-      "text": "That's useful. I do need a new pair, actually."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
-    },
-    {
-      "pause": 30
-    },
-    {
-      "narrator": "Now listen and answer questions 7 to 10."
-    },
-    {
-      "pause": 1.5
-    },
-    {
-      "s": "megan",
-      "text": "So, can you tell me a little about the walks themselves? I haven't done much hiking, so I'm a bit worried I won't be able to keep up."
-    },
-    {
-      "s": "tom",
-      "text": "Don't worry, lots of people feel that way at first. We have a walk every Saturday, and on the first Wednesday of every month as well. Most of the Saturday walks are quite long, around twelve miles, but once a month we have a beginners' walk, which is about six miles, at a much gentler pace. I'd suggest starting with one of those.",
-      "q": [
-        7
-      ]
-    },
-    {
-      "s": "megan",
-      "text": "Six miles sounds fine. Where do the walks start from?"
-    },
-    {
-      "s": "tom",
-      "text": "It depends on the route, but for most of them we share cars to get to the start. Everyone meets at the fountain next to the town hall. People sometimes wait in the parking lot behind the library by mistake, so make sure you go to the right place.",
-      "q": [
-        8
-      ]
-    },
-    {
-      "s": "megan",
-      "text": "The fountain next to the town hall. OK. And what should I bring? I've got a waterproof jacket and a backpack."
-    },
-    {
-      "s": "tom",
-      "text": "Good, you'll need both. Bring a packed lunch and plenty of water, of course. The leader always carries a map and a first-aid kit, so you don't need those, but we do ask every walker to carry a whistle. If anyone gets separated from the group, it's the best way to let people know where you are. They're very cheap.",
-      "q": [
-        9
-      ]
-    },
-    {
-      "s": "megan",
-      "text": "A whistle. I wouldn't have thought of that. So when is the next beginners' walk?"
-    },
-    {
-      "s": "tom",
-      "text": "Let me check. The next one is on Saturday, March the seventh, but I'm afraid that one's already full, we limit them to fifteen people. The one after that is Saturday, March the fourteenth, and there are still places on that.",
-      "q": [
-        10
-      ]
-    },
-    {
-      "s": "megan",
-      "text": "The fourteenth would be perfect."
-    },
-    {
-      "s": "megan",
-      "text": "And will I be able to find out the route before the day?"
-    },
-    {
-      "s": "tom",
-      "text": "Yes, it's always posted on our website on the Wednesday before, along with an idea of how hilly it is and how long it should take."
-    },
-    {
-      "s": "megan",
-      "text": "Perfect. Can you put my name down for the fourteenth, then?"
-    },
-    {
-      "s": "tom",
-      "text": "Done. I'll email you the membership form and the details of the route this afternoon."
-    },
-    {
-      "s": "megan",
-      "text": "Thank you so much, Tom. I'm really looking forward to it."
-    },
-    {
-      "pause": 2
-    },
-    {
-      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
-    },
-    {
-      "pause": 30
-    }
+    { "narrator": "Part 1. You will hear a telephone conversation between a receptionist at a sports centre and a man who wants to become a member. First, you have some time to look at questions 1 to 5." },
+    { "pause": 30 },
+    { "narrator": "Now listen carefully and answer questions 1 to 5." },
+    { "pause": 1.5 },
+
+    { "s": "rec", "text": "Good morning, Riverside Sports Centre, Emma speaking. How can I help you?" },
+    { "s": "dan", "text": "Hi. I'm thinking of joining the centre, and I'd also like to ask about the swimming club." },
+    { "s": "rec", "text": "Lovely. I can take your details now and set up the membership over the phone, if that suits you." },
+    { "s": "dan", "text": "Yes, that would be great." },
+    { "s": "rec", "text": "Right. Can I have your full name, please?" },
+    { "s": "dan", "text": "It's Daniel Harper. That's H, A, R, P, E, R." },
+    { "s": "rec", "text": "Thank you, Mr Harper. And your address?" },
+    { "s": "dan", "text": "It's twenty-seven Fenwick Road, in Kingsbridge." },
+    { "s": "rec", "text": "Could you spell the name of the road for me?" },
+    { "s": "dan", "text": "Sure. F, E, N, W, I, C, K.", "q": [1] },
+    { "s": "rec", "text": "Fenwick Road. Lovely. And what's the postcode?" },
+    { "s": "dan", "text": "It's K, B, four. Then seven, T, L.", "q": [2] },
+    { "s": "rec", "text": "K B four, seven T L. And a contact number?" },
+    { "s": "dan", "text": "My mobile is oh seven seven double oh, nine double oh, four one two." },
+    { "s": "rec", "text": "Thanks. Now, we have three types of membership. There's the standard membership, which lets you use everything at any time. Then there's a family membership, and finally an off-peak option." },
+    { "s": "dan", "text": "What does off-peak mean, exactly?" },
+    { "s": "rec", "text": "It means you can use the centre on weekdays before four in the afternoon, and at any time over the weekend." },
+    { "s": "dan", "text": "Hmm. I work shifts at the hospital, so I'm usually free during the day. I think off-peak would suit me better than standard.", "q": [3] },
+    { "s": "rec", "text": "Good choice. The standard membership is thirty-eight pounds a month, but off-peak is only twenty-six." , "q": [4] },
+    { "s": "dan", "text": "Twenty-six pounds. That's fine." },
+    { "s": "rec", "text": "Now, you mentioned the swimming club." },
+    { "s": "dan", "text": "Yes. I used to swim competitively at university, and I'd really like to get back into it." },
+    { "s": "rec", "text": "Well, the club used to meet on Tuesday evenings, but we've just moved it to Thursdays, because the pool is a lot quieter then.", "q": [5] },
+    { "s": "dan", "text": "Thursday is perfect, actually." },
+
+    { "pause": 2 },
+    { "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10." },
+    { "pause": 30 },
+    { "narrator": "Now listen and answer questions 6 to 10." },
+    { "pause": 1.5 },
+
+    { "s": "rec", "text": "Before you can join the club, you'll need to do a short assessment in the pool. It's nothing difficult. The coach just wants to see which group to put you in.", "q": [6] },
+    { "s": "dan", "text": "That's fine. Who's the coach?" },
+    { "s": "rec", "text": "His name is Mr Brennan. That's B, R, E, double N, A, N. He's been with us for about ten years.", "q": [7] },
+    { "s": "dan", "text": "Great. Is there anything else I should know?" },
+    { "s": "rec", "text": "Well, all members get ten per cent off in the café. And in your first month, you also get free parking. After that, it's two pounds a day.", "q": [8] },
+    { "s": "dan", "text": "Oh, that's useful. I'll be driving in." },
+    { "s": "rec", "text": "And when you come in for the first time, please bring a passport-sized photo for your membership card. You won't need any identification, because we've already got your details.", "q": [9] },
+    { "s": "dan", "text": "OK. So when could I come in?" },
+    { "s": "rec", "text": "The next assessment session is on the seventh of March, but I'm afraid that one's already full. Would the fourteenth suit you?" },
+    { "s": "dan", "text": "The fourteenth of March. Yes, I'm not working that day.", "q": [10] },
+    { "s": "rec", "text": "Perfect. I'll book you in for the fourteenth, then, at six o'clock." },
+    { "s": "dan", "text": "Thanks very much for your help." },
+    { "s": "rec", "text": "You're welcome, Mr Harper. See you then." },
+
+    { "pause": 2 },
+    { "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1." },
+    { "pause": 30 }
   ],
   "questionGroups": [
     {
       "order": 1,
       "type": "SENTENCE_COMPLETION",
       "startNumber": 1,
-      "endNumber": 10,
+      "endNumber": 5,
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
       "wordLimit": 1,
-      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "layout": {
-        "title": "Westbrook Hiking Club: membership enquiry",
-        "lines": [
-          {
-            "h": "Personal details"
-          },
-          {
-            "q": 1
-          },
-          {
-            "q": 2
-          },
-          {
-            "q": 3
-          },
-          {
-            "h": "Membership"
-          },
-          {
-            "q": 4
-          },
-          {
-            "t": "walks are free for members"
-          },
-          {
-            "q": 5
-          },
-          {
-            "q": 6
-          },
-          {
-            "h": "Walks"
-          },
-          {
-            "t": "every Saturday and the first Wednesday of the month"
-          },
-          {
-            "q": 7
-          },
-          {
-            "q": 8
-          },
-          {
-            "q": 9
-          },
-          {
-            "q": 10
-          }
-        ]
-      },
+      "layout": {"title": "Joining a sports centre", "lines": [{"q": 1}, {"q": 2}, {"q": 3}, {"q": 4}, {"q": 5}]},
       "questions": [
-        {
-          "number": 1,
-          "text": "Name: Megan ________",
-          "answer": "Pruitt"
-        },
-        {
-          "number": 2,
-          "text": "Address: ________ Juniper Lane, Westbrook",
-          "answer": "58",
-          "acceptedAnswers": [
-            "58",
-            "fifty-eight"
-          ]
-        },
-        {
-          "number": 3,
-          "text": "Heard about the club from a ________ in the library",
-          "answer": "poster"
-        },
-        {
-          "number": 4,
-          "text": "Annual fee: $________",
-          "answer": "45",
-          "acceptedAnswers": [
-            "45",
-            "forty-five"
-          ]
-        },
-        {
-          "number": 5,
-          "text": "Members receive a monthly ________ by email",
-          "answer": "newsletter"
-        },
-        {
-          "number": 6,
-          "text": "15% discount on ________ at Trailside Outfitters",
-          "answer": "boots"
-        },
-        {
-          "number": 7,
-          "text": "Beginners' walks are about ________ miles long",
-          "answer": "6",
-          "acceptedAnswers": [
-            "6",
-            "six"
-          ]
-        },
-        {
-          "number": 8,
-          "text": "Meeting point: the ________ next to the town hall",
-          "answer": "fountain"
-        },
-        {
-          "number": 9,
-          "text": "Every walker must carry a ________",
-          "answer": "whistle"
-        },
-        {
-          "number": 10,
-          "text": "First walk: Saturday, March ________",
-          "answer": "14",
-          "acceptedAnswers": [
-            "14",
-            "14th",
-            "fourteenth"
-          ]
-        }
+        { "number": 1, "text": "Address: 27 ________ Road, Kingsbridge", "answer": "Fenwick" },
+        { "number": 2, "text": "Postcode: ________", "answer": "KB4 7TL", "acceptedAnswers": [ "KB4 7TL", "KB47TL" ] },
+        { "number": 3, "text": "Type of membership: ________", "answer": "off-peak", "acceptedAnswers": [ "off-peak", "off peak", "offpeak" ] },
+        { "number": 4, "text": "Monthly fee: £________", "answer": "26", "acceptedAnswers": [ "26", "26.00", "£26", "twenty-six", "twenty six" ] },
+        { "number": 5, "text": "Swimming club meets on ________ evenings", "answer": "Thursday", "acceptedAnswers": [ "Thursday", "Thursdays" ] }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 6,
+      "endNumber": 10,
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "layout": {"lines": [{"q": 6}, {"q": 7}, {"q": 8}, {"q": 9}, {"q": 10}]},
+      "questions": [
+        { "number": 6, "text": "Must first do a short swimming ________", "answer": "assessment" },
+        { "number": 7, "text": "Coach's name: Mr ________", "answer": "Brennan" },
+        { "number": 8, "text": "Free ________ during the first month", "answer": "parking" },
+        { "number": 9, "text": "Bring a passport-sized ________", "answer": "photo", "acceptedAnswers": [ "photo", "photograph" ] },
+        { "number": 10, "text": "Date of first visit: ________ March", "answer": "14", "acceptedAnswers": [ "14", "14th", "fourteenth" ] }
       ]
     }
   ]

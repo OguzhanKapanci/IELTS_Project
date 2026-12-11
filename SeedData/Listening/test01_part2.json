@@ -3,99 +3,290 @@
     "title": "Listening Test 1",
     "skill": "Listening",
     "module": "Academic",
-    "totalMinutes": 22,
+    "totalMinutes": 25,
     "totalQuestions": 40
   },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "ranger": {
+      "name": "Carla",
+      "voice": "af_kore",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.1,
   "passage": {
     "order": 2,
-    "title": "Volunteering at a community garden",
-    "estimatedMinutes": 7,
+    "title": "Volunteering at Cedar Lake Park",
+    "estimatedMinutes": 10,
     "isApproved": true,
-    "audioPath": "/audio/listening/test01/part2.mp3"
-  },
-  "speakers": {
-    "narrator": { "name": "Narrator", "voice": "bm_daniel", "lang": "en-gb" },
-    "ruth": { "name": "Ruth", "voice": "bf_isabella", "lang": "en-gb" }
+    "audioPath": "/audio/listening/test18/part2.mp3"
   },
   "script": [
-    { "narrator": "Part 2. You will hear a volunteer coordinator talking to a group of new volunteers at a community garden. First, you have some time to look at questions 11 to 15." },
-    { "pause": 30 },
-    { "narrator": "Now listen carefully and answer questions 11 to 15." },
-    { "pause": 1.5 },
-
-    { "s": "ruth", "text": "Good morning, everyone, and welcome to Millbrook Community Garden. My name's Ruth, and I coordinate the volunteers here. Thank you all for coming along. I'm going to tell you a little about the garden, and then explain how things work day to day." },
-    { "s": "ruth", "text": "Let me start with some history. Most visitors assume that the site was once a car park, probably because of the old tarmac you can still see near the main gate. In fact, it was part of a railway yard until the nineteen seventies, when the branch line closed and the tracks were taken up. The land was then left empty for nearly thirty years. These days, the primary school next door uses part of the garden for outdoor lessons, which we're very happy about.", "q": [11] },
-    { "s": "ruth", "text": "So, what do we actually do here? Well, we run regular workshops on gardening skills, and lots of local people come in simply to sit and enjoy the peace and quiet. But our main purpose has always been to grow fresh vegetables for families in the area who find it hard to afford them. Everything we harvest goes to them, through the food bank on Station Street.", "q": [12] },
-    { "s": "ruth", "text": "Now, some practical points. Our volunteer sessions officially start at nine o'clock. However, we ask everyone to arrive about half an hour earlier, at half past eight, so that we can give out the jobs for the day and nobody is left standing around. We stop for a tea break at half past ten.", "q": [13] },
-    { "s": "ruth", "text": "You don't need to bring any tools with you. We have plenty, and they're kept in the blue shed beside the compost bins. Some people think they're stored in the greenhouse, but that's only for seedlings. The one rule we're very strict about is that every tool must be cleaned before it goes back in the shed. Muddy tools get rusty very quickly.", "q": [14] },
-    { "s": "ruth", "text": "You may also notice that the pond area is closed off at the moment. We were planning to make the pond a little bigger this winter, and the fence around it does need some work. But the reason it's closed right now is that the frogs are laying their eggs, and we don't want them to be disturbed. It should open again in about six weeks.", "q": [15] },
-
-    { "pause": 2 },
-    { "narrator": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20." },
-    { "pause": 30 },
-    { "narrator": "Now listen and answer questions 16 to 20." },
-    { "pause": 1.5 },
-
-    { "s": "ruth", "text": "Right, let me tell you about the main jobs for this month. First of all, we'll be planting potatoes in the raised beds along the back wall. That's quite heavy work, so we'll share it out.", "q": [16] },
-    { "s": "ruth", "text": "Secondly, we need people to collect coffee grounds from two cafés on the high street. The owners save them for us in buckets, and they make an excellent addition to the compost.", "q": [17] },
-    { "s": "ruth", "text": "We'd also like to get the benches near the entrance painted before the spring. The wood is starting to crack, so a fresh coat will really help.", "q": [18] },
-    { "s": "ruth", "text": "As for clothing, please wear strong boots. Trainers really aren't suitable, especially when the ground is wet. And do bring gloves if you have them, although we keep a few spare pairs.", "q": [19] },
-    { "s": "ruth", "text": "Finally, food. On weekdays, please bring your own lunch. But on Saturdays we have a shared lunch, cooked with vegetables from the garden, and that's completely free for volunteers. It's a lovely way to get to know everyone.", "q": [20] },
-    { "s": "ruth", "text": "OK, that's everything from me. If you'd like to follow me, I'll show you around." },
-
-    { "pause": 2 },
-    { "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2." },
-    { "pause": 30 }
+    {
+      "narrator": "Part 2. You will hear a park ranger speaking to a group of new volunteers at Cedar Lake Park. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "ranger",
+      "text": "Good morning, everyone, and welcome to Cedar Lake Park. My name's Carla Benson, and I'm the volunteer coordinator here. I'm really pleased to see so many new faces this spring."
+    },
+    {
+      "s": "ranger",
+      "text": "Let me start by telling you what you'll actually be doing. Last year most of our volunteers worked on repairing the trails after the winter storms, and some of you may have expected to do the same. But the trails are in good shape now, so this season the main job will be removing invasive plants, especially a type of ivy that's spreading through the woods and killing young trees. A few people will also help at the visitor center on busy weekends.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "Before your first shift, there's one thing that everyone has to do, and that's watch our safety video. It's on the park website and it takes about twenty minutes. You don't need a first-aid qualification, by the way. Our team leaders all have one, so there'll always be someone with you who's trained. And you'll be given a volunteer T-shirt, so there's nothing you need to buy.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "As for times, shifts on weekdays now start at eight in the morning. We used to start at seven-thirty, but a lot of people found that difficult because of the buses, so we've moved it a little later. On weekends we start at nine.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "Finally, parking. The main visitor lot costs five dollars a day, which I know adds up if you're coming regularly. So if you show your volunteer badge at the gate, you can use the staff parking lot behind the maintenance building instead, and that's free.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "ranger",
+      "text": "OK, now I'd like to show you around, using the map you've been given. We're in the visitor center, at the bottom of the map, and you can see Cedar Lake right in front of us, with the main path going all the way around it."
+    },
+    {
+      "s": "ranger",
+      "text": "Visitors ask us all the time where they can rent a boat. It's very easy. If you walk straight out of the front door of the visitor center and cross the path, the boat rental is right there on the shore, directly in front of you.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "If you turn right out of the visitor center and follow the path along the east side of the lake, it eventually curves to the left at the top. Just before that bend, on your right, you'll see the observation tower. It looks out over the marsh, and it's the best place in the park for watching birds.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "Going the other way, if you turn left and follow the path up the west side of the lake, you'll come to the edge of the woods. The picnic area is there, on your left, under the trees. There's an old stone building on the shore opposite, but that's the old mill, and it isn't open to the public.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "Now, an important one for volunteers. People often assume that the first-aid station is inside the visitor center, but it isn't. It's in the small building next to the main parking lot. As you come in from the main entrance, it's on your right, opposite the parking lot.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "At the north end of the lake, Mill Creek flows into it, and the path crosses the creek on a wooden footbridge. If you're walking along the north side from the woods, cross the footbridge, and the children's playground is immediately on your left, beside the creek. Parents like it because they can see the whole thing from the bridge.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "And the last place I'll mention is the wildflower meadow. It's in the corner of the park to the southeast, between the lake path and the road. So if you come out of the visitor center and turn right, it's the first area you'll pass, on your right. It's at its best in early summer.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "Right, let's go outside and I'll introduce you to the team leaders."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
   ],
   "questionGroups": [
     {
       "order": 1,
       "type": "MULTIPLE_CHOICE",
       "startNumber": 11,
-      "endNumber": 15,
+      "endNumber": 14,
       "instructions": "Choose the correct letter, A, B or C.",
+      "layout": {
+        "title": "Volunteering at Cedar Lake Park"
+      },
       "questions": [
         {
-          "number": 11, "text": "Before it became a garden, the site was used as",
-          "options": [ { "key": "A", "text": "a car park." }, { "key": "B", "text": "a railway yard." }, { "key": "C", "text": "a school playing field." } ],
-          "answer": "B"
+          "number": 11,
+          "text": "What will most volunteers do this season?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "repair the trails"
+            },
+            {
+              "key": "B",
+              "text": "help at the visitor center"
+            },
+            {
+              "key": "C",
+              "text": "remove invasive plants"
+            }
+          ]
         },
         {
-          "number": 12, "text": "What is the main aim of the garden today?",
-          "options": [ { "key": "A", "text": "to grow food for local families" }, { "key": "B", "text": "to teach people gardening skills" }, { "key": "C", "text": "to provide a quiet place for residents" } ],
-          "answer": "A"
+          "number": 12,
+          "text": "What must all volunteers do before their first shift?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "buy a volunteer T-shirt"
+            },
+            {
+              "key": "B",
+              "text": "watch a safety video"
+            },
+            {
+              "key": "C",
+              "text": "complete a first-aid course"
+            }
+          ]
         },
         {
-          "number": 13, "text": "Volunteers are asked to arrive at",
-          "options": [ { "key": "A", "text": "8.30." }, { "key": "B", "text": "9.00." }, { "key": "C", "text": "10.30." } ],
-          "answer": "A"
+          "number": 13,
+          "text": "What time do weekday shifts start?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "7.30 am"
+            },
+            {
+              "key": "B",
+              "text": "8.00 am"
+            },
+            {
+              "key": "C",
+              "text": "9.00 am"
+            }
+          ]
         },
         {
-          "number": 14, "text": "What does Ruth say about tools?",
-          "options": [ { "key": "A", "text": "Volunteers should bring their own." }, { "key": "B", "text": "They must be cleaned after use." }, { "key": "C", "text": "They are kept in the greenhouse." } ],
-          "answer": "B"
-        },
-        {
-          "number": 15, "text": "Why is the pond area closed at the moment?",
-          "options": [ { "key": "A", "text": "The pond is being made bigger." }, { "key": "B", "text": "Frogs are laying eggs there." }, { "key": "C", "text": "The fence is being repaired." } ],
-          "answer": "B"
+          "number": 14,
+          "text": "What does the ranger say about parking?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Volunteers can park free in the staff lot."
+            },
+            {
+              "key": "B",
+              "text": "The parking fee will be paid back to volunteers."
+            },
+            {
+              "key": "C",
+              "text": "Volunteers should come by bus if possible."
+            }
+          ]
         }
       ]
     },
     {
       "order": 2,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 16,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 15,
       "endNumber": 20,
-      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
-      "wordLimit": 1,
-      "layout": {"title": "Volunteering at a community garden", "lines": [{"q": 16}, {"q": 17}, {"q": 18}, {"q": 19}, {"q": 20}]},
+      "instructions": "Label the map below. Write the correct letter, A–H, next to questions 15–20.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "layout": {
+        "title": "Cedar Lake Park",
+        "image": "/img/listening/test18_map.svg",
+        "imageAlt": "Map of Cedar Lake Park with the lake, a path around it, the visitor center, the parking lot, Mill Creek and the woods. Eight places are marked with the letters A to H."
+      },
       "questions": [
-        { "number": 16, "text": "Planting ________ in the raised beds", "answer": "potatoes" },
-        { "number": 17, "text": "Collecting coffee ________ from two cafés", "answer": "grounds" },
-        { "number": 18, "text": "Painting the ________ near the entrance", "answer": "benches" },
-        { "number": 19, "text": "Volunteers should wear strong ________", "answer": "boots" },
-        { "number": 20, "text": "A free shared lunch is provided on ________", "answer": "Saturdays", "acceptedAnswers": [ "Saturdays", "Saturday" ] }
+        {
+          "number": 15,
+          "text": "Boat rental",
+          "answer": "F"
+        },
+        {
+          "number": 16,
+          "text": "Observation tower",
+          "answer": "H"
+        },
+        {
+          "number": 17,
+          "text": "Picnic area",
+          "answer": "C"
+        },
+        {
+          "number": 18,
+          "text": "First-aid station",
+          "answer": "A"
+        },
+        {
+          "number": 19,
+          "text": "Children's playground",
+          "answer": "E"
+        },
+        {
+          "number": 20,
+          "text": "Wildflower meadow",
+          "answer": "G"
+        }
       ]
     }
   ]

@@ -8,38 +8,38 @@
   },
   "passage": {
     "order": 2,
-    "title": "The Return of the Beaver",
+    "title": "Reading the Seabed",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
         "label": "A",
-        "text": "Five hundred years ago, the Eurasian beaver was found in rivers across almost the whole of Europe and northern Asia. By the start of the twentieth century, however, hunting had reduced it to perhaps 1,200 animals, scattered among a handful of isolated populations stretching from France to Mongolia. Beavers were hunted for their thick fur, which was made into fashionable hats. They were also killed for castoreum, an oily substance produced in glands near the tail, which was used in medicine and perfume. In Britain, where the last wild beavers are thought to have disappeared by the sixteenth century, the animal had been absent for so long that few people realised it had ever lived there at all."
+        "text": "Although oceans cover more than seventy per cent of the Earth's surface, the shape of the seabed is less well known than the surface of Mars. Until the early twentieth century, the only way to measure the depth of the sea was to lower a weighted rope or wire until it touched the bottom, a process known as sounding. In deep water a single measurement could take several hours, and because ships drifted with the currents while the line was being lowered, the results were often inaccurate. Sailors had long known that some of the most dangerous waters lay over uneven ground, but they had no practical means of charting it. Consequently, most nineteenth-century charts recorded depths only near coastlines and along major shipping routes, leaving the open ocean almost entirely blank."
       },
       {
         "label": "B",
-        "text": "The recovery of the species is one of the great conservation successes of the past hundred years. Legal protection, together with programmes that moved animals from surviving populations into areas where they had been lost, allowed numbers to rise steadily. There are now thought to be more than a million beavers in Europe. Sweden began reintroducing them in 1922, and dozens of other countries have since followed. In Britain, the first official release took place in Scotland in 2009, when a small group of animals from Norway was set free in a forest in Argyll. By then, however, another population, probably descended from animals that had escaped from private collections, was already living on the River Tay."
+        "text": "The invention of the echo sounder in the 1920s transformed this work. The device sent a pulse of sound downwards and measured the time taken for the echo to return. Since sound travels through seawater at roughly 1,500 metres per second, the depth could be calculated almost instantly. Within a few years, a single research expedition was able to take tens of thousands of soundings in the South Atlantic, revealing a seabed far more rugged than scientists had anticipated. The technology had originally been developed to detect submarines and icebergs, and its scientific potential was recognised almost by accident. Echo sounders soon became standard equipment on naval and research vessels, and by the middle of the century they had revealed vast underwater mountain chains running through the centre of several oceans."
       },
       {
         "label": "C",
-        "text": "What makes the beaver remarkable is its ability to transform its surroundings. Using their powerful front teeth, which grow continuously and are strengthened with iron, beavers fell trees and use the branches, together with mud and stones, to build dams across streams. The water held back behind a dam forms a pond deep enough to hide the underwater entrance to the animals' home, a structure called a lodge, from predators such as wolves. The lodge itself is built from sticks and mud, and its living chamber sits above the water line, where the family can stay warm and dry through the winter. Over time, a family of beavers may build a whole series of dams, turning a narrow, fast-flowing stream into a complex patchwork of pools, channels and wet meadows. For this reason, ecologists describe the beaver as an 'ecosystem engineer', a species whose activities create habitats for a great many others."
+        "text": "Early echo sounders measured only the depth directly beneath the ship. Modern multibeam systems, introduced in the 1970s, send out a fan of sound beams and can map a strip of seabed several kilometres wide in a single pass. The resulting maps are detailed enough to show individual shipwrecks, but the method is slow and extremely expensive: a single research vessel would need hundreds of years to survey the entire ocean floor in this way. Interpreting the data also requires considerable expertise, because readings can be distorted by the movement of the ship and by layers of water at different temperatures, and these distortions must be corrected before a reliable map can be produced."
       },
       {
         "label": "D",
-        "text": "Studies of beaver sites have found that these wetlands support far more wildlife than the streams they replace. In one Scottish study, the number of plant species at a site increased by almost half within twelve years of beavers arriving. Research in Devon, in south-west England, recorded large increases in the numbers of frogs, water beetles and fish. Dead trees left standing in the ponds provide nesting places for birds and food for insects, and bats feed on the insects that gather over the still water. Even the beavers' feeding habits can be beneficial. When they cut down willow and other trees growing beside the water, the stumps often send up new shoots, producing dense growth that offers shelter to small birds."
+        "text": "Satellites offer a faster, though far less detailed, alternative. Large underwater mountains exert a slight gravitational pull on the water above them, so the sea surface rises by a few metres over them. By measuring the height of the sea surface with radar, scientists can estimate the shape of the seabed below. This technique has produced maps of the whole ocean floor, but it cannot detect features smaller than a few kilometres across. Because the method relies on observations from space rather than from ships, it can cover remote regions that are rarely visited, such as the Southern Ocean, within a few years."
       },
       {
         "label": "E",
-        "text": "Beaver dams may also help to solve some human problems. On one fenced site in Devon, scientists monitoring a small stream found that during heavy rain the peak flow of water leaving the beaver site was on average about a third lower than the flow entering it. This was because the dams and ponds held water back and released it slowly. As a result, beaver sites could reduce flooding in towns and villages downstream. The ponds also trap soil washed off farmland, which would otherwise pollute rivers. They also store water during dry periods, so that streams with beavers are less likely to dry out completely in summer. Some researchers have even suggested that beaver wetlands could slow the spread of wildfires, since they create areas of green vegetation that burn less easily."
+        "text": "In 2017 an international project set itself the ambitious goal of mapping the entire seabed to modern standards by 2030. Rather than relying only on dedicated survey ships, it collects data from fishing boats, cargo vessels and private yachts fitted with echo sounders, as well as from existing government archives. Contributors range from small fishing cooperatives to some of the world's largest shipping companies. By the early 2020s, roughly a quarter of the ocean floor had been mapped in high resolution. The organisers estimate that the project will require the participation of thousands of vessels, and they have developed inexpensive data loggers that can be connected to a boat's existing equipment and record measurements automatically during ordinary voyages."
       },
       {
         "label": "F",
-        "text": "Not everyone, however, welcomes the beaver's return. Farmers have complained that dams flood valuable fields, and that beavers burrowing into riverbanks can damage drainage systems and occasionally even cause roads to collapse. Anglers have also expressed concern that dams may prevent salmon and trout from swimming upstream to breed, although studies so far suggest that most fish are able to pass them, particularly when water levels are high. In Scotland, where the beaver became a legally protected species in 2019, landowners must apply for a licence before removing a dam or killing an animal. In the first year after protection was introduced, dozens of beavers were legally shot."
+        "text": "Accurate seabed maps have an extensive range of applications. They are essential for the safe navigation of ships and for laying the cables that carry most international internet traffic. They also help scientists predict how tsunamis will travel towards the coast, since the speed and height of these waves are influenced by the depth and shape of the ocean floor. Biologists, meanwhile, use the maps to locate underwater mountains, which are often rich in marine life. Detailed maps are also used to plan offshore wind farms, to manage fisheries and to understand how ocean currents transport heat around the planet, which is essential for climate research."
       },
       {
         "label": "G",
-        "text": "Conservation organisations argue that such conflicts can usually be avoided through careful management. Devices known as 'flow devices', which are pipes placed through a dam to keep the water below a certain level, can prevent flooding without destroying the dam. Trees of particular value can be protected with wire mesh or with a special paint containing sand, which beavers dislike chewing. In 2021, the Scottish government announced that problem beavers should be moved to new areas within the country rather than being killed, and England approved the release of wild beavers in 2025. The challenge now, supporters say, is to help people relearn how to live alongside an animal that their ancestors knew well but which modern farmers and landowners have never had to consider."
+        "text": "Not everyone welcomes this progress. Some environmental groups are concerned that detailed maps will make it easier for companies to locate valuable minerals on the deep seabed, opening fragile ecosystems to mining before their biology is properly understood. Others argue that knowledge of the seabed is a prerequisite for protecting it, since it is difficult to establish marine reserves in areas whose features remain unknown. How the new maps are eventually used is therefore likely to depend on decisions made by governments rather than by the scientists who produce them."
       }
     ]
   },
@@ -48,8 +48,8 @@
       "order": 1,
       "type": "MATCHING_INFORMATION",
       "startNumber": 14,
-      "endNumber": 18,
-      "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. NB You may use any letter more than once.",
+      "endNumber": 19,
+      "instructions": "Reading Passage 2 has seven paragraphs, A-G. Which paragraph contains the following information? Write the correct letter, A-G.",
       "options": [
         "A",
         "B",
@@ -63,147 +63,107 @@
       "questions": [
         {
           "number": 14,
-          "text": "a description of how beavers keep their homes safe",
-          "answer": "C"
+          "text": "an explanation of how a method uses differences in the level of the sea",
+          "answer": "D"
         },
         {
           "number": 15,
-          "text": "a reference to a population that was not officially released",
-          "answer": "B"
+          "text": "a concern about how new knowledge might be exploited",
+          "answer": "G"
         },
         {
           "number": 16,
-          "text": "an example of a rule that limits what landowners may do",
-          "answer": "F"
+          "text": "a reason why early depth measurements were often unreliable",
+          "answer": "A"
         },
         {
           "number": 17,
-          "text": "a comparison between the amount of water entering and leaving a site",
-          "answer": "E"
+          "text": "an example of how seabed maps can help protect people living near the sea",
+          "answer": "F"
         },
         {
           "number": 18,
-          "text": "a reason why people in one country did not know the animal had lived there",
-          "answer": "A"
+          "text": "the use of non-scientific vessels to collect data",
+          "answer": "E"
+        },
+        {
+          "number": 19,
+          "text": "a calculation based on the speed of sound",
+          "answer": "B"
         }
       ]
     },
     {
       "order": 2,
-      "type": "CHOOSE_MULTIPLE",
-      "startNumber": 19,
-      "endNumber": 20,
-      "instructions": "Choose TWO letters, A–E.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "The number of plant species rose considerably."
-        },
-        {
-          "key": "B",
-          "text": "Otters returned to the area."
-        },
-        {
-          "key": "C",
-          "text": "Fewer predators were found near the ponds."
-        },
-        {
-          "key": "D",
-          "text": "Dead trees became homes for birds."
-        },
-        {
-          "key": "E",
-          "text": "Fish were able to lay more eggs."
-        }
-      ],
-      "wordLimit": null,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 20,
+      "endNumber": 23,
+      "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "options": null,
+      "wordLimit": 2,
       "questions": [
         {
-          "number": 19,
-          "text": "Which TWO effects of beaver wetlands on wildlife are mentioned in the passage?",
-          "answer": "A"
+          "number": 20,
+          "text": "Modern multibeam systems emit a ________ of sound beams.",
+          "answer": "fan"
         },
         {
-          "number": 20,
-          "text": "Which TWO effects of beaver wetlands on wildlife are mentioned in the passage?",
-          "answer": "D"
+          "number": 21,
+          "text": "Their maps are detailed enough to show individual ________.",
+          "answer": "shipwrecks"
+        },
+        {
+          "number": 22,
+          "text": "Satellites use radar to measure the height of the ________.",
+          "answer": "sea surface",
+          "acceptedAnswers": [
+            "sea surface",
+            "the sea surface"
+          ]
+        },
+        {
+          "number": 23,
+          "text": "However, satellites cannot detect features smaller than a few ________ across.",
+          "answer": "kilometres",
+          "acceptedAnswers": [
+            "kilometres",
+            "kilometers",
+            "km"
+          ]
         }
       ]
     },
     {
       "order": 3,
-      "type": "CHOOSE_MULTIPLE",
-      "startNumber": 21,
-      "endNumber": 22,
-      "instructions": "Choose TWO letters, A–E.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "They provide clean drinking water for villages."
-        },
-        {
-          "key": "B",
-          "text": "They reduce the risk of flooding downstream."
-        },
-        {
-          "key": "C",
-          "text": "They improve the quality of soil on farmland."
-        },
-        {
-          "key": "D",
-          "text": "They help streams to keep flowing in dry weather."
-        },
-        {
-          "key": "E",
-          "text": "They increase the number of fish for anglers."
-        }
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 21,
-          "text": "Which TWO ways in which beaver dams may benefit people are mentioned in the passage?",
-          "answer": "B"
-        },
-        {
-          "number": 22,
-          "text": "Which TWO ways in which beaver dams may benefit people are mentioned in the passage?",
-          "answer": "D"
-        }
-      ]
-    },
-    {
-      "order": 4,
-      "type": "SUMMARY_COMPLETION",
-      "startNumber": 23,
+      "type": "SHORT_ANSWER",
+      "startNumber": 24,
       "endNumber": 26,
-      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "instructions": "Answer the questions below. Choose NO MORE THAN THREE WORDS AND/OR A NUMBER from the passage for each answer.",
       "options": null,
-      "wordLimit": 1,
+      "wordLimit": 3,
       "questions": [
-        {
-          "number": 23,
-          "text": "Farmers worry that dams flood fields and that beavers' burrows can damage ________ systems.",
-          "answer": "drainage"
-        },
         {
           "number": 24,
-          "text": "In Scotland, landowners need a ________ before they can remove a dam.",
-          "answer": "licence",
+          "text": "In which decade was the echo sounder invented?",
+          "answer": "1920s",
           "acceptedAnswers": [
-            "licence",
-            "license"
+            "1920s",
+            "the 1920s"
           ]
         },
         {
           "number": 25,
-          "text": "Pipes called flow devices keep the water in a pond below a certain ________.",
-          "answer": "level"
+          "text": "What carries most international internet traffic across the ocean floor?",
+          "answer": "cables",
+          "acceptedAnswers": [
+            "cables",
+            "the cables"
+          ]
         },
         {
           "number": 26,
-          "text": "Valuable trees can be protected with wire mesh or with a ________ that beavers do not like to chew.",
-          "answer": "paint"
+          "text": "What are underwater mountains often rich in?",
+          "answer": "marine life"
         }
       ]
     }
