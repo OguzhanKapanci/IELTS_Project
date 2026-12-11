@@ -132,15 +132,17 @@
     margin: -.5rem 0 1rem;
 }
 
-/* Rehber düğmesi: kartın en dikkat çeken yeri; kil renginin daha doygun, terrakota hali */
+/* Rehber düğmesi: kartın en dikkat çeken yeri; sitenin koyu kil (kahverengi) tonu */
 :root {
-    --guide-btn: #b4532f;
-    --guide-btn-hover: #963f20;
+    --guide-btn: #8f5a4c;
+    --guide-btn-hover: #774a3e;
+    --guide-btn-shadow: rgba(30, 24, 13, .18);
 }
 
 [data-theme="dark"] {
-    --guide-btn: #c2603b;
-    --guide-btn-hover: #d4714b;
+    --guide-btn: #8f5a4c;
+    --guide-btn-hover: #a26a5b;
+    --guide-btn-shadow: rgba(0, 0, 0, .35);
 }
 
 .timetable-guide {
@@ -154,7 +156,7 @@
     color: #fff;
     text-align: center;
     text-decoration: none;
-    box-shadow: 0 8px 20px -8px var(--guide-btn);
+    box-shadow: 0 4px 12px -6px var(--guide-btn-shadow);
     transition: background .15s, transform .15s, box-shadow .15s;
 }
 
@@ -163,7 +165,7 @@
     background: var(--guide-btn-hover);
     color: #fff;
     transform: translateY(-2px);
-    box-shadow: 0 12px 24px -8px var(--guide-btn);
+    box-shadow: 0 6px 16px -6px var(--guide-btn-shadow);
 }
 
 .timetable-guide-kicker {

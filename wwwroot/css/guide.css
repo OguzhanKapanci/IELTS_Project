@@ -622,7 +622,8 @@
 /* ---------- Dar ekranlar ---------- */
 @media (max-width: 1100px) {
     .g-layout {
-        grid-template-columns: 1fr;
+        /* minmax(0, ...): geniş tablo sütunu büyütmesin, kendi kutusunda yatay kaysın (yoksa telefonda sayfa taşar) */
+        grid-template-columns: minmax(0, 1fr);
         gap: 0;
     }
 
