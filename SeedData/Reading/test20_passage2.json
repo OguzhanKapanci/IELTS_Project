@@ -50,35 +50,14 @@
       "startNumber": 14,
       "endNumber": 18,
       "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. NB You may use any letter more than once.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "A"
-        },
-        {
-          "key": "B",
-          "text": "B"
-        },
-        {
-          "key": "C",
-          "text": "C"
-        },
-        {
-          "key": "D",
-          "text": "D"
-        },
-        {
-          "key": "E",
-          "text": "E"
-        },
-        {
-          "key": "F",
-          "text": "F"
-        },
-        {
-          "key": "G",
-          "text": "G"
-        }
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
       ],
       "wordLimit": null,
       "questions": [
