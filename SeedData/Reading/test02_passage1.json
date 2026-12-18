@@ -100,10 +100,9 @@
       "questions": [
         {
           "number": 7,
-          "text": "Several large telescopes were moved to the tops of remote ________.",
-          "answer": "mountains",
+          "text": "Several large telescopes were moved to remote ________ tops.",
+          "answer": "mountain",
           "acceptedAnswers": [
-            "mountains",
             "mountain"
           ]
         },

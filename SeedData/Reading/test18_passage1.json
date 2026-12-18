@@ -42,54 +42,9 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "TRUE_FALSE_NOT_GIVEN",
-      "startNumber": 1,
-      "endNumber": 6,
-      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
-      "options": [
-        "TRUE",
-        "FALSE",
-        "NOT GIVEN"
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 1,
-          "text": "The number of registered hives in London also increased in the decade before 2008.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 2,
-          "text": "Many people took up urban beekeeping because they wanted to help bees.",
-          "answer": "TRUE"
-        },
-        {
-          "number": 3,
-          "text": "The global population of honeybees has fallen since the 1960s.",
-          "answer": "FALSE"
-        },
-        {
-          "number": 4,
-          "text": "Most wild bee species in Britain live in large colonies.",
-          "answer": "FALSE"
-        },
-        {
-          "number": 5,
-          "text": "Honeybees can travel further than most wild bees in search of food.",
-          "answer": "TRUE"
-        },
-        {
-          "number": 6,
-          "text": "Deformed wing virus was first identified in urban hives.",
-          "answer": "NOT GIVEN"
-        }
-      ]
-    },
-    {
-      "order": 2,
       "type": "MATCHING_INFORMATION",
-      "startNumber": 7,
-      "endNumber": 10,
+      "startNumber": 1,
+      "endNumber": 4,
       "instructions": "Reading Passage 1 has six paragraphs, A-F. Which paragraph contains the following information? Write the correct letter, A-F. You may use any letter more than once.",
       "options": [
         "A",
@@ -102,24 +57,69 @@
       "wordLimit": null,
       "questions": [
         {
-          "number": 7,
+          "number": 1,
           "text": "a comparison intended to show a common misunderstanding",
           "answer": "F"
         },
         {
-          "number": 8,
+          "number": 2,
           "text": "the educational value of keeping hives",
           "answer": "E"
         },
         {
-          "number": 9,
+          "number": 3,
           "text": "a reference to an area where research is not yet complete",
           "answer": "D"
         },
         {
-          "number": 10,
+          "number": 4,
           "text": "the quantity of food a honeybee colony can gather",
           "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 5,
+      "endNumber": 10,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 5,
+          "text": "The number of registered hives in London also increased in the decade before 2008.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 6,
+          "text": "Many people took up urban beekeeping because they wanted to help bees.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 7,
+          "text": "The global population of honeybees has fallen since the 1960s.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 8,
+          "text": "Most wild bee species in Britain live in large colonies.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 9,
+          "text": "Honeybees can travel further than most wild bees in search of food.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 10,
+          "text": "Deformed wing virus was first identified in urban hives.",
+          "answer": "NOT GIVEN"
         }
       ]
     },
@@ -134,13 +134,13 @@
       "questions": [
         {
           "number": 11,
-          "text": "Urban bee colonies may be healthier because cities contain fewer agricultural ________.",
-          "answer": "pesticides"
+          "text": "City honey is often made from the flowers of ________ trees.",
+          "answer": "lime"
         },
         {
           "number": 12,
-          "text": "City honey is often made from the flowers of ________ trees.",
-          "answer": "lime"
+          "text": "Urban bee colonies may be healthier because cities contain fewer agricultural ________.",
+          "answer": "pesticides"
         },
         {
           "number": 13,

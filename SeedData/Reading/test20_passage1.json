@@ -46,90 +46,40 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "TRUE_FALSE_NOT_GIVEN",
-      "startNumber": 1,
-      "endNumber": 7,
-      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
-      "options": [
-        "TRUE",
-        "FALSE",
-        "NOT GIVEN"
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 1,
-          "text": "The Olmecs made rubber by combining latex with the juice of a plant.",
-          "answer": "TRUE"
-        },
-        {
-          "number": 2,
-          "text": "The ball game played with rubber balls was purely a form of entertainment.",
-          "answer": "FALSE"
-        },
-        {
-          "number": 3,
-          "text": "La Condamine travelled to South America in order to study rubber.",
-          "answer": "FALSE"
-        },
-        {
-          "number": 4,
-          "text": "Priestley was the first European to use rubber to remove pencil marks.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 5,
-          "text": "Macintosh's raincoats were more expensive than ordinary coats.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 6,
-          "text": "Goodyear discovered vulcanisation by chance.",
-          "answer": "TRUE"
-        },
-        {
-          "number": 7,
-          "text": "Goodyear became wealthy as a result of his patent.",
-          "answer": "FALSE"
-        }
-      ]
-    },
-    {
-      "order": 2,
       "type": "SENTENCE_COMPLETION",
-      "startNumber": 8,
-      "endNumber": 13,
+      "startNumber": 1,
+      "endNumber": 6,
       "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
       "options": null,
       "wordLimit": 1,
       "questions": [
         {
-          "number": 8,
+          "number": 1,
           "text": "Dunlop's first air-filled tyre was made for a ________",
           "answer": "tricycle"
         },
         {
-          "number": 9,
+          "number": 2,
           "text": "latex was collected in small ________ attached to the trees",
           "answer": "cups"
         },
         {
-          "number": 10,
+          "number": 3,
           "text": "merchants in Manaus paid for an ________ house",
           "answer": "opera"
         },
         {
-          "number": 11,
+          "number": 4,
           "text": "seeds were sent first to ________ before going to Asia",
           "answer": "Kew"
         },
         {
-          "number": 12,
+          "number": 5,
           "text": "plantation trees were free from a ________ found in South America",
           "answer": "disease"
         },
         {
-          "number": 13,
+          "number": 6,
           "text": "synthetic rubber is made from ________",
           "answer": "oil"
         }
@@ -141,7 +91,7 @@
             "h": "Tyres"
           },
           {
-            "q": 8
+            "q": 1
           },
           {
             "t": "soon used on bicycles and motor cars"
@@ -150,34 +100,84 @@
             "h": "The Amazon trade"
           },
           {
-            "q": 9
+            "q": 2
           },
           {
-            "q": 10
+            "q": 3
           },
           {
             "h": "Asian plantations"
           },
           {
-            "q": 11
+            "q": 4
           },
           {
             "t": "trees in rows were easier to tap"
           },
           {
-            "q": 12
+            "q": 5
           },
           {
             "h": "The Second World War and after"
           },
           {
-            "q": 13
+            "q": 6
           },
           {
             "t": "natural rubber still needed for aircraft and lorry tyres"
           }
         ]
       }
+    },
+    {
+      "order": 2,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 7,
+      "endNumber": 13,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 7,
+          "text": "The Olmecs made rubber by combining latex with the juice of a plant.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 8,
+          "text": "The ball game played with rubber balls was purely a form of entertainment.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 9,
+          "text": "La Condamine travelled to South America in order to study rubber.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 10,
+          "text": "Priestley was the first European to use rubber to remove pencil marks.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 11,
+          "text": "Macintosh's raincoats were more expensive than ordinary coats.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 12,
+          "text": "Goodyear discovered vulcanisation by chance.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 13,
+          "text": "Goodyear became wealthy as a result of his patent.",
+          "answer": "FALSE"
+        }
+      ]
     }
   ]
 }

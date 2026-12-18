@@ -42,9 +42,44 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "TRUE_FALSE_NOT_GIVEN",
+      "type": "SUMMARY_COMPLETION",
       "startNumber": 1,
-      "endNumber": 5,
+      "endNumber": 4,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 1,
+          "text": "Bazalgette's intercepting sewers ran ________ to the river.",
+          "answer": "parallel"
+        },
+        {
+          "number": 2,
+          "text": "They carried the waste east, ________ of the city.",
+          "answer": "downstream"
+        },
+        {
+          "number": 3,
+          "text": "More than 300 million ________ were used in the construction.",
+          "answer": "bricks"
+        },
+        {
+          "number": 4,
+          "text": "Building the sewers also created new ________ along the river.",
+          "answer": "embankments",
+          "acceptedAnswers": [
+            "embankments",
+            "embankment"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 5,
+      "endNumber": 9,
       "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
       "options": [
         "TRUE",
@@ -54,64 +89,29 @@
       "wordLimit": null,
       "questions": [
         {
-          "number": 1,
+          "number": 5,
           "text": "Politicians considered leaving London because of the smell from the river.",
           "answer": "TRUE"
         },
         {
-          "number": 2,
+          "number": 6,
           "text": "London's population doubled again in the second half of the nineteenth century.",
           "answer": "NOT GIVEN"
         },
         {
-          "number": 3,
+          "number": 7,
           "text": "The spread of flushing toilets improved the condition of the Thames.",
           "answer": "FALSE"
         },
         {
-          "number": 4,
+          "number": 8,
           "text": "John Snow's theory about cholera was quickly accepted by other doctors.",
           "answer": "FALSE"
         },
         {
-          "number": 5,
+          "number": 9,
           "text": "Bazalgette had previously worked on railway projects.",
           "answer": "NOT GIVEN"
-        }
-      ]
-    },
-    {
-      "order": 2,
-      "type": "SUMMARY_COMPLETION",
-      "startNumber": 6,
-      "endNumber": 9,
-      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
-      "options": null,
-      "wordLimit": 1,
-      "questions": [
-        {
-          "number": 6,
-          "text": "Bazalgette's intercepting sewers ran ________ to the river.",
-          "answer": "parallel"
-        },
-        {
-          "number": 7,
-          "text": "They carried the waste east, ________ of the city.",
-          "answer": "downstream"
-        },
-        {
-          "number": 8,
-          "text": "More than 300 million ________ were used in the construction.",
-          "answer": "bricks"
-        },
-        {
-          "number": 9,
-          "text": "Building the sewers also created new ________ along the river.",
-          "answer": "embankments",
-          "acceptedAnswers": [
-            "embankments",
-            "embankment"
-          ]
         }
       ]
     },

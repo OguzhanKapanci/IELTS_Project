@@ -46,151 +46,9 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 27,
-      "endNumber": 30,
-      "instructions": "Choose the correct letter, A, B, C or D.",
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 27,
-          "text": "What does the writer say about errorless learning in the first paragraph?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "It was based on a theory about how responses become established."
-            },
-            {
-              "key": "B",
-              "text": "It was rejected by most teachers at the time."
-            },
-            {
-              "key": "C",
-              "text": "It required more time than other methods."
-            },
-            {
-              "key": "D",
-              "text": "It was designed mainly for very young children."
-            }
-          ]
-        },
-        {
-          "number": 28,
-          "text": "What was surprising about the results of the experiments described in the second paragraph?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "Students guessed correctly more often than expected."
-            },
-            {
-              "key": "B",
-              "text": "Students' wrong answers did not prevent better learning."
-            },
-            {
-              "key": "C",
-              "text": "Students preferred taking tests to reading."
-            },
-            {
-              "key": "D",
-              "text": "Students who studied for longer remembered less."
-            }
-          ]
-        },
-        {
-          "number": 29,
-          "text": "According to the third paragraph, errors made with great confidence",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "are difficult for learners to recognise."
-            },
-            {
-              "key": "B",
-              "text": "are usually made by people with expert knowledge."
-            },
-            {
-              "key": "C",
-              "text": "tend to be corrected more successfully than other errors."
-            },
-            {
-              "key": "D",
-              "text": "are likely to be repeated on later tests."
-            }
-          ]
-        },
-        {
-          "number": 30,
-          "text": "What does the writer say about productive failure?",
-          "answer": "D",
-          "options": [
-            {
-              "key": "A",
-              "text": "It improves students' ability to carry out routine procedures."
-            },
-            {
-              "key": "B",
-              "text": "It produces faster results than direct instruction."
-            },
-            {
-              "key": "C",
-              "text": "It is suitable only for the most able students."
-            },
-            {
-              "key": "D",
-              "text": "Its main advantage lies in developing understanding."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "order": 2,
-      "type": "YES_NO_NOT_GIVEN",
-      "startNumber": 31,
-      "endNumber": 35,
-      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
-      "options": [
-        "YES",
-        "NO",
-        "NOT GIVEN"
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 31,
-          "text": "A mistake that is never corrected may later be remembered as correct information.",
-          "answer": "YES"
-        },
-        {
-          "number": 32,
-          "text": "Learners with no background knowledge gain the most from struggling with difficult problems.",
-          "answer": "NO"
-        },
-        {
-          "number": 33,
-          "text": "Simulators provide better training for pilots than practice in real aircraft.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 34,
-          "text": "Students who fear making mistakes tend to choose easier tasks.",
-          "answer": "YES"
-        },
-        {
-          "number": 35,
-          "text": "Teachers should avoid discussing incorrect answers in front of the whole class.",
-          "answer": "NO"
-        }
-      ]
-    },
-    {
-      "order": 3,
       "type": "MATCHING_INFORMATION",
-      "startNumber": 36,
-      "endNumber": 40,
+      "startNumber": 27,
+      "endNumber": 31,
       "instructions": "Complete the summary using the list of words, A–I, below. Write the correct letter, A–I.",
       "optionList": [
         {
@@ -233,29 +91,171 @@
       "wordLimit": null,
       "questions": [
         {
-          "number": 36,
+          "number": 27,
           "text": "Research suggests that the long-standing ________ to protect learners from making mistakes may be wrong.",
           "answer": "D"
         },
         {
-          "number": 37,
+          "number": 28,
           "text": "Attempting to answer questions before studying a topic can improve later ________ of the material ...",
           "answer": "G"
         },
         {
-          "number": 38,
+          "number": 29,
           "text": "... and errors made with high ________ are often successfully corrected.",
           "answer": "C"
         },
         {
-          "number": 39,
+          "number": 30,
           "text": "However, mistakes are only useful when they are followed by ________ ...",
           "answer": "A"
         },
         {
-          "number": 40,
+          "number": 31,
           "text": "... and making good use of them requires careful ________ from teachers.",
           "answer": "F"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 32,
+      "endNumber": 35,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
+          "text": "What does the writer say about errorless learning in the first paragraph?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was based on a theory about how responses become established."
+            },
+            {
+              "key": "B",
+              "text": "It was rejected by most teachers at the time."
+            },
+            {
+              "key": "C",
+              "text": "It required more time than other methods."
+            },
+            {
+              "key": "D",
+              "text": "It was designed mainly for very young children."
+            }
+          ]
+        },
+        {
+          "number": 33,
+          "text": "What was surprising about the results of the experiments described in the second paragraph?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Students guessed correctly more often than expected."
+            },
+            {
+              "key": "B",
+              "text": "Students' wrong answers did not prevent better learning."
+            },
+            {
+              "key": "C",
+              "text": "Students preferred taking tests to reading."
+            },
+            {
+              "key": "D",
+              "text": "Students who studied for longer remembered less."
+            }
+          ]
+        },
+        {
+          "number": 34,
+          "text": "According to the third paragraph, errors made with great confidence",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "are difficult for learners to recognise."
+            },
+            {
+              "key": "B",
+              "text": "are usually made by people with expert knowledge."
+            },
+            {
+              "key": "C",
+              "text": "tend to be corrected more successfully than other errors."
+            },
+            {
+              "key": "D",
+              "text": "are likely to be repeated on later tests."
+            }
+          ]
+        },
+        {
+          "number": 35,
+          "text": "What does the writer say about productive failure?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "It improves students' ability to carry out routine procedures."
+            },
+            {
+              "key": "B",
+              "text": "It produces faster results than direct instruction."
+            },
+            {
+              "key": "C",
+              "text": "It is suitable only for the most able students."
+            },
+            {
+              "key": "D",
+              "text": "Its main advantage lies in developing understanding."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "A mistake that is never corrected may later be remembered as correct information.",
+          "answer": "YES"
+        },
+        {
+          "number": 37,
+          "text": "Learners with no background knowledge gain the most from struggling with difficult problems.",
+          "answer": "NO"
+        },
+        {
+          "number": 38,
+          "text": "Simulators provide better training for pilots than practice in real aircraft.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 39,
+          "text": "Students who fear making mistakes tend to choose easier tasks.",
+          "answer": "YES"
+        },
+        {
+          "number": 40,
+          "text": "Teachers should avoid discussing incorrect answers in front of the whole class.",
+          "answer": "NO"
         }
       ]
     }

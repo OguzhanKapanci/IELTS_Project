@@ -14,31 +14,31 @@
     "audioPath": null,
     "paragraphs": [
       {
-        "label": "",
+        "label": "A",
         "text": "Few inventions are as easy to overlook as the tin can. It sits on kitchen shelves in almost every home in the developed world, and most people give it little thought beyond checking the date printed on its base. Yet the ability to preserve food safely for months or even years transformed diets, made long voyages and military campaigns easier to supply and helped to feed the rapidly expanding cities of the industrial age. Its origins lie not in a laboratory but in the kitchen of a French confectioner."
       },
       {
-        "label": "",
+        "label": "B",
         "text": "In 1795, the French government, which was struggling to feed its armies, offered a prize of 12,000 francs to anyone who could devise a practical procedure for preserving food. Soldiers and sailors at the time depended predominantly on salted meat and dry biscuits, a diet that was monotonous, often barely edible and frequently responsible for disease. Nicolas Appert, a confectioner and chef in Paris, spent more than a decade experimenting with alternative techniques. His method was to place food in thick glass bottles, seal them with cork and wire, and then heat them in boiling water for a carefully calculated length of time. Food treated in this way remained edible for months, and samples sent to sea with the French navy returned in excellent condition."
       },
       {
-        "label": "",
+        "label": "C",
         "text": "In 1810, Appert was awarded the prize on condition that he publish a full description of his method, which he did in a book that same year. Ironically, he had no idea why it worked. It was widely believed at the time that the exclusion of air was responsible for preserving the food. It was not until the 1860s that the French scientist Louis Pasteur showed that spoilage is caused by microorganisms, which are destroyed by heat. Appert's achievement, in other words, was entirely practical: through patient trial and error, he had discovered a method that worked long before anyone could explain it. With the prize money, he expanded the small factory he had already established at Massy, south of Paris."
       },
       {
-        "label": "",
+        "label": "D",
         "text": "Glass, however, had obvious disadvantages. It was heavy and broke easily, which made it poorly suited to life aboard a ship or on a battlefield. Also in 1810, a British merchant named Peter Durand was granted a patent for preserving food in containers made of glass, pottery or tin-plated iron. His patent was sufficiently broad to cover almost any airtight container that could be heated. Durand himself, however, does not appear to have manufactured any. Instead, he sold the patent to an engineer, Bryan Donkin, who set up a factory in London with two partners. By 1813 the factory was supplying canned meat, vegetables and soup to the Royal Navy, and Donkin had arranged for samples to be tasted by members of the royal family, who reportedly approved of them."
       },
       {
-        "label": "",
+        "label": "E",
         "text": "Early cans bore little resemblance to contemporary ones. Each was made by hand from sheets of tin-plated iron, which were cut, bent into shape and joined with solder, and a skilled worker could produce only approximately six cans an hour. Food was placed inside through a small hole in the lid, which was then sealed before the can was heated. The cans were also extremely heavy, sometimes weighing more than the food they contained, and opening them was a considerable challenge. Instructions on one early can advised the user to cut around the top with a chisel and hammer, and soldiers are said to have used bayonets or knives. Remarkably, the first patent for a dedicated can opener was not granted until 1858, almost half a century after the first cans were produced, by which time thinner steel cans had become common."
       },
       {
-        "label": "",
+        "label": "F",
         "text": "Canned food remained expensive for many years, and it was initially purchased principally by the armed forces and by explorers. Its reputation also suffered from occasional catastrophes. Poorly processed cans sometimes spoiled, and the lead in the solder could contaminate the food. Some historians have suggested that lead poisoning contributed to the deaths of the members of a British expedition that set out to find a sea route through the Arctic in 1845, although this theory remains controversial. Gradually, however, improvements in manufacturing reduced both the risks and the costs. Machines capable of producing cans automatically were introduced in the second half of the nineteenth century. By the early twentieth century, cans were being sealed by folding their edges together, which removed the need for solder inside the can."
       },
       {
-        "label": "",
+        "label": "G",
         "text": "These developments converted canned food into an everyday product. Demand increased sharply during wars, when governments needed to supply large armies, and then remained high as soldiers returning home brought their taste for canned goods with them. Canning also allowed fruit, vegetables and fish to be transported to distant markets and eaten out of season, which significantly widened the range of foods available to ordinary families. Cans were also central to the development of new products such as condensed milk and ready-made soups, which became familiar household items in the early twentieth century. Today the industry manufactures tens of billions of cans each year. Newer methods such as freezing have taken over some of its role, but the basic principle remains exactly the one that Appert discovered more than two centuries ago: seal the food in a container, then heat it thoroughly."
       }
     ]
@@ -46,46 +46,79 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "TRUE_FALSE_NOT_GIVEN",
+      "type": "MATCHING_HEADINGS",
       "startNumber": 1,
       "endNumber": 6,
-      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
-      "options": [
-        "TRUE",
-        "FALSE",
-        "NOT GIVEN"
+      "instructions": "Reading Passage 1 has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. Write the correct number, i–ix. There are more headings than paragraphs.",
+      "optionList": [
+        {
+          "key": "i",
+          "text": "Success without understanding"
+        },
+        {
+          "key": "ii",
+          "text": "A legal battle over a patent"
+        },
+        {
+          "key": "iii",
+          "text": "From special supplies to everyday food"
+        },
+        {
+          "key": "iv",
+          "text": "A competition to solve a military problem"
+        },
+        {
+          "key": "v",
+          "text": "An invention that is easy to ignore"
+        },
+        {
+          "key": "vi",
+          "text": "Difficult to make and difficult to open"
+        },
+        {
+          "key": "vii",
+          "text": "Slow acceptance and health concerns"
+        },
+        {
+          "key": "viii",
+          "text": "Early arguments against preserved food"
+        },
+        {
+          "key": "ix",
+          "text": "A tougher container and a new business"
+        }
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 1,
-          "text": "The French government's prize was a response to difficulties in feeding its armed forces.",
-          "answer": "TRUE"
+          "text": "Paragraph B",
+          "answer": "iv"
         },
         {
           "number": 2,
-          "text": "Food preserved by Appert's method was tested at sea.",
-          "answer": "TRUE"
+          "text": "Paragraph C",
+          "answer": "i"
         },
         {
           "number": 3,
-          "text": "Appert understood why his method of preserving food was successful.",
-          "answer": "FALSE"
+          "text": "Paragraph D",
+          "answer": "ix"
         },
         {
           "number": 4,
-          "text": "Peter Durand produced large quantities of canned food in his own factory.",
-          "answer": "FALSE"
+          "text": "Paragraph E",
+          "answer": "vi"
         },
         {
           "number": 5,
-          "text": "Members of the royal family regularly ate canned food after 1813.",
-          "answer": "NOT GIVEN"
+          "text": "Paragraph F",
+          "answer": "vii"
         },
         {
           "number": 6,
-          "text": "The first can opener was designed by a soldier.",
-          "answer": "NOT GIVEN"
+          "text": "Paragraph G",
+          "answer": "iii"
         }
       ]
     },

@@ -46,88 +46,51 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "MATCHING_HEADINGS",
+      "type": "TRUE_FALSE_NOT_GIVEN",
       "startNumber": 14,
       "endNumber": 20,
-      "instructions": "Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–x.",
-      "optionList": [
-        {
-          "key": "i",
-          "text": "Deciding where to act first"
-        },
-        {
-          "key": "ii",
-          "text": "Reasons for caution"
-        },
-        {
-          "key": "iii",
-          "text": "The construction of the first hydroelectric dams"
-        },
-        {
-          "key": "iv",
-          "text": "How barriers damage river life"
-        },
-        {
-          "key": "v",
-          "text": "An economic argument for removal"
-        },
-        {
-          "key": "vi",
-          "text": "Structures that have outlived their original purpose"
-        },
-        {
-          "key": "vii",
-          "text": "A recovery that exceeded expectations"
-        },
-        {
-          "key": "viii",
-          "text": "Attachment to familiar landscapes"
-        },
-        {
-          "key": "ix",
-          "text": "A new way of generating electricity"
-        },
-        {
-          "key": "x",
-          "text": "Disputes between neighbouring countries"
-        }
+      "instructions": "Do the following statements agree with the information given in Reading Passage 2? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 14,
-          "text": "Paragraph A",
-          "answer": "vi"
+          "text": "Some of the barriers in European rivers do not appear on any official map.",
+          "answer": "TRUE"
         },
         {
           "number": 15,
-          "text": "Paragraph B",
-          "answer": "iv"
+          "text": "The European eel spends most of its life in the sea.",
+          "answer": "FALSE"
         },
         {
           "number": 16,
-          "text": "Paragraph C",
-          "answer": "vii"
+          "text": "Salmon returned to parts of the Elwha River within a few years of the dams being removed.",
+          "answer": "TRUE"
         },
         {
           "number": 17,
-          "text": "Paragraph D",
-          "answer": "ii"
+          "text": "Computer models had accurately predicted how quickly the Elwha River would recover.",
+          "answer": "FALSE"
         },
         {
           "number": 18,
-          "text": "Paragraph E",
-          "answer": "viii"
+          "text": "Opponents of the Sélune project succeeded in keeping the two dams.",
+          "answer": "FALSE"
         },
         {
           "number": 19,
-          "text": "Paragraph F",
-          "answer": "v"
+          "text": "Repairing an old dam usually costs more than building a new one.",
+          "answer": "NOT GIVEN"
         },
         {
           "number": 20,
-          "text": "Paragraph G",
-          "answer": "i"
+          "text": "The new mapping tools were developed by the European Union.",
+          "answer": "NOT GIVEN"
         }
       ]
     },

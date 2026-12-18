@@ -46,54 +46,9 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "TRUE_FALSE_NOT_GIVEN",
-      "startNumber": 1,
-      "endNumber": 6,
-      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
-      "options": [
-        "TRUE",
-        "FALSE",
-        "NOT GIVEN"
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 1,
-          "text": "Tea was believed to taste better if it reached Britain quickly.",
-          "answer": "TRUE"
-        },
-        {
-          "number": 2,
-          "text": "The name 'clipper' was first used in a British newspaper.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 3,
-          "text": "Clippers could carry more cargo than ordinary merchant ships.",
-          "answer": "FALSE"
-        },
-        {
-          "number": 4,
-          "text": "The Navigation Acts were intended to support British shipping.",
-          "answer": "TRUE"
-        },
-        {
-          "number": 5,
-          "text": "The Oriental's voyage to London was the fastest ever made by an American ship.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 6,
-          "text": "The British authorities were not allowed to examine the Oriental while she was in London.",
-          "answer": "FALSE"
-        }
-      ]
-    },
-    {
-      "order": 2,
       "type": "SENTENCE_COMPLETION",
-      "startNumber": 7,
-      "endNumber": 13,
+      "startNumber": 1,
+      "endNumber": 7,
       "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
       "options": null,
       "wordLimit": 1,
@@ -107,59 +62,59 @@
           "rows": [
             [
               "Construction",
-              "a frame of {7} covered with planks of wood"
+              "a frame of {1} covered with planks of wood"
             ],
             [
               "Protecting the hull",
-              "{8} sheets prevented marine organisms from slowing the ship"
+              "{2} sheets prevented marine organisms from slowing the ship"
             ],
             [
               "Captains",
-              "chosen for their {9} as well as their skill"
+              "chosen for their {3} as well as their skill"
             ],
             [
               "The race of 1866",
-              "ships left the port of {10}; two arrived on the same day and their owners shared the {11}"
+              "ships left the port of {4}; two arrived on the same day and their owners shared the {5}"
             ],
             [
               "Decline",
-              "efficient steam engines; Suez Canal opened; sailing ships troubled by unreliable {12} in the Red Sea"
+              "efficient steam engines; Suez Canal opened; sailing ships troubled by unreliable {6} in the Red Sea"
             ],
             [
               "The Cutty Sark",
-              "later carried {13} from Australia; now open to the public at Greenwich"
+              "later carried {7} from Australia; now open to the public at Greenwich"
             ]
           ]
         }
       },
       "questions": [
         {
-          "number": 7,
+          "number": 1,
           "text": "Construction: a frame of ________ covered with planks of wood",
           "answer": "iron"
         },
         {
-          "number": 8,
+          "number": 2,
           "text": "Protecting the hull: ________ sheets",
           "answer": "copper"
         },
         {
-          "number": 9,
+          "number": 3,
           "text": "Captains: chosen for their ________ as well as their skill",
           "answer": "daring"
         },
         {
-          "number": 10,
+          "number": 4,
           "text": "The race of 1866: ships left the port of ________",
           "answer": "Fuzhou"
         },
         {
-          "number": 11,
+          "number": 5,
           "text": "The race of 1866: the owners shared the ________",
           "answer": "premium"
         },
         {
-          "number": 12,
+          "number": 6,
           "text": "Decline: unreliable ________ in the Red Sea",
           "answer": "winds",
           "acceptedAnswers": [
@@ -168,9 +123,54 @@
           ]
         },
         {
-          "number": 13,
+          "number": 7,
           "text": "The Cutty Sark: later carried ________ from Australia",
           "answer": "wool"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 8,
+      "endNumber": 13,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 8,
+          "text": "Tea was believed to taste better if it reached Britain quickly.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 9,
+          "text": "The name 'clipper' was first used in a British newspaper.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 10,
+          "text": "Clippers could carry more cargo than ordinary merchant ships.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 11,
+          "text": "The Navigation Acts were intended to support British shipping.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 12,
+          "text": "The Oriental's voyage to London was the fastest ever made by an American ship.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 13,
+          "text": "The British authorities were not allowed to examine the Oriental while she was in London.",
+          "answer": "FALSE"
         }
       ]
     }

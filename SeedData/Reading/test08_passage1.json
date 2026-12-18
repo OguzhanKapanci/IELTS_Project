@@ -50,59 +50,9 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "TRUE_FALSE_NOT_GIVEN",
-      "startNumber": 1,
-      "endNumber": 7,
-      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
-      "options": [
-        "TRUE",
-        "FALSE",
-        "NOT GIVEN"
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 1,
-          "text": "Cork oak trees have to be cut down before their cork can be used.",
-          "answer": "FALSE"
-        },
-        {
-          "number": 2,
-          "text": "In Portugal, permission is usually needed to cut down a cork oak.",
-          "answer": "TRUE"
-        },
-        {
-          "number": 3,
-          "text": "The bark of the cork oak helps the tree to survive hot, dry conditions.",
-          "answer": "TRUE"
-        },
-        {
-          "number": 4,
-          "text": "Cork from a tree's second harvest is used to make high-quality bottle stoppers.",
-          "answer": "FALSE"
-        },
-        {
-          "number": 5,
-          "text": "Cork harvesters are paid according to the amount of bark they remove.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 6,
-          "text": "Cork can be harvested at any time of the year.",
-          "answer": "FALSE"
-        },
-        {
-          "number": 7,
-          "text": "Robert Hooke was the first scientist to study plants under a microscope.",
-          "answer": "NOT GIVEN"
-        }
-      ]
-    },
-    {
-      "order": 2,
       "type": "SENTENCE_COMPLETION",
-      "startNumber": 8,
-      "endNumber": 13,
+      "startNumber": 1,
+      "endNumber": 6,
       "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
       "options": null,
       "wordLimit": 1,
@@ -116,19 +66,19 @@
             "t": "first harvest at about 25 years"
           },
           {
-            "q": 8
+            "q": 1
           },
           {
-            "q": 9
+            "q": 2
           },
           {
             "h": "Processing"
           },
           {
-            "q": 10
+            "q": 3
           },
           {
-            "q": 11
+            "q": 4
           },
           {
             "h": "Structure"
@@ -137,46 +87,96 @@
             "t": "tens of millions of gas-filled cells per cubic centimetre"
           },
           {
-            "q": 12
+            "q": 5
           },
           {
             "h": "Environmental value"
           },
           {
-            "q": 13
+            "q": 6
           }
         ]
       },
       "questions": [
         {
-          "number": 8,
+          "number": 1,
           "text": "Virgin cork is ground up and used to make ________ boards",
           "answer": "insulation"
         },
         {
-          "number": 9,
+          "number": 2,
           "text": "Each stripped tree is marked with the last digit of the ________",
           "answer": "year"
         },
         {
-          "number": 10,
+          "number": 3,
           "text": "After drying, the sheets are ________ to clean and soften them",
           "answer": "boiled"
         },
         {
-          "number": 11,
+          "number": 4,
           "text": "Leftover material is mixed with a binding agent to make ________ cork",
           "answer": "agglomerated"
         },
         {
-          "number": 12,
+          "number": 5,
           "text": "Cell walls contain ________, which stops liquids passing through",
           "answer": "suberin"
         },
         {
-          "number": 13,
+          "number": 6,
           "text": "Cork oak woodlands are home to rare animals such as the Iberian ________",
           "answer": "lynx"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 7,
+      "endNumber": 13,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 7,
+          "text": "Cork oak trees have to be cut down before their cork can be used.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 8,
+          "text": "In Portugal, permission is usually needed to cut down a cork oak.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 9,
+          "text": "The bark of the cork oak helps the tree to survive hot, dry conditions.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 10,
+          "text": "Cork from a tree's second harvest is used to make high-quality bottle stoppers.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 11,
+          "text": "Cork harvesters are paid according to the amount of bark they remove.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 12,
+          "text": "Cork can be harvested at any time of the year.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 13,
+          "text": "Robert Hooke was the first scientist to study plants under a microscope.",
+          "answer": "NOT GIVEN"
         }
       ]
     }

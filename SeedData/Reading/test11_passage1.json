@@ -46,54 +46,9 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "TRUE_FALSE_NOT_GIVEN",
-      "startNumber": 1,
-      "endNumber": 6,
-      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
-      "options": [
-        "TRUE",
-        "FALSE",
-        "NOT GIVEN"
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 1,
-          "text": "Tudor studied at university before starting his business.",
-          "answer": "FALSE"
-        },
-        {
-          "number": 2,
-          "text": "Most of the ice sent to Martinique melted during the voyage.",
-          "answer": "FALSE"
-        },
-        {
-          "number": 3,
-          "text": "Tudor's first ice house was built in Havana.",
-          "answer": "TRUE"
-        },
-        {
-          "number": 4,
-          "text": "Bar owners in the Caribbean were reluctant to accept Tudor's offer.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 5,
-          "text": "Tudor continued his business despite being sent to prison.",
-          "answer": "TRUE"
-        },
-        {
-          "number": 6,
-          "text": "Nathaniel Wyeth later became a business rival of Tudor.",
-          "answer": "NOT GIVEN"
-        }
-      ]
-    },
-    {
-      "order": 2,
       "type": "SENTENCE_COMPLETION",
-      "startNumber": 7,
-      "endNumber": 13,
+      "startNumber": 1,
+      "endNumber": 7,
       "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
       "options": null,
       "wordLimit": 1,
@@ -104,10 +59,10 @@
             "h": "Improvements"
           },
           {
-            "q": 7
+            "q": 1
           },
           {
-            "q": 8
+            "q": 2
           },
           {
             "h": "The voyage to India"
@@ -116,25 +71,25 @@
             "t": "1833: about 100 of 180 tons of ice reached Calcutta"
           },
           {
-            "q": 9
+            "q": 3
           },
           {
             "h": "The industry at its height"
           },
           {
-            "q": 10
+            "q": 4
           },
           {
-            "q": 11
+            "q": 5
           },
           {
             "h": "Reasons for decline"
           },
           {
-            "q": 12
+            "q": 6
           },
           {
-            "q": 13
+            "q": 7
           },
           {
             "t": "home refrigerators from the 1920s"
@@ -143,22 +98,22 @@
       },
       "questions": [
         {
-          "number": 7,
+          "number": 1,
           "text": "ice packed in ________, a cheap waste product",
           "answer": "sawdust"
         },
         {
-          "number": 8,
+          "number": 2,
           "text": "a horse-drawn cutter produced ________ blocks that could be stacked closely",
           "answer": "uniform"
         },
         {
-          "number": 9,
+          "number": 3,
           "text": "an ice house in Calcutta was paid for by public ________",
           "answer": "subscription"
         },
         {
-          "number": 10,
+          "number": 4,
           "text": "many winter workers were ________",
           "answer": "farmers",
           "acceptedAnswers": [
@@ -167,7 +122,7 @@
           ]
         },
         {
-          "number": 11,
+          "number": 5,
           "text": "ice was taken from storage to the ports by ________",
           "answer": "rail",
           "acceptedAnswers": [
@@ -177,18 +132,63 @@
           ]
         },
         {
-          "number": 12,
+          "number": 6,
           "text": "lakes near cities became ________",
           "answer": "polluted"
         },
         {
-          "number": 13,
+          "number": 7,
           "text": "harvests were sometimes lost because of warm ________",
           "answer": "winters",
           "acceptedAnswers": [
             "winters",
             "winter"
           ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 8,
+      "endNumber": 13,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 8,
+          "text": "Tudor studied at university before starting his business.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 9,
+          "text": "Most of the ice sent to Martinique melted during the voyage.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 10,
+          "text": "Tudor's first ice house was built in Havana.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 11,
+          "text": "Bar owners in the Caribbean were reluctant to accept Tudor's offer.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 12,
+          "text": "Tudor continued his business despite being sent to prison.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 13,
+          "text": "Nathaniel Wyeth later became a business rival of Tudor.",
+          "answer": "NOT GIVEN"
         }
       ]
     }

@@ -85,90 +85,41 @@
     },
     {
       "order": 2,
-      "type": "CHOOSE_MULTIPLE",
+      "type": "TRUE_FALSE_NOT_GIVEN",
       "startNumber": 18,
-      "endNumber": 19,
-      "instructions": "Choose TWO letters, A–E.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "chairs moving on hard floors"
-        },
-        {
-          "key": "B",
-          "text": "mobile phones"
-        },
-        {
-          "key": "C",
-          "text": "ventilation systems"
-        },
-        {
-          "key": "D",
-          "text": "school bells"
-        },
-        {
-          "key": "E",
-          "text": "road traffic"
-        }
+      "endNumber": 21,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 2? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 18,
-          "text": "Which TWO sources of noise inside schools are mentioned in the passage?",
-          "answer": "A"
+          "text": "Children's ability to follow speech in a noisy place reaches adult levels before they start school.",
+          "answer": "FALSE"
         },
         {
           "number": 19,
-          "text": "Which TWO sources of noise inside schools are mentioned in the passage?",
-          "answer": "C"
+          "text": "Many classrooms have a reverberation time longer than the level recommended by the World Health Organization.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 20,
+          "text": "The RANCH study found that aircraft noise affected boys more than girls.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 21,
+          "text": "Microphone systems in classrooms only help pupils who have hearing difficulties.",
+          "answer": "FALSE"
         }
       ]
     },
     {
       "order": 3,
-      "type": "CHOOSE_MULTIPLE",
-      "startNumber": 20,
-      "endNumber": 21,
-      "instructions": "Choose TWO letters, A–E.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "installing double glazing"
-        },
-        {
-          "key": "B",
-          "text": "fitting pads to the legs of chairs"
-        },
-        {
-          "key": "C",
-          "text": "reducing the size of classes"
-        },
-        {
-          "key": "D",
-          "text": "giving teachers microphones"
-        },
-        {
-          "key": "E",
-          "text": "building schools further from roads"
-        }
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 20,
-          "text": "Which TWO ways of reducing classroom noise are mentioned in the passage?",
-          "answer": "B"
-        },
-        {
-          "number": 21,
-          "text": "Which TWO ways of reducing classroom noise are mentioned in the passage?",
-          "answer": "D"
-        }
-      ]
-    },
-    {
-      "order": 4,
       "type": "SUMMARY_COMPLETION",
       "startNumber": 22,
       "endNumber": 26,

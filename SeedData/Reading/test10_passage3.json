@@ -46,111 +46,9 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 27,
-      "endNumber": 30,
-      "instructions": "Choose the correct letter, A, B, C or D.",
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 27,
-          "text": "What did Galton expect the ox-weighing competition to show?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "that experts estimate better than ordinary people"
-            },
-            {
-              "key": "B",
-              "text": "that the judgement of ordinary people was unreliable"
-            },
-            {
-              "key": "C",
-              "text": "that most guesses would be close to the true weight"
-            },
-            {
-              "key": "D",
-              "text": "that the competition had been organised unfairly"
-            }
-          ]
-        },
-        {
-          "number": 28,
-          "text": "According to the writer, a crowd's average estimate is accurate because",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "most individuals in the crowd make accurate estimates."
-            },
-            {
-              "key": "B",
-              "text": "people take more care when they are part of a group."
-            },
-            {
-              "key": "C",
-              "text": "errors in opposite directions tend to balance each other."
-            },
-            {
-              "key": "D",
-              "text": "large crowds usually include some experts."
-            }
-          ]
-        },
-        {
-          "number": 29,
-          "text": "What was the main finding of Lorenz's experiment?",
-          "answer": "D",
-          "options": [
-            {
-              "key": "A",
-              "text": "Payments made participants' estimates more accurate."
-            },
-            {
-              "key": "B",
-              "text": "Participants refused to change their first estimates."
-            },
-            {
-              "key": "C",
-              "text": "Groups became more accurate after discussing their answers."
-            },
-            {
-              "key": "D",
-              "text": "Seeing others' estimates increased confidence but not accuracy."
-            }
-          ]
-        },
-        {
-          "number": 30,
-          "text": "What does the writer say about prediction markets inside companies?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "Many companies did not continue with them."
-            },
-            {
-              "key": "B",
-              "text": "They were more accurate than opinion polls."
-            },
-            {
-              "key": "C",
-              "text": "Employees were unwilling to take part in them."
-            },
-            {
-              "key": "D",
-              "text": "They were mainly used to predict elections."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "order": 2,
       "type": "MATCHING_INFORMATION",
-      "startNumber": 31,
-      "endNumber": 35,
+      "startNumber": 27,
+      "endNumber": 31,
       "instructions": "Complete each sentence with the correct ending, A–G, below. Write the correct letter, A–G.",
       "optionList": [
         {
@@ -185,37 +83,37 @@
       "wordLimit": null,
       "questions": [
         {
-          "number": 31,
+          "number": 27,
           "text": "Financial bubbles",
           "answer": "B"
         },
         {
-          "number": 32,
+          "number": 28,
           "text": "In a prediction market, the price of a contract",
           "answer": "A"
         },
         {
-          "number": 33,
+          "number": 29,
           "text": "Tetlock's superforecasters",
           "answer": "C"
         },
         {
-          "number": 34,
+          "number": 30,
           "text": "Surowiecki argued that crowds",
           "answer": "E"
         },
         {
-          "number": 35,
+          "number": 31,
           "text": "Questions that involve values",
           "answer": "D"
         }
       ]
     },
     {
-      "order": 3,
+      "order": 2,
       "type": "YES_NO_NOT_GIVEN",
-      "startNumber": 36,
-      "endNumber": 40,
+      "startNumber": 32,
+      "endNumber": 36,
       "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
       "options": [
         "YES",
@@ -225,29 +123,131 @@
       "wordLimit": null,
       "questions": [
         {
-          "number": 36,
+          "number": 32,
           "text": "The wisdom of crowds is a good reason to trust public opinion on every issue.",
           "answer": "NO"
         },
         {
-          "number": 37,
-          "text": "Combining independent judgements is an inexpensive way of reducing error.",
-          "answer": "YES"
-        },
-        {
-          "number": 38,
-          "text": "Prediction markets will eventually replace opinion polls.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 39,
+          "number": 33,
           "text": "Large crowds always make better judgements than experts.",
           "answer": "NO"
         },
         {
-          "number": 40,
+          "number": 34,
+          "text": "Prediction markets will eventually replace opinion polls.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 35,
+          "text": "Combining independent judgements is an inexpensive way of reducing error.",
+          "answer": "YES"
+        },
+        {
+          "number": 36,
           "text": "Constant communication makes it easier for crowds to lose their independence.",
           "answer": "YES"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 37,
+      "endNumber": 40,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 37,
+          "text": "What did Galton expect the ox-weighing competition to show?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "that experts estimate better than ordinary people"
+            },
+            {
+              "key": "B",
+              "text": "that the judgement of ordinary people was unreliable"
+            },
+            {
+              "key": "C",
+              "text": "that most guesses would be close to the true weight"
+            },
+            {
+              "key": "D",
+              "text": "that the competition had been organised unfairly"
+            }
+          ]
+        },
+        {
+          "number": 38,
+          "text": "According to the writer, a crowd's average estimate is accurate because",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "most individuals in the crowd make accurate estimates."
+            },
+            {
+              "key": "B",
+              "text": "people take more care when they are part of a group."
+            },
+            {
+              "key": "C",
+              "text": "errors in opposite directions tend to balance each other."
+            },
+            {
+              "key": "D",
+              "text": "large crowds usually include some experts."
+            }
+          ]
+        },
+        {
+          "number": 39,
+          "text": "What was the main finding of Lorenz's experiment?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "Payments made participants' estimates more accurate."
+            },
+            {
+              "key": "B",
+              "text": "Participants refused to change their first estimates."
+            },
+            {
+              "key": "C",
+              "text": "Groups became more accurate after discussing their answers."
+            },
+            {
+              "key": "D",
+              "text": "Seeing others' estimates increased confidence but not accuracy."
+            }
+          ]
+        },
+        {
+          "number": 40,
+          "text": "What does the writer say about prediction markets inside companies?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Many companies did not continue with them."
+            },
+            {
+              "key": "B",
+              "text": "They were more accurate than opinion polls."
+            },
+            {
+              "key": "C",
+              "text": "Employees were unwilling to take part in them."
+            },
+            {
+              "key": "D",
+              "text": "They were mainly used to predict elections."
+            }
+          ]
         }
       ]
     }

@@ -14,35 +14,35 @@
     "audioPath": null,
     "paragraphs": [
       {
-        "label": "",
+        "label": "A",
         "text": "Few objects are as closely associated with the medical profession as the stethoscope. Hung around the neck of a doctor, it has become a symbol recognised internationally, and for many patients a visit to the doctor still begins with the cold touch of its metal disc against the chest. Yet the instrument is little more than two hundred years old, and for most of its history it was regarded with suspicion by many of the physicians who were expected to use it. Its story is one of a straightforward idea, a prolonged period of resistance, and a series of improvements that turned a wooden tube into one of the most familiar tools in medicine."
       },
       {
-        "label": "",
+        "label": "B",
         "text": "Before the nineteenth century, doctors who wished to examine the heart or lungs had limited alternatives. They could tap the chest and listen to the sound it produced, a technique known as percussion, or they could place an ear directly against the patient's body. This second method, called immediate auscultation, had been described by ancient Greek physicians, but it had obvious disadvantages. It was considered improper for a male doctor to press his head against the chest of a female patient, and the sounds were frequently muffled, particularly if the patient was overweight. Many doctors simply relied on the patient's own description of the symptoms."
       },
       {
-        "label": "",
+        "label": "C",
         "text": "The breakthrough is usually credited to René Laennec, a young physician working at the Necker Hospital in Paris. In 1816, according to his own account, he was asked to examine a young woman with signs of heart disease. Unwilling to place his ear on her chest, he remembered seeing children in a courtyard sending signals to one another by scratching one end of a long piece of wood and listening at the other. He rolled a sheet of paper into a tight cylinder, placed one end over the patient's heart and put his ear to the other. To his astonishment, he could hear the heartbeat far more clearly than he had ever done with his ear alone."
       },
       {
-        "label": "",
+        "label": "D",
         "text": "Laennec spent the next three years experimenting with alternative materials and shapes before settling on a hollow wooden cylinder about twenty-five centimetres long, which could be separated into two parts for carrying. He called it the stethoscope, from the Greek words for chest and to look at. More significantly, he examined hundreds of patients, listened carefully to the sounds of their breathing and compared what he heard with what was found in their bodies after death. In 1819 he published a detailed book in which he described these sounds and linked each of them to a particular disease of the lungs or heart. It was this careful work of classification, rather than the instrument itself, that made his contribution so valuable."
       },
       {
-        "label": "",
+        "label": "E",
         "text": "The reaction of the medical establishment was mixed. The new method spread quickly among younger doctors in France and attracted students from other countries, but many older physicians dismissed it. Some argued that a good doctor should be able to reach a diagnosis without depending on a piece of equipment, while others found the sounds difficult to interpret and complained that learning the technique took too long. In Britain, one well-known physician declared that the instrument would never become widely used, because it required too much time and was too much trouble. Laennec himself did not live to see his invention accepted. He died of tuberculosis in 1826, at the age of forty-five, a disease he had studied for most of his career."
       },
       {
-        "label": "",
+        "label": "F",
         "text": "Over the following decades, the design of the stethoscope changed considerably. Flexible tubes made of rubber, a material that had only recently become widely available, allowed the doctor to stand at a more comfortable distance from the patient. In the early 1850s, versions with two earpieces, known as binaural stethoscopes, were developed in Britain and the United States, and one of the American designs was sold commercially from 1852. Early binaural instruments were not always popular, partly because some doctors believed that listening with both ears produced confusing results, but by the end of the century they had largely replaced the single tube."
       },
       {
-        "label": "",
+        "label": "G",
         "text": "Further improvements followed in the twentieth century. A chest piece with two sides, one suited to low-pitched sounds and the other to high-pitched ones, allowed doctors to switch between them by simply turning the disc over. In the 1960s, David Littmann, a professor at Harvard Medical School, designed a lighter instrument with better sound quality, and his name is still attached to one of the best-known brands. More recently, electronic stethoscopes have been introduced which can amplify sounds, reduce background noise and even record them so that they can be shared with specialists elsewhere."
       },
       {
-        "label": "",
+        "label": "H",
         "text": "Today some researchers argue that the stethoscope may soon become unnecessary. Portable ultrasound devices, some no larger than a mobile phone, allow doctors to see the heart and lungs rather than simply hear them, and they are becoming steadily less expensive. Supporters of the traditional instrument point out, however, that it costs very little, requires no electricity and can be used almost anywhere, which makes it particularly valuable in parts of the world where modern equipment is scarce. For now, at least, the device that Laennec first improvised from a roll of paper seems likely to remain around the necks of doctors for some time to come."
       }
     ]
@@ -50,51 +50,56 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "TRUE_FALSE_NOT_GIVEN",
+      "type": "MATCHING_INFORMATION",
       "startNumber": 1,
       "endNumber": 7,
-      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "instructions": "Reading Passage 1 has eight paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H. NB You may use any letter more than once.",
       "options": [
-        "TRUE",
-        "FALSE",
-        "NOT GIVEN"
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 1,
-          "text": "The technique of listening with the ear against a patient's chest was known in ancient times.",
-          "answer": "TRUE"
+          "text": "a reason why one method of examination was considered inappropriate",
+          "answer": "B"
         },
         {
           "number": 2,
-          "text": "Before the stethoscope, doctors in Paris refused to examine female patients.",
-          "answer": "NOT GIVEN"
+          "text": "the meaning of the instrument's name",
+          "answer": "D"
         },
         {
           "number": 3,
-          "text": "Laennec's first stethoscope was made of wood.",
-          "answer": "FALSE"
+          "text": "a reference to an inventor's surprise at the result of an experiment",
+          "answer": "C"
         },
         {
           "number": 4,
-          "text": "Laennec's book linked particular sounds to particular diseases.",
-          "answer": "TRUE"
+          "text": "a prediction that the instrument would never become widely used",
+          "answer": "E"
         },
         {
           "number": 5,
-          "text": "Laennec's method was rejected by most young doctors in France.",
-          "answer": "FALSE"
+          "text": "an advantage of the traditional instrument in places with little modern equipment",
+          "answer": "H"
         },
         {
           "number": 6,
-          "text": "Laennec died of a disease that he had spent much of his life studying.",
-          "answer": "TRUE"
+          "text": "a brand name that is still in use today",
+          "answer": "G"
         },
         {
           "number": 7,
-          "text": "The first binaural stethoscope was invented by a British doctor.",
-          "answer": "NOT GIVEN"
+          "text": "the claim that the instrument is recognised around the world",
+          "answer": "A"
         }
       ]
     },

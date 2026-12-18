@@ -46,14 +46,107 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "MULTIPLE_CHOICE",
+      "type": "MATCHING_INFORMATION",
       "startNumber": 27,
-      "endNumber": 30,
-      "instructions": "Choose the correct letter, A, B, C or D.",
+      "endNumber": 31,
+      "instructions": "Look at the following statements (Questions 27–31) and the list of people below. Match each statement with the correct person or group, A–D. NB You may use any letter more than once.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Eleanor Maguire"
+        },
+        {
+          "key": "B",
+          "text": "Toru Ishikawa"
+        },
+        {
+          "key": "C",
+          "text": "Véronique Bohbot"
+        },
+        {
+          "key": "D",
+          "text": "critics of the research"
+        }
+      ],
       "wordLimit": null,
       "questions": [
         {
           "number": 27,
+          "text": "identified two different ways in which people find their way",
+          "answer": "C"
+        },
+        {
+          "number": 28,
+          "text": "compared people who used different methods to find a destination",
+          "answer": "B"
+        },
+        {
+          "number": 29,
+          "text": "studied people who must learn the layout of a very large number of streets",
+          "answer": "A"
+        },
+        {
+          "number": 30,
+          "text": "pointed out that laboratory tasks may not reflect real-life situations",
+          "answer": "D"
+        },
+        {
+          "number": 31,
+          "text": "found that the size of a brain region was linked to years of experience",
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 32,
+      "endNumber": 36,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
+          "text": "Satellite navigation systems are undoubtedly convenient.",
+          "answer": "YES"
+        },
+        {
+          "number": 33,
+          "text": "Using navigation technology occasionally is likely to cause long-term harm.",
+          "answer": "NO"
+        },
+        {
+          "number": 34,
+          "text": "Older drivers are more affected by navigation devices than younger drivers.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 35,
+          "text": "People should stop using navigation technology completely.",
+          "answer": "NO"
+        },
+        {
+          "number": 36,
+          "text": "Describing routes in terms of landmarks could help people to keep their navigation skills.",
+          "answer": "YES"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 37,
+      "endNumber": 40,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 37,
           "text": "What does the writer say about the later study of trainee taxi drivers?",
           "answer": "B",
           "options": [
@@ -76,7 +169,7 @@
           ]
         },
         {
-          "number": 28,
+          "number": 38,
           "text": "In Ishikawa's study, participants who used a navigation device",
           "answer": "C",
           "options": [
@@ -99,7 +192,7 @@
           ]
         },
         {
-          "number": 29,
+          "number": 39,
           "text": "According to Bohbot, following turn-by-turn instructions",
           "answer": "A",
           "options": [
@@ -122,7 +215,7 @@
           ]
         },
         {
-          "number": 30,
+          "number": 40,
           "text": "Which limitation of the 2020 study is mentioned?",
           "answer": "D",
           "options": [
@@ -143,99 +236,6 @@
               "text": "It could not establish cause and effect."
             }
           ]
-        }
-      ]
-    },
-    {
-      "order": 2,
-      "type": "MATCHING_INFORMATION",
-      "startNumber": 31,
-      "endNumber": 35,
-      "instructions": "Look at the following statements (Questions 31–35) and the list of people below. Match each statement with the correct person or group, A–D. NB You may use any letter more than once.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "Eleanor Maguire"
-        },
-        {
-          "key": "B",
-          "text": "Toru Ishikawa"
-        },
-        {
-          "key": "C",
-          "text": "Véronique Bohbot"
-        },
-        {
-          "key": "D",
-          "text": "critics of the research"
-        }
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 31,
-          "text": "identified two different ways in which people find their way",
-          "answer": "C"
-        },
-        {
-          "number": 32,
-          "text": "compared people who used different methods to find a destination",
-          "answer": "B"
-        },
-        {
-          "number": 33,
-          "text": "studied people who must learn the layout of a very large number of streets",
-          "answer": "A"
-        },
-        {
-          "number": 34,
-          "text": "pointed out that laboratory tasks may not reflect real-life situations",
-          "answer": "D"
-        },
-        {
-          "number": 35,
-          "text": "found that the size of a brain region was linked to years of experience",
-          "answer": "A"
-        }
-      ]
-    },
-    {
-      "order": 3,
-      "type": "YES_NO_NOT_GIVEN",
-      "startNumber": 36,
-      "endNumber": 40,
-      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
-      "options": [
-        "YES",
-        "NO",
-        "NOT GIVEN"
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 36,
-          "text": "Satellite navigation systems are undoubtedly convenient.",
-          "answer": "YES"
-        },
-        {
-          "number": 37,
-          "text": "Using navigation technology occasionally is likely to cause long-term harm.",
-          "answer": "NO"
-        },
-        {
-          "number": 38,
-          "text": "Older drivers are more affected by navigation devices than younger drivers.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 39,
-          "text": "People should stop using navigation technology completely.",
-          "answer": "NO"
-        },
-        {
-          "number": 40,
-          "text": "Describing routes in terms of landmarks could help people to keep their navigation skills.",
-          "answer": "YES"
         }
       ]
     }

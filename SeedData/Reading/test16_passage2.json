@@ -116,90 +116,41 @@
     },
     {
       "order": 2,
-      "type": "CHOOSE_MULTIPLE",
+      "type": "TRUE_FALSE_NOT_GIVEN",
       "startNumber": 20,
-      "endNumber": 21,
-      "instructions": "Choose TWO letters, A–E.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "It can reduce the amount of water available underground."
-        },
-        {
-          "key": "B",
-          "text": "It makes rivers shallower and slower."
-        },
-        {
-          "key": "C",
-          "text": "It may allow salt water to reach farmland."
-        },
-        {
-          "key": "D",
-          "text": "It increases the number of fish in coastal areas."
-        },
-        {
-          "key": "E",
-          "text": "It is the main cause of flooding in cities."
-        }
+      "endNumber": 23,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 2? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 20,
-          "text": "Which TWO effects of removing sand from rivers and coasts are mentioned in the passage?",
-          "answer": "A"
+          "text": "The amount of sand and gravel extracted each year has roughly tripled in the last twenty years.",
+          "answer": "TRUE"
         },
         {
           "number": 21,
-          "text": "Which TWO effects of removing sand from rivers and coasts are mentioned in the passage?",
-          "answer": "C"
+          "text": "Singapore has doubled its land area since the 1960s.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 22,
+          "text": "Australia is the world's largest exporter of sand.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 23,
+          "text": "Where sand extraction is legal, governments always know how much sand is being removed.",
+          "answer": "FALSE"
         }
       ]
     },
     {
       "order": 3,
-      "type": "CHOOSE_MULTIPLE",
-      "startNumber": 22,
-      "endNumber": 23,
-      "instructions": "Choose TWO letters, A–E.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "Sand is cheaper to transport than other resources."
-        },
-        {
-          "key": "B",
-          "text": "People who report illegal extraction have been put in danger."
-        },
-        {
-          "key": "C",
-          "text": "Most countries have banned the export of sand."
-        },
-        {
-          "key": "D",
-          "text": "Official figures on the sand trade are not complete."
-        },
-        {
-          "key": "E",
-          "text": "Illegal extraction happens only in a few countries."
-        }
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 22,
-          "text": "Which TWO statements about the sand trade are made in the passage?",
-          "answer": "B"
-        },
-        {
-          "number": 23,
-          "text": "Which TWO statements about the sand trade are made in the passage?",
-          "answer": "D"
-        }
-      ]
-    },
-    {
-      "order": 4,
       "type": "SUMMARY_COMPLETION",
       "startNumber": 24,
       "endNumber": 26,

@@ -80,90 +80,41 @@
     },
     {
       "order": 2,
-      "type": "CHOOSE_MULTIPLE",
+      "type": "TRUE_FALSE_NOT_GIVEN",
       "startNumber": 18,
-      "endNumber": 19,
-      "instructions": "Choose TWO letters, A–E.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "The air tends to be calm."
-        },
-        {
-          "key": "B",
-          "text": "The air is more humid than later in the day."
-        },
-        {
-          "key": "C",
-          "text": "There are fewer sounds from insects."
-        },
-        {
-          "key": "D",
-          "text": "Birds sing from higher positions."
-        },
-        {
-          "key": "E",
-          "text": "Leaves on trees absorb less sound."
-        }
+      "endNumber": 21,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 2? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 18,
-          "text": "Which TWO conditions are mentioned as helping birdsong to be heard at dawn?",
-          "answer": "A"
+          "text": "The dawn chorus can only be heard in Europe and North America.",
+          "answer": "FALSE"
         },
         {
           "number": 19,
-          "text": "Which TWO conditions are mentioned as helping birdsong to be heard at dawn?",
-          "answer": "C"
+          "text": "In European woodlands, blackbirds usually begin singing before wrens.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 20,
+          "text": "Birds generally sing more at dusk than at dawn.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 21,
+          "text": "The feeding experiments described in the passage were carried out in a laboratory.",
+          "answer": "NOT GIVEN"
         }
       ]
     },
     {
       "order": 3,
-      "type": "CHOOSE_MULTIPLE",
-      "startNumber": 20,
-      "endNumber": 21,
-      "instructions": "Choose TWO letters, A–E.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "young birds learning to sing"
-        },
-        {
-          "key": "B",
-          "text": "females looking for a mate"
-        },
-        {
-          "key": "C",
-          "text": "predators searching for prey"
-        },
-        {
-          "key": "D",
-          "text": "males competing for territory"
-        },
-        {
-          "key": "E",
-          "text": "birds of other species"
-        }
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 20,
-          "text": "According to the third theory, which TWO groups may use the information contained in dawn song?",
-          "answer": "B"
-        },
-        {
-          "number": 21,
-          "text": "According to the third theory, which TWO groups may use the information contained in dawn song?",
-          "answer": "D"
-        }
-      ]
-    },
-    {
-      "order": 4,
       "type": "SUMMARY_COMPLETION",
       "startNumber": 22,
       "endNumber": 26,

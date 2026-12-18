@@ -46,111 +46,9 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 27,
-      "endNumber": 30,
-      "instructions": "Choose the correct letter, A, B, C or D.",
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 27,
-          "text": "What does the writer say about Simon Kuznets in the first paragraph?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "He believed GDP should be replaced by a measure of happiness."
-            },
-            {
-              "key": "B",
-              "text": "He doubted that GDP showed how well people were living."
-            },
-            {
-              "key": "C",
-              "text": "He persuaded Congress to stop using GDP."
-            },
-            {
-              "key": "D",
-              "text": "He was the first economist to measure wellbeing."
-            }
-          ]
-        },
-        {
-          "number": 28,
-          "text": "Which criticism of GDP is mentioned in the second paragraph?",
-          "answer": "D",
-          "options": [
-            {
-              "key": "A",
-              "text": "It is calculated differently in different countries."
-            },
-            {
-              "key": "B",
-              "text": "It exaggerates the value of work done by women."
-            },
-            {
-              "key": "C",
-              "text": "It is published too late to be useful."
-            },
-            {
-              "key": "D",
-              "text": "It treats some harmful events as adding to a nation's wealth."
-            }
-          ]
-        },
-        {
-          "number": 29,
-          "text": "According to Easterlin, average happiness did not rise as countries grew richer because",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "people compare their income with that of others."
-            },
-            {
-              "key": "B",
-              "text": "wealth was shared unequally within each country."
-            },
-            {
-              "key": "C",
-              "text": "people in richer countries worked longer hours."
-            },
-            {
-              "key": "D",
-              "text": "surveys of happiness were not carried out regularly."
-            }
-          ]
-        },
-        {
-          "number": 30,
-          "text": "What was distinctive about New Zealand's wellbeing budget?",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "It was the first official survey of personal wellbeing."
-            },
-            {
-              "key": "B",
-              "text": "It was based on the index developed in Bhutan."
-            },
-            {
-              "key": "C",
-              "text": "It aimed to base spending on its expected effect on people's lives."
-            },
-            {
-              "key": "D",
-              "text": "It replaced GDP as the main measure of the economy."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "order": 2,
       "type": "YES_NO_NOT_GIVEN",
-      "startNumber": 31,
-      "endNumber": 35,
+      "startNumber": 27,
+      "endNumber": 31,
       "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
       "options": [
         "YES",
@@ -160,37 +58,37 @@
       "wordLimit": null,
       "questions": [
         {
-          "number": 31,
+          "number": 27,
           "text": "Countries should stop using GDP as a measure of economic activity.",
           "answer": "NO"
         },
         {
-          "number": 32,
+          "number": 28,
           "text": "Economic growth is still important for reducing poverty in poorer countries.",
           "answer": "YES"
         },
         {
-          "number": 33,
+          "number": 29,
           "text": "Surveys of wellbeing can reveal problems that are hidden by economic data.",
           "answer": "YES"
         },
         {
-          "number": 34,
+          "number": 30,
           "text": "Wellbeing surveys are more expensive to carry out than economic surveys.",
           "answer": "NOT GIVEN"
         },
         {
-          "number": 35,
+          "number": 31,
           "text": "A government that measures happiness is less likely to present misleading figures.",
           "answer": "NO"
         }
       ]
     },
     {
-      "order": 3,
+      "order": 2,
       "type": "MATCHING_INFORMATION",
-      "startNumber": 36,
-      "endNumber": 40,
+      "startNumber": 32,
+      "endNumber": 36,
       "instructions": "Complete each sentence with the correct ending, A–G, below. Write the correct letter, A–G.",
       "optionList": [
         {
@@ -225,29 +123,131 @@
       "wordLimit": null,
       "questions": [
         {
-          "number": 36,
+          "number": 32,
           "text": "Stevenson and Wolfers",
           "answer": "B"
         },
         {
-          "number": 37,
+          "number": 33,
           "text": "The government of Bhutan",
           "answer": "E"
         },
         {
-          "number": 38,
+          "number": 34,
           "text": "Critics of happiness surveys argue that people's answers",
           "answer": "A"
         },
         {
-          "number": 39,
+          "number": 35,
           "text": "Supporters of happiness surveys",
           "answer": "D"
         },
         {
-          "number": 40,
+          "number": 36,
           "text": "According to the writer, a range of indicators",
           "answer": "F"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 37,
+      "endNumber": 40,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 37,
+          "text": "What does the writer say about Simon Kuznets in the first paragraph?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "He believed GDP should be replaced by a measure of happiness."
+            },
+            {
+              "key": "B",
+              "text": "He doubted that GDP showed how well people were living."
+            },
+            {
+              "key": "C",
+              "text": "He persuaded Congress to stop using GDP."
+            },
+            {
+              "key": "D",
+              "text": "He was the first economist to measure wellbeing."
+            }
+          ]
+        },
+        {
+          "number": 38,
+          "text": "Which criticism of GDP is mentioned in the second paragraph?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is calculated differently in different countries."
+            },
+            {
+              "key": "B",
+              "text": "It exaggerates the value of work done by women."
+            },
+            {
+              "key": "C",
+              "text": "It is published too late to be useful."
+            },
+            {
+              "key": "D",
+              "text": "It treats some harmful events as adding to a nation's wealth."
+            }
+          ]
+        },
+        {
+          "number": 39,
+          "text": "According to Easterlin, average happiness did not rise as countries grew richer because",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "people compare their income with that of others."
+            },
+            {
+              "key": "B",
+              "text": "wealth was shared unequally within each country."
+            },
+            {
+              "key": "C",
+              "text": "people in richer countries worked longer hours."
+            },
+            {
+              "key": "D",
+              "text": "surveys of happiness were not carried out regularly."
+            }
+          ]
+        },
+        {
+          "number": 40,
+          "text": "What was distinctive about New Zealand's wellbeing budget?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was the first official survey of personal wellbeing."
+            },
+            {
+              "key": "B",
+              "text": "It was based on the index developed in Bhutan."
+            },
+            {
+              "key": "C",
+              "text": "It aimed to base spending on its expected effect on people's lives."
+            },
+            {
+              "key": "D",
+              "text": "It replaced GDP as the main measure of the economy."
+            }
+          ]
         }
       ]
     }

@@ -42,46 +42,79 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "TRUE_FALSE_NOT_GIVEN",
+      "type": "MATCHING_HEADINGS",
       "startNumber": 1,
       "endNumber": 6,
-      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
-      "options": [
-        "TRUE",
-        "FALSE",
-        "NOT GIVEN"
+      "instructions": "Reading Passage 1 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix. There are more headings than paragraphs.",
+      "optionList": [
+        {
+          "key": "i",
+          "text": "Benefits for people living further downstream"
+        },
+        {
+          "key": "ii",
+          "text": "The differences between two closely related species"
+        },
+        {
+          "key": "iii",
+          "text": "An animal valued for several of its products"
+        },
+        {
+          "key": "iv",
+          "text": "Changes that support a wider range of wildlife"
+        },
+        {
+          "key": "v",
+          "text": "The cost of reintroduction programmes"
+        },
+        {
+          "key": "vi",
+          "text": "A recovery that was partly unplanned"
+        },
+        {
+          "key": "vii",
+          "text": "The concerns of those who work the land"
+        },
+        {
+          "key": "viii",
+          "text": "How beavers choose where to build their dams"
+        },
+        {
+          "key": "ix",
+          "text": "Practical answers and changing attitudes"
+        }
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 1,
-          "text": "Castoreum was used in the production of perfume.",
-          "answer": "TRUE"
+          "text": "Paragraph A",
+          "answer": "iii"
         },
         {
           "number": 2,
-          "text": "In 1900, beavers survived in only one European country.",
-          "answer": "FALSE"
+          "text": "Paragraph B",
+          "answer": "vi"
         },
         {
           "number": 3,
-          "text": "The beavers released in Argyll in 2009 had been brought from Norway.",
-          "answer": "TRUE"
+          "text": "Paragraph C",
+          "answer": "iv"
         },
         {
           "number": 4,
-          "text": "It is known for certain how beavers came to be living on the River Tay.",
-          "answer": "FALSE"
+          "text": "Paragraph D",
+          "answer": "i"
         },
         {
           "number": 5,
-          "text": "Beaver ponds attract a greater variety of birds than ordinary streams.",
-          "answer": "NOT GIVEN"
+          "text": "Paragraph E",
+          "answer": "vii"
         },
         {
           "number": 6,
-          "text": "In Scotland, beavers that cause serious damage may be legally killed.",
-          "answer": "TRUE"
+          "text": "Paragraph F",
+          "answer": "ix"
         }
       ]
     },

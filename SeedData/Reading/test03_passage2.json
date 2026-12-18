@@ -42,79 +42,46 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "MATCHING_HEADINGS",
+      "type": "TRUE_FALSE_NOT_GIVEN",
       "startNumber": 14,
       "endNumber": 19,
-      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix. There are more headings than paragraphs.",
-      "optionList": [
-        {
-          "key": "i",
-          "text": "An ancient building that has outlasted modern ones"
-        },
-        {
-          "key": "ii",
-          "text": "The high cost of repairing historic monuments"
-        },
-        {
-          "key": "iii",
-          "text": "A recipe based on volcanic material"
-        },
-        {
-          "key": "iv",
-          "text": "A feature once mistaken for a fault"
-        },
-        {
-          "key": "v",
-          "text": "How damage can heal naturally"
-        },
-        {
-          "key": "vi",
-          "text": "An environment that adds strength"
-        },
-        {
-          "key": "vii",
-          "text": "Why ancient methods cannot simply be copied"
-        },
-        {
-          "key": "viii",
-          "text": "The discovery of a lost Roman text"
-        },
-        {
-          "key": "ix",
-          "text": "Difficulties in transporting volcanic ash"
-        }
+      "instructions": "Do the following statements agree with the information given in Reading Passage 2? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 14,
-          "text": "Paragraph A",
-          "answer": "i"
+          "text": "The dome of the Pantheon is larger than any other dome made of unreinforced concrete.",
+          "answer": "TRUE"
         },
         {
           "number": 15,
-          "text": "Paragraph B",
-          "answer": "iii"
+          "text": "Pozzolana could only be found in the area around Pozzuoli.",
+          "answer": "NOT GIVEN"
         },
         {
           "number": 16,
-          "text": "Paragraph C",
-          "answer": "iv"
+          "text": "Roman builders used the same recipe for concrete in every part of the empire.",
+          "answer": "FALSE"
         },
         {
           "number": 17,
-          "text": "Paragraph D",
-          "answer": "v"
+          "text": "Using quicklime allowed Roman concrete to set more quickly.",
+          "answer": "TRUE"
         },
         {
           "number": 18,
-          "text": "Paragraph E",
-          "answer": "vi"
+          "text": "Marie Jackson has succeeded in producing aluminous tobermorite in a laboratory.",
+          "answer": "NOT GIVEN"
         },
         {
           "number": 19,
-          "text": "Paragraph F",
-          "answer": "vii"
+          "text": "Roman concrete performs better under compression than modern concrete.",
+          "answer": "FALSE"
         }
       ]
     },

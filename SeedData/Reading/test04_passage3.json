@@ -42,14 +42,54 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "MULTIPLE_CHOICE",
+      "type": "YES_NO_NOT_GIVEN",
       "startNumber": 27,
-      "endNumber": 30,
-      "instructions": "Choose the correct letter, A, B, C or D.",
+      "endNumber": 31,
+      "instructions": "Do the following statements agree with the views of the writer in Reading Passage 3? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
       "wordLimit": null,
       "questions": [
         {
           "number": 27,
+          "text": "The first commission to examine Clever Hans did its work carelessly.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 28,
+          "text": "Animals judge large quantities as accurately as small ones.",
+          "answer": "NO"
+        },
+        {
+          "number": 29,
+          "text": "Exact counting is common among animal species.",
+          "answer": "NO"
+        },
+        {
+          "number": 30,
+          "text": "Lions are better at judging numbers than monkeys.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 31,
+          "text": "The origins of human mathematics are older than scientists used to think.",
+          "answer": "YES"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 32,
+      "endNumber": 35,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
           "text": "Clever Hans was able to give correct answers because he",
           "answer": "C",
           "options": [
@@ -72,7 +112,7 @@
           ]
         },
         {
-          "number": 28,
+          "number": 33,
           "text": "According to the writer, one result of the Clever Hans case was that",
           "answer": "B",
           "options": [
@@ -95,7 +135,7 @@
           ]
         },
         {
-          "number": 29,
+          "number": 34,
           "text": "What did Brannon notice about the monkeys' mistakes?",
           "answer": "B",
           "options": [
@@ -118,7 +158,7 @@
           ]
         },
         {
-          "number": 30,
+          "number": 35,
           "text": "In Vallortigara's experiment, the chicks",
           "answer": "B",
           "options": [
@@ -143,11 +183,11 @@
       ]
     },
     {
-      "order": 2,
+      "order": 3,
       "type": "MATCHING_INFORMATION",
-      "startNumber": 31,
-      "endNumber": 35,
-      "instructions": "Look at the following statements (Questions 31–35) and the list of researchers below. Match each statement with the correct researcher, A–D. You may use any letter more than once.",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Look at the following statements (Questions 36–40) and the list of researchers below. Match each statement with the correct researcher, A–D. You may use any letter more than once.",
       "optionList": [
         {
           "key": "A",
@@ -169,69 +209,29 @@
       "wordLimit": null,
       "questions": [
         {
-          "number": 31,
+          "number": 36,
           "text": "avoided exaggerating what an animal could do",
           "answer": "D"
         },
         {
-          "number": 32,
+          "number": 37,
           "text": "showed that animals could use a learned rule with new examples",
           "answer": "B"
         },
         {
-          "number": 33,
+          "number": 38,
           "text": "found that an apparent skill depended on a person who knew the answer",
           "answer": "A"
         },
         {
-          "number": 34,
+          "number": 39,
           "text": "believes that a sense of quantity does not have to be learned",
           "answer": "C"
         },
         {
-          "number": 35,
+          "number": 40,
           "text": "worked with a single animal over several decades",
           "answer": "D"
-        }
-      ]
-    },
-    {
-      "order": 3,
-      "type": "YES_NO_NOT_GIVEN",
-      "startNumber": 36,
-      "endNumber": 40,
-      "instructions": "Do the following statements agree with the views of the writer in Reading Passage 3? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
-      "options": [
-        "YES",
-        "NO",
-        "NOT GIVEN"
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 36,
-          "text": "The first commission to examine Clever Hans did its work carelessly.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 37,
-          "text": "Animals judge large quantities as accurately as small ones.",
-          "answer": "NO"
-        },
-        {
-          "number": 38,
-          "text": "Exact counting is common among animal species.",
-          "answer": "NO"
-        },
-        {
-          "number": 39,
-          "text": "Lions are better at judging numbers than monkeys.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 40,
-          "text": "The origins of human mathematics are older than scientists used to think.",
-          "answer": "YES"
         }
       ]
     }

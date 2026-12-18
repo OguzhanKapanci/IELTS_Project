@@ -50,151 +50,9 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 27,
-      "endNumber": 30,
-      "instructions": "Choose the correct letter, A, B, C or D.",
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 27,
-          "text": "In the first paragraph, the writer suggests that",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "open-plan offices have only recently been introduced."
-            },
-            {
-              "key": "B",
-              "text": "the debate about open-plan offices has missed an important point."
-            },
-            {
-              "key": "C",
-              "text": "most employees now prefer to work in open-plan offices."
-            },
-            {
-              "key": "D",
-              "text": "critics of open-plan offices have become less certain of their views."
-            }
-          ]
-        },
-        {
-          "number": 28,
-          "text": "What does the writer say about the 'office landscape'?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "It was designed to show which employees were most senior."
-            },
-            {
-              "key": "B",
-              "text": "It was based on the ways in which people needed to communicate."
-            },
-            {
-              "key": "C",
-              "text": "It was rejected by most companies when it was first proposed."
-            },
-            {
-              "key": "D",
-              "text": "It was inspired by the layout of factories."
-            }
-          ]
-        },
-        {
-          "number": 29,
-          "text": "According to the writer, many organisations have chosen open-plan offices mainly in order to",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "improve teamwork."
-            },
-            {
-              "key": "B",
-              "text": "supervise staff more closely."
-            },
-            {
-              "key": "C",
-              "text": "reduce their costs."
-            },
-            {
-              "key": "D",
-              "text": "attract younger employees."
-            }
-          ]
-        },
-        {
-          "number": 30,
-          "text": "What did the Harvard study find?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "Employees spoke to each other in person less after the move."
-            },
-            {
-              "key": "B",
-              "text": "Noise made it harder for employees to concentrate."
-            },
-            {
-              "key": "C",
-              "text": "Employees sent fewer emails than before."
-            },
-            {
-              "key": "D",
-              "text": "Managers had correctly predicted the results of the move."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "order": 2,
-      "type": "YES_NO_NOT_GIVEN",
-      "startNumber": 31,
-      "endNumber": 35,
-      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
-      "options": [
-        "YES",
-        "NO",
-        "NOT GIVEN"
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 31,
-          "text": "Companies should be open about their reasons for choosing an open-plan layout.",
-          "answer": "YES"
-        },
-        {
-          "number": 32,
-          "text": "Wearing headphones is an effective way of reducing the effects of office noise.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 33,
-          "text": "Private offices are a better solution than open-plan offices.",
-          "answer": "NO"
-        },
-        {
-          "number": 34,
-          "text": "People who are new to a job can benefit from hearing colleagues at work.",
-          "answer": "YES"
-        },
-        {
-          "number": 35,
-          "text": "Activity-based working is most successful in small companies.",
-          "answer": "NOT GIVEN"
-        }
-      ]
-    },
-    {
-      "order": 3,
       "type": "MATCHING_INFORMATION",
-      "startNumber": 36,
-      "endNumber": 40,
+      "startNumber": 27,
+      "endNumber": 31,
       "instructions": "Complete each sentence with the correct ending, A–G, below. Write the correct letter, A–G.",
       "optionList": [
         {
@@ -229,29 +87,171 @@
       "wordLimit": null,
       "questions": [
         {
-          "number": 36,
+          "number": 27,
           "text": "Offices in the early twentieth century",
           "answer": "A"
         },
         {
-          "number": 37,
+          "number": 28,
           "text": "Overheard conversation",
           "answer": "B"
         },
         {
-          "number": 38,
+          "number": 29,
           "text": "Employees in activity-based offices",
           "answer": "C"
         },
         {
-          "number": 39,
+          "number": 30,
           "text": "Schemes introduced mainly to save money",
           "answer": "D"
         },
         {
-          "number": 40,
+          "number": 31,
           "text": "Staff who feel they have some control over their surroundings",
           "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 32,
+      "endNumber": 35,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
+          "text": "In the first paragraph, the writer suggests that",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "open-plan offices have only recently been introduced."
+            },
+            {
+              "key": "B",
+              "text": "the debate about open-plan offices has missed an important point."
+            },
+            {
+              "key": "C",
+              "text": "most employees now prefer to work in open-plan offices."
+            },
+            {
+              "key": "D",
+              "text": "critics of open-plan offices have become less certain of their views."
+            }
+          ]
+        },
+        {
+          "number": 33,
+          "text": "What does the writer say about the 'office landscape'?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was designed to show which employees were most senior."
+            },
+            {
+              "key": "B",
+              "text": "It was based on the ways in which people needed to communicate."
+            },
+            {
+              "key": "C",
+              "text": "It was rejected by most companies when it was first proposed."
+            },
+            {
+              "key": "D",
+              "text": "It was inspired by the layout of factories."
+            }
+          ]
+        },
+        {
+          "number": 34,
+          "text": "According to the writer, many organisations have chosen open-plan offices mainly in order to",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "improve teamwork."
+            },
+            {
+              "key": "B",
+              "text": "supervise staff more closely."
+            },
+            {
+              "key": "C",
+              "text": "reduce their costs."
+            },
+            {
+              "key": "D",
+              "text": "attract younger employees."
+            }
+          ]
+        },
+        {
+          "number": 35,
+          "text": "What did the Harvard study find?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Employees spoke to each other in person less after the move."
+            },
+            {
+              "key": "B",
+              "text": "Noise made it harder for employees to concentrate."
+            },
+            {
+              "key": "C",
+              "text": "Employees sent fewer emails than before."
+            },
+            {
+              "key": "D",
+              "text": "Managers had correctly predicted the results of the move."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "Companies should be open about their reasons for choosing an open-plan layout.",
+          "answer": "YES"
+        },
+        {
+          "number": 37,
+          "text": "Wearing headphones is an effective way of reducing the effects of office noise.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 38,
+          "text": "Private offices are a better solution than open-plan offices.",
+          "answer": "NO"
+        },
+        {
+          "number": 39,
+          "text": "People who are new to a job can benefit from hearing colleagues at work.",
+          "answer": "YES"
+        },
+        {
+          "number": 40,
+          "text": "Activity-based working is most successful in small companies.",
+          "answer": "NOT GIVEN"
         }
       ]
     }

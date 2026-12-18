@@ -46,59 +46,9 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "TRUE_FALSE_NOT_GIVEN",
-      "startNumber": 1,
-      "endNumber": 7,
-      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
-      "options": [
-        "TRUE",
-        "FALSE",
-        "NOT GIVEN"
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 1,
-          "text": "Presbyopia usually begins when people are in their forties.",
-          "answer": "TRUE"
-        },
-        {
-          "number": 2,
-          "text": "Seneca invented a device for making written text look larger.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 3,
-          "text": "Ibn al-Haytham accepted the Greek explanation of how the eye sees.",
-          "answer": "FALSE"
-        },
-        {
-          "number": 4,
-          "text": "Roger Bacon used a glass lens to help him read in old age.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 5,
-          "text": "Giordano da Pisa said he had met the first maker of eyeglasses.",
-          "answer": "TRUE"
-        },
-        {
-          "number": 6,
-          "text": "Most early spectacle frames were made of metal.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 7,
-          "text": "The earliest spectacles could correct short sight.",
-          "answer": "FALSE"
-        }
-      ]
-    },
-    {
-      "order": 2,
       "type": "SENTENCE_COMPLETION",
-      "startNumber": 8,
-      "endNumber": 13,
+      "startNumber": 1,
+      "endNumber": 6,
       "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
       "options": null,
       "wordLimit": 1,
@@ -109,10 +59,10 @@
             "h": "Fifteenth century"
           },
           {
-            "q": 8
+            "q": 1
           },
           {
-            "q": 9
+            "q": 2
           },
           {
             "t": "glasses were sold cheaply by travelling salesmen"
@@ -121,10 +71,10 @@
             "h": "Eighteenth century"
           },
           {
-            "q": 10
+            "q": 3
           },
           {
-            "q": 11
+            "q": 4
           },
           {
             "h": "Nineteenth and twentieth centuries"
@@ -133,43 +83,93 @@
             "t": "Airy corrected his own astigmatism"
           },
           {
-            "q": 12
+            "q": 5
           },
           {
-            "q": 13
+            "q": 6
           }
         ]
       },
       "questions": [
         {
-          "number": 8,
+          "number": 1,
           "text": "lenses with a ________ shape were made for people with short sight",
           "answer": "concave"
         },
         {
-          "number": 9,
+          "number": 2,
           "text": "the spread of ________ led to many more people needing glasses",
           "answer": "printing"
         },
         {
-          "number": 10,
+          "number": 3,
           "text": "Scarlett advertised side-pieces that rested on the ________",
           "answer": "ears"
         },
         {
-          "number": 11,
+          "number": 4,
           "text": "Franklin had lenses cut in ________ to make bifocals",
           "answer": "half"
         },
         {
-          "number": 12,
+          "number": 5,
           "text": "Snellen's ________ made it possible to measure eyesight accurately",
           "answer": "chart"
         },
         {
-          "number": 13,
+          "number": 6,
           "text": "lenses made of ________ were lighter and broke less easily",
           "answer": "plastic"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 7,
+      "endNumber": 13,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 7,
+          "text": "Presbyopia usually begins when people are in their forties.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 8,
+          "text": "Seneca invented a device for making written text look larger.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 9,
+          "text": "Ibn al-Haytham accepted the Greek explanation of how the eye sees.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 10,
+          "text": "Roger Bacon used a glass lens to help him read in old age.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 11,
+          "text": "Giordano da Pisa said he had met the first maker of eyeglasses.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 12,
+          "text": "Most early spectacle frames were made of metal.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 13,
+          "text": "The earliest spectacles could correct short sight.",
+          "answer": "FALSE"
         }
       ]
     }
