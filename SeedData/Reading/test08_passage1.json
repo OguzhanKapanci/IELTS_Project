@@ -165,13 +165,13 @@
         },
         {
           "number": 11,
-          "text": "Cork harvesters are paid according to the amount of bark they remove.",
-          "answer": "NOT GIVEN"
+          "text": "Cork can be harvested at any time of the year.",
+          "answer": "FALSE"
         },
         {
           "number": 12,
-          "text": "Cork can be harvested at any time of the year.",
-          "answer": "FALSE"
+          "text": "Cork harvesters are paid according to the amount of bark they remove.",
+          "answer": "NOT GIVEN"
         },
         {
           "number": 13,

@@ -124,18 +124,18 @@
       "questions": [
         {
           "number": 32,
+          "text": "Prediction markets will eventually replace opinion polls.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 33,
           "text": "The wisdom of crowds is a good reason to trust public opinion on every issue.",
           "answer": "NO"
         },
         {
-          "number": 33,
+          "number": 34,
           "text": "Large crowds always make better judgements than experts.",
           "answer": "NO"
-        },
-        {
-          "number": 34,
-          "text": "Prediction markets will eventually replace opinion polls.",
-          "answer": "NOT GIVEN"
         },
         {
           "number": 35,
