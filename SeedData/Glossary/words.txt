@@ -1,0 +1,6949 @@
+# Reading metinlerinde geçen kelimeler ve Türkçe anlamları (kelime defteri bu dosyadan doldurulur, yapay zekâ kullanılmaz).
+# Sütunlar | ile ayrılır: metindeki biçim | sözlük hali (aynıysa boş) | anlam. Anlamı boş satırlar özel isimdir; deftere eklenmez.
+# Yeni bir test eklenince o testin yeni kelimeleri buraya aynı biçimde eklenmeli.
+abandoned|abandon|terk edilmiş, vazgeçilmiş
+abandoning|abandon|terk etme, vazgeçme
+abandon||terk etmek, vazgeçmek
+abilities|ability|yetenekler
+ability||yetenek, beceri
+able||yapabilen, muktedir
+aboard||gemide, araçta
+abolished|abolish|kaldırıldı, yürürlükten kaldırılmış
+abolishing|abolish|kaldırma
+aboriginal||Aborjin, yerli
+about||hakkında; yaklaşık
+above||üstünde, yukarıda
+abroad||yurt dışında
+absence||yokluk, bulunmama
+absent||yok, bulunmayan
+absorbed|absorb|emdi, emilmiş
+absorbing|absorb|emen, emme
+absorbs|absorb|emer
+absorb||emmek, soğurmak
+absurd||saçma
+abundance||bolluk
+abundant||bol
+abused|abuse|kötüye kullanılmış
+academically||akademik olarak
+academic||akademik
+academy||akademi
+acceptable||kabul edilebilir
+acceptance||kabul
+accepted|accept|kabul edildi, kabul görmüş
+accepting|accept|kabul eden, kabul etme
+accepts|accept|kabul eder
+accept||kabul etmek
+accessible||erişilebilir
+accessory||aksesuar, yardımcı parça
+access||erişim; erişmek
+accidentally||kazara, yanlışlıkla
+accidents|accident|kazalar
+accident||kaza
+accommodation||konaklama, barınma
+accompanied|accompany|eşlik edilmiş, eşlik etti
+accompanies|accompany|eşlik eder
+accompany||eşlik etmek
+accomplished|accomplish|başarılı, usta; başarıldı
+according||göre (according to)
+accounted|account|oluşturdu, açıkladı (accounted for)
+accounts|account|anlatımlar, kayıtlar; oluşturur
+account||açıklama, hesap; açıklamak (account for)
+accumulated|accumulate|birikmiş, biriktirdi
+accuracy||doğruluk, kesinlik
+accurately||doğru bir şekilde
+accurate||doğru, kesin
+accused|accuse|suçlanmış
+accustomed||alışkın
+achieved|achieve|başardı, elde edildi
+achievements|achievement|başarılar
+achievement||başarı
+achieves|achieve|başarır
+achieve||başarmak, elde etmek
+achieving|achieve|başarma
+acknowledged|acknowledge|kabul edildi, kabul görmüş
+acknowledge||kabul etmek
+acoustics||akustik
+acoustic||akustik, sesle ilgili
+acquaintances|acquaintance|tanıdıklar
+acquiring|acquire|edinme, kazanma
+across||karşısına, boyunca
+actions|action|eylemler
+action||eylem, hareket
+activates|activate|harekete geçirir
+activation||harekete geçme, etkinleşme
+actively||aktif olarak
+active||aktif, etkin
+activities|activity|etkinlikler
+activity-based||etkinliğe dayalı
+activity||etkinlik, faaliyet
+acts|act|davranır; eylemler
+actually||aslında, gerçekten
+actual||gerçek, asıl
+act||davranmak; eylem, yasa
+adapted|adapt|uyarlanmış, uyum sağlamış
+adapting|adapt|uyum sağlama
+adapt||uyum sağlamak, uyarlamak
+added|add|eklendi, ekledi
+adding|add|ekleme
+additional||ek, ilave
+additions|addition|eklemeler
+addition||ek, ekleme (in addition: ayrıca)
+addressed|address|ele alındı
+address||ele almak; adres
+adds|add|ekler
+add||eklemek
+adequate||yeterli
+adhesive||yapıştırıcı
+adjusted|adjust|ayarlanmış
+adjust||ayarlamak, uyum sağlamak
+admiralty||Amirallik (deniz kuvvetleri yönetimi)
+admired|admire|hayran olunan, beğenildi
+admits|admit|kabul eder
+admitted|admit|kabul etti, itiraf etti
+admit||kabul etmek, itiraf etmek
+adolescents|adolescent|ergenler
+adopted|adopt|benimsedi, benimsenmiş
+adopting|adopt|benimseme
+adulterated|adulterate|katkılı, hileli
+adulteration||hile katma, karıştırma
+adulthood||yetişkinlik
+adults|adult|yetişkinler
+adult||yetişkin
+advanced|advance|gelişmiş, ileri
+advance||ilerleme; ilerlemek (in advance: önceden)
+advantages|advantage|avantajlar
+advantage||avantaj, üstünlük
+advertised|advertise|reklamı yapılmış
+advertisements|advertisement|reklamlar
+advertisement||reklam, ilan
+advertisers|advertiser|reklamcılar
+advertising||reklamcılık, reklam
+advice||tavsiye, öğüt
+advised|advise|tavsiye etti, tavsiye edildi
+advisers|adviser|danışmanlar
+advise||tavsiye etmek
+advocates|advocate|savunucular; savunur
+aeroplane||uçak
+affected|affect|etkilenmiş, etkiledi
+affecting|affect|etkileyen
+affection||sevgi, şefkat
+affects|affect|etkiler
+affect||etkilemek
+affordable||uygun fiyatlı
+afford||karşılayabilmek (parasal)
+afghanistan||Afganistan
+african||Afrikalı
+africa||Afrika
+after-school||okul sonrası
+afternoon||öğleden sonra
+afterwards||sonradan, daha sonra
+after||sonra
+against||karşı
+again||tekrar
+aged|age|yaşında
+ageing|age|yaşlanma
+agency||ajans, kurum
+agent||ajan, etken
+ages|age|yaşlar; çağlar
+age||yaş
+agglomerated|agglomerate|kümelenmiş
+aggravates|aggravate|kötüleştirir
+aggrieved||mağdur, kırgın
+agner||
+ago||önce
+agreed|agree|kabul etti, anlaşmaya varılmış
+agreements|agreement|anlaşmalar
+agreement||anlaşma; uzlaşı
+agrees|agree|aynı fikirde, uyuşuyor
+agree||katılmak, hemfikir olmak
+agricultural||tarımsal
+agriculture||tarım
+aground||karaya oturmuş
+ahead||ileride, önde
+aimed|aim|amaçlanmış, hedeflenmiş
+aim||amaç; amaçlamak
+air-conditioning||klima
+air-filled||hava dolu
+aircraft||uçak, hava aracı
+airports|airport|havalimanları
+airport||havalimanı
+airtight||hava geçirmez
+airy||
+air||hava
+al-haytham||
+alarming||endişe verici
+alarmist||panik yaratan
+alarm||alarm; endişe
+albums|album|albümler
+aleppo||
+alert||uyanık, tetikte
+alex's||
+alexander||
+alexandria||
+alex||
+algae||algler, yosunlar
+algeria||
+alight||yanan, tutuşmuş
+alive||canlı, hayatta
+all-or-nothing||ya hep ya hiç
+alleviate||hafifletmek
+allies|ally|müttefikler
+allowed|allow|izin verildi, olanak sağladı
+allowing|allow|olanak sağlayan
+allows|allow|olanak sağlar
+allow||izin vermek, olanak sağlamak
+all||hepsi, tüm
+almost||neredeyse
+alone||yalnız, tek başına
+alongside||yanında, ile birlikte
+along||boyunca
+alpaca||alpaka
+alphabets|alphabet|alfabeler
+alps||Alpler
+already||zaten, çoktan
+also||ayrıca, de
+altered|alter|değiştirilmiş, değiştirdi
+altering|alter|değiştirme
+alternated|alternate|dönüşümlü olarak değişti
+alternate||sırayla değişmek; dönüşümlü
+alternatives|alternative|alternatifler
+alternative||alternatif, seçenek
+alter||değiştirmek
+although||-e rağmen, gerçi
+altogether||tamamen, toplamda
+aluminium||alüminyum
+aluminous||alüminyumlu
+always||her zaman
+amateurs|amateur|amatörler
+amateur||amatör
+amazon's||
+amazon||
+ambady||
+ambitious||hırslı, iddialı
+americans|american|Amerikalılar
+american||Amerikan
+americas|america|Amerika kıtası
+america||Amerika
+among||arasında
+amounted|amount|ulaştı, tuttu (amounted to)
+amounts|amount|miktarlar
+amount||miktar
+amphibians|amphibian|amfibiler
+amplify||güçlendirmek, yükseltmek
+amuse||eğlendirmek
+am|be|-im
+analysed|analyse|analiz edildi
+analyse||analiz etmek
+analysis||analiz
+ancestors|ancestor|atalar
+ancestor||ata
+ancient||antik, eski
+anders||
+and||ve
+anecdotes|anecdote|anekdotlar
+anecdote||anekdot, kısa hikâye
+anemometers|anemometer|rüzgârölçerler
+angeles||
+anglers|angler|olta balıkçıları
+angles|angle|açılar
+angle||açı
+angular||köşeli, açısal
+animal's|animal|hayvanın
+animals|animal|hayvanlar
+animal||hayvan
+announced|announce|duyurdu, açıklandı
+announces|announce|duyurur
+announce||duyurmak
+announcing|announce|duyurma
+annually||yıllık olarak, her yıl
+annual||yıllık
+another's|another|birbirinin
+another||başka, bir diğer
+answered|answer|cevapladı
+answering|answer|cevaplama
+answers|answer|cevaplar
+answer||cevap; cevaplamak
+anthony||
+anticipated|anticipate|beklenen, öngörülen
+anticipate||öngörmek, beklemek
+anxiety||kaygı, endişe
+anxious||endişeli
+anyone||herhangi biri
+anything||herhangi bir şey
+anywhere||herhangi bir yer
+any||herhangi
+an||bir
+apartments|apartment|daireler
+apartment||daire
+apart||ayrı, ara (apart from: dışında)
+apparently||görünüşe göre
+apparent||belirgin, görünen
+appeal||çekicilik; başvurmak
+appearance||görünüş; ortaya çıkış
+appeared|appear|ortaya çıktı, göründü
+appearing|appear|ortaya çıkan
+appears|appear|görünür, ortaya çıkar
+appear||görünmek, ortaya çıkmak
+appert's||
+appert||
+appetite||iştah
+apple||elma
+applications|application|uygulamalar; başvurular
+application||uygulama; başvuru
+applied|apply|uygulandı, uygulamalı
+applies|apply|uygulanır, geçerlidir
+applying|apply|uygulama
+apply||uygulamak; başvurmak
+appointed|appoint|atandı
+appreciated|appreciate|takdir edildi
+appreciative||takdir eden, minnettar
+approached|approach|yaklaştı, başvurdu
+approaches|approach|yaklaşımlar
+approach||yaklaşım; yaklaşmak
+appropriate||uygun
+approved|approve|onaylandı
+approximately||yaklaşık olarak
+approximate||yaklaşık
+april||nisan
+aquatic||sucul, suda yaşayan
+aqueducts|aqueduct|su kemerleri
+arab||Arap
+archaeologists|archaeologist|arkeologlar
+archimedes||
+architects|architect|mimarlar
+architecture||mimari
+architect||mimar
+archives|archive|arşivler
+arctic||Arktik, kuzey kutbu
+areas|area|alanlar, bölgeler
+area||alan, bölge
+arena||arena, alan
+are|be|-dir, -ler
+argand's||
+argand||
+arguably||tartışmasız denebilir ki
+argued|argue|savundu, ileri sürdü
+argues|argue|savunur, ileri sürer
+argue||savunmak, tartışmak
+arguing|argue|savunan, tartışma
+arguments|argument|argümanlar
+argument||argüman, görüş; tartışma
+argyll||
+arid||kurak
+ariel||
+arisen|arise|ortaya çıkmış
+arises|arise|ortaya çıkar
+aristocracy||aristokrasi, soylular
+arithmetic||aritmetik
+arizona||
+armed||silahlı
+armies|army|ordular
+arms|arm|kollar; silahlar
+aroma||koku, aroma
+around||yaklaşık
+arranged|arrange|düzenlenmiş, düzenledi
+arrangements|arrangement|düzenlemeler
+arrangement||düzenleme, anlaşma
+arrange||düzenlemek
+arrival||varış, geliş
+arrived|arrive|vardı, geldi
+arrives|arrive|varır
+arrive||varmak, gelmek
+arriving|arrive|varan
+articles|article|makaleler
+article||makale
+artificially||yapay olarak
+artificial||yapay
+artists|artist|sanatçılar
+art||sanat
+ash||kül
+asian||Asyalı, Asya'ya ait
+asia||Asya
+aside||bir kenara
+asked|ask|sordu, istedi
+asking|ask|sorma, isteme
+ask||sormak; istemek
+asleep||uykuda
+aspects|aspect|yönler
+aspect||yön, boyut
+asphalt||asfalt
+assembled|assemble|birleştirildi, toplandı
+assemble||birleştirmek, toplamak
+assembling|assemble|birleştirme
+assessed|assess|değerlendirildi
+assessments|assessment|değerlendirmeler
+assets|asset|varlıklar, değerler
+assign||atamak, vermek
+assistance||yardım
+assistant||asistan, yardımcı
+assisted|assist|yardım etti, desteklenmiş
+associated|associate|ilişkili, bağlantılı
+association||ilişki; dernek
+assortments|assortment|çeşitler
+assumed|assume|varsaydı, varsayılan
+assume||varsaymak
+assuming|assume|varsayarak
+assumption||varsayım
+assyria||
+astigmatism||astigmatizm
+astonished||hayrete düşmüş
+astonishment||şaşkınlık, hayret
+astride||ata biner gibi, iki yana bacak atarak
+astronomers|astronomer|gökbilimciler
+astronomer||gökbilimci
+astronomy||astronomi
+as||olarak; gibi; -dığı için
+atacama||
+athletic||atletik
+atlantic||Atlantik
+atmosphere||atmosfer
+attached|attach|bağlı, takılmış
+attaching|attach|bağlama, takma
+attach||bağlamak, eklemek
+attacked|attack|saldırdı, saldırıya uğradı
+attacks|attack|saldırılar
+attempted|attempt|denedi, girişimde bulundu
+attempting|attempt|deneyen
+attempts|attempt|girişimler
+attempt||girişim, deneme; denemek
+attendance||katılım, devam
+attendants|attendant|görevliler
+attended|attend|katıldı
+attention||dikkat
+attitudes|attitude|tutumlar
+attitude||tutum
+attracted|attract|çekti, çekilmiş
+attracting|attract|çekme
+attractions|attraction|cazibe merkezleri
+attraction||çekicilik; turistik yer
+attractive||çekici
+attract||çekmek
+attributed|attribute|atfedildi, bağlandı
+attribute||bağlamak, atfetmek; özellik
+at||-de, -da
+audiences|audience|izleyiciler
+audience||izleyici, dinleyici
+augustin||
+auscultation||oskültasyon (stetoskopla dinleme)
+australian||Avustralyalı
+australia||Avustralya
+authorities|authority|yetkililer
+authors|author|yazarlar
+author||yazar
+autobiographical||otobiyografik
+automated|automate|otomatik
+automatically||otomatik olarak
+automatic||otomatik
+automation||otomasyon
+autumn||sonbahar
+availability||mevcut olma, bulunabilirlik
+available||mevcut, elde edilebilir
+averages|average|ortalamalar
+average||ortalama
+averaging|average|ortalama olarak
+aviation||havacılık
+avoided|avoid|kaçındı, önlendi
+avoiding|avoid|kaçınma
+avoid||kaçınmak
+awake||uyanık
+awarded|award|ödüllendirildi, verildi
+awareness||farkındalık
+aware||farkında
+away||uzakta, uzağa
+awkward||garip, rahatsız edici
+axes|axe|baltalar
+axe||balta
+aztecs|aztec|Aztekler
+aztec||Aztek
+back-up||yedek
+background||geçmiş, arka plan
+backup||yedek
+back||geri
+bacon||
+badges|badge|rozetler
+badly||kötü, fena halde
+bad||kötü
+baggage||bagaj
+bakery||fırın
+baking|bake|pişirme, fırıncılık
+balanced|balance|dengeli
+balance||denge
+balls|ball|toplar
+ball||top
+bamboo||bambu
+bananas|banana|muzlar
+band||bant; grup
+banging|bang|çarpma, gümbürdeme
+bankruptcy||iflas
+banks|bank|bankalar; kıyılar
+bank||banka; kıyı
+banned|ban|yasaklandı
+banning|ban|yasaklama
+barely||ancak, zar zor
+bare||çıplak
+bark||ağaç kabuğu; havlamak
+barnes||
+barrels|barrel|fıçılar, variller
+barriers|barrier|engeller
+barrier||engel
+barry||
+bars|bar|çubuklar
+bar||çubuk; engel
+based|base|dayalı (based on)
+basements|basement|bodrumlar
+basement||bodrum
+base||temel, taban
+basic||temel
+basis||temel, esas
+basketball||basketbol
+baskets|basket|sepetler
+bath||banyo, küvet
+bats|bat|yarasalar
+battlefield||savaş alanı
+battle||savaş, mücadele
+bayonets|bayonet|süngüler
+bazalgette's||
+bazalgette||
+bbc||
+bce||MÖ
+bc||MÖ
+beaches|beach|plajlar
+beach||plaj
+beagle||
+beams|beam|ışınlar; kirişler
+beam||ışın; kiriş
+beans|bean|fasulyeler, çekirdekler
+bear||taşımak, katlanmak; ayı
+beaufort's||
+beaufort||
+beautiful||güzel
+beaver's|beaver|kunduzun
+beavers|beaver|kunduzlar
+beaver||kunduz
+became|become|oldu
+because||çünkü
+becomes|become|olur
+become||olmak
+becoming|become|olma
+bedroom||yatak odası
+beds|bed|yataklar
+bedtimes|bedtime|yatma saatleri
+bed||yatak
+beehives|beehive|arı kovanları
+beekeepers|beekeeper|arıcılar
+beekeeping||arıcılık
+been|be|olmuş
+bees|bee|arılar
+beetles|beetle|böcekler
+beetle||böcek
+bee||arı
+beforehand||önceden
+before||önce
+began|begin|başladı
+beginners|beginner|yeni başlayanlar
+beginning|begin|başlangıç
+begins|begin|başlar
+begin||başlamak
+begun|begin|başlamış
+behalf||adına (on behalf of)
+behaves|behave|davranır
+behave||davranmak
+behaviourist||davranışçı
+behaviours|behaviour|davranışlar
+behaviour||davranış
+behind||arkasında
+being|be|olmak; varlık
+belfast||
+beliefs|belief|inançlar
+belief||inanç
+believed|believe|inandı, inanılıyordu
+believes|believe|inanır
+believe||inanmak
+belonged|belong|aitti
+belonging|belong|ait olan
+belong||ait olmak
+below||altında, aşağıda
+bend||bükmek, eğmek
+beneath||altında
+beneficial||faydalı
+benefited|benefit|yararlandı
+benefits|benefit|faydalar
+benefit||fayda; yararlanmak
+benjamin||
+bent|bend|bükülmüş, eğik
+berlin||
+beside||yanında
+best-known||en iyi bilinen
+best-paid||en iyi kazanan
+best-selling||en çok satan
+best||en iyi
+betsey||
+better-organised||daha iyi örgütlenmiş
+better-tasting||daha lezzetli
+better||daha iyi
+between||arasında
+bet||bahis; bahse girmek
+beverage||içecek
+beyond||ötesinde
+be||olmak
+bhutan||
+bicycles|bicycle|bisikletler
+bicycle||bisiklet
+bifocals||çift odaklı gözlük
+biggest|big|en büyük
+bike||bisiklet
+billions|billion|milyarlarca
+billion||milyar
+bills|bill|faturalar
+binaural||iki kulaklı
+binding|bind|bağlayıcı
+bind||bağlamak
+biodiverse||biyolojik çeşitliliği yüksek
+biodiversity||biyolojik çeşitlilik
+biologically||biyolojik olarak
+biological||biyolojik
+biologists|biologist|biyologlar
+biology||biyoloji
+birch||huş ağacı
+bird's|bird|kuşun
+birdsong||kuş sesi
+birds|bird|kuşlar
+birdwatchers|birdwatcher|kuş gözlemcileri
+bird||kuş
+birth||doğum
+biscuits|biscuit|bisküviler
+bitter||acı
+blackbirds|blackbird|karatavuklar
+blackened|blacken|kararmış
+black||siyah
+blades|blade|bıçaklar, kanatlar
+blamed|blame|suçlandı
+blame||suçlamak; suç
+blanc||
+blank||boş
+bleaching|bleach|ağarma, beyazlama
+bleach||ağartıcı, çamaşır suyu
+blocked|block|engellendi, tıkalı
+blocking|block|engelleme
+blocks|block|bloklar
+block||blok; engellemek
+bloomers||kadın şalvarı, bol pantolon
+bloom||çiçek açma
+blowhole||nefes deliği
+blows|blow|eser, üfler; darbeler
+blue||mavi
+bluish-white||mavimsi beyaz
+bluish||mavimsi
+blurring|blur|bulanıklaşma
+boards|board|levhalar, panolar
+board||
+boat's|boat|teknenin
+boating||tekne gezisi
+boats|boat|tekneler
+boat||tekne
+bodies|body|bedenler; kuruluşlar
+bodily||bedensel
+body's|body|vücudun
+body||vücut, beden; kurum
+bohbot's||
+bohbot||
+boiled|boil|kaynatılmış
+boiling|boil|kaynayan, kaynama
+bonds|bond|bağlar
+boneshaker||kemik sarsan (eski bisiklet)
+bone||kemik
+books|book|kitaplar
+book||kitap
+boom||patlama, hızlı artış
+booths|booth|kabinler, stantlar
+boots|boot|botlar, çizmeler
+borders|border|sınırlar
+boredom||can sıkıntısı
+bored||sıkılmış
+bore|bear|taşıdı
+boring||sıkıcı
+born||doğmuş
+boroditsky's||
+boroditsky||
+borrowdale||
+borrowed|borrow|ödünç aldı
+borrowing|borrow|ödünç alma
+borrows|borrow|ödünç alır
+borrow||ödünç almak
+boston||
+botanical||botanik
+botanist||botanikçi
+both||her ikisi
+bottlenose||şişeburun (yunus)
+bottles|bottle|şişeler
+bottle||şişe
+bottom||dip, alt
+bought|buy|satın aldı
+boulder-shaped||kaya biçimli
+boundary||sınır
+boutmezguida||
+bows|bow|yaylar; pruvalar
+boxes|box|kutular
+box||kutu
+boyd||
+boys|boy|erkek çocuklar
+brady||
+brain's|brain|beynin
+brains|brain|beyinler
+brain||beyin
+branches|branch|dallar; şubeler
+branching|branch|dallanan
+brands|brand|markalar
+brand||marka
+brannon||
+brazilians|brazilian|Brezilyalılar
+brazil||Brezilya
+breach||ihlal; gedik
+bread||ekmek
+breakfast||kahvaltı
+breaks|break|kırar; aralar
+breakthrough||çığır açan buluş
+break||kırmak, kırılmak
+breathe||nefes almak
+breathing|breathe|nefes alma
+breathy||nefesli, hışırtılı
+breath||nefes
+breeding|breed|üreme, yetiştirme
+breed||ırk; üremek, yetiştirmek
+breeze||esinti
+bricks|brick|tuğlalar
+brick||tuğla
+bridges|bridge|köprüler
+briefly||kısaca
+brief||kısa
+brightening|brighten|parlaklaşan
+brighter|bright|daha parlak
+brightest|bright|en parlak
+brightly||parlak bir şekilde
+bright||parlak
+bringing|bring|getirme
+brings|bring|getirir
+bring||getirmek
+britain's|britain|Britanya'nın
+britain||Britanya
+british||İngiliz
+broadcast||yayın; yayınlamak
+broader|broad|daha geniş
+broad||geniş
+broken|break|kırık, bozuk
+broke|break|kırdı, bozdu
+brooke||
+brothers|brother|erkek kardeşler
+brought|bring|getirdi
+brummelman's||
+brummelman||
+bryan||
+bubbles|bubble|kabarcıklar
+budding's||
+budding||
+budget||bütçe
+builders|builder|inşaatçılar
+buildings|building|binalar
+building||bina; inşa
+builds|build|inşa eder
+build||inşa etmek
+built|build|inşa edildi
+bulb||ampul; soğan (bitki)
+bulk||büyük kısım; toplu
+bumblebees|bumblebee|bombus arıları
+buoys|buoy|şamandıralar
+burden||yük
+buried|bury|gömülü
+burned|burn|yandı, yaktı
+burning|burn|yanan, yakma
+burn||yanmak, yakmak
+burrowing|burrow|toprak kazan, yuva kazan
+burrows|burrow|yuvalar (toprak)
+burst||patlama; patlamak
+buses|bus|otobüsler
+businesses|business|işletmeler
+businessman||iş insanı
+business||iş, işletme
+busy||meşgul, yoğun
+bus||otobüs
+butterfield||
+butterflies|butterfly|kelebekler
+butter||tereyağı
+button||düğme
+but||ama
+buyers|buyer|alıcılar
+buying|buy|satın alma
+buy||satın almak
+by-products|by-product|yan ürünler
+by||tarafından; ile; -e kadar
+cables|cable|kablolar
+cacao||kakao
+caf|café|kafe
+cages|cage|kafesler
+calcium||kalsiyum
+calculated|calculate|hesapladı, hesaplanmış
+calculate||hesaplamak
+calculating|calculate|hesaplama
+calculations|calculation|hesaplamalar
+calculation||hesaplama
+calcutta||
+calendar||takvim
+california's||
+californian||
+california||
+called|call|adlandırılan, denilen
+calls|call|aramalar; çağrılar; adlandırır
+call||çağırmak, adlandırmak; arama
+calmer|calm|daha sakin
+calm||sakin
+came|come|geldi
+campaigned|campaign|kampanya yürüttü
+campaigns|campaign|kampanyalar
+campaign||kampanya
+campitelli||
+campuses|campus|kampüsler
+canadian||Kanadalı
+canal||kanal
+canary||
+cancelled|cancel|iptal edildi
+cancel||iptal etmek
+candidates|candidate|adaylar
+candidate||aday
+candles|candle|mumlar
+canned|can|konserve
+canning|can|konservecilik
+cannonballs|cannonball|top gülleleri
+cannot|can|-emez
+canopies|canopy|ağaç tepesi örtüleri
+canopy||ağaç tepesi örtüsü, gölgelik
+cans|can|konserve kutuları
+can||-ebilmek; konserve kutusu
+capabilities|capability|yetenekler
+capable||yetenekli, -ebilen
+capacity||kapasite
+cape||
+capital||başkent; sermaye
+caps|cap|kapaklar, başlıklar
+captain's|captain|kaptanın
+captains|captain|kaptanlar
+captain||kaptan
+captive||tutsak, esir
+captured|capture|yakalandı
+captures|capture|yakalar
+capture||yakalamak
+capturing|capture|yakalama
+carbonate||karbonat
+carbon||karbon
+career||kariyer
+carefully||dikkatlice
+careful||dikkatli
+carelessly||dikkatsizce
+careless||dikkatsiz
+care||bakım, özen; önemsemek
+cargoes|cargo|yükler
+cargo||yük, kargo
+caribbean||Karayipler
+carol||
+carpets|carpet|halılar
+carriages|carriage|vagonlar
+carriage||vagon, araba
+carried|carry|taşıdı, yürütüldü
+carriers|carrier|taşıyıcılar
+carries|carry|taşır
+carrying|carry|taşıyan, taşıma
+carry||taşımak
+carskadon||
+cars|car|arabalar
+cartoonists|cartoonist|karikatüristler
+carved|carve|oyulmuş
+car||araba
+cases|case|durumlar, vakalar
+case||durum, vaka
+cash||nakit
+castoreum||kastoreum (kunduz salgısı)
+cast||dökmek; atmak
+casual||gündelik, rahat
+catastrophes|catastrophe|felaketler
+catastrophic||felaket boyutunda
+catch||yakalamak; av
+cathedrals|cathedral|katedraller
+caudate||kaudat (beyin bölgesi)
+caught|catch|yakaladı, yakalandı
+caused|cause|neden oldu
+causes|cause|nedenler; neden olur
+cause||neden olmak; neden
+causing|cause|neden olan
+caution||dikkat, ihtiyat
+cautiously||temkinli bir şekilde
+cautious||temkinli
+cedar||sedir
+ceilings|ceiling|tavanlar
+ceiling||tavan
+celebrated|celebrate|ünlü
+celebrations|celebration|kutlamalar
+cells|cell|hücreler
+cell||hücre
+celsius||santigrat
+cements|cement|çimentolar
+cement||çimento
+centimetres|centimetre|santimetre
+centimetre||santimetre
+central||merkezi
+centres|centre|merkezler
+centre||merkez
+cents|cent|sent
+centuries|century|yüzyıllar
+century||yüzyıl
+cent||sent
+cereals|cereal|tahıllar
+cereal||tahıl
+ceremonial||törensel
+ceremonies|ceremony|törenler
+certainly||kesinlikle
+certain||belirli, bazı
+certification||sertifika, belgelendirme
+certified|certify|sertifikalı
+cesspits|cesspit|lağım çukurları
+ceylon||
+chaffinches|chaffinch|ispinozlar
+chains|chain|zincirler
+chain||zincir
+chairs|chair|sandalyeler
+chair||sandalye
+challenged|challenge|itiraz edildi, sorgulandı
+challenges|challenge|zorluklar
+challenge||zorluk
+challenging||zorlu
+chambers|chamber|odalar
+chamber||oda, hazne
+champion||şampiyon; savunucu
+chance||şans, olasılık
+changed|change|değişti, değiştirdi
+changes|change|değişiklikler
+change||değişim; değiştirmek
+changing|change|değişen
+channels|channel|kanallar
+channel||kanal
+chapman||
+characteristics|characteristic|özellikler
+characteristic||özellik; tipik
+character||karakter
+charged|charge|ücret aldı; suçlandı
+charges|charge|ücretler
+charge||ücret; şarj; sorumluluk
+charity||hayır kurumu
+charles||
+charting|chart|haritalama, kaydetme
+charts|chart|grafikler
+chart||grafik, çizelge
+cheaper|cheap|daha ucuz
+cheapest|cheap|en ucuz
+cheaply||ucuza
+cheap||ucuz
+cheating|cheat|kopya çekme, hile
+checking|check|kontrol etme
+checkouts|checkout|kasalar
+check||kontrol etmek
+chef||şef aşçı
+chemicals|chemical|kimyasallar
+chemical||kimyasal
+chemistry||kimya
+chemist||kimyager
+cherished|cherish|değer verilen
+chernev||
+chess||satranç
+chest||göğüs
+chewing|chew|çiğneme
+chew||çiğnemek
+chickens|chicken|tavuklar
+chicks|chick|civcivler, yavru kuşlar
+child's|child|çocuğun
+childhood||çocukluk
+children's|children|çocukların
+children||çocuklar
+child||çocuk
+chilean||Şilili
+chile||Şili
+chilli||acı biber
+chimney||baca
+chimpanzees|chimpanzee|şempanzeler
+china||Çin
+chinese||Çinli
+chirped|chirp|cıvıldadı
+chirps|chirp|cıvıltılar
+chisel||keski
+chlorine-based||klor bazlı
+chocolate||çikolata
+choices|choice|seçimler
+choice||seçim, seçenek
+cholera||kolera
+choose||seçmek
+choosing|choose|seçme
+chorus||koro
+chosen|choose|seçilmiş
+chose|choose|seçti
+christmas||Noel
+chronic||kronik
+chungungo||
+churches|church|kiliseler
+church||kilise
+cinnamon||tarçın
+circles|circle|daireler; çevreler
+circle||daire, çember
+circular||dairesel
+circumference||çevre (daire)
+circumstances|circumstance|koşullar
+circumvented|circumvent|atlatıldı, aşıldı
+cited|cite|alıntılandı, gösterildi
+cities|city|şehirler
+citizens|citizen|vatandaşlar
+citizen||vatandaş
+city's|city|şehrin
+city||şehir
+civilisations|civilisation|uygarlıklar
+civilisation||uygarlık
+civil||sivil
+claimed|claim|iddia etti
+claiming|claim|iddia eden
+claims|claim|iddialar; iddia eder
+claim||iddia; iddia etmek
+clash||çatışma
+classes|class|sınıflar; dersler
+classical||klasik
+classic||klasik
+classification||sınıflandırma
+classified|classify|sınıflandırılmış
+classifying|classify|sınıflandırma
+classify||sınıflandırmak
+classmates|classmate|sınıf arkadaşları
+classroom's|classroom|sınıfın
+classrooms|classroom|sınıflar
+classroom||sınıf, derslik
+class||sınıf; ders
+claudia||
+clay||kil
+cleaned|clean|temizlendi
+cleaner||daha temiz; temizlikçi
+cleaning|clean|temizlik
+cleans|clean|temizler
+clean||temiz; temizlemek
+cleared|clear|temizlendi, açıldı
+clearer|clear|daha net
+clearest|clear|en net
+clearings|clearing|açıklıklar
+clearing|clear|açıklık (ormanda); temizleme
+clearly||açıkça
+clear||açık, net
+clergymen|clergyman|din adamları
+clergy||din adamları
+clerks|clerk|memurlar, kâtipler
+clever||zeki
+clients|client|müşteriler
+client||müşteri
+clifford||
+climates|climate|iklimler
+climate||iklim
+climbing|climb|tırmanma
+climb||tırmanmak
+cling||yapışmak, tutunmak
+clinical||klinik
+clippers|clipper|klipperlar (hızlı yelkenliler)
+clipper||klipper (hızlı yelkenli)
+clips|clip|klipsler
+clip||klips, mandal
+clockwork||saat mekanizması
+clock||saat
+clone||klon
+closed|close|kapalı, kapattı
+closely||yakından
+closeness||yakınlık
+closer|close|daha yakın
+close||yakın; kapatmak
+closing|close|kapanış, kapatma
+clothing||giyim, giysiler
+cloth||kumaş
+cloudier|cloudy|daha bulanık, daha bulutlu
+clover||yonca
+clubs|club|kulüpler
+clues|clue|ipuçları
+clumps|clump|öbekler, kümeler
+coach||antrenör; at arabası
+coal||kömür
+coastal||kıyı
+coastlines|coastline|kıyı şeritleri
+coastline||kıyı şeridi
+coasts|coast|kıyılar
+coast||kıyı
+coats|coat|kaplamalar, katmanlar; paltolar
+cobbled||arnavut kaldırımlı
+cocoa||kakao
+coconut||hindistan cevizi
+coenraad||
+coffee||kahve
+cognitive||bilişsel
+coldly||soğuk bir şekilde
+cold||soğuk
+collaborate||iş birliği yapmak
+collaboration||iş birliği
+collapsed|collapse|çöktü
+collapses|collapse|çöker
+collapse||çöküş; çökmek
+colleagues|colleague|meslektaşlar
+colleague||meslektaş
+collected|collect|topladı, toplanmış
+collecting|collect|toplama
+collections|collection|koleksiyonlar
+collection||koleksiyon, toplama
+collective||toplu, ortak
+collectors|collector|koleksiyoncular
+collector||koleksiyoncu, toplayıcı
+collects|collect|toplar
+collect||toplamak
+colonies|colony|koloniler
+colonise||yerleşmek, kolonileştirmek
+colony||koloni
+colosseum||
+coloured|colour|renkli
+colours|colour|renkler
+colour||renk
+columbia||
+combinations|combination|kombinasyonlar
+combination||birleşim, kombinasyon
+combined|combine|birleşik, birleştirildi
+combines|combine|birleştirir
+combine||birleştirmek
+combining|combine|birleştirme
+comedy||komedi
+comes|come|gelir
+come||gelmek
+comfortable||rahat
+comfortably||rahatça
+comfort||konfor, rahatlık
+comic||komik
+coming|come|gelen
+command||komut; komuta etmek
+commentators|commentator|yorumcular
+commenting|comment|yorum yapma
+comments|comment|yorumlar
+commercially||ticari olarak
+commercial||ticari
+commission||komisyon; görevlendirmek
+committee||komite
+commodities|commodity|ticari mallar
+commonly||yaygın olarak
+commonplace||sıradan, yaygın
+common||yaygın, ortak
+communicate||iletişim kurmak
+communication||iletişim
+communities|community|topluluklar
+community's|community|topluluğun
+community||topluluk
+compacted|compact|sıkıştırılmış
+compact||sıkı, yoğun
+companies|company|şirketler
+company||şirket
+comparable||karşılaştırılabilir
+comparatively||nispeten
+comparative||karşılaştırmalı
+compared|compare|karşılaştırıldı
+compare||karşılaştırmak
+comparing|compare|karşılaştırma
+comparisons|comparison|karşılaştırmalar
+comparison||karşılaştırma
+compartments|compartment|bölmeler
+compass||pusula
+compelled|compel|zorunda kalmış
+compensate||telafi etmek
+compensation||tazminat, telafi
+competed|compete|rekabet etti
+competent||yetkin
+compete||rekabet etmek
+competing|compete|rekabet eden
+competition||rekabet; yarışma
+competitive||rekabetçi
+competitors|competitor|rakipler
+competitor||rakip
+compile||derlemek
+compiling|compile|derleme
+complained|complain|şikâyet etti
+complaints|complaint|şikâyetler
+complaint||şikâyet
+complain||şikâyet etmek
+complement||tamamlamak
+completed|complete|tamamlandı
+completely||tamamen
+complete||tam; tamamlamak
+completion||tamamlama
+complexes|complex|kompleksler
+complex||karmaşık; kompleks
+complicated||karmaşık
+components|component|bileşenler
+composite||bileşik, karma
+compounds|compound|bileşikler
+compound||bileşik
+comprehension||kavrama, anlama
+compressed|compress|sıkıştırılmış
+compression||sıkıştırma
+compromise||uzlaşma, ödün
+computers|computer|bilgisayarlar
+computer||bilgisayar
+concave||içbükey
+concealed|conceal|gizlenmiş
+conceal||gizlemek
+conceived|conceive|tasarlandı
+concentrated|concentrate|yoğunlaşmış
+concentrates|concentrate|yoğunlaşır
+concentrate||yoğunlaşmak, odaklanmak
+concentrating|concentrate|odaklanma
+concentration||konsantrasyon, yoğunlaşma
+concepts|concept|kavramlar
+conceptual||kavramsal
+concept||kavram
+concerned|concern|endişeli; ilgili
+concerning||ilgili, hakkında
+concerns|concern|endişeler
+concern||endişe
+conche||konş makinesi (çikolata karıştırıcı)
+concluded|conclude|sonucuna vardı
+concludes|conclude|sonucuna varır
+conclude||sonuca varmak
+concluding|conclude|sonuç olarak; kapanış
+conclusions|conclusion|sonuçlar
+conclusion||sonuç
+concrete||beton; somut
+condamine||
+condensed|condense|yoğunlaşmış
+condense||yoğunlaştırmak
+conditioning||koşullanma; iklimlendirme
+conditions|condition|koşullar
+condition||durum, koşul
+conducted|conduct|yürütüldü
+confectioner||şekerlemeci
+confidence||güven, özgüven
+confident||kendinden emin
+confirmation||doğrulama
+confirmed|confirm|doğruladı, doğrulandı
+confirm||doğrulamak
+conflicts|conflict|çatışmalar
+conflict||çatışma
+confronted|confront|karşılaştı, yüzleşti
+confused|confuse|kafası karışmış
+confusing||kafa karıştırıcı
+confusion||karışıklık
+congregate||toplanmak
+congress||kongre
+connected|connect|bağlı, bağlantılı
+connections|connection|bağlantılar
+connection||bağlantı
+conscientiousness||vicdanlılık, sorumluluk bilinci
+conscious||bilinçli
+consensus||fikir birliği
+consequences|consequence|sonuçlar
+consequence||sonuç
+consequently||sonuç olarak
+conservationists|conservationist|doğa korumacılar
+conservation||koruma
+conserved|conserve|korunmuş
+conserving|conserve|koruma
+considerable||önemli, hatırı sayılır
+considerably||önemli ölçüde
+consideration||değerlendirme, dikkate alma
+considered|consider|kabul edilen, sayılan
+consider||düşünmek, göz önünde bulundurmak
+consisted|consist|oluşuyordu
+consistently||sürekli, tutarlı olarak
+consistent||tutarlı
+consisting|consist|oluşan
+consists|consist|oluşur
+conspicuous||göze çarpan
+constantine||
+constantly||sürekli
+constant||sabit, sürekli
+constructed|construct|inşa edildi
+constructing|construct|inşa etme
+construction||inşaat, yapım
+constructive||yapıcı
+construct||inşa etmek, oluşturmak
+consultants|consultant|danışmanlar
+consultant||danışman
+consultation||danışma
+consulted|consult|danışıldı
+consumed|consume|tüketildi
+consumers|consumer|tüketiciler
+consume||tüketmek
+consumption||tüketim
+contact||temas, iletişim
+contagious||bulaşıcı
+contained|contain|içeriyordu
+container's|container|kabın
+containers|container|kaplar
+container||kap
+containing|contain|içeren
+contains|contain|içerir
+contain||içermek
+contaminated|contaminate|kirlenmiş
+contaminate||kirletmek, bulaştırmak
+contemporaries|contemporary|çağdaşları
+contemporary||çağdaş
+contents|content|içindekiler
+content||içerik; memnun
+contested|contest|tartışmalı
+contests|contest|yarışmalar
+contest||yarışma
+context||bağlam
+continents|continent|kıtalar
+continent||kıta
+continued|continue|devam etti
+continues|continue|devam eder
+continue||devam etmek
+continuously||sürekli olarak
+continuous||sürekli
+contracts|contract|sözleşmeler
+contract||sözleşme; daralmak
+contradicted|contradict|çelişti
+contradicts|contradict|çelişir
+contrary||aksine (on the contrary)
+contrast||zıtlık (in contrast: buna karşın)
+contributed|contribute|katkıda bulundu
+contributes|contribute|katkıda bulunur
+contribute||katkıda bulunmak
+contributing|contribute|katkıda bulunan
+contributions|contribution|katkılar
+contribution||katkı
+contributors|contributor|katkıda bulunanlar
+controlled|control|kontrollü, kontrol edilen
+controlling|control|kontrol etme
+control||kontrol; kontrol etmek
+controversial||tartışmalı
+controversy||tartışma
+cont||
+convenience||kolaylık
+convenient||kullanışlı, elverişli
+conventionally||geleneksel olarak
+conventional||geleneksel
+conversations|conversation|konuşmalar
+conversation||sohbet, konuşma
+converted|convert|dönüştürüldü
+converting|convert|dönüştürme
+convert||dönüştürmek
+convex||dışbükey
+convinced|convince|ikna olmuş
+cooking|cook|yemek pişirme
+cooks|cook|aşçılar
+cooler|cool|daha serin
+cooling|cool|soğutma
+cools|cool|soğutur
+cool||serin; soğutmak
+cooperatives|cooperative|kooperatifler
+cooper||
+coordination||koordinasyon
+cope||başa çıkmak
+copied|copy|kopyalandı
+copies|copy|kopyalar
+copper||bakır
+copying|copy|kopyalama
+copy||kopya; kopyalamak
+corals|coral|mercanlar
+coral||mercan
+cores|core|çekirdekler
+core||çekirdek, öz
+cork||mantar (tıpa)
+corms|corm|yumrular
+corner||köşe
+corporations|corporation|şirketler
+corrected|correct|düzeltildi
+correcting|correct|düzeltme
+correction||düzeltme
+corrective||düzeltici
+correctly||doğru şekilde
+correct||doğru; düzeltmek
+correlational||korelasyonel, ilişkisel
+corresponded|correspond|yazıştı; karşılık geldi
+correspondence||yazışma
+corridors|corridor|koridorlar
+corrode||aşınmak, paslanmak
+corsets|corset|korseler
+cost-effective||uygun maliyetli
+costing|cost|mal olan
+costly||pahalı
+costs|cost|maliyetler
+cost||maliyet; mal olmak
+cotton||pamuk
+could|can|-ebilirdi
+councils|council|konseyler, belediyeler
+counteract||etkisizleştirmek
+counterproductive||ters etki yapan
+counters|counter|sayaçlar; tezgâhlar
+counting|count|sayma
+countries|country|ülkeler
+country's|country|ülkenin
+countryside||kırsal bölge
+country||ülke
+counts|count|sayar; sayımlar
+count||saymak
+couples|couple|çiftler
+couple||çift
+courses|course|kurslar
+course||kurs; seyir (of course: elbette)
+courteously||nazikçe
+courtiers|courtier|saray mensupları
+courtyard||avlu
+coventry||
+coverage||kapsam
+covered|cover|kaplı, kapsadı
+covering|cover|örtü, kaplama
+covers|cover|kaplar, kapsar
+cover||kaplamak; kapak
+cowbells|cowbell|inek çanları
+co||eş, ortak (ön ek)
+cracked|crack|çatlamış
+cracks|crack|çatlaklar
+crack||çatlak
+craftsmen|craftsman|zanaatkârlar
+craft||zanaat
+cranes|crane|vinçler
+crane||vinç; turna
+cranks|crank|kranklar, pedal kolları
+crates|crate|kasalar
+crawl||sürünmek, emeklemek
+craze||çılgınlık, moda
+cream||krema
+created|create|oluşturdu
+create||yaratmak, oluşturmak
+creating|create|oluşturma
+creation||yaratma, oluşturma
+creative||yaratıcı
+creativity||yaratıcılık
+creatures|creature|canlılar, yaratıklar
+credited|credit|atfedildi
+credit||itibar; kredi
+crest||ibik, tepe
+crews|crew|mürettebatlar
+crew||mürettebat
+crime||suç
+criminal||suçlu; cezai
+criteria||ölçütler
+critically||kritik olarak; eleştirel biçimde
+critical||kritik; eleştirel
+criticised|criticise|eleştirildi
+criticise||eleştirmek
+criticising|criticise|eleştirme
+criticisms|criticism|eleştiriler
+criticism||eleştiri
+critics|critic|eleştirmenler
+crocin||krosin (safran boyası)
+crocus||çiğdem
+crops|crop|ürünler
+crop||ürün, mahsul
+cross-section||kesit
+crossing|cross|geçiş; geçen
+crossness||
+crowd's|crowd|kalabalığın
+crowds|crowd|kalabalıklar
+crowd||kalabalık
+crowns|crown|taçlar, tepeler
+crucially||en önemlisi
+crushed|crush|ezilmiş
+crushing|crush|ezme
+crystals|crystal|kristaller
+crystal||kristal
+cubic||kübik
+cues|cue|ipuçları, işaretler
+cultivated|cultivate|yetiştirilmiş
+cultivate||yetiştirmek
+cultivating|cultivate|yetiştirme
+cultivation||yetiştirme, tarım
+cultural||kültürel
+cultures|culture|kültürler
+culture||kültür
+cumbersome||hantal
+cups|cup|fincanlar
+cup||fincan
+cure||tedavi; iyileştirmek
+curiosity||merak
+curious||meraklı
+currently||şu anda
+currents|current|akıntılar
+curriculum||müfredat
+curtains|curtain|perdeler
+curved|curve|kavisli
+curve||eğri
+customarily||geleneksel olarak
+customers|customer|müşteriler
+customer||müşteri
+custom||gelenek
+cuts|cut|keser; kesintiler
+cutters|cutter|kesiciler
+cutter||kesici
+cuttings|cutting|çelikler (bitki)
+cutting|cut|kesme
+cutty||
+cut||kesmek
+cycled|cycle|bisiklete bindi
+cycle||döngü
+cycling|cycle|bisiklet sürme
+cyclists|cyclist|bisikletçiler
+cylinder||silindir
+d'ivoire||
+dahmani||
+daily||günlük
+dairy||süt ürünleri
+daisies|daisy|papatyalar
+dalrymple||
+damaged|damage|hasar görmüş
+damage||hasar; zarar vermek
+damaging|damage|zarar veren
+dams|dam|barajlar, setler
+dam||baraj, set
+dandelions|dandelion|karahindibalar
+dandy||züppe, şık giyimli adam
+dangerous||tehlikeli
+danger||tehlike
+daniel||
+danish||Danimarkalı
+daring||cesur
+darker|dark|daha koyu, daha karanlık
+darkness||karanlık
+dark||karanlık
+darwin||
+dar||
+data||veri
+dated|date|tarihlendirildi; tarihli
+date||tarih
+dating|date|tarihlendirme
+david||
+dawn||şafak
+day's|day|günün
+daydreaming|daydream|hayal kurma
+days|day|günler
+day||gün
+da||
+deadliest|deadly|en ölümcül
+deadlines|deadline|son teslim tarihleri
+dead||ölü
+dealing|deal|ilgilenme, başa çıkma
+deal||uğraşmak (deal with); anlaşma
+deaths|death|ölümler
+death||ölüm
+debated|debate|tartışıldı
+debates|debate|tartışmalar
+debate||tartışma
+debts|debt|borçlar
+debt||borç
+decades|decade|on yıllar
+decade||on yıl
+decays|decay|çürür
+decay||çürüme
+deceived|deceive|aldatıldı
+deceptively||yanıltıcı biçimde
+decibels|decibel|desibel
+decided|decide|karar verdi
+decide||karar vermek
+deciding|decide|karar verme
+decision-maker||karar verici
+decisions|decision|kararlar
+decision||karar
+decisive||belirleyici, kesin
+deck||güverte
+declared|declare|ilan etti
+declaring|declare|ilan etme
+declined|decline|azaldı; reddetti
+declines|decline|azalır
+decline||düşüş; azalmak
+declining|decline|azalan
+decorated|decorate|süslenmiş
+decoration||süsleme
+decreasing|decrease|azalan
+dedicated|dedicate|adanmış, özel
+deeper|deep|daha derin
+deepest|deep|en derin
+deeply||derinden
+deep||derin
+default||varsayılan
+defect||kusur
+defenceless||savunmasız
+defence||savunma
+defend||savunmak
+defensive||savunmacı
+defined|define|tanımlanmış
+define||tanımlamak
+definition||tanım
+deformed|deform|biçimi bozulmuş
+degrees|degree|dereceler
+degree||derece
+delays|delay|gecikmeler
+delay||gecikme
+deliberately||kasten, bilerek
+deliberate||kasıtlı, bilinçli
+delicate||narin, hassas
+delivered|deliver|teslim edildi
+delivering|deliver|teslim etme
+delivery||teslimat
+deliver||teslim etmek, sağlamak
+deltas|delta|deltalar
+delta||delta
+demanding||zorlu, emek isteyen
+demands|demand|talepler
+demand||talep; talep etmek
+dementia||bunama
+demolished|demolish|yıkıldı
+demolition||yıkım
+demonstrated|demonstrate|gösterdi, kanıtladı
+demonstrate||göstermek, kanıtlamak
+demonstrating|demonstrate|gösteren
+demonstration||gösteri, kanıtlama
+densely||yoğun biçimde
+dense||yoğun, sık
+deny||inkâr etmek
+department||bölüm, departman
+dependable||güvenilir
+depended|depend|bağlıydı
+dependent||bağımlı
+depending|depend|bağlı olarak
+depends|depend|bağlıdır
+depend||bağlı olmak (depend on)
+depicts|depict|tasvir eder
+depict||tasvir etmek
+depletion||tükenme
+depositing|deposit|biriktirme, bırakma
+depositor's|depositor|mudinin
+depositors|depositor|mudiler, mevduat sahipleri
+deposits|deposit|tortular; mevduatlar
+deposit||yatırmak; mevduat; tortu
+depression||depresyon; durgunluk
+depriving|deprive|yoksun bırakma
+depths|depth|derinlikler
+depth||derinlik
+descended|descend|soyundan gelen; indi
+described|describe|tanımladı, betimlendi
+describes|describe|tanımlar
+describe||tanımlamak, betimlemek
+describing|describe|tanımlama
+descriptions|description|tanımlar
+description||tanım, betimleme
+deserts|desert|çöller
+desert||çöl
+deserved|deserve|hak edilmiş
+deserves|deserve|hak eder
+deserve||hak etmek
+designed|design|tasarlanmış
+designers|designer|tasarımcılar
+designer||tasarımcı
+designing|design|tasarlama
+designs|design|tasarımlar
+design||tasarım; tasarlamak
+desirable||arzu edilen
+desks|desk|masalar, sıralar
+desk||masa, sıra
+despite||-e rağmen
+despommier||
+destinations|destination|varış yerleri
+destination||varış yeri
+destroyed|destroy|yok edildi
+destroying|destroy|yok etme
+destroy||yok etmek
+destructive||yıkıcı
+detailed|detail|ayrıntılı
+details|detail|ayrıntılar
+detail||ayrıntı
+detect||tespit etmek
+deteriorate||kötüleşmek
+determined|determine|kararlı; belirlendi
+determines|determine|belirler
+determine||belirlemek
+devastating||yıkıcı
+developed|develop|gelişmiş, geliştirdi
+developing|develop|gelişen
+developments|development|gelişmeler
+development||gelişme
+develops|develop|gelişir
+develop||geliştirmek, gelişmek
+devices|device|cihazlar
+device||cihaz, araç
+devised|devise|tasarladı
+devise||tasarlamak
+devon||
+devoted|devote|adanmış
+devotes|devote|ayırır, adar
+de||
+diagnosis||teşhis
+diameter||çap
+dickson||
+did|do|yaptı
+died|die|öldü
+diets|diet|beslenme biçimleri
+diet||beslenme, diyet
+die||ölmek
+differences|difference|farklar
+difference||fark
+differently||farklı şekilde
+different||farklı
+differs|differ|farklıdır
+differ||farklılık göstermek
+difficulties|difficulty|zorluklar
+difficulty||zorluk
+difficult||zor
+digestion||sindirim
+digital||dijital
+digit||rakam
+dig||kazmak
+dimension||boyut
+diminishes|diminish|azalır
+dimmer|dim|daha loş
+dimming|dim|kısma, loşlaştırma
+dim||loş
+dioxide||dioksit
+dipping|dip|daldırma, batırma
+directed|direct|yöneltilmiş
+directional||yönlü
+directions|direction|yönler; talimatlar
+direction||yön
+directly||doğrudan
+directory||rehber, dizin
+directs|direct|yönlendirir
+direct||doğrudan; yönlendirmek
+dirty||kirli
+disadvantages|disadvantage|dezavantajlar
+disadvantage||dezavantaj
+disadvantaging|disadvantage|dezavantajlı duruma düşürme
+disagreed|disagree|katılmadı
+disagreements|disagreement|anlaşmazlıklar
+disagreement||anlaşmazlık
+disappearance||yok oluş
+disappeared|disappear|yok oldu
+disappears|disappear|yok olur
+disappear||yok olmak
+disappointed||hayal kırıklığına uğramış
+disappointing||hayal kırıklığı yaratan
+disappointment||hayal kırıklığı
+disastrous||felaket
+discarded|discard|atılmış
+discomfort||rahatsızlık
+discontinued|discontinue|durduruldu
+discounts|discount|indirimler
+discouragement||cesaret kırılması
+discourage||cesaretini kırmak, caydırmak
+discouraging|discourage|cesaret kırıcı
+discovered|discover|keşfetti, keşfedildi
+discoveries|discovery|keşifler
+discovering|discover|keşfetme
+discovery||keşif
+discover||keşfetmek
+discreetly||belli etmeden
+discs|disc|diskler
+discussed|discuss|tartışıldı
+discussing|discuss|tartışma
+discussions|discussion|tartışmalar
+discussion||tartışma
+discuss||tartışmak, ele almak
+disc||disk
+diseases|disease|hastalıklar
+disease||hastalık
+dishes|dish|yemekler; tabaklar
+dishonest||dürüst olmayan
+dish||yemek; tabak
+disintegrated|disintegrate|parçalandı
+disliked|dislike|sevilmeyen
+dislike||sevmemek
+dismantled|dismantle|söküldü
+dismissed|dismiss|reddedildi
+dismiss||reddetmek, önemsememek
+disorders|disorder|bozukluklar
+disoriented||yönünü kaybetmiş
+dispatched|dispatch|gönderildi
+displaced|displace|yerinden edilmiş
+displaying|display|sergileme
+displays|display|sergiler; gösteriler
+display||sergilemek; gösterim
+disposable||tek kullanımlık
+dispute||anlaşmazlık
+disregard||göz ardı etmek
+disrupted|disrupt|bozuldu, kesintiye uğradı
+disrupting|disrupt|bozma
+disseminated|disseminate|yayıldı
+dissolved|dissolve|çözündü
+dissolves|dissolve|çözünür
+distances|distance|mesafeler
+distance||mesafe
+distant||uzak
+distinctions|distinction|ayrımlar
+distinction||ayrım
+distinctive||kendine özgü
+distinct||belirgin, ayrı
+distinguished|distinguish|ayırt etti; seçkin
+distinguishes|distinguish|ayırt eder
+distinguish||ayırt etmek
+distorted|distort|çarpıtılmış
+distortions|distortion|bozulmalar
+distracted|distract|dikkati dağılmış
+distractions|distraction|dikkat dağıtıcılar
+distraction||dikkat dağıtıcı şey
+distributed|distribute|dağıtıldı
+distribute||dağıtmak
+districts|district|bölgeler
+disturbance||rahatsızlık
+disturbed|disturb|rahatsız edilmiş
+disturbs|disturb|rahatsız eder
+disturb||rahatsız etmek
+diverse||çeşitli
+diversity||çeşitlilik
+divers|diver|dalgıçlar
+divided|divide|bölünmüş
+dividing|divide|bölme
+docked|dock|yanaştı
+docks|dock|rıhtımlar
+dockworkers|dockworker|liman işçileri
+dock||rıhtım
+doctors|doctor|doktorlar
+doctor||doktor
+documentaries|documentary|belgeseller
+documentary||belgesel
+documented|document|belgelenmiş
+document||belge
+does|do|yapar
+dogs|dog|köpekler
+dog||köpek
+doing|do|yapma
+dollars|dollar|dolar
+dolphins|dolphin|yunuslar
+dolphin||yunus
+dome-shaped||kubbe biçimli
+domesticated|domesticate|evcilleştirilmiş
+domestic||evcil; yerli
+domes|dome|kubbeler
+dome||kubbe
+dominated|dominate|hâkim oldu
+dominates|dominate|hâkimdir
+dominate||hâkim olmak
+domination||hâkimiyet
+done|do|yapılmış
+donkin||
+doors|door|kapılar
+door||kapı
+doubled|double|iki katına çıktı
+doubted|doubt|şüphe etti
+doubts|doubt|şüpheler
+doubt||şüphe
+downstream||akıntı yönünde, aşağı havzada
+downwards||aşağı doğru
+down||aşağı
+dozens|dozen|düzinelerce
+dozen||düzine
+do||yapmak
+drainage||drenaj, kanalizasyon
+drains|drain|kanalizasyon boruları
+drais's||
+drais||
+dramatically||çarpıcı biçimde
+dramatic||çarpıcı
+drawbacks|drawback|dezavantajlar
+drawback||dezavantaj
+drawings|drawing|çizimler
+drawing|draw|çizim
+drawn|draw|çizilmiş; çekilmiş
+draw||çizmek; çekmek
+dredged|dredge|tarandı (dip)
+dredging|dredge|dip tarama
+dress||elbise; giyinmek
+drew|draw|çizdi; çekti
+dried|dry|kurutulmuş
+drier|dry|daha kuru
+driest|dry|en kuru
+drifted|drift|sürüklendi
+drinking|drink|içme
+drinks|drink|içecekler
+drink||içmek; içecek
+dripped|drip|damladı
+driven|drive|güdülen; sürülmüş
+drivers|driver|sürücüler
+driver||sürücü
+drive||sürmek; dürtü
+driving|drive|sürüş
+droplets|droplet|damlacıklar
+dropped|drop|düştü, düşürdü
+drops|drop|damlalar; düşer
+drought-prone||kuraklığa eğilimli
+drought||kuraklık
+drove|drive|sürdü
+drowning|drown|boğulma
+drunk|drink|içilmiş
+drying|dry|kurutma
+dry||kuru
+dr||
+duchenne||
+ducks|duck|ördekler
+dull||sıkıcı; donuk
+dunbar's||
+dunbar||
+dunes|dune|kum tepeleri
+dunlop's||
+dunlop||
+duplicates|duplicate|kopyalar
+duplicate||kopya
+durability||dayanıklılık
+durable||dayanıklı
+durand||
+during||sırasında
+dusk||alacakaranlık
+dutch||Hollandalı
+duties|duty|görevler
+duty||görev
+dweck's||
+dweck||
+dwelling||konut
+dwell||oturmak, yaşamak
+dyed|dye|boyanmış
+dye||boya
+dyslexia||disleksi
+each||her biri
+eagerly||hevesle
+eagle||kartal
+earlier|early|daha önce
+earliest|early|en erken
+early||erken
+earned|earn|kazandı
+earning|earn|kazanma
+earn||kazanmak
+earpieces|earpiece|kulaklıklar
+ears|ear|kulaklar
+earth's|earth|Dünya'nın
+earthquakes|earthquake|depremler
+earth||Dünya
+ear||kulak
+ease||kolaylık
+easier|easy|daha kolay
+easily||kolayca
+easterlin||
+eastern||doğu
+eastwards||doğuya doğru
+east||doğu
+easy||kolay
+eaten|eat|yenmiş
+eat||yemek
+ebbinghaus's||
+ebbinghaus||
+echoing|echo|yankılanan
+echo||yankı
+ecological||ekolojik
+ecologists|ecologist|ekolojistler
+ecologist||ekolojist
+economically||ekonomik olarak
+economics||ekonomi (bilim)
+economic||ekonomik
+economies|economy|ekonomiler
+economists|economist|ekonomistler
+economist||ekonomist
+economy||ekonomi
+ecosystems|ecosystem|ekosistemler
+ecosystem||ekosistem
+ecuador||
+eddie||
+eddystone||
+edges|edge|kenarlar
+edge||kenar
+edible||yenilebilir
+edinburgh||
+edit||düzenlemek
+educated|educate|eğitimli
+educating|educate|eğitme
+educational||eğitimsel
+education||eğitim
+educators|educator|eğitimciler
+edward||
+edwin||
+eels|eel|yılan balıkları
+eel||yılan balığı
+effectively||etkili bir şekilde
+effectiveness||etkililik
+effective||etkili
+effects|effect|etkiler
+effect||etki
+efficiency||verimlilik
+efficiently||verimli şekilde
+efficient||verimli
+efforts|effort|çabalar
+effort||çaba
+eggs|egg|yumurtalar
+egg||yumurta
+egypt||Mısır
+eighteenth-century||18. yüzyıl
+eighteenth||on sekizinci
+eighteen||on sekiz
+eighty||seksen
+eight||sekiz
+either||ya ... ya da; ikisinden biri
+ekkehart||
+elaborately||ayrıntılı biçimde
+elaborate||ayrıntılı, özenli
+elastic||esnek
+elderly||yaşlı
+eleanor||
+elections|election|seçimler
+election||seçim
+electrical||elektriksel
+electricity||elektrik
+electric||elektrikli
+electronic||elektronik
+elegant||zarif
+element||öğe, unsur
+elevator||asansör
+eliminated|eliminate|ortadan kaldırıldı
+eliminates|eliminate|ortadan kaldırır
+eliminate||ortadan kaldırmak
+elisha||
+elizabeth||
+elsewhere||başka yerde
+else||başka
+elwha||
+emails|email|e-postalar
+email||e-posta
+embankments|embankment|setler, rıhtımlar
+embedded|embed|gömülü, yerleşik
+emerged|emerge|ortaya çıktı
+emergencies|emergency|acil durumlar
+emergency||acil durum
+emerge||ortaya çıkmak
+emerging|emerge|ortaya çıkan
+emirates||
+emissions|emission|salımlar, emisyonlar
+emit||yaymak
+emotional||duygusal
+emotions|emotion|duygular
+emotion||duygu
+emphasised|emphasise|vurguladı
+emphasise||vurgulamak
+emphasis||vurgu
+empire||imparatorluk
+employed|employ|çalışan; kullanıldı
+employees|employee|çalışanlar
+employers|employer|işverenler
+employing|employ|istihdam etme; kullanma
+employment||istihdam
+employ||istihdam etmek; kullanmak
+emptied|empty|boşaltıldı
+empty||boş
+enable||olanak sağlamak
+enclosed|enclose|kapalı, çevrili
+enclosures|enclosure|çitle çevrili alanlar
+encountered|encounter|karşılaştı
+encounter||karşılaşmak
+encouraged|encourage|teşvik edildi
+encouragement||teşvik, cesaretlendirme
+encourages|encourage|teşvik eder
+encourage||teşvik etmek
+encouraging|encourage|cesaret verici
+ending||son, bitiş
+endless||sonsuz
+endorphins|endorphin|endorfinler
+endorsed|endorse|onaylandı
+ends|end|uçlar; biter
+endured|endure|dayandı
+end||son
+energetically||enerjik biçimde
+energetic||enerjik
+energy||enerji
+enforce||uygulamak (yasa)
+engaged|engage|meşgul; katılan
+engagement||katılım, ilgi
+engineering||mühendislik
+engineers|engineer|mühendisler
+engineer||mühendis
+engines|engine|motorlar
+engine||motor
+england||İngiltere
+englishman||İngiliz
+english||İngiliz
+enjoyable||keyifli
+enjoyed|enjoy|keyif aldı
+enjoy||keyif almak
+enlarge||büyütmek
+enormously||son derece
+enormous||devasa
+enough||yeterli
+enrolled|enroll|kaydoldu
+enrolling|enroll|kaydolma
+ensures|ensure|sağlar
+ensure||sağlamak, garanti etmek
+entered|enter|girdi
+entering|enter|girme
+enters|enter|girer
+entertainment||eğlence
+entertain||eğlendirmek
+enter||girmek
+enthusiasm||coşku, heves
+enthusiastically||coşkuyla
+enthusiastic||hevesli
+enthusiasts|enthusiast|meraklılar
+entirely||tamamen
+entire||tüm, bütün
+entitled|entitle|başlıklı; hak sahibi
+entrances|entrance|girişler
+entrance||giriş
+enveloped|envelop|sarılmış
+envelopes|envelope|zarflar
+environmental||çevresel
+environments|environment|ortamlar
+environment||çevre, ortam
+episodes|episode|bölümler, olaylar
+episode||bölüm, olay
+equally||eşit derecede
+equal||eşit
+equator||ekvator
+equipment||ekipman
+equivalent||eşdeğer
+erasers|eraser|silgiler
+era||çağ, dönem
+ericsson's||
+ericsson||
+erlang||
+erode||aşındırmak
+errorless||hatasız
+errors|error|hatalar
+error||hata
+eruption||patlama (yanardağ)
+escaped|escape|kaçtı
+escapes|escape|kaçar
+escaping|escape|kaçma
+especially||özellikle
+essentially||esasen
+essential||temel, gerekli
+essex||
+established|establish|kurulmuş, yerleşik
+establishing|establish|kurma
+establishments|establishment|kurumlar
+establishment||kurum; kurulma
+establish||kurmak
+estates|estate|araziler, malikâneler
+estimated|estimate|tahmini
+estimates|estimate|tahminler
+estimate||tahmin
+estimating|estimate|tahmin etme
+eurasian||Avrasya
+europeans|european|Avrupalılar
+european||Avrupalı
+europe||Avrupa
+evaluating|evaluate|değerlendirme
+evaluations|evaluation|değerlendirmeler
+evans||
+evapotranspiration||buharlaşma-terleme
+evenings|evening|akşamlar
+evening||akşam
+evenly||eşit şekilde
+events|event|olaylar
+eventually||sonunda
+event||olay, etkinlik
+even||bile
+evergreen||yaprak dökmeyen
+everyday||günlük
+everyone's|everyone|herkesin
+everyone||herkes
+everything||her şey
+every||her
+ever||hiç
+evidence||kanıt
+evidently||belli ki
+evident||açık, belli
+evolutionary||evrimsel
+evolution||evrim
+evolved|evolve|evrimleşti, gelişti
+exactly||tam olarak
+exact||tam, kesin
+exaggerated|exaggerate|abartılı
+exaggerates|exaggerate|abartır
+exaggerating|exaggerate|abartma
+exaggeration||abartı
+examinations|examination|sınavlar
+examination||sınav; inceleme
+examined|examine|incelendi
+examine||incelemek
+examples|example|örnekler
+example||örnek
+exam||sınav
+excavation||kazı
+exceed||aşmak
+excellent||mükemmel
+exceptionally||olağanüstü derecede
+exceptional||olağanüstü
+exception||istisna
+excessive||aşırı
+exchange||değişim, takas
+excitement||heyecan
+excluded|exclude|dışlandı
+exclusion||dışlama
+executed|execute|uygulandı
+exercise||egzersiz, alıştırma
+exert||uygulamak (güç)
+exhausted|exhaust|tükenmiş, bitkin
+exhausting||yorucu
+exhaustion||bitkinlik
+exhibition||sergi
+existed|exist|vardı
+existence||varlık
+existing|exist|mevcut
+exists|exist|vardır
+exist||var olmak
+expanded|expand|genişledi
+expanding|expand|genişleyen
+expands|expand|genişler
+expansion||genişleme
+expectations|expectation|beklentiler
+expectation||beklenti
+expected|expect|beklenen
+expecting|expect|bekleyen
+expect||beklemek
+expedition||keşif gezisi
+expel||dışarı atmak
+expensive||pahalı
+experienced|experience|deneyimli; yaşadı
+experience||deneyim
+experimentally||deneysel olarak
+experimented|experiment|deney yaptı
+experimenter||deneyci
+experimenting|experiment|deney yapma
+experiments|experiment|deneyler
+experiment||deney
+expertise||uzmanlık
+experts|expert|uzmanlar
+expert||uzman
+explained|explain|açıkladı
+explaining|explain|açıklama
+explains|explain|açıklar
+explain||açıklamak
+explanations|explanation|açıklamalar
+explanation||açıklama
+exploited|exploit|yararlanıldı, sömürüldü
+exploit||yararlanmak, sömürmek
+exploration||keşif
+explorers|explorer|kâşifler
+explore||keşfetmek
+exporter||ihracatçı
+exports|export|ihracat
+export||ihracat; ihraç etmek
+exposed|expose|maruz kalmış
+exposing|expose|maruz bırakma
+exposure||maruz kalma
+expressed|express|ifade edildi
+expressing|express|ifade etme
+expressions|expression|ifadeler
+expression||ifade
+expressive||anlamlı, ifadeli
+express||ifade etmek
+extend||uzatmak
+extensively||kapsamlı biçimde
+extensive||kapsamlı, geniş
+extent||ölçü, kapsam
+exterior||dış
+extinction||yok oluş, nesli tükenme
+extracted|extract|çıkarılmış
+extraction||çıkarma
+extract||çıkarmak
+extraordinarily||olağanüstü derecede
+extraordinary||olağanüstü
+extra||ekstra, ilave
+extremely||son derece
+extreme||aşırı, uç
+eyal||
+eyeglasses||gözlük
+eyesight||görme gücü
+eyes|eye|gözler
+eye||göz
+fabrics|fabric|kumaşlar
+fabric||kumaş
+facades|facade|cepheler
+facade||cephe
+face-to-face||yüz yüze
+faced|face|karşılaştı
+faces|face|yüzler; karşılaşır
+face||yüz
+facial||yüz (ile ilgili)
+facilities|facility|tesisler
+facility||tesis
+facing|face|karşı karşıya kalan
+factories|factory|fabrikalar
+factors|factor|etkenler
+factory||fabrika
+factor||etken
+facts|fact|gerçekler
+factual||olgusal
+fact||gerçek
+faded|fade|soldu
+fade||solmak
+failed|fail|başarısız oldu
+fails|fail|başarısız olur
+failures|failure|başarısızlıklar
+failure||başarısızlık
+fail||başarısız olmak
+faint||zayıf, belli belirsiz
+fairer|fair|daha adil
+fairly||oldukça; adilce
+fairness||adalet
+fair||adil
+fallen|fall|düşmüş
+falling|fall|düşen
+falls|fall|düşer; şelale
+fall||düşmek; düşüş; sonbahar
+false||yanlış, sahte
+familiar||tanıdık, aşina
+families|family|aileler
+family||aile
+famously||bilindiği üzere
+famous||ünlü
+fan||vantilatör; hayran
+farm's|farm|çiftliğin
+farmers|farmer|çiftçiler
+farmer||çiftçi
+farming||tarım, çiftçilik
+farmland||tarım arazisi
+farms|farm|çiftlikler
+farm||çiftlik
+far||uzak; çok (far more)
+fascinated|fascinate|büyülenmiş
+fashionable||modaya uygun
+fashions|fashion|modalar
+fashion||moda
+fast-flowing||hızlı akan
+fast-growing||hızlı büyüyen
+faster|fast|daha hızlı
+fastest|fast|en hızlı
+fast||hızlı
+fatal||ölümcül
+father||baba
+fatigue||yorgunluk
+fat||yağ; şişman
+fault||hata, kusur
+favourable||olumlu, elverişli
+favourably||olumlu biçimde
+favourite||en sevilen
+favour||lehine olmak; iyilik (in favour of: lehine)
+feared|fear|korkuldu
+fear||korku; korkmak
+feast||ziyafet
+featured|feature|yer verildi
+features|feature|özellikler
+feature||özellik
+fed|feed|beslendi
+feedback||geri bildirim
+feeding|feed|beslenme
+feeds|feed|besler
+feed||beslemek
+feelings|feeling|duygular
+feeling|feel|duygu, his
+feels|feel|hisseder
+feel||hissetmek
+feet|foot|fit (uzunluk)
+fee||ücret
+fell|fall|düştü
+felt|feel|hissetti
+females|female|dişiler
+female||dişi, kadın
+fenced|fence|çitle çevrili
+fermented|ferment|fermente edilmiş
+fernand||
+fertile||verimli
+fertilisers|fertiliser|gübreler
+fertiliser||gübre
+fetched|fetch|getirdi (fiyat)
+fever||ateş (hastalık)
+fewer|few|daha az
+few||az; birkaç
+fibres|fibre|lifler
+fiction||kurgu
+fields|field|alanlar; tarlalar
+fieldwork||saha çalışması
+field||alan; tarla
+fiercely||şiddetle
+fifteenth-century||15. yüzyıl
+fifteenth||on beşinci
+fifteen||on beş
+fifth||beşinci
+fifty-eight||elli sekiz
+fifty||elli
+figures|figure|rakamlar
+figure||rakam, sayı
+file||dosya
+filled|fill|dolu, doldurdu
+filling|fill|doldurma
+fills|fill|doldurur
+fill||doldurmak
+filmed|film|çekildi (film)
+films|film|filmler
+film||film; ince tabaka
+filtering|filter|süzme
+filter||filtre; süzmek
+finally||sonunda
+final||son
+financial||mali
+findings|finding|bulgular
+finding|find|bulgu
+find||bulmak
+finest|fine|en iyi
+fines|fine|para cezaları
+fine||ince; iyi; para cezası
+fingers|finger|parmaklar
+finished|finish|bitti, bitmiş
+finish||bitirmek
+finland||Finlandiya
+fires|fire|yangınlar
+fire||ateş, yangın
+firm's|firm|şirketin
+firms|firm|şirketler
+firm||şirket
+first-order||birinci derece
+first||ilk
+fir||köknar
+fisheries|fishery|balıkçılık alanları
+fishing|fish|balıkçılık
+fish||balık
+fitted|fit|takılı, donatılmış
+fittings|fitting|bağlantı parçaları
+fitting|fit|uygun; takma
+fitzroy||
+fit||uymak; takmak
+five-storey||beş katlı
+five||beş
+fixed|fix|sabit; tamir edildi
+fixing|fix|sabitleme, tamir
+flames|flame|alevler
+flame||alev
+flapping|flap|çırpma (kanat)
+flashed|flash|yanıp söndü
+flashes|flash|parıltılar
+flat||düz
+flavouring||tatlandırıcı
+flavours|flavour|tatlar
+flavour||tat, lezzet
+flew|fly|uçtu
+flexibility||esneklik
+flexible||esnek
+flexibly||esnek biçimde
+flight||uçuş
+flipper||yüzgeç
+floated|float|yüzdü, süzüldü
+floating|float|yüzen
+floats|float|yüzer
+flooded|flood|sular altında kalmış
+flooding|flood|su baskını
+floods|flood|seller
+flood||sel
+flooring||döşeme
+floors|floor|katlar; zeminler
+floor||zemin; kat
+florence||
+florida||
+flourished|flourish|gelişti, serpildi
+flowed|flow|aktı
+flowering|flower|çiçeklenme
+flowers|flower|çiçekler
+flower||çiçek
+flowing|flow|akan
+flows|flow|akar; akışlar
+flow||akış; akmak
+fluctuated|fluctuate|dalgalandı
+fluctuations|fluctuation|dalgalanmalar
+flushing|flush|sifon çekme, yıkama
+flying|fly|uçan
+fly||uçmak; sinek
+foam||köpük
+focused|focus|odaklanmış
+focuses|focus|odaklanır
+focus||odaklanmak; odak
+fog-harvesting||sis hasadı
+foggy||sisli
+fog||sis
+foil||folyo
+folded|fold|katlanmış
+folding|fold|katlanır
+followed|follow|izledi
+following|follow|sonraki, -in ardından
+follows|follow|izler
+follow||takip etmek, izlemek
+foods|food|yiyecekler
+food||yiyecek
+foolish||aptalca
+footwear||ayakkabı
+foot||ayak
+forage||yiyecek aramak
+forbidding||yasaklama; ürkütücü
+forced|force|zorlanmış
+forces|force|güçler
+force||güç, kuvvet; zorlamak
+forecasting|forecast|tahmin etme
+forecasts|forecast|tahminler
+forecast||tahmin (hava)
+foreign||yabancı
+foresight||öngörü
+foresters|forester|ormancılar
+forestry||ormancılık
+forests|forest|ormanlar
+forest||orman
+forgets|forget|unutur
+forgetting|forget|unutma
+forget||unutmak
+forgotten|forget|unutulmuş
+forgot|forget|unuttu
+formally||resmi olarak
+formal||resmi
+formation||oluşum
+format||biçim
+formed|form|oluştu
+former||eski, önceki
+formidable||zorlu, heybetli
+forming|form|oluşturma
+forms|form|biçimler; oluşturur
+formula||formül
+form||biçim; oluşturmak
+forties||kırklı yaşlar
+fortunately||neyse ki
+fortunes|fortune|servetler
+forty-five||kırk beş
+forty-three||kırk üç
+forty||kırk
+forward||ileri
+for||için
+fossil||fosil
+foundations|foundation|temeller
+foundation||temel; vakıf
+found|find|buldu; bulundu
+four-fifths||beşte dört
+fourteen||on dört
+four||dört
+fox||
+fractions|fraction|kesirler
+fraction||kesir; küçük kısım
+fragile||kırılgan
+fragility||kırılganlık
+fragmented|fragment|parçalanmış
+fragments|fragment|parçalar
+framed|frame|çerçevelenmiş
+frames|frame|çerçeveler
+frameworks|framework|çerçeveler
+framework||çerçeve
+frame||çerçeve, kadro
+france||Fransa
+francis||
+francs|franc|frank
+franklin||
+frank||
+fraud||sahtekârlık
+frederic||
+free-flowing||serbestçe akan
+freehand||serbest el (çizim)
+freezer||dondurucu
+freeze||donmak
+freezing|freeze|dondurucu; dondurma
+free||özgür; ücretsiz
+french||Fransız
+frequencies|frequency|frekanslar
+frequently||sık sık
+frequent||sık
+freshwater||tatlı su
+fresh||taze
+fresnel||
+friar||keşiş
+friction||sürtünme
+friendly||dostça
+friends|friend|arkadaşlar
+friend||arkadaş
+frigatebirds|frigatebird|firkateyn kuşları
+frigatebird||firkateyn kuşu
+frogs|frog|kurbağalar
+frog||kurbağa
+from||-den
+front||ön
+frozen|freeze|donmuş
+froze|freeze|dondu
+fruiting|fruit|meyve veren
+fruit||meyve
+frustrated|frustrate|hüsrana uğramış
+frustrating||sinir bozucu
+frustration||hüsran
+fry's||
+fuel||yakıt
+fulfil||yerine getirmek
+fuller|full|daha dolgun
+fully||tamamen
+full||dolu, tam
+fumes|fume|dumanlar, buharlar
+function||işlev
+fundamentally||temelde
+fundamental||temel
+funded|fund|finanse edildi
+funding|fund|finansman
+funds|fund|fonlar
+funerals|funeral|cenazeler
+fungal||mantarsı
+fungi|fungus|mantarlar
+fungus||mantar
+funnier|funny|daha komik
+funny||komik
+furnishings|furnishing|mobilya ve döşemeler
+further||daha fazla, daha ileri
+furthest|far|en uzak
+fur||kürk
+fused|fuse|kaynaşmış
+future||gelecek
+fuzhou||
+gained|gain|kazandı
+gains|gain|kazançlar
+gain||kazanmak; kazanç
+galaxies|galaxy|galaksiler
+galaxy||galaksi
+gale||fırtına
+galton's||
+galton||
+gamble||kumar; risk almak
+games|game|oyunlar
+game||oyun
+gaps|gap|boşluklar
+gap||boşluk, açık
+gardeners|gardener|bahçıvanlar
+gardening||bahçıvanlık
+gardens|garden|bahçeler
+garden||bahçe
+gas-filled||gazla dolu
+gas||gaz
+gates|gate|kapılar
+gate||kapı
+gathered|gather|topladı, toplandı
+gathering|gather|toplama
+gather||toplamak
+gave|give|verdi
+gdp||GSYİH
+gear||vites; donanım
+generally||genellikle
+general||genel
+generated|generate|üretildi
+generates|generate|üretir
+generating|generate|üretme
+generations|generation|nesiller
+generation||nesil; üretim
+genes|gene|genler
+genetically||genetik olarak
+genetic||genetik
+gene||gen
+genome||genom
+gentle||nazik, hafif
+genuinely||gerçekten
+genuine||gerçek, samimi
+geographer||coğrafyacı
+geologist||jeolog
+geometric||geometrik
+george||
+germany||Almanya
+german||Alman
+germinated|germinate|filizlendi
+germ||mikrop
+gets|get|alır; olur
+getting|get|alma; olma
+get||almak; olmak
+ghana||
+gifted||yetenekli
+gift||hediye; yetenek
+giordano's||
+giordano||
+giorgio||
+girls|girl|kızlar
+given|give|verilmiş
+gives|give|verir
+give||vermek
+giving|give|verme
+gladwell||
+glands|gland|bezler
+glare||göz kamaştırıcı ışık
+glass-fronted||ön yüzü camlı
+glasses|glass|gözlük; bardaklar
+glassmakers|glassmaker|camcılar
+glass||cam
+gliding|glide|süzülme
+globalisation||küreselleşme
+global||küresel
+globe||dünya, küre
+glow||parıltı
+glued|glue|yapıştırılmış
+gluing|glue|yapıştırma
+glutinous||yapışkan
+gnawing|gnaw|kemirme
+goals|goal|hedefler
+goal||hedef
+gobet||
+god||tanrı
+goes|go|gider
+going|go|gitme
+golden||altın, altın rengi
+goluboy||
+gone|go|gitmiş
+goods||mallar
+goodyear||
+good||iyi
+gordon||
+gorillas|gorilla|goriller
+got|get|aldı; oldu
+governments|government|hükümetler
+government||hükümet
+go||gitmek
+grades|grade|notlar
+grading|grade|not verme, derecelendirme
+gradually||yavaş yavaş
+gradual||kademeli
+grains|grain|taneler; tahıllar
+grammar||dilbilgisi
+grammatical||dilbilgisel
+gram||gram
+granted|grant|verildi (take for granted: hafife almak)
+granulated|granulate|toz, granül
+graphite||grafit
+grasses|grass|otlar
+grasslands|grassland|otlaklar
+grass||çimen
+gravel||çakıl
+gravitational||yerçekimsel
+grazing|graze|otlama
+greater|great|daha büyük
+greatest|great|en büyük
+greatly||büyük ölçüde
+great||büyük, harika
+greece||Yunanistan
+greek||Yunan
+greenery||yeşillik
+greenhouses|greenhouse|seralar
+greens|green|yeşil sebzeler
+greenwich||
+green||yeşil
+grew|grow|büyüdü
+grey||gri
+grid||ızgara, şebeke
+grinding|grind|öğütme
+gripped|grip|kavradı
+grooming|groom|tımar, bakım
+grooved||oluklu
+groove||oluk
+gross||brüt, toplam
+ground-level||zemin seviyesi
+grounds|ground|gerekçeler; arazi
+groundwater||yeraltı suyu
+ground||zemin, yer
+group's|group|grubun
+grouped|group|gruplandırılmış
+grouping|group|gruplama
+groups|group|gruplar
+group||grup
+growing|grow|büyüyen
+grown|grow|yetiştirilmiş
+grows|grow|büyür
+growth-mindset||gelişim zihniyeti
+growth||büyüme
+grow||büyümek; yetiştirmek
+guaranteeing|guarantee|garanti etme
+guarded|guard|korunan
+guard||korumak; bekçi
+guessed|guess|tahmin etti
+guesses|guess|tahminler
+guesswork||tahmin yürütme
+guess||tahmin; tahmin etmek
+guidance||rehberlik
+guided|guide|rehberli
+guideline||yönerge
+guide||rehber; yol göstermek
+guild||lonca
+guillaume||
+guillermo||
+guilty||suçlu
+gusts|gust|ani rüzgârlar
+gutter||oluk, olukluk
+guugu||
+habitats|habitat|yaşam alanları
+habitat||yaşam alanı
+habits|habit|alışkanlıklar
+habitually||alışkanlıkla
+habitual||alışılmış
+habit||alışkanlık
+hackney||kira arabası, fayton
+had|have|sahipti
+hair||saç
+hale's||
+hale||
+half-forgotten||yarı unutulmuş
+half-light||alacakaranlık
+halfway||yarı yolda
+half||yarım
+halls|hall|salonlar
+hall||salon
+halt||durdurmak; duruş
+halves|half|yarılar
+hammer||çekiç
+handed|hand|verdi, uzattı
+handful||avuç dolusu, birkaç
+handkerchiefs|handkerchief|mendiller
+handlebars|handlebar|gidon
+handlebar||gidon
+handled|handle|ele alındı
+handle||ele almak, başa çıkmak; sap
+handling|handle|ele alma, idare
+hands-free||eller serbest
+hands|hand|eller
+handwriting||el yazısı
+handwritten||el yazısıyla yazılmış
+hand||el
+hanging|hang|asılı
+hans's||
+hans||
+hanway||
+happened|happen|oldu
+happening|happen|olan
+happens|happen|olur
+happen||olmak, meydana gelmek
+happier|happy|daha mutlu
+happiness||mutluluk
+happy||mutlu
+harbours|harbour|limanlar
+harbour||liman
+hardened|harden|sertleşmiş
+harder|hard|daha zor; daha sert
+hardly||neredeyse hiç
+hardships|hardship|sıkıntılar
+hardship||sıkıntı
+hard||zor; sert
+harmful||zararlı
+harming|harm|zarar verme
+harmless||zararsız
+harm||zarar
+harris||
+harsh||sert, zorlu
+harvard||
+harvested|harvest|hasat edildi
+harvesters|harvester|hasatçılar
+harvesting|harvest|hasat etme
+harvests|harvest|hasatlar
+harvest||hasat
+has|have|sahip; -miş
+hatched|hatch|yumurtadan çıktı
+hats|hat|şapkalar
+hat||şapka
+haupt||
+havana||
+have||sahip olmak
+having|have|sahip olma
+hawaii||
+hazardous||tehlikeli
+headings|heading|başlıklar
+heading||başlık
+headphones||kulaklık
+headquarters||genel merkez
+head||baş; yönelmek
+healthier|healthy|daha sağlıklı
+healthy||sağlıklı
+health||sağlık
+heard|hear|duydu
+hearing|hear|işitme
+heartbeat||kalp atışı
+heart||kalp
+hear||duymak
+heated|heat|ısıtılmış
+heating|heat|ısıtma
+heatwaves|heatwave|sıcak hava dalgaları
+heat||ısı
+heavier|heavy|daha ağır
+heavily||yoğun biçimde
+heavy||ağır
+hectares|hectare|hektar
+height||yükseklik
+held|hold|tuttu; düzenlendi
+helped|help|yardım etti
+helpful||yararlı
+helping|help|yardım etme
+helps|help|yardım eder
+help||yardım; yardım etmek
+hemispheres|hemisphere|yarıküreler
+hemisphere||yarıküre
+henri||
+henry||
+herbert||
+herbs|herb|otlar, şifalı bitkiler
+herd||sürü
+here||burada
+heritage||miras
+hermann||
+herman||
+herself||kendisi
+her||onun; onu (kadın)
+he||o (erkek)
+hidden|hide|gizli
+hiding|hide|saklanma
+hid|hide|sakladı
+hierarchy||hiyerarşi
+high-pitched||tiz
+high-quality||yüksek kaliteli
+high-value||yüksek değerli
+high-wheeled||yüksek tekerlekli
+higher|high|daha yüksek
+highlands|highland|yaylalar
+highly||son derece
+high||yüksek
+hill's|hill|tepenin
+hills|hill|tepeler
+hill||
+himalayan||Himalaya
+himself||kendisi
+him||onu (erkek)
+hippocampus||hipokampus
+hired|hire|kiralandı; işe alındı
+historians|historian|tarihçiler
+historically||tarihsel olarak
+historical||tarihsel
+historic||tarihi
+history||tarih
+his||onun
+hives|hive|kovanlar
+hive||kovan
+hmad||
+hms||
+hobby||hobi
+hofer's||
+hofer||
+hoist||vinç, kaldırma aracı
+holding|hold|tutma
+holds|hold|tutar
+hold||tutmak
+hole||delik
+holiday||tatil
+hollow||oyuk, içi boş
+homecoming||eve dönüş
+homeowners|homeowner|ev sahipleri
+homesickness||sıla özlemi
+homes|home|evler
+homework||ödev
+home||ev
+honest||dürüst
+honeybees|honeybee|bal arıları
+honeybee||bal arısı
+honey||bal
+hong||
+hoof||toynak
+hooke||
+hope||umut; ummak
+hopi||
+horizontal||yatay
+horizon||ufuk
+hormone||hormon
+horse-drawn||atlı
+horses|horse|atlar
+horse||at
+hoses|hose|hortumlar
+hospitals|hospital|hastaneler
+hospital||hastane
+hosts|host|ev sahipleri; konaklar
+hot-mixing||sıcak karıştırma
+hotels|hotel|oteller
+hotel||otel
+hotter|hot|daha sıcak
+hottest|hot|en sıcak
+hot||sıcak
+hours|hour|saatler
+hour||saat
+housed|house|barındırıldı
+householders|householder|ev sahipleri
+households|household|haneler
+household||hane
+houses|house|evler
+house||ev; barındırmak
+housing|house|konut
+houston||
+houten||
+however||ancak
+how||nasıl
+huge||devasa
+hull||gövde (gemi)
+humans|human|insanlar
+human||insan
+humble||mütevazı, sıradan
+humidity||nem
+humid||nemli
+humour||mizah
+hundreds|hundred|yüzlerce
+hundred||yüz
+hunger||açlık
+hung|hang|asıldı
+hunted|hunt|avlandı
+hunters|hunter|avcılar
+hunting|hunt|avlanma
+hurricane||kasırga
+hurry||acele
+hydraulic||hidrolik
+hydroelectric||hidroelektrik
+hydrographer||hidrograf (deniz haritacısı)
+hydroponics||topraksız tarım
+hypercorrection||aşırı düzeltme
+hyphae|hypha|hifler (mantar iplikleri)
+hypothesise||varsaymak
+hypothesis||hipotez
+i'll||
+iberian||İber
+ibn||
+icebergs|iceberg|buzdağları
+ice||buz
+ideally||ideal olarak
+ideal||ideal
+ideas|idea|fikirler
+idea||fikir
+identical||özdeş
+identification||tanımlama
+identified|identify|belirlendi
+identifies|identify|belirler
+identifying|identify|belirleme
+identify||belirlemek, tanımlamak
+idle||boşta
+if||eğer
+ignored|ignore|görmezden gelindi
+ignores|ignore|görmezden gelir
+ignore||görmezden gelmek
+illegal||yasadışı
+illnesses|illness|hastalıklar
+illness||hastalık
+illuminated|illuminate|aydınlatılmış
+illumination||aydınlatma
+illusion||yanılsama
+illustrates|illustrate|gösterir, örnekler
+illustrating|illustrate|gösteren
+illustration||çizim; örnek
+ill||hasta
+images|image|görüntüler
+image||görüntü
+imaginary||hayali
+imagination||hayal gücü
+imagined|imagine|hayal edildi
+imagine||hayal etmek
+imaging||görüntüleme
+immediately||hemen
+immediate||anında, acil
+immersed|immerse|batırılmış, dalmış
+immigrants|immigrant|göçmenler
+immunity||bağışıklık
+impact||etki
+impeded|impede|engellendi
+imperfections|imperfection|kusurlar
+imperfection||kusur
+imperfect||kusurlu
+imperial||imparatorluk
+impermeable||su geçirmez
+implications|implication|sonuçlar, çıkarımlar
+implying|imply|ima ederek
+impolite||kaba
+importance||önem
+importantly||önemli olarak
+important||önemli
+imported|import|ithal edilmiş
+impossible||imkânsız
+impoverished||yoksullaşmış
+impractical||kullanışsız
+impressions|impression|izlenimler
+impression||izlenim
+impressive||etkileyici
+imprisoned|imprison|hapsedildi
+imprisonment||hapis
+imprison||hapsetmek
+improper||uygunsuz
+improved|improve|gelişmiş, iyileşti
+improvements|improvement|iyileştirmeler
+improvement||gelişme, iyileşme
+improves|improve|geliştirir
+improve||geliştirmek, iyileştirmek
+improving|improve|geliştirme
+improvised|improvise|doğaçlama yapılmış
+impure||saf olmayan
+inaccurate||yanlış, hatalı
+inadequate||yetersiz
+inadvertently||istemeden
+inappropriate||uygunsuz
+incident||olay
+inclination||eğilim
+inclined|incline|eğilimli
+included|include|dahil
+includes|include|içerir
+include||içermek
+including|include|dahil olmak üzere
+income||gelir
+incoming||gelen
+incomplete||eksik
+inconclusive||sonuçsuz
+inconsistency||tutarsızlık
+inconsistent||tutarsız
+inconvenient||elverişsiz
+incorporated|incorporate|dahil edilmiş
+incorrectly||yanlış şekilde
+incorrect||yanlış
+increased|increase|arttı, artmış
+increases|increase|artar; artışlar
+increase||artış; artmak
+increasingly||giderek artan şekilde
+increasing|increase|artan
+incredibly||inanılmaz derecede
+indeed||gerçekten de
+independence||bağımsızlık
+independently||bağımsız olarak
+independent||bağımsız
+index||endeks, dizin
+indiana||
+indian||Hint
+india||Hindistan
+indicated|indicate|gösterdi
+indicate||göstermek, işaret etmek
+indications|indication|belirtiler
+indication||belirti, gösterge
+indicators|indicator|göstergeler
+indigenous||yerli
+indiscriminately||ayrım gözetmeksizin
+individually||tek tek
+individuals|individual|bireyler
+individual||birey; bireysel
+indonesia||Endonezya
+indoors||içeride
+indoor||kapalı alan, iç mekân
+indulgences|indulgence|keyifler, zevkler
+industrial||endüstriyel
+industries|industry|sanayiler
+industry||sanayi, endüstri
+inefficient||verimsiz
+inequality||eşitsizlik
+inevitably||kaçınılmaz olarak
+inexhaustible||tükenmez
+inexpensive||ucuz
+infections|infection|enfeksiyonlar
+infection||enfeksiyon
+infectious||bulaşıcı
+inferior||daha düşük, aşağı
+inferred|infer|çıkarıldı (sonuç)
+inflated|inflate|şişirilmiş
+influenced|influence|etkilendi
+influences|influence|etkiler
+influence||etki; etkilemek
+influential||etkili, nüfuzlu
+information||bilgi
+informative||bilgilendirici
+informed|inform|bilgilendirilmiş
+inform||bilgilendirmek
+infrastructure||altyapı
+ingenuity||yaratıcılık, beceriklilik
+ingredient||malzeme, bileşen
+inhabitants|inhabitant|sakinler
+inherited|inherit|kalıtsal; miras kalmış
+initially||başlangıçta
+initial||ilk, başlangıç
+initiatives|initiative|girişimler
+injuries|injury|yaralanmalar
+ink||mürekkep
+inland||iç kesimde
+inner||iç
+innovation||yenilik
+innovative||yenilikçi
+innumerable||sayısız
+insects|insect|böcekler
+insect||böcek
+inserting|insert|yerleştirme
+inside||içinde
+insight||kavrayış, içgörü
+insincere||samimiyetsiz
+insisted|insist|ısrar etti
+inspired|inspire|ilham aldı
+installations|installation|tesisler
+installation||kurulum
+installed|install|kuruldu
+installing|install|kurma
+install||kurmak
+instance||örnek (for instance: örneğin)
+instantly||anında
+instant||anında
+instead||yerine
+instinct||içgüdü
+institute||enstitü
+institutions|institution|kurumlar
+instructed|instruct|talimat verildi
+instructions|instruction|talimatlar
+instruction||talimat; öğretim
+instruct||talimat vermek
+instrument's|instrument|aletin
+instruments|instrument|aletler
+instrument||alet, enstrüman
+insufficient||yetersiz
+insulated|insulate|yalıtılmış
+insulation||yalıtım
+insulted|insult|hakaret edildi
+insurance||sigorta
+intelligence||zekâ
+intelligent||zeki
+intended|intend|amaçlanan
+intensely||yoğun biçimde
+intense||yoğun
+intensifying|intensify|yoğunlaşan
+intensity||yoğunluk
+intensively||yoğun şekilde
+intensive||yoğun
+interactions|interaction|etkileşimler
+intercepting|intercept|yakalama
+intercepts|intercept|yakalar
+intercept||yakalamak, önünü kesmek
+interested||ilgili, meraklı
+interestingly||ilginç bir şekilde
+interesting||ilginç
+interests|interest|ilgi alanları; çıkarlar
+interest||ilgi; faiz
+interfere||müdahale etmek, engel olmak
+internal||iç
+internationally||uluslararası düzeyde
+international||uluslararası
+internet||internet
+interpretation||yorum
+interpreted|interpret|yorumlandı
+interpreting|interpret|yorumlama
+interpret||yorumlamak
+interrupted|interrupt|kesintiye uğradı
+interrupts|interrupt|keser
+interrupt||kesmek, bölmek
+intervals|interval|aralıklar
+intervene||müdahale etmek
+interviewed|interview|görüşüldü
+interviewers|interviewer|görüşmeciler
+interviewing|interview|görüşme yapma
+interviews|interview|görüşmeler
+into||içine
+introduced|introduce|tanıtıldı, getirildi
+introduce||tanıtmak; başlatmak
+introducing|introduce|tanıtma
+intruders|intruder|davetsiz misafirler
+intrusion||izinsiz giriş
+intrusive||rahatsız edici
+invasive||istilacı
+invented|invent|icat edildi
+inventions|invention|icatlar
+invention||icat
+inventor's|inventor|mucidin
+inventories|inventory|envanterler
+inventors|inventor|mucitler
+inventor||mucit
+inversion||ters dönme, inversiyon
+invested|invest|yatırım yaptı
+investigated|investigate|araştırıldı
+investigate||araştırmak
+investigating|investigate|araştırma
+investigations|investigation|araştırmalar
+investigation||araştırma, soruşturma
+investigative||araştırmacı
+investing|invest|yatırım yapma
+investment||yatırım
+investors|investor|yatırımcılar
+invest||yatırım yapmak
+invisible||görünmez
+invited|invite|davet edildi
+involved|involve|dahil olan, ilgili
+involves|involve|içerir
+involve||içermek, kapsamak
+involving|involve|içeren
+in||içinde, -de
+iran||İran
+ireland||İrlanda
+irene||
+irish-born||İrlanda doğumlu
+ironically||ironik bir şekilde
+iron||demir
+irregularly||düzensiz olarak
+irregular||düzensiz
+irrelevant||ilgisiz
+irresistible||karşı konulmaz
+irrigated|irrigate|sulanan
+irrigation||sulama
+ishikawa's||
+ishikawa||
+islands|island|adalar
+island||ada
+isolated|isolate|izole, yalıtılmış
+isolate||ayırmak, izole etmek
+issued|issue|verildi, çıkarıldı
+issue||sorun, konu
+issuing|issue|verme, çıkarma
+is|be|-dir
+italian||İtalyan
+italy||İtalya
+items|item|öğeler
+item||öğe, madde
+itself||kendisi
+its||onun
+it||o
+ivy||sarmaşık
+iyengar||
+jaak||
+jackson||
+james||
+jam||reçel; sıkışıklık
+janet||
+janine||
+jannine||
+january||ocak
+jan||
+japan's|japan|Japonya'nın
+japan||Japonya
+jar||kavanoz
+jason||
+jeffrey||
+jenny||
+jersey||
+jet||jet; fışkırma
+jeweller||kuyumcu
+jobs|job|işler
+job||iş
+johannes||
+john||
+joined-up||bitişik (el yazısı)
+joined|join|katıldı; birleştirildi
+join||katılmak; birleştirmek
+jokes|joke|şakalar
+joke||şaka
+jonas||
+jonathan||
+joseph||
+joshua||
+journalists|journalist|gazeteciler
+journalist||gazeteci
+journals|journal|dergiler
+journal||dergi
+journey||yolculuk
+judged|judge|değerlendirildi
+judgements|judgement|yargılar
+judgement||yargı
+judge||yargılamak; hakem
+judging|judge|değerlendirme
+juggling|juggle|hokkabazlık
+juice||meyve suyu
+june||haziran
+justifies|justify|haklı çıkarır
+justify||haklı çıkarmak
+justine||
+justin||
+just||sadece; tam
+kapur||
+karin||
+karl||
+karst||
+kashmir||
+keepers|keeper|bekçiler, bakıcılar
+keeping|keep|tutma
+keeps|keep|tutar
+keep||tutmak, saklamak
+kemp||
+kept|keep|tuttu, tutulmuş
+kew||
+keyboards|keyboard|klavyeler
+keyboard||klavye
+key||anahtar; temel
+kg||kg
+killed|kill|öldürüldü
+killers|killer|katiller
+killer||katil
+killing|kill|öldürme
+kills|kill|öldürür
+kill||öldürmek
+kiln||fırın (seramik)
+kilograms|kilogram|kilogram
+kilogram||kilogram
+kilometres|kilometre|kilometre
+kilometre||kilometre
+kinds|kind|türler
+kind||tür
+kingdom||krallık
+king||kral
+kitchens|kitchen|mutfaklar
+kitchen||mutfak
+knew|know|biliyordu
+knives|knife|bıçaklar
+knots|knot|düğümler
+knowing|know|bilme
+knowledge||bilgi
+known|know|bilinen
+knows|know|bilir
+know||bilmek
+kong||
+krarup||
+kuznets||
+labelled|label|etiketlenmiş
+label||etiket
+laboratories|laboratory|laboratuvarlar
+laboratory||laboratuvar
+laborious||zahmetli
+labour-intensive||emek yoğun
+labourer's|labourer|işçinin
+labourers|labourer|işçiler
+labour||emek, iş gücü
+lacked|lack|yoksundu
+lacking|lack|eksik
+lack||eksiklik; yoksun olmak
+lacquer||vernik
+laennec||
+lag||gecikme
+laid|lay|döşendi, koyuldu
+lakes|lake|göller
+lamps|lamp|lambalar
+lamp||lamba
+landmarks|landmark|simge yapılar
+landowners|landowner|arazi sahipleri
+landowner||arazi sahibi
+landscapes|landscape|manzaralar
+landscape||manzara, peyzaj
+landslides|landslide|heyelanlar
+land||kara, arazi
+languages|language|diller
+language||dil
+lanka||
+lapse||kayma, aksama
+laptops|laptop|dizüstü bilgisayarlar
+laptop||dizüstü bilgisayar
+large-scale||büyük ölçekli
+largely||büyük ölçüde
+larger|large|daha büyük
+largest|large|en büyük
+large||büyük
+larson||
+larvae|larva|larvalar
+larva||larva
+lasaleta's||
+lasaleta||
+lasted|last|sürdü
+lasting|last|kalıcı
+last||son; sürmek
+later|late|daha sonra
+latex||lateks
+late||geç
+latin||Latince
+laufmaschine||
+laughed|laugh|güldü
+laughing|laugh|gülme
+laughs|laugh|güler; kahkahalar
+laughter||kahkaha
+laugh||gülmek
+launched|launch|başlatıldı
+launch||başlatmak, piyasaya sürmek
+lawnmower||çim biçme makinesi
+lawns|lawn|çim alanlar
+lawn||çim alan
+law||yasa
+layers|layer|katmanlar
+layer||katman
+laying|lay|döşeme; yumurtlama
+layout||düzen, yerleşim
+lay||koymak, yumurtlamak; yattı
+laziness||tembellik
+la||
+leaders|leader|liderler
+leading|lead|önde gelen; yol açan
+leads|lead|yol açar
+lead||yol açmak, yönetmek; kurşun
+leafy||yapraklı
+leaks|leak|sızıntılar
+leak||sızıntı
+learned|learn|öğrendi
+learners|learner|öğrenenler
+learner||öğrenen
+learning|learn|öğrenme
+learnt|learn|öğrendi
+learn||öğrenmek
+least||en az
+leather||deri
+leaves|leaf|yapraklar; ayrılır
+leave||bırakmak, ayrılmak
+leaving|leave|ayrılma
+lebanon||
+lectures|lecture|dersler
+lecture||ders, konferans
+leds||
+led|lead|yol açtı; yönetti
+lee||
+leftover||artık
+left|leave|ayrıldı; sol; kalan
+legally||yasal olarak
+legal||yasal
+legislation||mevzuat
+legs|leg|bacaklar
+lengths|length|uzunluklar
+length||uzunluk
+leningrad||
+lenses|lens|mercekler
+lens||mercek
+leo||
+lepper||
+lera||
+lessons|lesson|dersler
+lesson||ders
+less||daha az
+letters|letter|harfler
+letter||mektup; harf
+letting|let|izin verme
+lettuce||marul
+let||izin vermek
+levels|level|seviyeler
+level||seviye
+lever||kaldıraç, kol
+levinson||
+liability||sorumluluk; yük
+licence||lisans, ruhsat
+licensed|license|ruhsatlı
+lid||kapak
+lie-ins|lie-in|geç kalkma
+lies|lie|yatar, yer alır
+lie||yalan; uzanmak
+lifelong||ömür boyu
+lifetime||ömür
+life||yaşam
+lifted|lift|kaldırıldı
+lifting|lift|kaldırma
+lifts|lift|asansörler; kaldırır
+lift||kaldırmak; asansör
+light-sensitive||ışığa duyarlı
+lighter|light|daha hafif; daha açık
+lighthouses|lighthouse|deniz fenerleri
+lighthouse||deniz feneri
+lighting|light|aydınlatma
+lightness||hafiflik
+lights|light|ışıklar
+lightweight||hafif
+light||ışık
+likeability||sevimlilik
+likelihood||olasılık
+likely||muhtemel
+likes|like|sever
+like||gibi
+limestone||kireçtaşı
+lime||kireç; misket limonu
+limitations|limitation|sınırlamalar
+limitation||sınırlama
+limited|limit|sınırlı
+limits|limit|sınırlar
+limit||sınır; sınırlamak
+lindqvist's||
+lindqvist||
+lindt's||
+lindt||
+lines|line|çizgiler, hatlar
+line||çizgi, hat
+linguists|linguist|dilbilimciler
+linguist||dilbilimci
+linked|link|bağlantılı
+linking|link|bağlama
+links|link|bağlantılar
+link||bağlantı; bağlamak
+lions|lion|aslanlar
+liquids|liquid|sıvılar
+liquid||sıvı
+listened|listen|dinledi
+listeners|listener|dinleyiciler
+listening|listen|dinleme
+listen||dinlemek
+list||liste
+literacy||okuryazarlık
+literally||kelimenin tam anlamıyla
+literature||literatür, edebiyat
+litres|litre|litre
+little||az, çok az
+littmann||
+lit|light|aydınlatılmış
+lived|live|yaşadı
+livelihood||geçim kaynağı
+livestock||çiftlik hayvanları
+lives|life|hayatlar; yaşar
+live||yaşamak
+living|live|yaşayan; geçim
+loaded|load|yüklü
+loading|load|yükleme
+loads|load|yükler
+loaf||somun
+locally||yerel olarak
+local||yerel
+located|locate|bulunan, yer alan
+locate||yerini bulmak
+locations|location|konumlar
+location||konum
+locked|lock|kilitli
+lock||kilit; kilitlemek
+lodges|lodge|kunduz yuvaları
+lodge||kunduz yuvası; kulübe
+logbooks|logbook|seyir defterleri
+loggers|logger|ağaç kesiciler
+logs|log|kütükler
+log||seyir defteri; kayıt
+london's||
+london||
+loneliness||yalnızlık
+lonely||yalnız
+long-closed||uzun süredir kapalı
+long-handled||uzun saplı
+long-lasting||uzun ömürlü
+long-running||uzun soluklu
+long-sighted||hipermetrop
+long-standing||köklü, uzun süredir var olan
+long-term||uzun vadeli
+longer-lasting||daha uzun ömürlü
+longer|long|daha uzun
+longest|long|en uzun
+longevity||uzun ömür
+long||uzun
+looked|look|baktı
+looking|look|bakma
+looks|look|bakar; görünür
+look||bakmak; görünüş
+looped|loop|halkalı, döngülü
+loops|loop|döngüler, halkalar
+loose||gevşek, dökme
+lorenz's||
+lorenz||
+lorries|lorry|kamyonlar
+lorry||kamyon
+loses|lose|kaybeder
+lose||kaybetmek
+losing|lose|kaybetme
+losses|loss|kayıplar
+loss||kayıp
+lost|lose|kaybetti; kayıp
+los||
+lot||çok (a lot of); parsel
+louder|loud|daha yüksek sesli
+loudly||yüksek sesle
+loudspeakers|loudspeaker|hoparlörler
+loud||yüksek sesli
+louisa||
+louis||
+loved|love|sevildi
+low-growing||yere yakın büyüyen
+low-income||düşük gelirli
+low-lying||alçak (arazi)
+low-pitched||pes, kalın sesli
+lower-grade||düşük kaliteli
+lowered|lower|düşürüldü
+lower|low|daha düşük
+lowest|low|en düşük
+lowland||ova
+low||düşük, alçak
+luggage||bagaj
+lumps|lump|topaklar
+lune||ay biçimli kesit
+lungs|lung|akciğerler
+luxury||lüks
+lynx||vaşak
+machinery||makineler
+machines|machine|makineler
+machine||makine
+macintosh's||
+macintosh||
+macnamara's||
+macnamara||
+made|make|yaptı; yapılmış
+mafias|mafia|mafyalar
+magnificent||muhteşem
+magnified|magnify|büyütülmüş
+maguire||
+mail||posta
+maine||
+mainland||anakara
+mainly||çoğunlukla
+maintained|maintain|korundu; ileri sürdü
+maintaining|maintain|sürdürme
+maintain||korumak, sürdürmek
+maintenance||bakım
+main||ana
+maister's||
+maister||
+majority||çoğunluk
+major||büyük, önemli
+maker||üretici
+makes|make|yapar
+make||yapmak
+making|make|yapma
+malaya||
+malcolm||
+malcom||
+males|male|erkekler
+male||erkek
+mallard||yeşilbaş ördek
+malotki's||
+malotki||
+mammals|mammal|memeliler
+man's|man|adamın
+manageable||yönetilebilir
+managed|manage|başardı; yönetildi
+management||yönetim
+managers|manager|yöneticiler
+manage||yönetmek, başarmak
+managing|manage|yönetme
+manaus||
+mandarin||Mandarin Çincesi
+manners|manner|görgü kuralları
+manner||tarz, biçim
+mannheim||
+manufactured|manufacture|üretildi
+manufacturers|manufacturer|üreticiler
+manufacturer||üretici
+manufactures|manufacture|üretir
+manufacture||üretmek; üretim
+manufacturing|manufacture|üretim
+manuscripts|manuscript|el yazmaları
+manu||
+many||çok
+man||adam
+mapped|map|haritalandı
+mapping|map|haritalama
+maps|map|haritalar
+map||harita
+marie||
+marine||deniz
+maritime||denizcilik
+marked|mark|belirgin; işaretlendi
+marketed|market|pazarlandı
+marketing||pazarlama
+markets|market|pazarlar
+market||pazar
+marking|mark|not verme; işaretleme
+marks|mark|izler; notlar
+mark||işaret; not
+mars||Mars
+martinique||
+martin||
+mary||
+mason||taş ustası
+mass-produce||seri üretmek
+massachusetts||
+massive||devasa
+massy||
+mass||kütle; kitle
+masters|master|ustalar
+master||usta; ustalaşmak
+masts|mast|direkler
+matching|match|eşleştirme
+match||eşleşmek; maç
+materials|material|malzemeler
+material||malzeme
+mathematical||matematiksel
+mathematician||matematikçi
+mathematics||matematik
+mattered|matter|önemliydi
+matters|matter|önemlidir
+matter||önemli olmak; madde; konu
+mature||olgun
+maximisers|maximiser|en iyisini arayanlar
+maximise||en üst düzeye çıkarmak
+maximum||en fazla
+maya||
+may||-ebilir
+mclean's||
+mclean||
+meadows|meadow|çayırlar
+meadow||çayır
+meal||öğün, yemek
+meaningful||anlamlı
+meaningless||anlamsız
+meaning||anlam
+means|mean|anlamına gelir
+meant|mean|anlamına geldi; amaçlandı
+meanwhile||bu arada
+mean||anlamına gelmek; ortalama
+measurable||ölçülebilir
+measured|measure|ölçüldü
+measurements|measurement|ölçümler
+measurement||ölçüm
+measures|measure|önlemler; ölçer
+measure||ölçmek; önlem
+measuring|measure|ölçme
+meat||et
+mechanical||mekanik
+mechanics||mekanik
+mechanic||tamirci
+mechanised|mechanise|makineleşmiş
+mechanisms|mechanism|mekanizmalar
+mechanism||mekanizma
+media||medya
+medical||tıbbi
+medicine||ilaç; tıp
+medieval||ortaçağ
+mediterranean||Akdeniz
+medium||orta; ortam
+meetings|meeting|toplantılar
+meeting|meet|toplantı
+meets|meet|karşılar
+meet||karşılamak, buluşmak
+mekong||
+melatonin||melatonin
+melted|melt|erimiş
+melting|melt|erime
+melt||erimek
+members|member|üyeler
+memories|memory|anılar
+memorise||ezberlemek
+memory-removal||anı silme
+memory||hafıza; anı
+mental||zihinsel
+mentioned|mention|bahsedildi
+mentions|mention|bahseder
+mention||bahsetmek
+menus|menu|menüler
+men|man|erkekler
+merchandise||ticari mal
+merchants|merchant|tüccarlar
+merchant||tüccar
+mercury||cıva
+merely||yalnızca
+mesh||ağ, file
+mesoamerica||
+messages|message|mesajlar
+message||mesaj
+messaging|message|mesajlaşma
+metal||metal
+metcalfe||
+meteorologists|meteorologist|meteorologlar
+meteorologist||meteorolog
+methodological||yöntemsel
+methods|method|yöntemler
+method||yöntem
+meticulous||titiz
+metres|metre|metre
+metre||metre
+metropolitan||büyükşehir
+met|meet|tanıştı; karşıladı
+mexico||Meksika
+meyer||
+me||beni, bana
+miasma||kötü hava (hastalık yaydığı sanılan)
+micro-organisms|micro-organism|mikroorganizmalar
+microfragmentation||mikro parçalama
+microgreens|microgreen|mikro filizler
+microorganisms|microorganism|mikroorganizmalar
+microphones|microphone|mikrofonlar
+microphone||mikrofon
+microscope||mikroskop
+microscopic||mikroskobik
+mid-thirties||otuzların ortası
+midday||öğle
+middle-class||orta sınıf
+middle||orta
+midnight||gece yarısı
+mid||orta
+might|may|-ebilir
+migrate||göç etmek
+migrating|migrate|göç eden
+migration||göç
+mild||ılıman, hafif
+miles|mile|mil
+military||askeri
+milky||sütlü
+milk||süt
+millennia|millennium|binyıllar
+millimetres|millimetre|milimetre
+millions|million|milyonlarca
+million||milyon
+mills|mill|değirmenler; fabrikalar
+mindset||zihniyet
+minds|mind|zihinler
+mind||zihin
+minerals|mineral|mineraller
+mineral||mineral
+miners|miner|madenciler
+mines|mine|madenler
+mine||maden; benimki
+miniature||minyatür
+mining|mine|madencilik
+minnesota||
+minority||azınlık
+minor||küçük, önemsiz
+minus||eksi
+minutes|minute|dakikalar
+minute||dakika; çok küçük
+mirrors|mirror|aynalar
+misguided||yanlış yönlendirilmiş
+misjudgement||yanlış değerlendirme
+misleadingly||yanıltıcı biçimde
+misleading||yanıltıcı
+mismanagement||kötü yönetim
+missed|miss|kaçırdı
+missing|miss|eksik, kayıp
+miss||kaçırmak; özlemek
+mistaken|mistake|yanılmış, yanlış
+mistakes|mistake|hatalar
+mistake||hata
+misty||puslu
+mist||pus, sis
+misunderstanding||yanlış anlama
+mixed|mix|karışık
+mixing|mix|karıştırma
+mixtures|mixture|karışımlar
+mixture||karışım
+mobile||mobil, hareketli
+mocked|mock|alay edildi
+modelled|model|modellenmiş
+models|model|modeller
+model||model
+moderate||ılımlı, orta
+modern||modern
+modest||mütevazı
+modules|module|modüller
+moisture||nem
+moments|moment|anlar
+moment||an
+monasteries|monastery|manastırlar
+money||para
+mongolia||Moğolistan
+monitored|monitor|izlendi
+monitoring|monitor|izleme
+monitor||izlemek
+monkeys|monkey|maymunlar
+monk||keşiş
+monotonous||tekdüze
+monthly||aylık
+months|month|aylar
+month||ay
+mood||ruh hali
+moon||ay (gök cismi)
+moreover||ayrıca
+more||daha fazla
+mornings|morning|sabahlar
+morning||sabah
+morocco||Fas
+mostly||çoğunlukla
+most||en; çoğu
+mother||anne
+moths|moth|güveler
+motion||hareket
+motivated|motivate|motive olmuş
+motivation||motivasyon
+motive||güdü, neden
+motorists|motorist|sürücüler
+motors|motor|motorlar
+motorway||otoyol
+motor||motor
+moulds|mould|küfler; kalıplar
+mouldy||küflü
+mountains|mountain|dağlar
+mountain||dağ
+mounted|mount|monte edilmiş
+mount||monte etmek; dağ
+mouth||ağız
+moved|move|taşındı, hareket etti
+movements|movement|hareketler
+movement||hareket
+moves|move|hareket eder
+move||hareket etmek; taşınmak
+moving|move|hareket eden
+mowers|mower|çim biçme makineleri
+mowing|mow|çim biçme
+mow||biçmek (çim)
+much||çok
+mud||çamur
+mueller||
+muffled|muffle|boğuk
+multibeam||çok ışınlı
+multiple||çoklu
+multiply||çoğalmak, çarpmak
+multitaskers|multitasker|aynı anda çok iş yapanlar
+multitasking||çoklu görev
+multitask||aynı anda birden çok iş yapmak
+munich||
+murders|murder|cinayetler
+muscles|muscle|kaslar
+museums|museum|müzeler
+museum||müze
+mushrooms|mushroom|mantarlar
+musicians|musician|müzisyenler
+music||müzik
+musty||küf kokulu
+must||zorunda olmak, -meli
+mycelium||miselyum
+mycorrhizas|mycorrhiza|mikorizalar
+mystery||gizem
+myth||efsane, yanlış inanış
+my||benim
+nalini||
+named|name|adlandırılmış
+name||isim
+namib||
+naples||
+narrative||anlatı
+narrower|narrow|daha dar
+narrowing|narrow|daralma
+narrow||dar
+nass||
+nathaniel||
+nation's|nation|ulusun
+national||ulusal
+nations|nation|uluslar
+nation||ulus
+native||yerli, doğal
+naturalists|naturalist|doğa bilimciler
+naturalist||doğa bilimci
+naturally||doğal olarak
+natural||doğal
+nature||doğa
+naval||deniz kuvvetleri
+navigate||yön bulmak
+navigation||seyrüsefer, yön bulma
+navigators|navigator|denizciler
+navigator||denizci, rota bulucu
+navy's|navy|donanmanın
+navy||donanma
+nb||not (dikkat)
+nearby||yakında
+nearest|near|en yakın
+nearly||neredeyse
+near||yakın
+neatness||düzenlilik
+neat||düzenli
+necessarily||mutlaka
+necessary||gerekli
+necker||
+necks|neck|boyunlar
+neck||boyun
+nectar||nektar
+needed|need|gerekli
+needing|need|ihtiyaç duyan
+needs|need|ihtiyaçlar
+need||ihtiyaç; ihtiyaç duymak
+negative||olumsuz
+neglected|neglect|ihmal edilmiş
+neglect||ihmal
+negligible||önemsiz
+negotiating|negotiate|müzakere etme
+negotiations|negotiation|müzakereler
+neighbour's|neighbour|komşunun
+neighbourhoods|neighbourhood|mahalleler
+neighbourhood||mahalle
+neighbouring||komşu
+neighbours|neighbour|komşular
+neighbour||komşu
+neither||hiçbiri
+nervous||gergin
+nesting|nest|yuva yapma
+nestl||
+nests|nest|yuvalar
+nest||yuva
+netherlands||Hollanda
+nets|net|ağlar
+netting||ağ, file
+networks|network|ağlar
+network||ağ
+net||ağ; net
+neuroscientist||sinirbilimci
+nevertheless||yine de
+never||asla
+newark||
+newcomers|newcomer|yeni gelenler
+newer|new|daha yeni
+newly||yeni
+newspapers|newspaper|gazeteler
+newspaper||gazete
+new||yeni
+next||sonraki
+nicknamed|nickname|lakaplı
+nicolas-jacques||
+nicolas||
+night-flying||gece uçan
+night-time||gece vakti
+nights|night|geceler
+night||gece
+nikolai||
+nineteenth-century||19. yüzyıl
+nineteenth||on dokuzuncu
+nineteen||on dokuz
+ninety-nine||doksan dokuz
+ninety-seven||doksan yedi
+ninety||doksan
+nine||dokuz
+nitrogen||azot
+nobles|noble|soylular
+nobody||hiç kimse
+noise||gürültü
+noisy||gürültülü
+non-existent||var olmayan
+non-scientific||bilimsel olmayan
+nonetheless||yine de
+none||hiçbiri
+normally||normalde
+normal||normal
+normandy||
+norms|norm|normlar
+north-eastern||kuzeydoğu
+north-western||kuzeybatı
+northern||kuzey
+northwards||kuzeye doğru
+north||kuzey
+norway||Norveç
+norwegian||Norveçli
+nor||ne de
+noses|nose|burunlar
+nose||burun
+nostalgia's|nostalgia|nostaljinin
+nostalgia||nostalji
+nostalgic||nostaljik
+notable||dikkate değer
+notably||özellikle
+note-takers|note-taker|not alanlar
+note-taking||not alma
+noted|note|belirtti
+notes|note|notlar
+note||not; dikkat etmek
+nothing||hiçbir şey
+noticeable||fark edilir
+noticeably||belirgin biçimde
+noticed|notice|fark etti
+notices|notice|fark eder
+notice||fark etmek
+noticing|notice|fark etme
+notifications|notification|bildirimler
+noting|note|belirterek
+notoriously||kötü şöhretiyle
+not||değil
+nought||sıfır
+nourishment||besin
+novel||yeni, özgün; roman
+nowhere||hiçbir yerde
+now||şimdi
+no||hayır; hiç
+nuanced||ince ayrıntılı
+nucleus||çekirdek
+numbers|number|sayılar
+number||sayı
+numerical||sayısal
+numerous||çok sayıda
+nuremberg||
+nurseries|nursery|fidanlıklar; kreşler
+nutrient-rich||besin açısından zengin
+nutrients|nutrient|besinler
+nutritional||besinsel
+nylon||naylon
+oak||meşe
+objections|objection|itirazlar
+objection||itiraz
+objectively||nesnel olarak
+objective||nesnel; amaç
+objects|object|nesneler
+object||nesne
+obligatory||zorunlu
+obliged|oblige|zorunda
+observations|observation|gözlemler
+observation||gözlem
+observatories|observatory|gözlemevleri
+observed|observe|gözlemlendi
+observers|observer|gözlemciler
+observer||gözlemci
+observe||gözlemlemek
+obsolete||modası geçmiş
+obstacles|obstacle|engeller
+obstacle||engel
+obstinate||inatçı
+obtained|obtain|elde edildi
+obtains|obtain|elde eder
+obtain||elde etmek
+obvious||açık, belli
+occasionally||ara sıra
+occasional||ara sıra olan
+occasions|occasion|durumlar
+occasion||durum, fırsat
+occupants|occupant|oturanlar
+occupations|occupation|meslekler
+occupation||meslek
+occupied|occupy|dolu, işgal edilmiş
+occupy||kaplamak, işgal etmek
+occurred|occur|meydana geldi
+occurs|occur|meydana gelir
+occur||meydana gelmek
+oceans|ocean|okyanuslar
+ocean||okyanus
+offered|offer|sundu
+offering|offer|sunma
+offers|offer|sunar
+offer||sunmak; teklif
+office's|office|dairenin
+officers|officer|memurlar, subaylar
+officer||memur, subay
+offices|office|ofisler
+office||ofis; büro
+officially||resmi olarak
+officials|official|yetkililer
+official||resmi; yetkili
+offshore||açık deniz
+offspring||yavru
+off||uzağa; kapalı
+often||sık sık
+of||-nin
+oiled|oil|yağlanmış
+oily||yağlı
+oil||yağ, petrol
+okafor||
+old-fashioned||eski moda
+older|old|daha eski, daha yaşlı
+oldest|old|en eski
+old||eski, yaşlı
+olmecs||
+once||bir kez; bir zamanlar
+one's|one|kişinin
+one-to-one||bire bir
+ones|one|olanlar
+one||bir
+online||çevrimiçi
+only||sadece
+onset||başlangıç
+onto||üzerine
+onwards||itibaren
+on||üzerinde
+open-plan||açık ofis düzeni
+opened|open|açıldı
+opener||açacak
+opening|open|açılış
+openly||açıkça
+open||açık; açmak
+operated|operate|işletildi
+operates|operate|çalışır
+operate||çalışmak, işletmek
+operating|operate|çalışan, işletme
+operation||işlem, operasyon
+operators|operator|operatörler
+operator||operatör
+opera||opera
+ophir||
+ophthalmologist||göz doktoru
+opinions|opinion|görüşler
+opinion||görüş
+oppenheimer's||
+oppenheimer||
+opponents|opponent|karşıtlar
+opportunity||fırsat
+opposed|oppose|karşı
+oppose||karşı çıkmak
+opposite||zıt; karşısında
+opposition||muhalefet
+optician||gözlükçü
+optics||optik
+optimistic||iyimser
+optional||isteğe bağlı
+options|option|seçenekler
+option||seçenek
+orange||turuncu; portakal
+orangutans|orangutan|orangutanlar
+orchards|orchard|meyve bahçeleri
+ordered|order|sıralı; sipariş etti
+orders|order|emirler; siparişler
+order||sıra; düzen; sipariş (in order to: -mek için)
+ordinary||sıradan
+organisations|organisation|kuruluşlar
+organisation||kuruluş
+organised|organise|düzenli; düzenlendi
+organisers|organiser|düzenleyiciler
+organise||düzenlemek
+organising|organise|düzenleme
+organisms|organism|organizmalar
+organization||kuruluş
+organs|organ|organlar
+oriental's||
+oriental||
+orientation||yönelim
+originally||başlangıçta
+original||orijinal, asıl
+originated|originate|kaynaklandı
+originates|originate|kaynaklanır
+originate||kaynaklanmak
+origins|origin|kökenler
+origin||köken
+ornithologist||kuş bilimci
+or||veya
+oskar||
+osten||
+other's|other|birbirinin
+others|other|diğerleri
+otherwise||aksi halde
+other||diğer
+otis's||
+otis||
+otters|otter|su samurları
+ounce||ons
+ourselves||kendimiz
+our||bizim
+outbreaks|outbreak|salgınlar
+outbreak||salgın
+outcomes|outcome|sonuçlar
+outcome||sonuç
+outdated||modası geçmiş
+outdoors||dışarıda
+outdoor||açık hava
+outer||dış
+outliers||
+outlived|outlive|daha uzun yaşadı
+outnumbered|outnumber|sayıca geride kaldı
+outnumbers|outnumber|sayıca üstündür
+outperform||daha iyi performans göstermek
+output||çıktı, üretim
+outset||başlangıç
+outside||dışarıda
+outwards||dışa doğru
+out||dışarı
+overall||genel
+overcome||üstesinden gelmek
+overeating||aşırı yeme
+overestimate||abartmak, fazla tahmin etmek
+overfishing||aşırı avlanma
+overflowed|overflow|taştı
+overflows|overflow|taşar
+overheard|overhear|kulak misafiri oldu
+overhearing|overhear|kulak misafiri olma
+overload||aşırı yük
+overlooked|overlook|gözden kaçırılmış
+overlooking|overlook|-e bakan
+overlook||gözden kaçırmak; tepeden bakmak
+overly||aşırı derecede
+overnight||bir gecede
+override||geçersiz kılmak
+overshadowed|overshadow|gölgede kaldı
+overstated|overstate|abartılmış
+overstate||abartmak
+overtaken|overtake|geçilmiş
+overweight||kilolu
+overwhelmed|overwhelm|bunalmış
+overwhelming||ezici
+over||üzerinde; boyunca; fazla
+owed|owe|borçlu olunan
+owes|owe|borçludur
+owned|own|sahip olunan
+ownership||sahiplik
+owners|owner|sahipler
+owner||sahip
+owns|own|sahiptir
+own||kendi
+ox-weighing||öküz tartma
+oxford||
+oxygen||oksijen
+ox||öküz
+ozone||ozon
+pacific||Pasifik
+packed|pack|paketlenmiş; dolu
+packets|packet|paketler
+pads|pad|pedler
+paella||paella
+pages|page|sayfalar
+page||sayfa
+paid|pay|ödedi
+painful||acı verici
+painkillers|painkiller|ağrı kesiciler
+painstakingly||titizlikle
+painstaking||titiz, özenli
+painted|paint|boyanmış
+painting|paint|tablo; boyama
+paints|paint|boyalar
+paint||boya
+pain||ağrı
+pairs|pair|çiftler
+pair||çift
+palace||saray
+pale||soluk
+pamphlet||broşür
+pam||
+panels|panel|paneller
+panel||panel
+panksepp's||
+panksepp||
+pantheon||
+panting|pant|soluk soluğa
+paper||kâğıt
+papyrus||papirüs
+paradox||çelişki
+paragon||
+paragraphs|paragraph|paragraflar
+paragraph||paragraf
+parallel||paralel
+paralysed|paralyse|felç olmuş
+parasites|parasite|parazitler
+parasols|parasol|güneş şemsiyeleri
+parasol||güneş şemsiyesi
+parents|parent|ebeveynler
+parent||ebeveyn
+paris||
+parked|park|park edilmiş
+parks|park|parklar
+parliament||parlamento
+parrot||papağan
+part-time||yarı zamanlı
+partial||kısmi
+participants|participant|katılımcılar
+participated|participate|katıldı
+participation||katılım
+particles|particle|parçacıklar
+particularly||özellikle
+particular||belirli, özel
+partly||kısmen
+partnerships|partnership|ortaklıklar
+partnership||ortaklık
+partners|partner|ortaklar
+partner||ortak
+parts|part|parçalar
+part||parça, bölüm
+passage||metin, okuma parçası
+passed|pass|geçti
+passengers|passenger|yolcular
+passenger||yolcu
+passers-by|passer-by|yoldan geçenler
+passes|pass|geçer
+passing|pass|geçen
+passionately||tutkuyla
+pass||geçmek
+pasteur||
+paste||macun
+past||geçmiş
+patches|patch|parçalar, lekeler
+patchwork||yama işi, parçalı yapı
+patented|patent|patentli
+patent||patent
+pathogens|pathogen|hastalık yapıcılar
+patient's|patient|hastanın
+patients|patient|hastalar
+patient||hasta; sabırlı
+patrick||
+patterns|pattern|örüntüler
+pattern||desen, örüntü
+paul||
+pavements|pavement|kaldırımlar
+pavement||kaldırım
+payments|payment|ödemeler
+payment||ödeme
+pays|pay|öder
+pay||ödemek
+peak||zirve
+pedals|pedal|pedallar
+pedestrians|pedestrian|yayalar
+pelts|pelt|post, kürk
+penalised|penalise|cezalandırıldı
+pencils|pencil|kurşun kalemler
+pencil||kurşun kalem
+penny-farthing||büyük tekerlekli eski bisiklet
+penny||peni
+pensions|pension|emekli maaşları
+pension||emekli maaşı
+pens|pen|kalemler
+pen||kalem
+people's|people|insanların
+peoples|people|halklar
+people||insanlar
+pepperberg||
+perceived|perceive|algılanan
+perceive||algılamak
+percentage||yüzde
+percussion||vurmalı çalgılar; vurma
+perfecting|perfect|mükemmelleştirme
+perfectly||mükemmel şekilde
+performance||performans
+performed|perform|yapıldı
+performer's|performer|sanatçının
+performers|performer|sanatçılar
+performing|perform|gerçekleştirme
+performs|perform|yapar
+perform||yapmak, gerçekleştirmek
+perfume||parfüm
+perhaps||belki
+periods|period|dönemler
+period||dönem
+permafrost||donmuş toprak
+permanently||kalıcı olarak
+permanent||kalıcı
+permission||izin
+permitted|permit|izin verilen
+perplexing||kafa karıştırıcı
+persevered|persevere|azimle devam etti
+persian||Fars, Pers
+persia||İran (Pers)
+persisted|persist|sürdü
+persistently||ısrarla
+persistent||kalıcı, ısrarlı
+persists|persist|sürer
+persist||sürmek, ısrar etmek
+person's|person|kişinin
+personality||kişilik
+personal||kişisel
+person||kişi
+perspective||bakış açısı
+persuaded|persuade|ikna edildi
+persuasive||ikna edici
+per||başına
+pesticides|pesticide|tarım ilaçları
+pests|pest|zararlılar
+pest||zararlı (böcek)
+peter||
+petrol-powered||benzinli
+pfungst||
+pharos||
+phenomenon||olgu
+philanthropist||hayırsever
+philip||
+philosopher||filozof
+phones|phone|telefonlar
+phone||telefon
+phosphorus||fosfor
+photographs|photograph|fotoğraflar
+photograph||fotoğraf
+photosynthesis||fotosentez
+phrases|phrase|ifadeler, öbekler
+phrase||ifade, söz öbeği
+physically||fiziksel olarak
+physical||fiziksel
+physicians|physician|hekimler
+physician||hekim
+physicist||fizikçi
+picked|pick|toplandı, seçildi
+picking|pick|toplama
+picnics|picnic|piknikler
+picrocrocin||pikrokrosin (safranın acı maddesi)
+picture||resim
+pieces|piece|parçalar
+piece||parça
+pillar||sütun
+pilots|pilot|pilotlar
+pioneer||öncü
+piped|pipe|boruyla taşınan
+pipes|pipe|borular
+pipe||boru
+pirah||
+pisa||
+piston||piston
+placed|place|yerleştirildi
+places|place|yerler
+place||yer
+placing|place|yerleştirme
+planet||gezegen
+planks|plank|kalaslar
+planned|plan|planlandı
+planners|planner|planlamacılar
+planning|plan|planlama
+plans|plan|planlar
+plant's|plant|bitkinin
+plantations|plantation|plantasyonlar
+plantation||plantasyon
+planted|plant|dikildi
+planting|plant|dikim
+plantlife||
+plants|plant|bitkiler
+plant||bitki; tesis; dikmek
+plan||plan
+plastic||plastik
+plate||plaka; tabak
+platform||platform
+plausible||makul
+played|play|oynadı
+player's|player|oyuncunun
+players|player|oyuncular
+playing|play|oynama
+plays|play|oynar
+play||oynamak; oyun
+pleasantly||hoş bir şekilde
+pleasant||hoş
+pleasures|pleasure|zevkler
+pleasure||zevk
+ploughing|plough|toprağı sürme
+plumbago||grafit
+plymouth||
+pneumatic||havalı
+pockets|pocket|cepler
+pocket||cep
+podcasts|podcast|podcastler
+pods|pod|kabuklar
+pod||kabuk, bakla
+poets|poet|şairler
+pointed|point|sivri; işaret etti
+pointless||anlamsız
+points|point|noktalar
+point||nokta
+poisoning|poison|zehirlenme
+poisonous||zehirli
+pole||kutup
+policies|policy|politikalar
+policymakers|policymaker|politika yapıcılar
+policy||politika
+polished|polish|cilalı
+political||siyasi
+politicians|politician|politikacılar
+politics||siyaset
+pollen||polen
+pollination||tozlaşma
+pollinators|pollinator|tozlayıcılar
+polls|poll|anketler
+pollutants|pollutant|kirleticiler
+pollutant||kirletici
+polluted|pollute|kirli
+pollute||kirletmek
+pollution||kirlilik
+polyps|polyp|polipler
+ponds|pond|göletler
+pond||gölet
+pools|pool|havuzlar, su birikintileri
+poor-quality||düşük kaliteli
+poorer|poor|daha fakir
+poorest|poor|en fakir
+poorly||kötü şekilde
+poor||fakir; kötü
+pope||papa
+popularised|popularise|yaygınlaştırdı
+popularise||yaygınlaştırmak
+popularity||popülerlik
+popular||popüler
+populations|population|popülasyonlar
+population||nüfus
+pores|pore|gözenekler
+portable||taşınabilir
+porter||
+portland||
+portrait||portre
+portrayed|portray|tasvir edildi
+ports|port|limanlar
+portugal||Portekiz
+port||liman
+pose||oluşturmak (tehdit)
+positioned|position|konumlandırılmış
+positions|position|konumlar
+position||konum
+positively||olumlu biçimde
+positive||olumlu
+possessed|possess|sahipti
+possesses|possess|sahiptir
+possession||mülk, sahiplik
+possess||sahip olmak
+possibility||olasılık
+possible||mümkün
+possibly||muhtemelen
+postage||posta ücreti
+postal||posta
+posterior||arka
+posters|poster|afişler
+postpone||ertelemek
+posts|post|direkler; gönderiler
+posture||duruş
+post||posta; direk
+potatoes|potato|patatesler
+potato||patates
+potentially||potansiyel olarak
+potential||potansiyel, olası
+pottery||çömlekçilik, seramik
+pounds|pound|sterlin; libre
+poured|pour|döküldü
+poverty||yoksulluk
+powdered|powder|toz haline getirilmiş
+powdery||toz gibi
+powder||toz
+powered|power|çalışan (güçle)
+powerful||güçlü
+powering|power|çalıştırma, enerji sağlama
+power||güç
+pozzolana||puzolan (volkanik kül)
+pozzuoli||
+practically||neredeyse; pratikte
+practical||pratik
+practices|practice|uygulamalar
+practice||uygulama; pratik
+practised|practise|uygulandı; pratik yaptı
+practise||pratik yapmak
+practising|practise|pratik yapma
+praised|praise|övüldü
+praise||övgü; övmek
+praising|praise|övme
+pre-existing||önceden var olan
+pre-school||okul öncesi
+prearranged|prearrange|önceden ayarlanmış
+precariously||tehlikeli biçimde
+preceded|precede|öncesinde geldi
+precisely||tam olarak
+precise||kesin, tam
+predators|predator|yırtıcılar
+predator||yırtıcı
+predecessors|predecessor|öncüller
+predecessor||selef, öncül
+predictable||tahmin edilebilir
+predicted|predict|tahmin edildi
+predicting|predict|tahmin etme
+predictions|prediction|tahminler
+prediction||tahmin
+predict||tahmin etmek
+predominantly||ağırlıklı olarak
+preferable||tercih edilir
+preferences|preference|tercihler
+preferred|prefer|tercih edilen
+prefers|prefer|tercih eder
+prefer||tercih etmek
+preliminary||ön, hazırlık
+premature||erken, vakitsiz
+premises||bina, işyeri
+premium||prim; yüksek kaliteli
+prepaid||ön ödemeli
+preparation||hazırlık
+prepared|prepare|hazır; hazırlandı
+prepares|prepare|hazırlar
+prepare||hazırlamak
+preparing|prepare|hazırlama
+prerequisite||ön koşul
+presbyopia||presbiyopi (yaşa bağlı yakını görememe)
+prescribed|prescribe|reçete edilmiş
+presented|present|sunuldu
+presenting|present|sunma
+present||sunmak; mevcut; şimdiki
+preserved|preserve|korunmuş
+preserve||korumak
+preserving|preserve|koruma
+pressed|press|bastırıldı
+pressures|pressure|baskılar
+pressure||basınç; baskı
+press||basın; basmak
+presumably||muhtemelen
+prevailing||hâkim
+prevalent||yaygın
+prevented|prevent|önledi
+prevent||önlemek
+previously||daha önce
+previous||önceki
+prices|price|fiyatlar
+price||fiyat
+pride||gurur
+priestley||
+primarily||öncelikle
+primary||birincil; ilk
+primates|primate|primatlar
+principally||başlıca
+principal||başlıca
+principles|principle|ilkeler
+principle||ilke
+printed|print|basılmış
+printing|print|baskı
+priorities|priority|öncelikler
+prioritise||öncelik vermek
+priority||öncelik
+prison||hapishane
+private||özel
+privileged||ayrıcalıklı
+privilege||ayrıcalık
+prize||ödül
+probability||olasılık
+probably||muhtemelen
+problems|problem|sorunlar
+problem||sorun
+procedures|procedure|prosedürler
+procedure||prosedür
+proceeded|proceed|devam etti
+processed|process|işlenmiş
+processes|process|süreçler
+processing|process|işleme
+processions|procession|alaylar, geçit törenleri
+processors|processor|işleyiciler
+process||süreç; işlemek
+produced|produce|üretildi
+producers|producer|üreticiler
+produces|produce|üretir
+produce||üretmek
+producing|produce|üretme
+production||üretim
+productively||verimli bir şekilde
+productive||verimli
+productivity||verimlilik
+products|product|ürünler
+product||ürün
+professionals|professional|profesyoneller
+professional||profesyonel
+professions|profession|meslekler
+profession||meslek
+professor||profesör
+profitable||kârlı
+profitably||kârlı bir şekilde
+profit||kâr
+profound||derin
+programmes|programme|programlar
+programme||program
+programs|program|programlar
+progressed|progress|ilerledi
+progresses|progress|ilerler
+progress||ilerleme
+prohibitive||fahiş
+project's|project|projenin
+projections|projection|tahminler, projeksiyonlar
+projects|project|projeler
+project||proje
+prolonged||uzun süreli
+prominent||önemli, göze çarpan
+promised|promise|söz verdi
+promise||vaat
+promising||umut verici
+promoted|promote|teşvik edildi
+promote||teşvik etmek
+proneness||eğilim
+prone||eğilimli
+pronounced||belirgin
+propagated|propagate|çoğaltıldı
+propagate||çoğaltmak
+properly||düzgün şekilde
+properties|property|özellikler
+property||mülk
+proportions|proportion|oranlar
+proportion||oran
+proposals|proposal|öneriler
+proposal||öneri
+proposed|propose|önerilen
+propose||önermek
+proprietors|proprietor|sahipler
+prospects|prospect|beklentiler
+prosperous||müreffeh
+protected|protect|korunan
+protecting|protect|koruma
+protection||koruma
+protective||koruyucu
+protect||korumak
+protest||protesto
+proud||gururlu
+proved|prove|çıktı, görüldü; kanıtladı
+proves|prove|kanıtlar
+prove||kanıtlamak; çıkmak
+provided|provide|sağlandı; şartıyla
+provides|provide|sağlar
+provide||sağlamak
+providing|provide|sağlama
+provine||
+proving|prove|kanıtlama
+provoked|provoke|yol açtı
+provoke||kışkırtmak, yol açmak
+provoking|provoke|yol açan
+pruning|prune|budama
+psychological||psikolojik
+psychologists|psychologist|psikologlar
+psychologist||psikolog
+psychology||psikoloji
+puberty||ergenlik
+public||halk; kamu
+published|publish|yayımlandı
+publish||yayımlamak
+pulled|pull|çekti
+pulleys|pulley|makaralar
+pulling|pull|çekme
+pull||çekmek
+pulp||hamur, posa
+pulse||nabız
+pumping|pump|pompalama
+pumps|pump|pompalar
+pump||pompa
+punched|punch|delinmiş
+punishable||cezalandırılabilir
+punished|punish|cezalandırıldı
+punishment||ceza
+pupils|pupil|öğrenciler
+pupil||öğrenci
+purchased|purchase|satın alındı
+purchases|purchase|satın alımlar
+purchase||satın almak
+purely||tamamen
+pure||saf
+purified|purify|arıtılmış
+purpose-built||özel olarak inşa edilmiş
+purposes|purpose|amaçlar
+purpose||amaç
+pushed|push|itildi
+pushes|push|iter
+pushing|push|itme
+push||itmek
+putting|put|koyma
+put||koymak
+puzzles|puzzle|bulmacalar
+puzzle||bulmaca; şaşırtmak
+qualities|quality|nitelikler
+quality||kalite
+quantify||ölçmek
+quantities|quantity|miktarlar
+quantity||miktar
+quarter||çeyrek
+queen||kraliçe
+questioned|question|sorgulandı
+questioner's|questioner|soran kişinin
+questionnaires|questionnaire|anketler
+questions|question|sorular
+question||soru
+queue-jumping||sıra kaynatma
+queueing|queue|sıra bekleme
+queues|queue|kuyruklar
+queue||kuyruk, sıra
+queuing|queue|sıra bekleme
+quicker|quick|daha hızlı
+quicklime||sönmemiş kireç
+quickly||hızlıca
+quieter|quiet|daha sessiz
+quiet||sessiz
+quite||oldukça
+quoted|quote|alıntılandı
+rabbit||tavşan
+races|race|yarışlar
+race||yarış; ırk
+radar||radar
+radical||köklü
+raided|raid|baskın yapıldı
+rails|rail|raylar
+railways|railway|demiryolları
+railway||demiryolu
+rail||ray; demiryolu
+raincoats|raincoat|yağmurluklar
+rainfall||yağış
+rainforest||yağmur ormanı
+rainwater||yağmur suyu
+rain||yağmur
+raised|raise|yükseltildi; yetiştirildi
+raises|raise|yükseltir
+raise||yükseltmek; yetiştirmek
+raising|raise|yükseltme
+ranch||
+random||rastgele
+ranges|range|aralıklar
+range||yelpaze, aralık
+ranging|range|arasında değişen
+rank||sıra; sıralamak
+ran|run|koştu; yönetti
+raphael||
+rapidly||hızla
+rapid||hızlı
+rarely||nadiren
+rarer|rare|daha nadir
+rare||nadir
+rarity||nadirlik
+rate||oran; hız
+rather||oldukça; yerine (rather than)
+ratings|rating|puanlar
+rats|rat|sıçanlar
+rattle||çıngırak
+raw||çiğ, ham
+rays|ray|ışınlar
+reached|reach|ulaştı
+reaches|reach|ulaşır
+reaching|reach|ulaşma
+reach||ulaşmak
+reacted|react|tepki verdi
+reacting|react|tepki verme
+reactions|reaction|tepkiler
+reaction||tepki
+reacts|react|tepki verir
+react||tepki vermek
+reader||okuyucu
+readily||kolayca
+readings|reading|ölçümler; okumalar
+reading|read|okuma
+ready-made||hazır
+ready||hazır
+read||okumak
+real-life||gerçek hayat
+realised|realise|fark etti
+realise||fark etmek
+realising|realise|fark etme
+realistic||gerçekçi
+reality||gerçeklik
+really||gerçekten
+real||gerçek
+rearing|rear|yetiştirme
+rearrange||yeniden düzenlemek
+rear||arka; yetiştirmek
+reasonable||makul
+reasonably||makul ölçüde
+reasoning|reason|akıl yürütme
+reasons|reason|nedenler
+reason||neden
+reassurance||güvence
+reassure||güvence vermek
+rebuilding|rebuild|yeniden inşa etme
+rebuild||yeniden inşa etmek
+rebuilt|rebuild|yeniden inşa edildi
+recalculate||yeniden hesaplamak
+recalled|recall|hatırladı
+recalling|recall|hatırlama
+recall||hatırlamak
+received|receive|aldı
+receiver||alıcı
+receives|receive|alır
+receive||almak
+receiving|receive|alma
+recently||son zamanlarda
+recent||yakın zamanlı
+recipes|recipe|tarifler
+recipe||tarif
+reclaiming|reclaim|geri kazanma
+reclamation||geri kazanım
+recognisable||tanınabilir
+recognised|recognise|tanındı
+recognise||tanımak
+recollections|recollection|anılar
+recommendations|recommendation|öneriler
+recommended|recommend|önerilen
+recommend||önermek
+reconsidered|reconsider|yeniden düşünüldü
+reconsidering|reconsider|yeniden düşünme
+recorded|record|kaydedildi
+recordings|recording|kayıtlar
+recording|record|kayıt
+records|record|kayıtlar
+record||kayıt; kaydetmek
+recovered|recover|iyileşti; geri kazanıldı
+recovering|recover|iyileşme
+recovery||iyileşme
+recover||iyileşmek; geri kazanmak
+recreational||eğlence amaçlı
+recruited|recruit|işe alındı
+recycled|recycle|geri dönüştürülmüş
+recycle||geri dönüştürmek
+redesigned|redesign|yeniden tasarlandı
+redeveloped|redevelop|yeniden geliştirildi
+reduced|reduce|azaltıldı
+reduces|reduce|azaltır
+reduce||azaltmak
+reducing|reduce|azaltma
+reduction||azalma
+redundant||gereksiz
+red||kırmızı
+reefs|reef|resifler
+reef||resif
+reference||referans
+referred|refer|değinildi
+referring|refer|atıfta bulunma
+refer||değinmek
+refine||inceltmek, geliştirmek
+reflected|reflect|yansıtıldı
+reflective||yansıtıcı
+reflectors|reflector|yansıtıcılar
+reflects|reflect|yansıtır
+reflect||yansıtmak
+reforms|reform|reformlar
+reform||reform
+refrigerators|refrigerator|buzdolapları
+refused|refuse|reddetti
+refusing|refuse|reddetme
+refutation||çürütme
+regarded|regard|kabul edilen
+regarding||ilgili olarak
+regardless||ne olursa olsun
+regard||görmek, saymak (regard as)
+regenerate||yenilemek
+region's|region|bölgenin
+regions|region|bölgeler
+region||bölge
+registered|register|kayıtlı
+regret||pişmanlık
+regularly||düzenli olarak
+regular||düzenli
+regulates|regulate|düzenler
+regulate||düzenlemek
+regulations|regulation|yönetmelikler
+regulation||düzenleme
+reinforced|reinforce|güçlendirilmiş
+reinforcement||pekiştirme
+reinforces|reinforce|güçlendirir
+reinforce||güçlendirmek
+reintroduced|reintroduce|yeniden getirildi
+reintroducing|reintroduce|yeniden getirme
+reintroduction||yeniden getirme
+reinvented|reinvent|yeniden icat edildi
+rejected|reject|reddedildi
+rejecting|reject|reddetme
+related|relate|ilgili
+relationships|relationship|ilişkiler
+relationship||ilişki
+relation||ilişki
+relatively||nispeten
+relatives|relative|akrabalar
+relative||göreceli; akraba
+relaunch||yeniden başlatma
+relax||rahatlamak
+relearned|relearn|yeniden öğrenildi
+relearn||yeniden öğrenmek
+released|release|salındı
+releases|release|salar
+release||salmak; serbest bırakmak
+releasing|release|salma
+relevant||ilgili
+reliability||güvenilirlik
+reliable||güvenilir
+reliably||güvenilir biçimde
+relied|rely|dayandı
+reliefs|relief|kabartmalar
+relies|rely|dayanır
+relieved|relieve|rahatlamış
+religious||dini
+relocated|relocate|taşındı
+reluctant||isteksiz
+relying|rely|dayanma
+rely||güvenmek, dayanmak (rely on)
+remainder||geri kalan
+remained|remain|kaldı
+remaining|remain|kalan
+remains|remain|kalır, olmaya devam eder
+remain||kalmak
+remakes|remake|yeniden çevrimler
+remarkable||dikkate değer
+remarkably||şaşırtıcı derecede
+remark||söz, yorum
+remembered|remember|hatırladı
+remembering|remember|hatırlama
+remember||hatırlamak
+reminders|reminder|hatırlatıcılar
+reminder||hatırlatıcı
+remotely||uzaktan
+remote||uzak
+removal||kaldırma
+removed|remove|kaldırıldı
+removes|remove|kaldırır
+remove||kaldırmak
+removing|remove|kaldırma
+renewable||yenilenebilir
+rented|rent|kiralık
+rents|rent|kiralar
+rent||kira
+ren||
+reopened|reopen|yeniden açıldı
+reopen||yeniden açmak
+reorganised|reorganise|yeniden düzenlendi
+repaired|repair|onarıldı
+repairing|repair|onarma
+repairs|repair|onarımlar
+repair||onarım; onarmak
+repealed|repeal|yürürlükten kaldırıldı
+repeatedly||tekrar tekrar
+repeated|repeat|tekrarlanan
+repeating|repeat|tekrarlama
+repeat||tekrarlamak
+repetition||tekrar
+repetitive||tekrarlayan
+replaceable||değiştirilebilir
+replaced|replace|yerini aldı
+replacement||yedek, yerine geçen
+replaces|replace|yerini alır
+replace||değiştirmek, yerine koymak
+replacing|replace|yerine koyma
+replanted|replant|yeniden dikildi
+replied|reply|cevap verdi
+replies|reply|cevaplar
+reply||cevap
+reportedly||bildirildiğine göre
+reported|report|bildirildi
+reports|report|raporlar
+report||rapor; bildirmek
+representations|representation|temsiller
+represents|represent|temsil eder
+represent||temsil etmek
+reproduce||üremek; çoğaltmak
+reproduction||üreme
+reproductive||üreme ile ilgili
+reputation||itibar
+requests|request|istekler
+request||istek
+required|require|gerekli
+requirements|requirement|gereklilikler
+requirement||gereklilik
+requires|require|gerektirir
+require||gerektirmek
+requiring|require|gerektiren
+rescue||kurtarma
+researchers|researcher|araştırmacılar
+researcher||araştırmacı
+research||araştırma
+resemblance||benzerlik
+resembles|resemble|benzer
+resemble||benzemek
+reserved|reserve|ayrılmış
+reserves|reserve|rezervler
+reservoirs|reservoir|hazneler
+reservoir||baraj gölü, hazne
+reshaping|reshape|yeniden şekillendirme
+residential||yerleşim
+residents|resident|sakinler
+resident||sakin
+resistance||direnç
+resistant||dayanıklı, dirençli
+resisting|resist|direnen
+resists|resist|direnir
+resolution||çözünürlük; karar
+resolved|resolve|çözüldü
+resolve||çözmek
+resort||başvurmak (resort to); tatil yeri
+resources|resource|kaynaklar
+resource||kaynak
+respectability||saygınlık
+respect||saygı
+responded|respond|yanıt verdi
+responding|respond|yanıt verme
+respond||yanıt vermek
+responses|response|yanıtlar
+response||yanıt
+responsibility||sorumluluk
+responsible||sorumlu
+restaurants|restaurant|restoranlar
+rested|rest|dinlenmiş
+resting|rest|dinlenen
+restlessness||huzursuzluk
+restoration||restorasyon
+restored|restore|restore edildi
+restore||eski haline getirmek
+restoring|restore|restore etme
+restricted|restrict|kısıtlı
+restricting|restrict|kısıtlama
+restrict||kısıtlamak
+rests|rest|dayanır
+rest||dinlenmek; geri kalan
+resulting|result|ortaya çıkan
+results|result|sonuçlar
+result||sonuç
+retailers|retailer|perakendeciler
+retained|retain|korundu
+retain||korumak, tutmak
+rethinking|rethink|yeniden düşünme
+retired|retire|emekli
+retirement||emeklilik
+retreating|retreat|geri çekilen
+retrieved|retrieve|geri getirildi
+retrieve||geri getirmek
+returned|return|döndü
+returning|return|dönen
+return||dönüş; dönmek
+revealed|reveal|ortaya çıkardı
+revealing|reveal|ortaya koyan
+reveals|reveal|ortaya koyar
+reveal||ortaya çıkarmak
+reverberation||yankılanma
+reversed|reverse|tersine çevrildi
+reverse||tersine çevirmek
+reviewed|review|incelendi
+reviewers|reviewer|eleştirmenler
+reviews|review|incelemeler
+review||inceleme
+revise||gözden geçirmek
+revision||tekrar, gözden geçirme
+revolution||devrim
+reward||ödül
+rhesus||rhesus (maymun)
+ribbons|ribbon|kurdeleler
+ribs|rib|kaburgalar
+rib||kaburga
+rice||pirinç
+richard||
+richer|rich|daha zengin
+richest|rich|en zengin
+rich||zengin
+riders|rider|sürücüler
+rider||sürücü
+ride||binmek
+ridiculed|ridicule|alay edildi
+ridicule||alay
+ridiculous||gülünç
+riding|ride|binme
+right||doğru; sağ; hak
+rigid||sert, katı
+rigorous||titiz
+ringing|ring|çınlayan
+rings|ring|halkalar
+risen|rise|yükselmiş
+risers|riser|kalkanlar
+rises|rise|yükselir
+rise||artış; yükselmek
+rising|rise|yükselen
+risk-taking||risk alma
+risks|risk|riskler
+risk||risk
+risotto||risotto
+rituals|ritual|ritüeller
+rival||rakip
+riverbanks|riverbank|nehir kıyıları
+riverbeds|riverbed|nehir yatakları
+riverbed||nehir yatağı
+rivers|river|nehirler
+river||nehir
+rivet||perçin
+roadsides|roadside|yol kenarları
+roadside||yol kenarı
+roads|road|yollar
+road||yol
+roars|roar|kükremeler
+roasted|roast|kavrulmuş
+robert||
+robins|robin|kızılgerdanlar
+robin||
+rocks|rock|kayalar
+rock||kaya
+rodolphe||
+roger||
+roles|role|roller
+role||rol
+rolled|roll|yuvarlandı
+roll||yuvarlamak; rulo
+romans|roman|Romalılar
+roman||Romalı
+rome||Roma
+ronique||
+roofs|roof|çatılar
+rooftops|rooftop|çatılar
+rooftop||çatı
+roof||çatı
+rooms|room|odalar
+room||oda; yer
+rooted|root|köklü
+roots|root|kökler
+root||kök
+ropes|rope|halatlar
+rope||halat
+rosenthal||
+rose|rise|yükseldi
+rotate||dönmek
+rot||çürümek
+roughly||kabaca
+rough||kaba; pürüzlü
+rounding|round|yuvarlama
+round||yuvarlak
+routes|route|rotalar
+route||rota
+routines|routine|rutinler
+routine||rutin
+rover||
+rowland||
+rows|row|sıralar
+row||sıra
+royalty||kraliyet ailesi
+royal||kraliyet
+rubbed|rub|ovuldu
+rubber||kauçuk
+rubinstein||
+rudimentary||ilkel, temel
+rugged||engebeli; sağlam
+rulers|ruler|hükümdarlar
+rules|rule|kurallar
+rule||kural
+runners|runner|koşucular
+running|run|koşu; işletme
+runs|run|çalışır, yönetir
+run||koşmak; yönetmek
+rural||kırsal
+russian||Rus
+russia||Rusya
+rusts|rust|paslanır
+ruth||
+sacks|sack|çuvallar
+sacrifice||feda etmek
+saddle||sele, eyer
+sadness||üzüntü
+sad||üzgün
+safely||güvenle
+safer|safe|daha güvenli
+safety||güvenlik
+safe||güvenli
+saffron's|saffron|safranın
+saffron||safran
+safranal||safranal (safran kokusu)
+said|say|söyledi
+sailed|sail|yelken açtı
+sailing|sail|yelkencilik
+sailors|sailor|denizciler
+sailor||denizci
+sails|sail|yelkenler
+sail||yelken
+sake||hatır (for the sake of: uğruna)
+salesmen|salesman|satış elemanları
+sales|sale|satışlar
+sale||satış
+saliva||tükürük
+salmon||somon
+salted|salt|tuzlanmış
+salt||tuz
+same||aynı
+samples|sample|örnekler
+sample||örnek
+samuel||
+sand||kum
+sang|sing|şarkı söyledi, öttü
+santorini||
+sargasso||
+sark||
+satellites|satellite|uydular
+satellite||uydu
+satisfaction||memnuniyet
+satisfactory||tatmin edici
+satisficers|satisficer|yeterliyle yetinenler
+satisfied|satisfy|memnun
+satisfying||tatmin edici
+satisfy||tatmin etmek
+sativus||
+saturdays|saturday|cumartesileri
+saturday||cumartesi
+sat|sit|oturdu
+saved|save|kurtarıldı; biriktirildi
+save||kurtarmak; biriktirmek
+savings|saving|birikimler
+saving|save|tasarruf
+sawdust||talaş
+sawmills|sawmill|kereste fabrikaları
+sawn|saw|biçilmiş
+saws|saw|testereler
+saw|see|gördü
+saying|say|söyleme; atasözü
+says|say|söyler
+say||söylemek
+scale's|scale|terazinin
+scales|scale|teraziler; pullar
+scale||ölçek; terazi
+scanners|scanner|tarayıcılar
+scarcely||neredeyse hiç
+scarce||kıt
+scarlett||
+scar||yara izi
+scattered|scatter|dağınık
+scatters|scatter|saçar
+scenery||manzara
+scene||sahne
+sceptical||şüpheci
+scepticism||şüphecilik
+schedule||program, çizelge
+scheibehenne's||
+scheibehenne||
+schemes|scheme|planlar
+scheme||plan, proje
+scholars|scholar|akademisyenler
+scholar||akademisyen
+schools|school|okullar
+schoolteacher||öğretmen
+school||okul
+schwartz||
+science||bilim
+scientific||bilimsel
+scientists|scientist|bilim insanları
+scientist||bilim insanı
+scored|score|puan aldı
+scores|score|puanlar
+scotland||İskoçya
+scottish||İskoç
+scott||
+scraping|scrape|kazıma
+scratching|scratch|kaşıma
+screens|screen|ekranlar
+screen||ekran
+screw||vida
+scribe||kâtip
+seabed||deniz tabanı
+seabirds|seabird|deniz kuşları
+sealed|seal|mühürlü, kapalı
+sealing|seal|kapatma
+seals|seal|foklar; contalar
+seal||mühür; kapatmak; fok
+seams|seam|dikiş yerleri; damarlar
+searching|search|arama
+search||arama
+season's|season|mevsimin
+seasonal||mevsimlik
+seasons|season|mevsimler
+season||mevsim
+seas|sea|denizler
+seats|seat|koltuklar
+seattle||
+seawater||deniz suyu
+sea||deniz
+second-hand||ikinci el
+secondary||ikincil
+seconds|second|saniyeler
+second||ikinci
+secret||sır
+sections|section|bölümler
+secure||güvenli; sağlamak
+sedikides||
+sediment||tortu
+seedlings|seedling|fideler
+seeds|seed|tohumlar
+seed||tohum
+seeing|see|görme
+seemed|seem|göründü
+seems|seem|görünüyor
+seem||görünmek
+seen|see|görülmüş
+sees|see|görür
+see||görmek
+segment||bölüm
+selected|select|seçildi
+selections|selection|seçimler
+selection||seçim
+selective||seçici
+select||seçmek
+self-esteem||özsaygı
+self-healing||kendini onaran
+self||benlik
+selling|sell|satış
+sell||satmak
+sender||gönderen
+sending|send|gönderme
+sends|send|gönderir
+send||göndermek
+seneca||
+senior||kıdemli, üst
+sensations|sensation|duyumlar
+sense||duyu; anlam
+sensible||mantıklı
+sensibly||mantıklı şekilde
+sensitive||hassas
+sensors|sensor|sensörler
+sentences|sentence|cümleler
+sentence||cümle
+sent|send|gönderildi
+separated|separate|ayrıldı
+separates|separate|ayırır
+separate||ayrı; ayırmak
+separating|separate|ayırma
+september||eylül
+sequenced|sequence|dizilendi
+sequence||sıra, dizi
+serica||
+series||dizi
+seriously||ciddi şekilde
+serious||ciddi
+sermon||vaaz
+servants|servant|hizmetçiler
+servant||hizmetçi
+served|serve|hizmet etti
+serve||hizmet etmek
+services|service|hizmetler
+service||hizmet
+serving|serve|hizmet veren
+session||oturum
+setbacks|setback|aksilikler
+sets|set|setler; kurar
+setting|set|ortam; kurma
+settled|settle|yerleşti
+settlers|settler|yerleşimciler
+settles|settle|yerleşir
+settle||yerleşmek
+settling|settle|yerleşme
+set||takım, küme; kurmak
+seventeenth||on yedinci
+seventy||yetmiş
+seven||yedi
+several||birkaç
+severely||ciddi şekilde
+severe||şiddetli
+sewage||kanalizasyon atığı
+sewers|sewer|kanalizasyonlar
+sewer||kanalizasyon
+sexual||cinsel
+shaded|shade|gölgeli
+shades|shade|tonlar; gölgeler
+shade||gölge
+shadows|shadow|gölgeler
+shaft||şaft, mil
+shallow||sığ
+shameful||utanç verici
+shaped|shape|şeklinde
+shapes|shape|şekiller
+shape||şekil
+shared|share|paylaşılan
+share||paylaşmak; pay
+sharing|share|paylaşma
+sharks|shark|köpekbalıkları
+sharpen||keskinleştirmek
+sharply||keskin biçimde
+sharp||keskin
+shavings|shaving|talaşlar
+sheena||
+sheepskin||koyun postu
+sheep||koyun
+sheets|sheet|levhalar
+sheet||levha, tabaka
+shelters|shelter|barınaklar
+shelter||barınak
+shelves|shelf|raflar
+shepherds|shepherd|çobanlar
+she||o (kadın)
+shields|shield|kalkanlar
+shield||kalkan
+shifted|shift|kaydı
+shift||değişim; kaydırmak
+shilling||şilin
+shines|shine|parlar
+shiny||parlak
+ship's|ship|geminin
+shipment||sevkiyat
+shipowners|shipowner|armatörler
+shipped|ship|gemiyle gönderildi
+shipping|ship|denizcilik, nakliye
+ships|ship|gemiler
+shipwrecks|shipwreck|gemi enkazları
+shipyards|shipyard|tersaneler
+ship||gemi
+shocks|shock|sarsıntılar
+shock||şok
+shoes|shoe|ayakkabılar
+shoe||ayakkabı
+shoots|shoot|filizler
+shoot||filiz; ateş etmek
+shoppers|shopper|alışveriş yapanlar
+shopper||alışveriş yapan
+shopping|shop|alışveriş
+shops|shop|dükkânlar
+shop||dükkân
+shores|shore|kıyılar
+shore||kıyı
+short-lived||kısa ömürlü
+short-sighted||miyop; dar görüşlü
+shortages|shortage|kıtlıklar
+shortage||kıtlık
+shortened|shorten|kısaltılmış
+shortening|shorten|kısaltma
+shortens|shorten|kısaltır
+shorter|short|daha kısa
+shortest|short|en kısa
+shortfall||açık, eksik
+shortly||kısa süre sonra
+short||kısa
+shot|shoot|ateş etti; atış
+shoulders|shoulder|omuzlar
+should||-meli
+shout||bağırmak
+showed|show|gösterdi
+showing|show|gösterme
+shown|show|gösterilmiş
+shows|show|gösterir
+show||göstermek
+shrubs|shrub|çalılar
+shut||kapatmak
+siblings|sibling|kardeşler
+side-pieces|side-piece|yan parçalar (gözlük sapı)
+sides|side|taraflar
+sideways||yana doğru
+side||taraf, yan
+siege||kuşatma
+siemens||
+sight||görme
+signals|signal|sinyaller
+signal||sinyal
+signed|sign|imzalandı
+significance||önem
+significantly||önemli ölçüde
+significant||önemli
+signs|sign|işaretler
+sign||işaret
+silently||sessizce
+silent||sessiz
+silk||ipek
+simard's||
+simard||
+similarly||benzer şekilde
+similar||benzer
+simon||
+simpler|simple|daha basit
+simple||basit
+simply||sadece, basitçe
+simpson's||
+simpson||
+simulators|simulator|simülatörler
+simulator||simülatör
+simultaneously||aynı anda
+sincerely||içtenlikle
+sincere||samimi
+since||-den beri
+singapore||
+singing|sing|şarkı söyleme, ötme
+single||tek
+sings|sing|öter, şarkı söyler
+sing||şarkı söylemek, ötmek
+siniy||
+sinking|sink|batma
+sisters|sister|kız kardeşler
+sites|site|alanlar
+site||alan, yer
+sits|sit|oturur
+sitting|sit|oturma
+situations|situation|durumlar
+situation||durum
+sit||oturmak
+six-jam||altı reçelli
+sixteen-year-old||on altı yaşında
+sixteenth||on altıncı
+sixteen||on altı
+sixth||altıncı
+sixty-six||altmış altı
+sixty||altmış
+six||altı
+sizes|size|boyutlar
+size||boyut
+si||
+skeleton||iskelet
+sketches|sketch|taslaklar
+sketch||taslak çizim
+skies|sky|gökyüzü
+skilled||yetenekli, vasıflı
+skills|skill|beceriler
+skill||beceri
+skirts|skirt|etekler
+skyscrapers|skyscraper|gökdelenler
+skyscraper||gökdelen
+sky||gökyüzü
+slack||gevşek
+slats|slat|çıtalar
+slaughtered|slaughter|kesildi (hayvan)
+slaughterhouses|slaughterhouse|mezbahalar
+sleep-deprived||uykusuz
+sleeping|sleep|uyuma
+sleeps|sleep|uyur
+sleepy||uykulu
+sleep||uyku; uyumak
+slept|sleep|uyudu
+slice||dilim
+slightly||biraz
+slight||hafif
+slopes|slope|yamaçlar
+slot||yuva, aralık
+slow-growing||yavaş büyüyen
+slow-moving||yavaş hareket eden
+slow-setting||yavaş donan
+slower|slow|daha yavaş
+slowing|slow|yavaşlatma
+slowly||yavaşça
+slows|slow|yavaşlatır
+slow||yavaş
+smaller|small|daha küçük
+smallest|small|en küçük
+smallholders|smallholder|küçük çiftçiler
+small||küçük
+smartphones|smartphone|akıllı telefonlar
+smells|smell|kokular
+smell||koku
+smiles|smile|gülümsemeler
+smoke||duman
+smoky||dumanlı
+smoother|smooth|daha pürüzsüz
+smoothly||sorunsuz
+smooth||pürüzsüz
+smudge||leke
+smuggling|smuggle|kaçakçılık
+snellen's||
+snellen||
+snow's||
+snow-covered||karla kaplı
+snow||
+so-called||sözde, sözüm ona
+soaked|soak|ıslanmış
+social||sosyal
+societies|society|toplumlar
+society||toplum
+sodium||sodyum
+sofas|sofa|kanepeler
+sofia||
+soften||yumuşatmak
+softer|soft|daha yumuşak
+software||yazılım
+soft||yumuşak
+soho||
+soils|soil|topraklar
+soil||toprak
+solder||lehim
+soldiers|soldier|askerler
+sold|sell|satıldı
+soles|sole|tabanlar
+sole||tek; taban
+solid||katı, sağlam
+solitary||yalnız
+solutions|solution|çözümler
+solution||çözüm
+solved|solve|çözüldü
+solve||çözmek
+solving|solve|çözme
+someone||birisi
+something||bir şey
+sometimes||bazen
+somewhere||bir yerde
+some||bazı
+son's|son|oğlunun
+song||şarkı, ötüş
+sooner|soon|daha erken
+soon||yakında
+soot||is
+sophie||
+sophisticated||gelişmiş, karmaşık
+sore||ağrılı
+sound-absorbing||ses emici
+sounded|sound|duyuldu; göründü
+sounders|sounder|iskandil cihazları
+sounder||iskandil cihazı
+soundings|sounding|derinlik ölçümleri
+sounding|sound|iskandil; ses çıkaran
+sounds|sound|sesler
+sound||ses
+soups|soup|çorbalar
+soup||çorba
+sources|source|kaynaklar
+source||kaynak
+south-east||güneydoğu
+south-western||güneybatı
+south-west||güneybatı
+southampton||
+southern||güney
+south||güney
+soviet||Sovyet
+sowing|sow|ekim
+sow||ekmek (tohum)
+so||bu yüzden; çok
+spacecraft||uzay aracı
+spaces|space|alanlar
+space||alan; uzay
+spain||İspanya
+spanish||İspanyol
+span||süre, kapsam
+spare||yedek; boş
+spatial||uzamsal
+spawns|spawn|yumurta bırakır
+spawn||yumurta bırakmak
+speakers|speaker|konuşmacılar
+speaker||konuşmacı
+speaking|speak|konuşma
+speaks|speak|konuşur
+speak||konuşmak
+specialised|specialise|uzmanlaşmış
+specialists|specialist|uzmanlar
+specialist||uzman
+speciality||uzmanlık
+specially||özel olarak
+special||özel
+species||tür
+specifically||özellikle
+specific||belirli
+specifying|specify|belirtme
+specify||belirtmek
+spectacle-makers|spectacle-maker|gözlük yapımcıları
+spectacle-making||gözlük yapımı
+spectacles|spectacle|gözlük
+spectacle||gösteri
+spectacular||muhteşem
+spectrum||yelpaze, spektrum
+speculated|speculate|tahmin yürüttü
+speech||konuşma
+speeds|speed|hızlar
+speed||hız
+spell-checking||yazım denetimi
+spelling|spell|yazım
+spell||hecelemek; büyü
+spending|spend|harcama
+spends|spend|harcar
+spend||harcamak
+spent|spend|harcadı
+sperm||sperm
+sphere||küre
+spices|spice|baharatlar
+spice||baharat
+spill||dökmek
+split||bölmek
+spoilage||bozulma
+spoiled|spoil|bozuldu
+spoken|speak|konuşulan
+spokes|spoke|tekerlek telleri
+spoke|speak|konuştu; tekerlek teli
+sponge||sünger
+spontaneous||kendiliğinden
+spores|spore|sporlar
+sporting||sportif
+sports|sport|sporlar
+sport||spor
+spot||nokta; fark etmek
+sprayed|spray|püskürtüldü
+spray||sprey
+spreading|spread|yayılma
+spreads|spread|yayılır
+spread||yayılmak; yaymak
+spring||ilkbahar; kaynak
+sprout||filizlenmek
+squares|square|kareler; meydanlar
+square||kare; meydan
+sri||
+stable||istikrarlı
+stacked|stack|istiflenmiş
+stacks|stack|yığınlar
+stack||yığın
+staff||personel
+stages|stage|aşamalar
+stage||aşama
+staggered|stagger|kademeli
+stairs|stair|merdiven
+stamps|stamp|pullar
+stamp||pul; damga
+standardised|standardise|standartlaştırılmış
+standards|standard|standartlar
+standard||standart
+standing|stand|ayakta duran
+standpipes|standpipe|sokak çeşmeleri
+stands|stand|durur; tezgâhlar
+stand||durmak; tezgâh
+stanford||
+staple||temel gıda
+starley||
+stars|star|yıldızlar
+started|start|başladı
+starting|start|başlama
+starts|start|başlar
+start||başlamak
+starve||açlıktan ölmek
+starving|starve|açlıktan ölen
+stated|state|belirtti
+statements|statement|ifadeler
+statement||ifade, önerme
+statesman||devlet adamı
+states|state|devletler; belirtir
+state||devlet; durum; belirtmek
+stations|station|istasyonlar
+statistical||istatistiksel
+statistics||istatistik
+status||statü
+stayed|stay|kaldı
+stays|stay|kalır
+stay||kalmak
+steadily||istikrarlı biçimde
+steady||sabit, istikrarlı
+steamships|steamship|buharlı gemiler
+steam||buhar
+steel||çelik
+steeper|steep|daha dik
+steered|steer|yönlendirildi
+steer||yönlendirmek
+stems|stem|saplar
+stem||sap, gövde
+stephen||
+stepped|step|adım attı
+steps|step|adımlar
+step||adım
+stethoscopes|stethoscope|stetoskoplar
+stethoscope||stetoskop
+stevenson||
+sticks|stick|çubuklar
+sticky||yapışkan
+stigmas|stigma|tepecikler (çiçek)
+still||hâlâ
+stimulating||uyarıcı
+stink||
+stipulates|stipulate|şart koşar
+stirred|stir|karıştırıldı
+stolen|steal|çalınmış
+stomach||mide
+stones|stone|taşlar
+stone||taş
+stood|stand|durdu
+stopped|stop|durdu
+stoppers|stopper|tıpalar
+stopper||tıpa
+stopping|stop|durma
+stops|stop|durur
+stop||durdurmak
+storage||depolama
+stored|store|depolandı
+storeys|storey|katlar
+store||depolamak
+storing|store|depolama
+storms|storm|fırtınalar
+stormy||fırtınalı
+storm||fırtına
+story||hikâye
+stove||soba, ocak
+straightforward||basit
+straight||düz
+strain||gerginlik; tür
+strangers|stranger|yabancılar
+stranger||yabancı
+strategies|strategy|stratejiler
+strategy||strateji
+strawberries|strawberry|çilekler
+straw||saman
+strayer||
+streaming|stream|akan
+streams|stream|dereler
+stream||dere
+streets|street|sokaklar
+street||sokak
+strengthened|strengthen|güçlendirildi
+strengthens|strengthen|güçlendirir
+strengthen||güçlendirmek
+strengths|strength|güçlü yönler
+strength||güç
+stressed|stress|stresli; vurguladı
+stresses|stress|stresler
+stress||stres
+stretched|stretch|gerildi, uzandı
+stretches|stretch|uzanır; bölümler
+stretching|stretch|gerilme
+strikes|strike|vurur
+strike||vurmak
+striking||çarpıcı
+string||ip
+stripped|strip|soyuldu
+stripping|strip|soyma
+strip||şerit
+stronger|strong|daha güçlü
+strongest|strong|en güçlü
+strongly||güçlü biçimde
+strong||güçlü
+struck|strike|vurdu
+structured|structure|yapılandırılmış
+structures|structure|yapılar
+structure||yapı
+struggled|struggle|zorlandı
+struggles|struggle|zorlanır
+struggle||mücadele
+struggling|struggle|zorlanan
+students|student|öğrenciler
+student||öğrenci
+studied|study|incelendi
+studies|study|çalışmalar
+studios|studio|stüdyolar
+studying|study|çalışma
+study||çalışma; incelemek
+stumps|stump|kütükler
+sturgeon||mersin balığı
+style||tarz
+suberin||süberin (mantar maddesi)
+subjects|subject|konular; denekler
+subject||konu; denek
+submarines|submarine|denizaltılar
+submitted|submit|sunuldu
+subscription||abonelik
+subsequently||daha sonra
+subsequent||sonraki
+substances|substance|maddeler
+substance||madde
+substantially||önemli ölçüde
+substantial||önemli, büyük
+substitutes|substitute|ikameler
+substitute||yedek, ikame
+subtler|subtle|daha ince
+suburban||banliyö
+suburbs|suburb|banliyöler
+succeeded|succeed|başardı
+succeed||başarmak
+successes|success|başarılar
+successfully||başarıyla
+successful||başarılı
+successive||ardışık
+success||başarı
+such||böyle (such as: gibi)
+suddenly||aniden
+sudden||ani
+suez||
+suffered|suffer|acı çekti, uğradı
+suffering|suffer|acı
+suffer||acı çekmek
+sufficiently||yeterince
+sufficient||yeterli
+sugars|sugar|şekerler
+sugar||şeker
+suggested|suggest|öne sürüldü
+suggesting|suggest|öne süren
+suggests|suggest|gösterir, işaret eder
+suggest||öne sürmek; göstermek, işaret etmek
+suitable||uygun
+suited|suit|uygun
+suits|suit|uyar; takım elbiseler
+suit||uymak
+sulphur||kükürt
+summarise||özetlemek
+summarising|summarise|özetleme
+summary||özet
+summers|summer|yazlar
+summer||yaz
+sums|sum|tutarlar
+sunlight||güneş ışığı
+sunrise||gün doğumu
+sunset||gün batımı
+sun||güneş
+superficially||yüzeysel olarak
+superficial||yüzeysel
+superforecasters|superforecaster|süper tahminciler
+supermarkets|supermarket|süpermarketler
+supermarket||süpermarket
+superpower||süper güç
+supertaskers|supertasker|çok işi aynı anda yapabilenler
+supervised|supervise|denetimli
+supervise||denetlemek
+supervision||denetim
+super||süper
+supplementary||ek, tamamlayıcı
+supplementing|supplement|takviye etme
+supplied|supply|sağlandı
+suppliers|supplier|tedarikçiler
+supplies|supply|malzemeler
+supplying|supply|sağlama
+supply||tedarik; sağlamak
+supported|support|desteklendi
+supporters|supporter|destekçiler
+supporting|support|destekleyen
+supports|support|destekler
+support||destek
+supposedly||sözde
+supposed|suppose|sözde; -mesi gereken
+surely||kuşkusuz
+sure||emin
+surfaces|surface|yüzeyler
+surface||yüzey
+surgery||ameliyat
+surowiecki||
+surplus||fazla
+surprised|surprise|şaşırmış
+surprise||sürpriz
+surprisingly||şaşırtıcı biçimde
+surprising||şaşırtıcı
+surrounded|surround|çevrili
+surroundings||çevre
+surrounding|surround|çevredeki
+surround||çevrelemek
+surveying|survey|ölçüm, haritacılık
+surveys|survey|anketler
+survey||anket
+survival||hayatta kalma
+survived|survive|hayatta kaldı
+survives|survive|hayatta kalır
+survive||hayatta kalmak
+surviving|survive|hayatta kalan
+suspended|suspend|askıya alınmış; asılı
+suspicion||şüphe
+suspicious||şüpheli
+suzanne||
+svalbard||
+sweden||İsveç
+sweets|sweet|şekerlemeler
+sweet||tatlı
+swept|sweep|süpürdü
+swimming|swim|yüzme
+swims|swim|yüzer
+swim||yüzmek
+swiss||İsviçreli
+switched|switch|geçti; açıldı/kapandı
+switches|switch|geçer; anahtarlar
+switching|switch|geçiş
+switch||geçmek; anahtar
+switzerland||İsviçre
+syllables|syllable|heceler
+symbolic||sembolik
+symbols|symbol|semboller
+symbol||sembol
+symptoms|symptom|belirtiler
+synthetic||sentetik
+syria||Suriye
+systematically||sistemli olarak
+systems|system|sistemler
+system||sistem
+table-tennis||masa tenisi
+table||masa; tablo
+taeping||
+tail||kuyruk
+taint||leke; bozmak
+taken|take|alınmış
+takes|take|alır
+take||almak
+taking|take|alma
+talking|talk|konuşma
+talks|talk|konuşmalar
+talk||konuşmak
+taller|tall|daha uzun
+tall||uzun
+tankers|tanker|tankerler
+tanker||tanker
+tanks|tank|tanklar
+tanneries|tannery|tabakhaneler
+tapped|tap|yararlanıldı; vuruldu
+tapping|tap|hafifçe vurma
+tap||musluk; hafifçe vurmak
+targets|target|hedefler
+target||hedef
+tasks|task|görevler
+task||görev
+tasted|taste|tadına baktı
+tastes|taste|tatlar; zevkler
+taste||tat
+tasting|taste|tadım
+taught|teach|öğretti
+taxation||vergilendirme
+taxi||taksi
+tay||
+teacher's|teacher|öğretmenin
+teachers|teacher|öğretmenler
+teacher||öğretmen
+teaches|teach|öğretir
+teaching|teach|öğretim
+teach||öğretmek
+teams|team|ekipler
+teamwork||takım çalışması
+team||ekip
+teaspoon||çay kaşığı
+tea||çay
+technically||teknik olarak
+technical||teknik
+techniques|technique|teknikler
+technique||teknik
+technological||teknolojik
+technology||teknoloji
+teenagers|teenager|gençler
+teenage||ergen
+teeth|tooth|dişler
+telephones|telephone|telefonlar
+telephone||telefon
+telescopes|telescope|teleskoplar
+telescopic||teleskopik
+televisions|television|televizyonlar
+television||televizyon
+telling|tell|anlatma
+tells|tell|söyler
+tell||söylemek, anlatmak
+temperate||ılıman
+temperatures|temperature|sıcaklıklar
+temperature||sıcaklık
+temptation||cazibe
+tempted|tempt|cezbedilmiş
+tempting||cazip
+ten-minute||on dakikalık
+tenants|tenant|kiracılar
+tended|tend|eğilimliydi
+tendency||eğilim
+tends|tend|eğilimindedir
+tend||eğiliminde olmak
+tense-like||zaman kipi benzeri
+tension||gerilim
+tens||onlarca
+tenth||onuncu
+ten||on
+terminals|terminal|terminaller
+terms|term|terimler; şartlar (in terms of: açısından)
+term||terim; dönem
+terrain||arazi
+terrestrial||karasal
+territory||bölge
+tested|test|test edildi
+testing|test|test etme
+tests|test|testler
+test||test
+tetlock's||
+tetlock||
+texas||
+text-to-speech||metinden sese
+textile||tekstil
+texts|text|metinler
+texture||doku
+text||metin
+te||
+thames||
+than||-den (daha)
+that||o; ki
+theft||hırsızlık
+their||onların
+theme||tema
+themselves||kendileri
+them||onları
+then||sonra; o zaman
+theory||teori
+therapeutic||tedavi edici
+thereby||böylece
+therefore||bu nedenle
+there||orada
+these||bunlar
+they||onlar
+the||(belirli tanımlık)
+thick||kalın
+things|thing|şeyler
+thing||şey
+thinking|think|düşünme
+thinks|think|düşünür
+think||düşünmek
+thinner|thin|daha ince
+thin||ince
+thirds|third|üçte birler
+third||üçüncü
+thirteenth||on üçüncü
+thirteen||on üç
+thirty-four||otuz dört
+thirty||otuz
+this||bu
+thoreau||
+thoroughly||iyice
+those||şunlar
+thoughtful||düşünceli
+thoughts|thought|düşünceler
+thought|think|düşündü; düşünce
+though||gerçi, -e rağmen
+thousands|thousand|binlerce
+thousand||bin
+thread-like||ipliksi
+threads|thread|iplikler
+threatened|threaten|tehdit altında
+threats|threat|tehditler
+threat||tehdit
+three-week||üç haftalık
+three||üç
+threshold||eşik
+thrives|thrive|gelişir
+thrive||gelişmek
+throat||boğaz
+throughout||boyunca
+through||içinden; aracılığıyla
+thrown|throw|atılmış
+thumb||başparmak
+th||
+tickets|ticket|biletler
+tickled|tickle|gıdıklandı
+ticks|tick|keneler; tik sesleri
+tidal||gelgit
+tideway||
+tide||gelgit
+tidy||düzenli
+tied|tie|bağlı
+tiers|tier|katmanlar
+ties|tie|bağlar
+tightly||sıkıca
+tight||sıkı
+tiled|tile|fayanslı
+tiles|tile|fayanslar
+timber||kereste
+times|time|zamanlar; kez
+timetables|timetable|programlar
+timetable||ders programı
+time||zaman
+timing|time|zamanlama
+tin-plated||kalay kaplı
+tinted|tint|renkli (cam)
+tiny||minicik
+tin||teneke; kalay
+tired||yorgun
+tiresome||bıktırıcı
+tiring||yorucu
+tissues|tissue|dokular
+tissue||doku
+toast||kızarmış ekmek
+tobermorite||tobermorit (mineral)
+today||bugün
+todorov||
+together||birlikte
+toilets|toilet|tuvaletler
+toilet||tuvalet
+told|tell|söyledi
+tolerable||katlanılabilir
+tolerance||tolerans
+tolerate||katlanmak
+toll||bedel; can kaybı
+tomatoes|tomato|domatesler
+tomato||domates
+tonnes|tonne|ton
+tonne||ton
+tons|ton|ton
+took|take|aldı
+tools|tool|aletler
+tool||alet
+toothed||dişli
+too||çok fazla; de, da
+topic||konu
+topple||devrilmek
+tops|top|tepeler
+top||üst; tepe
+torn|tear|yırtık
+toru||
+total||toplam
+touched|touch|dokundu
+touching|touch|dokunma
+touch||dokunmak
+tougher|tough|daha sert
+tourists|tourist|turistler
+tournament||turnuva
+towards||-e doğru
+towed|tow|çekildi
+towers|tower|kuleler
+tower||kule
+towns|town|kasabalar
+town||kasaba
+to||-e; -mek için
+traced|trace|izi sürüldü
+traces|trace|izler
+trace||iz; izini sürmek
+tracing|trace|izini sürme
+tracked|track|takip edildi
+track||iz, yol; takip etmek
+tractors|tractor|traktörler
+traded|trade|ticareti yapıldı
+trader||tüccar
+trades|trade|meslekler
+trade||ticaret
+traditionally||geleneksel olarak
+traditional||geleneksel
+tradition||gelenek
+traffic||trafik
+trained|train|eğitimli
+trainees|trainee|stajyerler
+trainee||stajyer
+training|train|eğitim
+trains|train|trenler
+train||tren; eğitmek
+traits|trait|özellikler
+transaction||işlem
+transferred|transfer|aktarıldı
+transformations|transformation|dönüşümler
+transformation||dönüşüm
+transformed|transform|dönüştürüldü
+transforming|transform|dönüştürme
+transform||dönüştürmek
+transition||geçiş
+translated|translate|çevrildi
+translation||çeviri
+translocated|translocate|başka yere taşındı
+transmission||iletim
+transparent||şeffaf
+transplanted|transplant|nakledildi
+transportation||taşımacılık
+transported|transport|taşındı
+transporting|transport|taşıma
+transport||ulaşım; taşımak
+trapped|trap|kapana kısılmış
+trap||tuzak; hapsetmek
+travelled|travel|seyahat etti
+travellers|traveller|yolcular
+travelling|travel|seyahat etme
+travels|travel|seyahat eder
+travel||seyahat
+trays|tray|tepsiler
+treated|treat|tedavi edildi; işlenmiş
+treating|treat|tedavi etme
+treatment||tedavi; işlem
+treats|treat|tedavi eder
+treat||tedavi etmek; davranmak
+tree's|tree|ağacın
+trees|tree|ağaçlar
+tree||ağaç
+trend||eğilim
+trials|trial|denemeler
+trial||deneme
+trickery||hilekârlık
+trick||hile
+tricycle||üç tekerlekli bisiklet
+tried|try|denedi
+trimming|trim|budama, kırpma
+tripled|triple|üç katına çıktı
+tropical||tropikal
+tropics||tropikal bölgeler
+troubled|trouble|sorunlu
+trouble||sorun
+trousers||pantolon
+trout||alabalık
+trucking||kamyon taşımacılığı
+trucks|truck|kamyonlar
+truck||kamyon
+true||doğru
+trunks|trunk|gövdeler
+trunk||gövde
+trusted|trust|güvenilen
+trustworthiness||güvenilirlik
+trustworthy||güvenilir
+trust||güven
+truth||gerçek
+trying|try|deneme
+try||denemek
+tsunamis|tsunami|tsunamiler
+tuberculosis||verem
+tubers|tuber|yumrular
+tubes|tube|tüpler
+tube||tüp
+tudor's||
+tudor||
+tunisia||
+tunnelling|tunnel|tünel açma
+tunnels|tunnel|tüneller
+tunnel||tünel
+turkey||hindi
+turmeric||zerdeçal
+turn-by-turn||adım adım (yol tarifi)
+turned|turn|döndü; dönüştü
+turning|turn|dönme
+turns|turn|döner
+turn||dönmek; sıra
+turtles|turtle|kaplumbağalar
+tuscany||
+twelve||on iki
+twenties||yirmili yaşlar
+twentieth||yirminci
+twenty-five||yirmi beş
+twenty-four||yirmi dört
+twenty-seven||yirmi yedi
+twenty||yirmi
+twice||iki kez
+twigs|twig|ince dallar
+twins|twin|ikizler
+two-thirds||üçte iki
+two-wheeled||iki tekerlekli
+two||iki
+typed|type|yazıldı
+types|type|türler
+type||tür
+typhoons|typhoon|tayfunlar
+typically||genellikle
+typical||tipik
+typing|type|yazma
+tyres|tyre|lastikler
+tyre||lastik
+u-shaped||U biçimli
+ultimately||sonuçta
+ultrasound||ultrason
+umbrellas|umbrella|şemsiyeler
+umbrella||şemsiye
+unable||yapamayan
+unambiguous||açık, net
+unaware||habersiz
+uncertainty||belirsizlik
+uncertain||belirsiz
+unchanged||değişmemiş
+unclear||belirsiz
+uncomfortable||rahatsız
+uncompressed||sıkıştırılmamış
+unconscious||bilinçsiz
+unconventional||alışılmadık
+uncorrected||düzeltilmemiş
+uncut||kesilmemiş
+undemanding||zahmetsiz
+undeniable||inkâr edilemez
+under-stimulated||yeterince uyarılmamış
+underestimated|underestimate|hafife alınmış
+underground||yeraltı
+underlying||altta yatan
+undermine||zayıflatmak
+undermining|undermine|zayıflatma
+underpaid||az maaşlı
+understandable||anlaşılır
+understanding|understand|anlayış
+understands|understand|anlar
+understand||anlamak
+understood|understand|anlaşıldı
+undertaken|undertake|üstlenilmiş
+underwater||su altı
+under||altında
+undeveloped||gelişmemiş
+undoubtedly||şüphesiz
+uneconomical||ekonomik olmayan
+unequally||eşit olmayan biçimde
+unevenly||düzensiz biçimde
+uneven||düzensiz
+unexpectedly||beklenmedik şekilde
+unexpected||beklenmedik
+unfairly||haksız yere
+unfairness||adaletsizlik
+unfamiliar||yabancı, alışılmadık
+unfortunate||talihsiz
+unfounded||asılsız
+unfriendly||düşmanca
+unguided||rehbersiz
+unhealthy||sağlıksız
+uniform||tek tip; üniforma
+unihemispheric||tek yarıküreli (uyku)
+unimportant||önemsiz
+unintended||istenmeyen
+unintentionally||istemeden
+unions|union|sendikalar; birlikler
+union||birlik
+united||birleşik
+units|unit|birimler
+unit||birim
+universally||evrensel olarak
+universal||evrensel
+universities|university|üniversiteler
+university||üniversite
+unknown||bilinmeyen
+unless||-medikçe
+unlikely||olası değil
+unlike||-in aksine
+unloaded|unload|boşaltıldı
+unmanly||erkeğe yakışmayan
+unnecessary||gereksiz
+unoccupied||boş
+unplanned||plansız
+unpleasant||hoş olmayan
+unpopular||sevilmeyen
+unprecedented||eşi görülmemiş
+unquestioned||sorgulanmamış
+unrealistic||gerçekçi olmayan
+unreinforced||pekiştirilmemiş; donatısız
+unrelated||ilgisiz
+unreliable||güvenilmez
+unremarkable||sıradan
+unresolved||çözülmemiş
+unrewarding||tatminsiz
+unstructured||yapılandırılmamış
+unsuccessful||başarısız
+unsuitable||uygunsuz
+unsurprisingly||şaşırtıcı olmayan biçimde
+unthinkable||düşünülemez
+until||-e kadar
+untrained||eğitimsiz
+untreated||arıtılmamış
+untrustworthy||güvenilmez
+unusable||kullanılamaz
+unusually||alışılmadık derecede
+unusual||alışılmadık
+unwilling||isteksiz
+updated|update|güncellendi
+updating|update|güncelleme
+upload||yüklemek
+upper||üst
+upset||üzgün; bozmak
+upstream||akıntıya karşı, yukarı havzada
+upwards||yukarı doğru
+up||yukarı
+urban||kentsel
+urged|urge|ısrarla istedi
+urging|urge|teşvik etme
+used|use|kullanıldı (used to: eskiden)
+usefulness||yararlılık
+useful||yararlı
+users|user|kullanıcılar
+user||kullanıcı
+uses|use|kullanır; kullanımlar
+use||kullanmak; kullanım
+using|use|kullanma
+usually||genellikle
+usual||olağan
+us||bizi, bize
+vain||boş (in vain: boşuna)
+vallortigara's||
+vallortigara||
+valuable||değerli
+valued|value|değer verilen
+values|value|değerler
+value||değer
+vanilla||vanilya
+van||kamyonet
+vapour||buhar
+variations|variation|farklılıklar
+varied|vary|çeşitli
+varies|vary|değişir
+varieties|variety|çeşitler
+variety||çeşit
+varying|vary|değişen
+vary||değişmek
+vast||geniş, muazzam
+vault's|vault|kasanın
+vault||kasa; mahzen
+vavilov||
+vegetables|vegetable|sebzeler
+vegetation||bitki örtüsü
+vehicles|vehicle|araçlar
+velocipede||ilk bisiklet türü
+venice||
+ventilation||havalandırma
+vents|vent|havalandırma delikleri
+venture||girişim
+versailles||
+versatile||çok yönlü
+versions|version|sürümler
+version||sürüm
+vertically||dikey olarak
+vertical||dikey
+very||çok
+vessels|vessel|gemiler
+vessel||gemi; kap
+vet||veteriner
+viable||uygulanabilir
+vibration||titreşim
+victorian||Viktorya dönemi
+victoria||
+video||video
+vietnam||
+viewing|view|izleme
+views|view|görüşler
+view||görüş
+vigilance||tetikte olma
+vigorously||kuvvetle
+vigorous||güçlü, canlı
+villagers|villager|köylüler
+villages|village|köyler
+village||köy
+vines|vine|asmalar
+vine||asma
+vinyl||vinil
+violence||şiddet
+violent||şiddetli
+violin||keman
+virgin||el değmemiş
+virtually||neredeyse
+virtual||sanal
+viruses|virus|virüsler
+virus||virüs
+visibility||görünürlük
+visible||görünür
+vision||görme; vizyon
+visited|visit|ziyaret edildi
+visiting|visit|ziyaret etme
+visitors|visitor|ziyaretçiler
+visit||ziyaret
+visual||görsel
+vitruvius||
+vocabulary||kelime dağarcığı
+vocalisation||ses çıkarma
+voices|voice|sesler
+voice||ses
+volcanic||volkanik
+volume||hacim; ses düzeyi
+voluntary||gönüllü
+volunteer's|volunteer|gönüllünün
+volunteers|volunteer|gönüllüler
+volunteer||gönüllü
+von||
+voters|voter|seçmenler
+voyages|voyage|yolculuklar
+voyage||deniz yolculuğu
+vulcanisation||vulkanizasyon
+vulcanised|vulcanise|vulkanize edilmiş
+vulnerabilities|vulnerability|zayıf noktalar
+vulnerable||savunmasız
+wagered|wager|bahse girdi
+wages|wage|ücretler
+wage||ücret
+wagner||
+waiting|wait|bekleme
+waits|wait|bekler
+wait||beklemek
+wake||uyanmak
+waking|wake|uyanık; uyanma
+walden||
+walked|walk|yürüdü
+walker||yürüyüşçü
+walking|walk|yürüme
+walk||yürümek
+walls|wall|duvarlar
+wall||duvar
+wandering|wander|dolaşan
+wander||dolaşmak
+wanted|want|istedi
+wanting|want|isteyen
+want||istemek
+warehouses|warehouse|depolar
+warehouse||depo
+warmed|warm|ısındı
+warmer|warm|daha sıcak
+warming|warm|ısınma
+warms|warm|ısıtır
+warmth||sıcaklık
+warm||ılık; ısıtmak
+warned|warn|uyardı
+warnings|warning|uyarılar
+warning|warn|uyarı
+warns|warn|uyarır
+warn||uyarmak
+warriors|warrior|savaşçılar
+warship||savaş gemisi
+wars|war|savaşlar
+war||savaş
+washed|wash|yıkandı
+washing|wash|yıkama
+wash||yıkamak
+wasted|waste|boşa harcanmış
+waste||atık; israf etmek
+was|be|idi
+watched|watch|izledi
+watches|watch|izler
+watching|watch|izleme
+watchman||bekçi
+watch||izlemek
+water's|water|suyun
+watering|water|sulama
+waterproof||su geçirmez
+waters|water|sular
+water||su
+watson||
+waves|wave|dalgalar
+wave||dalga
+waxy||mumsu
+wax||mum (bal mumu)
+ways|way|yollar
+way||yol; şekil
+weakened|weaken|zayıfladı
+weakening|weaken|zayıflama
+weakens|weaken|zayıflatır
+weaken||zayıflatmak
+weaker|weak|daha zayıf
+weaknesses|weakness|zayıf yönler
+weakness||zayıflık
+weak||zayıf
+wealthier|wealthy|daha zengin
+wealthiest|wealthy|en zengin
+wealthy||zengin
+wealth||zenginlik
+wearable||giyilebilir
+wearers|wearer|takanlar
+wearer||takan kişi
+wearing|wear|giyme
+wear||giymek, takmak
+weathering|weather|aşınma
+weather||hava durumu
+weaver||dokumacı
+website||web sitesi
+web||ağ
+weeds|weed|yabani otlar
+weed||yabani ot
+weekend||hafta sonu
+weekly||haftalık
+weeks|week|haftalar
+week||hafta
+weighed|weigh|tartıldı
+weighing|weigh|tartma
+weighted|weight|ağırlıklandırılmış
+weights|weight|ağırlıklar
+weight||ağırlık
+weigh||tartmak
+weirs|weir|bentler
+welcomed|welcome|memnuniyetle karşılandı
+welcomes|welcome|memnuniyetle karşılar
+welfare||refah
+well-being||iyi oluş
+well-designed||iyi tasarlanmış
+well-directed||iyi yönlendirilmiş
+well-known||iyi bilinen
+well-made||iyi yapılmış
+well-maintained||bakımlı
+wellbeing||iyi oluş
+wells|well|kuyular
+well||iyi
+went|go|gitti
+were|be|idi(ler)
+werner||
+western||batı
+west||batı
+wetlands|wetland|sulak alanlar
+wetland||sulak alan
+wet||ıslak
+we||biz
+whalebone||balina çubuğu
+whales|whale|balinalar
+whatever||her ne
+what||ne
+wheat||buğday
+wheels|wheel|tekerlekler
+wheel||tekerlek
+whenever||her ne zaman
+when||ne zaman; -dığında
+whereas||oysa
+where||nerede
+whether||-ip -mediği
+whichever||hangisi olursa
+which||hangi; ki
+while||-iken; oysa
+white||beyaz
+whole||bütün
+whom||kimi
+whorf's||
+whorf||
+whose||kimin
+who||kim; ki
+why||neden
+wickham||
+wicks|wick|fitiller
+wick||fitil
+widely||yaygın olarak
+widened|widen|genişledi
+widening|widen|genişleme
+wider|wide|daha geniş
+widespread||yaygın
+wide||geniş
+width||genişlik
+wilder|wild|daha vahşi
+wildfires|wildfire|orman yangınları
+wildflowers|wildflower|kır çiçekleri
+wildflower||kır çiçeği
+wildlife||yaban hayatı
+wild||vahşi, yabani
+wilhelm||
+william||
+willing||istekli
+willis||
+willow||söğüt
+will||-ecek; irade
+winawer's||
+winawer||
+wind's|wind|rüzgârın
+winding|wind|kıvrımlı
+windows|window|pencereler
+window||pencere
+winds|wind|rüzgârlar
+wind||rüzgâr
+wines|wine|şaraplar
+wine||şarap
+wings|wing|kanatlar
+wing||kanat
+winner||kazanan
+winters|winter|kışlar
+winter||kış
+wiped|wipe|silindi
+wires|wire|teller
+wire||tel
+wisdom||bilgelik
+wisely||akıllıca
+wise||bilge
+wished|wish|diledi
+wishes|wish|dilekler
+wish||dilek; dilemek
+withdrawal||geri çekme
+withdrawn|withdraw|geri çekilmiş
+withdraw||geri çekmek
+within||içinde
+without||-sız, olmadan
+withstand||dayanmak
+with||ile
+woken|wake|uyanmış
+woke|wake|uyandı
+wolfers||
+wolves|wolf|kurtlar
+woman||kadın
+women's|woman|kadınların
+women|woman|kadınlar
+wooden||ahşap
+woodlands|woodland|ormanlık alanlar
+woodland||ormanlık
+wood||tahta; orman
+woolwich||
+wool||yün
+wording||ifade biçimi
+words|word|kelimeler
+word||kelime
+worked|work|çalıştı
+workers|worker|işçiler
+worker||işçi
+working-class||işçi sınıfı
+working|work|çalışan; çalışma
+workmanship||işçilik
+workplaces|workplace|işyerleri
+workplace||işyeri
+worksheets|worksheet|çalışma kâğıtları
+worksheet||çalışma kâğıdı
+workspaces|workspace|çalışma alanları
+works|work|çalışır; eserler
+work||çalışmak; iş
+world's|world|dünyanın
+world-class||dünya çapında
+worldwide||dünya çapında
+world||dünya
+worn|wear|giyilmiş; aşınmış
+worried|worry|endişeli
+worrying||endişe verici
+worry||endişelenmek
+worse|bad|daha kötü
+worst|bad|en kötü
+worthwhile||değerli, zahmetine değer
+worth||değer
+would|will|-erdi
+wrapped|wrap|sarılmış
+wrap||sarmak
+wrens|wren|çalıkuşları
+wright||
+writer's|writer|yazarın
+writers|writer|yazarlar
+writer||yazar
+writes|write|yazar
+write||yazmak
+writing|write|yazı
+written|write|yazılmış
+wrongly||yanlış şekilde
+wrong||yanlış
+wrote|write|yazdı
+wyeth||
+xv's||
+xv||
+yachts|yacht|yatlar
+years|year|yıllar
+year||yıl
+yellow||sarı
+yes||evet
+yet||yine de, ancak
+yields|yield|verim
+yimithirr||
+york||
+younger|young|daha genç
+young||genç
+your||senin
+you||sen, siz
+zealand's||
+zealand||
+zero||sıfır
+zoo||hayvanat bahçesi

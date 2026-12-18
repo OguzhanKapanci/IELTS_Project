@@ -1,5 +1,4 @@
-﻿using System.Collections.Concurrent;
-using System.Security.Claims;
+﻿using System.Security.Claims;
 using IELTS_Project.Data;
 using IELTS_Project.Models;
 using IELTS_Project.Services;
@@ -17,22 +16,17 @@ namespace IELTS_Project.Controllers
         private const int MaxEntriesPerUser = 3000;
         private const int CardsPerSession = 20;
 
-        // Aynı kullanıcı "Anlamlarını getir"e iki kez basarsa iki istek (iki ücret) olmasın
-        private static readonly ConcurrentDictionary<string, byte> Filling = new();
-
         private readonly AppDbContext _db;
-        private readonly VocabularyService _vocab;
         private readonly WordGameService _game;
-        private readonly ILogger<VocabularyController> _logger;
         private readonly MembershipService _membership;
+        private readonly GlossaryService _glossary;
 
-        public VocabularyController(AppDbContext db, VocabularyService vocab, WordGameService game, ILogger<VocabularyController> logger, MembershipService membership)
+        public VocabularyController(AppDbContext db, WordGameService game, MembershipService membership, GlossaryService glossary)
         {
             _membership = membership;
             _db = db;
-            _vocab = vocab;
             _game = game;
-            _logger = logger;
+            _glossary = glossary;
         }
 
         // Speaking konularının Türkçe adları (konu adı speaking.txt'deki ile aynı olmalı)
@@ -224,6 +218,11 @@ namespace IELTS_Project.Controllers
             if (filter == "learning") query = query.Where(v => v.Box < VocabularyService.LearnedBox);
             if (filter == "learned") query = query.Where(v => v.Box >= VocabularyService.LearnedBox);
 
+            // Sözlükten önceki eski kelimeler: anlamı yoksa sözlükteki genel anlamla doldurulur
+            var missing = await Mine.Where(v => v.Meaning == null).Take(300).ToListAsync();
+            foreach (var e in missing) e.Meaning = _glossary.GeneralMeaning(e.Term);
+            if (missing.Any(e => e.Meaning != null)) await _db.SaveChangesAsync();
+
             var today = await _membership.VocabularyTodayAsync(UserId);
             var vm = new VocabularyIndexVm
             {
@@ -233,8 +232,7 @@ namespace IELTS_Project.Controllers
                 Total = await Mine.CountAsync(),
                 Learned = await Mine.CountAsync(v => v.Box >= VocabularyService.LearnedBox),
                 Due = await Mine.CountAsync(v => v.Meaning != null && v.NextReviewAt <= now),
-                // Anlamı olmayan ya da örnek cümlesinin Türkçesi henüz olmayan kelimeler
-                MissingMeaning = await Mine.CountAsync(v => v.Meaning == null || (v.Example != null && v.ExampleTr == null)),
+                MissingMeaning = await Mine.CountAsync(v => v.Meaning == null),
                 Entries = await query
                     .OrderByDescending(v => v.CreatedAt)
                     .Select(v => new VocabularyEntryVm(v.Id, v.Term, v.Context, v.SourceTitle, v.SourceSkill,
@@ -245,10 +243,13 @@ namespace IELTS_Project.Controllers
             return View(vm);
         }
 
-        // POST /Vocabulary/Add  (sınav ekranından, JSON döner)  form: term, context, attemptId
+        // POST /Vocabulary/Add  (Reading sınav ekranından, JSON döner)
+        //   form: term, context (seçimin geçtiği cümle), attemptId, part (metin sırası), exact (öğrenci seçeneklerden birini seçti)
+        // Anlam sözlükten gelir (GlossaryService), yapay zekâ kullanılmaz. Seçilen kelime bir öbeğin parçasıysa
+        // önce seçenekler döner ("ask: sormak" / "ask for: istemek"); öğrencinin seçtiği seçenek exact=true ile tekrar gönderilir.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Add(string? term, string? context, int? attemptId)
+        public async Task<IActionResult> Add(string? term, string? context, int? attemptId, int? part, bool exact = false)
         {
             term = string.Join(' ', (term ?? string.Empty).Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries))
                 .Trim(' ', '.', ',', ';', ':', '!', '?', '"', '\'', '(', ')', '“', '”', '‘', '’');
@@ -256,11 +257,34 @@ namespace IELTS_Project.Controllers
             if (term.Length == 0 || !term.Any(char.IsLetter))
                 return Json(new { ok = false, message = "Önce bir kelime seç." });
             if (term.Length > VocabularyService.MaxTermLength || term.Split(' ').Length > VocabularyService.MaxTermWords)
-                return Json(new { ok = false, message = $"Deftere en fazla {VocabularyService.MaxTermWords} kelimelik bir ifade ekleyebilirsin." });
+                return Json(new { ok = false, message = "Bir kelime seç." });
 
-            var key = VocabularyService.KeyOf(term);
-            if (await Mine.AnyAsync(v => v.TermKey == key))
-                return Json(new { ok = true, message = $"\"{term}\" zaten defterinde." });
+            // Kaynak test: sadece kullanıcının kendi denemesiyse
+            var source = attemptId == null ? null : await _db.TestAttempts
+                .Where(a => a.Id == attemptId && a.UserId == UserId)
+                .Select(a => new { a.ExamTest.Title, a.ExamTest.Skill })
+                .FirstOrDefaultAsync();
+            if (source == null || source.Skill != ExamSkill.Reading)
+                return Json(new { ok = false, message = "Deftere Reading metinlerinden kelime eklenebilir." });
+
+            context = context?.Trim();
+            if (context?.Length > 400) context = context[..400];
+
+            var passage = GlossaryService.PassageKey(source.Title, part ?? 0);
+            var options = _glossary.Lookup(term, context, passage, wordOnly: exact);
+            if (options.Count == 0)
+                return Json(new { ok = false, message = term.Contains(' ') ? "Bir kelime seç." : "Bu kelimenin sözlükte anlamı yok." });
+            if (options.Count > 1)
+                return Json(new { ok = false, choose = options.Select(o => new { term = o.Term, meaning = o.Meaning }) });
+
+            var chosen = options[0];
+            var key = VocabularyService.KeyOf(chosen.Term);
+            var existing = await Mine.FirstOrDefaultAsync(v => v.TermKey == key);
+            if (existing != null)
+            {
+                if (existing.Meaning == null) { existing.Meaning = chosen.Meaning; await _db.SaveChangesAsync(); }
+                return Json(new { ok = true, message = $"\"{chosen.Term}\" zaten defterinde." });
+            }
 
             if (await Mine.CountAsync() >= MaxEntriesPerUser)
                 return Json(new { ok = false, message = "Defterin dolu. Öğrendiğin kelimelerden bazılarını silebilirsin." });
@@ -270,23 +294,15 @@ namespace IELTS_Project.Controllers
             if (denied != null)
                 return Json(new { ok = false, message = denied });
 
-            // Kaynak test: sadece kullanıcının kendi denemesiyse
-            var source = attemptId == null ? null : await _db.TestAttempts
-                .Where(a => a.Id == attemptId && a.UserId == UserId)
-                .Select(a => new { a.ExamTest.Title, a.ExamTest.Skill })
-                .FirstOrDefaultAsync();
-
-            context = context?.Trim();
-            if (context?.Length > 400) context = context[..400];
-
             _db.VocabularyEntries.Add(new VocabularyEntry
             {
                 UserId = UserId,
-                Term = term,
+                Term = chosen.Term,
                 TermKey = key,
+                Meaning = chosen.Meaning,
                 Context = string.IsNullOrEmpty(context) ? null : context,
-                SourceTitle = source?.Title,
-                SourceSkill = source?.Skill,
+                SourceTitle = source.Title,
+                SourceSkill = source.Skill,
                 NextReviewAt = DateTime.UtcNow,
                 CreatedAt = DateTime.UtcNow
             });
@@ -298,64 +314,10 @@ namespace IELTS_Project.Controllers
             catch (DbUpdateException)
             {
                 // Aynı anda iki kez eklenmeye çalışıldı (benzersiz indeks)
-                return Json(new { ok = true, message = $"\"{term}\" zaten defterinde." });
+                return Json(new { ok = true, message = $"\"{chosen.Term}\" zaten defterinde." });
             }
 
-            return Json(new { ok = true, message = $"\"{term}\" deftere eklendi." });
-        }
-
-        // POST /Vocabulary/Meanings  -> anlamı olmayan kelimeleri tek istekte yapay zekâyla doldurur (sadece kullanıcı basınca)
-        [HttpPost]
-        [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Meanings()
-        {
-            // Kullanıcı sayfadan çıksa da istek tamamlanır ve anlamlar kaydedilir (iptal edilen istek de ücretlendirilir)
-            var ct = CancellationToken.None;
-            var userId = UserId;
-            if (!Filling.TryAdd(userId, 0)) return RedirectToAction(nameof(Index));
-
-            try
-            {
-                var entries = await Mine.Where(v => v.Meaning == null)
-                    .OrderBy(v => v.CreatedAt)
-                    .Take(VocabularyService.MaxMeaningsPerRequest)
-                    .ToListAsync(ct);
-
-                var filled = 0;
-                if (entries.Count > 0)
-                {
-                    filled = await _vocab.FillMeaningsAsync(entries, ct);
-                    await _db.SaveChangesAsync(ct);
-                }
-
-                // Eski kelimeler: örnek cümlesi var ama Türkçesi yok -> sadece cümleyi çevir
-                var untranslated = await Mine.Where(v => v.Meaning != null && v.Example != null && v.ExampleTr == null)
-                    .OrderBy(v => v.CreatedAt)
-                    .Take(VocabularyService.MaxMeaningsPerRequest)
-                    .ToListAsync(ct);
-                var translated = 0;
-                if (untranslated.Count > 0)
-                {
-                    translated = await _vocab.TranslateExamplesAsync(untranslated, ct);
-                    await _db.SaveChangesAsync(ct);
-                }
-
-                var parts = new List<string>();
-                if (filled > 0) parts.Add($"{filled} kelimenin anlamı eklendi");
-                if (translated > 0) parts.Add($"{translated} örnek cümlenin Türkçesi eklendi");
-                if (parts.Count > 0) TempData["VocabMessage"] = string.Join(", ", parts) + ".";
-            }
-            catch (GradingException ex)
-            {
-                _logger.LogWarning("Kelime anlamları getirilemedi: {Message}", ex.Message);
-                TempData["VocabError"] = "Anlamlar şu an getirilemedi. Birkaç dakika sonra tekrar dene.";
-            }
-            finally
-            {
-                Filling.TryRemove(userId, out _);
-            }
-
-            return RedirectToAction(nameof(Index));
+            return Json(new { ok = true, message = $"\"{chosen.Term}\" deftere eklendi: {chosen.Meaning}" });
         }
 
         // POST /Vocabulary/Edit  -> kullanıcı anlamı kendisi yazar/düzeltir

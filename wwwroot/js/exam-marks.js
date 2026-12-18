@@ -2,8 +2,8 @@
 // - Metni fareyle ya da parmakla/kalemle seç: küçük bir menü açılır ("Vurgula", "Not ekle").
 //   Fareyle seçip sağ tıklamak da aynı menüyü açar.
 // - Vurgulu yere tıkla/dokun: notu yaz ya da vurguyu kaldır.
-// - Kısa bir seçimde (en fazla 6 kelime) "Deftere ekle": kelime, geçtiği cümleyle kelime defterine kaydedilir.
-//   Sınav sırasında anlam gösterilmez; anlamlar sonra defter sayfasında getirilir.
+// - Reading'de kısa bir seçimde "Deftere ekle": kelime, o metindeki anlamıyla (sözlükten) ve geçtiği cümleyle
+//   kelime defterine kaydedilir. Kelime bir öbeğin parçasıysa ("ask" / "ask for") önce hangisi olduğu sorulur.
 // - Vurgular ve notlar cevaplarla birlikte saklanır (sayfa yenilense de, başka cihazdan girilse de kalır).
 //
 // Nasıl saklanır? Her vurgu, bulunduğu alanın ([data-hl-root]) düz metnindeki başlangıç ve bitiş
@@ -140,7 +140,7 @@
         const end = offsetOf(rootA, range.endContainer, range.endOffset);
         if (end - start < 1) return null;
         const text = sel.toString().replace(/\s+/g, ' ').trim();
-        return { root: rootA.dataset.hlRoot, start, end, rect: range.getBoundingClientRect(), text, block: a };
+        return { root: rootA.dataset.hlRoot, start, end, rect: range.getBoundingClientRect(), range: range.cloneRange(), text, block: a };
     }
 
     // Kelime defteri için: seçimin geçtiği cümle (paragraf etiketi, soru numarası, kutular hariç)
@@ -166,6 +166,7 @@
         let top = below ? rect.bottom + 10 : rect.top - h - 10;
         if (top < 8) top = rect.bottom + 10;
         if (top + h > window.innerHeight - 8) top = Math.max(8, rect.top - h - 10);
+        top = Math.max(8, Math.min(top, window.innerHeight - h - 8)); // seçim ekran dışına kaydıysa da görünür kalsın
         el.style.left = left + 'px';
         el.style.top = top + 'px';
     }
@@ -194,17 +195,58 @@
     const vocabUrl = examForm?.dataset.vocabUrl;
     const tokenInput = examForm?.querySelector('input[name="__RequestVerificationToken"]');
 
-    async function addToVocabulary(sel) {
-        const body = new URLSearchParams({ term: sel.text, context: contextOf(sel.block, sel.text), attemptId: String(ui.attemptId) });
+    // Kelime bir öbeğin parçasıysa seçenekler: "ask — sormak" / "ask for — istemek"
+    const chooser = document.createElement('div');
+    chooser.className = 'hl-menu hl-choose';
+    chooser.hidden = true;
+    document.body.appendChild(chooser);
+    chooser.addEventListener('pointerdown', e => e.preventDefault());
+
+    async function addToVocabulary(sel, term, exact) {
+        const part = (/-(\d+)$/.exec(sel.root) || [])[1] || '';
+        const body = new URLSearchParams({
+            term: term || sel.text, context: sel.context || contextOf(sel.block, sel.text),
+            attemptId: String(ui.attemptId), part, exact: exact ? 'true' : 'false'
+        });
         if (tokenInput) body.append('__RequestVerificationToken', tokenInput.value);
         try {
             const res = await fetch(vocabUrl, { method: 'POST', body, credentials: 'same-origin' });
             const data = res.ok ? await res.json() : null;
+            if (data?.choose) {
+                showChoices({ ...sel, context: body.get('context') }, data.choose);
+                return;
+            }
             showToast(data?.message || 'Deftere eklenemedi. Tekrar dene.');
         } catch {
             showToast('Bağlantı yok; kelime deftere eklenemedi.');
         }
     }
+
+    function showChoices(sel, options) {
+        chooser.replaceChildren();
+        const title = document.createElement('p');
+        title.className = 'hl-choose-title';
+        title.textContent = 'Hangisini ekleyelim?';
+        chooser.appendChild(title);
+        for (const o of options) {
+            const b = document.createElement('button');
+            b.type = 'button';
+            const t = document.createElement('strong');
+            t.textContent = o.term;
+            b.append(t, ' — ' + o.meaning);
+            b.addEventListener('click', () => {
+                chooser.hidden = true;
+                addToVocabulary(sel, o.term, true);
+            });
+            chooser.appendChild(b);
+        }
+        // Cevap gelene kadar sayfa kaymış olabilir: konumu seçimin şimdiki yerinden hesapla
+        placeNear(chooser, sel.range ? sel.range.getBoundingClientRect() : sel.rect, touchLike());
+    }
+
+    document.addEventListener('pointerdown', e => {
+        if (!chooser.hidden && !chooser.contains(e.target)) chooser.hidden = true;
+    });
 
     function hideMenu() {
         menu.hidden = true;

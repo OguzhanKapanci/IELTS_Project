@@ -12,12 +12,12 @@
             @if (Model.Total == 0)
             {
                 <h2>Defterinde henüz kelime yok</h2>
-                <p class="muted">Bir Reading ya da Listening testinde kelime seçip "Deftere ekle" dediğinde burada tekrar edebilirsin.</p>
+                <p class="muted">Bir Reading testinde kelime seçip "Deftere ekle" dediğinde burada tekrar edebilirsin.</p>
             }
             else if (Model.MissingMeaning > 0)
             {
-                <h2>Önce anlamları getir</h2>
-                <p class="muted">Tekrar kartları için kelimelerin anlamı gerekiyor. Defterine dönüp "Anlamlarını getir" de.</p>
+                <h2>Önce anlamları ekle</h2>
+                <p class="muted">Tekrar kartları için kelimelerin anlamı gerekiyor. Defterinde anlamı olmayan kelimelere anlamını yazabilirsin.</p>
                 <a asp-action="Index" class="btn-ink">Defterime git</a>
             }
             else
@@ -58,22 +58,6 @@
                                 <span class="pg-tag">@c.PartOfSpeech</span>
                             }
                         </p>
-                        @if (c.Example != null)
-                        {
-                            <dl class="vc-defs">
-                                <div>
-                                    <dt>Örnek:</dt>
-                                    <dd lang="en">@c.Example</dd>
-                                </div>
-                                @if (c.ExampleTr != null)
-                                {
-                                    <div>
-                                        <dt>Anlamı:</dt>
-                                        <dd class="vc-example-tr">@c.ExampleTr</dd>
-                                    </div>
-                                }
-                            </dl>
-                        }
                     </div>
                 </article>
             }

@@ -80,6 +80,7 @@ builder.Services.AddScoped<MembershipService>();   // üyelik planları ve hakla
 builder.Services.AddScoped<ProgressService>();     // İlerleme paneli
 builder.Services.AddScoped<StudyPlanGenerator>();  // yapay zekâ çalışma planı
 builder.Services.AddScoped<VocabularyService>();   // kelime defteri
+builder.Services.AddSingleton<GlossaryService>();  // kelime defteri sözlüğü (SeedData/Glossary)
 builder.Services.AddScoped<WordListImporter>();    // hazır kelime listeleri
 builder.Services.AddScoped<WordGameService>();     // kelime oyunu
 builder.Services.AddSingleton<GradingQueue>();

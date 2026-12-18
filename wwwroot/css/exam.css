@@ -2027,6 +2027,24 @@ mark.hl-note {
     background: var(--ex-cream);
 }
 
+/* Deftere ekle: kelime mi, öbek mi? */
+.hl-menu.hl-choose {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: min(22rem, calc(100vw - 16px));
+}
+
+.hl-choose-title {
+    margin: .35rem .9rem .15rem;
+    font-size: .8125rem;
+    color: var(--ex-muted, #6b6152);
+}
+
+.hl-menu.hl-choose button {
+    text-align: left;
+    white-space: normal;
+}
+
 .hl-pop {
     width: min(20rem, calc(100vw - 16px));
     padding: .875rem;

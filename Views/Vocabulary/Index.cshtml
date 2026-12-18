@@ -43,9 +43,9 @@
         <section class="vc-empty">
             <h2>Defterin henüz boş</h2>
             <ol>
-                <li>Bir Reading ya da Listening testinde bilmediğin bir kelimeyi fareyle ya da parmağınla seç.</li>
-                <li>Açılan küçük menüden <strong>"Deftere ekle"</strong>ye bas. Kelime, geçtiği cümleyle birlikte kaydedilir.</li>
-                <li>Test bitince buraya gel, <strong>"Anlamlarını getir"</strong> de ve kartlarla tekrar et.</li>
+                <li>Bir Reading testinde bilmediğin bir kelimeyi fareyle ya da parmağınla seç.</li>
+                <li>Açılan küçük menüden <strong>"Deftere ekle"</strong>ye bas. Kelime, o metindeki anlamıyla ve geçtiği cümleyle birlikte kaydedilir. Kelime bir öbeğin parçasıysa (<em>ask for</em> gibi) hangisini ekleyeceğini seçersin.</li>
+                <li>Buraya gel ve kartlarla tekrar et.</li>
             </ol>
             <a asp-controller="Reading" asp-action="Index" class="btn-ink">Reading testlerine git</a>
         </section>
@@ -64,10 +64,7 @@
 
             @if (Model.MissingMeaning > 0)
             {
-                <form asp-action="Meanings" method="post" id="meaningsForm">
-                    <button type="submit" class="btn-line">Anlamlarını getir (@Math.Min(Model.MissingMeaning, IELTS_Project.Services.VocabularyService.MaxMeaningsPerRequest) kelime)</button>
-                </form>
-                <p class="pg-note">Anlamı olmayan kelimelerin Türkçe anlamı, türü, örnek cümlesi ve cümlenin Türkçesi yapay zekâyla tek seferde eklenir. Sadece sen bastığında çalışır.</p>
+                <p class="pg-note">@Model.MissingMeaning kelimenin anlamı sözlükte yok. Anlamını kendin yazınca tekrar kartlarına eklenir.</p>
             }
         </div>
 
@@ -106,23 +103,9 @@
                                 }
                                 else
                                 {
-                                    <dd class="vc-meaning is-missing">henüz eklenmedi</dd>
+                                    <dd class="vc-meaning is-missing">sözlükte yok, kendin yazabilirsin</dd>
                                 }
                             </div>
-                            @if (e.Example != null)
-                            {
-                                <div class="vc-def-example">
-                                    <dt>Örnek:</dt>
-                                    <dd lang="en">@e.Example</dd>
-                                </div>
-                                @if (e.ExampleTr != null)
-                                {
-                                    <div>
-                                        <dt>Anlamı:</dt>
-                                        <dd class="vc-example-tr">@e.ExampleTr</dd>
-                                    </div>
-                                }
-                            }
                         </dl>
                     </div>
 

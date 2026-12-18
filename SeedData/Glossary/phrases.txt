@@ -1,0 +1,672 @@
+# Birlikte anlam taşıyan öbekler: sözlük hali | anlam. Sözlük halindeki her kelime, metindeki çekimli biçimiyle de eşleşir
+# (carry out -> carried out, carrying out). Öğrenci öbeğin bir kelimesini seçerse hem kelime hem öbek seçenek olarak gösterilir.
+a number of|birkaç, bir dizi
+a range of|çeşitli
+a series of|bir dizi
+a variety of|çeşitli
+a great deal of|çok miktarda
+a handful of|bir avuç, birkaç
+a matter of|meselesi; birkaç (a matter of hours)
+thousand of|binlerce
+hundred of|yüzlerce
+million of|milyonlarca
+billion of|milyarlarca
+tens of|onlarca
+dozen of|düzinelerce
+according to|-e göre
+as well as|-in yanı sıra
+as well|de, da; ayrıca
+such as|gibi
+rather than|yerine, -den ziyade
+in order to|-mek için
+because of|yüzünden
+instead of|yerine
+in addition|ayrıca
+in fact|aslında
+in terms of|açısından
+in particular|özellikle
+in general|genel olarak
+by contrast|buna karşın
+regardless of|-den bağımsız olarak, ne olursa olsun
+contrary to|-in aksine
+as a result|sonuç olarak
+as a result of|-in sonucu olarak
+on the other hand|öte yandan
+on average|ortalama olarak
+at least|en az
+at first|ilk başta
+at the same time|aynı zamanda
+at the time|o zamanlar
+for example|örneğin
+for instance|örneğin
+of course|elbette
+so that|-sin diye
+even though|-e rağmen
+even if|-se bile
+as if|sanki
+as long as|-dığı sürece
+no longer|artık değil
+up to|-e kadar
+out of|-in dışına; arasından
+ahead of|önünde, -den önce
+away from|-den uzak
+in front of|önünde
+on behalf of|adına
+in favour of|lehine
+in the long term|uzun vadede
+by hand|elle
+well over|-in çok üzerinde
+better off|daha iyi durumda
+close together|birbirine yakın
+together with|ile birlikte
+at all|hiç
+as opposed to|-in aksine
+in turn|karşılığında; sırayla
+in practice|uygulamada
+in the past|geçmişte
+for the first time|ilk kez
+once again|bir kez daha
+over time|zamanla
+so far|şimdiye kadar
+tend to|-me eğiliminde olmak
+likely to|muhtemelen -ecek
+unlikely to|-mesi olası değil
+able to|-ebilmek
+unable to|-ememek
+seem to|gibi görünmek
+appear to|gibi görünmek
+fail to|-mekte başarısız olmak
+carry out|yürütmek, gerçekleştirmek
+point out|belirtmek
+find out|öğrenmek, keşfetmek
+turn out|ortaya çıkmak, ... çıkmak
+work out|çözmek, hesaplamak
+give up|vazgeçmek
+take over|devralmak
+take on|üstlenmek
+take up|başlamak, benimsemek; kaplamak
+take place|gerçekleşmek
+take part|katılmak
+take into account|hesaba katmak
+make use of|-den yararlanmak
+pay attention to|-e dikkat etmek
+pay for|-in parasını ödemek
+give rise to|-e yol açmak
+keep track of|takip etmek
+set up|kurmak
+set out|yola çıkmak; ortaya koymak
+send out|göndermek, yaymak
+break down|parçalanmak; bozulmak
+break up|parçalamak, dağılmak
+break off|kopmak, kırılıp ayrılmak
+build up|birikmek
+cut down|kesmek (ağaç); azaltmak
+cut off|(bağlantısını) kesmek; mahrum bırakmak
+hold back|engellemek, geri tutmak
+hold up|dayanmak; geciktirmek
+switch off|kapatmak
+switch to|-e geçmek
+dry out|kurumak
+grow up|büyümek (çocuk)
+write down|not etmek
+go on|devam etmek
+go out|dışarı çıkmak; sönmek
+come from|-den gelmek
+come into|-e girmek
+look for|aramak
+look after|bakmak, ilgilenmek
+search for|aramak
+wait for|beklemek
+deal with|ile uğraşmak, ele almak
+cope with|ile başa çıkmak
+depend on|-e bağlı olmak
+rely on|-e güvenmek, dayanmak
+focus on|-e odaklanmak
+concentrate on|-e odaklanmak
+consist of|-den oluşmak
+make of|-den yapılmak
+make from|-den yapılmak
+result in|-e yol açmak
+lead to|-e yol açmak
+account for|açıklamak; oluşturmak (oran)
+refer to|-e atıfta bulunmak; anlamına gelmek
+belong to|-e ait olmak
+contribute to|-e katkıda bulunmak
+respond to|-e yanıt vermek
+react to|-e tepki vermek
+react with|ile tepkimeye girmek
+lie in|-de yatmak
+suffer from|-den muzdarip olmak
+differ from|-den farklı olmak
+range from|arasında değişmek
+compensate for|telafi etmek
+interfere with|-i bozmak, engellemek
+associate with|ile ilişkilendirmek
+compare with|ile karşılaştırmak
+compare to|ile karşılaştırmak
+base on|-e dayalı, -e dayanarak
+experiment with|ile deney yapmak
+feed on|ile beslenmek
+apply for|-e başvurmak
+call for|gerektirmek, talep etmek
+care about|önemsemek
+think of|-i düşünmek
+think about|hakkında düşünmek
+learn about|hakkında öğrenmek
+emerge from|-den ortaya çıkmak
+originate in|-de ortaya çıkmak
+conclude from|-den sonuç çıkarmak
+accuse of|ile suçlamak
+expose to|-e maruz bırakmak
+fill with|ile doldurmak
+cover with|ile kaplamak
+mix with|ile karıştırmak
+combine with|ile birleştirmek
+attach to|-e bağlamak
+connect to|-e bağlamak
+link to|-e bağlamak
+relate to|ile ilgili olmak
+return to|-e dönmek
+draw on|-den yararlanmak
+settle on|-de karar kılmak
+put into|-e koymak
+listen to|dinlemek
+pass through|-den geçmek
+escape from|-den kaçmak
+responsible for|-den sorumlu
+capable of|-ebilen
+aware of|-in farkında
+unaware of|-in farkında olmayan
+similar to|-e benzer
+vulnerable to|-e karşı savunmasız
+resistant to|-e dayanıklı
+familiar with|-e aşina
+native to|-e özgü, yerlisi
+essential for|için gerekli
+consistent with|ile tutarlı
+close to|-e yakın
+free of|-den arınmış
+suspicious of|-den şüphelenen
+alert to|-e karşı tetikte
+accessible to|-e erişilebilir
+available to|-e açık, kullanılabilir
+entitled to|hakkı olan
+relative to|-e göre
+suited to|-e uygun
+exposure to|-e maruz kalma
+access to|-e erişim
+demand for|-e talep
+the rest of|geri kalanı
+a lack of|eksikliği
+lack of|eksiklik
+interest in|-e ilgi
+stem from|-den kaynaklanmak
+trial and error|deneme yanılma
+rock crystal|kaya kristali
+on a large scale|büyük ölçekte
+seed bank|tohum bankası
+post office|postane
+try out|denemek
+make good use of|-den iyi yararlanmak
+weaken with|-le zayıflamak
+be said to|-dığı söylenmek
+be thought to|-dığı düşünülmek
+be believed to|-dığına inanılmak
+be estimated to|-dığı tahmin edilmek
+in half|ikiye, ortadan
+pass off|(başka bir şey) diye yutturmak
+from town to town|kasabadan kasabaya
+as yet|henüz, şimdiye kadar
+even so|yine de, buna rağmen
+switch between|arasında geçiş yapmak
+translate into|-e çevirmek
+the whole of|-in tamamı
+descend from|-in soyundan gelmek
+set free|serbest bırakmak
+a great many|pek çok
+known as|olarak bilinen
+wash off|yıkayıp götürmek
+loss of appetite|iştah kaybı
+again and again|tekrar tekrar
+everyday life|günlük hayat
+long for|özlemek
+willing to|-meye istekli
+unwilling to|-meye isteksiz
+look back on|geriye dönüp bakmak
+distinguish between|arasında ayrım yapmak
+withdraw from|-den çekilmek, uzaklaşmak
+milky way|Samanyolu
+look up|yukarı bakmak
+raise the alarm|alarm vermek, uyarmak
+far from|-den uzak
+die of|-den ölmek
+in its own right|başlı başına
+not only|sadece ... değil
+but also|aynı zamanda, ... de
+late at night|gece geç saatte
+internal clock|iç saat, biyolojik saat
+shift worker|vardiyalı çalışan
+sum of money|para miktarı
+next to|yanında
+point of view|bakış açısı
+start out|işe başlamak, yola çıkmak
+at a time|her seferinde, tek seferde
+at sea|denizde
+out to sea|denize doğru
+in the hope of|umuduyla
+invest in|-e yatırım yapmak
+fall into decline|gerilemek, çöküşe geçmek
+run aground|karaya oturmak
+supply chain|tedarik zinciri
+in other words|başka bir deyişle
+every couple of minutes|birkaç dakikada bir
+in an attempt to|-mek amacıyla
+go to considerable lengths|çok çaba harcamak
+a growing body of|giderek artan (araştırma)
+nothing to do|yapacak bir şey yok
+wash up|bulaşık yıkamak
+in my view|bence, bana göre
+reach for|-e uzanmak
+miss out on|(fırsatı) kaçırmak
+in the same way|aynı şekilde
+home to|-e ev sahipliği yapan
+open up|açmak
+last resort|son çare
+wrap around|etrafına sarmak
+all the more|daha da
+given that|düşünülürse, göz önüne alınırsa
+on purpose|bilerek, kasten
+something of a|bir bakıma, bir tür
+car park|otopark
+apartment block|apartman
+name after|adını -den almak
+leave behind|geride bırakmak
+carbon dioxide|karbondioksit
+spend time|zaman geçirmek
+either way|her iki durumda da
+word for word|kelimesi kelimesine
+take notes|not almak
+with suspicion|şüpheyle
+may well|büyük ihtimalle
+make a mistake|hata yapmak
+owe its existence to|varlığını -e borçlu olmak
+rub out|silmek
+stay up|geç saate kadar uyanık kalmak
+stay awake|uyanık kalmak
+fall asleep|uykuya dalmak
+get up|kalkmak
+go to bed|yatmak
+jet lag|saat farkı yorgunluğu
+take this into consideration|bunu göz önünde bulundurmak
+part-time job|yarı zamanlı iş
+at night|geceleyin
+tell the difference|farkı anlamak
+soon after|-den kısa süre sonra
+make sure|emin olmak, sağlamak
+block out|engellemek
+of their own|kendilerine ait
+on their own|kendi başlarına
+above all|her şeyden önce
+parallel to|-e paralel
+feed into|-e akmak, -i beslemek
+drinking water|içme suyu
+join in|katılmak
+artificial intelligence|yapay zekâ
+citizen science|vatandaş bilimi
+a wide range of|çok çeşitli
+rule out|elemek, dışlamak
+in advance|önceden
+time pressure|zaman baskısı
+good enough|yeterince iyi
+in a hurry|acelesi olan, aceleyle
+make out|seçmek, ayırt etmek
+sweep away|sürükleyip götürmek
+on leave|izinli
+hand down|(nesilden nesile) aktarmak
+wipe out|yok etmek
+foot traffic|yaya trafiği
+at risk|risk altında
+push up|(fiyatı) yükseltmek
+for its own sake|kendisi için, kendi değeri için
+in the first place|en başta, öncelikle
+working memory|işler bellek
+in comparison with|-e kıyasla
+at an early age|erken yaşta
+weight for weight|ağırlığına göre
+date from|-den kalmak, -e dayanmak
+market town|pazar kasabası
+room temperature|oda sıcaklığı
+away from light|ışıktan uzakta
+guilty of|-den suçlu
+shut down|kapanmak, kapatmak
+warm up|ısınmak
+at once|aynı anda, bir seferde
+food chain|besin zinciri
+look like|-e benzemek, gibi görünmek
+set a target|hedef koymak
+look ahead|ileriye bakmak
+in recent decades|son yıllarda
+weigh against|-e karşı tartmak
+conceive of|düşünmek, tasarlamak
+after all|ne de olsa
+put into words|kelimelere dökmek
+to the left of|-in solunda
+to the north of|-in kuzeyinde
+as such|kendi başına, bu haliyle
+material of choice|tercih edilen malzeme
+over the course of|boyunca, süresince
+take great care|çok özen göstermek
+ground up|öğütülmüş
+come into contact with|ile temas etmek
+stand in line|sırada beklemek
+lay the foundation of|temellerini atmak
+call centre|çağrı merkezi
+computer network|bilgisayar ağı
+stand still|hareketsiz durmak
+push in|araya girmek (sırada)
+time slot|zaman dilimi
+come back|geri gelmek
+occupied time|dolu zaman
+find one's way|yolunu bulmak
+find their way|yolunu bulmak
+come at a cost|bir bedeli olmak
+grey matter|gri madde (beyin)
+sense of direction|yön duygusu
+traffic light|trafik ışığı
+set off|yola çıkmak
+cause and effect|neden ve sonuç
+emergency service|acil servis
+in command of|komutasında
+draw up|hazırlamak (belge)
+give way to|yerini -e bırakmak
+topple over|devrilmek
+wind speed|rüzgâr hızı
+science fiction|bilim kurgu
+on top of|üstünde
+climate control|iklim kontrolü
+office block|ofis binası
+narrow range of|sınırlı çeşitte
+file for bankruptcy|iflas başvurusu yapmak
+all year round|yıl boyunca
+throughout the year|yıl boyunca
+at will|isteyerek, istediğinde
+on balance|genel olarak bakılırsa
+at heart|özünde
+in good company|iyi arkadaşlarla
+be the case|durum böyle olmak
+give it little thought|üzerinde pek düşünmemek
+on condition that|şartıyla
+approve of|onaylamak, beğenmek
+bear little resemblance to|-e pek benzememek
+armed force|silahlı kuvvet
+out of season|mevsimi dışında
+by which time|o zamana kadar
+fill in|doldurmak
+in hand|eldeki
+pay attention|dikkat etmek
+fade away|yavaşça kaybolmak
+family background|aile geçmişi
+time off|izin
+sore throat|boğaz ağrısı
+from the start|en baştan
+work against|-in aleyhine olmak
+divide up|bölmek
+cancel out|birbirini götürmek
+in the light of|ışığında
+opinion poll|kamuoyu anketi
+public opinion|kamuoyu
+on schedule|zamanında
+still less|hele ki ... hiç
+bet on|üzerine bahse girmek
+become used to|-e alışmak
+go back|geri dönmek
+ice cream|dondurma
+set about|-e girişmek, başlamak
+on more than one occasion|birden fazla kez
+waste product|atık ürün
+mark out|işaretlemek, çizmek
+at its height|zirvesindeyken
+over long distances|uzun mesafelerde
+warn against|-e karşı uyarmak
+long before|-den çok önce
+slow down|yavaşlamak
+free of charge|ücretsiz
+sea level|deniz seviyesi
+gene bank|gen bankası
+civil war|iç savaş
+insurance policy|sigorta poliçesi
+world war|dünya savaşı
+make room for|-e yer açmak
+on the basis of|temelinde, -e dayanarak
+at an advantage|avantajlı
+line of evidence|kanıt
+somewhere in the middle|ortada bir yerde
+come into force|yürürlüğe girmek
+go on sale|satışa çıkmak
+on its way|yolda
+lose money|para kaybetmek
+in its favour|lehine
+pillar box|posta kutusu
+in contact|iletişim halinde
+in good health|sağlığı yerinde
+one another|birbiri
+each other|birbiri
+take turns|sırayla yapmak
+sea floor|deniz tabanı
+in flight|uçarken
+accustomed to|-e alışkın
+keep guard|nöbet tutmak
+judge a book by its cover|dış görünüşe göre yargılamak
+at some point|bir noktada, bir zaman
+false alarm|yanlış alarm
+first impression|ilk izlenim
+mass production|seri üretim
+inside out|ters yüz
+at the touch of a button|bir düğmeye basarak
+may well have|büyük ihtimalle
+remain to be seen|zamanla görülecek
+at dawn|şafakta
+at dusk|alacakaranlıkta
+dawn chorus|şafak korosu (kuş ötüşü)
+in detail|ayrıntılı olarak
+temperature inversion|sıcaklık terselmesi
+common sense|sağduyu
+sure of|-den emin
+amount of time|süre
+go wrong|ters gitmek
+overstate the case|abartmak
+cut through|yararak geçmek
+side by side|yan yana
+come to an end|sona ermek
+give permission|izin vermek
+good at|-de iyi
+make up of|-den oluşmak
+air conditioning|klima, iklimlendirme
+air quality|hava kalitesi
+in relation to|-e oranla, ile ilgili olarak
+no less|daha az değil
+care for|bakmak, ilgilenmek
+for all|-e rağmen
+hot spell|sıcak dönem
+cold spell|soğuk dönem
+set aside|ayırmak
+take some pride in|ile gurur duymak
+as though|sanki
+change gear|vites değiştirmek
+make progress|ilerleme kaydetmek
+not least because|özellikle de ... için
+inclined to|-e eğilimli
+amount to|-e ulaşmak, -i bulmak
+do well to|-se iyi olur
+civil servant|memur, devlet görevlisi
+have this in mind|bunu düşünmek, amaçlamak
+hobby horse|oyuncak at
+of little use|pek işe yaramayan
+by means of|yoluyla, aracılığıyla
+prepare the way for|-e zemin hazırlamak
+take their toll|zarar vermek, bedel ödetmek
+ocean floor|okyanus tabanı
+for too long|çok uzun süre
+raise public awareness|toplumda farkındalık yaratmak
+speed up|hızlandırmak
+many times over|kat kat
+full moon|dolunay
+as a whole|bir bütün olarak
+in the hope|umuduyla
+at most|en fazla
+buy time|zaman kazanmak
+in itself|tek başına, kendi içinde
+by chance|tesadüfen
+on land|karada
+dwell on|üzerinde takılıp kalmak
+draw a distinction|ayrım yapmak
+draw a distinction between|arasında ayrım yapmak
+prone to|-e yatkın
+under pressure|baskı altında
+a great deal|çok
+a good deal|epey, çok
+product range|ürün yelpazesi
+medical profession|tıp mesleği
+reach a diagnosis|teşhis koymak
+background noise|arka plan gürültüsü
+for now|şimdilik
+for some time to come|daha uzun bir süre
+mobile phone|cep telefonu
+too much trouble|çok zahmetli
+in effect|fiilen, aslında
+in that sense|o anlamda
+in this sense|bu anlamda
+in any meaningful sense|gerçek anlamda
+land reclamation|denizden toprak kazanma
+bind together|birbirine tutunmak
+wash out|yıkayarak çıkarmak
+power station|elektrik santrali
+driving force|itici güç
+natural resource|doğal kaynak
+salt water|tuzlu su
+claim the credit|başarıyı sahiplenmek
+gross domestic product|gayrisafi yurt içi hasıla
+gross national product|gayrisafi milli hasıla
+clean up|temizlemek
+take no account of|hesaba katmamak
+in the short term|kısa vadede
+ever since|o zamandan beri
+at a given moment|belirli bir anda
+as early as|daha ... -de bile
+nothing like|hiç benzemeyen
+take for granted|olağan görmek, kanıksamak
+go mouldy|küflenmek
+the privileged few|ayrıcalıklı azınlık
+in recent years|son yıllarda
+wrap themselves around|etrafına sarılmak
+pass on|aktarmak
+in return|karşılığında
+public imagination|halkın hayal gücü
+forest floor|orman zemini
+cover crop|örtü bitkisi
+there is no doubt that|şüphe yok ki
+in need of|-e ihtiyacı olan
+fall behind|geride kalmak
+level off|sabitlenmek, durağanlaşmak
+rule of thumb|pratik kural
+primary school|ilkokul
+secondary school|ortaokul, lise
+part-time employment|yarı zamanlı iş
+for pleasure|zevk için
+at home|evde
+opera house|opera binası
+in trouble|zor durumda
+lose out to|-e karşı kaybetmek
+in flower|çiçek açmış
+weed killer|yabani ot ilacı
+in search of|aramak için
+shipping route|deniz ticaret yolu
+by accident|kazara, tesadüfen
+mountain chain|dağ silsilesi, sıradağ
+in a single pass|tek geçişte
+wind farm|rüzgâr santrali
+ocean current|okyanus akıntısı
+rich in|bakımından zengin
+marine life|deniz yaşamı
+as a rule|genellikle, kural olarak
+have in common|ortak özelliği olmak
+as ill off|aynı derecede kötü durumda
+phone number|telefon numarası
+at intervals|aralıklarla
+up and down|yukarı aşağı
+lift operator|asansör görevlisi
+steam engine|buhar makinesi
+department store|büyük mağaza
+trade fair|ticaret fuarı
+go slack|gevşemek
+take off|çıkarmak (giysi)
+at right angles|dik açıyla
+water supply|su şebekesi, su kaynağı
+take responsibility for|-in sorumluluğunu almak
+from the outset|en başından beri
+in good condition|iyi durumda
+mountain range|sıradağ
+from one year to the next|yıldan yıla
+from one season to the next|mevsimden mevsime
+from one location to another|bir yerden diğerine
+the heart of the matter|işin özü
+talk to|ile konuşmak
+make little sense|pek mantıklı olmamak
+of one's own|kendine ait
+in proportion to|-e oranla
+in person|yüz yüze, bizzat
+face-to-face|yüz yüze
+contrary to what|-nin aksine
+open-plan office|açık ofis
+make little practical use|pratikte pek kullanmamak
+give off|yaymak (koku, ısı)
+at one point|bir ara, bir noktada
+in debt|borç içinde
+ball game|top oyunu
+free from|-den arınmış
+beyond the means of|-in bütçesini aşan
+once a month|ayda bir
+once or twice a year|yılda bir iki kez
+with biodiversity in mind|biyoçeşitlilik göz önünde tutularak
+take together|birlikte ele alınınca
+nature reserve|doğa koruma alanı
+piece of advice|tavsiye
+trace to|-e dayandırmak
+low opinion of|hakkında olumsuz düşünce
+feel good about themselves|kendilerini iyi hissetmek
+feel good|iyi hissetmek
+live up to|(beklentiyi) karşılamak
+ask about|hakkında sormak
+ask for|istemek
+work best|en iyi sonucu vermek
+faced with|ile karşı karşıya
+make mistakes|hata yapmak
+make demands on|-den çaba/kaynak istemek
+for years at a time|yıllarca kesintisiz
+in the middle of|-in ortasında
+middle east|Orta Doğu
+at least in part|en azından kısmen
+bring it about|buna yol açmak
+the majority of|çoğunluğu
+due to|nedeniyle
+in addition to|-e ek olarak
+in contrast|buna karşın
+in spite of|-e rağmen
+as soon as|-ır -maz
+with regard to|ile ilgili olarak
+in the end|sonunda
+on the whole|genel olarak
+in theory|teoride
+all over|her yerinde
+by far|açık ara
+little by little|azar azar
+manage to|-meyi başarmak
+figure out|anlamak, çözmek
+take advantage of|-den yararlanmak
+make sense|mantıklı olmak
+play a role|rol oynamak
+come up with|bulmak, ortaya atmak
+run out|tükenmek
+result from|-den kaynaklanmak
+turn into|-e dönüşmek
+in charge of|-den sorumlu
