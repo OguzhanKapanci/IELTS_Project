@@ -68,7 +68,7 @@
       "questions": [
         { "number": 1, "text": "Name: Lucy ________", "answer": "Brennan" },
         { "number": 2, "text": "Address: 27 ________ Road", "answer": "Ferndale" },
-        { "number": 3, "text": "Contact by: ________", "answer": "text", "acceptedAnswers": ["text", "texting", "text message"] },
+        { "number": 3, "text": "Contact by: ________", "answer": "text", "acceptedAnswers": ["text", "texting"] },
         { "number": 4, "text": "Wood: ________", "answer": "oak" },
         { "number": 5, "text": "Size: seats ________ people", "answer": "8", "acceptedAnswers": ["8", "eight"] },
         { "number": 6, "text": "________ chairs", "answer": "6", "acceptedAnswers": ["6", "six"] },

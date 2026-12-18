@@ -88,9 +88,9 @@
       "questions": [
         { "number": 1, "text": "Age: ________", "answer": "7", "acceptedAnswers": ["7", "seven"] },
         { "number": 2, "text": "Can already swim a ________ of the pool", "answer": "width" },
-        { "number": 3, "text": "Group name: ________", "answer": "Dolphins", "acceptedAnswers": ["Dolphins", "the Dolphins"] },
+        { "number": 3, "text": "Group name: ________", "answer": "Dolphins", "acceptedAnswers": ["Dolphins"] },
         { "number": 4, "text": "Day: ________", "answer": "Saturday", "acceptedAnswers": ["Saturday", "Saturdays"] },
-        { "number": 5, "text": "Start time: ________ a.m.", "answer": "9.30", "acceptedAnswers": ["9.30", "9:30", "half past nine"] },
+        { "number": 5, "text": "Start time: ________ a.m.", "answer": "9.30", "acceptedAnswers": ["9.30", "9:30"] },
         { "number": 6, "text": "Cost for members: £________ per term", "answer": "64", "acceptedAnswers": ["64", "sixty-four"] }
       ]
     },

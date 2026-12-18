@@ -298,8 +298,7 @@
           "text": "Prefers to be contacted by ________",
           "answer": "text",
           "acceptedAnswers": [
-            "text",
-            "text message"
+            "text"
           ]
         },
         {

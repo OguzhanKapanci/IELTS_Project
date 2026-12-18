@@ -90,7 +90,7 @@
       "questions": [
         { "number": 1, "text": "Day: ________ evening", "answer": "Wednesday", "acceptedAnswers": ["Wednesday", "Wednesdays"] },
         { "number": 2, "text": "Place: the hall next to St Peter's ________, Mill Lane", "answer": "church" },
-        { "number": 3, "text": "Start time: ________ p.m.", "answer": "7.45", "acceptedAnswers": ["7.45", "7:45", "quarter to eight"] },
+        { "number": 3, "text": "Start time: ________ p.m.", "answer": "7.45", "acceptedAnswers": ["7.45", "7:45"] },
         { "number": 4, "text": "No need to be able to read ________", "answer": "music" },
         { "number": 5, "text": "Short chat with the conductor, Helen ________", "answer": "Penrose" },
         { "number": 6, "text": "Annual fee: £________", "answer": "90", "acceptedAnswers": ["90", "ninety"] },

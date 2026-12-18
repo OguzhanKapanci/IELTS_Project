@@ -63,7 +63,7 @@
       },
       "questions": [
         { "number": 1, "text": "Location: the sports ________ at Parkside School", "answer": "hall" },
-        { "number": 2, "text": "Open from 8.30 a.m. until ________ p.m.", "answer": "5.45", "acceptedAnswers": ["5.45", "5:45", "quarter to six"] },
+        { "number": 2, "text": "Open from 8.30 a.m. until ________ p.m.", "answer": "5.45", "acceptedAnswers": ["5.45", "5:45"] },
         { "number": 3, "text": "Cost: £________ per day", "answer": "32", "acceptedAnswers": ["32", "£32", "thirty-two"] },
         { "number": 4, "text": "a ________ for sunny days", "answer": "hat" },
         { "number": 5, "text": "spare ________ for water games", "answer": "socks" },

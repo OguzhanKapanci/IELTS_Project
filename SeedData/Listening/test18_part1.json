@@ -69,7 +69,7 @@
         { "number": 3, "text": "Number of children: ________", "answer": "14", "acceptedAnswers": ["14", "fourteen"] },
         { "number": 4, "text": "Price: $________ per child", "answer": "22", "acceptedAnswers": ["22", "$22", "twenty-two"] },
         { "number": 5, "text": "Party room: the ________ Room (second floor)", "answer": "Galaxy" },
-        { "number": 6, "text": "Parent must bring the ________", "answer": "cake", "acceptedAnswers": ["cake", "birthday cake"] }
+        { "number": 6, "text": "Parent must bring the ________", "answer": "cake", "acceptedAnswers": ["cake"] }
       ]
     },
     {

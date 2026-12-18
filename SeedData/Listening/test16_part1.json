@@ -179,14 +179,14 @@
     },
     {
       "s": "mark",
-      "text": "Yes, I do. So I'd pay a hundred and eighty."
-    },
-    {
-      "s": "staff",
-      "text": "That's right, once you've registered as a member.",
+      "text": "Yes, I do. So I'd pay a hundred and eighty.",
       "q": [
         7
       ]
+    },
+    {
+      "s": "staff",
+      "text": "That's right, once you've registered as a member."
     },
     {
       "s": "mark",
