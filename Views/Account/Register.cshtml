@@ -8,6 +8,8 @@
         <h1>Kayıt ol</h1>
         <p class="muted auth-lead">Denemelerin ve band puanların hesabında saklanır.</p>
 
+        <p class="auth-legal">Hesap açarak <a asp-controller="Legal" asp-action="Terms" target="_blank">kullanım şartlarını</a> kabul edersin. Verilerinin nasıl işlendiğini <a asp-controller="Legal" asp-action="Kvkk" target="_blank">KVKK aydınlatma metninde</a> okuyabilirsin.</p>
+
         <partial name="_ExternalLogins" />
 
         <form asp-action="Register" asp-route-returnurl="@ViewData["ReturnUrl"]" method="post" novalidate>

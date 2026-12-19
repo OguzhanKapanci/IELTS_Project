@@ -1,0 +1,147 @@
+@using System.Globalization
+@using IELTS_Project.Services
+@model AdminUserVm
+@{
+    var u = Model.User;
+    var name = string.IsNullOrWhiteSpace(u.FullName) ? "İsimsiz" : u.FullName;
+    ViewData["Title"] = name;
+    var us = CultureInfo.InvariantCulture;
+    string Money(decimal v) => "$" + v.ToString("0.00", us);
+    string Use(int count, decimal cost) => count == 0 ? "Yok" : $"{count} adet, {Money(cost)}";
+}
+<div class="container py-5 ad-page">
+    <header class="fb-head">
+        <p class="kicker">Yönetim</p>
+        <h1>@name</h1>
+        <p class="muted ad-break">@u.Email · @u.CreatedAt.ToLocalTime().ToString("d MMMM yyyy") tarihinde kayıt oldu</p>
+        <p><a asp-action="Index" asp-fragment="kullanicilar">Kullanıcılara dön</a></p>
+    </header>
+
+    @if (TempData["AdminOk"] is string ok)
+    {
+        <p class="fb-ok" role="status">@ok</p>
+    }
+    @if (TempData["AdminError"] is string error)
+    {
+        <p class="field-error" role="alert">@error</p>
+    }
+
+    <dl class="ad-stats">
+        @foreach (var skill in new[] { ExamSkill.Listening, ExamSkill.Reading, ExamSkill.Writing, ExamSkill.Speaking })
+        {
+            <div><dt>@skill</dt><dd>@Model.TestsBySkill.GetValueOrDefault(skill)</dd><dd class="ad-note">biten test</dd></div>
+        }
+    </dl>
+
+    <section aria-labelledby="h-cost">
+        <h2 id="h-cost">Tahmini yapay zekâ harcaması</h2>
+        <div class="g-table-wrap">
+            <table class="g-table ad-table">
+                <thead><tr><th>Kullanım</th><th>Son 30 gün</th><th>Toplam</th></tr></thead>
+                <tbody>
+                    <tr><td>Writing görevi</td><td data-label="Son 30 gün">@Use(Model.Last30Days.Writing, Model.Last30Days.WritingCost)</td><td data-label="Toplam">@Use(Model.AllTime.Writing, Model.AllTime.WritingCost)</td></tr>
+                    <tr><td>Speaking sınavı</td><td data-label="Son 30 gün">@Use(Model.Last30Days.Speaking, Model.Last30Days.SpeakingCost)</td><td data-label="Toplam">@Use(Model.AllTime.Speaking, Model.AllTime.SpeakingCost)</td></tr>
+                    <tr><td>Çalışma planı</td><td data-label="Son 30 gün">@Use(Model.Last30Days.StudyPlans, Model.Last30Days.StudyPlanCost)</td><td data-label="Toplam">@Use(Model.AllTime.StudyPlans, Model.AllTime.StudyPlanCost)</td></tr>
+                    <tr><td><strong>Hepsi</strong></td><td data-label="Son 30 gün"><strong>@Money(Model.Last30Days.Cost)</strong></td><td data-label="Toplam"><strong>@Money(Model.AllTime.Cost)</strong></td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="muted ad-hint">Bir Writing sınavında iki görev vardır. Yarıda kalan Speaking sınavları dahil değildir.</p>
+    </section>
+
+    <section aria-labelledby="h-plan">
+        <h2 id="h-plan">Plan</h2>
+        <p>Şu anki plan: <strong>@u.PlanName</strong>@(u.PlanExpiresAt is DateTime e ? $", {e.ToLocalTime():d MMMM yyyy} tarihine kadar" : "")</p>
+        @if (Model.IsAdmin)
+        {
+            <p class="field-hint">Yönetici hesabında hiçbir sınır yok ve süresi dolmaz; plan vermek gerekmez.</p>
+        }
+        else
+        {
+            <form asp-action="SetPlan" method="post" class="ad-filter">
+                <input type="hidden" name="id" value="@u.Id" />
+                <div class="field">
+                    <label for="plan">Yeni plan</label>
+                    <select id="plan" name="plan" class="ad-select">
+                        @foreach (var p in Plans.All)
+                        {
+                            <option value="@p.Plan" data-months="@p.Months" selected="@(Model.CurrentPlan == p.Plan)">@p.Name</option>
+                        }
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="months">Süre</label>
+                    <select id="months" name="months" class="ad-select">
+                        @for (var i = 1; i <= AdminService.MaxMonths; i++)
+                        {
+                            <option value="@i" selected="@(i == Math.Max(1, Plans.For(Model.CurrentPlan).Months))">@i ay</option>
+                        }
+                    </select>
+                </div>
+                <button type="submit" class="btn-ink btn-sm">Planı uygula</button>
+            </form>
+            <p class="field-hint">Paket bugün başlar; süre ve test hakları baştan sayılır. Ücretsiz seçersen mevcut paket hemen biter, kullanıcının sonuçları silinmez.</p>
+        }
+    </section>
+
+    <section aria-labelledby="h-recent">
+        <h2 id="h-recent">Son bitirdiği testler</h2>
+        @if (Model.Recent.Count == 0)
+        {
+            <p class="muted">Henüz test bitirmedi.</p>
+        }
+        else
+        {
+            <div class="g-table-wrap">
+                <table class="g-table ad-table">
+                    <thead><tr><th>Test</th><th>Tarih</th><th>Sonuç</th></tr></thead>
+                    <tbody>
+                        @foreach (var a in Model.Recent)
+                        {
+                            <tr>
+                                <td>@a.Title@(a.Mock ? " (tam deneme)" : "")</td>
+                                <td data-label="Tarih">@a.SubmittedAt.ToLocalTime().ToString("d MMM yyyy HH:mm")</td>
+                                <td data-label="Sonuç">@(a.Band is double b ? "Band " + b.ToString("0.0", us) : a.Score is int s ? $"{s}/{a.TotalQuestions} doğru" : "Puan yok")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+    </section>
+
+    @if (!Model.IsAdmin)
+    {
+        <section aria-labelledby="h-delete">
+            <h2 id="h-delete">Kullanıcıyı sil</h2>
+            <p>Hesap, test sonuçları, yazılar, konuşma dökümleri, kelime defteri ve mesajlar kalıcı olarak silinir. Bu işlem geri alınamaz. Kişi isterse aynı e-postayla yeniden kayıt olabilir.</p>
+            <form asp-action="DeleteUser" method="post" class="ad-filter">
+                <input type="hidden" name="id" value="@u.Id" />
+                <div class="field">
+                    <label for="confirmEmail">Onaylamak için kullanıcının e-postasını yaz</label>
+                    <input type="email" id="confirmEmail" name="confirmEmail" autocomplete="off" required />
+                </div>
+                <button type="submit" class="btn-danger btn-sm">Kalıcı olarak sil</button>
+            </form>
+        </section>
+    }
+</div>
+@section Styles {
+    <link rel="stylesheet" href="~/css/guide.css" asp-append-version="true" />
+}
+@section Scripts {
+    <script>
+        // Plan seçilince süreyi o paketin normal süresine getir; ücretsizde süre gerekmez
+        (function () {
+            var plan = document.getElementById('plan'), months = document.getElementById('months');
+            if (!plan) return;
+            function sync(setValue) {
+                var m = Number(plan.selectedOptions[0].dataset.months);
+                months.closest('.field').hidden = m === 0;
+                if (setValue && m > 0) months.value = String(m);
+            }
+            plan.addEventListener('change', function () { sync(true); });
+            sync(false);
+        })();
+    </script>
+}

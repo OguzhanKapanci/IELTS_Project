@@ -1,0 +1,88 @@
+@using IELTS_Project.Services
+@model FeedbackAdminVm
+@{
+    ViewData["Title"] = "Gelen mesajlar";
+    string On(bool active) => active ? "is-active" : "";
+}
+<div class="container py-5 fb-page">
+    <header class="fb-head">
+        <p class="kicker">Yönetim</p>
+        <h1>Gelen mesajlar</h1>
+        <p class="muted">
+            @Model.WaitingCount bekleyen, toplam @Model.TotalCount mesaj.
+        </p>
+        <partial name="_AdminTabs" model="@("mesajlar")" />
+    </header>
+
+    @if (TempData["FeedbackError"] is string error)
+    {
+        <p class="field-error" role="alert">@error</p>
+    }
+
+    <nav class="lg-tabs" aria-label="Durum">
+        <a asp-action="Admin" asp-route-tur="@Model.Kind" class="@On(!Model.ShowAll)">Bekleyen</a>
+        <a asp-action="Admin" asp-route-hepsi="true" asp-route-tur="@Model.Kind" class="@On(Model.ShowAll)">Hepsi</a>
+    </nav>
+    <nav class="lg-tabs fb-kinds" aria-label="Tür">
+        <a asp-action="Admin" asp-route-hepsi="@Model.ShowAll" class="@On(Model.Kind == null)">Tüm türler</a>
+        @foreach (var k in Enum.GetValues<FeedbackKind>())
+        {
+            <a asp-action="Admin" asp-route-hepsi="@Model.ShowAll" asp-route-tur="@k" class="@On(Model.Kind == k)">@FeedbackService.KindName(k)</a>
+        }
+    </nav>
+
+    @if (Model.Items.Count == 0)
+    {
+        <p class="muted">Burada mesaj yok.</p>
+    }
+
+    @foreach (var f in Model.Items)
+    {
+        <article class="fb-item">
+            <p class="fb-meta">
+                <strong>@FeedbackService.KindName(f.Kind)</strong>
+                <span>@f.CreatedAt.ToLocalTime().ToString("d MMMM yyyy HH:mm")</span>
+                <span>@f.User.FullName · @f.User.Email</span>
+            </p>
+            <p class="fb-message">@f.Message</p>
+
+            <form asp-action="Handle" method="post">
+                <input type="hidden" name="id" value="@f.Id" />
+                <input type="hidden" name="hepsi" value="@(Model.ShowAll ? "true" : "false")" />
+                <input type="hidden" name="tur" value="@Model.Kind" />
+                <input type="hidden" name="sayfa" value="@Model.Page" />
+                <div class="field">
+                    <label for="reply-@f.Id">@(f.Reply == null ? "Yanıtın" : "Yanıtın (gönderildi, değiştirebilirsin)")</label>
+                    <textarea id="reply-@f.Id" name="reply" class="fb-text" rows="3" maxlength="@Feedback.MaxMessage">@f.Reply</textarea>
+                </div>
+                <div class="fb-actions">
+                    <button type="submit" class="btn-ink btn-sm">Yanıtı gönder</button>
+                </div>
+            </form>
+            @if (f.HandledAt == null)
+            {
+                <form asp-action="Handle" method="post" class="fb-actions">
+                    <input type="hidden" name="id" value="@f.Id" />
+                    <input type="hidden" name="hepsi" value="@(Model.ShowAll ? "true" : "false")" />
+                    <input type="hidden" name="tur" value="@Model.Kind" />
+                    <input type="hidden" name="sayfa" value="@Model.Page" />
+                    <button type="submit" class="btn-line btn-sm">Yanıtlamadan okundu yap</button>
+                </form>
+            }
+        </article>
+    }
+
+    @if (Model.Page > 1 || Model.HasNext)
+    {
+        <nav class="fb-actions" aria-label="Sayfalar">
+            @if (Model.Page > 1)
+            {
+                <a class="btn-line btn-sm" asp-action="Admin" asp-route-hepsi="@Model.ShowAll" asp-route-tur="@Model.Kind" asp-route-sayfa="@(Model.Page - 1)">Daha yeni</a>
+            }
+            @if (Model.HasNext)
+            {
+                <a class="btn-line btn-sm" asp-action="Admin" asp-route-hepsi="@Model.ShowAll" asp-route-tur="@Model.Kind" asp-route-sayfa="@(Model.Page + 1)">Daha eski</a>
+            }
+        </nav>
+    }
+</div>

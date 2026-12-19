@@ -1,6 +1,9 @@
 ﻿@using Microsoft.AspNetCore.Identity
 @inject SignInManager<ApplicationUser> SignInManager
 @inject UserManager<ApplicationUser> UserManager
+@inject IELTS_Project.Services.FeedbackService Feedback
+@inject IELTS_Project.Services.AdminAccess AdminAccess
+@inject IELTS_Project.Services.MembershipService Membership
 @{
     // Menüde bulunduğumuz sayfanın altını çizmek için
     var controller = ViewContext.RouteData.Values["controller"]?.ToString();
@@ -47,7 +50,7 @@
                     var signedIn = SignInManager.IsSignedIn(User);
                     var currentUser = signedIn ? await UserManager.GetUserAsync(User) : null;
                     var showPlans = currentUser == null
-                        || IELTS_Project.Services.MembershipService.PlanOf(currentUser, DateTime.UtcNow).Rules.Plan == MembershipPlan.Free;
+                        || Membership.PlanOf(currentUser, DateTime.UtcNow).Rules.Plan == MembershipPlan.Free;
                 }
                 <div class="nav-collapse" id="navCollapse">
                     <ul class="nav-links">
@@ -71,17 +74,31 @@
                         @if (signedIn)
                         {
                             var displayName = string.IsNullOrWhiteSpace(currentUser?.FullName) ? User.Identity?.Name : currentUser!.FullName;
+                            var isAdmin = AdminAccess.CanManage(currentUser, User);
+                            var newReplies = currentUser == null ? 0 : await Feedback.NewReplyCountAsync(currentUser.Id);
+                            var waiting = isAdmin ? await Feedback.WaitingCountAsync() : 0;
                             @* Hesap menüsü: ad, paketler ve çıkış tek düğmede toplanır *@
                             <details class="nav-account">
                                 <summary class="nav-account-btn">
                                     <span class="nav-account-name">@displayName</span>
+                                    @if (newReplies + waiting > 0)
+                                    {
+                                        <span class="nav-count" title="Yeni mesaj">@(newReplies + waiting)</span>
+                                    }
                                     <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
                                 </summary>
                                 <div class="nav-account-menu">
                                     <a class="@Active("Plans")" asp-controller="Plans" asp-action="Index">Paketler</a>
+                                    <a asp-controller="Feedback" asp-action="Index">Soru ve görüşler@(newReplies > 0 ? $" ({newReplies} yeni yanıt)" : "")</a>
+                                    @if (isAdmin)
+                                    {
+                                        <a asp-controller="Admin" asp-action="Index">Yönetim</a>
+                                        <a asp-controller="Feedback" asp-action="Admin">Gelen mesajlar@(waiting > 0 ? $" ({waiting})" : "")</a>
+                                    }
                                     <form asp-controller="Account" asp-action="Logout" method="post">
                                         <button type="submit" class="nav-account-logout">Çıkış yap</button>
                                     </form>
+                                    <a class="nav-account-delete" asp-controller="Account" asp-action="Delete">Hesabımı sil</a>
                                 </div>
                             </details>
                         }
@@ -108,7 +125,14 @@
     <footer class="site-footer">
         <div class="container">
             <span><span class="footer-brand">IELTS Practice</span> · Academic ve General Training hazırlık</span>
+            <nav class="footer-links" aria-label="İletişim ve yasal bilgiler">
+                <a asp-controller="Feedback" asp-action="Index">Soru ve görüşler</a>
+                <a asp-controller="Legal" asp-action="Privacy">Gizlilik</a>
+                <a asp-controller="Legal" asp-action="Kvkk">KVKK</a>
+                <a asp-controller="Legal" asp-action="Terms">Kullanım şartları</a>
+            </nav>
             <span>&copy; @DateTime.Now.Year</span>
+            <p class="footer-note">Bağımsız bir hazırlık sitesidir; British Council, IDP ve Cambridge ile bağlantısı yoktur.</p>
         </div>
     </footer>
 

@@ -2,6 +2,7 @@
 using System.Text;
 using IELTS_Project.Models;
 using IELTS_Project.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.WebUtilities;
@@ -113,6 +114,64 @@ namespace IELTS_Project.Controllers
         [HttpGet]
         public IActionResult AccessDenied() => View();
 
+        // ---------------- Hesap silme ----------------
+
+        // GET /Account/Delete
+        [Authorize]
+        [HttpGet]
+        public async Task<IActionResult> Delete()
+        {
+            var user = await _userManager.GetUserAsync(User);
+            if (user == null) return RedirectToAction(nameof(Login));
+            return View(await DeleteVmAsync(user));
+        }
+
+        // POST /Account/Delete  -> onay doğruysa hesabı ve bütün çalışmaları siler (geri alınamaz)
+        [Authorize]
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Delete(string? password, string? confirmEmail, [FromServices] AccountDeletion deletion)
+        {
+            var user = await _userManager.GetUserAsync(User);
+            if (user == null) return RedirectToAction(nameof(Login));
+
+            if (await _userManager.HasPasswordAsync(user))
+            {
+                // Yanlış denemeler girişteki gibi sayılır: açık kalmış bir oturumdan şifre tahmin edilemesin
+                var check = await _signInManager.CheckPasswordSignInAsync(user, password ?? "", lockoutOnFailure: true);
+                if (!check.Succeeded)
+                    ModelState.AddModelError(string.Empty, check.IsLockedOut
+                        ? "Çok fazla hatalı deneme yapıldı. 15 dakika sonra tekrar dene."
+                        : "Şifre yanlış. Hesabın silinmedi.");
+            }
+            else if (!string.Equals(confirmEmail?.Trim(), user.Email, StringComparison.OrdinalIgnoreCase))
+            {
+                ModelState.AddModelError(string.Empty, "E-posta adresi hesabınla aynı değil. Hesabın silinmedi.");
+            }
+
+            if (!ModelState.IsValid) return View(await DeleteVmAsync(user));
+
+            if (!await deletion.DeleteAsync(user))
+            {
+                ModelState.AddModelError(string.Empty, "Hesabın silinemedi. Biraz sonra tekrar dene.");
+                return View(await DeleteVmAsync(user));
+            }
+
+            await _signInManager.SignOutAsync();
+            return RedirectToAction(nameof(Deleted));
+        }
+
+        // GET /Account/Deleted
+        [HttpGet]
+        public IActionResult Deleted() => View();
+
+        private async Task<DeleteAccountViewModel> DeleteVmAsync(ApplicationUser user) => new()
+        {
+            Email = user.Email ?? "",
+            HasPassword = await _userManager.HasPasswordAsync(user),
+            PaidUntil = HttpContext.RequestServices.GetRequiredService<MembershipService>().PlanOf(user, DateTime.UtcNow).ExpiresAt
+        };
+
         // ---------------- Google ile giriş ----------------
 
         // POST /Account/ExternalLogin  -> kullanıcıyı Google'ın giriş sayfasına yollar
@@ -202,7 +261,8 @@ namespace IELTS_Project.Controllers
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> ForgotPassword(ForgotPasswordViewModel model,
-            [FromServices] EmailSender email, [FromServices] IMemoryCache cache)
+            [FromServices] EmailSender email, [FromServices] IMemoryCache cache,
+            [FromServices] IConfiguration config, [FromServices] IWebHostEnvironment env)
         {
             if (!ModelState.IsValid) return View(model);
 
@@ -211,14 +271,19 @@ namespace IELTS_Project.Controllers
             var cooldownKey = "pwreset:" + address.ToLowerInvariant();
             var user = await _userManager.FindByEmailAsync(address);
 
-            if (user != null && !cache.TryGetValue(cooldownKey, out _))
+            // Bağlantıdaki site adresi ayardan gelir. İstekteki adrese güvenilmez: saldırgan onu değiştirip
+            // başkasına, kendi sitesine giden gerçek bir sıfırlama bağlantısı gönderebilirdi.
+            var baseUrl = config["Site:BaseUrl"];
+            if (string.IsNullOrWhiteSpace(baseUrl) && env.IsDevelopment()) baseUrl = $"{Request.Scheme}://{Request.Host}";
+            if (string.IsNullOrWhiteSpace(baseUrl))
+                _logger.LogError("Site:BaseUrl ayarlanmamış; şifre sıfırlama e-postası gönderilmedi");
+            else if (user != null && !cache.TryGetValue(cooldownKey, out _))
             {
                 cache.Set(cooldownKey, true, TimeSpan.FromMinutes(2));
 
                 var token = await _userManager.GeneratePasswordResetTokenAsync(user);
-                var link = Url.Action(nameof(ResetPassword), "Account",
-                    new { email = user.Email, token = WebEncoders.Base64UrlEncode(Encoding.UTF8.GetBytes(token)) },
-                    Request.Scheme)!;
+                var link = baseUrl.TrimEnd('/') + Url.Action(nameof(ResetPassword), "Account",
+                    new { email = user.Email, token = WebEncoders.Base64UrlEncode(Encoding.UTF8.GetBytes(token)) });
 
                 try
                 {

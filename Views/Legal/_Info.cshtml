@@ -1,0 +1,18 @@
+@* Ayarlardan gelen bilgi (Legal:...). Boşsa yayından önce doldurulması gerektiği açıkça görünür. *@
+@model string
+@inject Microsoft.Extensions.Configuration.IConfiguration Config
+@{
+    var value = Config["Legal:" + Model];
+}
+@if (string.IsNullOrWhiteSpace(value))
+{
+    <mark class="lg-pending">[yayından önce eklenecek]</mark>
+}
+else if (Model == "ContactEmail")
+{
+    <a href="mailto:@value">@value</a>
+}
+else
+{
+    @value
+}

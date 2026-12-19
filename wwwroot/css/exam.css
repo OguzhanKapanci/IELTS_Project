@@ -2132,3 +2132,14 @@ mark.hl-note {
 .sp-main * {
     caret-color: transparent;
 }
+
+/* Speaking girişi: sesin nereye gittiği */
+.sp-privacy {
+    font-size: .875rem;
+    line-height: 1.55;
+    color: var(--ex-muted);
+}
+
+.sp-privacy a {
+    color: inherit;
+}

@@ -1,0 +1,22 @@
+@{
+    ViewData["Title"] = "Hesabın silindi";
+}
+
+<div class="auth">
+    <div class="auth-card">
+        <h1>Hesabın silindi</h1>
+        <p class="auth-lead">Hesabın ve çalışmaların silindi. İstersen aynı e-postayla yeniden kayıt olabilirsin.</p>
+        <p class="auth-switch"><a asp-controller="Home" asp-action="Index">Ana sayfaya dön</a></p>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Bu tarayıcıda kalan sınav taslaklarını da temizle
+        try {
+            Object.keys(localStorage)
+                .filter(function (k) { return /^(attempt|writing|listening-pos)-/.test(k); })
+                .forEach(function (k) { localStorage.removeItem(k); });
+        } catch (e) { }
+    </script>
+}

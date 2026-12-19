@@ -24,10 +24,12 @@ namespace IELTS_Project.Services
         private static readonly ConcurrentDictionary<string, SemaphoreSlim> Locks = new();
 
         private readonly AppDbContext _db;
+        private readonly AdminAccess _access;
 
-        public MembershipService(AppDbContext db)
+        public MembershipService(AppDbContext db, AdminAccess access)
         {
             _db = db;
+            _access = access;
         }
 
         // Aynı kullanıcının iki isteği (ör. düğmeye iki kez basma) hakları aynı anda sayıp ikisi de geçmesin
@@ -45,8 +47,11 @@ namespace IELTS_Project.Services
             public void Dispose() => Interlocked.Exchange(ref _gate, null)?.Release();
         }
 
-        public static UserPlan PlanOf(ApplicationUser user, DateTime now)
+        // Yöneticinin planı süresiz ve sınırsızdır; diğerlerinde kayıtlı plan geçerlidir
+        public UserPlan PlanOf(ApplicationUser user, DateTime now)
         {
+            if (_access.IsAdmin(user)) return new UserPlan(Plans.Admin, DateTime.MinValue, null, false);
+
             if (user.Plan != MembershipPlan.Free && user.PlanExpiresAt > now)
                 return new UserPlan(Plans.For(user.Plan), user.PlanStartedAt ?? DateTime.MinValue, user.PlanExpiresAt, false);
 

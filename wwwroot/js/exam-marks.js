@@ -195,7 +195,7 @@
     const vocabUrl = examForm?.dataset.vocabUrl;
     const tokenInput = examForm?.querySelector('input[name="__RequestVerificationToken"]');
 
-    // Kelime bir öbeğin parçasıysa seçenekler: "ask — sormak" / "ask for — istemek"
+    // Kelime bir öbeğin parçasıysa seçenekler: "ask" / "ask for". Sınavda anlam gösterilmez.
     const chooser = document.createElement('div');
     chooser.className = 'hl-menu hl-choose';
     chooser.hidden = true;
@@ -233,7 +233,7 @@
             b.type = 'button';
             const t = document.createElement('strong');
             t.textContent = o.term;
-            b.append(t, ' — ' + o.meaning);
+            b.append(t);
             b.addEventListener('click', () => {
                 chooser.hidden = true;
                 addToVocabulary(sel, o.term, true);

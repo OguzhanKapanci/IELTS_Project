@@ -37,6 +37,18 @@ namespace IELTS_Project.Models
         public string ConfirmPassword { get; set; } = string.Empty;
     }
 
+    // Hesap silme onayı: şifresi olan şifresini, yalnızca Google ile giren e-posta adresini yazar
+    public class DeleteAccountViewModel
+    {
+        public string? Password { get; set; }
+        public string? ConfirmEmail { get; set; }
+
+        // Sayfada göstermek için; formdan okunmaz, sunucu doldurur
+        public string Email { get; set; } = string.Empty;
+        public bool HasPassword { get; set; }
+        public DateTime? PaidUntil { get; set; }
+    }
+
     public class ForgotPasswordViewModel
     {
         [Required(ErrorMessage = "E-posta adresi zorunludur.")]

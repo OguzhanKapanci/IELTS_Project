@@ -31,8 +31,8 @@ namespace IELTS_Project.Services
     public class GradingWorker : BackgroundService
     {
         private const int MaxTries = 3;
-        private const int MinWritingWords = 20;   // bundan kısa yazılar için API'ye para harcama
-        private const int MinSpeakingWords = 30;  // aday neredeyse hiç konuşmadıysa da
+        public const int MinWritingWords = 20;   // bundan kısa yazılar için API'ye para harcama
+        public const int MinSpeakingWords = 30;  // aday neredeyse hiç konuşmadıysa da
 
         private static readonly JsonSerializerOptions JsonOptions = new()
         {

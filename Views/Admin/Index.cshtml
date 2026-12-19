@@ -1,0 +1,115 @@
+@using System.Globalization
+@model AdminOverviewVm
+@{
+    ViewData["Title"] = "Yönetim";
+    var us = CultureInfo.InvariantCulture;
+    string Money(decimal v) => "$" + v.ToString("0.00", us);
+    var week = Model.Days.Take(7).ToList();
+}
+<div class="container py-5 ad-page">
+    <header class="fb-head">
+        <p class="kicker">Yönetim</p>
+        <h1>Özet ve kullanıcılar</h1>
+        <partial name="_AdminTabs" model="@("ozet")" />
+    </header>
+
+    @if (TempData["AdminOk"] is string ok)
+    {
+        <p class="fb-ok" role="status">@ok</p>
+    }
+
+    <dl class="ad-stats">
+        <div><dt>Kullanıcı</dt><dd>@Model.TotalUsers</dd><dd class="ad-note">son 7 günde @week.Sum(d => d.NewUsers) yeni</dd></div>
+        <div><dt>Aktif kullanıcı</dt><dd>@Model.ActiveUsers</dd><dd class="ad-note">son 7 günde test başlatan</dd></div>
+        <div><dt>Paketi olan</dt><dd>@Model.PaidUsers</dd><dd class="ad-note">süresi devam eden</dd></div>
+        <div><dt>Yapay zekâ, bugün</dt><dd>@Money(Model.Days[0].Cost)</dd><dd class="ad-note">7 gün @Money(week.Sum(d => d.Cost)), 30 gün @Money(Model.Days.Sum(d => d.Cost))</dd></div>
+    </dl>
+    <p class="muted ad-hint">Maliyetler tahminidir: Writing sınavı 7, Speaking 8, çalışma planı 3 sent sayılır. Silinen hesaplar ve yarıda kalan Speaking sınavları dahil değildir. Gerçek tutar OpenAI hesabında görünür.</p>
+
+    <section aria-labelledby="h-days">
+        <h2 id="h-days">Gün gün kullanım</h2>
+        <div class="g-table-wrap">
+            <table class="g-table ad-table">
+                <thead><tr><th>Gün</th><th>Yeni kullanıcı</th><th>Biten test</th><th>Writing görevi</th><th>Speaking</th><th>Çalışma planı</th><th>Tahmini maliyet</th></tr></thead>
+                <tbody>
+                    @foreach (var d in Model.Days.Take(14))
+                    {
+                        <tr>
+                            <td>@d.Day.ToString("d MMM")</td>
+                            <td data-label="Yeni kullanıcı">@d.NewUsers</td>
+                            <td data-label="Biten test">@d.Tests</td>
+                            <td data-label="Writing görevi">@d.Writing</td>
+                            <td data-label="Speaking">@d.Speaking</td>
+                            <td data-label="Çalışma planı">@d.StudyPlans</td>
+                            <td data-label="Tahmini maliyet">@Money(d.Cost)</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section aria-labelledby="h-users" id="kullanicilar">
+        <h2 id="h-users">Kullanıcılar</h2>
+        <form method="get" asp-action="Index" asp-fragment="kullanicilar" class="ad-filter">
+            <div class="field">
+                <label for="ara">Ad ya da e-posta</label>
+                <input type="text" id="ara" name="ara" value="@Model.Search" />
+            </div>
+            <div class="field">
+                <label for="plan">Plan</label>
+                <select id="plan" name="plan" class="ad-select">
+                    <option value="">Hepsi</option>
+                    @foreach (var p in Plans.All)
+                    {
+                        <option value="@p.Plan" selected="@(Model.Plan == p.Plan)">@p.Name</option>
+                    }
+                </select>
+            </div>
+            <button type="submit" class="btn-ink btn-sm">Ara</button>
+        </form>
+        <p class="muted">@Model.MatchCount kullanıcı</p>
+
+        @if (Model.Users.Count > 0)
+        {
+            <div class="g-table-wrap">
+                <table class="g-table ad-table">
+                    <thead><tr><th>Kullanıcı</th><th>Plan</th><th>Kayıt</th><th>Biten test</th><th>Harcama</th><th>Son etkinlik</th></tr></thead>
+                    <tbody>
+                        @foreach (var u in Model.Users)
+                        {
+                            <tr>
+                                <td>
+                                    <a asp-action="UserDetail" asp-route-id="@u.Id">@(string.IsNullOrWhiteSpace(u.FullName) ? "İsimsiz" : u.FullName)</a>
+                                    <span class="ad-email">@u.Email</span>
+                                </td>
+                                <td data-label="Plan">@u.PlanName@(u.PlanExpiresAt is DateTime e ? $" ({e.ToLocalTime():d MMM yyyy} bitiş)" : "")</td>
+                                <td data-label="Kayıt">@u.CreatedAt.ToLocalTime().ToString("d MMM yyyy")</td>
+                                <td data-label="Biten test">@u.Tests</td>
+                                <td data-label="Harcama">@Money(u.Cost)</td>
+                                <td data-label="Son etkinlik">@(u.LastActivity?.ToLocalTime().ToString("d MMM yyyy") ?? "Henüz yok")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+
+        @if (Model.Page > 1 || Model.HasNext)
+        {
+            <nav class="fb-actions" aria-label="Sayfalar">
+                @if (Model.Page > 1)
+                {
+                    <a class="btn-line btn-sm" asp-action="Index" asp-fragment="kullanicilar" asp-route-ara="@Model.Search" asp-route-plan="@Model.Plan" asp-route-sayfa="@(Model.Page - 1)">Önceki</a>
+                }
+                @if (Model.HasNext)
+                {
+                    <a class="btn-line btn-sm" asp-action="Index" asp-fragment="kullanicilar" asp-route-ara="@Model.Search" asp-route-plan="@Model.Plan" asp-route-sayfa="@(Model.Page + 1)">Sonraki</a>
+                }
+            </nav>
+        }
+    </section>
+</div>
+@section Styles {
+    <link rel="stylesheet" href="~/css/guide.css" asp-append-version="true" />
+}

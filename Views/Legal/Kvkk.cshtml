@@ -1,0 +1,77 @@
+@{
+    ViewData["Title"] = "KVKK aydınlatma metni";
+}
+<div class="container py-5 g-page lg-page">
+    <partial name="_Head" model="@(("KVKK aydınlatma metni", "6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi gereği, kişisel verilerinin nasıl işlendiği hakkında seni bilgilendiriyoruz."))" />
+
+    <article class="g-body">
+        <section class="g-section">
+            <h2>Veri sorumlusu</h2>
+            <p>IELTS Practice sitesini işleten: <partial name="_Info" model="@("OwnerName")" /></p>
+            <p>Adres: <partial name="_Info" model="@("Address")" /><br />
+               E-posta: <partial name="_Info" model="@("ContactEmail")" /></p>
+        </section>
+
+        <section class="g-section">
+            <h2>Hangi veriler, hangi amaçla, hangi hukuki sebeple işleniyor?</h2>
+            <div class="g-table-wrap">
+                <table class="g-table">
+                    <thead><tr><th>Veri</th><th>Amaç</th><th>Hukuki sebep</th></tr></thead>
+                    <tbody>
+                        <tr><td>Ad, e-posta, şifre özeti, Google hesap numarası</td><td data-label="Amaç">Üyelik açmak, giriş yaptırmak, şifre yenilemek</td><td data-label="Hukuki sebep">Üyelik sözleşmesinin kurulması ve ifası (m. 5/2-c)</td></tr>
+                        <tr><td>Test cevapları, Writing metinleri, puanlar, geri bildirimler, hedef puan, çalışma planı, kelime çalışmaları</td><td data-label="Amaç">Sınav hizmetini sunmak, puanlamak, ilerlemeyi göstermek</td><td data-label="Hukuki sebep">Sözleşmenin ifası (m. 5/2-c)</td></tr>
+                        <tr><td>Speaking sınavındaki ses, konuşmanın yazılı hali ve konuşma ölçümleri</td><td data-label="Amaç">Konuşmayı yazıya dökmek ve puanlamak. Ses, kimlik belirlemek için kullanılmaz ve sunucumuzda saklanmaz.</td><td data-label="Hukuki sebep">Sözleşmenin ifası (m. 5/2-c)</td></tr>
+                        <tr><td>Üyelik planı ve kullanım hakları</td><td data-label="Amaç">Planın kapsamını ve süresini uygulamak</td><td data-label="Hukuki sebep">Sözleşmenin ifası (m. 5/2-c)</td></tr>
+                        <tr><td>Soru ve görüş mesajları</td><td data-label="Amaç">Mesajları yanıtlamak, sorunları çözmek ve siteyi geliştirmek</td><td data-label="Hukuki sebep">Sözleşmenin ifası (m. 5/2-c) ve meşru menfaat (m. 5/2-f)</td></tr>
+                        <tr><td>IP adresi, tarayıcı bilgisi, giriş denemeleri</td><td data-label="Amaç">Siteyi güvenli tutmak, hataları ve kötüye kullanımı bulmak</td><td data-label="Hukuki sebep">Meşru menfaat (m. 5/2-f) ve hukuki yükümlülük (m. 5/2-ç)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>Sağlık, din ya da siyasi görüş gibi özel nitelikli verileri istemiyoruz. Writing ve Speaking cevaplarında kendin ya da başkaları hakkında bu tür bilgiler paylaşma.</p>
+        </section>
+
+        <section class="g-section">
+            <h2>Veriler nasıl toplanıyor?</h2>
+            <p>Veriler elektronik ortamda toplanır: kayıt ve giriş formlarından, Google ile girişten, test ekranlarından, mikrofonundan (yalnızca sen izin verirsen, Speaking bölümündeki mikrofon testinde ve sınavda) ve siteye bağlanırken otomatik oluşan teknik kayıtlardan.</p>
+        </section>
+
+        <section class="g-section">
+            <h2>Veriler kimlere aktarılıyor?</h2>
+            <ul class="g-list">
+                <li><strong>OpenAI (ABD):</strong> Writing metinleri, Speaking sesi, konuşma metni ve ölçümleri, çalışma planı için sonuç özeti. Amaç: yazıya dökme, puanlama ve plan hazırlama.</li>
+                <li><strong>Google (ABD ve diğer ülkeler):</strong> giriş bilgileri, şifre sıfırlama e-postaları ve yazı tipi yüklenirken IP adresi.</li>
+                <li><strong>Sunucu sağlayıcısı:</strong> <partial name="_Info" model="@("HostingProvider")" />. Amaç: siteyi ve veritabanını barındırmak.</li>
+                <li><strong>Yetkili kamu kurumları:</strong> yasal zorunluluk halinde.</li>
+            </ul>
+            <p>OpenAI ve Google yurt dışında olduğu için bu aktarımlar KVKK'nın yurt dışına aktarımı düzenleyen 9. maddesine tabidir. Dayandığımız aktarım yöntemi: <partial name="_Info" model="@("TransferBasis")" /></p>
+        </section>
+
+        <section class="g-section">
+            <h2>Otomatik puanlama</h2>
+            <p>Writing ve Speaking puanların yapay zekâ ile otomatik hesaplanır. Bu puanlar yalnızca çalışmana yardımcı olmak içindir; hakkında resmi bir sonuç doğurmaz. Sonuca itiraz etmek istersen bize yazabilirsin.</p>
+        </section>
+
+        <section class="g-section">
+            <h2>Hakların</h2>
+            <p>KVKK'nın 11. maddesine göre bize başvurarak:</p>
+            <ul class="g-list">
+                <li>verilerinin işlenip işlenmediğini öğrenebilir, işlenmişse bilgi isteyebilirsin,</li>
+                <li>işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenebilirsin,</li>
+                <li>yurt içinde ya da yurt dışında kimlere aktarıldığını öğrenebilirsin,</li>
+                <li>eksik ya da yanlış verilerin düzeltilmesini isteyebilirsin,</li>
+                <li>kanundaki şartlar çerçevesinde silinmesini ya da yok edilmesini isteyebilirsin,</li>
+                <li>düzeltme ve silme işlemlerinin, verilerin aktarıldığı kişilere bildirilmesini isteyebilirsin,</li>
+                <li>yalnızca otomatik sistemlerle yapılan analiz sonucunda aleyhine çıkan bir sonuca itiraz edebilirsin,</li>
+                <li>kanuna aykırı işleme nedeniyle zarara uğrarsan zararının giderilmesini isteyebilirsin.</li>
+            </ul>
+        </section>
+
+        <section class="g-section">
+            <h2>Nasıl başvurabilirsin?</h2>
+            <p>Talebini sitede kayıtlı e-posta adresinden <partial name="_Info" model="@("ContactEmail")" /> adresine gönder. Başvurunu en geç 30 gün içinde ücretsiz sonuçlandırırız; işlem ayrıca bir maliyet gerektirirse Kurul'un belirlediği ücret istenebilir. Cevabımızı yetersiz bulursan ya da süresinde cevap alamazsan Kişisel Verileri Koruma Kurulu'na şikâyet hakkın vardır.</p>
+        </section>
+    </article>
+</div>
+@section Styles {
+    <link rel="stylesheet" href="~/css/guide.css" asp-append-version="true" />
+}

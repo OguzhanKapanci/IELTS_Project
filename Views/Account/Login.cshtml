@@ -9,6 +9,11 @@
         <h1>Giriş yap</h1>
         <p class="muted auth-lead">Kaldığın yerden devam et.</p>
 
+        @if (ViewData["ExternalLogins"] is List<Microsoft.AspNetCore.Authentication.AuthenticationScheme> { Count: > 0 })
+        {
+            @* Google ile ilk girişte hesap da açılır; bilgilendirme burada da görünmeli *@
+            <p class="auth-legal">Google ile ilk kez giriyorsan hesabın açılır; <a asp-controller="Legal" asp-action="Terms" target="_blank">kullanım şartlarını</a> kabul etmiş olursun. <a asp-controller="Legal" asp-action="Kvkk" target="_blank">KVKK aydınlatma metni</a></p>
+        }
         <partial name="_ExternalLogins" />
 
         <form asp-action="Login" asp-route-returnurl="@ViewData["ReturnUrl"]" method="post" novalidate>

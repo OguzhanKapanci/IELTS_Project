@@ -49,6 +49,12 @@ namespace IELTS_Project.Models
             Months: 3, MaxTestNumber: null, MaxRunsPerTest: null, MockCountsPerTest: true, MaxMocks: null,
             StudyPlans: 1, StudyPlanPeriod: TimeSpan.FromDays(1), VocabPerDay: null);
 
+        // Yönetici hesabı: satılan bir plan değil, hiçbir yerde sınır yok (Planlar sayfasında listelenmez)
+        public static readonly PlanRules Admin = Unlimited with
+        {
+            Name = "Yönetici (sınırsız)", StudyPlans = int.MaxValue
+        };
+
         public static readonly PlanRules[] All = { Free, Five, Ten, Unlimited };
 
         // Bir üst paket (Sınırsız'da yok)

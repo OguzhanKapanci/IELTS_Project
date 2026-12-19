@@ -239,7 +239,8 @@ namespace IELTS_Project.Services
 
             vm.NewTestsSincePlan = Math.Max(0, vm.SubmittedCount - last.BasedOnAttempts);
             // Son plandan sonra paket değiştiyse (yükseltme) yeni test çözmeden de yeni plan alınabilir: açılan testler programa girer
-            vm.CanCreatePlan = vm.NewTestsSincePlan > 0 || last.CreatedAt < quota.PeriodStart;
+            // Yöneticide yeni test şartı aranmaz
+            vm.CanCreatePlan = quota.Rules == Plans.Admin || vm.NewTestsSincePlan > 0 || last.CreatedAt < quota.PeriodStart;
             if (!vm.CanCreatePlan)
                 vm.PlanHint = "Yeni analiz için son planından sonra en az bir test daha çöz.";
         }

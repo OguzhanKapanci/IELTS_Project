@@ -1,0 +1,45 @@
+@model DeleteAccountViewModel
+@{
+    ViewData["Title"] = "Hesabımı sil";
+}
+
+<div class="auth">
+    <div class="auth-card">
+        <h1>Hesabımı sil</h1>
+        <p class="auth-lead"><strong>@Model.Email</strong> hesabı ve aşağıdakiler kalıcı olarak silinir. Bu işlem geri alınamaz.</p>
+
+        <ul class="auth-list">
+            <li>Test cevapların, puanların ve geri bildirimlerin</li>
+            <li>Writing metinlerin ve Speaking konuşma dökümlerin</li>
+            <li>Çalışma planların, kelime defterin ve oyun sonuçların</li>
+            <li>Gönderdiğin soru ve görüşler</li>
+            @if (Model.PaidUntil is DateTime until)
+            {
+                <li><strong>@until.ToLocalTime().ToString("d MMMM yyyy") tarihine kadar geçerli paketin ve kalan hakların</strong></li>
+            }
+        </ul>
+
+        <form asp-action="Delete" method="post" novalidate>
+            <div asp-validation-summary="ModelOnly" class="field-error"></div>
+
+            @if (Model.HasPassword)
+            {
+                <div class="field">
+                    <label asp-for="Password">Onaylamak için şifreni yaz</label>
+                    <input asp-for="Password" type="password" autocomplete="current-password" />
+                </div>
+            }
+            else
+            {
+                <div class="field">
+                    <label asp-for="ConfirmEmail">Onaylamak için e-posta adresini yaz</label>
+                    <input asp-for="ConfirmEmail" type="email" autocomplete="off" />
+                </div>
+            }
+
+            <button type="submit" class="btn-danger auth-submit">Hesabımı kalıcı olarak sil</button>
+        </form>
+
+        <p class="auth-switch"><a asp-controller="Home" asp-action="Index">Vazgeç</a></p>
+    </div>
+</div>

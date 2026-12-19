@@ -51,6 +51,17 @@ builder.Services.ConfigureApplicationCookie(options =>
     options.AccessDeniedPath = "/Account/AccessDenied"; // giriş yapmış ama yetkisi olmayan sayfaya girerse
 });
 
+// Silinen ya da şifresi değişen hesabın açık oturumları en geç 1 dakikada kapanır (varsayılan 30 dakika)
+builder.Services.Configure<SecurityStampValidatorOptions>(options =>
+{
+    options.ValidationInterval = TimeSpan.FromMinutes(1);
+    options.OnRefreshingPrincipal = context =>
+    {
+        AdminAccess.KeepSignInMethod(context.CurrentPrincipal, context.NewPrincipal);
+        return Task.CompletedTask;
+    };
+});
+
 // Google ile giriş: sadece anahtarlar girildiyse açılır (dotnet user-secrets'ta, koda yazılmaz)
 //   Authentication:Google:ClientId, Authentication:Google:ClientSecret
 var googleId = builder.Configuration["Authentication:Google:ClientId"];
@@ -83,6 +94,10 @@ builder.Services.AddScoped<VocabularyService>();   // kelime defteri
 builder.Services.AddSingleton<GlossaryService>();  // kelime defteri sözlüğü (SeedData/Glossary)
 builder.Services.AddScoped<WordListImporter>();    // hazır kelime listeleri
 builder.Services.AddScoped<WordGameService>();     // kelime oyunu
+builder.Services.AddScoped<FeedbackService>();     // soru ve görüşler
+builder.Services.AddSingleton<AdminAccess>();      // hangi hesap yönetici (Admin:Email)
+builder.Services.AddScoped<AccountDeletion>();     // hesap silme (kullanıcı ve yönetici)
+builder.Services.AddScoped<AdminService>();        // yönetim sayfası
 builder.Services.AddSingleton<GradingQueue>();
 builder.Services.AddHostedService<GradingWorker>();
 

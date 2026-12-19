@@ -1,0 +1,69 @@
+@using IELTS_Project.Services
+@model FeedbackPageVm
+@{
+    ViewData["Title"] = "Soru ve görüşler";
+    var kinds = Enum.GetValues<FeedbackKind>();
+}
+<div class="container py-5 fb-page">
+    <header class="fb-head">
+        <p class="kicker">İletişim</p>
+        <h1>Soru ve görüşler</h1>
+        <p class="muted">Aklına takılanı sor, beğendiğini ya da eksik bulduğunu yaz. Mesajını biz okuruz; yanıtımızı bu sayfada görürsün.</p>
+    </header>
+
+    @if (TempData["FeedbackSent"] != null)
+    {
+        <p class="fb-ok" role="status">Mesajın bize ulaştı, teşekkür ederiz.</p>
+    }
+
+    <form asp-action="Index" method="post" class="fb-form" novalidate>
+        <div asp-validation-summary="ModelOnly" class="field-error"></div>
+
+        <fieldset class="fb-set">
+            <legend>Ne yazmak istiyorsun?</legend>
+            <div class="fb-options">
+                @foreach (var k in kinds)
+                {
+                    <label class="fb-option">
+                        <input type="radio" name="Input.Kind" value="@k" checked="@(Model.Input.Kind == k)" />
+                        <span>@FeedbackService.KindName(k)</span>
+                    </label>
+                }
+            </div>
+            <span asp-validation-for="Input.Kind" class="field-error"></span>
+        </fieldset>
+
+        <div class="field">
+            <label asp-for="Input.Message">Mesajın</label>
+            <textarea asp-for="Input.Message" class="fb-text" rows="6" maxlength="@Feedback.MaxMessage"></textarea>
+            <span asp-validation-for="Input.Message" class="field-error"></span>
+        </div>
+        <p class="field-hint">Bir testle ilgiliyse testin adını ve soru numarasını da yaz. Şifre gibi özel bilgiler paylaşma.</p>
+
+        <button type="submit" class="btn-ink">Gönder</button>
+    </form>
+
+    @if (Model.Mine.Count > 0)
+    {
+        <section class="fb-list" aria-labelledby="h-mine">
+            <h2 id="h-mine">Gönderdiklerin</h2>
+            @foreach (var f in Model.Mine)
+            {
+                <article class="fb-item">
+                    <p class="fb-meta">
+                        <strong>@FeedbackService.KindName(f.Kind)</strong>
+                        <span>@f.CreatedAt.ToLocalTime().ToString("d MMMM yyyy")</span>
+                    </p>
+                    <p class="fb-message">@f.Message</p>
+                    @if (f.Reply != null)
+                    {
+                        <div class="fb-reply">
+                            <p class="fb-meta"><strong>Yanıtımız</strong> <span>@f.RepliedAt!.Value.ToLocalTime().ToString("d MMMM yyyy")</span></p>
+                            <p class="fb-message">@f.Reply</p>
+                        </div>
+                    }
+                </article>
+            }
+        </section>
+    }
+</div>

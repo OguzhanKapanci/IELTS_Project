@@ -1,0 +1,17 @@
+@* Üç yasal sayfanın ortak başlığı ve aralarındaki geçiş. Model: (başlık, giriş cümlesi) *@
+@model (string Title, string Lead)
+@{
+    var action = ViewContext.RouteData.Values["action"]?.ToString();
+    string Tab(string a) => action == a ? "is-active" : "";
+}
+<header class="lg-head">
+    <p class="kicker">Yasal bilgiler</p>
+    <h1>@Model.Title</h1>
+    <p class="g-lead">@Model.Lead</p>
+    <p class="g-small">Son güncelleme: <partial name="_Info" model="@("UpdatedAt")" /></p>
+    <nav class="lg-tabs" aria-label="Yasal sayfalar">
+        <a asp-action="Privacy" class="@Tab("Privacy")">Gizlilik</a>
+        <a asp-action="Kvkk" class="@Tab("Kvkk")">KVKK</a>
+        <a asp-action="Terms" class="@Tab("Terms")">Kullanım şartları</a>
+    </nav>
+</header>

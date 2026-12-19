@@ -1,0 +1,72 @@
+@{
+    ViewData["Title"] = "Kullanım şartları";
+}
+<div class="container py-5 g-page lg-page">
+    <partial name="_Head" model="@(("Kullanım şartları", "Hesap açarak ya da siteyi kullanarak bu şartları kabul etmiş olursun."))" />
+
+    <article class="g-body">
+        <section class="g-section">
+            <h2>1. Site ne sunuyor?</h2>
+            <p>IELTS Practice, IELTS sınavına hazırlananlar için özgün deneme testleri, yapay zekâ ile tahmini puanlama, çalışma planı ve kelime araçları sunar. Siteyi işleten: <partial name="_Info" model="@("OwnerName")" /></p>
+        </section>
+
+        <section class="g-section">
+            <h2>2. Resmi IELTS ile bağlantımız yok</h2>
+            <p>IELTS; British Council, IDP IELTS ve Cambridge University Press &amp; Assessment'a ait tescilli bir markadır. Bu site bu kurumlarla bağlantılı değildir ve onlar tarafından onaylanmamış ya da desteklenmemiştir. Testler gerçek sınavdan alınmamıştır.</p>
+        </section>
+
+        <section class="g-section">
+            <h2>3. Puanlar tahminidir</h2>
+            <p>Sitedeki band puanları, özellikle yapay zekâ ile verilen Writing ve Speaking puanları tahmindir ve hatalı olabilir. Resmi sonuç yerine geçmez; okul, iş ya da vize başvurusunda kullanılamaz. Gerçek sınavda belirli bir puan alacağını garanti etmiyoruz.</p>
+        </section>
+
+        <section class="g-section">
+            <h2>4. Hesabın</h2>
+            <ul class="g-list">
+                <li>Doğru bir e-posta adresiyle kayıt ol ve şifreni kimseyle paylaşma.</li>
+                <li>Hesap kişiseldir; başkasına kullandırılamaz ya da satılamaz.</li>
+                <li>18 yaşından küçüksen siteyi velinin ya da vasinin izniyle kullanmalısın.</li>
+                <li>Hesabının izinsiz kullanıldığını düşünürsen bize hemen haber ver.</li>
+            </ul>
+        </section>
+
+        <section class="g-section">
+            <h2>5. Neler yapılamaz?</h2>
+            <ul class="g-list">
+                <li>Testleri, metinleri, ses kayıtlarını ya da diğer içerikleri kopyalayıp yayımlamak, satmak ya da başka bir sitede kullanmak.</li>
+                <li>Siteyi otomatik programlarla taramak, plan sınırlarını aşmaya çalışmak ya da güvenliği zorlamak.</li>
+                <li>Writing ve Speaking alanlarına yasa dışı, hakaret içeren ya da başkasına ait özel bilgiler girmek.</li>
+            </ul>
+            <p>Bu kurallara ciddi ya da tekrarlanan biçimde uymayan hesapları geçici olarak durdurabilir ya da kapatabiliriz. Mümkün olduğunda önce haber veririz.</p>
+        </section>
+
+        <section class="g-section">
+            <h2>6. İçerik kime ait?</h2>
+            <p>Sitedeki testler, metinler ve tasarım bize aittir; kendi çalışman için kullanabilirsin. Yazdığın Writing metinleri ve Speaking cevapların sana aittir. Bunları yalnızca sana hizmet vermek için, yani saklamak, puanlamak ve göstermek için kullanırız.</p>
+        </section>
+
+        <section class="g-section">
+            <h2>7. Planlar ve ödeme</h2>
+            <p>Sitede ücretsiz bir plan var. Ücretli planların satışı henüz açılmadı. Satış başladığında fiyat, süre, cayma hakkı ve iade koşulları ödeme öncesinde ayrı bir sözleşmeyle sana gösterilecek; onayın olmadan ücret alınmaz.</p>
+        </section>
+
+        <section class="g-section">
+            <h2>8. Kesinti ve sorumluluk</h2>
+            <p>Siteyi çalışır durumda tutmak için çaba gösteririz, ancak bakım, teknik arıza ya da kullandığımız dış servislerdeki sorunlar yüzünden kesinti olabilir. Ücretsiz sunulan hizmetteki kesintiler ve tahmini puanlara dayanarak verdiğin kararlar nedeniyle sorumluluk kabul etmeyiz. Bu madde, kastımızdan ya da ağır kusurumuzdan doğan sorumluluğu ve yasaların sana tanıdığı tüketici haklarını ortadan kaldırmaz.</p>
+        </section>
+
+        <section class="g-section">
+            <h2>9. Hesabı kapatma</h2>
+            <p>Siteyi kullanmayı istediğin zaman bırakabilir ve hesabını hesap menüsündeki <a asp-controller="Account" asp-action="Delete">Hesabımı sil</a> bölümünden silebilirsin. Silinen hesap ve çalışmalar geri getirilemez.</p>
+        </section>
+
+        <section class="g-section">
+            <h2>10. Değişiklikler ve uygulanacak hukuk</h2>
+            <p>Şartları değiştirirsek yeni halini burada yayımlar, önemli değişiklikleri önceden duyururuz. Bu şartlara Türkiye Cumhuriyeti hukuku uygulanır. Tüketicilerin tüketici hakem heyetlerine ve mahkemelerine başvurma hakkı saklıdır.</p>
+            <p>Kişisel verilerin için <a asp-action="Privacy">gizlilik politikasına</a> ve <a asp-action="Kvkk">KVKK aydınlatma metnine</a> bakabilirsin.</p>
+        </section>
+    </article>
+</div>
+@section Styles {
+    <link rel="stylesheet" href="~/css/guide.css" asp-append-version="true" />
+}

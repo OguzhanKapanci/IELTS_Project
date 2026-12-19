@@ -24,6 +24,7 @@ namespace IELTS_Project.Data
         public DbSet<WordListItem> WordListItems => Set<WordListItem>();
         public DbSet<WordGameProgress> WordGameProgress => Set<WordGameProgress>();
         public DbSet<WordFavorite> WordFavorites => Set<WordFavorite>();
+        public DbSet<Feedback> Feedbacks => Set<Feedback>();
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
@@ -43,6 +44,11 @@ namespace IELTS_Project.Data
 
             // Favoriler: kullanıcı başına kelime bir kez
             builder.Entity<WordFavorite>().HasIndex(f => new { f.UserId, f.TermKey }).IsUnique();
+
+            // Soru ve görüşler: kullanıcı kendi listesini, yönetici bekleyenleri çeker
+            builder.Entity<Feedback>().Property(f => f.Kind).HasConversion<string>().HasMaxLength(20);
+            builder.Entity<Feedback>().HasIndex(f => new { f.UserId, f.CreatedAt });
+            builder.Entity<Feedback>().HasIndex(f => new { f.HandledAt, f.CreatedAt });
 
             // Tam deneme: kullanıcı silinince denemeleri zaten siliniyor; ikinci bir silme yolu açmamak için Restrict
             builder.Entity<TestAttempt>()

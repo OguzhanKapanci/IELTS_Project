@@ -1,0 +1,92 @@
+@{
+    ViewData["Title"] = "Gizlilik politikası";
+}
+<div class="container py-5 g-page lg-page">
+    <partial name="_Head" model="@(("Gizlilik politikası", "Hangi bilgilerini tuttuğumuzu, bunları neden kullandığımızı ve kimlerle paylaştığımızı burada sade bir dille anlatıyoruz."))" />
+
+    <article class="g-body">
+        <section class="g-section">
+            <h2>Kısaca</h2>
+            <ul class="g-list">
+                <li>Bilgilerini satmıyoruz ve sitede reklam göstermiyoruz.</li>
+                <li>Ziyaretçi takip ya da analiz aracı kullanmıyoruz.</li>
+                <li>Speaking sınavındaki ses kaydını sunucumuzda saklamıyoruz; konuşmanın yazıya dökülmüş halini saklıyoruz.</li>
+                <li>Writing ve Speaking cevapların puanlanmak için bir yapay zekâ servisine (OpenAI) gönderilir.</li>
+                <li>Hesabını ve verilerini istediğin zaman kendin silebilirsin.</li>
+            </ul>
+        </section>
+
+        <section class="g-section">
+            <h2>Hangi bilgileri tutuyoruz?</h2>
+            <div class="g-table-wrap">
+                <table class="g-table">
+                    <thead><tr><th>Bilgi</th><th>Ne için</th></tr></thead>
+                    <tbody>
+                        <tr><td>Hesap</td><td>Adın, e-posta adresin, kayıt tarihin ve şifren. Şifren okunabilir halde tutulmaz; geri çevrilemeyen bir özeti saklanır. Hesabını açmak ve giriş yapabilmen için gerekir.</td></tr>
+                        <tr><td>Google ile giriş</td><td>Google hesabındaki ad, e-posta ve Google'ın verdiği hesap numarası. Google şifreni görmeyiz.</td></tr>
+                        <tr><td>Test çalışmaların</td><td>Cevapların, notların, sınav sürelerin, puanların, Writing metinlerin ve geri bildirimlerin. Sonuçlarını göstermek ve yarıda kalan teste devam edebilmen için.</td></tr>
+                        <tr><td>Speaking</td><td>Konuşmanın yazıya dökülmüş hali, konuşma hızı ve duraksama gibi ölçümler, puanın ve geri bildirimin.</td></tr>
+                        <tr><td>Çalışma araçları</td><td>Hedef puanın, çalışma planların, kelime defterin, favori kelimelerin ve oyun sonuçların.</td></tr>
+                        <tr><td>Soru ve görüşler</td><td>Gönderdiğin soru ve görüşler ile yanıtlarımız. Sana yanıt vermek ve siteyi geliştirmek için.</td></tr>
+                        <tr><td>Üyelik</td><td>Planın, başlangıç ve bitiş tarihi. Şu an sitede ödeme alınmıyor; kart bilgisi istemiyoruz.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>Bu bilgiler dışında, her internet sitesinde olduğu gibi IP adresin ve tarayıcı bilgin siteye bağlanırken sunucuya ulaşır.</p>
+        </section>
+
+        <section class="g-section">
+            <h2>Yapay zekâ nasıl kullanılıyor?</h2>
+            <p>Üç yerde OpenAI'ın servisini kullanıyoruz:</p>
+            <ul class="g-list">
+                <li><strong>Writing:</strong> yazdığın metin ve soru, puanlama ve geri bildirim için gönderilir.</li>
+                <li><strong>Speaking:</strong> sınav sırasında mikrofonundan gelen ses, yazıya dökülmek için tarayıcından doğrudan OpenAI'a gider. Sınavdan sonra bu metin ve konuşma ölçümleri puanlama için gönderilir.</li>
+                <li><strong>Çalışma planı:</strong> plan istediğinde test sonuçlarının ve geri bildirimlerinin özeti gönderilir.</li>
+            </ul>
+            <p>Bu isteklere adını ve e-posta adresini eklemiyoruz. Ancak metninde ya da konuşmanda kendin söylediğin bilgiler içerikle birlikte gider. Bu yüzden <strong>gerçek adres, telefon, kimlik numarası ya da sağlık bilgisi gibi özel bilgiler verme</strong>; sınavda uydurma bilgi kullanman puanını etkilemez.</p>
+            <p>OpenAI, kendi belgelerine göre bu yolla gelen verileri modellerini eğitmek için kullanmaz ve kötüye kullanımı önlemek için genellikle en fazla 30 gün saklar. Yasal bir zorunluluk olursa bu süre uzayabilir. Ayrıntılar <a href="https://developers.openai.com/api/docs/guides/your-data" target="_blank" rel="noopener">OpenAI'ın veri sayfasında</a>.</p>
+            <p>Puanların tahminidir. Bir puanın yanlış olduğunu düşünüyorsan bize yazabilirsin.</p>
+        </section>
+
+        <section class="g-section">
+            <h2>Bilgilerini kimlerle paylaşıyoruz?</h2>
+            <ul class="g-list">
+                <li><strong>OpenAI (ABD):</strong> yukarıda anlattığımız puanlama, yazıya dökme ve çalışma planı işleri.</li>
+                <li><strong>Google:</strong> Google ile giriş yaparsan giriş işlemi; şifre sıfırlama e-postalarının Gmail üzerinden gönderilmesi; sitedeki yazı tiplerinin Google Fonts'tan yüklenmesi. Yazı tipleri yüklenirken IP adresin Google'a ulaşır.</li>
+                <li><strong>Sunucu sağlayıcımız:</strong> <partial name="_Info" model="@("HostingProvider")" /></li>
+                <li><strong>Yetkili kurumlar:</strong> yalnızca yasa gereği zorunlu olduğumuzda.</li>
+            </ul>
+        </section>
+
+        <section class="g-section" id="cerezler">
+            <h2>Çerezler ve tarayıcı kayıtları</h2>
+            <p>Yalnızca sitenin çalışması için gerekli çerezleri kullanıyoruz; reklam ya da takip çerezi yok.</p>
+            <ul class="g-list">
+                <li><strong>Oturum çerezi:</strong> giriş yaptığını hatırlar.</li>
+                <li><strong>Güvenlik çerezi:</strong> formların senin adına başkası tarafından gönderilmesini engeller.</li>
+                <li><strong>Geçici çerezler:</strong> Google ile giriş sırasında ve kısa bilgi mesajlarını göstermek için kullanılır.</li>
+            </ul>
+            <p>Gece modu tercihin, ses düzeyin ve yarıda kalan sınavının taslağı da kendi tarayıcında tutulur. Bunları tarayıcı ayarlarından silebilirsin.</p>
+        </section>
+
+        <section class="g-section">
+            <h2>Ne kadar saklıyoruz, nasıl siliyoruz?</h2>
+            <p>Bilgilerini hesabın açık olduğu sürece saklıyoruz. Hesabını sağ üstteki hesap menüsünde <a asp-controller="Account" asp-action="Delete">Hesabımı sil</a> bölümünden kendin silebilirsin. Hesabınla birlikte test cevapların, yazıların, konuşma dökümlerin, kelime defterin ve bize yazdığın mesajlar sitenin veritabanından hemen ve kalıcı olarak silinir. Varsa yedek kopyalardaki veriler, yedekler yenilendikçe silinir.</p>
+            <p>Hesabına giremiyorsan kayıtlı e-posta adresinden <partial name="_Info" model="@("ContactEmail")" /> adresine yazabilirsin; talebini en geç 30 gün içinde sonuçlandırırız. Yasaların saklamamızı zorunlu kıldığı bir kayıt varsa onu yalnızca gereken süre boyunca tutarız.</p>
+        </section>
+
+        <section class="g-section">
+            <h2>18 yaşından küçükler</h2>
+            <p>18 yaşından küçüksen siteyi velinin ya da vasinin bilgisi ve izniyle kullanmalısın. Veliler çocuklarının verileri hakkında bize yazabilir.</p>
+        </section>
+
+        <section class="g-section">
+            <h2>Değişiklikler ve iletişim</h2>
+            <p>Bu metni değiştirirsek yeni halini bu sayfada yayımlar, tarihi güncelleriz. Önemli bir değişiklik olursa ayrıca haber veririz. Soruların için: <partial name="_Info" model="@("ContactEmail")" /></p>
+            <p>KVKK kapsamındaki haklarını <a asp-action="Kvkk">aydınlatma metninde</a> bulabilirsin.</p>
+        </section>
+    </article>
+</div>
+@section Styles {
+    <link rel="stylesheet" href="~/css/guide.css" asp-append-version="true" />
+}

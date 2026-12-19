@@ -531,7 +531,388 @@ a:hover {
     color: var(--ink);
 }
 
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1.25rem;
+}
+
+.footer-links a {
+    color: inherit;
+}
+
+.footer-note {
+    flex-basis: 100%;
+    margin: 0;
+    font-size: .8125rem;
+}
+
+/* ---------- Yasal sayfalar (gövde stilleri guide.css'ten) ---------- */
+.lg-page {
+    max-width: 52rem;
+}
+
+.lg-head {
+    margin-bottom: 2rem;
+}
+
+.lg-page .g-section p,
+.lg-page .g-list li {
+    overflow-wrap: anywhere;
+}
+
+.lg-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem 1.5rem;
+    margin-top: 1.5rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.lg-tabs a {
+    padding: .5rem 0;
+    margin-bottom: -1px;
+    color: var(--ink-soft);
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+}
+
+.lg-tabs a:hover,
+.lg-tabs a.is-active {
+    color: var(--ink);
+    border-bottom-color: currentColor;
+}
+
+.lg-page .g-table tr td:first-child,
+.ad-page .g-table tr td:first-child {
+    white-space: normal;
+}
+
+/* Telefonda tablo yana kaymasın: her satır alt alta dizilir */
+@media (max-width: 640px) {
+    .lg-page .g-table thead,
+    .ad-page .g-table thead {
+        display: none;
+    }
+
+    .lg-page .g-table tr,
+    .ad-page .g-table tr,
+    .lg-page .g-table td,
+    .ad-page .g-table td {
+        display: block;
+    }
+
+    .lg-page .g-table tr,
+    .ad-page .g-table tr {
+        padding: .75rem 0;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .lg-page .g-table td,
+    .ad-page .g-table td {
+        padding: .2rem 0;
+        border: 0;
+    }
+
+    .lg-page .g-table td[data-label]::before,
+    .ad-page .g-table td[data-label]::before {
+        content: attr(data-label) ": ";
+        font-weight: 600;
+    }
+}
+
+/* Ayarlarda boş bırakılan bilgi: yayından önce doldurulmalı */
+.lg-pending {
+    background: #f6dfb0;
+    color: #1e180d;
+    padding: 0 .25em;
+    border-radius: 3px;
+}
+
+/* ---------- Soru ve görüşler ---------- */
+.fb-page {
+    max-width: 46rem;
+}
+
+.fb-head {
+    margin-bottom: 2rem;
+}
+
+.fb-ok {
+    border-left: 3px solid var(--ok);
+    background: var(--cream);
+    padding: .75rem 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.fb-set {
+    border: 0;
+    padding: 0;
+    margin: 0 0 1.5rem;
+    min-width: 0;
+}
+
+.fb-set legend {
+    font-size: .9375rem;
+    font-weight: 500;
+    padding: 0;
+    margin-bottom: .5rem;
+}
+
+.fb-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.fb-option {
+    position: relative;
+    cursor: pointer;
+}
+
+.fb-option input {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.fb-option span {
+    display: block;
+    min-width: 2.75rem;
+    padding: .6rem 1rem;
+    text-align: center;
+    background: var(--surface);
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+}
+
+.fb-option input:checked + span {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--paper);
+}
+
+.fb-option input:focus-visible + span {
+    box-shadow: 0 0 0 3px var(--focus-ring);
+    border-color: var(--clay);
+}
+
+.fb-text {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    font: inherit;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+    padding: .65rem .85rem;
+    resize: vertical;
+}
+
+.fb-text:focus {
+    outline: none;
+    border-color: var(--clay);
+    box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.fb-page .field-hint {
+    margin-top: 0;
+}
+
+.fb-list {
+    margin-top: 3.5rem;
+}
+
+.fb-item {
+    padding: 1.25rem 0;
+    border-top: 1px solid var(--line);
+}
+
+.fb-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .15rem 1rem;
+    margin: 0 0 .5rem;
+    font-size: .875rem;
+    color: var(--ink-soft);
+    overflow-wrap: anywhere;
+}
+
+.fb-meta strong {
+    color: var(--ink);
+}
+
+/* Kullanıcının satır araları korunur; uzun bağlantı sayfayı taşırmaz */
+.fb-message {
+    margin: 0 0 .75rem;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+.fb-reply {
+    margin: 1rem 0 0;
+    padding: .9rem 1rem .25rem;
+    background: var(--cream);
+    border-left: 3px solid var(--clay);
+}
+
+.fb-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-top: .5rem;
+}
+
+.fb-kinds {
+    margin: .5rem 0 1.5rem;
+}
+
+.nav-count {
+    min-width: 1.25rem;
+    padding: 0 .35rem;
+    border-radius: 999px;
+    background: var(--clay-deep);
+    color: var(--paper);
+    font-size: .75rem;
+    line-height: 1.25rem;
+    text-align: center;
+}
+
+/* ---------- Yönetim ---------- */
+.ad-page {
+    max-width: 64rem;
+}
+
+.ad-page section {
+    margin-top: 3rem;
+}
+
+.ad-page h2 {
+    margin-bottom: 1rem;
+}
+
+.ad-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1px;
+    margin: 0 0 .75rem;
+    background: var(--line);
+    border: 1px solid var(--line);
+}
+
+.ad-stats > div {
+    padding: 1rem 1.1rem;
+    background: var(--paper);
+}
+
+.ad-stats dt {
+    font-size: .875rem;
+    color: var(--ink-soft);
+}
+
+.ad-stats dd {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+    line-height: 1.3;
+}
+
+.ad-stats .ad-note {
+    font-family: var(--font-body);
+    font-size: .8125rem;
+    line-height: 1.4;
+    color: var(--ink-soft);
+}
+
+.ad-page .g-table th {
+    white-space: normal;
+    vertical-align: bottom;
+}
+
+.ad-hint {
+    font-size: .8125rem;
+}
+
+.ad-email {
+    display: block;
+    font-family: var(--font-body);
+    font-size: .8125rem;
+    color: var(--ink-soft);
+}
+
+.ad-email,
+.ad-break {
+    overflow-wrap: anywhere;
+}
+
+.ad-filter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: .75rem 1rem;
+    margin-bottom: 1rem;
+}
+
+.ad-filter .field {
+    margin: 0;
+}
+
+.ad-select {
+    box-sizing: border-box;
+    width: 100%;
+    font: inherit;
+    font-size: 1rem;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+    padding: .65rem .85rem;
+}
+
+@media (max-width: 767px) {
+    .ad-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 /* ---------- Giriş / kayıt ---------- */
+.auth-list {
+    margin: 0 0 1.5rem;
+    padding-left: 1.2rem;
+    line-height: 1.6;
+}
+
+.btn-danger {
+    font: inherit;
+    font-weight: 500;
+    padding: .7rem 1.4rem;
+    border: 1px solid var(--bad);
+    border-radius: 999px;
+    background: none;
+    color: var(--bad);
+    cursor: pointer;
+}
+
+.btn-danger:hover {
+    background: var(--bad);
+    color: var(--paper);
+}
+
+.nav-account-menu .nav-account-delete {
+    font-size: .8125rem;
+    color: var(--ink-soft);
+}
+
+.auth-legal {
+    font-size: .8125rem;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    margin: 0 0 1.25rem;
+}
+
 .auth {
     display: flex;
     justify-content: center;

@@ -246,7 +246,8 @@ namespace IELTS_Project.Controllers
         // POST /Vocabulary/Add  (Reading sınav ekranından, JSON döner)
         //   form: term, context (seçimin geçtiği cümle), attemptId, part (metin sırası), exact (öğrenci seçeneklerden birini seçti)
         // Anlam sözlükten gelir (GlossaryService), yapay zekâ kullanılmaz. Seçilen kelime bir öbeğin parçasıysa
-        // önce seçenekler döner ("ask: sormak" / "ask for: istemek"); öğrencinin seçtiği seçenek exact=true ile tekrar gönderilir.
+        // önce seçenekler döner ("ask" / "ask for"); öğrencinin seçtiği seçenek exact=true ile tekrar gönderilir.
+        // Öğrenci sınavda olduğu için yanıtta Türkçe anlam hiç gönderilmez; anlamı sonra kelime defterinde görür.
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Add(string? term, string? context, int? attemptId, int? part, bool exact = false)
@@ -275,7 +276,7 @@ namespace IELTS_Project.Controllers
             if (options.Count == 0)
                 return Json(new { ok = false, message = term.Contains(' ') ? "Bir kelime seç." : "Bu kelimenin sözlükte anlamı yok." });
             if (options.Count > 1)
-                return Json(new { ok = false, choose = options.Select(o => new { term = o.Term, meaning = o.Meaning }) });
+                return Json(new { ok = false, choose = options.Select(o => new { term = o.Term }) });
 
             var chosen = options[0];
             var key = VocabularyService.KeyOf(chosen.Term);
@@ -317,7 +318,7 @@ namespace IELTS_Project.Controllers
                 return Json(new { ok = true, message = $"\"{chosen.Term}\" zaten defterinde." });
             }
 
-            return Json(new { ok = true, message = $"\"{chosen.Term}\" deftere eklendi: {chosen.Meaning}" });
+            return Json(new { ok = true, message = $"\"{chosen.Term}\" deftere eklendi." });
         }
 
         // POST /Vocabulary/Edit  -> kullanıcı anlamı kendisi yazar/düzeltir
