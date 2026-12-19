@@ -296,6 +296,41 @@ namespace IELTS_Project.Migrations
                     b.ToTable("MockExams");
                 });
 
+            modelBuilder.Entity("IELTS_Project.Models.PasaparolaResult", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<int>("BestCorrect")
+                        .HasColumnType("int");
+
+                    b.Property<int>("BestSeconds")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("LastPlayedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<int>("Plays")
+                        .HasColumnType("int");
+
+                    b.Property<int>("Round")
+                        .HasColumnType("int");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId", "Round")
+                        .IsUnique();
+
+                    b.ToTable("PasaparolaResults");
+                });
+
             modelBuilder.Entity("IELTS_Project.Models.Question", b =>
                 {
                     b.Property<int>("Id")
@@ -985,6 +1020,17 @@ namespace IELTS_Project.Migrations
                 });
 
             modelBuilder.Entity("IELTS_Project.Models.MockExam", b =>
+                {
+                    b.HasOne("IELTS_Project.Models.ApplicationUser", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("IELTS_Project.Models.PasaparolaResult", b =>
                 {
                     b.HasOne("IELTS_Project.Models.ApplicationUser", "User")
                         .WithMany()

@@ -1,0 +1,426 @@
+/* Oyun seçimi ve pasaparola */
+
+.pp-hub-head {
+    margin: 2.5rem 0 2rem;
+}
+
+.pp-hub-head h1 {
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    margin-bottom: .5rem;
+}
+
+.pp-hub {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.pp-hub-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.75rem;
+    background: var(--surface);
+    border: 1px solid var(--sand);
+    border-radius: var(--radius);
+}
+
+.pp-hub-card h2 {
+    margin-top: 0;
+    margin-bottom: .5rem;
+}
+
+.pp-hub-card .btn-ink {
+    margin-top: auto;
+}
+
+/* ---------- Turlar ---------- */
+.pp-rounds {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .75rem;
+}
+
+.pp-round {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: .15rem 1rem;
+    padding: 1rem 1.25rem;
+    color: var(--ink);
+    text-decoration: none;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+}
+
+.pp-round:hover {
+    border-color: var(--clay);
+}
+
+.pp-round-name {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+}
+
+.pp-round-level,
+.pp-round-best {
+    font-size: .875rem;
+    color: var(--ink-soft);
+}
+
+.pp-round-level {
+    align-self: center;
+    padding: .2rem .7rem;
+    font-weight: 600;
+    border-radius: 999px;
+}
+
+.pp-round-level.is-easy { color: #24592f; background: #d5ebd8; }
+.pp-round-level.is-medium { color: #664700; background: #fbe08a; }
+.pp-round-level.is-hard { color: #8c2419; background: #f8d5cf; }
+
+[data-theme="dark"] .pp-round-level.is-easy { color: #a9dcb3; background: #20402a; }
+[data-theme="dark"] .pp-round-level.is-medium { color: #f7d774; background: #4a3a0c; }
+[data-theme="dark"] .pp-round-level.is-hard { color: #ffb8ac; background: #54231c; }
+
+.pp-round-best {
+    grid-column: 1 / -1;
+}
+
+.pp-round-best.has-best {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.pp-round-best.has-best strong {
+    font-size: 1.375rem;
+    font-weight: 700;
+    color: var(--clay-deep);
+}
+
+/* ---------- Oyun ---------- */
+.pp {
+    max-width: 36rem;
+    margin: 0 auto;
+}
+
+.pp [hidden] {
+    display: none !important;
+}
+
+.pp-top {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    margin-bottom: 1.5rem;
+}
+
+.pp-top .kicker {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+}
+
+.pp-top h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.pp-ring {
+    position: relative;
+    aspect-ratio: 1;
+    container-type: inline-size;
+    scroll-margin-top: .5rem;
+}
+
+.pp-letters {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.pp-letters li {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 8.6cqw;
+    height: 8.6cqw;
+    margin: -4.3cqw 0 0 -4.3cqw;
+    font-family: var(--font-display);
+    font-size: 4.4cqw;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--sand);
+    border-radius: 50%;
+    transition: background-color .15s, color .15s, transform .15s;
+}
+
+.pp-letters li.is-ok {
+    color: var(--paper);
+    background: var(--ok);
+    border-color: var(--ok);
+}
+
+/* Renk ayırt edemeyenler için yanlışın üstü çizili, pas kesik çizgili */
+.pp-letters li.is-bad {
+    color: var(--paper);
+    background: var(--bad);
+    border-color: var(--bad);
+    text-decoration: line-through;
+}
+
+.pp-letters li.is-pass {
+    background: var(--cream);
+    border: 2px dashed var(--clay);
+}
+
+.pp-letters li.is-current {
+    z-index: 1;
+    color: var(--paper);
+    background: var(--ink);
+    border: 1px solid var(--ink);
+    transform: scale(1.28);
+}
+
+.pp-center {
+    position: absolute;
+    inset: 12% 14%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.pp-intro p {
+    margin: 0 auto 1rem;
+    max-width: 18rem;
+}
+
+.pp-play {
+    width: 100%;
+}
+
+.pp-time {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(1.375rem, 8cqw, 2.75rem);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.1;
+}
+
+.pp-time.is-low {
+    color: var(--bad);
+}
+
+.pp-clue {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.5em;
+    margin: .25rem 0 .1rem;
+    font-size: clamp(1rem, 4.6cqw, 1.5rem);
+    font-weight: 600;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+.pp-hint {
+    margin: 0 0 .5rem;
+    font-size: .8125rem;
+    color: var(--ink-soft);
+}
+
+.pp-play input {
+    box-sizing: border-box;
+    width: min(100%, 18rem);
+    padding: .5rem .75rem;
+    font: inherit;
+    font-size: 1.125rem;
+    text-align: center;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+}
+
+.pp-play input:focus {
+    outline: none;
+    border-color: var(--clay);
+    box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.pp-buttons {
+    display: flex;
+    justify-content: center;
+    gap: .5rem;
+    margin-top: .6rem;
+}
+
+.pp-buttons button {
+    min-height: 2.5rem;
+}
+
+/* Çok küçük çemberde düğmeler harflere değmesin */
+@container (max-width: 294px) {
+    .pp-buttons button {
+        min-height: 2rem;
+    }
+}
+
+.pp-final {
+    font-family: var(--font-display);
+    font-size: clamp(2.25rem, 14cqw, 4rem);
+    line-height: 1.1;
+    outline: none;
+}
+
+.pp-intro .pp-final {
+    margin-bottom: .5rem;
+}
+
+.pp-feedback {
+    min-height: 1.5em;
+    margin: 1rem 0 .25rem;
+    text-align: center;
+    font-weight: 500;
+}
+
+.pp-feedback.is-ok,
+.pp-score .is-ok { color: var(--ok); }
+
+.pp-feedback.is-bad,
+.pp-score .is-bad { color: var(--bad); }
+
+.pp-score {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem 1.25rem;
+    margin: 0;
+    font-size: .9375rem;
+    color: var(--ink-soft);
+}
+
+.pp-rules {
+    margin-top: 1.5rem;
+}
+
+.pp-rules h2,
+.pp-result h2 {
+    font-size: 1.375rem;
+}
+
+.pp-rules ul {
+    padding-left: 1.2rem;
+    line-height: 1.6;
+}
+
+.pp-result-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .75rem;
+    margin: 1.25rem 0 2.5rem;
+}
+
+.pp-answers {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.pp-answers li {
+    display: grid;
+    grid-template-columns: 1.75rem 1fr auto;
+    gap: .75rem;
+    align-items: baseline;
+    padding: .6rem 0;
+    border-bottom: 1px solid var(--line);
+    overflow-wrap: anywhere;
+}
+
+.pp-answer-letter {
+    font-family: var(--font-display);
+    font-weight: 600;
+}
+
+.pp-answer-mark {
+    font-size: .875rem;
+    color: var(--ink-soft);
+    text-align: right;
+}
+
+.pp-answers .is-ok .pp-answer-letter,
+.pp-answers .is-ok .pp-answer-mark { color: var(--ok); }
+
+.pp-answers .is-bad .pp-answer-letter,
+.pp-answers .is-bad .pp-answer-mark { color: var(--bad); }
+
+.pp-sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+@media (max-width: 640px) {
+    .pp-hub,
+    .pp-rounds {
+        grid-template-columns: 1fr;
+    }
+
+    .pp-answers li {
+        grid-template-columns: 1.75rem 1fr;
+    }
+
+    .pp-answer-mark {
+        grid-column: 2;
+        text-align: left;
+    }
+}
+
+/* Dokunmatik ekranda klavye çemberin altını kapatır: doğru/yanlış yazısı çemberin üstünde dursun */
+@media (max-width: 640px), (pointer: coarse), (max-height: 540px) and (orientation: landscape) {
+    .pp {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .pp-top {
+        order: -2;
+        margin-bottom: .25rem;
+    }
+
+    .pp-feedback {
+        order: -1;
+        margin: 0 0 .25rem;
+        scroll-margin-top: .25rem;
+    }
+
+    .pp-score {
+        margin-top: 1rem;
+    }
+}
+
+/* Yan çevrilmiş telefon ve tablet: çember yüksekliğe göre küçülür */
+@media (max-height: 540px) and (orientation: landscape), (max-height: 820px) and (orientation: landscape) and (pointer: coarse) {
+    .pp-ring {
+        align-self: center;
+        width: min(100%, max(18.5rem, 62vh));
+        width: min(100%, max(18.5rem, 62dvh));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pp-letters li {
+        transition: none;
+    }
+}

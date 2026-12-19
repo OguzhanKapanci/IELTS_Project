@@ -80,6 +80,19 @@ namespace IELTS_Project.ViewModels
         public int PerRound { get; set; }
     }
 
+    // Pasaparola: bir harfin sorusu.
+    public record PasaparolaQuestion(string Letter, string Clue, string Answer, string[] Also);
+
+    public record PasaparolaRoundVm(int Round, string Level, int Letters, PasaparolaResult? Best);
+
+    public class PasaparolaGameVm
+    {
+        public int Round { get; set; }
+        public int? NextRound { get; set; }
+        public int Seconds { get; set; }
+        public List<PasaparolaQuestion> Questions { get; set; } = new();
+    }
+
     // Ana sayfa ve İlerlemem için kısa özet
     public record VocabularySummaryVm(int Total, int Due, int Learned);
 }

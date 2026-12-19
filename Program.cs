@@ -94,6 +94,7 @@ builder.Services.AddScoped<VocabularyService>();   // kelime defteri
 builder.Services.AddSingleton<GlossaryService>();  // kelime defteri sözlüğü (SeedData/Glossary)
 builder.Services.AddScoped<WordListImporter>();    // hazır kelime listeleri
 builder.Services.AddScoped<WordGameService>();     // kelime oyunu
+builder.Services.AddScoped<PasaparolaService>();   // pasaparola
 builder.Services.AddScoped<FeedbackService>();     // soru ve görüşler
 builder.Services.AddSingleton<AdminAccess>();      // hangi hesap yönetici (Admin:Email)
 builder.Services.AddScoped<AccountDeletion>();     // hesap silme (kullanıcı ve yönetici)

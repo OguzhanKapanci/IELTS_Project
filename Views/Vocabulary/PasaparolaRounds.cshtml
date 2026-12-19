@@ -1,0 +1,42 @@
+@model List<PasaparolaRoundVm>
+@{
+    ViewData["Title"] = "Pasaparola";
+    string Time(int s) => $"{s / 60}:{s % 60:00}";
+}
+
+<div class="container py-5 vc-page">
+    <partial name="_VocabNav" model="@("game")" />
+
+    <header class="pp-hub-head">
+        <p class="kicker"><a asp-action="Game">Oyunlar</a></p>
+        <h1>Pasaparola</h1>
+        <p class="muted">Bir tur seç. Turlar kolaydan zora sıralı ve her turda farklı kelimeler var.</p>
+    </header>
+
+    <ol class="pp-rounds">
+        @foreach (var r in Model)
+        {
+            <li>
+                <a class="pp-round" asp-action="Pasaparola" asp-route-tur="@r.Round">
+                    <span class="pp-round-name">Tur @r.Round</span>
+                    <span class="pp-round-level @(r.Level == "Kolay" ? "is-easy" : r.Level == "Orta" ? "is-medium" : "is-hard")">@r.Level</span>
+                    <span class="pp-round-best @(r.Best != null ? "has-best" : "")">
+                        @if (r.Best is { } b)
+                        {
+                            <text>En iyi: <strong>@Math.Min(b.BestCorrect, r.Letters)/@r.Letters</strong>, @Time(b.BestSeconds)</text>
+                        }
+                        else
+                        {
+                            <text>Henüz oynamadın</text>
+                        }
+                    </span>
+                </a>
+            </li>
+        }
+    </ol>
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/vocab.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/pasaparola.css" asp-append-version="true" />
+}

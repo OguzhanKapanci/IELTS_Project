@@ -324,7 +324,7 @@ a:hover {
 }
 
 /* Bağlantı sayısı arttı (İlerlemem, Kelimelerim): orta genişlikte menüyü sıkılaştır */
-@media (min-width: 1101px) and (max-width: 1399px) {
+@media (min-width: 1200px) and (max-width: 1399px) {
     .site-nav { gap: 1.5rem; }
     .nav-collapse { gap: 1.25rem !important; }
     .nav-links { gap: 1.1rem; }
@@ -333,7 +333,7 @@ a:hover {
 }
 
 /* Dar ekran (tablet dikey, telefon): menü "Menü" düğmesiyle açılır */
-@media (max-width: 1100px) {
+@media (max-width: 1199px) {
     .site-nav {
         flex-wrap: wrap;
         gap: 0;
@@ -373,7 +373,7 @@ a:hover {
     }
 }
 
-@media (min-width: 1101px) {
+@media (min-width: 1200px) {
     /* Selamlama ve hesap düğmeleri, menü bağlantılarından ince bir çizgiyle ayrılsın */
     .nav-user {
         padding-left: 1.5rem;

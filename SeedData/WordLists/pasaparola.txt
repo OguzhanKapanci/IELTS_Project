@@ -1,0 +1,504 @@
+# Pasaparola turları: her turda A'dan Z'ye (X hariç) birer kelime. Turlar kolaydan zora sıralıdır. Sütunlar | ile ayrılır.
+# meaning boşsa ipucu kelime listelerinden (veritabanından) gelir; listelerde olmayan kelimenin anlamı buraya yazılır.
+# also: aynı ipucuna uyan ve doğru sayılan diğer kelimeler, virgülle. X ile başlayan yaygın kelime olmadığı için X yoktur.
+round|letter|term|meaning|also
+1|A|accent||
+1|B|balcony||
+1|C|creative||
+1|D|disturb||
+1|E|entertaining||enjoyable,entertainment
+1|F|foreigner||
+1|G|gallery||
+1|H|handmade||
+1|I|imagination||
+1|J|journey||
+1|K|kitchen|mutfak|
+1|L|legendary||
+1|M|membership||
+1|N|neighbour||neighbouring
+1|O|organic||
+1|P|proud||
+1|Q|quiet|sessiz, sakin|
+1|R|railway||railroad
+1|S|sour||
+1|T|treasure||
+1|U|useless||
+1|V|visa||
+1|W|worried||
+1|Y|yesterday|dün|
+1|Z|zero|sıfır|
+2|A|attitude||approach
+2|B|brand||
+2|C|colleague||coworker
+2|D|duration||
+2|E|essential||
+2|F|fake||false
+2|G|globe||
+2|H|hunger||
+2|I|innocent||
+2|J|jealous|kıskanç|
+2|K|keyboard|klavye|
+2|L|lively||
+2|M|magnificent||marvellous
+2|N|narrow||
+2|O|obesity||
+2|P|pregnancy||
+2|Q|quality|kalite, nitelik|qualification
+2|R|random||
+2|S|strategic||
+2|T|temporary||
+2|U|urgent||
+2|V|vehicle||
+2|W|workshop||
+2|Y|yellow|sarı|
+2|Z|zoo|hayvanat bahçesi|
+3|A|addiction||
+3|B|boundary||border
+3|C|championship||
+3|D|dimension||
+3|E|evolution||
+3|F|fossil||
+3|G|genius||
+3|H|humid||
+3|I|investor||
+3|J|judge|hâkim, yargıç|
+3|K|knowledge|bilgi|
+3|L|liberty||
+3|M|motivate||
+3|N|nearby||near,neighbouring
+3|O|overnight||
+3|P|painkiller||
+3|Q|queue|kuyruk, sıra (bekleyenler)|
+3|R|reminder||
+3|S|surgeon||
+3|T|therapist||
+3|U|unacceptable||
+3|V|victim||
+3|W|weaken||
+3|Y|young|genç|
+3|Z|zebra|siyah beyaz çizgili, ata benzeyen hayvan|
+4|A|avoid||
+4|B|biography||
+4|C|celebrity||
+4|D|delete||
+4|E|elegant||
+4|F|fashionable||
+4|G|gardening||
+4|H|homeless||
+4|I|ingredients||ingredient
+4|J|juice|meyve suyu|
+4|K|key|anahtar|
+4|L|legend||
+4|M|miracle||
+4|N|nowadays||
+4|O|occupation||
+4|P|punctual||
+4|Q|queen|kraliçe|
+4|R|reduce||
+4|S|sibling||
+4|T|talented||
+4|U|update||
+4|V|valid||
+4|W|workplace||
+4|Y|year|yıl|
+4|Z|zombie|yaşayan ölü|
+5|A|absent||
+5|B|billboard||
+5|C|complain||
+5|D|decorate||
+5|E|exotic||
+5|F|filter||
+5|G|guilty||
+5|H|historian||
+5|I|instrument||
+5|J|jacket|ceket|
+5|K|king|kral|
+5|L|leather||
+5|M|meditation||
+5|N|neighbourhood||
+5|O|observe||
+5|P|purchase||
+5|Q|question|soru|query
+5|R|reject||refuse
+5|S|spice||
+5|T|treatment||
+5|U|universal||
+5|V|vertical||
+5|W|workout||
+5|Y|yoga|yoga|
+5|Z|zucchini|kabak (Amerikan İngilizcesi)|
+6|A|appearance||
+6|B|backup||
+6|C|curious||
+6|D|discipline||
+6|E|endangered||
+6|F|fabric||
+6|G|gender||
+6|H|hopeless||
+6|I|ignorant||
+6|J|joke|şaka, fıkra|jest
+6|K|knife|bıçak|
+6|L|logic||
+6|M|minimize||
+6|N|navigation||
+6|O|operator||
+6|P|passive||
+6|Q|quick|hızlı|
+6|R|receipt||
+6|S|symptom||
+6|T|textbook||
+6|U|uncertainty||
+6|V|vintage||
+6|W|widow||
+6|Y|yoghurt|yoğurt|yogurt
+6|Z|zoology|hayvan bilimi|
+7|A|artwork||
+7|B|bargain||
+7|C|compensation||
+7|D|density||
+7|E|exhausted||
+7|F|fame||
+7|G|grateful||
+7|H|honesty||
+7|I|innovation||
+7|J|jewellery|takı, mücevher|jewelry,jewel,jewels
+7|K|kindness|iyilik, nezaket|
+7|L|loyalty||
+7|M|ministry||
+7|N|nightlife||
+7|O|overcome||
+7|P|philosopher||
+7|Q|quarter|çeyrek, dörtte bir|
+7|R|registration||record,registry
+7|S|strengthen||
+7|T|threat||
+7|U|unfortunate||
+7|V|visible||
+7|W|workload||
+7|Y|yearly|yıllık, her yıl olan|
+7|Z|zone|bölge, kuşak|
+8|A|absorb||
+8|B|betray||
+8|C|citizenship||
+8|D|drought||
+8|E|epidemic||
+8|F|fragile||
+8|G|gravity||
+8|H|highway||
+8|I|inherit||
+8|J|journalism||
+8|K|knee|diz|
+8|L|landlord||
+8|M|mandatory||
+8|N|nutritious||
+8|O|obstacle||obstruction
+8|P|prescription||
+8|Q|questionnaire||
+8|R|refugee||
+8|S|shelter||
+8|T|theft||
+8|U|unpredictable||
+8|V|vulnerable||
+8|W|worthwhile||worthy
+8|Y|yard|evin avlusu, bahçesi|
+8|Z|zodiac|burçlar kuşağı|
+9|A|ambitious||
+9|B|beneficial||
+9|C|conscience||
+9|D|dilemma||
+9|E|efficiency||
+9|F|fortunate||
+9|G|guidance||
+9|H|horizon||
+9|I|injustice||
+9|J|justice|adalet|
+9|K|kingdom|krallık|
+9|L|lawsuit||litigation
+9|M|mining||
+9|N|nutrition||
+9|O|obsession||
+9|P|promotion||publicity
+9|Q|quantity|miktar, nicelik|
+9|R|refund||
+9|S|suburb||suburbs
+9|T|tolerance||
+9|U|urban||
+9|V|violent||
+9|W|weird||
+9|Y|yawn|esnemek|
+9|Z|zip|fermuar|zipper
+10|A|accommodation||
+10|B|beloved||
+10|C|collapse||crash
+10|D|destination||
+10|E|evaluation||
+10|F|forecast||foresee
+10|G|genetic||
+10|H|harvest||
+10|I|inequality||
+10|J|junior|kıdemsiz, ast|
+10|K|knight|şövalye|
+10|L|loyal||
+10|M|misery||
+10|N|neglect||
+10|O|optimism||
+10|P|probability||prospect
+10|Q|quarantine|karantina|
+10|R|rival||
+10|S|subscription||
+10|T|tragic||
+10|U|undergraduate||
+10|V|vanish||
+10|W|workforce||
+10|Y|yolk|yumurta sarısı|
+10|Z|zinc|çinko|
+11|A|ancestor||
+11|B|burnout||
+11|C|certificate||
+11|D|durable||
+11|E|extinction||
+11|F|founder||
+11|G|greenhouse||
+11|H|headline||
+11|I|isolation||
+11|J|journalist||
+11|K|kidney|böbrek|
+11|L|leak||leakage
+11|M|mature||
+11|N|negotiation||
+11|O|objection||
+11|P|preference||
+11|Q|quit|bırakmak, vazgeçmek|
+11|R|rumour||
+11|S|sustainable||
+11|T|trustworthy||trusted,trusty
+11|U|upcoming||
+11|V|vital||
+11|W|wisdom||
+11|Y|youth|gençlik|
+11|Z|zoom|yakınlaştırmak (kamera)|
+12|A|appoint||assign
+12|B|biased||
+12|C|copyright||
+12|D|diagnosis||
+12|E|enrol||enroll
+12|F|foundation||
+12|G|gorgeous||
+12|H|heritage||
+12|I|illusion||
+12|J|jail|hapishane|
+12|K|kettle|su ısıtıcısı, çaydanlık|
+12|L|lyrics||lyric
+12|M|mutual||
+12|N|numerous||
+12|O|opponent||
+12|P|prevention||
+12|Q|quotation|alıntı (isim)|quote
+12|R|relieved||
+12|S|sacred||
+12|T|territory||
+12|U|ultimate||
+12|V|voluntary||
+12|W|withdraw||
+12|Y|youngster|genç kişi, çocuk|youth
+12|Z|zest|limon kabuğu rendesi|
+13|A|accomplish||achieve,attain
+13|B|bankruptcy||
+13|C|consultant||counsellor,counselor,adviser
+13|D|discourage||deter,dissuade
+13|E|envious||
+13|F|feather||
+13|G|gesture||
+13|H|harmony||
+13|I|infant||
+13|J|jungle|sık tropikal orman|
+13|K|kindergarten||
+13|L|lifelong||
+13|M|maintenance||
+13|N|necessity||need
+13|O|overcrowded||
+13|P|predator||
+13|Q|quote|alıntı yapmak|
+13|R|resign||
+13|S|summit||
+13|T|tenant||
+13|U|unity||
+13|V|variable||
+13|W|width||
+13|Y|yell|bağırmak|
+13|Z|zoologist|hayvan bilimci|
+14|A|abolish||
+14|B|broadcast||
+14|C|countless||
+14|D|determination||
+14|E|expire||
+14|F|flexibility||
+14|G|guideline||
+14|H|hatred||hate
+14|I|inspect||investigate,examine
+14|J|jaw|çene|
+14|K|knock|kapıyı çalmak|
+14|L|landmark||
+14|M|metaphor||
+14|N|neutral||
+14|O|overtime||
+14|P|participation||
+14|Q|qualification|nitelik, yeterlilik belgesi|
+14|R|regretful||remorseful
+14|S|surrender||
+14|T|transparent||
+14|U|undoubtedly||
+14|V|verbal||
+14|W|wage||
+14|Y|yummy|çok lezzetli (günlük dil)|
+14|Z|zany|çılgınca komik, tuhaf|
+15|A|audit||
+15|B|browse||
+15|C|competitive||
+15|D|dawn||daybreak
+15|E|enrich||
+15|F|frequent||
+15|G|gadget||
+15|H|habitat||
+15|I|immune||
+15|J|joint||
+15|K|keen||
+15|L|legacy||
+15|M|medieval||
+15|N|notify||
+15|O|ownership||
+15|P|productivity||
+15|Q|quota||
+15|R|restriction||restraint
+15|S|specimen||sample
+15|T|tendency||trend
+15|U|upgrade||
+15|V|verify||
+15|W|warehouse||
+15|Y|yacht|yat (tekne)|
+15|Z|zigzag|zikzak|
+16|A|arbitrary||
+16|B|benchmark||
+16|C|consensus||
+16|D|discard||
+16|E|evoke||
+16|F|fraud||
+16|G|glimpse||
+16|H|hostile||
+16|I|irrelevant||
+16|J|jury|jüri|
+16|K|knit|örgü örmek|
+16|L|legislation||
+16|M|merge||
+16|N|nocturnal||
+16|O|outbreak||
+16|P|perception||
+16|Q|query||question
+16|R|recession||
+16|S|surplus||
+16|T|thrive||
+16|U|unprecedented||
+16|V|violate||
+16|W|weave||
+16|Y|yarn|yün ipliği, örgü ipi|
+16|Z|zealous|şevkli, gayretli|
+17|A|auction||
+17|B|bizarre||
+17|C|circulate||
+17|D|debris||
+17|E|exposure||
+17|F|flaw||fault
+17|G|gloomy||
+17|H|humble||
+17|I|indicate||
+17|J|justify|haklı çıkarmak, gerekçelendirmek|
+17|K|kneel|diz çökmek|
+17|L|livestock||
+17|M|misleading||
+17|N|nursery||
+17|O|obtain||
+17|P|privilege||
+17|Q|quarrel|ağız kavgası, tartışma|
+17|R|retail||
+17|S|shareholder||
+17|T|treaty||
+17|U|undertake||
+17|V|vague||
+17|W|widespread||
+17|Y|yeast|maya (hamur için)|
+17|Z|zeal|şevk, büyük istek|
+18|A|ample||abundant
+18|B|bureaucracy||
+18|C|coalition||
+18|D|deter||discourage,dissuade
+18|E|elusive||
+18|F|fraction||
+18|G|grasp||
+18|H|hurdle||
+18|I|infrastructure||
+18|J|jargon|meslek dili, herkesin anlamadığı terimler|
+18|K|knuckle|parmak eklemi|
+18|L|lethal||
+18|M|monopoly||
+18|N|noble||
+18|O|offset||
+18|P|prosperity||
+18|Q|quench|susuzluğunu gidermek|
+18|R|remedy||
+18|S|seize||
+18|T|triumph||
+18|U|undermine||
+18|V|vicinity||
+18|W|worship||
+18|Y|yearn|özlemini çekmek, çok istemek|
+18|Z|zealot|bağnaz, fanatik|
+19|A|agony||
+19|B|breach||
+19|C|concede||
+19|D|detrimental||damaging,deleterious
+19|E|escalate||
+19|F|flourish||
+19|G|glance||
+19|H|hinder||hamper
+19|I|imminent||intimate
+19|J|judicial||juridical
+19|K|kinship||
+19|L|linger||
+19|M|mitigate||
+19|N|notorious||
+19|O|oversee||
+19|P|prolong||
+19|Q|quest||
+19|R|renowned||
+19|S|subsidy||
+19|T|threshold||
+19|U|undergo||
+19|V|verdict||
+19|W|wander||
+19|Y|yield||
+19|Z|zenith|doruk noktası|
+20|A|accumulation||
+20|B|biodiversity||
+20|C|compile||
+20|D|divert||
+20|E|evaporation||
+20|F|flee||
+20|G|grief||
+20|H|hypothesis||
+20|I|inhabitant||
+20|J|jeopardise|tehlikeye atmak|
+20|K|kiln|çömlek fırını|
+20|L|literacy||
+20|M|momentum||
+20|N|notion||
+20|O|originate||
+20|P|precedent||
+20|Q|quirky|kendine özgü, ilginç huyları olan|
+20|R|robust||
+20|S|soar||
+20|T|thorough||
+20|U|uphold||
+20|V|virtue||
+20|W|wane||
+20|Y|yoke|boyunduruk|
+20|Z|zither|kanuna benzeyen telli çalgı|

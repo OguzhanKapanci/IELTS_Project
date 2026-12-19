@@ -175,8 +175,29 @@ namespace IELTS_Project.Controllers
             return Json(new { favorite = existing == null });
         }
 
-        // GET /Vocabulary/Game  -> kelime oyunu
-        public async Task<IActionResult> Game()
+        // GET /Vocabulary/Game  -> oyun seçimi
+        public IActionResult Game() => View();
+
+        // GET /Vocabulary/Pasaparola        -> turlar
+        // GET /Vocabulary/Pasaparola?tur=3  -> üçüncü tur
+        public async Task<IActionResult> Pasaparola(int? tur, [FromServices] PasaparolaService pasaparola)
+        {
+            if (tur == null) return View("PasaparolaRounds", await pasaparola.RoundsAsync(UserId));
+            var game = await pasaparola.RoundAsync(tur.Value);
+            return game == null ? RedirectToAction(nameof(Pasaparola)) : View(game);
+        }
+
+        // POST /Vocabulary/PasaparolaResult  (JSON)  form: round, correct, seconds
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> PasaparolaResult(int round, int correct, int seconds, [FromServices] PasaparolaService pasaparola)
+        {
+            var best = await pasaparola.SaveAsync(UserId, round, correct, seconds);
+            return best == null ? BadRequest() : Json(new { bestCorrect = best.BestCorrect, bestSeconds = best.BestSeconds, plays = best.Plays });
+        }
+
+        // GET /Vocabulary/Quiz  -> kelime oyunu (dört şıklı)
+        public async Task<IActionResult> Quiz()
         {
             var s = await _game.StatsAsync(UserId);
             return View(new WordGameVm

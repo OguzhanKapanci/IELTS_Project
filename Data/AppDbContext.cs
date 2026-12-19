@@ -24,6 +24,7 @@ namespace IELTS_Project.Data
         public DbSet<WordListItem> WordListItems => Set<WordListItem>();
         public DbSet<WordGameProgress> WordGameProgress => Set<WordGameProgress>();
         public DbSet<WordFavorite> WordFavorites => Set<WordFavorite>();
+        public DbSet<PasaparolaResult> PasaparolaResults => Set<PasaparolaResult>();
         public DbSet<Feedback> Feedbacks => Set<Feedback>();
 
         protected override void OnModelCreating(ModelBuilder builder)
@@ -41,6 +42,9 @@ namespace IELTS_Project.Data
 
             // Kelime oyunu: kullanıcı başına kelime bir kez
             builder.Entity<WordGameProgress>().HasIndex(p => new { p.UserId, p.TermKey }).IsUnique();
+
+            // Pasaparola: kullanıcının her turda tek bir en iyi sonucu
+            builder.Entity<PasaparolaResult>().HasIndex(r => new { r.UserId, r.Round }).IsUnique();
 
             // Favoriler: kullanıcı başına kelime bir kez
             builder.Entity<WordFavorite>().HasIndex(f => new { f.UserId, f.TermKey }).IsUnique();

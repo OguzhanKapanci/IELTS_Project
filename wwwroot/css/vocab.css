@@ -1103,6 +1103,11 @@
     text-align: left;
 }
 
+.gm-back {
+    display: inline-block;
+    margin-top: 1rem;
+}
+
 .gm-done h2 {
     font-size: clamp(2rem, 6vw, 2.75rem);
     margin-bottom: .5rem;

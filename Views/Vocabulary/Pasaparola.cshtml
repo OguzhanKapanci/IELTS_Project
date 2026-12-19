@@ -1,0 +1,90 @@
+@model PasaparolaGameVm
+@{
+    ViewData["Title"] = $"Pasaparola, tur {Model.Round}";
+}
+
+<div class="container py-5 vc-page">
+    <form id="ppToken" method="post" asp-antiforgery="false" hidden>@Html.AntiForgeryToken()</form>
+
+    <section class="pp" id="pasaparola" data-round="@Model.Round" data-seconds="@Model.Seconds"
+             data-result-url="@Url.Action("PasaparolaResult")">
+        <header class="pp-top">
+            <p class="kicker"><a asp-action="Pasaparola">Pasaparola</a></p>
+            <h1>Tur @Model.Round</h1>
+            <button type="button" class="btn-line btn-sm" id="ppSound" aria-pressed="true">Ses açık</button>
+        </header>
+
+        <div class="pp-ring" id="ppRing">
+            <ol class="pp-letters" id="ppLetters" aria-label="Harfler"></ol>
+
+            <div class="pp-center">
+                @* Başlangıç *@
+                <div class="pp-intro" id="ppIntro">
+                    <p>Türkçe ipucunu oku, İngilizcesini yaz. 3 dakikan var.</p>
+                    <button type="button" class="btn-ink" id="ppStart">Başla</button>
+                </div>
+
+                @* Oyun *@
+                <form class="pp-play" id="ppPlay" autocomplete="off" hidden>
+                    <p class="pp-time" id="ppTime" aria-label="Kalan süre">3:00</p>
+                    <p class="pp-clue" id="ppClue" aria-live="polite"></p>
+                    <p class="pp-hint" id="ppHint"></p>
+                    <label class="pp-sr" for="ppInput">İngilizce kelime</label>
+                    <input type="text" id="ppInput" lang="en" maxlength="40" autocomplete="off" autocapitalize="none"
+                           autocorrect="off" spellcheck="false" enterkeyhint="done" data-lpignore="true" data-1p-ignore />
+                    <div class="pp-buttons">
+                        <button type="button" class="btn-line btn-sm" id="ppPass">Pas</button>
+                        <button type="submit" class="btn-ink btn-sm">Cevapla</button>
+                    </div>
+                </form>
+
+                @* Sonuç *@
+                <div class="pp-intro" id="ppOver" hidden>
+                    <p class="pp-final" id="ppFinal" tabindex="-1"></p>
+                    <p id="ppFinalText"></p>
+                </div>
+            </div>
+        </div>
+
+        <p class="pp-feedback" id="ppFeedback" role="status" aria-live="polite"></p>
+        <p class="pp-score" id="ppScore" hidden>
+            <span class="is-ok"><span id="ppOk">0</span> doğru</span>
+            <span class="is-bad"><span id="ppBad">0</span> yanlış</span>
+            <span><span id="ppLeft">@Model.Questions.Count</span> kalan</span>
+            <button type="button" class="btn-line btn-sm" id="ppFinish">Oyunu bitir</button>
+        </p>
+
+        <div class="pp-rules" id="ppRules">
+            <h2>Nasıl oynanır?</h2>
+            <ul>
+                <li>Cevabı yazıp <strong>Enter</strong>'a bas. Her harfte tek deneme hakkın var.</li>
+                <li>Emin değilsen <strong>Pas</strong> de ya da "pas" yazıp Enter'a bas. Son harften sonra pas geçtiklerine dönersin.</li>
+                <li>X harfi yok, çünkü İngilizcede X ile başlayan yaygın kelime çok az.</li>
+            </ul>
+        </div>
+
+        <div class="pp-result" id="ppResult" hidden>
+            <div class="pp-result-actions">
+                <button type="button" class="btn-ink" id="ppAgain">Tekrar oyna</button>
+                @if (Model.NextRound is int next)
+                {
+                    <a class="btn-line" asp-action="Pasaparola" asp-route-tur="@next">Tur @next</a>
+                }
+                <a class="btn-line" asp-action="Pasaparola">Bütün turlar</a>
+            </div>
+            <h2>Cevaplar</h2>
+            <ul class="pp-answers" id="ppAnswers"></ul>
+        </div>
+    </section>
+
+    <script type="application/json" id="ppData">@Json.Serialize(Model.Questions)</script>
+</div>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/vocab.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/pasaparola.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script src="~/js/pasaparola.js" asp-append-version="true"></script>
+}
