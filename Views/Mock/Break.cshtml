@@ -66,7 +66,14 @@
                 <p class="muted">Tarayıcı mikrofon izni isteyecek. Sınav görevlisi konuşurken mikrofonun kapanır, sıra sana gelince açılır.</p>
             }
 
-            if (Model.BlockedReason != null)
+            if (ViewData["AiFull"] is true)
+            {
+                <p class="plan-lock">Bugünkü yapay zekâ kapasitemiz doldu. Tam denemen kaydedildi; Speaking bölümüne yarın kaldığın yerden devam edebilirsin.</p>
+                <div class="mk-cta">
+                    <a asp-action="Index" class="btn-line">Tam deneme sayfası</a>
+                </div>
+            }
+            else if (Model.BlockedReason != null)
             {
                 <p class="plan-lock">@Model.BlockedReason</p>
                 <div class="mk-cta">

@@ -26,6 +26,7 @@ namespace IELTS_Project.Data
         public DbSet<WordFavorite> WordFavorites => Set<WordFavorite>();
         public DbSet<PasaparolaResult> PasaparolaResults => Set<PasaparolaResult>();
         public DbSet<Feedback> Feedbacks => Set<Feedback>();
+        public DbSet<AiUsage> AiUsages => Set<AiUsage>();
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
@@ -53,6 +54,10 @@ namespace IELTS_Project.Data
             builder.Entity<Feedback>().Property(f => f.Kind).HasConversion<string>().HasMaxLength(20);
             builder.Entity<Feedback>().HasIndex(f => new { f.UserId, f.CreatedAt });
             builder.Entity<Feedback>().HasIndex(f => new { f.HandledAt, f.CreatedAt });
+
+            // Yapay zekâ harcaması: günün toplamı tarihe göre çekilir
+            builder.Entity<AiUsage>().Property(u => u.Kind).HasConversion<string>().HasMaxLength(20);
+            builder.Entity<AiUsage>().HasIndex(u => u.CreatedAt);
 
             // Tam deneme: kullanıcı silinince denemeleri zaten siliniyor; ikinci bir silme yolu açmamak için Restrict
             builder.Entity<TestAttempt>()

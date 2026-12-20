@@ -23,9 +23,11 @@ namespace IELTS_Project.Controllers
         private readonly AppDbContext _db;
         private readonly GradingQueue _queue;
         private readonly MembershipService _membership;
+        private readonly AiBudget _budget;
 
-        public WritingController(AppDbContext db, GradingQueue queue, MembershipService membership)
+        public WritingController(AppDbContext db, GradingQueue queue, MembershipService membership, AiBudget budget)
         {
+            _budget = budget;
             _db = db;
             _queue = queue;
             _membership = membership;
@@ -88,6 +90,8 @@ namespace IELTS_Project.Controllers
                 },
                 Tests = tests
             };
+            if (await _budget.IsFullAsync(AiUsageKind.WritingTask))
+                ViewData["AiNotice"] = "Bugünkü yapay zekâ kapasitemiz doldu. Testi şimdi çözebilirsin; yazıların kaydedilir ve yarın kendiliğinden değerlendirilir.";
             return View("~/Views/Shared/Exam/Index.cshtml", vm);
         }
 
@@ -267,6 +271,7 @@ namespace IELTS_Project.Controllers
                         Error = w.Error
                     }).ToList()
             };
+            ViewData["AiFull"] = vm.IsPending && await _budget.IsFullAsync(AiUsageKind.WritingTask);
             return View(vm);
         }
 

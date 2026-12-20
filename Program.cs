@@ -80,6 +80,7 @@ builder.Services.AddScoped<ExamImportService>();
 
 // 4. OpenAI (anahtar user-secrets'ta): Writing/Speaking puanlaması, Speaking canlı oturumu
 //    ve puanlamayı arka planda yapan kuyruk
+builder.Services.AddSingleton<AiBudget>();         // günlük yapay zekâ harcama sınırı
 builder.Services.AddHttpClient<OpenAIClient>(client =>
 {
     client.BaseAddress = new Uri("https://api.openai.com/");

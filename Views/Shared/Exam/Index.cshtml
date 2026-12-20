@@ -27,6 +27,11 @@
         <p class="plan-alert" role="alert">@planError <a asp-controller="Plans" asp-action="Index">Planları gör</a></p>
     }
 
+    @if (ViewData["AiNotice"] is string aiNotice)
+    {
+        <p class="plan-alert" role="status">@aiNotice</p>
+    }
+
     @if (Model.Tests.Count == 0)
     {
         <p class="rd-empty">Henüz yayınlanmış bir @skillName testi yok.</p>

@@ -1,20 +1,24 @@
 using System.Net;
 using System.Text;
 using System.Text.Json;
+using IELTS_Project.Models;
 
 namespace IELTS_Project.Services
 {
     // OpenAI ile konuşan tek yer. API anahtarı: dotnet user-secrets -> "OpenAI:ApiKey" (asla tarayıcıya gitmez).
     // - CreateStructuredAsync: Responses API, JSON şemasına uyan cevap (Writing ve Speaking puanlaması)
     // - CreateRealtimeSecretAsync: tarayıcının canlı ses oturumu açabilmesi için kısa ömürlü geçici anahtar
+    // Her istek önce günlük harcama sınırından geçer (AiBudget); sınır doluysa AiBudgetException.
     public class OpenAIClient
     {
         private readonly HttpClient _http;
         private readonly IConfiguration _config;
+        private readonly AiBudget _budget;
         private readonly ILogger<OpenAIClient> _logger;
 
-        public OpenAIClient(HttpClient http, IConfiguration config, ILogger<OpenAIClient> logger)
+        public OpenAIClient(HttpClient http, IConfiguration config, AiBudget budget, ILogger<OpenAIClient> logger)
         {
+            _budget = budget;
             _http = http;
             _config = config;
             _logger = logger;
@@ -32,7 +36,7 @@ namespace IELTS_Project.Services
         }
 
         // ---------- Responses API ----------
-        public async Task<string> CreateStructuredAsync(string developer, string user, string schemaName, object schema, CancellationToken ct,
+        public async Task<string> CreateStructuredAsync(AiUsageKind kind, string developer, string user, string schemaName, object schema, CancellationToken ct,
             string? reasoningEffort = null)
         {
             var body = new Dictionary<string, object?>
@@ -57,7 +61,7 @@ namespace IELTS_Project.Services
                 }
             };
 
-            var json = await PostJsonAsync("v1/responses", body, ct);
+            var json = await PostPaidAsync(kind, "v1/responses", body, ct);
             LogUsage(schemaName, json);
             return ReadOutputText(json);
         }
@@ -118,7 +122,7 @@ namespace IELTS_Project.Services
         }
 
         // ---------- Realtime: geçici anahtar ----------
-        public async Task<RealtimeSecret> CreateRealtimeSecretAsync(object session, int expiresInSeconds, CancellationToken ct)
+        public async Task<RealtimeSecret> CreateRealtimeSecretAsync(object session, int expiresInSeconds, bool reconnect, CancellationToken ct)
         {
             var body = new Dictionary<string, object>
             {
@@ -126,7 +130,8 @@ namespace IELTS_Project.Services
                 ["session"] = session
             };
 
-            var json = await PostJsonAsync("v1/realtime/client_secrets", body, ct);
+            // Başlamış sınav bağlantı kopunca yarıda kalmasın: yeniden bağlanma sınıra takılmaz ama harcamaya yazılır
+            var json = await PostPaidAsync(AiUsageKind.SpeakingSession, "v1/realtime/client_secrets", body, ct, force: reconnect);
             using var doc = JsonDocument.Parse(json);
             var root = doc.RootElement;
             return new RealtimeSecret(
@@ -135,6 +140,20 @@ namespace IELTS_Project.Services
         }
 
         // ---------- Ortak HTTP ----------
+        private async Task<string> PostPaidAsync(AiUsageKind kind, string path, object body, CancellationToken ct, bool force = false)
+        {
+            var reservation = await _budget.ReserveAsync(kind, force, ct);
+            try
+            {
+                return await PostJsonAsync(path, body, ct);
+            }
+            catch (GradingException ex) when (!ex.MayBeCharged)
+            {
+                await _budget.ReleaseAsync(reservation);
+                throw;
+            }
+        }
+
         private async Task<string> PostJsonAsync(string path, object body, CancellationToken ct)
         {
             using var request = new HttpRequestMessage(HttpMethod.Post, path)
@@ -154,7 +173,7 @@ namespace IELTS_Project.Services
             }
             catch (TaskCanceledException) when (!ct.IsCancellationRequested)
             {
-                throw new GradingException("OpenAI zamanında yanıt vermedi.", retryable: true);
+                throw new GradingException("OpenAI zamanında yanıt vermedi.", retryable: true) { MayBeCharged = true };
             }
 
             using (response)
@@ -189,6 +208,7 @@ namespace IELTS_Project.Services
     public class GradingException : Exception
     {
         public bool Retryable { get; }
+        public bool MayBeCharged { get; init; }   // istek yanıtsız kaldı ama OpenAI işlemiş (ve ücretlendirmiş) olabilir
 
         public GradingException(string message, bool retryable) : base(message)
         {

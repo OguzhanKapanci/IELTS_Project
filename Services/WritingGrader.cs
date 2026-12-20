@@ -1,5 +1,6 @@
 using System.Text;
 using System.Text.Json;
+using IELTS_Project.Models;
 using IELTS_Project.ViewModels;
 
 namespace IELTS_Project.Services
@@ -24,7 +25,7 @@ namespace IELTS_Project.Services
         {
             // Örnek yazılarla ölçümde "high", "medium"a göre hem daha isabetli hem daha tutarlı çıktı (bkz. WritingCalibration)
             var effort = _config["OpenAI:WritingReasoningEffort"] ?? "high";
-            var json = await _openAI.CreateStructuredAsync(Instructions(taskNumber), UserMessage(taskNumber, task, text, wordCount),
+            var json = await _openAI.CreateStructuredAsync(AiUsageKind.WritingTask, Instructions(taskNumber), UserMessage(taskNumber, task, text, wordCount),
                 "ielts_writing_feedback", Schema, ct, effort);
             try
             {

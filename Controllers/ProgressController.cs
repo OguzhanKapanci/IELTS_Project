@@ -106,6 +106,10 @@ namespace IELTS_Project.Controllers
                 });
                 await _db.SaveChangesAsync(ct);
             }
+            catch (AiBudgetException)
+            {
+                TempData["PlanError"] = "Bugünkü yapay zekâ kapasitemiz doldu. Planını yarın oluşturabilirsin.";
+            }
             catch (GradingException ex)
             {
                 _logger.LogWarning("Çalışma planı oluşturulamadı: {Message}", ex.Message);

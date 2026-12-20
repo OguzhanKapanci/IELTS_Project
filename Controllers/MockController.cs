@@ -18,9 +18,11 @@ namespace IELTS_Project.Controllers
     {
         private readonly AppDbContext _db;
         private readonly MembershipService _membership;
+        private readonly AiBudget _budget;
 
-        public MockController(AppDbContext db, MembershipService membership)
+        public MockController(AppDbContext db, MembershipService membership, AiBudget budget)
         {
+            _budget = budget;
             _db = db;
             _membership = membership;
         }
@@ -118,6 +120,8 @@ namespace IELTS_Project.Controllers
             var (hasTest, blocked) = open != null || UnusedSpeaking(mock, next.Value) != null
                 ? (true, null)
                 : await StepAvailabilityAsync(mock, next.Value);
+            // Speaking canlı yapay zekâ ister; diğer bölümler sınır dolsa da çözülebilir
+            ViewData["AiFull"] = next == ExamSkill.Speaking && await _budget.IsFullAsync(AiUsageKind.SpeakingSession);
             return View("Break", new MockBreakVm
             {
                 MockId = mock.Id,
@@ -164,6 +168,7 @@ namespace IELTS_Project.Controllers
             if (mock == null) return NotFound();
             if (mock.CompletedAt == null) return RedirectToAction(nameof(Continue), new { id });
 
+            ViewData["AiFull"] = await _budget.IsFullAsync(AiUsageKind.WritingTask);
             return View(new MockResultVm
             {
                 MockId = mock.Id,

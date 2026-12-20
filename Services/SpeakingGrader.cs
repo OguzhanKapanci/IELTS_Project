@@ -1,5 +1,6 @@
 using System.Text;
 using System.Text.Json;
+using IELTS_Project.Models;
 using IELTS_Project.ViewModels;
 
 namespace IELTS_Project.Services
@@ -21,7 +22,7 @@ namespace IELTS_Project.Services
 
         public async Task<SpeakingFeedback> GradeAsync(List<TranscriptEntry> transcript, int durationSeconds, SpeakingTiming? timing, CancellationToken ct)
         {
-            var json = await _openAI.CreateStructuredAsync(Instructions, UserMessage(transcript, durationSeconds, timing),
+            var json = await _openAI.CreateStructuredAsync(AiUsageKind.SpeakingGrading, Instructions, UserMessage(transcript, durationSeconds, timing),
                 "ielts_speaking_feedback", Schema, ct);
             try
             {

@@ -13,19 +13,15 @@ namespace IELTS_Project.Services
         public const int DayCount = 30;
         public const int MaxMonths = 12;
 
-        // Dolar cinsinden ortalama maliyet (elle ölçüldü). Model ya da fiyat değişirse güncellenmeli.
-        // Writing iki görevden oluşur; kayıtlar görev başına tutulduğu için yarısı sayılır.
-        private const decimal WritingTaskCost = 0.035m;
-        private const decimal SpeakingCost = 0.08m;
-        private const decimal StudyPlanCost = 0.03m;
-
         private readonly AppDbContext _db;
         private readonly MembershipService _membership;
         private readonly AdminAccess _access;
+        private readonly AiBudget _budget;
         private readonly ILogger<AdminService> _logger;
 
-        public AdminService(AppDbContext db, MembershipService membership, AdminAccess access, ILogger<AdminService> logger)
+        public AdminService(AppDbContext db, MembershipService membership, AdminAccess access, AiBudget budget, ILogger<AdminService> logger)
         {
+            _budget = budget;
             _db = db;
             _membership = membership;
             _access = access;
@@ -33,7 +29,9 @@ namespace IELTS_Project.Services
         }
 
         public static decimal Cost(int writingTasks, int speaking, int studyPlans)
-            => writingTasks * WritingTaskCost + speaking * SpeakingCost + studyPlans * StudyPlanCost;
+            => writingTasks * AiBudget.WritingTaskCost
+             + speaking * (AiBudget.SpeakingSessionCost + AiBudget.SpeakingGradingCost)
+             + studyPlans * AiBudget.StudyPlanCost;
 
         // Çok kısa cevaplar yapay zekâya gönderilmez, o yüzden sayılmaz (GradingWorker)
         private IQueryable<WritingSubmission> AiWriting => _db.WritingSubmissions.Where(w => w.WordCount >= GradingWorker.MinWritingWords);
@@ -53,7 +51,9 @@ namespace IELTS_Project.Services
                 TotalUsers = await _db.Users.CountAsync(),
                 PaidUsers = await _db.Users.CountAsync(u => u.Plan != MembershipPlan.Free && u.PlanExpiresAt > now),
                 ActiveUsers = await _db.TestAttempts.Where(a => a.StartedAt >= weekAgo).Select(a => a.UserId).Distinct().CountAsync(),
-                Days = await DaysAsync(now)
+                Days = await DaysAsync(now),
+                AiSpentToday = await _budget.SpentTodayAsync(),
+                AiDailyLimit = _budget.Limit
             };
 
             var users = _db.Users.AsNoTracking();

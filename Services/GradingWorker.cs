@@ -31,6 +31,7 @@ namespace IELTS_Project.Services
     public class GradingWorker : BackgroundService
     {
         private const int MaxTries = 3;
+        private static readonly TimeSpan BudgetRetryDelay = TimeSpan.FromMinutes(10);
         public const int MinWritingWords = 20;   // bundan kısa yazılar için API'ye para harcama
         public const int MinSpeakingWords = 30;  // aday neredeyse hiç konuşmadıysa da
 
@@ -81,11 +82,26 @@ namespace IELTS_Project.Services
                 {
                     break;
                 }
+                catch (AiBudgetException)
+                {
+                    // Günlük sınır dolu: kayıt "bekliyor" olarak kalır, yer açılınca (ertesi gün ya da sınır artınca) puanlanır
+                    _ = RequeueLaterAsync(job, stoppingToken);
+                }
                 catch (Exception ex)
                 {
                     _logger.LogError(ex, "{Kind} değerlendirmesi {Id} beklenmedik hata verdi", job.Kind, job.Id);
                 }
             }
+        }
+
+        private async Task RequeueLaterAsync(GradingJob job, CancellationToken ct)
+        {
+            try
+            {
+                await Task.Delay(BudgetRetryDelay, ct);
+                _queue.Enqueue(job);
+            }
+            catch (OperationCanceledException) { } // uygulama kapanıyor; açılışta bekleyenler yeniden sıraya alınır
         }
 
         // OpenAI çağrısını gerekirse birkaç kez dener. Başarılıysa true, kalıcı hatada false (hata mesajı errorOut'a).

@@ -22,9 +22,9 @@
         <div><dt>Kullanıcı</dt><dd>@Model.TotalUsers</dd><dd class="ad-note">son 7 günde @week.Sum(d => d.NewUsers) yeni</dd></div>
         <div><dt>Aktif kullanıcı</dt><dd>@Model.ActiveUsers</dd><dd class="ad-note">son 7 günde test başlatan</dd></div>
         <div><dt>Paketi olan</dt><dd>@Model.PaidUsers</dd><dd class="ad-note">süresi devam eden</dd></div>
-        <div><dt>Yapay zekâ, bugün</dt><dd>@Money(Model.Days[0].Cost)</dd><dd class="ad-note">7 gün @Money(week.Sum(d => d.Cost)), 30 gün @Money(Model.Days.Sum(d => d.Cost))</dd></div>
+        <div><dt>Yapay zekâ, bugün</dt><dd>@Money(Model.AiSpentToday) / @Money(Model.AiDailyLimit)</dd><dd class="ad-note">7 gün @Money(week.Sum(d => d.Cost)), 30 gün @Money(Model.Days.Sum(d => d.Cost))</dd></div>
     </dl>
-    <p class="muted ad-hint">Maliyetler tahminidir: Writing sınavı 7, Speaking 8, çalışma planı 3 sent sayılır. Silinen hesaplar ve yarıda kalan Speaking sınavları dahil değildir. Gerçek tutar OpenAI hesabında görünür.</p>
+    <p class="muted ad-hint">Maliyetler tahminidir: Writing sınavı 7, Speaking 8, çalışma planı 3 sent sayılır. Silinen hesaplar ve yarıda kalan Speaking sınavları dahil değildir. Bugünün sayacı ise bunları ve tekrar denemeleri de sayar; günlük sınır dolunca yeni yapay zekâ işleri ertesi güne kalır. Gerçek tutar OpenAI hesabında görünür.</p>
 
     <section aria-labelledby="h-days">
         <h2 id="h-days">Gün gün kullanım</h2>

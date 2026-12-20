@@ -34,9 +34,13 @@ namespace IELTS_Project.Controllers
         private readonly ILogger<SpeakingController> _logger;
         private readonly IWebHostEnvironment _env;
         private readonly MembershipService _membership;
+        private readonly AiBudget _budget;
 
-        public SpeakingController(AppDbContext db, GradingQueue queue, OpenAIClient openAI, IConfiguration config, ILogger<SpeakingController> logger, IWebHostEnvironment env, MembershipService membership)
+        private const string BudgetFull = "Bugünkü yapay zekâ kapasitemiz doldu. Speaking sınavına yarın yeniden başlayabilirsin; hakkın azalmadı.";
+
+        public SpeakingController(AppDbContext db, GradingQueue queue, OpenAIClient openAI, IConfiguration config, ILogger<SpeakingController> logger, IWebHostEnvironment env, MembershipService membership, AiBudget budget)
         {
+            _budget = budget;
             _env = env;
             _membership = membership;
             _db = db;
@@ -103,6 +107,7 @@ namespace IELTS_Project.Controllers
                 },
                 Tests = tests
             };
+            if (await _budget.IsFullAsync(AiUsageKind.SpeakingSession)) ViewData["AiNotice"] = BudgetFull;
             return View("~/Views/Shared/Exam/Index.cshtml", vm);
         }
 
@@ -115,6 +120,9 @@ namespace IELTS_Project.Controllers
                 .FirstOrDefaultAsync(t => t.Id == id && t.Skill == ExamSkill.Speaking);
             if (test == null || test.Passages.Count == 0 || test.Passages.Any(p => !p.IsApproved))
                 return NotFound();
+
+            // Günlük yapay zekâ sınırı doluysa sınav hiç açılmaz; liste sayfası nedenini yazar
+            if (await _budget.IsFullAsync(AiUsageKind.SpeakingSession)) return RedirectToAction(nameof(Index));
 
             using var userLock = await MembershipService.LockAsync(UserId);
 
@@ -200,10 +208,14 @@ namespace IELTS_Project.Controllers
             try
             {
                 // Anahtar sadece bağlantıyı kurmak için gerekli; 2 dakika yeter
-                var secret = await _openAI.CreateRealtimeSecretAsync(session, 120, ct);
+                var secret = await _openAI.CreateRealtimeSecretAsync(session, 120, reconnect: attempt.RealtimeSessions > 0, ct);
                 attempt.RealtimeSessions++;
                 await _db.SaveChangesAsync(ct);
                 return Json(new { value = secret.Value, expiresAt = secret.ExpiresAt });
+            }
+            catch (AiBudgetException)
+            {
+                return StatusCode(503, new { error = BudgetFull });
             }
             catch (GradingException ex)
             {
@@ -259,6 +271,7 @@ namespace IELTS_Project.Controllers
 
             var s = attempt.SpeakingSubmission;
             ViewData["MockExamId"] = attempt.MockExamId;
+            ViewData["AiFull"] = s.Status == GradingStatus.Pending && await _budget.IsFullAsync(AiUsageKind.SpeakingGrading);
             return View(new SpeakingResultVm
             {
                 AttemptId = attempt.Id,

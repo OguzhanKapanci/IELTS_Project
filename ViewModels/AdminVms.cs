@@ -27,6 +27,9 @@ namespace IELTS_Project.ViewModels
         public int ActiveUsers { get; set; }          // son 7 günde test başlatan
         public List<AdminDay> Days { get; set; } = new();   // son 30 gün, yeniden eskiye
 
+        public decimal AiSpentToday { get; set; }     // günlük sınırın sayacı (AiBudget)
+        public decimal AiDailyLimit { get; set; }
+
         public List<AdminUserRow> Users { get; set; } = new();
         public string? Search { get; set; }
         public MembershipPlan? Plan { get; set; }

@@ -35,7 +35,16 @@
         </dl>
     </header>
 
-    @if (Model.IsPending)
+    @if (Model.IsPending && ViewData["AiFull"] is true)
+    {
+        <div class="w-notice" role="status">
+            <div>
+                <strong>Yazıların yarın değerlendirilecek.</strong>
+                <span class="muted">Bugünkü yapay zekâ kapasitemiz doldu. Yazıların kaydedildi; yarın kendiliğinden değerlendirilecek, yeniden göndermen gerekmiyor.</span>
+            </div>
+        </div>
+    }
+    else if (Model.IsPending)
     {
         <div class="w-notice" id="pendingNotice" role="status" data-status-url="@Url.Action("Status", new { id = Model.AttemptId })">
             <span class="w-spinner" aria-hidden="true"></span>

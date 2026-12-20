@@ -22,7 +22,7 @@ namespace IELTS_Project.Services
         public async Task<StudyPlanContent> CreateAsync(string studentSummary, Dictionary<ExamSkill, List<string>> testQueue, CancellationToken ct)
         {
             // Plan bir puanlama değil; düşük akıl yürütme düzeyi hem yeterli hem daha hızlı/ucuz
-            var json = await _openAI.CreateStructuredAsync(Instructions, studentSummary, "ielts_study_plan", Schema, ct, reasoningEffort: "low");
+            var json = await _openAI.CreateStructuredAsync(AiUsageKind.StudyPlan, Instructions, studentSummary, "ielts_study_plan", Schema, ct, reasoningEffort: "low");
             try
             {
                 var content = JsonSerializer.Deserialize<StudyPlanContent>(json, ReadOptions) ?? throw new JsonException("null");
