@@ -69,7 +69,7 @@ On four official sample scripts, this reduced the mean absolute error from **0.5
 
 ## Running it locally
 
-**Requirements:** .NET 8 SDK and SQL Server LocalDB (included with Visual Studio).
+**Requirements:** .NET 10 SDK and SQL Server LocalDB (included with Visual Studio).
 
 ```bash
 git clone https://github.com/OguzhanKapanci/IELTS_Project.git
