@@ -1,7 +1,6 @@
 ﻿using IELTS_Project.Data;
 using IELTS_Project.Models;
 using IELTS_Project.Services;
-using Microsoft.AspNetCore.HttpOverrides;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
@@ -103,6 +102,10 @@ builder.Services.AddScoped<AdminService>();        // yönetim sayfası
 builder.Services.AddSingleton<GradingQueue>();
 builder.Services.AddHostedService<GradingWorker>();
 
+// Azure'da uygulama https portunu kendisi göremez; http ile gelen ziyaretçi 443'e yönlendirilsin
+var onAzure = ProxyHeaders.OnAzure(builder.Configuration);
+if (onAzure) builder.Services.AddHttpsRedirection(options => options.HttpsPort = 443);
+
 builder.Services.AddControllersWithViews();
 
 var app = builder.Build();
@@ -143,14 +146,10 @@ using (var scope = app.Services.CreateScope())
         await DevAccountSeeder.RunAsync(scope.ServiceProvider, app.Configuration, app.Logger);
 }
 
-// Cloudflare Tunnel / Visual Studio Dev Tunnels gibi bir aracının arkasında: ziyaretçi https ile gelir,
-// uygulamaya http ile ulaşır. Aracının bildirdiği asıl protokolü, adresi ve IP'yi kullan
-// (şifre sıfırlama bağlantıları doğru https adresini göstersin, gereksiz yönlendirme olmasın).
-// Sadece bu bilgisayardan (localhost) gelen başlıklara güvenilir; dışarıdan biri bu başlıkları uyduramaz.
-app.UseForwardedHeaders(new ForwardedHeadersOptions
-{
-    ForwardedHeaders = ForwardedHeaders.XForwardedFor | ForwardedHeaders.XForwardedProto | ForwardedHeaders.XForwardedHost
-});
+// Bir aracının (Azure, Cloudflare Tunnel, Dev Tunnels) arkasında: ziyaretçi https ile gelir, uygulamaya http ile ulaşır.
+// Asıl protokol ve IP aracının başlıklarından okunur (Google girişi doğru https adresini göstersin, gereksiz
+// yönlendirme olmasın). Hangi başlığa güvenileceği: Services/ProxyHeaders.cs. Diğer her şeyden önce çalışmalı.
+app.UseForwardedHeaders(ProxyHeaders.Options(onAzure));
 
 if (!app.Environment.IsDevelopment())
 {
