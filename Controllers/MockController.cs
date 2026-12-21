@@ -168,7 +168,11 @@ namespace IELTS_Project.Controllers
             if (mock == null) return NotFound();
             if (mock.CompletedAt == null) return RedirectToAction(nameof(Continue), new { id });
 
-            ViewData["AiFull"] = await _budget.IsFullAsync(AiUsageKind.WritingTask);
+            // Yapay zekâ bekleyen bölüm var mı (çok kısa cevaplar yapay zekâya gitmez, hemen sonuçlanır)
+            var ids = mock.Attempts.Select(a => a.Id).ToList();
+            var waitsForAi = await _db.WritingSubmissions.AnyAsync(w => ids.Contains(w.TestAttemptId) && w.Status == GradingStatus.Pending && w.WordCount >= GradingWorker.MinWritingWords)
+                          || await _db.SpeakingSubmissions.AnyAsync(s => ids.Contains(s.TestAttemptId) && s.Status == GradingStatus.Pending && s.CandidateWordCount >= GradingWorker.MinSpeakingWords);
+            ViewData["AiFull"] = waitsForAi && await _budget.IsFullAsync(AiUsageKind.SpeakingGrading);
             return View(new MockResultVm
             {
                 MockId = mock.Id,

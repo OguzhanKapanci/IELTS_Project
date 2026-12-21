@@ -232,6 +232,7 @@ namespace IELTS_Project.Controllers
 
             ExamClock.AddActiveTime(attempt, elapsed);
             attempt.DraftJson = null;
+            answers ??= new(); // hiç cevap alanı gelmezse (ör. boş kâğıt) ASP.NET sözlüğü oluşturmaz
 
             var questions = await Db.Questions
                 .Include(q => q.QuestionGroup)

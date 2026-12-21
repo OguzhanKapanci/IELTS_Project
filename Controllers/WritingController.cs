@@ -207,6 +207,7 @@ namespace IELTS_Project.Controllers
             ExamClock.AddActiveTime(attempt, elapsed);
             attempt.DraftJson = null;
 
+            texts ??= new(); // hiç metin alanı gelmezse ASP.NET sözlüğü oluşturmaz
             var passages = await _db.ExamPassages.Where(p => p.ExamTestId == attempt.ExamTestId).ToListAsync();
 
             foreach (var p in passages)
@@ -271,7 +272,9 @@ namespace IELTS_Project.Controllers
                         Error = w.Error
                     }).ToList()
             };
-            ViewData["AiFull"] = vm.IsPending && await _budget.IsFullAsync(AiUsageKind.WritingTask);
+            // Çok kısa yazılar yapay zekâya gitmez, hemen sonuçlanır; "yarın" notu yalnızca yapay zekâ bekleyenler için
+            ViewData["AiFull"] = vm.Tasks.Any(t => t.Status == GradingStatus.Pending && t.WordCount >= GradingWorker.MinWritingWords)
+                                 && await _budget.IsFullAsync(AiUsageKind.WritingTask);
             return View(vm);
         }
 

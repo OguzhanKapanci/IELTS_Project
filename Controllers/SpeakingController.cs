@@ -271,7 +271,8 @@ namespace IELTS_Project.Controllers
 
             var s = attempt.SpeakingSubmission;
             ViewData["MockExamId"] = attempt.MockExamId;
-            ViewData["AiFull"] = s.Status == GradingStatus.Pending && await _budget.IsFullAsync(AiUsageKind.SpeakingGrading);
+            ViewData["AiFull"] = s.Status == GradingStatus.Pending && s.CandidateWordCount >= GradingWorker.MinSpeakingWords
+                                 && await _budget.IsFullAsync(AiUsageKind.SpeakingGrading);
             return View(new SpeakingResultVm
             {
                 AttemptId = attempt.Id,
