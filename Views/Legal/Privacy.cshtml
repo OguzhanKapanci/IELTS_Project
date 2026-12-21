@@ -64,14 +64,16 @@
             <ul class="g-list">
                 <li><strong>Oturum çerezi:</strong> giriş yaptığını hatırlar.</li>
                 <li><strong>Güvenlik çerezi:</strong> formların senin adına başkası tarafından gönderilmesini engeller.</li>
-                <li><strong>Geçici çerezler:</strong> Google ile giriş sırasında ve kısa bilgi mesajlarını göstermek için kullanılır.</li>
+                <li><strong>Geçici çerezler:</strong> kayıt olurken e-posta kodunu beklerken, Google ile giriş sırasında ve kısa bilgi mesajlarını göstermek için kullanılır.</li>
             </ul>
             <p>Gece modu tercihin, ses düzeyin ve yarıda kalan sınavının taslağı da kendi tarayıcında tutulur. Bunları tarayıcı ayarlarından silebilirsin.</p>
         </section>
 
-        <section class="g-section">
+        <section class="g-section" id="silme">
             <h2>Ne kadar saklıyoruz, nasıl siliyoruz?</h2>
+            <p>Kayıt olurken e-postana gönderilen kodu girmezsen hesap açılmaz ve yazdığın bilgiler en geç 25 saat içinde silinir.</p>
             <p>Bilgilerini hesabın açık olduğu sürece saklıyoruz. Hesabını sağ üstteki hesap menüsünde <a asp-controller="Account" asp-action="Delete">Hesabımı sil</a> bölümünden kendin silebilirsin. Hesabınla birlikte test cevapların, yazıların, konuşma dökümlerin, kelime defterin ve bize yazdığın mesajlar sitenin veritabanından hemen ve kalıcı olarak silinir. Varsa yedek kopyalardaki veriler, yedekler yenilendikçe silinir.</p>
+            <p><strong>Silmeden sonra kalan tek bilgi:</strong> ücretsiz haklar her e-posta kutusu için bir kez verilir. Hesap silinip yeniden açılarak bunların tekrar tekrar kullanılmasını önlemek için e-posta adresinin gizli bir anahtarla üretilmiş özetini, hangi ücretsiz testleri kullandığını ve silme tarihini en fazla 1 yıl saklarız. Bu kayıtta adın, e-posta adresin, cevapların ve puanların yer almaz.</p>
             <p>Hesabına giremiyorsan kayıtlı e-posta adresinden <partial name="_Info" model="@("ContactEmail")" /> adresine yazabilirsin; talebini en geç 30 gün içinde sonuçlandırırız. Yasaların saklamamızı zorunlu kıldığı bir kayıt varsa onu yalnızca gereken süre boyunca tutarız.</p>
         </section>
 

@@ -10,20 +10,29 @@ namespace IELTS_Project.Services
     {
         private readonly AppDbContext _db;
         private readonly UserManager<ApplicationUser> _users;
+        private readonly MembershipService _membership;
+        private readonly FreeRightsMemory _memory;
         private readonly ILogger<AccountDeletion> _logger;
 
-        public AccountDeletion(AppDbContext db, UserManager<ApplicationUser> users, ILogger<AccountDeletion> logger)
+        public AccountDeletion(AppDbContext db, UserManager<ApplicationUser> users, MembershipService membership,
+            FreeRightsMemory memory, ILogger<AccountDeletion> logger)
         {
             _db = db;
             _users = users;
+            _membership = membership;
+            _memory = memory;
             _logger = logger;
         }
 
         public async Task<bool> DeleteAsync(ApplicationUser user)
         {
+            // Silme sırasında yeni sınav başlatılıp hak sayımının dışında kalmasın
+            using var userLock = await MembershipService.LockAsync(user.Id);
+
             // Önce denemeler, sonra tam denemeler (aralarındaki ilişki Restrict). Cevaplar, yazılar ve konuşmalar
             // denemeyle; kelime defteri, planlar ve mesajlar kullanıcıyla birlikte veritabanında silinir.
             await using var tx = await _db.Database.BeginTransactionAsync();
+            await _memory.RememberAsync(user, await _membership.FreeRightsUsedAsync(user.Id));
             await _db.TestAttempts.Where(a => a.UserId == user.Id).ExecuteDeleteAsync();
             await _db.MockExams.Where(m => m.UserId == user.Id).ExecuteDeleteAsync();
 

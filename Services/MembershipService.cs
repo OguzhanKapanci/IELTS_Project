@@ -15,6 +15,7 @@ namespace IELTS_Project.Services
     // Üyelik kuralları tek yerde. Bütün kontroller sunucuda yapılır; sayfalardaki kilitler sadece bilgi içindir.
     //  - Test hakkı: bir testin her yeni başlatılışı bir hak kullanır ("Baştan başla" dahil). Yarım kalan denemeye
     //    devam etmek hak kullanmaz. Speaking'de görevliye hiç bağlanılmamış deneme hak saymaz.
+    //  - Ücretsiz haklar posta kutusu başınadır: hesabını silip dönen kişinin kullandığı haklar geri gelmez (FreeRightsMemory).
     //  - Tam deneme: ücretli planlarda bölümler o testin hakkından düşer; ücretsiz planda ayrı, tek bir tam deneme hakkı var.
     public class MembershipService
     {
@@ -25,11 +26,13 @@ namespace IELTS_Project.Services
 
         private readonly AppDbContext _db;
         private readonly AdminAccess _access;
+        private readonly FreeRightsMemory _memory;
 
-        public MembershipService(AppDbContext db, AdminAccess access)
+        public MembershipService(AppDbContext db, AdminAccess access, FreeRightsMemory memory)
         {
             _db = db;
             _access = access;
+            _memory = memory;
         }
 
         // Aynı kullanıcının iki isteği (ör. düğmeye iki kez basma) hakları aynı anda sayıp ikisi de geçmesin
@@ -84,16 +87,51 @@ namespace IELTS_Project.Services
                 : $"{rules.Name} ile her bölümün ilk {max} testi açık.";
         }
 
-        private static TestAccess Access(PlanRules rules, string title, int used)
+        // Kaç hak kullanıldı; Before: bunun kaçı aynı kutunun silinmiş hesabında
+        private readonly record struct Usage(int Total, int Before);
+
+        private async Task<Dictionary<int, Usage>> UsageAsync(string userId, UserPlan plan, List<int> testIds)
+        {
+            var now = await CountedRuns(userId, plan)
+                .Where(a => testIds.Contains(a.ExamTestId))
+                .GroupBy(a => a.ExamTestId)
+                .Select(g => new { g.Key, Count = g.Count() })
+                .ToDictionaryAsync(x => x.Key, x => x.Count);
+            var before = await UsedBeforeAsync(userId, plan);
+            return testIds.Distinct().ToDictionary(id => id,
+                id => new Usage(now.GetValueOrDefault(id) + before.GetValueOrDefault(id), before.GetValueOrDefault(id)));
+        }
+
+        // Silinmiş hesaptan gelen haklar yalnızca ücretsiz planda sayılır; satın alınan paket hep tam verilir
+        private async Task<Dictionary<int, int>> UsedBeforeAsync(string userId, UserPlan plan)
+            => plan.Rules.Plan == MembershipPlan.Free
+                ? await _memory.LoadAsync(await _db.Users.AsNoTracking().FirstAsync(u => u.Id == userId))
+                : new();
+
+        // Hesap silinirken: bu hesapta kullanılmış ücretsiz haklar (test başına, bir de tam deneme)
+        public async Task<Dictionary<int, int>> FreeRightsUsedAsync(string userId)
+        {
+            var free = new UserPlan(Plans.Free, DateTime.MinValue, null, false);
+            var used = await CountedRuns(userId, free)
+                .GroupBy(a => a.ExamTestId)
+                .Select(g => new { g.Key, Count = g.Count() })
+                .ToDictionaryAsync(x => x.Key, x => x.Count);
+            used[UsedFreeRight.MockExam] = await _db.MockExams.CountAsync(m => m.UserId == userId);
+            return used;
+        }
+
+        private static TestAccess Access(PlanRules rules, string title, Usage used)
         {
             var locked = NumberLock(rules, title);
             if (locked != null) return new TestAccess(false, null, locked);
             if (rules.MaxRunsPerTest is not int max) return new TestAccess(true, null, null);
 
-            var left = Math.Max(0, max - used);
+            var left = Math.Max(0, max - used.Total);
             return left > 0
                 ? new TestAccess(true, left, null)
-                : new TestAccess(false, 0, max == 1
+                : new TestAccess(false, 0, used.Before > 0
+                    ? "Bu testin ücretsiz hakkını sildiğin hesapta kullandın."
+                    : max == 1
                     ? "Bu testi çözdün; planındaki hakkın doldu."
                     : $"Bu testi {max} kez çözdün; planındaki hakkın doldu.");
         }
@@ -102,8 +140,8 @@ namespace IELTS_Project.Services
         public async Task<TestAccess> TestAccessAsync(string userId, ExamTest test)
         {
             var plan = await GetAsync(userId);
-            var used = plan.Rules.MaxRunsPerTest == null ? 0
-                : await CountedRuns(userId, plan).CountAsync(a => a.ExamTestId == test.Id);
+            var used = plan.Rules.MaxRunsPerTest == null ? default
+                : (await UsageAsync(userId, plan, new() { test.Id }))[test.Id];
             return Access(plan.Rules, test.Title, used);
         }
 
@@ -113,12 +151,8 @@ namespace IELTS_Project.Services
             var list = tests.ToList();
             var plan = await GetAsync(userId);
             var ids = list.Select(t => t.Id).ToList();
-            var used = plan.Rules.MaxRunsPerTest == null ? new Dictionary<int, int>()
-                : await CountedRuns(userId, plan)
-                    .Where(a => ids.Contains(a.ExamTestId))
-                    .GroupBy(a => a.ExamTestId)
-                    .Select(g => new { g.Key, Count = g.Count() })
-                    .ToDictionaryAsync(x => x.Key, x => x.Count);
+            var used = plan.Rules.MaxRunsPerTest == null ? new Dictionary<int, Usage>()
+                : await UsageAsync(userId, plan, ids);
             return list.ToDictionary(t => t.Id, t => Access(plan.Rules, t.Title, used.GetValueOrDefault(t.Id)));
         }
 
@@ -127,12 +161,7 @@ namespace IELTS_Project.Services
         {
             var list = tests.ToList();
             var plan = await GetAsync(userId);
-            var ids = list.Select(t => t.TestId).ToList();
-            var used = await CountedRuns(userId, plan)
-                .Where(a => ids.Contains(a.ExamTestId))
-                .GroupBy(a => a.ExamTestId)
-                .Select(g => new { g.Key, Count = g.Count() })
-                .ToDictionaryAsync(x => x.Key, x => x.Count);
+            var used = await UsageAsync(userId, plan, list.Select(t => t.TestId).ToList());
 
             foreach (var t in list)
             {
@@ -150,13 +179,8 @@ namespace IELTS_Project.Services
             var open = tests.Where(t => NumberLock(plan.Rules, t.Title) == null).ToList();
             if (!plan.Rules.MockCountsPerTest || plan.Rules.MaxRunsPerTest is not int max) return open;
 
-            var ids = open.Select(t => t.Id).ToList();
-            var used = await CountedRuns(userId, plan)
-                .Where(a => ids.Contains(a.ExamTestId))
-                .GroupBy(a => a.ExamTestId)
-                .Select(g => new { g.Key, Count = g.Count() })
-                .ToDictionaryAsync(x => x.Key, x => x.Count);
-            return open.Where(t => used.GetValueOrDefault(t.Id) < max).ToList();
+            var used = await UsageAsync(userId, plan, open.Select(t => t.Id).ToList());
+            return open.Where(t => used[t.Id].Total < max).ToList();
         }
 
         // Yeni tam deneme açılabilir mi; açılamıyorsa nedeni
@@ -167,6 +191,9 @@ namespace IELTS_Project.Services
             {
                 var start = plan.PeriodStart;
                 var mocks = await _db.MockExams.CountAsync(m => m.UserId == userId && m.StartedAt >= start);
+                var before = (await UsedBeforeAsync(userId, plan)).GetValueOrDefault(UsedFreeRight.MockExam);
+                if (mocks < maxMocks && mocks + before >= maxMocks)
+                    return "Ücretsiz tam deneme hakkını sildiğin hesapta kullandın.";
                 if (mocks >= maxMocks)
                     return $"Planındaki {maxMocks} tam deneme hakkını kullandın.";
             }

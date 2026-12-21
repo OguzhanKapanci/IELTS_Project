@@ -28,6 +28,8 @@ namespace IELTS_Project.Data
         public DbSet<Feedback> Feedbacks => Set<Feedback>();
         public DbSet<AiUsage> AiUsages => Set<AiUsage>();
         public DbSet<ErrorLog> ErrorLogs => Set<ErrorLog>();
+        public DbSet<PendingRegistration> PendingRegistrations => Set<PendingRegistration>();
+        public DbSet<UsedFreeRight> UsedFreeRights => Set<UsedFreeRight>();
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
@@ -59,6 +61,28 @@ namespace IELTS_Project.Data
             // Yapay zekâ harcaması: günün toplamı tarihe göre çekilir
             builder.Entity<AiUsage>().Property(u => u.Kind).HasConversion<string>().HasMaxLength(20);
             builder.Entity<AiUsage>().HasIndex(u => u.CreatedAt);
+
+            // Bir posta kutusuyla tek hesap (boş olanlar sayılmaz: kuraldan önce açılmış mükerrer hesaplar)
+            builder.Entity<ApplicationUser>().Property(u => u.MailboxKey).HasMaxLength(256);
+            builder.Entity<ApplicationUser>().HasIndex(u => u.MailboxKey).IsUnique();
+
+            // Kodu henüz girilmemiş kayıtlar
+            builder.Entity<PendingRegistration>(e =>
+            {
+                e.Property(p => p.Id).ValueGeneratedNever();
+                e.Property(p => p.Email).HasMaxLength(256);
+                e.Property(p => p.MailboxKey).HasMaxLength(256);
+                e.Property(p => p.FullName).HasMaxLength(100);
+                e.Property(p => p.CodeHash).HasMaxLength(64);
+                e.HasIndex(p => new { p.MailboxKey, p.CreatedAt });
+            });
+
+            // Silinen hesaplarda kullanılmış ücretsiz haklar
+            builder.Entity<UsedFreeRight>(e =>
+            {
+                e.Property(r => r.MailboxHash).HasMaxLength(64);
+                e.HasIndex(r => new { r.MailboxHash, r.ExamTestId }).IsUnique();
+            });
 
             // Hata kaydı: aynı hata tek satır
             builder.Entity<ErrorLog>(e =>

@@ -1049,6 +1049,29 @@ a:hover {
     font-size: .9375rem;
 }
 
+.auth-code-field {
+    text-align: center;
+}
+
+/* Soldaki fazla boşluk, son rakamın harf aralığını dengeler: rakamlar tam ortada durur */
+.auth-card .field .auth-code {
+    display: block;
+    max-width: 12rem;
+    margin-inline: auto;
+    padding-inline: .8em .5em;
+    font-size: 1.5rem;
+    letter-spacing: .3em;
+    text-align: center;
+}
+
+form + .auth-tips {
+    margin: 1.5rem 0;
+}
+
+.auth-address {
+    overflow-wrap: anywhere;
+}
+
 .auth-tips {
     margin: 0 0 .5rem;
     padding-left: 1.1rem;

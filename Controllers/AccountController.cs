@@ -6,6 +6,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.WebUtilities;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Caching.Memory;
 
 namespace IELTS_Project.Controllers
@@ -34,36 +35,87 @@ namespace IELTS_Project.Controllers
             return View();
         }
 
-        // POST /Account/Register
+        // POST /Account/Register  -> hesap henüz açılmaz; e-postaya kod gider, kod sayfasına geçilir
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Register(RegisterViewModel model, string? returnUrl = null)
+        public async Task<IActionResult> Register(RegisterViewModel model, [FromServices] RegistrationService registration, string? returnUrl = null)
         {
             if (ModelState.IsValid)
             {
-                var user = new ApplicationUser
+                var (id, errors) = await registration.StartAsync(model, HttpContext.Connection.RemoteIpAddress?.ToString());
+                if (id != null)
                 {
-                    UserName = model.Email,
-                    Email = model.Email,
-                    FullName = model.FullName.Trim(),
-                    CreatedAt = DateTime.UtcNow
-                };
-
-                var result = await _userManager.CreateAsync(user, model.Password);
-
-                if (result.Succeeded)
-                {
-                    await _signInManager.SignInAsync(user, isPersistent: false);
-                    return RedirectToLocal(returnUrl);
+                    Response.Cookies.Append(PendingCookie, id.Value.ToString("N"), new CookieOptions
+                    {
+                        HttpOnly = true,
+                        Secure = Request.IsHttps,
+                        SameSite = SameSiteMode.Lax,
+                        IsEssential = true,
+                        MaxAge = RegistrationService.Lifetime
+                    });
+                    return RedirectToAction(nameof(VerifyEmail), new { returnUrl });
                 }
 
-                // E-posta hem kullanıcı adı hem e-posta olduğu için aynı hata iki kez gelebilir
-                foreach (var message in result.Errors.Select(e => e.Description).Distinct())
-                    ModelState.AddModelError(string.Empty, message);
+                foreach (var message in errors) ModelState.AddModelError(string.Empty, message);
             }
 
             await SetAuthViewDataAsync(returnUrl);
             return View(model);
+        }
+
+        // ---------------- Kayıtta e-posta kodu ----------------
+
+        private const string PendingCookie = "ielts-kayit";   // hangi kaydın kodu beklendiğini tutar
+
+        private async Task<PendingRegistration?> PendingAsync(RegistrationService registration)
+            => Guid.TryParseExact(Request.Cookies[PendingCookie], "N", out var id) ? await registration.FindAsync(id) : null;
+
+        // GET /Account/VerifyEmail
+        [HttpGet]
+        public async Task<IActionResult> VerifyEmail([FromServices] RegistrationService registration, string? returnUrl = null)
+        {
+            if (User.Identity?.IsAuthenticated == true) return RedirectToLocal(returnUrl);
+
+            var pending = await PendingAsync(registration);
+            if (pending == null) return RedirectToAction(nameof(Register), new { returnUrl });
+
+            ViewData["ReturnUrl"] = returnUrl;
+            return View(model: pending.Email);
+        }
+
+        // POST /Account/VerifyEmail  -> kod doğruysa hesap açılır ve giriş yapılır
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> VerifyEmail(string? code, [FromServices] RegistrationService registration, string? returnUrl = null)
+        {
+            if (User.Identity?.IsAuthenticated == true) return RedirectToLocal(returnUrl);
+
+            var pending = await PendingAsync(registration);
+            if (pending == null) return RedirectToAction(nameof(Register), new { returnUrl });
+
+            var (user, error) = await registration.ConfirmAsync(pending, code);
+            if (user == null)
+            {
+                ViewData["ReturnUrl"] = returnUrl;
+                ViewData["CodeError"] = error;
+                return View(model: pending.Email);
+            }
+
+            Response.Cookies.Delete(PendingCookie);
+            await _signInManager.SignInAsync(user, isPersistent: false);
+            return RedirectToLocal(returnUrl);
+        }
+
+        // POST /Account/ResendCode
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> ResendCode([FromServices] RegistrationService registration, string? returnUrl = null)
+        {
+            var pending = await PendingAsync(registration);
+            if (pending == null) return RedirectToAction(nameof(Register), new { returnUrl });
+
+            TempData["VerifyInfo"] = await registration.ResendAsync(pending) ?? "Yeni kod gönderildi. Eski kod artık geçersiz.";
+            return RedirectToAction(nameof(VerifyEmail), new { returnUrl });
         }
 
         // GET /Account/Login
@@ -208,7 +260,13 @@ namespace IELTS_Project.Controllers
 
             // Aynı e-postayla hesap varsa Google'ı o hesaba bağla, yoksa yeni hesap aç.
             // Google e-posta adresini doğruladığı için hesap e-postası onaylı sayılır.
+            // Adres birebir aynı değilse aynı posta kutusunun hesabına da bakılır (ör. noktasız yazılmış Gmail)
             var user = await _userManager.FindByEmailAsync(email);
+            if (user == null)
+            {
+                var key = Mailbox.KeyOf(email);
+                user = await _userManager.Users.FirstOrDefaultAsync(u => u.MailboxKey == key);
+            }
             if (user == null)
             {
                 user = new ApplicationUser

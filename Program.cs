@@ -35,13 +35,16 @@ builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
 .AddEntityFrameworkStores<AppDbContext>()
 .AddDefaultTokenProviders()
 .AddErrorDescriber<TurkishIdentityErrorDescriber>()
-.AddPasswordValidator<LetterPasswordValidator>();
+.AddPasswordValidator<LetterPasswordValidator>()
+.AddUserValidator<MailboxValidator>();
 
 // Şifre sıfırlama bağlantısı 1 saat geçerli (varsayılan 1 gün)
 builder.Services.Configure<DataProtectionTokenProviderOptions>(options => options.TokenLifespan = TimeSpan.FromHours(1));
 
 // E-posta (şifre sıfırlama). Gmail kullanıcı adı ve uygulama şifresi user-secrets'ta: Email:SmtpUser, Email:SmtpPassword
 builder.Services.AddSingleton<EmailSender>();
+builder.Services.AddScoped<RegistrationService>();          // kayıtta e-posta kodu
+builder.Services.AddHostedService<RegistrationCleanup>();   // yarıda kalan kayıtları siler
 builder.Services.AddMemoryCache(); // aynı adrese art arda sıfırlama e-postası gönderilmesini sınırlamak için
 
 builder.Services.ConfigureApplicationCookie(options =>
@@ -97,6 +100,7 @@ builder.Services.AddScoped<WordGameService>();     // kelime oyunu
 builder.Services.AddScoped<PasaparolaService>();   // pasaparola
 builder.Services.AddScoped<FeedbackService>();     // soru ve görüşler
 builder.Services.AddSingleton<AdminAccess>();      // hangi hesap yönetici (Admin:Email)
+builder.Services.AddScoped<FreeRightsMemory>();    // silinen hesapta kullanılmış ücretsiz haklar
 builder.Services.AddScoped<AccountDeletion>();     // hesap silme (kullanıcı ve yönetici)
 builder.Services.AddScoped<AdminService>();        // yönetim sayfası
 builder.Services.AddSingleton<GradingQueue>();
@@ -136,6 +140,19 @@ using (var scope = app.Services.CreateScope())
 {
     var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
     await db.Database.MigrateAsync();
+
+    if (!FreeRightsMemory.IsConfigured(app.Configuration))
+        app.Logger.LogError("AccountTrace:Key ayarı yok ya da 32 karakterden kısa; hesabını silip dönenlerin ücretsiz hakları yenilenir");
+
+    // Kutu kuralından önce açılmış hesaplar: her kutunun ilk hesabı kutuyu tutar, varsa diğerleri olduğu gibi kalır
+    var noKey = await db.Users.Where(u => u.MailboxKey == null && u.Email != null).OrderBy(u => u.CreatedAt).ToListAsync();
+    if (noKey.Count > 0)
+    {
+        var taken = (await db.Users.Where(u => u.MailboxKey != null).Select(u => u.MailboxKey!).ToListAsync()).ToHashSet();
+        foreach (var u in noKey)
+            if (taken.Add(Mailbox.KeyOf(u.Email!))) u.MailboxKey = Mailbox.KeyOf(u.Email!);
+        await db.SaveChangesAsync();
+    }
 
     var importer = scope.ServiceProvider.GetRequiredService<ExamImportService>();
     await importer.ImportFolderAsync(Path.Combine(app.Environment.ContentRootPath, "SeedData", "Reading"));

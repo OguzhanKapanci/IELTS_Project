@@ -1,0 +1,43 @@
+@model string
+@{
+    // Model: kodun gönderildiği adres
+    ViewData["Title"] = "E-postanı doğrula";
+}
+
+<div class="auth">
+    <div class="auth-card">
+        <h1>E-postanı doğrula</h1>
+        <p class="muted auth-lead"><strong class="auth-address">@Model</strong> adresine 6 haneli bir kod gönderdik. Hesabını açmak için kodu yaz.</p>
+
+        @if (TempData["VerifyInfo"] is string info)
+        {
+            <p class="auth-notice" role="status">@info</p>
+        }
+
+        <form asp-action="VerifyEmail" asp-route-returnurl="@ViewData["ReturnUrl"]" method="post">
+            <div class="field auth-code-field">
+                <label for="code">Kod</label>
+                <input id="code" name="code" type="text" class="auth-code" inputmode="numeric" autocomplete="one-time-code" maxlength="7" required autofocus
+                       aria-describedby="@(ViewData["CodeError"] != null ? "code-error" : null)" />
+                @if (ViewData["CodeError"] is string error)
+                {
+                    <span id="code-error" class="field-error" role="alert">@error</span>
+                }
+            </div>
+            <button type="submit" class="btn-ink auth-submit">Hesabımı aç</button>
+        </form>
+
+        <ul class="auth-tips">
+            <li>Kod @IELTS_Project.Services.RegistrationService.CodeMinutes dakika geçerli.</li>
+            <li>Gelmediyse istenmeyen (spam) klasörüne de bak.</li>
+        </ul>
+
+        <form asp-action="ResendCode" asp-route-returnurl="@ViewData["ReturnUrl"]" method="post">
+            <button type="submit" class="btn-line btn-sm">Yeni kod gönder</button>
+        </form>
+
+        <p class="auth-switch">
+            Adresi yanlış mı yazdın? <a asp-action="Register" asp-route-returnurl="@ViewData["ReturnUrl"]">Yeniden kayıt ol</a>
+        </p>
+    </div>
+</div>
