@@ -51,8 +51,8 @@ namespace IELTS_Project.ViewModels
             var vocab = r.VocabPerDay switch
             {
                 0 => "Kelime defteri",
-                null => "Kelime defteri: sınırsız",
-                int n => $"Kelime defteri: günde {n} kelime"
+                null => "Kelime defteri, kelime listeleri ve kelime oyunları",
+                int n => $"Kelime defteri: günde {n} kelime; kelime listeleri ve oyunlar"
             };
 
             return new PlanCardVm

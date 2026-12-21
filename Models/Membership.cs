@@ -21,7 +21,8 @@ namespace IELTS_Project.Models
         int? MaxMocks,              // kaç tam deneme açılabilir
         int StudyPlans,             // çalışma planı hakkı (StudyPlanPeriod başına); 0 = yok
         TimeSpan StudyPlanPeriod,
-        int? VocabPerDay)           // kelime defterine günde en fazla kaç kelime; 0 = defter kapalı
+        int? VocabPerDay)           // kelime defterine günde en fazla kaç kelime; 0 = defter kapalı.
+                                    // Şu an her planda sınırsız: anlamlar kendi sözlüğümüzden gelir, masrafı yok
     {
         public bool HasStudyPlan => StudyPlans > 0;
         public bool HasVocabulary => VocabPerDay != 0;
@@ -32,17 +33,17 @@ namespace IELTS_Project.Models
         public static readonly PlanRules Free = new(
             MembershipPlan.Free, "Ücretsiz", "Her bölümün Test 1'i ve bir tam deneme",
             Months: 0, MaxTestNumber: 1, MaxRunsPerTest: 1, MockCountsPerTest: false, MaxMocks: 1,
-            StudyPlans: 0, StudyPlanPeriod: TimeSpan.FromDays(7), VocabPerDay: 0);
+            StudyPlans: 0, StudyPlanPeriod: TimeSpan.FromDays(7), VocabPerDay: null);
 
         public static readonly PlanRules Five = new(
             MembershipPlan.Five, "5'li paket", "Her bölümde ilk 5 test",
             Months: 1, MaxTestNumber: 5, MaxRunsPerTest: 2, MockCountsPerTest: true, MaxMocks: null,
-            StudyPlans: 1, StudyPlanPeriod: TimeSpan.FromDays(7), VocabPerDay: 30);
+            StudyPlans: 1, StudyPlanPeriod: TimeSpan.FromDays(7), VocabPerDay: null);
 
         public static readonly PlanRules Ten = new(
             MembershipPlan.Ten, "10'lu paket", "Her bölümde ilk 10 test",
             Months: 2, MaxTestNumber: 10, MaxRunsPerTest: 2, MockCountsPerTest: true, MaxMocks: null,
-            StudyPlans: 2, StudyPlanPeriod: TimeSpan.FromDays(7), VocabPerDay: 60);
+            StudyPlans: 2, StudyPlanPeriod: TimeSpan.FromDays(7), VocabPerDay: null);
 
         public static readonly PlanRules Unlimited = new(
             MembershipPlan.Unlimited, "Sınırsız", "Bütün testler, istediğin kadar",
