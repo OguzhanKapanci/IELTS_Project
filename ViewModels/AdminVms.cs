@@ -29,6 +29,7 @@ namespace IELTS_Project.ViewModels
 
         public decimal AiSpentToday { get; set; }     // günlük sınırın sayacı (AiBudget)
         public decimal AiDailyLimit { get; set; }
+        public int ErrorsToday { get; set; }          // son 24 saatte görülen farklı hata
 
         public List<AdminUserRow> Users { get; set; } = new();
         public string? Search { get; set; }

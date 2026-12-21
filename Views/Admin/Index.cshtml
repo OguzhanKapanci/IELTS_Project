@@ -18,6 +18,11 @@
         <p class="fb-ok" role="status">@ok</p>
     }
 
+    @if (Model.ErrorsToday > 0)
+    {
+        <p class="plan-alert" role="status">Son 24 saatte @Model.ErrorsToday farklı hata oluştu. <a asp-action="Errors">Hatalara bak</a></p>
+    }
+
     <dl class="ad-stats">
         <div><dt>Kullanıcı</dt><dd>@Model.TotalUsers</dd><dd class="ad-note">son 7 günde @week.Sum(d => d.NewUsers) yeni</dd></div>
         <div><dt>Aktif kullanıcı</dt><dd>@Model.ActiveUsers</dd><dd class="ad-note">son 7 günde test başlatan</dd></div>

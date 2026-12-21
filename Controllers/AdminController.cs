@@ -47,6 +47,20 @@ namespace IELTS_Project.Controllers
             return vm == null ? NotFound() : View(vm);
         }
 
+        // GET /Yonetim/Hatalar
+        [HttpGet("Yonetim/Hatalar")]
+        public async Task<IActionResult> Errors(int sayfa = 1) => View(await _admin.ErrorsAsync(sayfa));
+
+        // POST /Yonetim/HataSil  -> düzeltilen hatayı listeden kaldırır; yeniden olursa yeni kayıt açılır
+        [HttpPost("Yonetim/HataSil")]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> DeleteError(int id)
+        {
+            await _admin.DeleteErrorAsync(id);
+            TempData["AdminOk"] = "Kayıt listeden kaldırıldı.";
+            return RedirectToAction(nameof(Errors));
+        }
+
         // POST /Yonetim/PlanVer
         [HttpPost("Yonetim/PlanVer")]
         [ValidateAntiForgeryToken]

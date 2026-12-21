@@ -27,6 +27,7 @@ namespace IELTS_Project.Data
         public DbSet<PasaparolaResult> PasaparolaResults => Set<PasaparolaResult>();
         public DbSet<Feedback> Feedbacks => Set<Feedback>();
         public DbSet<AiUsage> AiUsages => Set<AiUsage>();
+        public DbSet<ErrorLog> ErrorLogs => Set<ErrorLog>();
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
@@ -58,6 +59,17 @@ namespace IELTS_Project.Data
             // Yapay zekâ harcaması: günün toplamı tarihe göre çekilir
             builder.Entity<AiUsage>().Property(u => u.Kind).HasConversion<string>().HasMaxLength(20);
             builder.Entity<AiUsage>().HasIndex(u => u.CreatedAt);
+
+            // Hata kaydı: aynı hata tek satır
+            builder.Entity<ErrorLog>(e =>
+            {
+                e.Property(x => x.Fingerprint).HasMaxLength(64);
+                e.HasIndex(x => x.Fingerprint).IsUnique();
+                e.HasIndex(x => x.LastAt);
+                e.Property(x => x.Source).HasMaxLength(ErrorLog.MaxSource);
+                e.Property(x => x.Message).HasMaxLength(ErrorLog.MaxMessage);
+                e.Property(x => x.Path).HasMaxLength(ErrorLog.MaxPath);
+            });
 
             // Tam deneme: kullanıcı silinince denemeleri zaten siliniyor; ikinci bir silme yolu açmamak için Restrict
             builder.Entity<TestAttempt>()

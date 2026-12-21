@@ -22,5 +22,10 @@ namespace IELTS_Project.Controllers
             var vm = await _progress.BuildAsync(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
             return View(vm);
         }
+
+        // Yakalanmamış bir hatadan sonra gösterilen sayfa (Program.cs, UseExceptionHandler). Hata bir form gönderirken
+        // çıktıysa buraya POST ile gelinir, o yüzden istek türü kısıtlanmaz.
+        [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
+        public IActionResult Error() => View();
     }
 }

@@ -1,25 +1,30 @@
-﻿@model ErrorViewModel
 @{
-    ViewData["Title"] = "Error";
+    // Ortak sayfa düzeni kullanılmaz: o düzen veritabanını okur, veritabanı bozukken hata sayfası da açılamazdı
+    Layout = null;
 }
-
-<h1 class="text-danger">Error.</h1>
-<h2 class="text-danger">An error occurred while processing your request.</h2>
-
-@if (Model.ShowRequestId)
-{
-    <p>
-        <strong>Request ID:</strong> <code>@Model.RequestId</code>
-    </p>
-}
-
-<h3>Development Mode</h3>
-<p>
-    Swapping to <strong>Development</strong> environment will display more detailed information about the error that occurred.
-</p>
-<p>
-    <strong>The Development environment shouldn't be enabled for deployed applications.</strong>
-    It can result in displaying sensitive information from exceptions to end users.
-    For local debugging, enable the <strong>Development</strong> environment by setting the <strong>ASPNETCORE_ENVIRONMENT</strong> environment variable to <strong>Development</strong>
-    and restarting the app.
-</p>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bir şeyler ters gitti · IELTS Practice</title>
+    <partial name="_AppIcons" />
+    <script>
+        try { if (localStorage.getItem('site-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) { }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <main class="site-main">
+        <div class="auth">
+            <div class="auth-card">
+                <p class="kicker">Hata</p>
+                <h1>Bir şeyler ters gitti</h1>
+                <p class="muted auth-lead">Sorun bizden kaynaklandı ve kaydedildi. Biraz sonra tekrar dene. Sınavdaysan geri dönüp sayfayı yenile; kaydedilen cevapların duruyor.</p>
+                <a href="/" class="btn-ink auth-submit">Ana sayfaya dön</a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

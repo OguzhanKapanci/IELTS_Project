@@ -102,6 +102,12 @@ builder.Services.AddScoped<AdminService>();        // yönetim sayfası
 builder.Services.AddSingleton<GradingQueue>();
 builder.Services.AddHostedService<GradingWorker>();
 
+// Hata kaydı: hatalar veritabanına yazılır, Yönetim > Hatalar sayfasında görünür
+builder.Services.AddHttpContextAccessor();
+builder.Services.AddSingleton<ErrorLogQueue>();
+builder.Services.AddSingleton<ILoggerProvider, ErrorLogProvider>();
+builder.Services.AddHostedService<ErrorLogWriter>();
+
 // Azure'da uygulama https portunu kendisi göremez; http ile gelen ziyaretçi 443'e yönlendirilsin
 var onAzure = ProxyHeaders.OnAzure(builder.Configuration);
 if (onAzure) builder.Services.AddHttpsRedirection(options => options.HttpsPort = 443);

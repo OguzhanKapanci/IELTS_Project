@@ -1,6 +1,7 @@
-@* Yönetim sayfaları arasında geçiş. Model: açık olan sekme ("ozet" ya da "mesajlar") *@
+@* Yönetim sayfaları arasında geçiş. Model: açık olan sekme ("ozet", "mesajlar" ya da "hatalar") *@
 @model string
 <nav class="lg-tabs ad-tabs" aria-label="Yönetim sayfaları">
     <a asp-controller="Admin" asp-action="Index" class="@(Model == "ozet" ? "is-active" : "")">Özet ve kullanıcılar</a>
     <a asp-controller="Feedback" asp-action="Admin" class="@(Model == "mesajlar" ? "is-active" : "")">Gelen mesajlar</a>
+    <a asp-controller="Admin" asp-action="Errors" class="@(Model == "hatalar" ? "is-active" : "")">Hatalar</a>
 </nav>

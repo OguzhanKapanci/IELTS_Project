@@ -1,0 +1,65 @@
+@model ErrorLogVm
+@{
+    ViewData["Title"] = "Hatalar";
+}
+<div class="container py-5 ad-page">
+    <header class="fb-head">
+        <p class="kicker">Yönetim</p>
+        <h1>Hatalar</h1>
+        <p class="muted">
+            @(Model.TotalCount == 0 ? "Kayıtlı hata yok." : $"{Model.TotalCount} farklı kayıt.")
+            Aynı hata tekrar edince tek satırda sayılır; 30 gün tekrarlamayan kayıt silinir.
+        </p>
+        <partial name="_AdminTabs" model="@("hatalar")" />
+    </header>
+
+    @if (TempData["AdminOk"] is string ok)
+    {
+        <p class="fb-ok" role="status">@ok</p>
+    }
+
+    @foreach (var e in Model.Items)
+    {
+        <article class="fb-item">
+            <p class="fb-meta">
+                <strong class="@(e.IsError ? "ad-error" : "")">@(e.IsError ? "Hata" : "Uyarı")</strong>
+                <span>@e.Count kez</span>
+                <span>son: @e.LastAt.AddHours(3).ToString("d MMMM yyyy HH:mm")</span>
+                @if (e.Count > 1)
+                {
+                    <span>ilk: @e.FirstAt.AddHours(3).ToString("d MMMM yyyy HH:mm")</span>
+                }
+            </p>
+            <p class="fb-message">@e.Message</p>
+            <p class="fb-meta">
+                <span>@(e.Path ?? "Arka plan işi")</span>
+                <span>@e.Source</span>
+            </p>
+            @if (e.Detail != null)
+            {
+                <details class="ad-detail">
+                    <summary>Teknik ayrıntı</summary>
+                    <pre tabindex="0">@e.Detail</pre>
+                </details>
+            }
+            <form asp-action="DeleteError" method="post" class="fb-actions">
+                <input type="hidden" name="id" value="@e.Id" />
+                <button type="submit" class="btn-line btn-sm">Çözüldü, listeden kaldır</button>
+            </form>
+        </article>
+    }
+
+    @if (Model.Page > 1 || Model.HasNext)
+    {
+        <nav class="fb-actions" aria-label="Sayfalar">
+            @if (Model.Page > 1)
+            {
+                <a class="btn-line btn-sm" asp-action="Errors" asp-route-sayfa="@(Model.Page - 1)">Daha yeni</a>
+            }
+            @if (Model.HasNext)
+            {
+                <a class="btn-line btn-sm" asp-action="Errors" asp-route-sayfa="@(Model.Page + 1)">Daha eski</a>
+            }
+        </nav>
+    }
+</div>

@@ -53,7 +53,8 @@ namespace IELTS_Project.Services
                 ActiveUsers = await _db.TestAttempts.Where(a => a.StartedAt >= weekAgo).Select(a => a.UserId).Distinct().CountAsync(),
                 Days = await DaysAsync(now),
                 AiSpentToday = await _budget.SpentTodayAsync(),
-                AiDailyLimit = _budget.Limit
+                AiDailyLimit = _budget.Limit,
+                ErrorsToday = await _db.ErrorLogs.CountAsync(e => e.IsError && e.LastAt >= now.AddDays(-1))
             };
 
             var users = _db.Users.AsNoTracking();
@@ -71,6 +72,22 @@ namespace IELTS_Project.Services
             vm.Users = rows.Take(PageSize).ToList();
             return vm;
         }
+
+        public async Task<ErrorLogVm> ErrorsAsync(int page)
+        {
+            page = Math.Max(1, page);
+            var items = await _db.ErrorLogs.AsNoTracking().OrderByDescending(e => e.LastAt).ThenByDescending(e => e.Id)
+                .Skip((page - 1) * PageSize).Take(PageSize + 1).ToListAsync();
+            return new ErrorLogVm
+            {
+                Items = items.Take(PageSize).ToList(),
+                HasNext = items.Count > PageSize,
+                Page = page,
+                TotalCount = await _db.ErrorLogs.CountAsync()
+            };
+        }
+
+        public Task DeleteErrorAsync(int id) => _db.ErrorLogs.Where(e => e.Id == id).ExecuteDeleteAsync();
 
         private async Task<List<AdminUserRow>> RowsAsync(IQueryable<ApplicationUser> users, DateTime now)
         {
