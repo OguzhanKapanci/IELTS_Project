@@ -1,0 +1,173 @@
+@model (ChartDef Chart, bool Narrow)
+@using System.Globalization
+@*
+    Sütun, çizgi ve pasta grafiklerin SVG çizimi. Narrow: telefon için dar çizim;
+    yazılar küçülmesin diye tuval daralır, pastalar alt alta gelir.
+*@
+@{
+    var (chart, narrow) = Model;
+    var type = (chart.Type ?? "bar").ToLowerInvariant();
+    var cls = narrow ? "chart-narrow" : "chart-wide";
+
+    double W = narrow ? 360 : 640;
+    double Left = narrow ? 44 : 56, Right = narrow ? 6 : 16;
+    const double Top = 20;
+    string F(double v) => v.ToString("0.##", CultureInfo.InvariantCulture);
+
+    // SVG <text> etiketi Razor'ın kendi <text> etiketiyle karıştığı için bu yardımcıyla yazılır
+    Microsoft.AspNetCore.Html.IHtmlContent T(double x, double y, string content, string anchor = "start", string cls = "chart-text")
+        => Html.Raw($"<text class=\"{cls}\" x=\"{F(x)}\" y=\"{F(y)}\" text-anchor=\"{anchor}\">{System.Net.WebUtility.HtmlEncode(content)}</text>");
+
+    // Açıklama (legend): sığmayınca alt satıra geçer. Her öğe: (etiket, renk sınıfı)
+    var legendItems = type == "pie"
+        ? chart.Categories.Select((c, i) => (Label: c, Index: i)).ToList()
+        : chart.Series.Select((s, i) => (Label: s.Name, Index: i)).ToList();
+    var legendPos = new List<(double X, double Y)>();
+    {
+        double lx = Left, ly = 0;
+        foreach (var item in legendItems)
+        {
+            var w = 30 + item.Label.Length * 7.2;
+            if (lx + w > W - Right && lx > Left) { lx = Left; ly += 22; }
+            legendPos.Add((lx, ly));
+            lx += w;
+        }
+    }
+    double legendH = legendPos.Count == 0 ? 0 : legendPos.Max(p => p.Y) + 22;
+
+    // Sütun ve çizgi grafiklerin ortak ekseni
+    // Dar çizimde uzun kategori adları kelime kelime alt satıra geçer
+    string[] Label(string s) => narrow && type == "bar" ? s.Split(' ') : new[] { s };
+    double labelH = chart.Categories.Select(x => (Label(x).Length - 1) * 14).DefaultIfEmpty(0).Max();
+    double plotH = 290, Bottom = 46 + labelH + legendH, H = Top + plotH + Bottom;
+    double plotW = W - Left - Right;
+    var max = chart.Series.SelectMany(s => s.Values).DefaultIfEmpty(1).Max();
+    double rawStep = Math.Max(max, 1) / 5;
+    double mag = Math.Pow(10, Math.Floor(Math.Log10(rawStep)));
+    double step = new[] { 1, 2, 2.5, 5, 10 }.Select(m => m * mag).First(s => s >= rawStep);
+    double top = Math.Ceiling(max / step) * step;
+    int ticks = (int)Math.Round(top / step);
+    double Y(double v) => Top + plotH - v / top * plotH;
+
+    // Pasta grafik ölçüleri
+    double pieR = chart.Series.Count > 1 ? 112 : 140;
+    double pieTop = 40;
+    double pieRowH = pieTop + pieR * 2; // dar çizimde pastalar alt alta dizilir
+    double piesH = narrow ? pieRowH * chart.Series.Count : pieRowH;
+    double pieH = piesH + 24 + legendH;
+}
+
+@if (type == "pie")
+{
+    <svg class="@cls" viewBox="0 0 @F(W) @F(pieH)" role="img" aria-hidden="true">
+        @for (var s = 0; s < chart.Series.Count; s++)
+        {
+            var cx = narrow ? W / 2 : W / chart.Series.Count * (s + 0.5);
+            var rowY = narrow ? s * pieRowH : 0;
+            var cy = rowY + pieTop + pieR;
+            var total = chart.Series[s].Values.Sum();
+            double angle = -Math.PI / 2; // 12 yönünden başla, saat yönünde
+            @T(cx, rowY + 22, chart.Series[s].Name, "middle", "chart-text chart-pie-name")
+            for (var c = 0; c < chart.Categories.Count; c++)
+            {
+                var v = chart.Series[s].Values[c];
+                if (v <= 0) continue;
+                var sweep = v / total * Math.PI * 2;
+                var a2 = angle + sweep;
+                var x1 = cx + pieR * Math.Cos(angle); var y1 = cy + pieR * Math.Sin(angle);
+                var x2 = cx + pieR * Math.Cos(a2); var y2 = cy + pieR * Math.Sin(a2);
+                var large = sweep > Math.PI ? 1 : 0;
+                <path class="chart-slice s@(c % 6)" d="M @F(cx) @F(cy) L @F(x1) @F(y1) A @F(pieR) @F(pieR) 0 @large 1 @F(x2) @F(y2) Z" />
+                var mid = angle + sweep / 2;
+                @T(cx + pieR * 0.66 * Math.Cos(mid), cy + pieR * 0.66 * Math.Sin(mid) + 4, F(v) + "%", "middle", "chart-text chart-pie-label")
+                angle = a2;
+            }
+        }
+
+        @for (var i = 0; i < legendItems.Count; i++)
+        {
+            var (lx, ly) = legendPos[i];
+            var y = piesH + 30 + ly;
+            <rect class="chart-slice s@(legendItems[i].Index % 6)" x="@F(lx)" y="@F(y - 10)" width="12" height="12" />
+            @T(lx + 18, y, legendItems[i].Label, "start", "chart-text chart-legend")
+        }
+    </svg>
+}
+else
+{
+    <svg class="@cls" viewBox="0 0 @F(W) @F(H)" role="img" aria-hidden="true">
+        @* Yatay çizgiler ve değerler *@
+        @for (var i = 0; i <= ticks; i++)
+        {
+            var v = i * step;
+            <line class="chart-grid" x1="@F(Left)" x2="@F(W - Right)" y1="@F(Y(v))" y2="@F(Y(v))" />
+            @T(Left - 8, Y(v) + 4, F(v), "end")
+        }
+
+        @* Y ekseni başlığı *@
+        <text class="chart-text" transform="translate(@F(narrow ? 11.5 : 14) @F(Top + plotH / 2)) rotate(-90)" text-anchor="middle">@chart.YLabel</text>
+
+        @if (type == "line")
+        {
+            // Noktalar kenarlara yapışmasın diye iki yanda boşluk
+            double pad = 24;
+            double X(int c) => chart.Categories.Count == 1
+                ? Left + plotW / 2
+                : Left + pad + c * (plotW - 2 * pad) / (chart.Categories.Count - 1);
+
+            for (var c = 0; c < chart.Categories.Count; c++)
+            {
+                @T(X(c), Top + plotH + 18, chart.Categories[c], "middle")
+            }
+            for (var s = 0; s < chart.Series.Count; s++)
+            {
+                var pts = string.Join(" ", chart.Series[s].Values.Select((v, c) => F(X(c)) + "," + F(Y(v))));
+                <polyline class="chart-line s@(s % 6)" points="@pts" />
+                for (var c = 0; c < chart.Series[s].Values.Count; c++)
+                {
+                    <circle class="chart-dot s@(s % 6)" cx="@F(X(c))" cy="@F(Y(chart.Series[s].Values[c]))" r="3.5" />
+                }
+            }
+        }
+        else
+        {
+            double groupW = plotW / chart.Categories.Count;
+            double barW = groupW * 0.72 / chart.Series.Count;
+            double groupPad = groupW * 0.14;
+            // Dar çizimde en uzun kelime sütun grubuna sığmıyorsa yazı bir boy küçülür
+            var tight = narrow && chart.Categories.SelectMany(Label).Max(x => x.Length) * 6.2 > groupW;
+            for (var c = 0; c < chart.Categories.Count; c++)
+            {
+                var gx = Left + c * groupW + groupPad;
+                for (var s = 0; s < chart.Series.Count; s++)
+                {
+                    var v = chart.Series[s].Values[c];
+                    <rect class="chart-bar s@(s % 6)" x="@F(gx + s * barW)" y="@F(Y(v))" width="@F(barW - 2)" height="@F(Top + plotH - Y(v))" />
+                }
+                var lines = Label(chart.Categories[c]);
+                for (var k = 0; k < lines.Length; k++)
+                {
+                    @T(Left + c * groupW + groupW / 2, Top + plotH + 18 + k * 14, lines[k], "middle", tight ? "chart-text chart-tight" : "chart-text")
+                }
+            }
+        }
+
+        <line class="chart-axis" x1="@F(Left)" x2="@F(W - Right)" y1="@F(Top + plotH)" y2="@F(Top + plotH)" />
+
+        @* Açıklama (legend) *@
+        @for (var i = 0; i < legendItems.Count; i++)
+        {
+            var (lx, ly) = legendPos[i];
+            var y = Top + plotH + 46 + labelH + ly;
+            if (type == "line")
+            {
+                <line class="chart-line s@(legendItems[i].Index % 6)" x1="@F(lx)" x2="@F(lx + 14)" y1="@F(y - 4)" y2="@F(y - 4)" />
+            }
+            else
+            {
+                <rect class="chart-bar s@(legendItems[i].Index % 6)" x="@F(lx)" y="@F(y - 10)" width="12" height="12" />
+            }
+            @T(lx + 18, y, legendItems[i].Label, "start", "chart-text chart-legend")
+        }
+    </svg>
+}

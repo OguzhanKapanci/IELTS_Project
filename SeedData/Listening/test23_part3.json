@@ -1,0 +1,463 @@
+{
+  "test": {
+    "title": "Listening Test 23",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "nina": {
+      "name": "Nina",
+      "voice": "af_bella",
+      "lang": "en-us"
+    },
+    "sam": {
+      "name": "Sam",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 3,
+    "title": "A report on public art in the city",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test23/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two art students, Nina and Sam, discussing a report on public art in their city. First, you have some time to look at questions 21 to 27."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 27."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "nina",
+      "text": "Hi, Sam. So, we've been to see all the sculptures on the list. Should we go through our notes and decide what we're putting in the report?"
+    },
+    {
+      "s": "sam",
+      "text": "Yeah, good idea. First, though, we need a paragraph on why cities spend money on public art at all. There must have been about ten reasons in that reading Dr. Hill gave us."
+    },
+    {
+      "s": "nina",
+      "text": "There were, but she said to concentrate on two. I don't think we should say that it brings in tourists. I mean, nobody's flying in from Europe to see a bronze horse outside the bank.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "No, I agree. The one that made sense to me was that it gives people a place to meet. You know, \"I'll see you by the big blue bear.\" Everyone in the city says that.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "That's true, I say it myself. OK, that's one. What about helping young artists to get started?",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "I'd like that to be true, but when I looked at the list, every single one of these was made by somebody who was already famous. So we can't really say that.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "Good point. What about the idea that it gets people talking? Even the ones who hate a sculpture have an opinion about it, and they'll argue about it with a total stranger.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Yes, I like that. It starts conversations. Let's use that one. There was something about reducing crime as well, but the evidence looked pretty weak to me.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "Yes, it was just one street in one city. So, two reasons. Great. Now, the sculptures themselves. What did you think of the first one, \"The Wave,\" in front of the library?"
+    },
+    {
+      "s": "sam",
+      "text": "I loved it in the photographs. But when we got there, I walked right past it. It's surrounded by all those trees and signs. If they moved it into the middle of the square, it would look fantastic.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "I thought exactly the same. It's just in the wrong spot. OK, \"The Miners,\" outside the train station?",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "That one I really didn't expect to like, because it's so old-fashioned."
+    },
+    {
+      "s": "nina",
+      "text": "Me neither. But then we read the sign, and it turned out that the artist's grandfather was one of the miners, and the hands are copied from his. After that I saw the whole thing differently.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Yeah, knowing the story behind it made all the difference. We should say that in the report. What about \"Red Circle Number Four\"?",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "Well, it's certainly big. But the paint's coming off, there's rust all over the back, and somebody's left a shopping cart inside it.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "It's a real shame, isn't it? It must have looked great when it was new. The city really needs to take better care of it.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "Then there was \"The Listening Wall,\" in the hospital garden. You press your ear against the stone, and you can hear somebody whispering at the other end."
+    },
+    {
+      "s": "sam",
+      "text": "That was my favorite. Did you see those kids? They were running from one end to the other, screaming with laughter. And their parents were just as bad.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "I know. You don't just stand and look at it, you actually do something. It was easily the most fun of all of them.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "And the last one's the statue of the mayor. Uh, what was he called? Henry Colfax."
+    },
+    {
+      "s": "nina",
+      "text": "Oh, yes. I have to say, I couldn't see the point of it. There are about six other men in long coats standing around that park, and I couldn't tell you which was which.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Neither could I. There's just nothing special about it. It could be anyone, anywhere.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 28 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 28 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "nina",
+      "text": "All right, that's the main part done. How long is this thing supposed to be, by the way? Is it two thousand words?"
+    },
+    {
+      "s": "sam",
+      "text": "It was, but Dr. Hill changed it, remember? She said that everybody was writing too much, so it's fifteen hundred now. And that doesn't include the list of sources.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "Fifteen hundred. Oh, good. That's a relief. I'd already written nearly a thousand about The Wave.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "You'll have to cut that. So, what are we still missing? We've got the photographs, and we've got the information about the artists."
+    },
+    {
+      "s": "nina",
+      "text": "I think we should find out how much each of them cost. People always want to know that, and it must be public information, because the city paid for them.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "You're right. It should be on the city's website. I'll look for that tonight. I was going to suggest talking to some people in the street, but I don't think we need it.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "No, there isn't time. And we've drawn the map already. Now, what about the ending? Dr. Hill said she wanted a recommendation.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Well, we could say that the city should build more of them. That's what everyone's going to say."
+    },
+    {
+      "s": "nina",
+      "text": "That's a bit boring. What struck me was that nobody who lives in these neighborhoods was ever asked. A committee chose them all. I think people should get to vote on what goes up outside their own homes.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Oh, that's much more interesting. Yes, let's finish with that. They could have a shortlist of three, and put models in the library for people to look at.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "Exactly. OK, I'll write up the introduction and the first three sculptures, and you do the rest."
+    },
+    {
+      "s": "sam",
+      "text": "Fine by me. Let's swap on Friday and check each other's work."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 21,
+      "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It attracts tourists."
+        },
+        {
+          "key": "B",
+          "text": "It provides a place where people can meet."
+        },
+        {
+          "key": "C",
+          "text": "It helps young artists."
+        },
+        {
+          "key": "D",
+          "text": "It reduces crime."
+        },
+        {
+          "key": "E",
+          "text": "It encourages people to talk to each other."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 21,
+          "text": "Which TWO reasons for having public art will the students include in their report?",
+          "answer": "B"
+        },
+        {
+          "number": 22,
+          "text": "Which TWO reasons for having public art will the students include in their report?",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 23,
+      "endNumber": 27,
+      "instructions": "What do the students say about each of the following works of art? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 23–27.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It is more interesting when you know its history."
+        },
+        {
+          "key": "B",
+          "text": "It is too similar to other works."
+        },
+        {
+          "key": "C",
+          "text": "It was too expensive."
+        },
+        {
+          "key": "D",
+          "text": "It has not been looked after well."
+        },
+        {
+          "key": "E",
+          "text": "It is unpopular with local people."
+        },
+        {
+          "key": "F",
+          "text": "It should be in a different place."
+        },
+        {
+          "key": "G",
+          "text": "It is enjoyable because people can take part."
+        }
+      ],
+      "layout": {
+        "boxTitle": "Comments",
+        "title": "Works of art"
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 23,
+          "text": "The Wave",
+          "answer": "F"
+        },
+        {
+          "number": 24,
+          "text": "The Miners",
+          "answer": "A"
+        },
+        {
+          "number": 25,
+          "text": "Red Circle Number Four",
+          "answer": "D"
+        },
+        {
+          "number": 26,
+          "text": "The Listening Wall",
+          "answer": "G"
+        },
+        {
+          "number": 27,
+          "text": "the statue of Henry Colfax",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 28,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 28,
+          "text": "What does Sam say about the length of the report?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has been reduced."
+            },
+            {
+              "key": "B",
+              "text": "It includes the list of sources."
+            },
+            {
+              "key": "C",
+              "text": "It is up to the students to decide."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "What extra information do the students decide to find?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "the opinions of local people"
+            },
+            {
+              "key": "B",
+              "text": "the location of each work"
+            },
+            {
+              "key": "C",
+              "text": "the price of each work"
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What will the students recommend at the end of the report?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "The city should buy more works of art."
+            },
+            {
+              "key": "B",
+              "text": "Local people should help to choose works of art."
+            },
+            {
+              "key": "C",
+              "text": "Works of art should be shown inside the library."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

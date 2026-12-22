@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 23",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 23",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Olivia",
+    "part1": {
+      "topics": [
+        {
+          "name": "Where you live",
+          "intro": "Let's talk about where you live. Do you live in a house or an apartment?",
+          "questions": [
+            "What can you see from the windows of your home?",
+            "Is there anything you don't like about the area where you live?",
+            "Do you think you will live there for a long time? Why or why not?"
+          ]
+        },
+        {
+          "name": "Shoes",
+          "intro": "Now let's talk about shoes.",
+          "questions": [
+            "How often do you buy new shoes?",
+            "Do you prefer comfortable shoes or fashionable shoes? Why?",
+            "Have you ever bought shoes online?",
+            "Did you have a favourite pair of shoes when you were a child?"
+          ]
+        },
+        {
+          "name": "Dancing",
+          "intro": "Let's move on to talk about dancing.",
+          "questions": [
+            "Do you like dancing? Why or why not?",
+            "Did you ever learn to dance when you were at school?",
+            "Is there a traditional dance in your country?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a film or TV series that you enjoyed watching.",
+      "points": [
+        "what it was about",
+        "when and where you watched it",
+        "who you watched it with"
+      ],
+      "ending": "and explain why you enjoyed watching it.",
+      "roundingOff": "Would you recommend it to your friends?"
+    },
+    "part3": {
+      "theme": "film and television",
+      "questions": [
+        "What kinds of films are most popular in your country?",
+        "Do younger and older people like the same television programmes?",
+        "How has the way people watch films changed in the last twenty years?",
+        "Do you think cinemas will still exist fifty years from now?",
+        "Can people learn about history by watching films? Why or why not?",
+        "Should there be rules about the amount of violence shown on television?",
+        "Why do you think some countries spend public money on making films?",
+        "Do films from other countries change the way people think about their own culture?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

@@ -1,0 +1,171 @@
+{
+  "test": {
+    "title": "Academic Reading Test 23",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "Striking a Light: The Story of the Match",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "For thousands of years, producing fire was a laborious business. Most households kept a tinderbox containing a piece of steel, a flint and some scraps of charred cloth, and lighting a candle on a damp morning could require several minutes of patient effort. Many families therefore preferred never to let the fire go out, and a neighbour whose hearth had gone cold might be seen carrying home a shovelful of glowing coals. Eighteenth-century chemists discovered numerous substances that burst into flame spectacularly, but the devices based on them were expensive, unreliable and frequently more dangerous than the darkness they were intended to banish."
+      },
+      {
+        "label": "",
+        "text": "The breakthrough was accidental. In 1826 John Walker, a pharmacist in the English town of Stockton-on-Tees, was stirring a mixture of chemicals when he noticed that a lump had dried on the end of his stick. Attempting to remove it, he scraped the stick across the stone floor, and it immediately caught fire. Walker recognised the commercial possibilities, and the following year he began selling small wooden splints coated with the mixture, together with a folded piece of sandpaper through which they had to be pulled. Friends, reportedly including the scientist Michael Faraday, encouraged him to patent the invention. Walker declined, apparently considering it too trivial, and within a few years a London manufacturer was selling an almost identical product under the name of 'Lucifers'."
+      },
+      {
+        "label": "",
+        "text": "These early matches had serious disadvantages. They were difficult to ignite, gave off an extremely unpleasant smell, and occasionally dropped burning fragments on to carpets and clothing. Some shopkeepers considered them so hazardous that they refused to keep them on the premises overnight. In the 1830s manufacturers discovered that adding white phosphorus made matches considerably easier to light. Unfortunately, it made them rather too easy. The new matches could be struck on any rough surface, including a wall or the sole of a boot, but they also ignited when they were stepped on, exposed to strong sunlight or simply shaken together in a pocket. White phosphorus was also poisonous, and a single packet contained enough of the substance to kill a person."
+      },
+      {
+        "label": "",
+        "text": "The people who suffered most were those who produced them. Match-making was among the worst-paid occupations of the nineteenth century, and it was performed predominantly by women and children, many of whom ate their meals in the same rooms in which the chemicals were mixed. Prolonged exposure to phosphorus fumes caused a painful and disfiguring disease that destroyed the bones of the jaw. Employers were well aware of the condition, but generally responded by dismissing anyone who complained of toothache. In 1888 the journalist Annie Besant published an article exposing conditions at the Bryant and May factory in London. When the company attempted to force its employees to sign a statement denying the allegations, approximately 1,400 of them walked out. They had no savings and little experience of organised protest, yet within three weeks the management had agreed to nearly all their demands, including the provision of a separate room for meals."
+      },
+      {
+        "label": "",
+        "text": "A safer alternative had, in fact, existed for decades. A different form of the element, red phosphorus, is neither poisonous nor liable to ignite spontaneously. In 1844 the Swedish chemist Gustaf Erik Pasch had the ingenious idea of separating the ingredients, putting some of them on the head of the match and the phosphorus on the side of the box, so that a flame could be produced only when the two came into contact. His version was too expensive to be successful, but the brothers Johan and Carl Lundstrom improved the manufacturing process, and their safety matches won a medal at the Paris exhibition of 1855. Sweden, which possessed abundant supplies of cheap aspen wood, subsequently dominated the international market for nearly a century."
+      },
+      {
+        "label": "",
+        "text": "Consumers, however, were reluctant to abandon the older type, which was cheaper and could be struck anywhere. It was governments, rather than customers, that finally brought its manufacture to an end. Finland prohibited white phosphorus matches in 1872, Denmark followed two years later, and an international agreement signed at Berne in 1906 committed several European nations to doing the same. The United States preferred to impose a tax so heavy that production was no longer profitable. By that time the Diamond Match Company had obtained the American rights to a harmless substitute, and in 1911, following an appeal by President Taft, it surrendered its patent so that competitors could use the material as well."
+      },
+      {
+        "label": "",
+        "text": "Matches reached the height of their popularity in the first half of the twentieth century, when hotels, restaurants and airlines distributed them without charge in folding cardboard books printed with advertisements. The disposable lighter, introduced in the 1970s, reduced sales dramatically, and electric cookers and central heating removed much of the remaining demand. Factories that had once employed thousands were converted into apartments, or simply demolished. Yet the match has not disappeared entirely. It requires neither fuel nor batteries, it can be stored for years, and there is still no simpler method of lighting the candles on a birthday cake."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "The first matches",
+        "lines": [
+          {
+            "h": "Before matches"
+          },
+          {
+            "q": 1
+          },
+          {
+            "q": 2
+          },
+          {
+            "h": "John Walker's invention"
+          },
+          {
+            "q": 3
+          },
+          {
+            "q": 4
+          },
+          {
+            "h": "Problems with early matches"
+          },
+          {
+            "q": 5
+          },
+          {
+            "q": 6
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "people made fire with a flint, some cloth and a piece of ________",
+          "answer": "steel"
+        },
+        {
+          "number": 2,
+          "text": "some people fetched hot ________ from their neighbours",
+          "answer": "coals"
+        },
+        {
+          "number": 3,
+          "text": "a chemical mixture caught fire when it was rubbed against the stone ________",
+          "answer": "floor"
+        },
+        {
+          "number": 4,
+          "text": "customers were given a piece of ________ to light the matches with",
+          "answer": "sandpaper"
+        },
+        {
+          "number": 5,
+          "text": "the matches had a bad ________",
+          "answer": "smell"
+        },
+        {
+          "number": 6,
+          "text": "white phosphorus: matches could catch fire in a person's ________",
+          "answer": "pocket"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 7,
+      "endNumber": 13,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 7,
+          "text": "Most of the workers in match factories were men.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 8,
+          "text": "Employers did not know that phosphorus caused a disease.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 9,
+          "text": "Annie Besant had once worked in a match factory.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 10,
+          "text": "The protest at the Bryant and May factory achieved most of its aims.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 11,
+          "text": "Pasch's matches were cheaper than other matches of the time.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 12,
+          "text": "Swedish matches were exported mainly to the United States.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 13,
+          "text": "The Diamond Match Company gave up its patent on a safer material.",
+          "answer": "TRUE"
+        }
+      ]
+    }
+  ]
+}

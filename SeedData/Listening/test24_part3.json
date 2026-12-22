@@ -1,0 +1,426 @@
+{
+  "test": {
+    "title": "Listening Test 24",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "priya": {
+      "name": "Priya",
+      "voice": "af_kore",
+      "lang": "en-us"
+    },
+    "jack": {
+      "name": "Jack",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 3,
+    "title": "Building a model bridge",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test24/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two engineering students, Priya and Jack, talking about a project to build a model bridge. First, you have some time to look at questions 21 to 24."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 24."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "priya",
+      "text": "Hey, Jack. Have you got a minute? I think we need to talk about the bridge project. It's due in three weeks."
+    },
+    {
+      "s": "jack",
+      "text": "Sure. I've been thinking about it, too. I read the instructions again last night. It's got to be one meter long, and it has to be made of nothing but wood and glue."
+    },
+    {
+      "s": "priya",
+      "text": "Right. And I finally understand how they're going to grade it. I'd assumed that the strongest bridge would win. But it isn't about how much weight it can hold. It's how much it can hold compared to its own weight.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "jack",
+      "text": "Oh, so a light bridge could beat a heavy one, even if it breaks sooner. That changes everything. It means that we can't just use loads of wood.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "Exactly. So we need to be clever about it. Did you look at the bridges from last year? They've got them all in a glass case, outside Professor Lin's office."
+    },
+    {
+      "s": "jack",
+      "text": "I did. They were beautiful, some of them. What I noticed was that nearly all of them had broken in the same place. The wood itself was fine. It was the joints, where the pieces had been glued together.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "Yes, I saw that as well. I guess people rush that part. So we'll have to be really careful with the glue.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "jack",
+      "text": "OK, so what sort of design are we going for? I quite like the idea of an arch. It'd look amazing."
+    },
+    {
+      "s": "priya",
+      "text": "It would, but how are you going to bend the wood? We'd have to soak it for days. And a suspension bridge is out, because we're not allowed any string. I think we should stick with triangles. They're simple, they're strong, and we both know how to do the calculations.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "jack",
+      "text": "I suppose you're right. It's a bit boring, but it'll work. Triangles it is.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "And how about dividing up the work? You've got more experience of making things than I have."
+    },
+    {
+      "s": "jack",
+      "text": "I'm happy to do the cutting. My dad's got all the tools in his garage. And we can put it together as a team, because that takes four hands. But could you do the report? You're a much better writer than me.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "Fine, I don't mind that. I'll write the report, and you can check my numbers.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 25 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "jack",
+      "text": "Great. So let's plan out the steps, from beginning to end, and then we can see whether three weeks is enough."
+    },
+    {
+      "s": "priya",
+      "text": "OK. The first thing is to try out a few different designs on the computer. The software's free for students. You can put a load on the bridge, and it shows you in red where it's going to fail.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "jack",
+      "text": "Good, that'll save us a lot of wood. So we do that on the computer, and pick the best one.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "Then we need a proper drawing, with all the measurements on it. And it has to be full size. That way we can lay the pieces right on top of it when we're building.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "jack",
+      "text": "A full-size drawing. That's a meter long, so we'd better use the big printer in the library.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "Next we have to choose the wood. It'll be balsa, I guess, because it's so light."
+    },
+    {
+      "s": "jack",
+      "text": "Yes, but we can't just buy any old pieces. My dad told me that two strips can look exactly the same, and one's twice as strong as the other. The best way to tell is to put them on the scales. The heavier ones are nearly always stronger. So we should sort all of the strips by weight, and use the best ones in the middle of the bridge.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "By weight. That's really useful to know. And then you cut them all to length?",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "jack",
+      "text": "Yes. Then before we glue them, we have to rub the ends with sandpaper. If they're too smooth, or there's any dirt on them, the glue won't hold. That's probably what went wrong last year.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "OK, so sandpaper first, and then glue. How long does the glue take to dry?",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "jack",
+      "text": "It feels dry after about an hour, but it isn't really. We should leave it for two whole days. And we have to keep everything pressed tightly together the whole time, so we'll need lots of clamps. I've got about ten, and I can borrow some more.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "Clamps. Right. I'd have just put a book on it.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "jack",
+      "text": "That's what everyone does! And then it dries crooked."
+    },
+    {
+      "s": "priya",
+      "text": "And the last step is to test it. Not to destroy it, obviously. But I think we should hang a bucket underneath, and pour in some sand, a little at a time. If we hear any cracking, we stop.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "jack",
+      "text": "Sand's a good idea, because you can add it slowly. If it holds ten kilos, I'll be happy. Then we've still got time to fix anything that looks weak.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "Perfect. So that's about two and a half weeks, if nothing goes wrong."
+    },
+    {
+      "s": "jack",
+      "text": "Something always goes wrong. Let's start on the designs tonight."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 24,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 21,
+          "text": "What has Priya found out about the way the bridges will be graded?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "The heaviest bridge will get the most points."
+            },
+            {
+              "key": "B",
+              "text": "The weight of the bridge itself is important."
+            },
+            {
+              "key": "C",
+              "text": "The appearance of the bridge does not matter."
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "What did the students notice about last year's bridges?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "They broke where the pieces were joined."
+            },
+            {
+              "key": "B",
+              "text": "They were made of poor-quality wood."
+            },
+            {
+              "key": "C",
+              "text": "They were all the same design."
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "What type of bridge will the students build?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "an arch bridge"
+            },
+            {
+              "key": "B",
+              "text": "a suspension bridge"
+            },
+            {
+              "key": "C",
+              "text": "a bridge made of triangles"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "What will Priya be responsible for?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "cutting the wood"
+            },
+            {
+              "key": "B",
+              "text": "writing the report"
+            },
+            {
+              "key": "C",
+              "text": "putting the bridge together"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 25,
+      "endNumber": 30,
+      "instructions": "Complete the flow-chart below. Choose SIX answers from the box and write the correct letter, A–H, next to questions 25–30.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "clamps"
+        },
+        {
+          "key": "B",
+          "text": "drawing"
+        },
+        {
+          "key": "C",
+          "text": "water"
+        },
+        {
+          "key": "D",
+          "text": "color"
+        },
+        {
+          "key": "E",
+          "text": "computer"
+        },
+        {
+          "key": "F",
+          "text": "sandpaper"
+        },
+        {
+          "key": "G",
+          "text": "sand"
+        },
+        {
+          "key": "H",
+          "text": "weight"
+        }
+      ],
+      "layout": {
+        "boxTitle": "Options",
+        "title": "Building the bridge",
+        "flow": [
+          "Try out several designs on a {25}.",
+          "Make a full-size {26}.",
+          "Sort the pieces of wood by {27}.",
+          "Prepare the ends of the pieces with {28}.",
+          "Glue the pieces and hold them together with {29}.",
+          "Test the bridge with a bucket of {30}."
+        ]
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 25,
+          "text": "Try out several designs on a ________",
+          "answer": "E"
+        },
+        {
+          "number": 26,
+          "text": "Make a full-size ________",
+          "answer": "B"
+        },
+        {
+          "number": 27,
+          "text": "Sort the pieces of wood by ________",
+          "answer": "H"
+        },
+        {
+          "number": 28,
+          "text": "Prepare the ends of the pieces with ________",
+          "answer": "F"
+        },
+        {
+          "number": 29,
+          "text": "Glue the pieces and hold them together with ________",
+          "answer": "A"
+        },
+        {
+          "number": 30,
+          "text": "Test the bridge with a bucket of ________",
+          "answer": "G"
+        }
+      ]
+    }
+  ]
+}

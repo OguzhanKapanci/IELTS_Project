@@ -2721,3 +2721,240 @@ test22_passage3|design|tasarlamak
 test22_passage3|save|kazanmak, tasarruf etmek
 test22_passage3|gain|kazanmak
 test22_passage3|lost|kaybettik
+test23_passage1|patient|sabırlı
+test23_passage1|home|eve
+test23_passage1|burst|burst into flame: birden alev almak
+test23_passage1|end|uç
+test23_passage1|floor|zemin
+test23_passage1|following|ertesi
+test23_passage1|through|arasından
+test23_passage1|declined|reddetti
+test23_passage1|too|fazla
+test23_passage1|few|birkaç
+test23_passage1|identical|neredeyse aynı (almost identical)
+test23_passage1|gave|gave off: yayıyordu (koku)
+test23_passage1|off|gave off: yayıyordu (koku)
+test23_passage1|premises|işyeri
+test23_passage1|made|yapıyordu, hâle getiriyordu
+test23_passage1|light|yakmak
+test23_passage1|rather|biraz, oldukça
+test23_passage1|struck|çakılabiliyordu (kibrit)
+test23_passage1|rough|pürüzlü
+test23_passage1|sole|taban (ayakkabı)
+test23_passage1|stepped|stepped on: üzerine basıldığında
+test23_passage1|mixed|karıştırılıyordu
+test23_passage1|well|well aware: gayet farkında
+test23_passage1|condition|hastalık
+test23_passage1|conditions|çalışma koşulları
+test23_passage1|force|zorlamak
+test23_passage1|little|çok az
+test23_passage1|organised|örgütlü, düzenli
+test23_passage1|separate|ayrı
+test23_passage1|room|oda
+test23_passage1|form|biçim, tür
+test23_passage1|head|uç (kibritin başı)
+test23_passage1|match|kibrit
+test23_passage1|supplies|kaynaklar, stoklar
+test23_passage1|wood|odun, ağaç
+test23_passage1|agreement|anlaşma
+test23_passage1|states|Amerika Birleşik Devletleri (United States)
+test23_passage1|heavy|yüksek, ağır (vergi)
+test23_passage1|appeal|çağrı, rica
+test23_passage1|use|kullanmak
+test23_passage1|height|doruk
+test23_passage1|charge|ücret (without charge: ücretsiz)
+test23_passage1|lighter|çakmak
+test23_passage1|demand|talep
+test23_passage1|once|bir zamanlar
+test23_passage1|employed|çalıştırmış
+test23_passage1|can|-ebilmek
+test23_passage1|stored|saklanabilir
+test23_passage2|lay|bulunuyordu
+test23_passage2|covered|kaplı
+test23_passage2|work|inşaat, iş
+test23_passage2|pressure|basınç
+test23_passage2|break|ara
+test23_passage2|given|given way: çökmüş, dayanamamış
+test23_passage2|way|given way: çökmüş, dayanamamış
+test23_passage2|building|inşaat
+test23_passage2|floors|katlar
+test23_passage2|rather|rather like: biraz ... gibi
+test23_passage2|proved|olduğu ortaya çıktı
+test23_passage2|matters|durum, işler
+test23_passage2|named|adlı
+test23_passage2|around|çevresinde
+test23_passage2|base|taban
+test23_passage2|ground|yer, zemin
+test23_passage2|further|daha da
+test23_passage2|ordered|emretti
+test23_passage2|concrete|beton
+test23_passage2|opposite|ters, tam tersi
+test23_passage2|top|tepe
+test23_passage2|line|out of line: hizadan çıkmış
+test23_passage2|following|ertesi
+test23_passage2|public|halk, ziyaretçiler
+test23_passage2|standing|ayakta
+test23_passage2|appearance|görünüş
+test23_passage2|measures|önlemler
+test23_passage2|lead|kurşun
+test23_passage2|move|hareket etmek
+test23_passage2|far|kadar (as far: o kadar mesafe)
+test23_passage2|adopted|benimsedi, uyguladı
+test23_passage2|left|kalan
+test23_passage2|little|çok az
+test23_passage2|occupied|bulunduğu
+test23_passage2|theory|teori (in theory: teoride)
+test23_passage2|characteristic|özellik
+test23_passage2|made|yaptı
+test23_passage3|charge|ücret istemek
+test23_passage3|drink|içecek
+test23_passage3|since|-dığı için
+test23_passage3|fair|adil
+test23_passage3|public|halk
+test23_passage3|practically|neredeyse
+test23_passage3|supply|arz
+test23_passage3|demand|talep
+test23_passage3|argument|görüş
+test23_passage3|raised|yükseltti
+test23_passage3|object|itiraz etmek
+test23_passage3|depend|bağlı olmak (depend on)
+test23_passage3|way|şekil
+test23_passage3|power|elektrik
+test23_passage3|cut|power cut: elektrik kesintisi
+test23_passage3|yet|ancak
+test23_passage3|sense|duygu (sense of fairness: adalet duygusu)
+test23_passage3|few|çok az
+test23_passage3|saying|söylemek
+test23_passage3|offer|sunmak
+test23_passage3|reduced|indirimli
+test23_passage3|establishment|işletme
+test23_passage3|matters|önemlidir
+test23_passage3|well|as well: de, da
+test23_passage3|can|-ebilmek
+test23_passage3|use|kullanmak
+test23_passage3|forms|biçimler
+test23_passage3|individual|kişi, birey
+test23_passage3|fixed|sabit
+test23_passage3|fairly|oldukça
+test23_passage3|treatment|muamele
+test23_passage3|change|değişmek
+test23_passage3|run|çalıştırmak
+test23_passage3|need|ihtiyaç
+test23_passage3|stations|power stations: elektrik santralleri
+test23_passage3|little|çok az
+test23_passage3|fear|korkmak
+test23_passage3|supplement|ek ücret
+test24_passage1|advance|in advance: önceden
+test24_passage1|turned|turned to: yöneldi
+test24_passage1|trials|denemeler
+test24_passage1|beam|kiriş
+test24_passage1|means|by means of: aracılığıyla
+test24_passage1|far|çok (far more: çok daha)
+test24_passage1|arms|kollar
+test24_passage1|through|içinden (teleskopla)
+test24_passage1|rather|rather than: yerine
+test24_passage1|individual|tek tek
+test24_passage1|lines|satırlar
+test24_passage1|passed|iletildi, aktarıldı
+test24_passage1|line|hat
+test24_passage1|kept|tutuldu, bırakıldı
+test24_passage1|capital|başkent
+test24_passage1|power|iktidar
+test24_passage1|covered|kapsıyordu
+test24_passage1|conditions|koşullar
+test24_passage1|heavy|şiddetli (heavy rain: şiddetli yağmur)
+test24_passage1|since|çünkü
+test24_passage1|used|kullanılabilir
+test24_passage1|official|resmî
+test24_passage1|order|in order to: -mek için
+test24_passage1|coach|mail coach: posta arabası
+test24_passage1|introduce|eklemek, sokmak
+test24_passage1|way|yön
+test24_passage1|use|kullanım
+test24_passage1|little|little more than: ancak
+test24_passage1|costs|masraflar
+test24_passage1|last|son
+test24_passage1|number|a number of: birkaç
+test24_passage2|cape|burun (Cape Verde: Yeşil Burun Adaları)
+test24_passage2|fine|ince
+test24_passage2|poor|kötü
+test24_passage2|run|run aground: karaya oturmak
+test24_passage2|scale|ölçek, boyut
+test24_passage2|since|o zamandan beri
+test24_passage2|yet|yine de
+test24_passage2|depression|çukur, çöküntü
+test24_passage2|ranges|sıradağlar (mountain ranges)
+test24_passage2|act|act as: gibi iş görmek
+test24_passage2|ground|yer, toprak
+test24_passage2|light|hafif
+test24_passage2|can|-ebilmek
+test24_passage2|turned|yöneltti
+test24_passage2|leaves|yapraklar
+test24_passage2|certain|belli
+test24_passage2|off|alıp götürülür (carried off)
+test24_passage2|led|yönetilen
+test24_passage2|used|kullandı
+test24_passage2|falls|düşer
+test24_passage2|answer|cevap
+test24_passage2|neat|kusursuz, tam uyan
+test24_passage2|treated|ele alınmalı
+test24_passage2|active|hareketli, yoğun
+test24_passage2|conditions|koşullar
+test24_passage2|following|ertesi
+test24_passage2|determined|belirlenmedi (yet to be determined)
+test24_passage2|supply|sağlamak
+test24_passage2|form|oluşturmak
+test24_passage2|foundation|temel
+test24_passage2|press|basın
+test24_passage2|reduced|düşürdü
+test24_passage2|long|uzun süredir
+test24_passage2|treatment|tedavi
+test24_passage2|present|bulunan, mevcut
+test24_passage2|proved|olduğu görüldü
+test24_passage2|reverse|tersi
+test24_passage2|either|her iki, ikisinden biri
+test24_passage2|floor|dip, taban (sea floor: deniz tabanı)
+test24_passage2|record|kayıt
+test24_passage2|falling|düşerek
+test24_passage2|state|durum
+test24_passage2|level|düzey
+test24_passage3|leave|ayrılmak
+test24_passage3|display|sergi (on display: sergide)
+test24_passage3|means|by no means: hiç de
+test24_passage3|own|sahip olmak
+test24_passage3|note|ton, hava
+test24_passage3|public|halk
+test24_passage3|can|-ebilmek
+test24_passage3|further|daha ileri
+test24_passage3|demand|talep etmek
+test24_passage3|foundation|dayanak (without foundation: dayanaksız)
+test24_passage3|object|nesne
+test24_passage3|rather|biraz, oldukça (rather like)
+test24_passage3|look|bakmak
+test24_passage3|establish|belirlemek
+test24_passage3|matters|önemli olan
+test24_passage3|space|yer, alan
+test24_passage3|prove|çıkmak, olduğu anlaşılmak
+test24_passage3|last|geçen
+test24_passage3|gathered|toplanmış
+test24_passage3|use|kullanım
+test24_passage3|favour|desteklemek, yana olmak
+test24_passage3|present|armağan etmek
+test24_passage3|too|fazla
+test24_passage3|conditions|koşullar
+test24_passage3|around|yaklaşık
+test24_passage3|lost|kaybolmuş
+test24_passage3|kept|saklanmak
+test24_passage3|bottom|en alt
+test24_passage3|approach|yaklaşım
+test24_passage3|well|may well: pekâlâ olabilir
+test24_passage3|open|açmak
+test24_passage3|building|bina
+test24_passage3|covered|kaplı
+test24_passage3|person|in person: bizzat
+test24_passage3|free|free of charge: ücretsiz
+test24_passage3|charge|ücret (free of charge: ücretsiz)
+test24_passage3|table|masa
+test24_passage3|occurred|occurred to me: aklıma geldi
+test24_passage3|little|ne kadar az
+test24_passage3|put|put on display: sergilemek

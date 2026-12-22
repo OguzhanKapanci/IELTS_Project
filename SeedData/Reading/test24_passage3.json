@@ -1,0 +1,267 @@
+{
+  "test": {
+    "title": "Academic Reading Test 24",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "The Museum in the Basement",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Visitors to the British Museum in London could spend a week in its galleries and still leave with a misleading impression of what the institution contains. It possesses at least eight million objects, of which approximately one per cent are on display. The remainder are in storage, and the museum is by no means exceptional: most large museums exhibit fewer than five per cent of what they own. When these figures are reported by journalists, they are usually accompanied by a note of indignation. Treasures belonging to the public, we are told, are gathering dust in basements where nobody can see them. Some commentators go further, and demand that the surplus should be sold."
+      },
+      {
+        "label": "",
+        "text": "The indignation is misplaced, although not, I think, entirely without foundation. It rests on the assumption that the purpose of a museum is to display things, and that an object which is not on display is therefore not being used. That is rather like assuming that a library is wasting its books because most of them are on the shelves. A great many of the items in storage were never intended for exhibition. Nobody would queue to look at forty thousand almost identical fragments of Roman pottery, but to an archaeologist trying to establish where a particular type of jar was manufactured, it is precisely the enormous quantity that matters. Comparison requires repetition, and repetition occupies considerable space."
+      },
+      {
+        "label": "",
+        "text": "Moreover, it is impossible to predict which objects will eventually prove valuable to researchers. Some of the most significant scientific discoveries of the last century were made in museum cupboards. In the 1960s the British biologist Derek Ratcliffe was attempting to explain why birds of prey were disappearing. By comparing recent eggs with those gathered by collectors over many decades, he was able to demonstrate that the shells had suddenly become thinner in the late 1940s, when the pesticide DDT came into widespread use. The Victorian gentlemen who had assembled those collections had never heard of pesticides. Similarly, nobody who stored animal skins a hundred years ago could have foreseen that it would one day be possible to extract DNA from them."
+      },
+      {
+        "label": "",
+        "text": "Those who favour selling should also consider what has happened when museums have attempted it. Objects are most likely to be sold when they are unfashionable, which is exactly when they fetch the lowest prices. In the 1950s several institutions disposed of Victorian paintings for almost nothing, only to watch them become highly desirable within a generation. There is also the question of trust. People who present a precious object to a museum generally do so in the belief that it will be protected permanently. If it can be sold whenever the roof needs repairing, future donors may reasonably decide to keep their possessions to themselves."
+      },
+      {
+        "label": "",
+        "text": "All the same, defenders of the present arrangement are sometimes too complacent. Storage is expensive, and the conditions are frequently inadequate. An international survey conducted in 2011 concluded that around sixty per cent of the world's stored collections were at serious risk, not from thieves but from damp, insects, overcrowding and simple neglect. In many institutions nobody knows exactly what is there. An object that has been lost inside its own museum is of no more use to a researcher than it is to a tourist. Museums that continue to accept everything they are offered, without the staff or the space to look after it, are not preserving the past. They are merely postponing its destruction."
+      },
+      {
+        "label": "",
+        "text": "One response has been to decide more carefully what deserves to be kept. The art museum in Indianapolis, for instance, spent several years grading every item it owned from A to D, and those at the bottom of the list were offered to other institutions or sold. I admire the honesty of this approach, but I would hesitate to recommend it. Grades reflect the preferences of the people who award them, and today's D may well be tomorrow's A. A considerably more promising alternative is to open the storerooms themselves. In 2021 a museum in Rotterdam moved its entire collection into a spectacular building covered with mirrors, where visitors can wander among the thousands of paintings and sculptures and watch the conservators at work. In 2025 the Victoria and Albert Museum in London went further, inviting members of the public to select items from an online catalogue and examine them in person, by appointment and free of charge."
+      },
+      {
+        "label": "",
+        "text": "I tried it myself recently, choosing a small embroidered glove that had not been exhibited for as long as anyone could remember. A member of staff placed it on a table in front of me, and for half an hour I had it to myself. There was no label telling me what to think, and no crowd at my shoulder. It occurred to me that I had walked past hundreds of more important objects in more important galleries, and could describe hardly any of them. Perhaps the genuine scandal is not how little our institutions put on display but how little we notice when they do."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 27,
+      "endNumber": 31,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "It is unusual for a large museum to keep most of its collection in storage.",
+          "answer": "NO"
+        },
+        {
+          "number": 28,
+          "text": "People who criticise museums for storing objects misunderstand what museums are for.",
+          "answer": "YES"
+        },
+        {
+          "number": 29,
+          "text": "Archaeologists should be allowed to borrow objects from museums.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 30,
+          "text": "Collections of similar objects can be more useful to experts than a single example.",
+          "answer": "YES"
+        },
+        {
+          "number": 31,
+          "text": "Collecting birds' eggs should have been prohibited in the nineteenth century.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 32,
+      "endNumber": 35,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
+          "text": "What point does the writer make about Derek Ratcliffe's research?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It showed that egg collecting had harmed bird populations."
+            },
+            {
+              "key": "B",
+              "text": "It persuaded museums to collect more eggs."
+            },
+            {
+              "key": "C",
+              "text": "It was possible only because old objects had been kept."
+            },
+            {
+              "key": "D",
+              "text": "It could have been done more quickly with modern methods."
+            }
+          ]
+        },
+        {
+          "number": 33,
+          "text": "What does the writer say about selling museum objects?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Museums tend to do it at the wrong time."
+            },
+            {
+              "key": "B",
+              "text": "It is an effective way to pay for repairs."
+            },
+            {
+              "key": "C",
+              "text": "It should be allowed only if the donor agrees."
+            },
+            {
+              "key": "D",
+              "text": "It gives more people the chance to enjoy art."
+            }
+          ]
+        },
+        {
+          "number": 34,
+          "text": "What is the writer's opinion of the method used in Indianapolis?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It took too long to complete."
+            },
+            {
+              "key": "B",
+              "text": "It was honest, but depended too much on personal taste."
+            },
+            {
+              "key": "C",
+              "text": "It should be copied by other museums."
+            },
+            {
+              "key": "D",
+              "text": "It was unfair to smaller institutions."
+            }
+          ]
+        },
+        {
+          "number": 35,
+          "text": "In the final paragraph, the writer suggests that people",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "prefer objects that have a clear label."
+            },
+            {
+              "key": "B",
+              "text": "should avoid the most popular galleries."
+            },
+            {
+              "key": "C",
+              "text": "are not interested in small objects."
+            },
+            {
+              "key": "D",
+              "text": "often fail to look carefully at what they see in museums."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Complete the summary using the list of words, A–I, below. Write the correct letter, A–I.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "access"
+        },
+        {
+          "key": "B",
+          "text": "record"
+        },
+        {
+          "key": "C",
+          "text": "money"
+        },
+        {
+          "key": "D",
+          "text": "sale"
+        },
+        {
+          "key": "E",
+          "text": "theft"
+        },
+        {
+          "key": "F",
+          "text": "tourism"
+        },
+        {
+          "key": "G",
+          "text": "loss"
+        },
+        {
+          "key": "H",
+          "text": "space"
+        },
+        {
+          "key": "I",
+          "text": "training"
+        }
+      ],
+      "layout": {
+        "boxTitle": "List of Words",
+        "title": "The problem of storage"
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "The writer accepts that museum storage is often in poor condition. The main danger to objects comes not from ________ ...",
+          "answer": "E"
+        },
+        {
+          "number": 37,
+          "text": "... but from problems such as damp, insects and a lack of ________.",
+          "answer": "H"
+        },
+        {
+          "number": 38,
+          "text": "In many museums there is no complete ________ of what is in the building.",
+          "answer": "B"
+        },
+        {
+          "number": 39,
+          "text": "The writer believes that museums which accept too many objects are only delaying their ________.",
+          "answer": "G"
+        },
+        {
+          "number": 40,
+          "text": "In the writer's view, a better solution is to give the public ________ to the places where objects are stored.",
+          "answer": "A"
+        }
+      ]
+    }
+  ]
+}

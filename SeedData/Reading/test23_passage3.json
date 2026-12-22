@@ -1,0 +1,259 @@
+{
+  "test": {
+    "title": "Academic Reading Test 23",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "What Is a Fair Price?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "In 1999 the chairman of Coca-Cola, Douglas Ivester, told a Brazilian magazine about an interesting experiment. The company was developing vending machines equipped with thermometers, which would automatically charge more for a cold drink when the weather was hot. Since people desire a cold drink more on a summer afternoon, he reasoned, it was fair that it should be more expensive. The public did not agree. Newspapers accused the company of exploiting thirsty customers, a competitor promised that it would never do such a thing, and the plan was hastily abandoned. To an economist, the controversy is puzzling. To practically anybody else, it is not puzzling at all."
+      },
+      {
+        "label": "",
+        "text": "Economists have traditionally regarded prices simply as signals, containing information about supply and demand. When something becomes scarce, a higher price encourages suppliers to provide more of it, and ensures that the limited quantity available goes to those who want it most. According to this argument, a fair price is merely one on which a buyer and a seller agree. The difficulty is that human beings persistently refuse to behave like the characters in economics textbooks. In 1986 the psychologist Daniel Kahneman and two economists, Jack Knetsch and Richard Thaler, asked people to consider a shop that had been selling snow shovels for fifteen dollars and raised the price to twenty on the morning after a severe snowstorm. More than eighty per cent of them considered this unfair."
+      },
+      {
+        "label": "",
+        "text": "What the same researchers also demonstrated was that people do not automatically object to every increase. If a shop's own costs have risen, customers will generally tolerate paying more. What they resent is the suspicion that somebody is deliberately profiting from their misfortune. I find this distinction entirely understandable. We depend on shops in much the same way as we depend on neighbours, and we expect them to behave decently when we are in difficulty. A retailer who doubles the price of candles during a power cut may be sending a useful economic signal, but he is also telling us what kind of person he is, and customers have remarkably long memories."
+      },
+      {
+        "label": "",
+        "text": "Yet our sense of fairness is also remarkably easy to manipulate. Few people complain that a cinema ticket is cheaper on a Tuesday afternoon, although this is precisely the same as saying that it is more expensive on a Saturday night. Restaurants that offer reduced prices to early diners are considered generous; an establishment that introduced a supplement at eight o'clock would be considered greedy. Everything depends on which price is presented as the normal one. Had Ivester announced that his machines would offer a discount in cold weather, he would probably have been congratulated."
+      },
+      {
+        "label": "",
+        "text": "Familiarity matters as well. When American airlines began to vary their fares from day to day in the 1980s, passengers were bewildered to discover that the person in the next seat had paid half as much. Nowadays hardly anyone expects two passengers to have paid the same amount, and most of us have learned to book early or to be flexible. It would be tempting to conclude that people can become accustomed to anything, and that the current indignation about the constantly changing prices of concert tickets and taxi rides will eventually disappear. I am not convinced. Airline fares follow a pattern that travellers can learn and use to their own advantage. A price that alters while you are looking at it, for reasons that are never explained, offers no such opportunity."
+      },
+      {
+        "label": "",
+        "text": "This, it seems to me, is the genuine problem with the newest forms of pricing. Online retailers now possess an extraordinary quantity of information about their customers: where they live, what they have bought before, even what sort of telephone they are using. In principle it would be possible to calculate the maximum that each individual is willing to pay, and to charge precisely that. Companies almost invariably deny doing so, and convincing evidence is scarce. Nevertheless, the very possibility is damaging, because it destroys the assumption on which ordinary shopping is based, namely that the figure on the label is the same for everyone. It is worth remembering that fixed prices are themselves a fairly recent invention. Until the nineteenth century most goods were sold by bargaining, and the shopkeepers who first attached a label to their merchandise, several of them for religious reasons, did so because they believed that all customers deserved equal treatment."
+      },
+      {
+        "label": "",
+        "text": "None of this means that prices should never change. Charging more for electricity in the early evening, for example, persuades people to run their washing machines at night, which reduces the need for additional power stations and benefits everybody. The test, I would suggest, is not whether a price varies but whether the seller would be comfortable explaining why. A business that can say openly, 'It costs more now, and here is the reason', has little to fear from its customers. An organisation that prefers to keep the reason to itself has probably already answered the question of whether its price is fair."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 27,
+      "endNumber": 31,
+      "instructions": "Complete each sentence with the correct ending, A–H, below. Write the correct letter, A–H.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "should not have charged more after the storm."
+        },
+        {
+          "key": "B",
+          "text": "is always the result of a mistake by the seller."
+        },
+        {
+          "key": "C",
+          "text": "can be influenced by the way a price is described."
+        },
+        {
+          "key": "D",
+          "text": "would take advantage of people in hot weather."
+        },
+        {
+          "key": "E",
+          "text": "are the same as those of economists."
+        },
+        {
+          "key": "F",
+          "text": "is caused by higher costs for the seller."
+        },
+        {
+          "key": "G",
+          "text": "helps to direct goods to the people who most want them."
+        },
+        {
+          "key": "H",
+          "text": "had reduced the quality of its products."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "The newspapers believed that Coca-Cola's new machines",
+          "answer": "D"
+        },
+        {
+          "number": 28,
+          "text": "According to traditional economists, a high price",
+          "answer": "G"
+        },
+        {
+          "number": 29,
+          "text": "Most people in the 1986 study thought that the shop",
+          "answer": "A"
+        },
+        {
+          "number": 30,
+          "text": "Customers will usually accept a price increase that",
+          "answer": "F"
+        },
+        {
+          "number": 31,
+          "text": "The writer believes that people's ideas about fairness",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 32,
+      "endNumber": 35,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
+          "text": "The writer mentions cinemas and restaurants in order to show that",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "customers prefer to go out at quiet times."
+            },
+            {
+              "key": "B",
+              "text": "people judge the same difference in price in different ways."
+            },
+            {
+              "key": "C",
+              "text": "some businesses are more generous than others."
+            },
+            {
+              "key": "D",
+              "text": "low prices do not always attract more customers."
+            }
+          ]
+        },
+        {
+          "number": 33,
+          "text": "What does the writer say about airline fares?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "They have become more expensive since the 1980s."
+            },
+            {
+              "key": "B",
+              "text": "They are explained clearly to passengers."
+            },
+            {
+              "key": "C",
+              "text": "They still make most passengers angry."
+            },
+            {
+              "key": "D",
+              "text": "They change in ways that people can understand and use."
+            }
+          ]
+        },
+        {
+          "number": 34,
+          "text": "What concerns the writer most about online shopping?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Different people might be charged different amounts without knowing it."
+            },
+            {
+              "key": "B",
+              "text": "It is replacing traditional shops."
+            },
+            {
+              "key": "C",
+              "text": "Companies often lose their customers' personal information."
+            },
+            {
+              "key": "D",
+              "text": "Prices are higher than they are in ordinary shops."
+            }
+          ]
+        },
+        {
+          "number": 35,
+          "text": "In the final paragraph, the writer uses the example of electricity to show that",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "power companies are more honest than shops."
+            },
+            {
+              "key": "B",
+              "text": "people are unwilling to change their habits."
+            },
+            {
+              "key": "C",
+              "text": "varying prices can sometimes be a good thing."
+            },
+            {
+              "key": "D",
+              "text": "energy has become too expensive for many families."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "It is understandable that people dislike sellers who profit from other people's problems.",
+          "answer": "YES"
+        },
+        {
+          "number": 37,
+          "text": "Ivester's idea would have been unpopular however he had described it.",
+          "answer": "NO"
+        },
+        {
+          "number": 38,
+          "text": "Governments should limit the price of concert tickets.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 39,
+          "text": "There is plenty of proof that online retailers charge each customer a different price.",
+          "answer": "NO"
+        },
+        {
+          "number": 40,
+          "text": "A company that is unwilling to give reasons for its prices is probably not being fair.",
+          "answer": "YES"
+        }
+      ]
+    }
+  ]
+}

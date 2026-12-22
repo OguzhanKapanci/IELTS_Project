@@ -1,0 +1,444 @@
+{
+  "test": {
+    "title": "Listening Test 23",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "grace": {
+      "name": "Grace",
+      "voice": "af_heart",
+      "lang": "en-us"
+    },
+    "leo": {
+      "name": "Leo",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 1,
+    "title": "Asking about a job at a bookstore",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test23/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a student phoning a bookstore to ask about a part-time job. First, you have some time to look at questions 1 to 6."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 6."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "grace",
+      "text": "Good morning, Corner Books. Grace speaking."
+    },
+    {
+      "s": "leo",
+      "text": "Oh, hi. I saw a notice in your window yesterday about a part-time job, and I was wondering if it's still available."
+    },
+    {
+      "s": "grace",
+      "text": "It is, yes. We've had a few calls, but we haven't chosen anyone yet. Shall I tell you a bit about it?"
+    },
+    {
+      "s": "leo",
+      "text": "Yes, please. The notice just said \"sales assistant,\" so I don't really know what's involved."
+    },
+    {
+      "s": "grace",
+      "text": "Well, you'd be serving customers some of the time, of course, but we have two people who mainly do that. What we really need is someone to look after the children's section. It's gotten very popular, and it's a complete mess by the end of the day.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "leo",
+      "text": "The children's section? That sounds great. I've got three little brothers, so I'm used to that.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "grace",
+      "text": "Perfect! You'd also be unpacking the new books when they're delivered. Some of the boxes are pretty heavy, so I hope that's not a problem."
+    },
+    {
+      "s": "leo",
+      "text": "No, that's fine. And do I need any experience? I've never worked in a store. I spent last summer washing dishes in a restaurant."
+    },
+    {
+      "s": "grace",
+      "text": "That doesn't matter. We'll teach you how to use the cash register and everything else. The only thing we insist on is that you love reading. We'd like you to write a short review every month, and we put those on a card next to the book.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "leo",
+      "text": "A review? I'd enjoy that. I write them for the college newspaper already.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "grace",
+      "text": "Oh, wonderful. You'll have to show me some of those."
+    },
+    {
+      "s": "leo",
+      "text": "And what's the pay like, if you don't mind my asking?"
+    },
+    {
+      "s": "grace",
+      "text": "Not at all. It starts at fourteen dollars an hour. After three months, if everybody's happy, it goes up to fifteen fifty.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "leo",
+      "text": "So fourteen dollars to begin with. OK, that's a bit more than I was getting at the restaurant. Do the staff get any other benefits?",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "grace",
+      "text": "You get thirty per cent off all the books in the store. It used to be twenty, but we raised it last year. I should warn you, some of our staff end up spending half of what they earn.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "leo",
+      "text": "Thirty per cent. I can see that happening to me as well. And is there anything I'd have to wear? A uniform?",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "grace",
+      "text": "No uniform, just your own clothes. But we do give everyone a badge with their first name on it, and we ask you to wear that all the time, so that customers know who to ask.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "leo",
+      "text": "Sure, no problem. And how do I get there from the college? I came by bike yesterday, but I wouldn't want to do that in the winter."
+    },
+    {
+      "s": "grace",
+      "text": "The number twelve bus stops right outside. Or if you're coming by subway, the nearest station is Market Street. Don't get off at Union Square, even though it looks closer on the map. There's a huge hill in between.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "leo",
+      "text": "Market Street. Good, that's on my line.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 7 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "leo",
+      "text": "And what about the hours? I've got classes most mornings, so I'd have to work around those."
+    },
+    {
+      "s": "grace",
+      "text": "We're quite flexible. There are three shifts that we need to fill, and you could do one of them or all three. Have you got a pen?"
+    },
+    {
+      "s": "leo",
+      "text": "Yes, go ahead."
+    },
+    {
+      "s": "grace",
+      "text": "The first one's on Thursday. That's from four until eight, when we have our late opening. That's when the deliveries come, so you'd be unpacking boxes for the first hour or so.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "leo",
+      "text": "Thursday, four to eight. My last class finishes at three, so that would work.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "grace",
+      "text": "Then there's Saturday. That's the longest shift. We used to start at nine, but we don't get many people that early, so now it's ten until six.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "leo",
+      "text": "OK, so ten o'clock on Saturday. And what happens on a Saturday? I guess that's your busiest day.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "grace",
+      "text": "It is. The main thing on a Saturday is story time. A local author usually comes in and reads to the children, and somebody has to put out the cushions and make sure nobody runs off. That would be you.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "leo",
+      "text": "Story time with thirty little kids. I'd better get some sleep the night before.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "grace",
+      "text": "You will need it. And the last one is Sunday, from noon until five. It's much quieter then. Mostly you'd be putting books back on the shelves, and once a month our book club meets in the café upstairs, so you'd help with that.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "leo",
+      "text": "The book club. That sounds nice. I've always wanted to join one.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "grace",
+      "text": "Well, which of those do you think you could manage?"
+    },
+    {
+      "s": "leo",
+      "text": "Thursday and Saturday, definitely. I'd have to think about Sunday, because I usually have a soccer game."
+    },
+    {
+      "s": "grace",
+      "text": "That's fine. Two would be plenty. Now, the next step is to come in and meet the manager. Her name's Mrs. Alvarez, and she's here every afternoon this week. You don't need to fill out a form. Just bring your resume and the name of somebody we can call, a teacher, for example."
+    },
+    {
+      "s": "leo",
+      "text": "I can do that. Would Wednesday be all right, at about three?"
+    },
+    {
+      "s": "grace",
+      "text": "Let me check. Yes, she's free then. I'll write it down. What was your name, sorry?"
+    },
+    {
+      "s": "leo",
+      "text": "It's Leo. Leo Tanner."
+    },
+    {
+      "s": "grace",
+      "text": "Great, Leo. We'll see you on Wednesday. And bring one of those reviews with you."
+    },
+    {
+      "s": "leo",
+      "text": "I will. Thanks a lot for your help. Bye."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Corner Books: part-time job",
+        "lines": [
+          {
+            "h": "The work"
+          },
+          {
+            "q": 1
+          },
+          {
+            "t": "unpacking new books"
+          },
+          {
+            "q": 2
+          },
+          {
+            "h": "Pay and conditions"
+          },
+          {
+            "q": 3
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "h": "Getting there"
+          },
+          {
+            "q": 6
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "looking after the section for ________",
+          "answer": "children",
+          "acceptedAnswers": [
+            "children",
+            "kids"
+          ]
+        },
+        {
+          "number": 2,
+          "text": "writing a ________ every month",
+          "answer": "review",
+          "acceptedAnswers": [
+            "review",
+            "reviews"
+          ]
+        },
+        {
+          "number": 3,
+          "text": "starting pay: $________ an hour",
+          "answer": "14",
+          "acceptedAnswers": [
+            "14",
+            "fourteen"
+          ]
+        },
+        {
+          "number": 4,
+          "text": "staff get ________% off books",
+          "answer": "30",
+          "acceptedAnswers": [
+            "30",
+            "thirty"
+          ]
+        },
+        {
+          "number": 5,
+          "text": "staff must wear a ________",
+          "answer": "badge"
+        },
+        {
+          "number": 6,
+          "text": "nearest subway station: ________ Street",
+          "answer": "Market"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 10,
+      "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Shifts available",
+        "table": {
+          "columns": [
+            "Day",
+            "Hours",
+            "Special duties"
+          ],
+          "rows": [
+            [
+              "{7}",
+              "4 p.m. to 8 p.m.",
+              "unpacking deliveries"
+            ],
+            [
+              "Saturday",
+              "{8} a.m. to 6 p.m.",
+              "helping with {9} time"
+            ],
+            [
+              "Sunday",
+              "noon to 5 p.m.",
+              "helping with the book {10}"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 7,
+          "text": "First shift: ________",
+          "answer": "Thursday",
+          "acceptedAnswers": [
+            "Thursday",
+            "Thursdays"
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Saturday: starts at ________ a.m.",
+          "answer": "10",
+          "acceptedAnswers": [
+            "10",
+            "ten",
+            "10:00"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Saturday: helping with ________ time",
+          "answer": "story"
+        },
+        {
+          "number": 10,
+          "text": "Sunday: helping with the book ________",
+          "answer": "club"
+        }
+      ]
+    }
+  ]
+}

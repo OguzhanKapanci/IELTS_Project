@@ -1,0 +1,319 @@
+{
+  "test": {
+    "title": "Listening Test 23",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "ranger": {
+      "name": "Ranger",
+      "voice": "af_kore",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 2,
+    "title": "Hiking trails in Stone Canyon",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test23/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a park ranger giving information to visitors at Stone Canyon State Park. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "ranger",
+      "text": "Good morning, everybody, and welcome to Stone Canyon State Park. My name's Ruth, and I'm one of the rangers here. I know you're all eager to get out on the trails, so I'll try to keep this short. I'll start with some general information, and then I'll tell you about a few of the trails."
+    },
+    {
+      "s": "ranger",
+      "text": "First of all, water. I can't say this often enough. It's going to reach ninety-five degrees this afternoon, and every summer we have to rescue people who thought that one small bottle would be enough. There used to be drinking fountains along some of the trails, but they kept freezing in the winter, so they've been taken out. The only place you can fill up your bottles now is right here, at the visitor center. So please do that before you set off.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "A lot of people ask us about the wildlife. We do have rattlesnakes, and there are one or two mountain lions, but you'd be extremely lucky to see one. In fact, the animal that causes the most trouble is the squirrel. They look adorable, but they've learned that people carry sandwiches, and they bite. We had eleven people with squirrel bites last year, and not a single snake bite. So please don't feed them, however nicely they ask.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "Now, if you've been here before, you may be wondering why you had to leave your car down in the town this morning. The parking lot up here isn't closed for repairs, as some of you may have heard, and it isn't because of the fire last month. We just got tired of the traffic. On weekends people were waiting an hour for a space. So from May to September, everyone now comes up on the free shuttle bus, and it's made the whole place a lot more peaceful.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "And that reminds me, the last bus back to town leaves at seven o'clock this evening. The visitor center closes at five, and the sun doesn't set until about eight thirty, so people sometimes think they've got plenty of time. But if you miss that seven o'clock bus, it's a six-mile walk in the dark.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "One last thing before we get to the trails. Your phone almost certainly won't work once you've left this building, because the canyon walls block the signal. So please don't rely on it for directions. Take a paper map, and write your name and the trail you've chosen in the big book by the door. When you come back, just cross your name out. That way, if somebody hasn't returned by the evening, we'll know where to start looking. It takes ten seconds, and it's helped us find quite a few people over the years."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "ranger",
+      "text": "OK, let's talk about the trails. If you look at the board behind me, you'll see six of them, and they're all quite different."
+    },
+    {
+      "s": "ranger",
+      "text": "Let's start with the River Trail. It's flat, it's in the shade nearly all the way, and it follows the water for about two miles. We put in a new surface last year, so there are no steps and no rocks. It's now the only one that's suitable for wheelchairs, and it's great if you're pushing a stroller as well.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "Next is Eagle Point. This is the one you've seen on all the postcards. It's a steep climb, and by ten in the morning there's a line of people waiting to take a photo at the top. If you can possibly do it, go at sunrise. There's hardly anyone there, it's cool, and the rocks turn bright orange. So maybe save that one for tomorrow.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "Then there's the Mesa Trail. I'm sorry to say that you can only do half of that at the moment. We had some very heavy rain in April, and it washed away the wooden bridge. We're hoping to have a new one in the fall, but until then you'll have to turn around when you get to the creek.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "If you're interested in history, take the Painted Rock Trail. It's named after the pictures that you'll find on the cliff at the far end. Nobody knows exactly who made them, but they're at least a thousand years old. There are deer, and sheep with enormous horns, and what looks like a man playing a flute. Please don't touch them, because the oil on your fingers damages the paint.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "The next one is Hidden Valley. It's a beautiful place, but the plants there are very delicate, and too many people were walking on them. So we now allow only forty visitors a day. You need a permit, which doesn't cost anything, but you do have to get it from the front desk before you go. I think there are still a few left for this afternoon.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "And finally, the Summit Trail. It's fourteen miles long, and it goes up to the highest point in the park. I'll be honest with you. This isn't one for beginners. It takes most people about nine hours, there's no shade at all, and in two places you have to pull yourself up on a chain. If you haven't done a lot of hiking, please choose something else.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "ranger",
+      "text": "Right, that's it from me. There are free maps on the table by the door. If you have any questions, my colleagues at the front desk will be happy to help. Have a wonderful day, and don't forget to fill up those bottles."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 11,
+          "text": "Where can visitors get drinking water?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "at several points along the trails"
+            },
+            {
+              "key": "B",
+              "text": "on the shuttle bus"
+            },
+            {
+              "key": "C",
+              "text": "at the visitor center"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "What does the ranger say about squirrels?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "They injure more people than snakes do."
+            },
+            {
+              "key": "B",
+              "text": "They are rarely seen in the park."
+            },
+            {
+              "key": "C",
+              "text": "They should be given only certain foods."
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Why can visitors no longer park at the visitor center in summer?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "The parking lot is being repaired."
+            },
+            {
+              "key": "B",
+              "text": "There were too many cars."
+            },
+            {
+              "key": "C",
+              "text": "There was a fire in the area."
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What happens at seven o'clock?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "The sun sets."
+            },
+            {
+              "key": "B",
+              "text": "The last bus leaves."
+            },
+            {
+              "key": "C",
+              "text": "The visitor center closes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 15,
+      "endNumber": 20,
+      "instructions": "What does the ranger say about each of the following trails? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "The number of visitors is limited."
+        },
+        {
+          "key": "B",
+          "text": "Part of it cannot be used at present."
+        },
+        {
+          "key": "C",
+          "text": "It is a good place to swim."
+        },
+        {
+          "key": "D",
+          "text": "It can be used by people in wheelchairs."
+        },
+        {
+          "key": "E",
+          "text": "It is only for experienced hikers."
+        },
+        {
+          "key": "F",
+          "text": "It has recently been made longer."
+        },
+        {
+          "key": "G",
+          "text": "It is best to go early in the day."
+        },
+        {
+          "key": "H",
+          "text": "Ancient art can be seen there."
+        }
+      ],
+      "layout": {
+        "boxTitle": "Information",
+        "title": "Trails"
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 15,
+          "text": "River Trail",
+          "answer": "D"
+        },
+        {
+          "number": 16,
+          "text": "Eagle Point",
+          "answer": "G"
+        },
+        {
+          "number": 17,
+          "text": "Mesa Trail",
+          "answer": "B"
+        },
+        {
+          "number": 18,
+          "text": "Painted Rock Trail",
+          "answer": "H"
+        },
+        {
+          "number": 19,
+          "text": "Hidden Valley",
+          "answer": "A"
+        },
+        {
+          "number": 20,
+          "text": "Summit Trail",
+          "answer": "E"
+        }
+      ]
+    }
+  ]
+}

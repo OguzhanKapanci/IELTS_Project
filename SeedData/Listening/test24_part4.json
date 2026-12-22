@@ -1,0 +1,262 @@
+{
+  "test": {
+    "title": "Listening Test 24",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lecturer": {
+      "name": "Lecturer",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: the life of the hummingbird",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test24/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear part of a lecture about hummingbirds. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lecturer",
+      "text": "Good afternoon, everyone. Last week we looked at some of the largest birds in the world, and today we're going to the other extreme. I'd like to talk about hummingbirds. There are more than three hundred and fifty species, and they're found only in the Americas. The smallest of them, the bee hummingbird of Cuba, weighs less than two grams. That's lighter than a penny."
+    },
+    {
+      "s": "lecturer",
+      "text": "Let me start with the way they fly, because that's what makes them so special. Most birds get all of their lift when the wing moves down. A hummingbird's wing is different. The shoulder can turn almost completely around, so the wing moves in the shape of a figure eight, and it produces lift in both directions. That means that they can stay perfectly still in the air, like a helicopter, and they're the only birds that can truly fly backward.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "That's also where the name comes from, by the way. The hum that you hear isn't the bird's voice at all. It's the sound of the wings, which can beat as many as eighty times a second in the smaller species. And while we're on the subject of what people notice first, those brilliant greens and reds aren't really there, in a sense. The feathers have tiny structures on them that reflect the light, a bit like a soap bubble. If the bird turns its head, a bright red throat can suddenly look black."
+    },
+    {
+      "s": "lecturer",
+      "text": "All of this takes an incredible amount of energy. When a hummingbird is flying, its heart can beat more than a thousand times a minute. To keep going, it has to eat about half its own weight in sugar every day. It gets that from flowers, and it may have to visit a thousand or more between sunrise and sunset. It eats small insects as well, for the protein, but it's the sugar that it burns.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Now, for a long time, people misunderstood how it actually drinks. In the nineteenth century, scientists thought that the tongue worked like a straw, and that the liquid simply rose up inside it. This was repeated in textbooks until about fifteen years ago. Then researchers filmed the birds with high-speed cameras, and found something quite different. The end of the tongue opens up when it touches the liquid, and closes around it as it's pulled back in. It's more like a tiny pump, and it does this about fifteen times a second.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So here's a question. If they have to eat all the time, what happens at night? They ought to starve. The answer is that they go into a kind of deep sleep called torpor. Their body temperature falls dramatically, from about forty degrees to as low as ten, or even less, and the heart slows down to around fifty beats a minute. If you found one in this condition, you'd think it was dead. In the morning, it takes about twenty minutes to warm up, and it does that by shivering.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Perhaps the most amazing thing they do is migrate. The ruby-throated hummingbird spends the summer in the eastern United States and Canada, and the winter in Central America. Many of them fly straight across the Gulf of Mexico, which is eight hundred kilometers of open water, without stopping. To prepare for the trip, they eat so much that they almost double their weight, and nearly all of that is fat. By the time they reach the other side, they've used up every bit of it.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "They also have an excellent memory. They come back to the same garden year after year, and often to exactly the same spot. If somebody's taken down the feeder, they'll hover in the place where it used to be, as if they're asking where it's gone. Experiments have shown that they can even remember which flowers they've already emptied, and how long each of them takes to fill up again.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Let's turn to the way they raise their young. The female does all of the work by herself. She builds a nest that's about the size of half a walnut shell, and she uses some very unusual materials. The outside is covered with small pieces of lichen, which makes it hard to see, and the whole thing is held together with silk that she's collected from spiders. That's a brilliant choice, because it stretches. As the chicks grow, the nest grows with them.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "You might imagine that something so small would be an easy meal, but hummingbirds don't have many natural enemies, because they're simply too fast to catch. Around people's homes, though, there are two real dangers. One is cats, which wait underneath the feeders. The other, and this is the more serious one, is windows. The birds see the sky reflected in the glass, and fly straight into it. The good news is that a few stickers on the outside can prevent that.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "If you'd like to attract them to your own garden, it's easy. You can buy a feeder and fill it with one part sugar to four parts water. Don't use honey, because it can make them ill, and don't add any red coloring to the water. It isn't necessary. It's true that they're attracted to red, but the feeder itself is enough. And please change the water every two or three days.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Finally, a word about climate change. In some mountain areas, spring is arriving earlier, and the flowers are opening before the hummingbirds get there. In parts of Colorado, the first lilies now open about seventeen days earlier than they did in the nineteen seventies. By the time the birds arrive, some of their food has already disappeared. Scientists are asking the public to help them study this, by reporting the first hummingbird they see each year. So if you spot one this spring, write down the date, and let them know.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "All right, we'll stop there. Next time, we'll be talking about owls, and how they manage to fly without making a sound."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. You now have thirty seconds to check your answers to Part 4."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Hummingbirds",
+        "lines": [
+          {
+            "h": "Flying and feeding"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "q": 33
+          },
+          {
+            "h": "Saving energy"
+          },
+          {
+            "q": 34
+          },
+          {
+            "h": "Migration"
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "h": "Nests"
+          },
+          {
+            "q": 37
+          },
+          {
+            "h": "Dangers"
+          },
+          {
+            "q": 38
+          },
+          {
+            "h": "Helping hummingbirds"
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "They are the only birds that can fly ________",
+          "answer": "backward",
+          "acceptedAnswers": [
+            "backward",
+            "backwards"
+          ]
+        },
+        {
+          "number": 32,
+          "text": "They need to eat a large amount of ________ every day",
+          "answer": "sugar"
+        },
+        {
+          "number": 33,
+          "text": "The tongue was once thought to work like a ________",
+          "answer": "straw"
+        },
+        {
+          "number": 34,
+          "text": "At night, their body ________ drops",
+          "answer": "temperature"
+        },
+        {
+          "number": 35,
+          "text": "Before they migrate, they store a lot of ________",
+          "answer": "fat"
+        },
+        {
+          "number": 36,
+          "text": "They are able to find the same place again because they have a good ________",
+          "answer": "memory"
+        },
+        {
+          "number": 37,
+          "text": "The nest is held together with silk from ________",
+          "answer": "spiders",
+          "acceptedAnswers": [
+            "spiders",
+            "spider"
+          ]
+        },
+        {
+          "number": 38,
+          "text": "The most serious danger near houses is ________",
+          "answer": "windows",
+          "acceptedAnswers": [
+            "windows",
+            "window",
+            "glass"
+          ]
+        },
+        {
+          "number": 39,
+          "text": "People should not use ________ instead of sugar in a feeder",
+          "answer": "honey"
+        },
+        {
+          "number": 40,
+          "text": "People can help scientists by reporting the ________ of the first bird they see",
+          "answer": "date"
+        }
+      ]
+    }
+  ]
+}

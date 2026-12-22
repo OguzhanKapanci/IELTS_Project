@@ -1,0 +1,412 @@
+{
+  "test": {
+    "title": "Listening Test 24",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "wade": {
+      "name": "Wade",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    },
+    "claire": {
+      "name": "Claire",
+      "voice": "af_bella",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 1,
+    "title": "Booking a campsite",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test24/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a woman phoning a campground to make a reservation. First, you have some time to look at questions 1 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "wade",
+      "text": "Good afternoon, Silver Lake Campground. This is Wade."
+    },
+    {
+      "s": "claire",
+      "text": "Hi. I'd like to reserve a campsite for the summer, if you've got any left. A friend of mine stayed with you last year and couldn't stop talking about it."
+    },
+    {
+      "s": "wade",
+      "text": "That's nice to hear. Let's see what we can do. When were you thinking of coming?"
+    },
+    {
+      "s": "claire",
+      "text": "In August. I'd originally planned on the ninth, but now my husband has to work that weekend. So could we arrive on the sixteenth?",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "wade",
+      "text": "August sixteenth. Yes, we've got some space then. And how long would you be staying?",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "claire",
+      "text": "We were going to come for a whole week, but we have to be back for a wedding, so it'll be five nights.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "wade",
+      "text": "Five nights. No problem at all. And how many of you are there?",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "claire",
+      "text": "Four. That's me and my husband, and our two boys. They're eight and eleven."
+    },
+    {
+      "s": "wade",
+      "text": "Perfect age for it. And will you be bringing a tent, or do you have a camper?"
+    },
+    {
+      "s": "claire",
+      "text": "A tent. It's a pretty big one, I'm afraid."
+    },
+    {
+      "s": "wade",
+      "text": "That's OK, all of our sites are a good size. You've got a choice, actually. We have some sites in the forest, and they stay nice and cool. The ones by the lake are the most popular, but I'm sorry to say they're all taken. And then there are a few in the meadow, near the playground.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "claire",
+      "text": "The kids would probably like the playground, but I can't sleep if it's too hot. Let's go for the forest.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "wade",
+      "text": "Good choice. I'll put you in number twenty-two. It's a lovely spot. Can I take your name, please?"
+    },
+    {
+      "s": "claire",
+      "text": "It's Claire Whitlock. That's W-H-I-T-L-O-C-K.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "wade",
+      "text": "W-H-I-T-L-O-C-K. Got it. And a phone number?",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "claire",
+      "text": "It's five five five, zero one four eight."
+    },
+    {
+      "s": "wade",
+      "text": "Thank you. OK, the price is thirty-two dollars a night for a family of four. That includes hot showers and a parking space. There's an extra charge if you bring a second car, but I'm guessing you won't.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "claire",
+      "text": "No, just the one car. Thirty-two dollars. That's very reasonable. Is there anything else we'd have to pay for?",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "wade",
+      "text": "The only thing is wood. If you want to make a campfire, you have to buy it from us. It's six dollars a bundle. We can't let people bring their own, I'm afraid, because it can carry insects that kill the trees.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "claire",
+      "text": "Oh, I didn't know that. OK, so we'll buy the wood when we get there. And what about food? Is there a store?",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "wade",
+      "text": "There's a small one. You can get milk and eggs, and that kind of thing, but it isn't open all day. For anything else, you'd have to drive into town. The bakery there is terrific, by the way. Get there early. Oh, and speaking of food, there's one rule that we're very strict about. At night, everything you eat has to go into a metal box. There's one next to every site.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "claire",
+      "text": "A metal box? What's that for?"
+    },
+    {
+      "s": "wade",
+      "text": "It's because of the bears. They've got an amazing sense of smell. They've never hurt anyone here, but last summer one of them pulled the door off a car to get at a bag of cookies.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "claire",
+      "text": "Wow! My boys are going to love that story. I'm not so sure about my husband."
+    },
+    {
+      "s": "wade",
+      "text": "Just use the box, and you won't have any trouble at all."
+    },
+    {
+      "s": "claire",
+      "text": "We will, don't worry. And is it quiet at night? The last place we stayed at had loud music until two in the morning, and none of us got any sleep."
+    },
+    {
+      "s": "wade",
+      "text": "Oh, you won't have that problem here. Everybody has to turn their music off at ten, and we close the main gate at eleven, so there are no cars driving around after that. All you'll hear is the owls."
+    },
+    {
+      "s": "claire",
+      "text": "That's a relief. And do I need to pay anything today?"
+    },
+    {
+      "s": "wade",
+      "text": "No, nothing today. You can pay when you get here, by card or in cash. And if you have to cancel, just give us a call, at least a week before, so that we can offer the site to somebody else."
+    },
+    {
+      "s": "claire",
+      "text": "Sure, that sounds fair. Now, what is there for the kids to do? They get bored quite easily."
+    },
+    {
+      "s": "wade",
+      "text": "Oh, there's plenty. You can swim in the lake, and there's a lifeguard in the afternoons. We also rent out boats by the hour. We used to have bicycles too, but they kept getting broken, so we've stopped doing that.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "claire",
+      "text": "A boat would be fun. They've never been in one before.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "wade",
+      "text": "Then definitely try it. And on Wednesday evenings, one of the rangers comes over with a big telescope, and everybody lies on the grass and looks at the stars. There are no lights for miles around, so on a clear night it's absolutely incredible.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "claire",
+      "text": "Stars! That sounds wonderful. We can hardly see any in the city.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "wade",
+      "text": "You'll see thousands of them here. Now, I just need to tell you how to find us. If you use the directions on your phone, it'll send you down a dirt road that hasn't been used for years. We've complained about it, but nothing ever happens."
+    },
+    {
+      "s": "claire",
+      "text": "Oh, thanks for warning me. So how should we come?"
+    },
+    {
+      "s": "wade",
+      "text": "Stay on the highway until you see the old church on your right. It's painted white, so you can't miss it. Turn left there, and we're about two miles down that road.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "claire",
+      "text": "Turn left at the church. OK, I've written that down.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "wade",
+      "text": "Great. You can check in any time after two o'clock. I'll send you an email with all the details."
+    },
+    {
+      "s": "claire",
+      "text": "Perfect. Thank you so much, Wade. We can't wait."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 10,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Silver Lake Campground: reservation",
+        "lines": [
+          {
+            "h": "Booking details"
+          },
+          {
+            "q": 1
+          },
+          {
+            "q": 2
+          },
+          {
+            "q": 3
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "h": "Rules"
+          },
+          {
+            "q": 6
+          },
+          {
+            "q": 7
+          },
+          {
+            "h": "Activities"
+          },
+          {
+            "q": 8
+          },
+          {
+            "q": 9
+          },
+          {
+            "h": "Directions"
+          },
+          {
+            "q": 10
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Arrival date: August ________",
+          "answer": "16",
+          "acceptedAnswers": [
+            "16",
+            "16th",
+            "sixteenth"
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Length of stay: ________ nights",
+          "answer": "5",
+          "acceptedAnswers": [
+            "5",
+            "five"
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Site number 22, in the ________",
+          "answer": "forest"
+        },
+        {
+          "number": 4,
+          "text": "Name: Claire ________",
+          "answer": "Whitlock"
+        },
+        {
+          "number": 5,
+          "text": "Price: $________ per night",
+          "answer": "32",
+          "acceptedAnswers": [
+            "32",
+            "thirty-two",
+            "thirty two"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Visitors must not bring their own ________",
+          "answer": "wood",
+          "acceptedAnswers": [
+            "wood",
+            "firewood"
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Food must be kept in a metal box at night because of ________",
+          "answer": "bears",
+          "acceptedAnswers": [
+            "bears",
+            "bear"
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Visitors can rent a ________",
+          "answer": "boat",
+          "acceptedAnswers": [
+            "boat",
+            "boats"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Wednesday evening: looking at the ________",
+          "answer": "stars"
+        },
+        {
+          "number": 10,
+          "text": "Turn left at the white ________",
+          "answer": "church"
+        }
+      ]
+    }
+  ]
+}

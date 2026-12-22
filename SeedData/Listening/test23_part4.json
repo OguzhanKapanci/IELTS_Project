@@ -1,0 +1,260 @@
+{
+  "test": {
+    "title": "Listening Test 23",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lecturer": {
+      "name": "Lecturer",
+      "voice": "af_heart",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: the history of blue jeans",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test23/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear part of a lecture about the history of blue jeans. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lecturer",
+      "text": "Good morning. I'd like to begin today by asking you to look around the room. I can see about sixty of you, and I'd say that at least forty are wearing the same thing. I'm talking, of course, about blue jeans. They're probably the most successful piece of clothing ever made, and today we're going to look at where they came from, and how they turned into what they are now."
+    },
+    {
+      "s": "lecturer",
+      "text": "Let's start with the cloth. Jeans are made of denim, which is a very tough kind of cotton. The name is probably French. It seems to come from \"de Nîmes,\" meaning \"from Nîmes,\" a city in the south of France where a similar cloth was produced. It was strong and cheap, and it was used for all kinds of things. There's a popular story that the sails on Columbus's ships were made of it, although I'm afraid there isn't any real evidence for that. What we do know is that it was used for work clothes.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "And why blue? Well, the color came from a plant, called indigo. Most dyes go right through a thread, but this one stays on the outside. So every time you wash the cloth, a little of the color comes off, and that's why a pair of jeans gets lighter and softer as it gets older. These days, by the way, nearly all of the dye is made in factories.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Now, the man everybody connects with jeans is Levi Strauss. He'd come to America from Germany as a teenager, and in the eighteen fifties he opened a business in San Francisco. This was just after gold had been discovered in California. But he didn't look for gold, and he didn't make pants, either. He sold cloth, along with buttons and other small things, to stores all over the West.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The person who really invented jeans was one of his customers, a tailor named Jacob Davis, who lived in Nevada. One day in eighteen seventy, a woman came into his store and asked him to make a pair of pants for her husband. He was a very large man who cut wood for a living, and his pockets were always tearing. Davis had an idea. He was also making blankets for horses at the time, and he used small metal rivets to hold the straps on. So he took a few of these rivets and hammered them into the corners of the pockets.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The pants didn't tear, and soon everybody wanted a pair. Davis was worried that someone would steal his idea, but he couldn't afford a patent. It cost sixty-eight dollars, which was a lot of money in those days. So he wrote a letter to Levi Strauss, offering to share the business with him if Strauss would pay the fee. Strauss agreed at once, and the patent was granted in May of eighteen seventy-three.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "If you look at a pair of jeans today, you can still see details that go back to that time. For example, the stitching is usually orange, and that was chosen so that it would match the copper. And there's that tiny extra pocket on the right-hand side, that nobody knows what to do with. People keep coins in it, or keys, but it was originally designed for a watch, the kind that men used to carry on a chain.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So how did these work clothes become fashionable? It happened in two steps. The first was in the nineteen thirties. A lot of ranches in the West were losing money, and they started inviting visitors from the big cities to come and stay, and pretend to be cowboys for a week. They all bought jeans for their vacation, and they took them home with them. For the first time, people were wearing them for pleasure.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The second step came in the nineteen fifties, and that was because of the movies. Actors such as James Dean and Marlon Brando wore jeans on the screen, and suddenly every teenager had to have them. Parents were horrified. They thought that jeans were a sign of trouble, and a lot of schools didn't allow students to wear them. Which, of course, only made them more popular.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "But there's another side to this story. It takes an enormous amount of water to produce a single pair. Most of that is used to grow the cotton, and some more is needed for dyeing and washing. The usual estimate is several thousand liters, which is as much as one person drinks in several years. And in some parts of the world, rivers near the factories have actually turned blue.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The good news is that things are beginning to change. Some companies now use lasers instead of chemicals to make new jeans look old. Others have started renting them out. You pay a small amount every month, and when you get bored with them, you send them back, and they're repaired or recycled. And of course, the best thing that any of us can do is much simpler than that. Buy fewer pairs, and keep them longer. After all, they were designed to last.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "OK, next week we'll move on to another item that started life as work clothing, and that's the T-shirt."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. You now have thirty seconds to check your answers to Part 4."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "The history of blue jeans",
+        "lines": [
+          {
+            "h": "Material"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "h": "The invention of jeans"
+          },
+          {
+            "q": 33
+          },
+          {
+            "q": 34
+          },
+          {
+            "q": 35
+          },
+          {
+            "h": "Design"
+          },
+          {
+            "q": 36
+          },
+          {
+            "h": "How jeans became fashionable"
+          },
+          {
+            "q": 37
+          },
+          {
+            "q": 38
+          },
+          {
+            "h": "Jeans and the environment"
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "Denim is a strong type of ________",
+          "answer": "cotton"
+        },
+        {
+          "number": 32,
+          "text": "The blue color originally came from a ________",
+          "answer": "plant"
+        },
+        {
+          "number": 33,
+          "text": "Levi Strauss sold ________, buttons and other small items to stores",
+          "answer": "cloth"
+        },
+        {
+          "number": 34,
+          "text": "Jacob Davis used pieces of metal to strengthen the corners of the ________",
+          "answer": "pockets",
+          "acceptedAnswers": [
+            "pockets",
+            "pocket"
+          ]
+        },
+        {
+          "number": 35,
+          "text": "Davis asked Strauss to pay for a ________",
+          "answer": "patent"
+        },
+        {
+          "number": 36,
+          "text": "The smallest pocket was made to hold a ________",
+          "answer": "watch"
+        },
+        {
+          "number": 37,
+          "text": "1930s: people from cities bought jeans to wear during visits to ________",
+          "answer": "ranches",
+          "acceptedAnswers": [
+            "ranches",
+            "ranch"
+          ]
+        },
+        {
+          "number": 38,
+          "text": "1950s: jeans worn by actors in ________ became popular with teenagers",
+          "answer": "movies",
+          "acceptedAnswers": [
+            "movies",
+            "movie",
+            "films",
+            "film"
+          ]
+        },
+        {
+          "number": 39,
+          "text": "Producing jeans requires a huge quantity of ________",
+          "answer": "water"
+        },
+        {
+          "number": 40,
+          "text": "Some companies use ________ to make jeans look older",
+          "answer": "lasers",
+          "acceptedAnswers": [
+            "lasers",
+            "laser"
+          ]
+        }
+      ]
+    }
+  ]
+}

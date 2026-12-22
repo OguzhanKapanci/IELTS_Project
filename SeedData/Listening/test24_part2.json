@@ -1,0 +1,344 @@
+{
+  "test": {
+    "title": "Listening Test 24",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "host": {
+      "name": "Host",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 2,
+    "title": "What's on at the Clayton County Fair",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test24/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a local radio presenter talking about the Clayton County Fair. First, you have some time to look at questions 11 to 15."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 15."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "host",
+      "text": "Good morning, and welcome back to Clayton Radio. It's nearly time for the event that half the county has been waiting for. Yes, the Clayton County Fair opens this Thursday, and it'll be here for four days. I went down there yesterday to have a look, and I'm going to tell you what's new, and then give you a few ideas about what to see."
+    },
+    {
+      "s": "host",
+      "text": "The fair's been going for about a hundred years, which is quite something. It began when a group of farmers wanted somewhere to sell their animals. There weren't any rides in those days, and there was no music. It was basically a cattle market, with a few pies on a table in the corner. The rides didn't arrive until after the war.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "host",
+      "text": "Now, last year we had a lot of calls from people complaining about the fair. You might think it was the price of the tickets, but no, most of you thought that was pretty fair. And only one person mentioned the noise. What people didn't like was standing in line. Some families waited forty minutes just to get through the gate. So this year they've opened a second entrance, on Mill Road, and that should make a big difference.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "host",
+      "text": "If you haven't bought your tickets yet, here's a tip. They're twelve dollars at the gate, and you can get them online for ten. But if you go to the public library before Wednesday and show them your library card, you'll pay only eight. That's the best deal you're going to find. Children under six get in free, however you do it.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "host",
+      "text": "Parking is always a bit of a headache. The field that they normally use is under water, thanks to all that rain we've been having, so don't even try to go there. The high school has offered its parking lot instead, and there'll be free buses from there every ten minutes. The town parking lots will be open as well, but they're going to be full by nine in the morning.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "s": "host",
+      "text": "And one more change. In the past, you could bring your dog along, as long as it was on a leash. I'm sorry to say that isn't allowed this year. There've been a few cases where the farm animals got frightened, and somebody was nearly knocked down by a cow. So please leave your four-legged friends at home.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "s": "host",
+      "text": "What hasn't changed is the food, I'm happy to say. I had a good look around the stands yesterday while they were setting up, purely for research, you understand. The lemonade lady's back, and so is the family with the giant pretzels. There's also a man who fries just about anything you can think of, including butter. I haven't been brave enough to try that yet, but my producer has, and she tells me it was delicious. She did have to lie down afterwards."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 16 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "host",
+      "text": "OK, so what's worth seeing? There's far too much for me to go through everything, but here are four events that I've put a circle around."
+    },
+    {
+      "s": "host",
+      "text": "On Thursday, at two in the afternoon, it's the baking competition. That's in the main tent. Every year there's a different theme. Last year it was chocolate, and this time all the entries have to be made with apples. If you'd like to be one of the judges, they're looking for six volunteers. I've already put my name down, obviously.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "host",
+      "text": "On Friday evening, at seven, there's a concert on the outdoor stage. We've got three local bands, and the one I'm most excited about is the Dixon Sisters, who play bluegrass. It's free, but the ground's still very wet, so I'd strongly recommend that you take a blanket to sit on. There won't be any chairs.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "host",
+      "text": "Saturday is the big one for the kids, because at eleven o'clock it's the pig race. If you've never seen it, eight little pigs run around a track, and the winner gets a cookie. It takes about fifteen seconds, and people talk about it for the rest of the year. It used to be held next to the barn, but it's gotten so popular that they've moved it to the football field.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "host",
+      "text": "And finally, on Sunday, there's something completely new. At three o'clock, over by the bridge, there's going to be a boat race. But these aren't ordinary boats. Every team has to build its own, and the only material they're allowed to use is cardboard. Cardboard and tape, that's all. I spoke to the fire department's team yesterday, and they told me that theirs has sunk twice already.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "host",
+      "text": "If you'd like to enter a team, it isn't too late. You can sign up at the information desk until Friday, and it'll cost you twenty dollars. All of that money goes to the children's hospital, so it's for a very good cause. And there's a prize for the slowest boat, as well as the fastest.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "host",
+      "text": "So there you are. Something for everybody. The fair is open from ten in the morning until ten at night, and there's a full program on our website. If you see me there, come and say hello. I'll be the one with pie all over his shirt. Now, here's some music."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 15,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 11,
+          "text": "What was the original purpose of the fair?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "to provide entertainment after the war"
+            },
+            {
+              "key": "B",
+              "text": "to give farmers a place to sell animals"
+            },
+            {
+              "key": "C",
+              "text": "to raise money for local people"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "What did most people complain about last year?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "the time they had to wait"
+            },
+            {
+              "key": "B",
+              "text": "the price of tickets"
+            },
+            {
+              "key": "C",
+              "text": "the noise from the fair"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "What is the cheapest way for an adult to get a ticket?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "buying it online"
+            },
+            {
+              "key": "B",
+              "text": "buying it at the gate"
+            },
+            {
+              "key": "C",
+              "text": "buying it at the library"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "Where does the presenter advise people to park?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "in the usual field"
+            },
+            {
+              "key": "B",
+              "text": "in the town center"
+            },
+            {
+              "key": "C",
+              "text": "at the high school"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "text": "What is different about the fair this year?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dogs are not allowed."
+            },
+            {
+              "key": "B",
+              "text": "There are no farm animals."
+            },
+            {
+              "key": "C",
+              "text": "It will last longer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 16,
+      "endNumber": 20,
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Events to see",
+        "table": {
+          "columns": [
+            "Event",
+            "When",
+            "Where",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Baking competition",
+              "Thursday, 2 p.m.",
+              "main tent",
+              "everything must contain {16}"
+            ],
+            [
+              "Concert",
+              "Friday, 7 p.m.",
+              "outdoor stage",
+              "bring a {17}"
+            ],
+            [
+              "{18} race",
+              "Saturday, 11 a.m.",
+              "football field",
+              "popular with children"
+            ],
+            [
+              "Boat race",
+              "Sunday, 3 p.m.",
+              "near the bridge",
+              "boats are made of {19}; money goes to a children's {20}"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 16,
+          "text": "Baking competition: everything must contain ________",
+          "answer": "apples",
+          "acceptedAnswers": [
+            "apples",
+            "apple"
+          ]
+        },
+        {
+          "number": 17,
+          "text": "Concert: people should bring a ________",
+          "answer": "blanket",
+          "acceptedAnswers": [
+            "blanket",
+            "blankets"
+          ]
+        },
+        {
+          "number": 18,
+          "text": "Saturday: ________ race",
+          "answer": "pig",
+          "acceptedAnswers": [
+            "pig",
+            "pigs"
+          ]
+        },
+        {
+          "number": 19,
+          "text": "Boat race: the boats are made of ________",
+          "answer": "cardboard"
+        },
+        {
+          "number": 20,
+          "text": "Boat race: the money goes to a children's ________",
+          "answer": "hospital"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "test": {
+    "title": "Writing Test 24",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The bar chart below shows how water was used in four regions of one country in 2022.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "bar",
+      "title": "Water use by purpose in four regions, 2022",
+      "yLabel": "% of water used",
+      "categories": [
+        "Northern",
+        "Central",
+        "Coastal",
+        "Southern"
+      ],
+      "series": [
+        {
+          "name": "Farming",
+          "values": [
+            34,
+            58,
+            26,
+            75
+          ]
+        },
+        {
+          "name": "Industry",
+          "values": [
+            45,
+            24,
+            30,
+            9
+          ]
+        },
+        {
+          "name": "Homes",
+          "values": [
+            21,
+            18,
+            44,
+            16
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

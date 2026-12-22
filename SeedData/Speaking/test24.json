@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 24",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 24",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Ryan",
+    "part1": {
+      "topics": [
+        {
+          "name": "Your home",
+          "intro": "Let's talk about your home. Who do you live with?",
+          "questions": [
+            "Which room in your home do you spend the most time in?",
+            "Is there anything you would like to change about your home?",
+            "Would you prefer to live in a bigger place? Why or why not?"
+          ]
+        },
+        {
+          "name": "Chocolate",
+          "intro": "Now let's talk about chocolate.",
+          "questions": [
+            "Do you like chocolate? Why or why not?",
+            "How often did you eat chocolate when you were a child?",
+            "Do you ever give chocolate as a present?"
+          ]
+        },
+        {
+          "name": "Cars",
+          "intro": "Let's move on to talk about cars.",
+          "questions": [
+            "Did you enjoy travelling by car when you were a child?",
+            "Do you prefer to be a driver or a passenger? Why?",
+            "What colour of car is popular in your country?",
+            "Would you like to have an electric car in the future?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a competition or game that you took part in.",
+      "points": [
+        "what kind of competition or game it was",
+        "when and where it took place",
+        "how you prepared for it"
+      ],
+      "ending": "and explain how you felt when it was over.",
+      "roundingOff": "Would you like to take part in something like that again?"
+    },
+    "part3": {
+      "theme": "competition in school and society",
+      "questions": [
+        "What kinds of competitions are popular with children in your country?",
+        "Is it good for children to compete with each other at school?",
+        "How should parents react when their child loses a game?",
+        "Do people learn more from winning or from losing?",
+        "Do you think life is more competitive now than it was fifty years ago?",
+        "Is competition between companies always good for customers?",
+        "Why do countries spend so much money on trying to win international sports events?",
+        "Will people need to cooperate more and compete less in the future?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

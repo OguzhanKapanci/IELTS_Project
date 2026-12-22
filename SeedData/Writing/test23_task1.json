@@ -1,0 +1,89 @@
+{
+  "test": {
+    "title": "Writing Test 23",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The line graph below shows the average amount of four different drinks consumed per person in one country between 1990 and 2020.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "line",
+      "title": "Consumption of four drinks per person, 1990–2020",
+      "yLabel": "Litres per person per year",
+      "categories": [
+        "1990",
+        "1995",
+        "2000",
+        "2005",
+        "2010",
+        "2015",
+        "2020"
+      ],
+      "series": [
+        {
+          "name": "Tea",
+          "values": [
+            140,
+            132,
+            121,
+            108,
+            96,
+            88,
+            82
+          ]
+        },
+        {
+          "name": "Coffee",
+          "values": [
+            52,
+            58,
+            66,
+            79,
+            94,
+            108,
+            121
+          ]
+        },
+        {
+          "name": "Soft drinks",
+          "values": [
+            70,
+            85,
+            102,
+            110,
+            104,
+            86,
+            68
+          ]
+        },
+        {
+          "name": "Fruit juice",
+          "values": [
+            18,
+            21,
+            25,
+            27,
+            26,
+            23,
+            20
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

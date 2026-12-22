@@ -7433,3 +7433,378 @@ trivial||önemsiz
 underestimate||küçümsemek, az tahmin etmek
 viewed|view|görülür
 qwerty||yaygın klavye düzeni
+albert||
+alessandro||
+amsterdam||
+annie||
+benito||
+berne||
+besant||
+bodele||
+bordeaux||
+bryant||
+burland||
+carl||
+chappe||
+chappe's|chappe|
+claude||
+derek||
+douglas||
+ehrenberg||
+erik||
+faraday||
+fernando||
+francois||
+gherardesca||
+godzilla||
+gustaf||
+hongbin||
+indianapolis||
+ivester||
+jack||
+johan||
+kahneman||
+knetsch||
+lille||
+lundstrom||
+michael||
+milan||
+murray||
+mussolini||
+napoleon||
+pasch||
+pavia||
+ratcliffe||
+rotterdam||
+stockton-on-tees||
+taft||
+terracina||
+thaler||
+toulon||
+verde||
+yu||
+above-average||ortalamanın üzerinde
+abruptly||aniden, birdenbire
+accelerating|accelerate|hızlandıran
+accidental||tesadüfi, kazara olan
+accomplice||suç ortağı
+admire||hayran olmak, hayranlıkla bakmak
+airline||havayolu şirketi
+airlines|airline|havayolu şirketleri
+allegations|allegation|iddialar, suçlamalar
+alteration||değişiklik
+alters|alter|değişir
+anybody||herhangi biri, kimse
+appointment||randevu
+approaching|approach|yaklaşan
+archaeologist||arkeolog
+arm||kol
+aspen||titrek kavak
+astronomical||astronomiyle ilgili
+ate|eat|yedi
+atmospheric||atmosferle ilgili
+august||ağustos
+austrians|austrian|Avusturyalılar
+authorised|authorise|onaylandı, izin verildi
+award||vermek (ödül, not)
+banana||muz
+banish||kovmak, yok etmek
+bankers|banker|bankacılar
+bargaining|bargain|pazarlık
+basin||havza
+batteries|battery|piller
+battle's|battle|savaşın, çarpışmanın
+beings|being|varlıklar
+bell||çan
+bewildered|bewilder|şaşkın, şaşırmış
+birthday||doğum günü
+blown|blow|savrulmuş, üflenmiş
+bones|bone|kemikler
+boot||çizme, bot
+brazilian||Brezilya'ya ait, Brezilyalı
+bribed|bribe|rüşvet verdi
+bucketful||bir kova dolusu
+buyer||alıcı
+cake||pasta, kek
+cardboard||karton
+catalogue||katalog
+cathedral||katedral
+chairman||yönetim kurulu başkanı
+characters|character|karakterler
+charging|charge|ücret isteme
+charred||kömürleşmiş
+chemists|chemist|kimyagerler
+cinema||sinema
+clergyman||papaz, din adamı
+clocks|clock|saatler
+cloud||bulut
+coals|coal|kömürler, korlar
+coated|coat|kaplanmış
+code||kod, şifre
+commissioned|commission|sipariş etti, yaptırdı
+committed|commit|bağladı, taahhüt altına soktu
+committee's|committee|kurulun, komitenin
+complacent||kendinden fazla memnun, rahat
+composed|compose|oluşan
+composition||bileşim
+comprised|comprise|-den oluşuyordu
+concert||konser
+congratulated|congratulate|tebrik edildi
+connects|connect|bağlar
+considering|consider|düşünerek, sayarak
+cookers|cooker|ocaklar
+counterweight||karşı ağırlık
+criminals|criminal|suçlular
+crossed|cross|geçti
+cupboards|cupboard|dolaplar
+curiously||ilginç bir şekilde
+current||şu anki, mevcut
+cylinders|cylinder|silindirler
+damp||nemli; nem
+daylight||gün ışığı
+december||aralık
+decently||dürüstçe, düzgün biçimde
+defended|defend|savunuldu
+defenders|defender|savunucular
+denmark||Danimarka
+denying|deny|inkâr eden
+deposited|deposit|biriktirilmiş, bırakılmış
+deprived|deprive|yoksun bıraktı
+desire||istemek, arzulamak
+destroys|destroy|yok eder
+destruction||yok olma, yıkım
+diamond||elmas
+diatoms|diatom|diyatomlar (tek hücreli su yosunları)
+dictator||diktatör
+diminish||azalmak
+diners|diner|lokanta müşterileri
+discount||indirim
+disfiguring||şekil bozan
+dismissing|dismiss|işten çıkararak
+disposed|dispose|elden çıkardı (dispose of)
+dna||DNA
+donors|donor|bağışçılar
+dotted|dot|yer yer kaplı, serpiştirilmiş
+doubles|double|ikiye katlar
+downwind||rüzgârın gittiği yönde
+drilled|drill|deldi
+drills|drill|matkaplar, sondaj uçları
+dust||toz
+dustiest|dusty|en tozlu
+embroidered|embroider|işlemeli, nakışlı
+emptiest|empty|en boş
+enemy||düşman
+enterprising||girişimci, açıkgöz
+equipped|equip|donatılmış
+everybody||herkes
+excavated|excavate|kazdı
+excavations|excavation|kazılar
+exhibit||sergilemek
+expects|expect|bekler
+exploiting|exploit|sömüren, istismar eden
+expose||açığa çıkarmak
+extended|extend|genişletti
+familiarity||aşinalık, alışkınlık
+fares|fare|yol ücretleri, bilet fiyatları
+fertility||verimlilik
+fetch||getirmek
+filed|file|dosyalandı
+finance||finanse etmek
+fined|fine|para cezası verildi
+flint||çakmaktaşı
+foreseen|foresee|önceden görülmüş
+fortunate||şanslı
+fourteenth||on dördüncü
+frenchman||Fransız (erkek)
+frontiers|frontier|sınırlar
+functioned|function|çalıştı, işledi
+funnel||huni
+galleries|gallery|galeriler, sergi salonları
+generous||cömert
+gentlemen|gentleman|beyefendiler
+geologists|geologist|jeologlar, yer bilimciler
+glove||eldiven
+glowing|glow|kor hâlinde, parlayan
+greedy||açgözlü
+halted|halt|durduruldu
+hastily||aceleyle
+hearth||ocak, şömine
+hesitate||tereddüt etmek
+hilltops|hilltop|tepelerin üstleri
+holes|hole|delikler
+honesty||dürüstlük
+horseback||at sırtı
+hurricanes|hurricane|kasırgalar
+hurriedly||aceleyle
+ignite||tutuşmak, tutuşturmak
+ignited|ignite|tutuştu
+ignorant||habersiz, bilgisiz
+impose||koymak (vergi, kural), dayatmak
+inattention||dikkatsizlik
+indignation||öfke, kızgınlık
+inevitable||kaçınılmaz
+ingredients|ingredient|bileşenler, maddeler
+inserted|insert|sokulmuş, yerleştirilmiş
+institution||kurum
+insulating|insulate|yalıtma
+interruption||kesinti, ara
+invariably||her zaman, değişmez biçimde
+inviting|invite|davet eden
+irritated|irritate|tahriş etti
+jaw||çene
+lake||göl
+lean||eğiklik; eğilmek
+leaning|lean|eğik, eğilen
+liable||yatkın, eğilimli
+library||kütüphane
+limitless||sınırsız
+lottery||piyango
+lump||topak, parça
+magazine||dergi
+manipulate||yönlendirmek, etkilemek
+masons|mason|taş ustaları
+match-making||kibrit yapımı
+matches|match|kibritler
+meals|meal|öğünler
+medal||madalya
+member||üye
+messenger||haberci, ulak
+misfortune||talihsizlik
+misplaced||yersiz
+moment's|moment|bir anlık
+monument||anıt
+myself||kendim
+namely||yani
+newest|new|en yeni
+news||haber
+ninety-eight||doksan sekiz
+north-east||kuzeydoğu
+nourishes|nourish|besler
+nowadays||günümüzde
+nutrient||besin maddesi
+o'clock||saat (tam saatlerde)
+ocean's|ocean|okyanusun
+overcrowding||aşırı kalabalık, sıkışıklık
+overgrazing||aşırı otlatma
+packet||paket
+paying|pay|ödeyen, ödeme
+persuades|persuade|ikna eder
+pesticide||böcek ilacı, tarım ilacı
+pharmacist||eczacı
+possessions|possession|eşyalar, mal varlığı
+possibilities|possibility|olanaklar
+postponing|postpone|erteleyen
+precious||değerli
+president||başkan
+prey||av
+pricing||fiyatlandırma
+profiting|profit|kazanç sağlayan
+prohibited|prohibit|yasakladı
+protects|protect|korur
+provinces|province|iller, taşra
+provision||sağlama
+pumped|pump|pompaladı
+pursue||peşinden gitmek, sürdürmek
+puzzling||kafa karıştırıcı, şaşırtıcı
+reasoned|reason|mantık yürüttü
+recapture||geri alma
+recommenced|recommence|yeniden başladı
+representing|represent|temsil eden
+republic||cumhuriyet
+rescuing|rescue|kurtarma
+resent||içerlemek, gücenmek
+reserving|reserve|ayırma
+responsibilities|responsibility|sorumluluklar
+restriction||kısıtlama
+resumed|resume|yeniden başladı
+retailer||perakendeci
+rides|ride|yolculuklar
+rights|right|haklar
+rotated|rotate|döndürüldü
+sahara||Büyük Sahra
+sahel||Sahel (Sahra'nın güneyindeki kuşak)
+sandpaper||zımpara kâğıdı
+scandal||skandal
+scours|scour|aşındırır, kazır
+scraped|scrape|sürttü, kazıdı
+scraps|scrap|küçük parçalar
+sculptures|sculpture|heykeller
+seat||koltuk
+seller||satıcı
+semi-arid||yarı kurak
+shaken|shake|sallanmış
+shells|shell|kabuklar
+shimmering|shimmer|titrek görünen, parıldayan
+shop's|shop|dükkânın
+shopkeepers|shopkeeper|dükkân sahipleri
+shoulder||omuz
+shovelful||bir kürek dolusu
+shovels|shovel|kürekler
+shutters|shutter|kepenkler, kapaklar
+simplest|simple|en basit
+skins|skin|deriler
+snowstorm||kar fırtınası
+somebody||birisi
+sort||tür
+spectacularly||göz alıcı biçimde
+splints|splint|ince tahta çubuklar
+staffed|staff|personeli olan
+station||istasyon
+stick||çubuk
+stirring|stir|karıştıran
+stonework||taş işçiliği
+storerooms|storeroom|depolar
+storey||kat
+sunk|sink|batmış, çökmüş
+supplement||ek ücret
+supporter||destekçi
+suspected|suspect|şüphelendi
+sustains|sustain|ayakta tutar, yaşatır
+swedish||İsveçli
+synchronised|synchronise|eş zamanlı
+tax||vergi
+telescope||teleskop
+temporary||geçici
+thermometers|thermometer|termometreler
+thieves|thief|hırsızlar
+thirsty||susamış
+thirty-five||otuz beş
+ticket||bilet
+tilt||eğim; eğilmek
+tilted|tilt|eğildi
+tilting|tilt|eğilen
+tinderbox||çakmak kutusu (çakmaktaşı ve kav konan kutu)
+today's|today|bugünün
+tomorrow's|tomorrow|yarının
+toothache||diş ağrısı
+tourist||turist
+trading|trade|alım satım yapan
+transmit||iletmek
+treasures|treasure|hazineler
+tuesday||salı
+twenty-eight||yirmi sekiz
+unacceptable||kabul edilemez
+unattractive||çirkin, çekici olmayan
+undetected||fark edilmemiş
+unfair||adil olmayan
+unfashionable||modası geçmiş
+unfortunately||ne yazık ki
+unheated||ısıtılmayan
+upright||dik
+urgently||acilen
+useless||işe yaramaz
+variation||değişim, farklılık
+vending||otomatla satış (vending machine: satış otomatı)
+wagon||at arabası, yük arabası
+wasting|waste|israf eden
+welcome||hoş karşılanan
+westwards||batıya doğru
+whatsoever||hiçbir şekilde (vurgu)
+winning|win|kazanan
+worst-paid||en düşük ücretli
+coca-cola||Coca-Cola (içecek markası)
+chad||Çad
+lucifers||"Lucifer" adıyla satılan kibritler
+ddt||DDT (bir böcek ilacı)
+nasa||NASA (Amerikan uzay kurumu)
+christian||Hristiyan; erkek adı
