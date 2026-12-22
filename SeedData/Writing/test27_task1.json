@@ -1,0 +1,46 @@
+{
+  "test": {
+    "title": "Writing Test 27",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The diagram below shows how rainwater is collected and used in a house.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "process",
+      "title": "Collecting and using rainwater in a house",
+      "yLabel": "",
+      "categories": [],
+      "series": [],
+      "images": [
+        {
+          "src": "/img/writing/test27_process.svg",
+          "caption": ""
+        }
+      ],
+      "facts": [
+        "1. Rain falls on the roof of the house and flows into a pipe at the side of the house.",
+        "2. The water passes through a filter in the pipe, which removes leaves and dirt.",
+        "3. The clean water is stored in an underground storage tank that holds 5,000 litres.",
+        "4. A pump sends the water up to a small tank under the roof.",
+        "5. The water flows down from the small tank to the toilet, the washing machine and the garden tap.",
+        "If the storage tank is empty, water from the public supply is used instead."
+      ]
+    }
+  },
+  "questionGroups": []
+}

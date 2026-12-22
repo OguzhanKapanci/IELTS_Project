@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 26",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 26",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Michael",
+    "part1": {
+      "topics": [
+        {
+          "name": "Work or studies",
+          "intro": "Let's talk about what you do. Do you work or are you a student?",
+          "questions": [
+            "What do you like most about your work or studies?",
+            "Is there anything that you find difficult about it?",
+            "What would you like to do in the future?"
+          ]
+        },
+        {
+          "name": "Fruit",
+          "intro": "Now let's talk about fruit.",
+          "questions": [
+            "What is your favourite fruit?",
+            "Do you eat more fruit in summer than in winter?",
+            "Do people in your country grow fruit at home?"
+          ]
+        },
+        {
+          "name": "Teachers",
+          "intro": "Let's move on to talk about teachers.",
+          "questions": [
+            "Do you remember one of your first teachers?",
+            "What makes a good teacher, in your opinion?",
+            "Would you like to be a teacher? Why or why not?",
+            "Do you still have contact with any of your old teachers?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a meal that you enjoyed very much.",
+      "points": [
+        "what you ate",
+        "where and when you had this meal",
+        "who you were with"
+      ],
+      "ending": "and explain why you enjoyed this meal so much.",
+      "roundingOff": "Do you often have meals like that?"
+    },
+    "part3": {
+      "theme": "food and society",
+      "questions": [
+        "How often do people in your country eat in restaurants?",
+        "Is it important for families to eat together? Why or why not?",
+        "Why do people enjoy trying food from other countries?",
+        "Has the way people eat in your country changed in recent years?",
+        "Why do so many people throw away food?",
+        "Should schools teach children about healthy eating?",
+        "Should governments put a tax on unhealthy food?",
+        "What do you think people will eat fifty years from now?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

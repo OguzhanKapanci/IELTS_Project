@@ -7808,3 +7808,533 @@ lucifers||"Lucifer" adıyla satılan kibritler
 ddt||DDT (bir böcek ilacı)
 nasa||NASA (Amerikan uzay kurumu)
 christian||Hristiyan; erkek adı
+andrew||
+antonio||
+antony||
+beethoven||
+bellotto||
+bernard||
+bernardo||
+bornemissza||
+cleopatra||
+clyde||
+columbus||
+covent||
+croft||
+dacke||
+dacke's|dacke|
+dawson||
+der||
+douglass||
+dresden||
+dryden||
+ellicott||
+fusa||
+grecian||
+hamburg||
+hh||
+hiller||
+homer||
+ibm||
+ii||
+iii||
+ise||
+jennifer||
+johannesburg||
+jonathan's|jonathan|
+kellar||
+laurer||
+lloyd||
+lloyd's|lloyd|
+lund||
+martine||
+messiah||
+miami||
+miyake||
+newfoundland||
+newton||
+norman||
+notre-dame||
+ohio||
+parker||
+pasqua||
+philadelphia||
+phoebus||
+plutarch||
+postma||
+pueblo||
+queensland||
+rosee||
+ruskin||
+shakespeare||
+spilsbury||
+stave||
+stradivari||
+thomas||
+tolstoy||
+troy||
+uwe||
+vermont||
+waals||
+washington||
+absent-mindedly||dalgınca
+accommodate||yer sağlamak, barındırmak
+accomplish||başarmak
+acquired|acquire|edindi, satın aldı
+acute||keskin, güçlü
+adhere||yapışmak
+adhesives|adhesive|yapıştırıcılar
+adjacent||bitişik
+administration||yönetim
+administrators|administrator|yöneticiler
+admirers|admirer|hayranlar
+admission||giriş (ücreti)
+aesthetic||estetik
+afraid||korkan; üzgün (I am afraid: ne yazık ki)
+afternoon's|afternoon|öğleden sonranın
+aggravate||kötüleştirmek
+agreeable||hoş
+aimlessly||amaçsızca
+alcohol||alkol
+alike||benzer; hem ... hem de
+alphabet||alfabe
+amazed|amaze|şaşırmış
+amusement||eğlence
+anonymous||isimsiz, yazarı bilinmeyen
+antarctica||Antarktika
+apologies|apology|özürler
+apologising|apologise|özür dileyen
+appliance||ev aleti
+applicable||uygulanabilir
+architectural||mimari
+archive||arşiv
+assistants|assistant|yardımcılar
+assisting|assist|yardım eden
+astonishingly||şaşırtıcı derecede
+attend||ilgilenmek (attend to); katılmak
+authentic||özgün, gerçek
+backwards||geriye doğru
+balcony||balkon
+banknote||banknot, kâğıt para
+barcode||barkod
+baroque||barok
+basket||sepet
+bathroom||banyo
+begged|beg|yalvardı
+betray||ihanet etmek
+big||büyük
+blade||bıçak ağzı, testere ağzı
+blurred|blur|bulanık
+boundaries|boundary|sınırlar
+bowl||kâse
+boy||oğlan
+branch||dal
+bulbs|bulb|ampuller
+burns|burn|yakar
+bury||gömmek
+cafes|cafe|kafeler
+cane||kamış (cane toad: dev kara kurbağası)
+carpenters|carpenter|marangozlar
+cartel||kartel
+cashier||kasiyer
+cattle||sığır
+chapter||bölüm
+charter||tüzük, bildirge
+chatterers|chatterer|gevezeler
+cheerfully||neşeyle
+circuit||devre
+classics|classic|klasikler
+clung|cling|tutundu
+coating||kaplama
+codes|code|kodlar
+college||yüksekokul
+colleges|college|yüksekokullar
+comma||virgül
+commit||işlemek (suç, hata)
+communicates|communicate|iletir
+complementary||birbirini tamamlayan
+completing|complete|tamamlama
+confess||itiraf etmek
+consistency||tutarlılık
+conspiracy||komplo
+constituted|constitute|oluşturdu
+consumer||tüketici
+controversies|controversy|tartışmalar
+corresponding|correspond|karşılık gelen
+cows|cow|inekler
+critic||eleştirmen
+cross-dating||çapraz tarihleme
+curves|curve|kıvrımlar
+customary||âdet olan
+darned|darn|yamadı, ördü
+dashes|dash|çizgiler
+dates|date|tarihler
+dealers|dealer|tüccarlar, borsacılar
+debating|debate|tartışan
+debris||döküntü, enkaz parçaları
+deceives|deceive|aldatır
+deception||aldatma
+declare||ilan etmek
+definitely||kesinlikle
+definitive||nihai, kesin
+defy||meydan okumak
+democratic||demokratik
+dendrochronology||ağaç halkalarıyla tarihleme bilimi
+denounced|denounce|kınadı, suçladı
+denser|dense|daha yoğun
+departure||kalkış, ayrılış
+deprive||yoksun bırakmak
+determination||kararlılık
+die-cutting||kalıpla kesim
+differed|differ|farklıydı
+disappointingly||hayal kırıklığı yaratacak biçimde
+discounted|discount|elendi, dikkate alınmadı
+disregarded|disregard|göz ardı edildi
+dissection||teşrih, keserek inceleme
+distinguishable||ayırt edilebilir
+divides|divide|bölünür
+donations|donation|bağışlar
+dots|dot|noktalar
+doubtful||şüpheli
+dream||hayal etmek; rüya
+drill||matkap
+droppings|dropping|hayvan dışkısı
+droughts|drought|kuraklıklar
+drugstores|drugstore|eczane-marketler
+due||beklenen; vadesi gelen
+dung||gübre, hayvan dışkısı
+dusty||tozlu
+dwellers|dweller|içinde yaşayanlar
+eating|eat|yemek yeme
+egyptians|egyptian|Mısırlılar
+elbow||dirsek
+electron||elektron
+electronics||elektronik eşya
+elephant||fil
+eloquently||etkili bir dille
+emigrated|emigrate|göç etmiş
+engraver||oymacı, gravürcü
+entomologist||böcek bilimci
+erased|erase|silinmiş
+erected|erect|dikilmiş, inşa edilmiş
+establishes|establish|belirler
+exaggerate||abartmak
+examining|examine|inceleme
+exceeded|exceed|aştı
+except||hariç
+excess||fazla
+exchanged|exchange|değiş tokuş edilmiş
+exercised|exercise|kullanılmış
+exerted|exert|uygulanan
+expelled|expel|kovulmuş
+experimental||deneysel
+exploitation||sömürü, aşırı kullanım
+faithfully||sadakatle
+february||şubat
+felled|fell|kesilmiş (ağaç)
+fifty-three||elli üç
+fighting|fight|kavga etme
+flatter||pohpohlamak
+flawless||kusursuz
+flies|fly|sinekler
+footnotes|footnote|dipnotlar
+forged|forge|sahte
+fortnight||iki hafta
+founder||kurucu
+founders|founder|kurucular
+frying|fry|kızartma
+fulfilled|fulfil|gerçekleşti, yerine getirdi
+furniture||mobilya
+gazing|gaze|bakan, gözünü diken
+gecko||geko (bir kertenkele)
+gecko's|gecko|gekonun
+geckos|gecko|gekolar
+geneva||Cenevre
+geography||coğrafya
+glamorous||göz alıcı, çekici
+glowed|glow|parladı
+gold||altın
+governess||mürebbiye
+graduate||lisansüstü; mezun
+grams|gram|gram
+grandfather's|grandfather|büyükbabanın
+grandmother||büyükanne
+grandmother's|grandmother|büyükannenin
+grandparents|grandparent|büyükanne ve büyükbabalar
+grassland||otlak
+gravity||yerçekimi
+greet||selamlamak
+grip||tutunma, kavrama
+guarantee||garanti
+gum||sakız
+hairs|hair|tüyler
+hand-cut||elle kesilmiş
+hang||asılı durmak
+headaches|headache|baş ağrıları
+helpless||çaresiz
+hesitation||tereddüt
+hit||vurulmuş, vurmak
+homeland||memleket, vatan
+hook||kanca, askı
+hostile||düşmanca
+hungary||Macaristan
+identity||kimlik
+illustrations|illustration|resimler, çizimler
+immeasurably||ölçülemeyecek kadar
+implied|imply|ima etti
+impressed|impress|etkilenmiş
+impressively||etkileyici biçimde
+improbable||olası olmayan
+indifference||kayıtsızlık
+inhabited|inhabit|oturulan, yaşanan
+injure||yaralamak
+insignificant||önemsiz
+insist||ısrar etmek
+insists|insist|ısrar eder
+integrated|integrate|bütünleşik
+interlock||birbirine geçmek
+interpretations|interpretation|yorumlar
+intervening||aradaki
+intimate||samimi
+intriguing||merak uyandıran
+invent||icat etmek
+irregularities|irregularity|pürüzler
+irreplaceable||yeri doldurulamaz
+jewellery||mücevher, takı
+jigsaw||yapboz; dekupaj testeresi
+jigsaws|jigsaw|yapbozlar
+justified|justify|haklı, gerekçeli
+kangaroos|kangaroo|kangurular
+kintsugi||kırık seramiği altınla onarma sanatı
+labourer||işçi, emekçi
+ladies|lady|hanımlar
+lady||hanım
+lamplight||lamba ışığı
+lane||dar sokak
+laser||lazer
+latest|late|en son
+libraries|library|kütüphaneler
+lizards|lizard|kertenkeleler
+longing||özlem
+love||aşk
+luxuries|luxury|lüks şeyler
+magazines|magazine|dergiler
+magic||sihir
+mahogany||maun
+manual||kılavuz
+mapmaker||haritacı
+marker||işaret
+matched|match|eşleştirilmiş
+meantime||bu arada
+medicines|medicine|ilaçlar
+memorial||anıt
+mend||onarmak
+mentioning|mention|söz etme
+menu||menü
+metals|metal|metaller
+meteorological||meteorolojik
+meticulously||büyük bir titizlikle
+microscopes|microscope|mikroskoplar
+millimetre||milimetre
+minimum||en az, asgari
+molecules|molecule|moleküller
+moonlit||ay ışıklı
+morse||Mors (alfabesi)
+musical||müzikal
+necessity||zorunluluk
+neglecting|neglect|ihmal eden
+newness||yenilik
+noblemen|nobleman|soylular
+non-stick||yapışmaz
+notwithstanding||-e rağmen
+novelist||romancı
+oblige||zorunlu kılmak
+observatory||gözlemevi
+occupying|occupy|işgal eden
+omits|omit|dışarıda bırakır, atlar
+orbit||yörüngede dönmek
+ordering|order|emreden
+organisational||örgütsel
+originality||özgünlük
+outstanding||seçkin, üstün
+pane||pencere camı
+pans|pan|tavalar
+pats|pat|yassı dışkı yığınları
+peacefully||barışçıl biçimde
+peels|peel|soyar, sıyırır
+penetrate||içine girmek
+perfected|perfect|mükemmelleştirdi
+perfection||kusursuzluk
+performances|performance|performanslar, icralar
+personally||kişisel olarak
+petition||dilekçe
+philosophical||felsefi
+philosophy||felsefe
+photocopy||fotokopi
+pianist||piyanist
+pile||yığın
+pine||çam
+plain||sade
+planetarium||planetaryum, gökevi
+poet||şair
+poetry||şiir
+pointing|point|işaret eden
+poison||zehirlemek; zehir
+poles|pole|Polonyalılar
+polite||kibar
+porous||gözenekli
+portuguese||Portekizce
+powerfully||güçlü biçimde
+prefaces|preface|önsözler
+pretend||-miş gibi yapmak
+probable||olası
+proceed||devam etmek, sonra ... yapmak
+proclamation||bildiri, ferman
+program||program
+progressively||giderek
+prohibitively||karşılanamayacak kadar
+proposes|propose|önerir
+protested|protest|itiraz etti
+protests|protest|protestolar
+publishers|publisher|yayıncılar
+purity||saflık
+puzzled|puzzle|şaşırmış
+quarantine||karantina
+radioactive||radyoaktif
+raid||baskın, akın
+readers|reader|okurlar
+reassembled|reassemble|yeniden birleştirilmiş
+receipt||fiş, makbuz
+reconstruct||yeniden inşa etmek
+reconstructed|reconstruct|yeniden inşa etti
+reconstruction||yeniden inşa
+rectangular||dikdörtgen
+remarked|remark|belirtti
+replacements|replacement|yeni ürünler, yedekler
+representatives|representative|temsilciler
+reproduced|reproduce|yeniden üretilmiş
+reproduces|reproduce|aynen aktarır
+reproductions|reproduction|kopyalar
+resides|reside|bulunur
+restaurant||restoran
+retains|retain|elinde tutar
+reunification||yeniden birleşme
+revival||yeniden canlanma
+ring||halka
+robots|robot|robotlar
+rollers|roller|yuvarlayanlar
+rolling|roll|yuvarlayan
+roughness||pürüzlülük
+routinely||düzenli olarak, hep
+rubble||moloz
+ruins|ruin|kalıntılar, harabeler
+sacred||kutsal
+satisfactorily||tatmin edici biçimde
+saudade||(Portekizce) derin özlem
+savannah||savan
+scan||taramak
+scanned|scan|taranmış
+scanner||tarayıcı
+scenes|scene|sahneler
+score||puan
+scratch||çizik
+screwdriver||tornavida
+secrets|secret|sırlar
+seeking|seek|arayan
+seeming|seem|görünme
+sells|sell|satar
+sequences|sequence|diziler
+serviceable||iş görür, kullanışlı
+setae|seta|(biyoloji) sert ince kıllar
+settlement||yerleşim
+settlements|settlement|yerleşimler
+shall||-ecek (resmî)
+shrine||tapınak
+silicone||silikon
+sixty-seven||altmış yedi
+slang||argo
+sleepiness||uykululuk
+slightest|slight|en ufak
+smeared|smear|bulaşmış
+snapped|snap|kırıldı
+sneeze||hapşırık
+sober||ayık
+socks|sock|çoraplar
+sonata||sonat
+souvenir||hediyelik eşya
+spectator||seyirci
+spirit||ruh
+spite||in spite of: -e rağmen
+stall||tezgâh
+statistically||istatistiksel olarak
+steal||çalmak
+sterilised|sterilise|sterilize edilmiş
+stock||hisse senedi; stok
+stores|store|mağazalar
+stories|story|hikâyeler
+storylines|storyline|olay örgüleri
+strips|strip|şeritler
+submit||sunmak
+subscriptions|subscription|üyelik ücretleri
+suction||emme, vakum
+sum||tutar, miktar
+supposes|suppose|varsayar
+tangled|tangle|dolaşmış
+tape||bant
+taverns|tavern|meyhaneler
+tears|tear|gözyaşları
+technician's|technician|teknisyenin
+technologies|technology|teknolojiler
+temporarily||geçici olarak
+terminates|terminate|sona erer
+thermometer||termometre
+thicker|thick|daha kalın
+timbers|timber|keresteler
+tip||uç
+toads|toad|kara kurbağaları
+toaster||ekmek kızartma makinesi
+toe||ayak parmağı
+toes|toe|ayak parmakları
+tormented|torment|rahatsız etti, eziyet etti
+tradesmen|tradesman|esnaf
+traditions|tradition|gelenekler
+tragedy||trajedi
+transforms|transform|dönüştürür
+translator||çevirmen
+translators|translator|çevirmenler
+tricks|trick|oyunlar, hileler
+tunnellers|tunneller|tünel kazanlar
+twenty-nine||yirmi dokuz
+twenty-three||yirmi üç
+ultraviolet||morötesi
+unaided||yardımsız, çıplak (göz)
+uncertainties|uncertainty|belirsizlikler
+uncovered|uncover|ortaya çıkardı
+undamaged||hasarsız
+underneath||altında
+understandably||anlaşılır biçimde
+undisturbed||el değmemiş
+undo||bozmak
+unemployment||işsizlik
+unlimited||sınırsız
+unpredictable||önceden kestirilemez
+unquestioningly||sorgulamadan
+unreadable||okunamaz
+untranslatable||çevrilemez
+vacuum||vakum, boşluk
+vanish||yok olmak
+viking||Viking
+visitor||ziyaretçi
+wandered|wander|dolaştı
+warsaw||Varşova
+wedges|wedge|kamalar
+wednesday||çarşamba
+weighs|weigh|ağırlığında olmak, tartmak
+wiser|wise|daha bilge
+woods|wood|ahşap türleri; ormanlar
+wore|wear|taktı, giydi
+workmen|workman|işçiler
+wound||yara
+marsh||bataklık; bir soyadı
+frost||don, ayaz; bir soyadı
+qr||QR (karekod)

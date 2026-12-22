@@ -1,0 +1,315 @@
+{
+  "test": {
+    "title": "Listening Test 27",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "captain": {
+      "name": "Captain",
+      "voice": "am_michael",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 2,
+    "title": "A day trip to Heron Island",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test27/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear the captain of a ferry talking to passengers who are travelling to an island. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "captain",
+      "text": "Good morning, ladies and gentlemen, and welcome aboard. This is Captain Reed speaking. We'll be leaving in about five minutes, and the crossing to Heron Island takes fifty minutes. While we're getting ready, I'd like to give you some information about your day."
+    },
+    {
+      "s": "captain",
+      "text": "First, the weather. Some of you have been asking me if it's going to be rough. There was a storm out there last night, but it's gone, and the ocean's as flat as a pancake. What we do have this morning is fog. It should disappear by ten, but until then I'll be going a little slower than usual, so we'll probably arrive about fifteen minutes late. Please don't worry about it. We've got plenty of time.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "captain",
+      "text": "If this is your first trip, you may want to know a bit about the island. About two hundred people live there all year round. In the old days, nearly all of them made a living from fishing, and there are still two or three boats that go out. You might think that they all work in tourism now, and a lot of them do help out in the summer. But the biggest employer on the island today is actually the university. It has a research station there, where they study the ocean, and more than half of the residents work for it in one way or another.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "captain",
+      "text": "There aren't any cars on the island, apart from one ambulance and a very old fire truck. Most people rent a bicycle, and you'll see a stand right where we get off. It's fifteen dollars for the day. I'd get one quickly, because they do run out. You can walk everywhere, of course, but it takes about four hours to go all the way around. There used to be horses, which the children loved, but they've retired.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "captain",
+      "text": "Now, the most important thing I'm going to say today. The last boat back is at five thirty. Not five thirty-five. We can't wait for anybody, because of the tide. If you miss it, there's one small hotel, and it's been full since March. So please be at the dock by five fifteen, and if you've got a watch, trust that and not your phone. For some reason, phones on the island often pick up a signal from the other side of the bay, where it's an hour earlier.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "captain",
+      "text": "OK, that's the serious part done. Let me tell you about a few of the places you can see."
+    },
+    {
+      "s": "captain",
+      "text": "The first one's the lighthouse, at the north end. It's the oldest building on the island, and you can climb to the top. There are a hundred and forty steps, and no elevator, so think about it before you start. The view's worth it, but you'll need to buy a ticket. Get it at the store in the village, because there's nobody to sell you one when you arrive.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "s": "captain",
+      "text": "Then there's Long Beach, on the west side. It's beautiful, and I know that some of you have brought your swimsuits. But please be careful. There are very strong currents there, and there's no lifeguard. Every year, we have to rescue somebody. So walk on it, have a picnic on it, but don't go in the water. If you want to swim, Shell Bay is much safer.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "captain",
+      "text": "If you like birds, head for the marsh. You might even see a heron, although I've been coming here for eighteen years, and I could count them on my fingers. There's a wooden path that takes you across the water, and there's a little hut where you can sit and wait. The thing is, they're nesting at the moment, so the path's closed from noon onward. Make that your first stop.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "captain",
+      "text": "The old school is worth a visit. There were once sixty children in it, and today there are seven, and they have a new building. The old one's been turned into a museum. It's tiny, but what makes it special is that the people who show you around all went to school there. My favorite is a lady named Dorothy. She's ninety-one, and she'll tell you exactly what the teacher used to do to her.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "captain",
+      "text": "For lunch, most people go to the Crab Shack, by the harbor. The food's excellent. I should warn you, though, that they don't take cards. The machine broke about three years ago, and I don't think they've tried very hard to fix it. There's no bank on the island, so if you haven't got any cash, talk to me before we get there.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "captain",
+      "text": "And last, there's the glass studio, right behind the church. A couple from Oregon moved here ten years ago, and they make the most beautiful bowls and lamps. They're not cheap, but you don't have to buy anything. What people really enjoy is the chance to try it for themselves. For about twenty dollars, you can blow your own glass ball, and they'll mail it to you when it's cooled down.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "captain",
+      "text": "So, there's plenty to keep you busy. There's hot coffee in the cabin downstairs, and the restrooms are at the back. If you're lucky, we may see some dolphins when the fog clears, and if we do, I'll let you know. Now, please find a seat, and we'll be on our way."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 11,
+          "text": "Why will the ferry arrive late?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "There is fog."
+            },
+            {
+              "key": "B",
+              "text": "There is a storm."
+            },
+            {
+              "key": "C",
+              "text": "It is leaving late."
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Where do most people on the island work?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "in tourism"
+            },
+            {
+              "key": "B",
+              "text": "in the fishing industry"
+            },
+            {
+              "key": "C",
+              "text": "at a research station"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "How does the captain suggest travelling around the island?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "on foot"
+            },
+            {
+              "key": "B",
+              "text": "by bicycle"
+            },
+            {
+              "key": "C",
+              "text": "on a horse"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What does the captain warn passengers about?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "The hotel is expensive."
+            },
+            {
+              "key": "B",
+              "text": "Phones may show the wrong time."
+            },
+            {
+              "key": "C",
+              "text": "The dock is difficult to find."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 15,
+      "endNumber": 20,
+      "instructions": "What does the captain say about each of the following places? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Visitors have to pay in cash."
+        },
+        {
+          "key": "B",
+          "text": "It is dangerous to swim there."
+        },
+        {
+          "key": "C",
+          "text": "It is being repaired at the moment."
+        },
+        {
+          "key": "D",
+          "text": "The guides have personal memories of it."
+        },
+        {
+          "key": "E",
+          "text": "It is a good place to buy cheap presents."
+        },
+        {
+          "key": "F",
+          "text": "Tickets have to be bought somewhere else."
+        },
+        {
+          "key": "G",
+          "text": "Visitors can make something there."
+        },
+        {
+          "key": "H",
+          "text": "It should be visited in the morning."
+        }
+      ],
+      "layout": {
+        "boxTitle": "Information",
+        "title": "Places on Heron Island"
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 15,
+          "text": "the lighthouse",
+          "answer": "F"
+        },
+        {
+          "number": 16,
+          "text": "Long Beach",
+          "answer": "B"
+        },
+        {
+          "number": 17,
+          "text": "the marsh",
+          "answer": "H"
+        },
+        {
+          "number": 18,
+          "text": "the old school",
+          "answer": "D"
+        },
+        {
+          "number": 19,
+          "text": "the Crab Shack",
+          "answer": "A"
+        },
+        {
+          "number": 20,
+          "text": "the glass studio",
+          "answer": "G"
+        }
+      ]
+    }
+  ]
+}

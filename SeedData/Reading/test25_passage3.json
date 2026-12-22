@@ -1,0 +1,267 @@
+{
+  "test": {
+    "title": "Academic Reading Test 25",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "What Gets Lost",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "There is a remark, usually attributed to the American poet Robert Frost, that poetry is what gets lost in translation. It is quoted so frequently that few people stop to ask whether it is true. Most readers accept unquestioningly that a translation is a kind of photocopy, slightly blurred, of something better, and that anybody with sufficient education would naturally prefer to read the original. Translators themselves have contributed to this impression by apologising for their work in prefaces and footnotes for the last two thousand years. I have earned my living as a translator for most of my adult life, and I would like to suggest that the apologies should stop."
+      },
+      {
+        "label": "",
+        "text": "Consider what the alternative would actually be. There are approximately seven thousand languages in the world, and even the most accomplished linguist is unlikely to read more than ten of them with real pleasure. Without translators, practically everybody would be deprived of Homer, Tolstoy or the authors of The Thousand and One Nights, and the literature of our own language would be immeasurably poorer, since writers have constantly borrowed techniques and storylines from foreign predecessors. Shakespeare knew his Plutarch from an English version by Thomas North, who had himself worked from a French translation of the Greek. The result, at two removes from the original, was Antony and Cleopatra. Nobody has ever complained that something was lost."
+      },
+      {
+        "label": "",
+        "text": "The usual objection is that languages do not match, and it is perfectly correct. Portuguese has a celebrated word, saudade, for a particular kind of longing, and articles about 'untranslatable' words appear in the newspapers every few months. Nevertheless, these articles invariably proceed to explain, in a sentence or two, exactly what the untranslatable word means. The genuine difficulties are to be found elsewhere, in places where the casual reader would never look for them. English, for example, has only one word for 'you', whereas French, German and many others must choose between a formal version and an intimate one. When two characters in an English novel fall in love, the French translator has to decide on which page they stop being polite to each other. The author never made that decision, and may never have noticed that it existed."
+      },
+      {
+        "label": "",
+        "text": "It is choices of this kind, thousands of them in every book, that make translation an art rather than a mechanical procedure. A translator who reproduces every word faithfully will frequently betray the whole. A joke that has to be explained is no longer a joke, and a character who speaks the slang of 1920s Berlin cannot simply be given the slang of 1920s Chicago without seeming to have moved there. Two equally experienced translators will solve such problems in completely different ways, which is why the classics are translated repeatedly. This is sometimes interpreted as evidence of failure, as though a definitive version ought to have been achieved by now. We do not say the same of musicians. Nobody supposes that one outstanding recording of a Beethoven sonata has made all future performances unnecessary."
+      },
+      {
+        "label": "",
+        "text": "The comparison with music seems to me particularly helpful, because it demonstrates what kind of originality is involved. A pianist does not invent the notes, but we recognise an outstanding performance as an independent achievement, and we expect to find the performer's name on the cover. Translators have been less fortunate. Reviewers routinely praise the elegant style of a foreign novelist without mentioning that every word they are praising was selected by somebody else. In 2021 the translator Jennifer Croft announced that she would no longer accept work unless her name appeared on the front of the book, and a number of international publishers have subsequently reconsidered their policy. It is a small matter, perhaps, but readers cannot value a skill if they are never told that it has been exercised."
+      },
+      {
+        "label": "",
+        "text": "It may be objected that all this is about to become irrelevant. Computer translation has improved astonishingly in the past decade, and for an instruction manual or a restaurant menu it is now entirely adequate. I use it myself, and I have no wish to join those colleagues who pretend that it is useless. What it provides, however, is the statistically most probable sentence, and literature consists predominantly of improbable ones. A program that has examined billions of examples will always be inclined to choose what is usually said. A good writer, and therefore a good translator, is searching for what has not been said before. I do not claim that a machine could never do this. I merely observe that nobody appears to be asking for one that does."
+      },
+      {
+        "label": "",
+        "text": "Something is certainly lost in translation. Something is also lost whenever a book is read by a person of a different age, class or century from its author, which is to say nearly always. Reading is itself a form of translation, and no two readers finish with the same book. What the translator adds to this process is a second mind, one that has lived with the text for months and has weighed every comma. That is not a barrier between the reader and the original. If the translator has done the job properly, it is the closest reading that the book will ever receive."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "What does the writer say about translators in the first paragraph?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "They usually prefer to read books in the original language."
+            },
+            {
+              "key": "B",
+              "text": "They have encouraged people to have a low opinion of translation."
+            },
+            {
+              "key": "C",
+              "text": "They are better at translating poetry than people think."
+            },
+            {
+              "key": "D",
+              "text": "They do not have sufficient time to do their work well."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "The writer mentions Shakespeare in order to show that",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "he was able to read several languages."
+            },
+            {
+              "key": "B",
+              "text": "English plays are difficult to translate."
+            },
+            {
+              "key": "C",
+              "text": "early translations contained many mistakes."
+            },
+            {
+              "key": "D",
+              "text": "translations can lead to great new works."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "What is the writer's opinion of articles about 'untranslatable' words?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "They prove the opposite of what they claim."
+            },
+            {
+              "key": "B",
+              "text": "They help translators to do their job."
+            },
+            {
+              "key": "C",
+              "text": "They should be written by experts."
+            },
+            {
+              "key": "D",
+              "text": "They contain inaccurate information."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What point does the writer make about the word 'you'?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is the most difficult word for French students of English."
+            },
+            {
+              "key": "B",
+              "text": "It is used too often in English novels."
+            },
+            {
+              "key": "C",
+              "text": "It can force a translator to make a decision that the author did not."
+            },
+            {
+              "key": "D",
+              "text": "It shows that English is less polite than other languages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 31,
+      "endNumber": 35,
+      "instructions": "Complete the summary using the list of words, A–I, below. Write the correct letter, A–I.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "performers"
+        },
+        {
+          "key": "B",
+          "text": "reviewers"
+        },
+        {
+          "key": "C",
+          "text": "explanation"
+        },
+        {
+          "key": "D",
+          "text": "education"
+        },
+        {
+          "key": "E",
+          "text": "recognition"
+        },
+        {
+          "key": "F",
+          "text": "overall effect"
+        },
+        {
+          "key": "G",
+          "text": "original language"
+        },
+        {
+          "key": "H",
+          "text": "failure"
+        },
+        {
+          "key": "I",
+          "text": "success"
+        }
+      ],
+      "layout": {
+        "boxTitle": "List of Words",
+        "title": "The art of translation"
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 31,
+          "text": "The writer argues that translation is an art. If translators simply copy each word, they may damage the ________ of the work.",
+          "answer": "F"
+        },
+        {
+          "number": 32,
+          "text": "For example, humour does not survive if it needs an ________.",
+          "answer": "C"
+        },
+        {
+          "number": 33,
+          "text": "The fact that famous books are translated many times is not a sign of ________.",
+          "answer": "H"
+        },
+        {
+          "number": 34,
+          "text": "In this respect, translators are similar to ________, who also present the work of others in their own way.",
+          "answer": "A"
+        },
+        {
+          "number": 35,
+          "text": "However, translators do not receive the same ________.",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "Publishers should pay translators more than they do at present.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 37,
+          "text": "Computer translation is good enough for some kinds of text.",
+          "answer": "YES"
+        },
+        {
+          "number": 38,
+          "text": "The writer refuses to use computer translation.",
+          "answer": "NO"
+        },
+        {
+          "number": 39,
+          "text": "Computers tend to produce sentences that are ordinary.",
+          "answer": "YES"
+        },
+        {
+          "number": 40,
+          "text": "Readers who share the author's language understand a book in exactly the same way as each other.",
+          "answer": "NO"
+        }
+      ]
+    }
+  ]
+}

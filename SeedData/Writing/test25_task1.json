@@ -1,0 +1,59 @@
+{
+  "test": {
+    "title": "Writing Test 25",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The pie charts below show the main reasons why people in two age groups used the internet in one country in 2023.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "pie",
+      "title": "Main reason for using the internet, by age group, 2023",
+      "yLabel": "% of people",
+      "categories": [
+        "Watching videos",
+        "Messaging",
+        "Shopping",
+        "News",
+        "Study or work"
+      ],
+      "series": [
+        {
+          "name": "Aged 16–24",
+          "values": [
+            38,
+            27,
+            8,
+            5,
+            22
+          ]
+        },
+        {
+          "name": "Aged 55 and over",
+          "values": [
+            12,
+            24,
+            19,
+            34,
+            11
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

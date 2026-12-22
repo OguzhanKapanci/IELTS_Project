@@ -20,6 +20,8 @@ Bir repliği değiştirirsen sadece o replik yeniden üretilir.
 """
 import hashlib
 import json
+import math
+import re
 import sys
 from pathlib import Path
 
@@ -36,6 +38,14 @@ SAMPLE_RATE = 24000
 GAP_SAME_SPEAKER = 0.6   # aynı kişi yeni paragrafa geçerken
 GAP_TURN = 0.45          # konuşmacı değişirken
 DEFAULT_SPEED = 1.0
+
+# Bazı sesler uzun paragrafı aceleyle okuyor. Bu hızı (karakter/saniye) geçen replik
+# cümle sınırlarından bölünüp parça parça okunur; hâlâ hızlıysa parça yavaşlatılır.
+MAX_RATE = 21.0
+TARGET_RATE = 19.0
+MIN_CHECK_LENGTH = 120   # daha kısa repliklerde ölçüm yanıltıcı
+PIECE_LENGTH = 250
+GAP_PIECE = 0.35
 
 _kokoro = None
 
@@ -67,6 +77,39 @@ def speak(text: str, voice: str, lang: str, speed: float) -> np.ndarray:
     CACHE.mkdir(parents=True, exist_ok=True)
     np.save(path, samples)
     return samples
+
+
+def rate(text: str, samples: np.ndarray) -> float:
+    return len(text) / (len(samples) / SAMPLE_RATE)
+
+
+def split_text(text: str) -> list[str]:
+    """Metni cümle sınırlarından, birbirine yakın uzunlukta parçalara böler."""
+    count = math.ceil(len(text) / PIECE_LENGTH)
+    target = len(text) / count
+    pieces = [""]
+    for sentence in re.split(r"(?<=[.?!])\s+(?=[A-Z])", text):
+        if pieces[-1] and len(pieces) < count and len(pieces[-1]) + len(sentence) / 2 > target:
+            pieces.append("")
+        pieces[-1] = (pieces[-1] + " " + sentence).strip()
+    return pieces
+
+
+def speak_steady(text: str, voice: str, lang: str, speed: float) -> np.ndarray:
+    """Repliği okur; çok hızlı çıktıysa bölerek ve gerekirse yavaşlatarak yeniden okur."""
+    samples = speak(text, voice, lang, speed)
+    if len(text) <= MIN_CHECK_LENGTH or rate(text, samples) <= MAX_RATE:
+        return samples
+
+    parts = []
+    for piece in split_text(text):
+        part = speak(piece, voice, lang, speed)
+        if rate(piece, part) > TARGET_RATE + 1:
+            part = speak(piece, voice, lang, round(speed * TARGET_RATE / rate(piece, part), 2))
+        if parts:
+            parts.append(silence(GAP_PIECE))
+        parts.append(part)
+    return np.concatenate(parts)
 
 
 def silence(seconds: float) -> np.ndarray:
@@ -114,7 +157,7 @@ def build(file: Path) -> float:
             parts.append(silence(GAP_SAME_SPEAKER if prev_speaker == speaker_id else GAP_TURN))
 
         key_exists = (CACHE / (cache_key(text, spk["voice"], spk["lang"], speed) + ".npy")).exists()
-        parts.append(speak(text, spk["voice"], spk["lang"], speed))
+        parts.append(speak_steady(text, spk["voice"], spk["lang"], speed))
         cached += key_exists
         generated += not key_exists
         prev_speaker = speaker_id

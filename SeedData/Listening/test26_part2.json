@@ -1,0 +1,349 @@
+{
+  "test": {
+    "title": "Listening Test 26",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "leader": {
+      "name": "Leader",
+      "voice": "af_heart",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 2,
+    "title": "A night at the science museum",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test26/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a member of staff at a science museum talking to parents and children who are going to spend the night there. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "leader",
+      "text": "Good evening, everyone, and welcome to Museum Night! My name's Natalie, and I'll be looking after you until breakfast. I can see that some of you have brought your teddy bears, which is an excellent idea. Before the fun starts, I just need to go over a few things."
+    },
+    {
+      "s": "leader",
+      "text": "First of all, a bit of history. We've been doing this for twelve years now. It started when the lights went out during a storm, and a school group from out of town got stuck here. The teachers told the children that it was all part of the plan. They slept under the dinosaur, and the next day we had about fifty phone calls from parents, asking when they could do it too. So that's how it began, completely by accident.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "leader",
+      "text": "There are eighty of you tonight, which is the most we've ever had. We usually stop at sixty. The reason is that the new space gallery opened last month, so there's now a lot more room for people to sleep. We haven't got any extra staff, though, so please be patient with us.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "leader",
+      "text": "Now, sleeping bags. I know everyone wants to be next to the dinosaur, and it's first come, first served, so there may be some running in a minute. But I'll let you into a secret. It's cold down there, because of the big glass doors. The warmest place is upstairs, in the ocean room, and there's a lovely blue light in there that stays on all night. If I were you, that's where I'd go.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "leader",
+      "text": "And parents, a word about phones. We're not going to take them away from anyone. You're free to use them, and take as many pictures as you like. We'd just ask you not to charge them in the galleries, because some of the exhibits are plugged into the same sockets. Last year, somebody unplugged a volcano. You can charge them at the front desk, and we'll keep an eye on them.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "s": "leader",
+      "text": "Oh, and one more thing before I forget. The dinosaur does make a noise. It's a recording, and it's supposed to stop at closing time, but every now and then it goes off in the middle of the night. If you hear a roar at three in the morning, please don't scream. It'll only wake up the people who managed to sleep through it. We've had three different engineers look at that machine, and not one of them can tell us why it happens. Personally, I think he's just lonely."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "leader",
+      "text": "OK, so what's happening tonight? There are lots of things going on, and you won't have time for all of them, so let me tell you a bit more."
+    },
+    {
+      "s": "leader",
+      "text": "At seven thirty, there are the workshops. You choose one, and it lasts for an hour. There were five on the program that we sent you, but there've been some changes. The robot workshop is full, I'm afraid. It filled up in about ten minutes. The one on fossils was going to be run by Dr. Patel, but she's got the flu, so we've had to cancel that. You can still make a rocket out of a plastic bottle, and we'll be launching those in the parking lot. The kitchen chemistry one has been moved to next month. But there are plenty of places left in the workshop on codes, where you'll learn how to write a secret message. So it's rockets or codes.",
+      "q": [
+        15,
+        16
+      ]
+    },
+    {
+      "s": "leader",
+      "text": "Then, at nine o'clock, it's the flashlight tour. That's always the highlight of the evening. We turn off all the lights, and one of the guides takes you around the building. People often ask me if it's scary. Well, not very. Nobody's going to jump out at you. There are two things that you need to remember. You have to wear shoes, because the floor in the old part of the building is quite rough. Socks aren't enough. And every child has to be with an adult. You don't have to stay in the same group as your friends, and you don't need to bring your own flashlight, because we've got one for everybody. Oh, and it's fine to ask questions. In fact, please do.",
+      "q": [
+        17,
+        18
+      ]
+    },
+    {
+      "s": "leader",
+      "text": "After that, it's hot chocolate, and then bed. Lights out at eleven. In the morning, breakfast is at seven, in the café. The museum doesn't open to the public until ten, so you'll have the place to yourselves for a while. We've got two special things for you. The first is that you can go up on the roof. Normally it's closed to visitors, but the view's fantastic, and on a clear day you can see the mountains. The second is the planetarium. The film usually costs six dollars, but you'll get to see it free. The gift shop won't be open until ten, I'm sorry to say, and there isn't time for a second tour. You can't feed the snakes, either, although somebody always asks.",
+      "q": [
+        19,
+        20
+      ]
+    },
+    {
+      "s": "leader",
+      "text": "So, that's the plan. The restrooms are next to the elevator, and there'll be a light on there all night. If you need anything at all, there'll be somebody at the front desk, and that'll probably be me, drinking a lot of coffee. Does everyone have a wristband? Great. Then you can go and choose your spot. Walk, please, don't run. Oh, well. Never mind."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 11,
+          "text": "How did the museum's overnight events begin?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "A teacher suggested the idea."
+            },
+            {
+              "key": "B",
+              "text": "Parents asked for them."
+            },
+            {
+              "key": "C",
+              "text": "A group was unable to leave because of a storm."
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Why are more people than usual able to stay tonight?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "The museum has a new gallery."
+            },
+            {
+              "key": "B",
+              "text": "The museum has employed more staff."
+            },
+            {
+              "key": "C",
+              "text": "Fewer school groups are visiting."
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Where does the speaker recommend sleeping?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "beside the dinosaur"
+            },
+            {
+              "key": "B",
+              "text": "in the ocean room"
+            },
+            {
+              "key": "C",
+              "text": "near the glass doors"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What does the speaker say about phones?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "They must be left at the front desk."
+            },
+            {
+              "key": "B",
+              "text": "They should not be charged in the galleries."
+            },
+            {
+              "key": "C",
+              "text": "They cannot be used to take photographs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 15,
+      "endNumber": 16,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "robots"
+        },
+        {
+          "key": "B",
+          "text": "rockets"
+        },
+        {
+          "key": "C",
+          "text": "fossils"
+        },
+        {
+          "key": "D",
+          "text": "kitchen chemistry"
+        },
+        {
+          "key": "E",
+          "text": "codes"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 15,
+          "text": "Which TWO workshops can people still join tonight?",
+          "answer": "B"
+        },
+        {
+          "number": 16,
+          "text": "Which TWO workshops can people still join tonight?",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 17,
+      "endNumber": 18,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "wearing shoes"
+        },
+        {
+          "key": "B",
+          "text": "bringing a flashlight"
+        },
+        {
+          "key": "C",
+          "text": "keeping silent"
+        },
+        {
+          "key": "D",
+          "text": "having an adult with each child"
+        },
+        {
+          "key": "E",
+          "text": "staying in the same group as friends"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 17,
+          "text": "Which TWO things are necessary for the flashlight tour?",
+          "answer": "A"
+        },
+        {
+          "number": 18,
+          "text": "Which TWO things are necessary for the flashlight tour?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 19,
+      "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "feed the snakes"
+        },
+        {
+          "key": "B",
+          "text": "go to the gift shop before it opens"
+        },
+        {
+          "key": "C",
+          "text": "go up on the roof"
+        },
+        {
+          "key": "D",
+          "text": "watch a film without paying"
+        },
+        {
+          "key": "E",
+          "text": "take another tour"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 19,
+          "text": "Which TWO things can the visitors do in the morning?",
+          "answer": "C"
+        },
+        {
+          "number": 20,
+          "text": "Which TWO things can the visitors do in the morning?",
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}

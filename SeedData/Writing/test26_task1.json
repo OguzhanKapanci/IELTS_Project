@@ -1,0 +1,69 @@
+{
+  "test": {
+    "title": "Writing Test 26",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The table below shows the number of people who used five sports facilities in a town each week in 2012, 2017 and 2022.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "table",
+      "title": "Weekly users of five sports facilities",
+      "yLabel": "Number of users per week",
+      "categories": [
+        "Swimming pool",
+        "Gym",
+        "Tennis courts",
+        "Running track",
+        "Climbing wall"
+      ],
+      "series": [
+        {
+          "name": "2012",
+          "values": [
+            1850,
+            920,
+            640,
+            310,
+            90
+          ]
+        },
+        {
+          "name": "2017",
+          "values": [
+            1720,
+            1480,
+            520,
+            390,
+            260
+          ]
+        },
+        {
+          "name": "2022",
+          "values": [
+            1430,
+            2150,
+            350,
+            480,
+            610
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

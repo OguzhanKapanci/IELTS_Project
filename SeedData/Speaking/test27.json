@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 27",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 27",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Rachel",
+    "part1": {
+      "topics": [
+        {
+          "name": "Where you live",
+          "intro": "Let's talk about where you live. Do you live in a town or in the countryside?",
+          "questions": [
+            "What do you like about the area where you live?",
+            "Is it easy to get around there?",
+            "Is there anything that your area needs? What is it?"
+          ]
+        },
+        {
+          "name": "Jewellery",
+          "intro": "Now let's talk about jewellery.",
+          "questions": [
+            "Do you like wearing jewellery? Why or why not?",
+            "Have you ever given someone jewellery as a present?",
+            "Is jewellery important in your country's traditions?"
+          ]
+        },
+        {
+          "name": "Boats",
+          "intro": "Let's move on to talk about boats.",
+          "questions": [
+            "Have you ever been on a boat?",
+            "Do people in your country often travel by boat?",
+            "Would you like to go on a long trip by sea? Why or why not?",
+            "Would you like to learn to sail?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a subject that you enjoyed studying at school.",
+      "points": [
+        "what the subject was",
+        "who taught it",
+        "what you did in the lessons"
+      ],
+      "ending": "and explain why you enjoyed studying this subject.",
+      "roundingOff": "Do you still use what you learned?"
+    },
+    "part3": {
+      "theme": "education",
+      "questions": [
+        "Which subjects are the most important for children to learn today?",
+        "Should students be allowed to choose all of their own subjects?",
+        "What are the advantages of learning in a classroom with other people?",
+        "Do you think art and music are as important as mathematics?",
+        "How has technology changed the way that students learn?",
+        "Why do some adults decide to go back to studying?",
+        "Should university education be free for everyone?",
+        "Will students still need teachers in the future?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

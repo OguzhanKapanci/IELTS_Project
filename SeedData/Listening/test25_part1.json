@@ -1,0 +1,403 @@
+{
+  "test": {
+    "title": "Listening Test 25",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "tina": {
+      "name": "Tina",
+      "voice": "af_bella",
+      "lang": "en-us"
+    },
+    "mark": {
+      "name": "Mark",
+      "voice": "am_michael",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 1,
+    "title": "Asking about guitar lessons",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test25/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a man phoning a music school to ask about guitar lessons for his daughter. First, you have some time to look at questions 1 to 6."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 6."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "tina",
+      "text": "Good afternoon, Bluebird Music School. This is Tina."
+    },
+    {
+      "s": "mark",
+      "text": "Hi, Tina. My name's Mark. I'm calling about guitar lessons. They aren't for me, I'm afraid. I gave up years ago. They're for my daughter."
+    },
+    {
+      "s": "tina",
+      "text": "How lovely. Has she played before, or would she be starting from the beginning?"
+    },
+    {
+      "s": "mark",
+      "text": "She's been teaching herself from videos for about six months. She knows a few chords, but I think she's picking up some bad habits."
+    },
+    {
+      "s": "tina",
+      "text": "That happens a lot. And how old is she?",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "She's eleven. Well, she'll be twelve in March, but right now she's eleven.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "tina",
+      "text": "Great, that's a good age. We've got a lot of kids in that group. Can I take her name?"
+    },
+    {
+      "s": "mark",
+      "text": "Yes, it's Sophie. Sophie Lindgren. That's L-I-N-D-G-R-E-N.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "tina",
+      "text": "L-I-N-D-G-R-E-N. Thank you. So, there are two choices. She could join a group, or she could have private lessons. The groups are small, never more than five students, and they last an hour. A private lesson is only thirty minutes, but of course she'd have the teacher all to herself.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "I think she'd be a bit lonely on her own. She's quite sociable. What's the difference in price?"
+    },
+    {
+      "s": "tina",
+      "text": "A private lesson is thirty-five dollars, and the group is eighteen. You'd pay for a whole month at a time.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "Eighteen dollars a lesson. OK, let's go for the group, then. I could manage that. Which days are they on?",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "tina",
+      "text": "We've got two beginner groups for that age. One's on Monday at four, but that's full at the moment, and there's a waiting list. The other one's on Friday at five.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "Friday would be fine. She has swimming on Mondays anyway. And does she need to bring her own guitar?",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "tina",
+      "text": "For the first month, you can borrow one of ours, so there's no need to rush out and buy one. After that, most people prefer to have their own."
+    },
+    {
+      "s": "mark",
+      "text": "She's got one, actually. It belonged to my brother. It's a bit big for her, but she loves it."
+    },
+    {
+      "s": "tina",
+      "text": "Then bring it along, and the teacher will take a look. What I would ask you to buy is a tuner. It's a little thing that clips onto the end of the guitar, and it tells you if the strings are right. They're about ten dollars. The book's included in the price, so you don't have to worry about that.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "A tuner. OK, I'll pick one up this weekend. And who would the teacher be?",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "tina",
+      "text": "That group's taught by Daniel. He plays in a jazz band in the evenings, and the kids adore him. He used to be a nurse, believe it or not, so he's very patient.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "A jazz musician! She'll like that. Her grandfather was crazy about jazz.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 7 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "mark",
+      "text": "Is there anything else I should know before we start?"
+    },
+    {
+      "s": "tina",
+      "text": "Well, there's the practice. People often ask how much is enough. It's much better to do a little every day than to do two hours on Sunday. For her age, we suggest fifteen minutes a day.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "Only fifteen minutes? That's less than I expected. She'll be happy about that.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "tina",
+      "text": "You'd be amazed how much difference it makes. And there's a concert twice a year, one in the winter and one at the beginning of the summer. Nobody has to take part, but nearly everyone does."
+    },
+    {
+      "s": "mark",
+      "text": "Oh, she'd be terrified. But I'm sure she'd want to do it. Do you hold those at the school?"
+    },
+    {
+      "s": "tina",
+      "text": "We used to, but we've run out of space. There are just too many proud grandparents. So now we use the church across the street. It holds about two hundred people, and it sounds wonderful in there.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "In the church. That'll be nice. And what happens if she's sick and has to miss a lesson?",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "tina",
+      "text": "Just let us know by noon on the same day, and she can come to a different group that week instead. We can't give you your money back, I'm afraid, but at least she won't miss anything. The best way to tell us is by email, because the phone's often busy.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "Email. Right, I'll remember that. And what about parking? I've driven past your building, and there never seems to be anywhere to stop.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "tina",
+      "text": "I know, it's a problem. The street in front is only for residents. Don't park there, or you'll get a ticket. But if you go around the corner, you can use the parking lot behind the bank. It closes at five, so the lot's nearly always empty by then.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "mark",
+      "text": "Behind the bank. Oh, I know where you mean. That's great.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "tina",
+      "text": "So, would you like me to put Sophie's name down for next week?"
+    },
+    {
+      "s": "mark",
+      "text": "Yes, please. Oh, one more thing. Can I stay and watch, or do I have to wait outside?"
+    },
+    {
+      "s": "tina",
+      "text": "You're welcome to stay for the first one. After that, we've found that the kids do better without their parents in the room. There's a comfortable waiting area with free coffee, and a lot of the parents get some work done there."
+    },
+    {
+      "s": "mark",
+      "text": "That sounds perfect. Free coffee and an hour of peace. Maybe I should have brought her sooner."
+    },
+    {
+      "s": "tina",
+      "text": "That's what they all say! OK, Mark, I'll send you a form to fill out. It's only one page long. And we'll look forward to meeting Sophie."
+    },
+    {
+      "s": "mark",
+      "text": "Thanks so much, Tina. See you next week."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 10,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Bluebird Music School: guitar lessons",
+        "lines": [
+          {
+            "h": "Student and lessons"
+          },
+          {
+            "q": 1
+          },
+          {
+            "q": 2
+          },
+          {
+            "q": 3
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "q": 6
+          },
+          {
+            "h": "Other information"
+          },
+          {
+            "q": 7
+          },
+          {
+            "q": 8
+          },
+          {
+            "q": 9
+          },
+          {
+            "q": 10
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Age of student: ________",
+          "answer": "11",
+          "acceptedAnswers": [
+            "11",
+            "eleven"
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Name: Sophie ________",
+          "answer": "Lindgren"
+        },
+        {
+          "number": 3,
+          "text": "Price of a group lesson: $________",
+          "answer": "18",
+          "acceptedAnswers": [
+            "18",
+            "eighteen"
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Day of lesson: ________",
+          "answer": "Friday",
+          "acceptedAnswers": [
+            "Friday",
+            "Fridays"
+          ]
+        },
+        {
+          "number": 5,
+          "text": "The student needs to buy a ________",
+          "answer": "tuner"
+        },
+        {
+          "number": 6,
+          "text": "Daniel, the teacher, plays in a ________ band",
+          "answer": "jazz"
+        },
+        {
+          "number": 7,
+          "text": "Practice: ________ minutes every day",
+          "answer": "15",
+          "acceptedAnswers": [
+            "15",
+            "fifteen"
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Concerts take place in a ________",
+          "answer": "church"
+        },
+        {
+          "number": 9,
+          "text": "Best way to tell the school about an absence: by ________",
+          "answer": "email",
+          "acceptedAnswers": [
+            "email",
+            "e-mail"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Parking is available behind the ________",
+          "answer": "bank"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "test": {
+    "title": "Listening Test 25",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lecturer": {
+      "name": "Lecturer",
+      "voice": "af_heart",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: the history of popcorn",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test25/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear part of a lecture about the history of popcorn. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lecturer",
+      "text": "Good morning, everyone. We've been looking at foods that changed the way Americans live, and today's is one that you've probably never thought about very seriously. In fact, you've probably only ever eaten it in the dark. I'm talking about popcorn."
+    },
+    {
+      "s": "lecturer",
+      "text": "Let's begin with the science, because it really is a remarkable thing. There are several kinds of corn, and only one of them pops properly. Inside each kernel, there's a tiny amount of water, surrounded by starch. And on the outside, there's a very hard shell. When you heat it, the water turns to steam. The shell is so strong that the steam can't get out, and the pressure builds up and up. At about a hundred and eighty degrees Celsius, the shell finally breaks, and the starch bursts out and cools down into that white foam. If the shell has even a tiny crack in it, the steam escapes, and nothing happens. That's why there are always a few left at the bottom of the bowl.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "By the way, nobody can predict exactly which shape you'll get, but the people in the business recognize two main ones. There's the butterfly, which has a lot of little wings, and that's what you get at the movies, because it's light and it fills up the container. And there's the mushroom, which is round and much tougher. That's the one they use when it has to be covered with caramel, because it doesn't fall apart when you stir it."
+    },
+    {
+      "s": "lecturer",
+      "text": "Now, people have been enjoying this for a very long time. Archaeologists have found popcorn in South America that's well over five thousand years old. The most famous discovery in the United States was made in the nineteen forties, in New Mexico. Two students were digging in a cave there, and they found small pieces of popped corn that were thousands of years old. How did people make it, without a pan? They probably heated sand in a fire, and then mixed the kernels into it.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "It wasn't only a food, either. When the Spanish arrived in Mexico in the sixteenth century, they saw Aztec dancers wearing popcorn around their heads, like flowers. It was used to make necklaces as well, and it was offered to the gods who protected fishermen.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Let's jump forward to the eighteen eighties, and a man named Charles Cretors, who had a candy store in Chicago. He'd bought a machine for roasting peanuts, but he wasn't happy with it, so he built a better one. Then he realized that he could use it to make popcorn too. His machine was driven by steam, and it had wheels, so it could be taken wherever people were. Suddenly there was popcorn at every circus, every fair, and every baseball game.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "But there was one place where you couldn't find it, and that was the movie theater. That might surprise you. In the nineteen twenties, theater owners were trying to attract wealthy customers. They'd put in beautiful carpets, and they didn't want anybody dropping food all over them. And remember, these were silent movies. You had to read the words on the screen, and nobody wanted to listen to the person behind them chewing.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So what changed? Well, first of all, sound arrived, in nineteen twenty-seven. And two years later came the Depression. People had very little money, but a movie was cheap, and so was a bag of popcorn. It cost about five cents. At first, it was sold on the street outside, and some theaters actually put up signs asking people to leave it with their coats. But then the owners did the math. The theaters that sold popcorn made a profit, and many of those that refused to went out of business.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The Second World War gave it another push. Sugar was sent overseas to the troops, so there was hardly any candy in the stores. But there was plenty of corn, and there was plenty of salt. During the war years, Americans ate three times as much popcorn as they had before.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "After that, things got more difficult. In the nineteen fifties, people started staying home in the evening, because they'd bought a television. Fewer people went to the movies, and sales of popcorn fell. The industry had to persuade people to make it in their own kitchens, and that wasn't easy. It was messy, and it was very easy to burn.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "What saved it was the microwave oven. That's quite fitting, really, because popcorn was one of the very first foods to be cooked with microwaves. Percy Spencer, the engineer who discovered that they could heat food, tried it with corn in nineteen forty-five, and it flew all over his laboratory. But it wasn't until the nineteen eighties that microwave popcorn went on sale in ordinary stores. The clever part was the bag. It has a special layer inside that gets much hotter than the rest.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "And today? Well, popcorn is still what keeps movie theaters alive. Most of the money that you pay for your ticket goes to the film company. The theater makes its living from the snacks. Popcorn costs almost nothing to produce, and they can sell it for eight or nine dollars. And here's a trick that a lot of theaters use. They pop it right there in the lobby, because nothing sells popcorn better than the smell. You weren't hungry when you walked in, and now you're standing in line.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "All right, let's stop there for a few minutes. When we come back, we'll look at another snack with a surprising past, and that's the potato chip."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. You now have thirty seconds to check your answers to Part 4."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "The history of popcorn",
+        "lines": [
+          {
+            "h": "How it works"
+          },
+          {
+            "q": 31
+          },
+          {
+            "h": "Early history"
+          },
+          {
+            "q": 32
+          },
+          {
+            "q": 33
+          },
+          {
+            "h": "The 19th and 20th centuries"
+          },
+          {
+            "q": 34
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "q": 37
+          },
+          {
+            "q": 38
+          },
+          {
+            "q": 39
+          },
+          {
+            "h": "Popcorn today"
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "A kernel will not pop if its ________ is damaged",
+          "answer": "shell"
+        },
+        {
+          "number": 32,
+          "text": "Very old popcorn was discovered in a ________ in New Mexico",
+          "answer": "cave"
+        },
+        {
+          "number": 33,
+          "text": "Aztec ________ wore popcorn on their heads",
+          "answer": "dancers",
+          "acceptedAnswers": [
+            "dancers",
+            "dancer"
+          ]
+        },
+        {
+          "number": 34,
+          "text": "The machine built by Charles Cretors was powered by ________",
+          "answer": "steam"
+        },
+        {
+          "number": 35,
+          "text": "1920s: theater owners were worried about damage to their ________",
+          "answer": "carpets",
+          "acceptedAnswers": [
+            "carpets",
+            "carpet"
+          ]
+        },
+        {
+          "number": 36,
+          "text": "Some theaters asked customers to leave popcorn with their ________",
+          "answer": "coats",
+          "acceptedAnswers": [
+            "coats",
+            "coat"
+          ]
+        },
+        {
+          "number": 37,
+          "text": "War years: popcorn became popular because there was a shortage of ________ for making candy",
+          "answer": "sugar"
+        },
+        {
+          "number": 38,
+          "text": "1950s: sales fell because many people had bought a ________",
+          "answer": "television",
+          "acceptedAnswers": [
+            "television",
+            "TV"
+          ]
+        },
+        {
+          "number": 39,
+          "text": "1980s: microwave popcorn was sold in a special ________",
+          "answer": "bag",
+          "acceptedAnswers": [
+            "bag",
+            "bags"
+          ]
+        },
+        {
+          "number": 40,
+          "text": "Theaters make popcorn in the lobby because the ________ attracts customers",
+          "answer": "smell"
+        }
+      ]
+    }
+  ]
+}

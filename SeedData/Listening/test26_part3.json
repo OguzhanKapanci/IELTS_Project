@@ -1,0 +1,425 @@
+{
+  "test": {
+    "title": "Listening Test 26",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "kate": {
+      "name": "Kate",
+      "voice": "af_bella",
+      "lang": "en-us"
+    },
+    "adam": {
+      "name": "Adam",
+      "voice": "am_michael",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 3,
+    "title": "An experiment on eyewitness memory",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test26/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two psychology students, Kate and Adam, planning an experiment on memory. First, you have some time to look at questions 21 to 24."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 24."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "kate",
+      "text": "Hey, Adam. Sorry I'm late. I couldn't find the room."
+    },
+    {
+      "s": "adam",
+      "text": "No problem. I've been reading that article you sent me, the one about eyewitnesses. It's kind of frightening, isn't it? People can be absolutely certain about what they saw, and completely wrong."
+    },
+    {
+      "s": "kate",
+      "text": "That's what got me interested. My uncle was a police officer, and he always said that if you've got five witnesses, you've got five different stories. So when Dr. Moore said we could choose our own topic, that's what I thought of. I'd already done memory in high school, but this was different.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "adam",
+      "text": "Well, I'm glad you did. So, the basic idea is that we show people a short video of a robbery, and then see how much they remember."
+    },
+    {
+      "s": "kate",
+      "text": "Yes. And it has to be short, because people get bored. I tried something like this on my sister last night, with a video from the internet. She remembered the color of the man's jacket, she remembered the dog in the background, and she had no idea that he'd stolen anything."
+    },
+    {
+      "s": "adam",
+      "text": "That sounds like me. I once watched a whole movie, and couldn't tell you the name of a single person in it."
+    },
+    {
+      "s": "kate",
+      "text": "Right. But what we're really interested in is the questions. In the article, they asked one group, \"How fast was the car going when it hit the other one?\" and they asked another group the same thing, but they said \"smashed into\" instead of \"hit.\" And the second group said it was going much faster.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "adam",
+      "text": "Just because of one word! So that's what we're testing, whether the way you ask a question changes what people remember. Not how good their memory is.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "Exactly. Now, have you thought about who we're going to use? We need at least forty people."
+    },
+    {
+      "s": "adam",
+      "text": "I was going to suggest our own class, because it'd be easy. But they've all read the same article, so they'd know what we were up to. We could ask people in the street, but nobody's going to stop for twenty minutes.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "What about the evening language classes? They're all different ages, and they know nothing about psychology. I know one of the teachers. I could ask her tomorrow.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "adam",
+      "text": "Oh, that's perfect. Yes, let's do that.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "My only worry is the video. It can't be a real robbery, obviously, and I don't want to use something from a movie, because people might recognize it.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "adam",
+      "text": "My roommate's in the drama club. I bet they'd act it out for us. We could film it on my phone, in the parking lot.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "That'd be so much fun. OK, so we make our own. Let's go for that.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 25 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "adam",
+      "text": "Right, so let's write down what's actually going to happen, step by step. Dr. Moore wants to see a plan by Friday."
+    },
+    {
+      "s": "kate",
+      "text": "OK. When they arrive, the first thing they have to do is sign a form. It says that they agree to take part, and that they can leave whenever they want.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "adam",
+      "text": "Good point, we'd be in trouble without that. So, first the form. Then we divide them into two groups.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "Yes, and it has to be completely by chance. If we let them choose, friends will stay together. I thought we could use a coin. Heads, you're in group one, tails, you're in group two.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "adam",
+      "text": "A coin, great. Nice and simple. Then everybody watches the video. It should be about a minute long.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "And after that, there has to be a break. If we ask them right away, they'll remember everything. So we need to give them something else to do for ten minutes, something that keeps their brains busy.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "adam",
+      "text": "How about a puzzle? A crossword would be too hard for the language students. But one of those number ones, that doesn't need any English.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "Yes, a number puzzle. That's a good idea. Then they answer the questions. There are ten of them, and nine are exactly the same for both groups.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "adam",
+      "text": "And the important one is number seven. We ask group one, \"Did you see a knife?\" and we ask group two, \"Did you see the knife?\" And there wasn't one at all.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "That's so mean! But I love it. If they say yes to the knife, then we know that the question changed their memory.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "adam",
+      "text": "And then we should ask them how sure they are. They can give each answer a score, from one to five. I think that'll be the most interesting part.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "A score. Yes, because the article said that people who were wrong were often the most confident. OK, and is that it?",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "adam",
+      "text": "Nearly. We have to tell them the truth at the end. We can't let them go home thinking there was a knife. So we explain what it was all about, and we give them some chocolate to say thank you.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "kate",
+      "text": "Chocolate! I hadn't thought of that. We haven't got any money to pay them, so that's the least we can do.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "adam",
+      "text": "I'll buy it, as long as I get to eat what's left over. So, will you write this up, or shall I?"
+    },
+    {
+      "s": "kate",
+      "text": "I'll do it tonight, and you talk to your roommate about the video. If they can film it next week, we can start on the first of the month."
+    },
+    {
+      "s": "adam",
+      "text": "Deal. Now, quick test. What color was the door you just walked in through?"
+    },
+    {
+      "s": "kate",
+      "text": "Uh, blue? Green? Oh, no. See what I mean?"
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 24,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 21,
+          "text": "Why did Kate choose this topic?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "She had studied it in high school."
+            },
+            {
+              "key": "B",
+              "text": "A relative's job had made her interested in it."
+            },
+            {
+              "key": "C",
+              "text": "Dr. Moore had recommended it."
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "What is the main aim of the experiment?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "to find out how long people can remember an event"
+            },
+            {
+              "key": "B",
+              "text": "to compare the memories of different age groups"
+            },
+            {
+              "key": "C",
+              "text": "to see whether the wording of questions affects memory"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "Who will take part in the experiment?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "people from language classes"
+            },
+            {
+              "key": "B",
+              "text": "people from the students' own class"
+            },
+            {
+              "key": "C",
+              "text": "people in the street"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "What video will the students use?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "a scene from a movie"
+            },
+            {
+              "key": "B",
+              "text": "a recording of a real robbery"
+            },
+            {
+              "key": "C",
+              "text": "a film that they make themselves"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 25,
+      "endNumber": 30,
+      "instructions": "Complete the flow-chart below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Plan for the experiment",
+        "flow": [
+          "Participants sign a {25}.",
+          "They are divided into two groups by using a {26}.",
+          "They watch the video. Then they do a number {27} for ten minutes.",
+          "They answer ten questions. In question 7, they are asked about a {28}.",
+          "They give each answer a {29} to show how sure they are.",
+          "The students explain the experiment and give out some {30}."
+        ]
+      },
+      "questions": [
+        {
+          "number": 25,
+          "text": "Participants sign a ________",
+          "answer": "form",
+          "acceptedAnswers": [
+            "form",
+            "forms"
+          ]
+        },
+        {
+          "number": 26,
+          "text": "They are divided into two groups by using a ________",
+          "answer": "coin"
+        },
+        {
+          "number": 27,
+          "text": "After the video, they do a number ________ for ten minutes",
+          "answer": "puzzle",
+          "acceptedAnswers": [
+            "puzzle",
+            "puzzles"
+          ]
+        },
+        {
+          "number": 28,
+          "text": "In question 7, they are asked about a ________",
+          "answer": "knife"
+        },
+        {
+          "number": 29,
+          "text": "They give each answer a ________ to show how sure they are",
+          "answer": "score",
+          "acceptedAnswers": [
+            "score",
+            "scores"
+          ]
+        },
+        {
+          "number": 30,
+          "text": "The students explain the experiment and give out some ________",
+          "answer": "chocolate",
+          "acceptedAnswers": [
+            "chocolate",
+            "chocolates"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "test": {
+    "title": "Academic Reading Test 27",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "The Case for Repair",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "In the kitchen of my apartment there is a toaster that belonged to my grandmother. It was manufactured in 1956, it weighs approximately as much as a small dog, and it has been repaired on four occasions, twice by her and twice by me. The one I purchased for my office three years ago has already been thrown away. When a tiny plastic component snapped, I discovered that the case had been sealed with glue, that no replacement parts were available, and that a new toaster would cost less than an hour of a technician's time. I mention this not out of nostalgia, for my grandmother's toaster burns the bread with great consistency, but because the difference between the two machines was not an accident. Somebody decided on it."
+      },
+      {
+        "label": "",
+        "text": "The suspicion that manufacturers deliberately produce goods that will not last is nearly a century old, and on at least one occasion it was entirely justified. In 1924 representatives of the leading manufacturers of electric light bulbs met in Geneva and established an organisation known as the Phoebus cartel. Its members agreed that no household bulb should last longer than a thousand hours, although many of those already on sale lasted considerably more, and factories whose products exceeded the limit were obliged to pay a fine. It would be convenient to conclude that every broken appliance is the consequence of a similar conspiracy. The truth, I am afraid, is less dramatic and rather more uncomfortable. Most products are fragile because we have repeatedly demonstrated that we prefer them to be cheap."
+      },
+      {
+        "label": "",
+        "text": "Economists sometimes defend this arrangement. If replacing an object costs less than repairing it, they maintain, then replacement is by definition the efficient solution, and any attempt to interfere with it will merely make consumers poorer. The calculation is flawless as far as it goes. What it omits is everything that does not appear on the receipt: the mines from which the metals were extracted, the electricity consumed in manufacturing, and the villages in distant countries where our discarded electronics are eventually dismantled, often by children. The majority of the environmental damage caused by a mobile phone, for example, occurs before its owner has even switched it on. Keeping it for an additional year or two is therefore among the most effective things that an individual can do, and it demands no sacrifice beyond a little indifference to fashion."
+      },
+      {
+        "label": "",
+        "text": "Governments have begun to respond. Since 2021 manufacturers of certain products sold in France have been required to display a score out of ten, indicating how easily the item can be repaired, and the European Union has introduced legislation obliging companies to supply spare parts for washing machines and refrigerators for a minimum of seven to ten years. Industry representatives protested that customers would injure themselves, or that commercial secrets would be revealed. Neither prediction has been fulfilled. Nevertheless, I would not wish to exaggerate what legislation can accomplish. A right to repair is worth very little to people who have never held a screwdriver, and who would not dream of opening a machine even if the manufacturer begged them to."
+      },
+      {
+        "label": "",
+        "text": "That is why I attach such importance to a more modest development. In 2009 a Dutch journalist, Martine Postma, organised an event in Amsterdam at which volunteers with practical skills helped visitors to mend their broken possessions, free of charge, over a cup of coffee. There are now more than two thousand of these 'repair cafes' in dozens of countries. I have been assisting at one for several years, principally with lamps. In terms of tonnes of waste prevented, our contribution is certainly insignificant. What we observe every month, however, is a transformation in the expression of somebody who has just seen the inside of a familiar object for the first time, and who has realised that it is not magic. That person will never be quite so helpless again."
+      },
+      {
+        "label": "",
+        "text": "There is an aesthetic argument as well. We have been taught to regard perfection and newness as the same thing, so that a scratch on a telephone is experienced as a minor tragedy. Other traditions have been wiser. The Japanese technique of kintsugi, in which broken pottery is reassembled with lacquer and powdered gold, makes no attempt to conceal the damage. On the contrary, the golden lines declare that the bowl has a history, and that somebody considered it worth the trouble. Certain museums now value such pieces more highly than undamaged ones."
+      },
+      {
+        "label": "",
+        "text": "I do not imagine that we shall ever return to the world of my grandmother, who darned socks by the light of a bulb that had been designed to fail. Nor would she have wished us to, since she repaired things because she was poor, and would cheerfully have thrown away the toaster if she had been able to afford another. But necessity taught her something that abundance has allowed us to forget, namely that ownership is a relationship and not merely a transaction. We are responsible for what we buy, and the responsibility does not end when the guarantee does."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "Why does the writer mention the two toasters?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "to show that older machines always work better"
+            },
+            {
+              "key": "B",
+              "text": "to explain why the writer misses the past"
+            },
+            {
+              "key": "C",
+              "text": "to introduce the idea that a short life is a choice made by manufacturers"
+            },
+            {
+              "key": "D",
+              "text": "to complain about the cost of new kitchen equipment"
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "What does the writer conclude after discussing the Phoebus cartel?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Customers are partly responsible for the poor quality of goods."
+            },
+            {
+              "key": "B",
+              "text": "Most companies secretly work together."
+            },
+            {
+              "key": "C",
+              "text": "Light bulbs have improved a great deal since 1924."
+            },
+            {
+              "key": "D",
+              "text": "The members of the cartel should have been punished."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "What is the writer's criticism of the economists' argument?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "The figures it uses are incorrect."
+            },
+            {
+              "key": "B",
+              "text": "It is difficult for consumers to understand."
+            },
+            {
+              "key": "C",
+              "text": "It assumes that repairs are always expensive."
+            },
+            {
+              "key": "D",
+              "text": "It ignores costs that the buyer does not see."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What does the writer say about laws on repair?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "They have led to an increase in accidents."
+            },
+            {
+              "key": "B",
+              "text": "They are of limited use if people lack practical skills."
+            },
+            {
+              "key": "C",
+              "text": "They have been ignored by most manufacturers."
+            },
+            {
+              "key": "D",
+              "text": "They should apply to more types of product."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 31,
+      "endNumber": 35,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 31,
+          "text": "Most of the harm that a mobile phone does to the environment happens while it is being used.",
+          "answer": "NO"
+        },
+        {
+          "number": 32,
+          "text": "Repair cafes should receive money from the government.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 33,
+          "text": "The main value of repair cafes is the amount of waste that they prevent.",
+          "answer": "NO"
+        },
+        {
+          "number": 34,
+          "text": "An object that has been visibly repaired can be valued more than one that was never broken.",
+          "answer": "YES"
+        },
+        {
+          "number": 35,
+          "text": "The writer's grandmother repaired things because she enjoyed it.",
+          "answer": "NO"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Complete each sentence with the correct ending, A–G, below. Write the correct letter, A–G.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "arranged a meeting at which people could have things mended."
+        },
+        {
+          "key": "B",
+          "text": "have had to show how easy their products are to repair."
+        },
+        {
+          "key": "C",
+          "text": "have refused to sell spare parts to customers."
+        },
+        {
+          "key": "D",
+          "text": "do not try to hide the fact that something has been broken."
+        },
+        {
+          "key": "E",
+          "text": "agreed to limit the life of a product."
+        },
+        {
+          "key": "F",
+          "text": "believe that new objects are always better."
+        },
+        {
+          "key": "G",
+          "text": "claimed that a change in the law would be dangerous."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "The members of the Phoebus cartel",
+          "answer": "E"
+        },
+        {
+          "number": 37,
+          "text": "Since 2021, some manufacturers in France",
+          "answer": "B"
+        },
+        {
+          "number": 38,
+          "text": "Industry representatives",
+          "answer": "G"
+        },
+        {
+          "number": 39,
+          "text": "Martine Postma",
+          "answer": "A"
+        },
+        {
+          "number": 40,
+          "text": "People who practise kintsugi",
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}

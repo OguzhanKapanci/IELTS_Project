@@ -1,0 +1,197 @@
+{
+  "test": {
+    "title": "Academic Reading Test 27",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "The Penny Universities: London's Coffee Houses",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "In 1652 an enterprising young man named Pasqua Rosee, who had previously been employed as a servant by an English merchant in Turkey, opened a stall in a narrow lane near the commercial centre of London. The drink he offered was black, bitter and entirely unfamiliar, and many customers compared its flavour to soot or to the leather of old boots. His advertisement nevertheless promised extraordinary benefits: coffee would assist digestion, prevent headaches and discourage sleepiness, a quality that made it particularly suitable for anyone who had business to attend to. Within a few months he was reportedly selling hundreds of cups a day, and by the beginning of the eighteenth century the capital contained several hundred similar establishments."
+      },
+      {
+        "label": "",
+        "text": "Their success owed as much to the atmosphere as to the beverage. Until then the principal meeting places had been taverns, where alcohol was served from early in the morning and discussions tended to become less intelligent as the day progressed. Coffee houses offered an alternative that was both inexpensive and sober. Admission cost a penny, and for this modest sum a customer received a dish of coffee, a seat at a long wooden table beside complete strangers, and unlimited access to newspapers and conversation. It was customary to greet each new arrival by demanding the latest information. Because so much could be learned there for so little, the establishments became known as 'penny universities', and foreign visitors were astonished to observe noblemen and tradesmen debating politics at the same table."
+      },
+      {
+        "label": "",
+        "text": "The welcome was not extended to everybody. Women frequently worked in coffee houses, and a considerable number actually owned them, but respectable ladies did not generally enter as customers. In 1674 an anonymous pamphlet entitled The Women's Petition Against Coffee complained that the drink was transforming energetic husbands into useless chatterers who were never at home. The government had more serious objections. King Charles II was convinced that the coffee houses encouraged criticism of his administration, and in December 1675 he issued a proclamation ordering all of them to close. The public reaction was so hostile that the order was withdrawn within a fortnight, two days before it was due to come into effect. The proprietors had protested that thousands of families depended on the trade for their livelihood, and the authorities evidently preferred criticism to unemployment."
+      },
+      {
+        "label": "",
+        "text": "Individual establishments gradually began to attract particular professions, and several developed into institutions that still exist. Merchants and ship owners assembled at the coffee house of Edward Lloyd, who supplied them with reliable information about the arrival and departure of vessels. Customers seeking insurance for a voyage could find somebody there willing to share the risk, and their arrangements eventually became the international insurance market known as Lloyd's of London. Similarly, dealers who had been expelled from the Royal Exchange for their noisy behaviour transferred their business to Jonathan's Coffee House, where a list of share prices was displayed from 1698. It is generally regarded as the ancestor of the London Stock Exchange."
+      },
+      {
+        "label": "",
+        "text": "Science benefited as well. Members of the Royal Society regularly continued their discussions at the Grecian, where Isaac Newton is said to have participated in the dissection of a dolphin. Public lectures on mathematics and astronomy were organised for audiences who had never attended a university, and the instruments used in the demonstrations were frequently sold afterwards. Literature flourished in the neighbourhood of Covent Garden, where the poet John Dryden occupied a favourite chair beside the fire in winter and on the balcony in summer. The founders of the first successful magazines collected material there, and one of them, The Spectator, announced its intention of bringing philosophy out of libraries and colleges and into the coffee houses."
+      },
+      {
+        "label": "",
+        "text": "By the second half of the eighteenth century the golden age was over. Some of the most fashionable coffee houses had been converted into private clubs, with expensive subscriptions designed to exclude the very strangers who had once made the conversation so unpredictable. Newspapers could increasingly be delivered to people's homes, and the government, whose trading companies had established extensive interests in India and China, promoted the consumption of tea. Tea was also considerably simpler to prepare in a domestic kitchen, since it did not have to be roasted or ground, and it was enjoyed by the whole family rather than by men alone."
+      },
+      {
+        "label": "",
+        "text": "Historians sometimes disagree about how democratic the coffee houses really were, pointing out that a penny was not a negligible amount to a labourer. Their influence is nevertheless difficult to dispute. They demonstrated that ordinary citizens could gather peacefully, exchange information and form opinions without the supervision of the authorities, and they did so at a time when no other institution offered the same opportunity. The customers of a modern coffee shop, each of them gazing silently at a separate screen, may have better coffee than their predecessors, but it is doubtful whether they are having a better time."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "Pasqua Rosee had worked for a businessman before he sold coffee.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 2,
+          "text": "Londoners enjoyed the taste of coffee immediately.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 3,
+          "text": "Customers had to pay extra to read the newspapers.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 4,
+          "text": "Some coffee houses belonged to women.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 5,
+          "text": "The author of the 1674 pamphlet was the wife of a politician.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 6,
+          "text": "The king's order to close the coffee houses was never put into practice.",
+          "answer": "TRUE"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 10,
+      "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "Famous coffee houses",
+        "table": {
+          "columns": [
+            "Coffee house or area",
+            "Typical customers",
+            "What happened there"
+          ],
+          "rows": [
+            [
+              "Lloyd's",
+              "merchants and ship owners",
+              "visitors could arrange {7} for a journey by sea"
+            ],
+            [
+              "Jonathan's",
+              "dealers",
+              "a list of share {8} could be seen"
+            ],
+            [
+              "the Grecian",
+              "scientists",
+              "a {9} is said to have been cut up there"
+            ],
+            [
+              "Covent Garden",
+              "writers",
+              "in summer, John Dryden sat on the {10}"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 7,
+          "text": "Lloyd's: visitors could arrange ________ for a journey by sea",
+          "answer": "insurance"
+        },
+        {
+          "number": 8,
+          "text": "Jonathan's: a list of share ________ could be seen",
+          "answer": "prices",
+          "acceptedAnswers": [
+            "prices"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Grecian: a ________ is said to have been cut up there",
+          "answer": "dolphin"
+        },
+        {
+          "number": 10,
+          "text": "Covent Garden: in summer, John Dryden sat on the ________",
+          "answer": "balcony"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "SHORT_ANSWER",
+      "startNumber": 11,
+      "endNumber": 13,
+      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "options": null,
+      "wordLimit": 2,
+      "questions": [
+        {
+          "number": 11,
+          "text": "What did some of the most popular coffee houses become?",
+          "answer": "private clubs",
+          "acceptedAnswers": [
+            "private clubs",
+            "clubs"
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Which drink did the government encourage people to buy?",
+          "answer": "tea"
+        },
+        {
+          "number": 13,
+          "text": "According to some historians, who might have found the price of admission too high?",
+          "answer": "labourers",
+          "acceptedAnswers": [
+            "labourers",
+            "labourer",
+            "a labourer",
+            "laborers",
+            "laborer",
+            "a laborer"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "test": {
+    "title": "Academic Reading Test 26",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "The Lines That Changed Shopping",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "On the morning of 26 June 1974, a customer at the Marsh supermarket in Troy, Ohio, removed a packet of chewing gum from his basket and handed it to the cashier. She passed it over a small glass window, a machine made a sound, and the price of sixty-seven cents appeared automatically. The customer, Clyde Dawson, was in fact the head of research at the company that owned the store, and the demonstration had been meticulously planned. He had chosen the gum deliberately, because some specialists had questioned whether a pattern of lines could be printed clearly on anything so small. A packet of the same gum is now preserved in a museum in Washington."
+      },
+      {
+        "label": "",
+        "text": "The idea was by then already a quarter of a century old. In 1948 the president of a chain of food stores had visited a technical college in Philadelphia to ask whether somebody could develop a practical method of recording customers' purchases automatically. The administrators were not interested, but a graduate student named Bernard Silver accidentally overheard the conversation, and he mentioned it to his friend Norman Joseph Woodland. Their first experiment, using ink that glowed under ultraviolet light, was a failure, because the ink gradually disappeared and was also prohibitively expensive. Woodland was nevertheless so convinced of the project's potential that he abandoned his studies and moved to his grandfather's apartment in Miami Beach to concentrate on it."
+      },
+      {
+        "label": "",
+        "text": "The solution came to him unexpectedly one day in January 1949 as he was sitting on the beach. The only code he knew was the Morse code of dots and dashes, which he had learned as a boy. Absent-mindedly, he pushed his fingers into the sand and pulled them towards him, producing four parallel lines. It occurred to him that wide and narrow lines could be used to represent information instead of dots and dashes. A moment later he drew the lines into a circle, reasoning that a round symbol could be read from any direction. The two friends were granted a patent in 1952, but there was a formidable technological obstacle. Reading the symbol required an extraordinarily powerful lamp and a machine as large as a desk, and there was no affordable computer to process the results. They eventually sold the patent for fifteen thousand dollars, and never earned anything more from it."
+      },
+      {
+        "label": "",
+        "text": "What transformed the situation was the development of two complementary technologies in the 1960s: the laser, which provided a cheap and precise source of light, and the integrated circuit, which made computers small enough to be placed in a shop. Food manufacturers and supermarket companies then faced an organisational problem, for the system would be useful only if everybody adopted the same symbol. A committee was established in 1970, and several companies were invited to submit designs. The circular pattern was among them, but independent tests revealed that it became unreadable if the ink was smeared during printing. In 1973 the committee selected a rectangular design by George Laurer, an engineer at IBM. Woodland, who was employed by the same company, assisted in its development. Laurer had discovered that vertical lines avoided the problem, because any excess ink simply made them slightly taller."
+      },
+      {
+        "label": "",
+        "text": "Acceptance was far from immediate. The necessary equipment was expensive, and store owners were understandably unwilling to purchase it until most products carried the symbol, while manufacturers saw little reason to print the symbol until most stores could read it. Some consumer organisations were suspicious too. They feared that supermarkets would take advantage of the system to raise prices without anyone noticing, and there were protests outside a number of stores. As late as 1976 a business magazine described the experiment as 'the supermarket scanner that failed'. The turning point came in the early 1980s, when large discount chains began to insist that their suppliers use the code, and by the end of the decade it was almost universal."
+      },
+      {
+        "label": "",
+        "text": "Greater efficiency at the cash desk turned out to be the least significant of the advantages. For the first time, retailers knew precisely what they had sold, when, and in what combinations, information that previously had to be collected by counting, and they could order replacements before the shelves were empty. As a consequence, stores grew larger, and the number of different products in a typical American supermarket increased from about nine thousand in the mid-1970s to more than thirty thousand by the end of the century. Not everybody profited. Small shops, which could not afford the investment, found it progressively more difficult to compete, and manufacturers lost much of their influence to the big chains, which now possessed better information than they did."
+      },
+      {
+        "label": "",
+        "text": "Similar codes are now used to identify library books, hospital patients, airline luggage and even bees whose movements are being studied by scientists. The square pattern known as the QR code, invented in Japan in 1994 to keep track of car components, can store several hundred times as much information as the traditional lines. Laurer, who died in 2019, never received any special payment for his invention. He once admitted, however, that whenever he watched the lines being scanned in a store, he was amazed that it worked at all."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 7,
+      "instructions": "Complete the notes below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "The development of the barcode",
+        "lines": [
+          {
+            "q": 1
+          },
+          {
+            "h": "Early work"
+          },
+          {
+            "q": 2
+          },
+          {
+            "q": 3
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "h": "Problems and solutions"
+          },
+          {
+            "q": 6
+          },
+          {
+            "q": 7
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "first product ever scanned in a store: a packet of ________",
+          "answer": "gum",
+          "acceptedAnswers": [
+            "gum"
+          ]
+        },
+        {
+          "number": 2,
+          "text": "first experiment used a special ________ that could be seen under ultraviolet light",
+          "answer": "ink"
+        },
+        {
+          "number": 3,
+          "text": "Woodland's idea was based on ________ code, which he had learned as a boy",
+          "answer": "Morse"
+        },
+        {
+          "number": 4,
+          "text": "he drew the first lines in the ________",
+          "answer": "sand"
+        },
+        {
+          "number": 5,
+          "text": "Woodland and Silver received a patent in ________",
+          "answer": "1952"
+        },
+        {
+          "number": 6,
+          "text": "the first machine was the size of a ________",
+          "answer": "desk"
+        },
+        {
+          "number": 7,
+          "text": "in the 1960s, the ________ made it possible to read the symbol cheaply",
+          "answer": "laser"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 8,
+      "endNumber": 13,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 8,
+          "text": "The committee chose the circular design because it was easier to print.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 9,
+          "text": "George Laurer and Norman Joseph Woodland worked for the same company.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 10,
+          "text": "Some shoppers thought that the new system would be used to charge them more.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 11,
+          "text": "The business magazine later apologised for its article.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 12,
+          "text": "Barcodes gave manufacturers more power over large stores.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 13,
+          "text": "The QR code was originally designed for use in supermarkets.",
+          "answer": "FALSE"
+        }
+      ]
+    }
+  ]
+}

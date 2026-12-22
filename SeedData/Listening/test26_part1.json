@@ -1,0 +1,458 @@
+{
+  "test": {
+    "title": "Listening Test 26",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "rosa": {
+      "name": "Rosa",
+      "voice": "af_kore",
+      "lang": "en-us"
+    },
+    "eric": {
+      "name": "Eric",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 1,
+    "title": "Adopting a cat",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test26/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a man phoning an animal shelter because he would like to adopt a cat. First, you have some time to look at questions 1 to 7."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 7."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "rosa",
+      "text": "Good morning, Maple Street Animal Shelter. Rosa speaking."
+    },
+    {
+      "s": "eric",
+      "text": "Hello. I'd like to adopt a cat, and I was hoping you could tell me how it works."
+    },
+    {
+      "s": "rosa",
+      "text": "Of course! We've got far too many at the moment, so you've made my day. I'll just take a few details first, if that's OK. What's your name?"
+    },
+    {
+      "s": "eric",
+      "text": "It's Eric Pemberton. That's P-E-M-B-E-R-T-O-N.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "rosa",
+      "text": "P-E-M-B-E-R-T-O-N. Thanks. And where do you live, Eric? Is it a house or an apartment?",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "eric",
+      "text": "It's an apartment, on Grant Avenue. It's on the third floor. Is that a problem?"
+    },
+    {
+      "s": "rosa",
+      "text": "Not at all. Plenty of cats are perfectly happy indoors. Is there a balcony? I'm asking because they do sometimes fall off.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "eric",
+      "text": "There's a balcony, yes, but I never use it. I could keep the door closed.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "rosa",
+      "text": "Good. I'll make a note of that. We just recommend putting up a net, and then you can open the door in the summer. And do you own the place, or do you rent it?",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "eric",
+      "text": "I rent it. I've already spoken to the landlord, and he doesn't mind.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "rosa",
+      "text": "That's great, but we'll need to see a letter from him. An email isn't enough, I'm afraid. We've had a few problems in the past, and it's the poor cats who suffer.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "eric",
+      "text": "A letter. OK, he only lives downstairs, so that won't be hard. What else do you need to know?",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "rosa",
+      "text": "Is there anybody else at home? Children, or other pets?",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "eric",
+      "text": "No kids. I do have a rabbit, though. She's called Olive, and she's about four years old. Do you think they'd get along?",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "rosa",
+      "text": "A rabbit? They often do, actually, as long as you introduce them slowly. We'd just have to choose the right cat. And are you out all day?",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "eric",
+      "text": "Not really. I'm a translator, so I work from home most of the time. I go into the office on Tuesdays, and that's it.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "rosa",
+      "text": "Oh, that's ideal. The cat will have company. So, what kind are you looking for? Everybody wants kittens, but they're a lot of work.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "eric",
+      "text": "No, I'd prefer an older one. Something calm, that likes to sit on the sofa. I don't really care about the color.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "rosa",
+      "text": "You're my favorite kind of person! The older ones often wait for months. I've got one here who might be perfect. His name's Biscuit, he's nine, and he's completely gray, apart from one white foot. He belonged to an elderly lady who had to move into a nursing home.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "eric",
+      "text": "Biscuit! That's a great name. Is he healthy?",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "rosa",
+      "text": "Pretty healthy, yes. He's lost a couple of teeth, so he can only eat soft food. But apart from that, he's fine. The vet checked him last week.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "eric",
+      "text": "Soft food. That's no trouble. He sounds adorable. When could I meet him?",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "rosa",
+      "text": "Before we get to that, is there anything you'd like to ask me? People usually want to know if they'll get along with the furniture."
+    },
+    {
+      "s": "eric",
+      "text": "Well, my sofa's older than I am, so I'm not worried about that. But does he sleep at night? A friend of mine has a cat that starts singing at four in the morning."
+    },
+    {
+      "s": "rosa",
+      "text": "Biscuit sleeps about eighteen hours a day. The only time he makes any noise is when his dinner's late."
+    },
+    {
+      "s": "eric",
+      "text": "Then we've got a lot in common."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 8 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 8 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "rosa",
+      "text": "You could come in this week, if you like. Let me explain what happens. We do it in three steps, and it usually takes about ten days altogether."
+    },
+    {
+      "s": "eric",
+      "text": "OK, I'm writing this down."
+    },
+    {
+      "s": "rosa",
+      "text": "First, there's the visit. That's here at the shelter, and it takes about an hour. You'll have some time alone with Biscuit, and you should bring some ID with you, a driver's license or a passport. How about Thursday, at three?",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "eric",
+      "text": "Thursday at three is fine. So I'll bring my passport. I don't drive.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "rosa",
+      "text": "Good. Then, a few days later, one of our volunteers comes to see your home. Don't panic, nobody's going to look in your closets. We just want to make sure that it's safe.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "rosa",
+      "text": "It only takes about twenty minutes. And that's a good time to ask questions. They'll bring you a blanket that Biscuit's been sleeping on, so that your rabbit can get used to the smell.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "eric",
+      "text": "A blanket. That's clever. I'd never have thought of that. And then I can take him home?",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "rosa",
+      "text": "Then you can take him home. That's the third step. You sign the papers, and you pay the fee. For a kitten it's a hundred and twenty dollars, but for a cat over seven, it's only forty-five.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "eric",
+      "text": "Forty-five dollars? That's very reasonable. Does that include everything?",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "rosa",
+      "text": "It includes all of his shots, and a microchip, so that he can be found if he ever gets lost. All you have to buy is a carrier, to take him home in. Please don't bring a cardboard box. You wouldn't believe how fast they can get out of those."
+    },
+    {
+      "s": "eric",
+      "text": "I'll get a proper one, I promise. And what if it doesn't work out? With the rabbit, I mean."
+    },
+    {
+      "s": "rosa",
+      "text": "Then you just give us a call, and we'll take him back. It hardly ever happens. But we'd much rather have him back here than have everybody unhappy."
+    },
+    {
+      "s": "eric",
+      "text": "That's good to know. I've got a feeling it's going to be fine, though."
+    },
+    {
+      "s": "rosa",
+      "text": "So have I. All right, Eric, I'll see you on Thursday. We're the green building, right next to the fire station. And I'll tell Biscuit to look his best."
+    },
+    {
+      "s": "eric",
+      "text": "Please do. Thanks, Rosa. Bye."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 7,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Maple Street Animal Shelter: adoption form",
+        "lines": [
+          {
+            "h": "About the new owner"
+          },
+          {
+            "q": 1
+          },
+          {
+            "t": "Lives in an apartment"
+          },
+          {
+            "q": 2
+          },
+          {
+            "q": 3
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "h": "About the cat"
+          },
+          {
+            "q": 6
+          },
+          {
+            "q": 7
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Name: Eric ________",
+          "answer": "Pemberton"
+        },
+        {
+          "number": 2,
+          "text": "A net is recommended for the ________",
+          "answer": "balcony"
+        },
+        {
+          "number": 3,
+          "text": "Must provide a ________ from the landlord",
+          "answer": "letter"
+        },
+        {
+          "number": 4,
+          "text": "Other pets: a ________",
+          "answer": "rabbit"
+        },
+        {
+          "number": 5,
+          "text": "Goes to the office on ________",
+          "answer": "Tuesdays",
+          "acceptedAnswers": [
+            "Tuesdays",
+            "Tuesday"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Biscuit: nine years old, ________ with one white foot",
+          "answer": "gray",
+          "acceptedAnswers": [
+            "gray",
+            "grey"
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Needs to have ________ food",
+          "answer": "soft"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 8,
+      "endNumber": 10,
+      "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Steps in the adoption",
+        "table": {
+          "columns": [
+            "Step",
+            "Time needed",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Visit to the shelter",
+              "about 1 hour",
+              "Eric will bring his {8}"
+            ],
+            [
+              "Home visit",
+              "about 20 minutes",
+              "volunteer brings a {9} for the rabbit to smell"
+            ],
+            [
+              "Taking the cat home",
+              "–",
+              "sign the papers and pay ${10}"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 8,
+          "text": "Visit to the shelter: bring a ________",
+          "answer": "passport"
+        },
+        {
+          "number": 9,
+          "text": "Home visit: volunteer brings a ________",
+          "answer": "blanket"
+        },
+        {
+          "number": 10,
+          "text": "Taking the cat home: pay $________",
+          "answer": "45",
+          "acceptedAnswers": [
+            "45",
+            "forty-five",
+            "forty five"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "test": {
+    "title": "Listening Test 27",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "emma": {
+      "name": "Emma",
+      "voice": "af_bella",
+      "lang": "en-us"
+    },
+    "tyler": {
+      "name": "Tyler",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 3,
+    "title": "A case study of a coffee shop",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test27/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two business students, Emma and Tyler, discussing a case study about a coffee shop. First, you have some time to look at questions 21 to 24."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 24."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "emma",
+      "text": "So, Tyler, have you finished reading the case study? The one about the Copper Kettle?"
+    },
+    {
+      "s": "tyler",
+      "text": "Just now. It's a good story, isn't it? A little coffee shop that nearly closed down, and two years later it's got a line out the door."
+    },
+    {
+      "s": "emma",
+      "text": "Yes, and I think we've been given a nice one. The other group got a factory that makes screws. So, we need to explain what went wrong first, and then what they did about it."
+    },
+    {
+      "s": "tyler",
+      "text": "Right. So why was it losing money? My first thought was that a big chain had opened across the street, but when I checked the dates, that didn't happen until a year later.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "emma",
+      "text": "No, it wasn't that. And the coffee was always good. Everybody agreed about that. I think the main thing was that the owner, Mr. Bell, had no idea what he was spending. He never wrote anything down. He was throwing away about a third of his food every day, and he didn't know.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "tyler",
+      "text": "That's incredible. OK, so poor control of costs, that's one. And the other thing I noticed was the staff. Hardly anyone stayed for more than three months. So he was always training new people, and the regular customers never saw a face they knew.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "emma",
+      "text": "Yes, that's the second one. I thought it might be the rent as well, but it was actually quite low for that area. And the location's fine, it's right next to a college.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "tyler",
+      "text": "OK, so that's the bad part. Then his daughter took over, and everything changed."
+    },
+    {
+      "s": "emma",
+      "text": "Melissa. She's my hero. She'd never run a business before, but she did two really smart things in the first month. Do you know what I like? She didn't spend any money on advertising. She said that there was no point in inviting people to a place that wasn't ready.",
+      "q": [
+        23,
+        24
+      ]
+    },
+    {
+      "s": "tyler",
+      "text": "And she didn't raise the prices, either, although the bank told her to. What she did was cut the menu. There were forty-two things on it, and she took it down to fifteen.",
+      "q": [
+        23,
+        24
+      ]
+    },
+    {
+      "s": "emma",
+      "text": "That was the first one. It meant that everything was fresh, and nothing got thrown away. And the second was that she asked the customers. She put a big sheet of paper on the wall, and a pen, and she asked people to write down what they wanted.",
+      "q": [
+        23,
+        24
+      ]
+    },
+    {
+      "s": "tyler",
+      "text": "I love that. Some of the answers must have been pretty strange. She was planning to redecorate the whole place, wasn't she? But then she read that everybody liked the old wooden tables, so she left it exactly as it was.",
+      "q": [
+        23,
+        24
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 25 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "emma",
+      "text": "OK, so then there's the second part, where she tried a lot of new ideas over the next two years. There's a list here. We need to say what the result of each one was. Shall we go through them?"
+    },
+    {
+      "s": "tyler",
+      "text": "Sure. The first one was the loyalty card. You know, buy nine coffees and the tenth one's free. That sounds like a sure thing.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "emma",
+      "text": "You'd think so, but look at the numbers. People who had the card were already coming in every day. So she was just giving away free coffee to people who would've paid for it. She stopped it after six months.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "tyler",
+      "text": "Wow! So it actually cost her money. I'd never have guessed. What about the music evenings?",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "emma",
+      "text": "Those were on Thursdays. They were packed, but the neighbors upstairs couldn't sleep, and they kept calling the police. In the end, she had to give them up.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "tyler",
+      "text": "That's a shame. OK, then there's the breakfast delivery, to offices.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "emma",
+      "text": "That one grew really quickly. She started with two offices, and now it's more than sixty. It brings in more than the shop does.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "tyler",
+      "text": "More than the shop itself? That's amazing. So it's become the biggest part of the business. We should definitely put that in a chart.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "emma",
+      "text": "Then she had the idea of selling her own cookies in supermarkets. I thought that would be the big success, but it never got off the ground. The supermarkets wanted ten thousand a week, and she's only got one oven.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "tyler",
+      "text": "So it was just too big for her. She didn't have the equipment. Right, and the baking classes?",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "emma",
+      "text": "Those were on Sunday mornings, when the shop used to be empty. They don't make a lot of money. But half of the people who took a class started coming in during the week. So it brought in a whole new group of customers.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "tyler",
+      "text": "That's clever. It's advertising that people pay for! And the last one's the reusable cups.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "emma",
+      "text": "Yes. If you bring your own cup, you get twenty-five cents off. She did it because she cares about the environment, and she wasn't expecting much. But then a journalist wrote about it, and it was in all the local papers.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "tyler",
+      "text": "So she got a lot of publicity, and it was free. That's worth more than any ad. You know, I'm starting to think that she just tried everything, and kept what worked.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "emma",
+      "text": "I think that's exactly the point. Most people have one big idea, and they stick to it, even when it's failing. She had ten small ones. That should be our conclusion."
+    },
+    {
+      "s": "tyler",
+      "text": "I like it. Shall we go and write it up? I know a good place, actually. It's right next to the college."
+    },
+    {
+      "s": "emma",
+      "text": "Is it really still there? Come on, then. But I'm bringing my own cup."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 21,
+      "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "competition from a large chain"
+        },
+        {
+          "key": "B",
+          "text": "the owner's failure to control costs"
+        },
+        {
+          "key": "C",
+          "text": "the high rent"
+        },
+        {
+          "key": "D",
+          "text": "the quality of the coffee"
+        },
+        {
+          "key": "E",
+          "text": "staff leaving after a short time"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 21,
+          "text": "Which TWO reasons do the students give for the coffee shop's early problems?",
+          "answer": "B"
+        },
+        {
+          "number": 22,
+          "text": "Which TWO reasons do the students give for the coffee shop's early problems?",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 23,
+      "endNumber": 24,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "She reduced the number of items on the menu."
+        },
+        {
+          "key": "B",
+          "text": "She raised the prices."
+        },
+        {
+          "key": "C",
+          "text": "She asked customers for their ideas."
+        },
+        {
+          "key": "D",
+          "text": "She paid for advertising."
+        },
+        {
+          "key": "E",
+          "text": "She redecorated the shop."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 23,
+          "text": "Which TWO things did Melissa do in her first month?",
+          "answer": "A"
+        },
+        {
+          "number": 24,
+          "text": "Which TWO things did Melissa do in her first month?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 25,
+      "endNumber": 30,
+      "instructions": "What was the result of each of the following ideas? Choose SIX answers from the box and write the correct letter, A–H, next to questions 25–30.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It became the largest part of the business."
+        },
+        {
+          "key": "B",
+          "text": "It attracted new customers to the shop."
+        },
+        {
+          "key": "C",
+          "text": "It led to arguments among the staff."
+        },
+        {
+          "key": "D",
+          "text": "It reduced the shop's income."
+        },
+        {
+          "key": "E",
+          "text": "It was copied by other coffee shops."
+        },
+        {
+          "key": "F",
+          "text": "It was not possible because the business was too small."
+        },
+        {
+          "key": "G",
+          "text": "It ended because of complaints."
+        },
+        {
+          "key": "H",
+          "text": "It was reported in the news."
+        }
+      ],
+      "layout": {
+        "boxTitle": "Results",
+        "title": "Melissa's ideas"
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 25,
+          "text": "loyalty card",
+          "answer": "D"
+        },
+        {
+          "number": 26,
+          "text": "music evenings",
+          "answer": "G"
+        },
+        {
+          "number": 27,
+          "text": "breakfast delivery",
+          "answer": "A"
+        },
+        {
+          "number": 28,
+          "text": "cookies for supermarkets",
+          "answer": "F"
+        },
+        {
+          "number": 29,
+          "text": "baking classes",
+          "answer": "B"
+        },
+        {
+          "number": 30,
+          "text": "reusable cups",
+          "answer": "H"
+        }
+      ]
+    }
+  ]
+}

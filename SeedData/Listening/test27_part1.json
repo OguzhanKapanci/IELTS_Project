@@ -1,0 +1,405 @@
+{
+  "test": {
+    "title": "Listening Test 27",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "joan": {
+      "name": "Joan",
+      "voice": "af_heart",
+      "lang": "en-us"
+    },
+    "nick": {
+      "name": "Nick",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 1,
+    "title": "Signing up for driving lessons",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test27/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a student phoning a driving school to arrange some lessons. First, you have some time to look at questions 1 to 5."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 5."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "joan",
+      "text": "Good morning, Safeway Driving School. Joan speaking."
+    },
+    {
+      "s": "nick",
+      "text": "Hi. I'd like to learn to drive, and a friend told me that you were the best in town."
+    },
+    {
+      "s": "joan",
+      "text": "That's very kind of your friend! Well, let me take some details, and then I'll explain how everything works. Could I have your name, please?"
+    },
+    {
+      "s": "nick",
+      "text": "It's Nick Callaway. That's C-A-L-L-A-W-A-Y.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "joan",
+      "text": "C-A-L-L-A-W-A-Y. Thank you, Nick. Do you have a learner's permit yet?",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "nick",
+      "text": "I do. I passed the written test last week. I only got two questions wrong."
+    },
+    {
+      "s": "joan",
+      "text": "Good for you. And have you ever driven before?"
+    },
+    {
+      "s": "nick",
+      "text": "Only once. My grandfather has a farm, and he let me drive his truck around a field. I hit a gate, so I don't think that counts.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "joan",
+      "text": "Well, you've driven a truck, so you'll find a car easy. Now, do you want to learn in a manual or an automatic?",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "nick",
+      "text": "My parents both have manual cars, but honestly, I just want the easy one. Automatic, please.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "joan",
+      "text": "Automatic it is. Most people say the same these days. Is there any special reason why you want to learn now? I'm asking because some people have a date they need to be ready by.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "nick",
+      "text": "Yes, there is, actually. I've been offered a job for the summer, at an airport, and it's miles from the nearest bus stop. I'd have to be there at five in the morning, and I can't ask my dad to take me every day.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "joan",
+      "text": "At the airport! No, I can see that he wouldn't like that. And when does it begin?",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "nick",
+      "text": "It starts on June third. So I'd need to pass my test before that.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "joan",
+      "text": "June third. OK, that gives us about ten weeks. That should be plenty of time, if you're willing to practice.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 6 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "joan",
+      "text": "So, let me tell you about the lessons. They're an hour and a half long, and most people need between eight and twelve of them."
+    },
+    {
+      "s": "nick",
+      "text": "And how much are they?"
+    },
+    {
+      "s": "joan",
+      "text": "A single lesson is seventy dollars. But if you book ten together, it works out at sixty-two. You don't have to pay for them all at once.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "nick",
+      "text": "Then I'll take the ten. Sixty-two dollars a lesson. And would I always have the same teacher?",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "joan",
+      "text": "Yes, we think that's important. I'm going to put you with Gloria. She's been doing this for twenty years, and she never raises her voice. Before that, she was a pilot, so nothing scares her.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "nick",
+      "text": "A pilot? That's amazing. I feel better already.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "joan",
+      "text": "She's got a few times free. How about Wednesday afternoons, at three thirty?"
+    },
+    {
+      "s": "nick",
+      "text": "That's perfect. I finish school at three. Will she pick me up at home?"
+    },
+    {
+      "s": "joan",
+      "text": "She can, or she can meet you somewhere else. A lot of students like to be picked up at school, but you do get everybody staring at you. Gloria often suggests the library, because it's nice and quiet around there, and it's a good place to start.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "nick",
+      "text": "The library sounds good. I don't want my friends watching me the first time. And is there anything I should bring?",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "joan",
+      "text": "Just your permit. You can't drive without that. And wear sensible shoes. No sandals, and no big heavy boots. Oh, and if you wear glasses, don't forget them. We had a young man last month who'd left his at home, and he couldn't read a road sign.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "nick",
+      "text": "I do wear glasses, for distance. I'll keep them in my bag. What happens in the first lesson? I'm a bit nervous about it, to be honest.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "joan",
+      "text": "Everybody is. You won't go anywhere near the highway, I promise. You'll spend the first half hour in an empty parking lot, just learning how to start and stop. By the end of it, you'll be driving down a real street."
+    },
+    {
+      "s": "joan",
+      "text": "And don't worry about making mistakes. The car has a second brake on Gloria's side, so she can stop it whenever she needs to. In twenty years, the worst thing that's ever happened to her is a scratch, and that was a shopping cart."
+    },
+    {
+      "s": "nick",
+      "text": "That's good to know. My friend told me that he drove over somebody's flowers in his first week."
+    },
+    {
+      "s": "joan",
+      "text": "I remember him well. We had to send the lady a new rosebush."
+    },
+    {
+      "s": "nick",
+      "text": "And what's the hardest part? What do people usually fail on?"
+    },
+    {
+      "s": "joan",
+      "text": "It isn't parking, whatever people tell you. It's mirrors. They forget to look in them. The examiner can see your eyes, you know. So Gloria will be reminding you about that every thirty seconds.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "nick",
+      "text": "Mirrors. OK, I'll start practicing now. Can I drive with my parents as well, between the lessons?",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "joan",
+      "text": "You certainly can, and you should. We'll give you a little book, and you write down every hour that you do. You need fifty hours before you can take the test, and ten of those have to be at night."
+    },
+    {
+      "s": "nick",
+      "text": "Fifty hours! My poor mother. She'll need a vacation afterward."
+    },
+    {
+      "s": "joan",
+      "text": "They always survive. Just ask her not to grab the door handle, because it makes people nervous. All right, Nick, I'll send you a message with the date of your first lesson. If you ever need to cancel, please give us twenty-four hours, or we'll have to charge you for it."
+    },
+    {
+      "s": "nick",
+      "text": "I'll remember. Thanks a lot, Joan. I can't wait to get started."
+    },
+    {
+      "s": "joan",
+      "text": "You'll be fine. Just stay away from gates."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 10,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Safeway Driving School",
+        "lines": [
+          {
+            "h": "Student details"
+          },
+          {
+            "q": 1
+          },
+          {
+            "q": 2
+          },
+          {
+            "q": 3
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "h": "Lessons"
+          },
+          {
+            "q": 6
+          },
+          {
+            "q": 7
+          },
+          {
+            "q": 8
+          },
+          {
+            "q": 9
+          },
+          {
+            "q": 10
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Name: Nick ________",
+          "answer": "Callaway"
+        },
+        {
+          "number": 2,
+          "text": "Experience: has driven a ________ on a farm",
+          "answer": "truck"
+        },
+        {
+          "number": 3,
+          "text": "Type of car: ________",
+          "answer": "automatic"
+        },
+        {
+          "number": 4,
+          "text": "Reason for learning: has a summer job at an ________",
+          "answer": "airport"
+        },
+        {
+          "number": 5,
+          "text": "Job starts: June ________",
+          "answer": "3",
+          "acceptedAnswers": [
+            "3",
+            "3rd",
+            "third"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Price of each lesson (if you book ten): $________",
+          "answer": "62",
+          "acceptedAnswers": [
+            "62",
+            "sixty-two",
+            "sixty two"
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Gloria, the teacher, used to be a ________",
+          "answer": "pilot"
+        },
+        {
+          "number": 8,
+          "text": "Meeting place: the ________",
+          "answer": "library"
+        },
+        {
+          "number": 9,
+          "text": "For reading road signs, Nick will need his ________",
+          "answer": "glasses"
+        },
+        {
+          "number": 10,
+          "text": "Common mistake: forgetting to look in the ________",
+          "answer": "mirrors",
+          "acceptedAnswers": [
+            "mirrors",
+            "mirror"
+          ]
+        }
+      ]
+    }
+  ]
+}

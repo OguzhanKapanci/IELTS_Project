@@ -1,0 +1,339 @@
+{
+  "test": {
+    "title": "Listening Test 27",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lecturer": {
+      "name": "Lecturer",
+      "voice": "af_kore",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: the history of the traffic light",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test27/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear part of a lecture about the history of traffic lights. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lecturer",
+      "text": "Good afternoon, everybody. We've been talking about the way that cities control movement, and today I want to look at something that you probably cursed on your way here this morning."
+    },
+    {
+      "s": "lecturer",
+      "text": "It's the traffic light. The average American driver spends several months of their life waiting at one of these, and yet hardly anybody knows where they came from."
+    },
+    {
+      "s": "lecturer",
+      "text": "The first one was put up in London, in December of eighteen sixty-eight, before there were any cars at all. It stood outside the Houses of Parliament, and the problem was horses. There were so many carriages in the street that the politicians couldn't get across to do their work.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "It was designed by an engineer named John Peake Knight, and his background was in railroads. He just took a railroad signal, with its red and green lamps, and stood it at the side of the road.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "It was seven meters tall, and a policeman had to turn it by hand. After dark, it was lit by gas, and that was its weakness.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Only a few weeks after it was installed, there was a leak, and it exploded, and the policeman was badly burned. It was taken away, and London didn't try again for more than fifty years.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The story then moves to the United States, where, by nineteen ten, the streets were in chaos. You had cars, streetcars, bicycles, and people on foot, all fighting for the same space.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "In most cities, a policeman stood in the middle of the intersection and waved his arms. In some places, they built him a tower, so that he could see over the traffic, and so that he wouldn't get run over.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The first electric traffic light to be widely noticed appeared in Cleveland, Ohio, in nineteen fourteen. It had just two colors, red and green, and a buzzer, which sounded to warn drivers that the light was about to change.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "There was a small booth on the sidewalk, where an officer worked the switch. What people liked about it was that he could turn all of the lights red at once, so that a fire truck could get through.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So where did the yellow light come from? That was the idea of William Potts, a police officer in Detroit. In nineteen twenty, he built a signal with three colors.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "He made it out of a few wires and some spare parts, and it cost him thirty-seven dollars. He never made any money from it, because he worked for the city, and the law said that he couldn't get a patent.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Somebody who did get one was Garrett Morgan, in nineteen twenty-three. Morgan was the son of former slaves, and he'd already invented a kind of mask that protected firefighters from smoke.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "One day, he saw a terrible accident between a car and a horse-drawn carriage, and he decided to do something about it. His signal didn't use lights at all.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "It had arms that moved up and down, and it could stop the traffic in every direction, so that people could cross safely. He's said to have sold the rights to General Electric for forty thousand dollars.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "By then, every city wanted them, but there was a new problem. Every city was doing it differently. In some places, green meant \"stop.\" In others, the red light was at the bottom.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So in nineteen thirty-five, the federal government published a set of rules, and since then they've been the same all over the country. By the way, putting the red light at the top wasn't just a matter of taste. It was done to help people who are color-blind, because they can go by the position.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "In the nineteen fifties and sixties, along came computers. The engineers could now connect the lights to each other, and they created what's known as a \"green wave.\" If you drive at a steady speed, every light turns green just as you get there.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "If you go too fast, you'll have to stop. So it doesn't only save time, it also makes people slow down.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "And how does a light know that you're there? In many cities, it's because of a loop of wire that's buried under the road. When a car stops on top of it, the metal changes the magnetic field, and that sends a message to the controller.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "It doesn't measure weight, as a lot of people think. That's why cyclists sometimes wait forever. There just isn't enough metal in a bike. More and more cities are now using cameras instead.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So, do we actually need them? A few towns in Europe have tried taking them all away, together with the signs and the lines on the road. You'd expect a disaster.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "But in several of these places, the number of accidents went down. The explanation is that, when there's nothing to tell you what to do, you have to look at the other people.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "You make eye contact, and you slow down. It doesn't work everywhere, of course. But it does suggest that what makes us safe isn't always a machine. Sometimes, it's simply paying attention.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "OK, for next week, I'd like you to choose an intersection near your home, and watch it for thirty minutes. Write down everything that people do wrong. You'll need more than one sheet of paper."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. You now have thirty seconds to check your answers to Part 4."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "The history of traffic lights",
+        "lines": [
+          {
+            "h": "London, 1868"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "h": "The United States"
+          },
+          {
+            "q": 33
+          },
+          {
+            "q": 34
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "q": 37
+          },
+          {
+            "h": "Later developments"
+          },
+          {
+            "q": 38
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "The design was based on a ________ signal",
+          "answer": "railroad",
+          "acceptedAnswers": [
+            "railroad",
+            "railway"
+          ]
+        },
+        {
+          "number": 32,
+          "text": "At night, the lamps used ________, which caused an explosion",
+          "answer": "gas"
+        },
+        {
+          "number": 33,
+          "text": "In some cities, a police officer worked in a ________ above the traffic",
+          "answer": "tower"
+        },
+        {
+          "number": 34,
+          "text": "Cleveland, 1914: a ________ sounded before the light changed",
+          "answer": "buzzer"
+        },
+        {
+          "number": 35,
+          "text": "William Potts could not get a ________ for his invention",
+          "answer": "patent"
+        },
+        {
+          "number": 36,
+          "text": "Garrett Morgan had also invented a ________ for firefighters",
+          "answer": "mask"
+        },
+        {
+          "number": 37,
+          "text": "1935: the government introduced ________ that were the same for the whole country",
+          "answer": "rules",
+          "acceptedAnswers": [
+            "rules"
+          ]
+        },
+        {
+          "number": 38,
+          "text": "The 'green wave' was made possible by ________",
+          "answer": "computers",
+          "acceptedAnswers": [
+            "computers",
+            "computer"
+          ]
+        },
+        {
+          "number": 39,
+          "text": "Many lights can detect a car because of a loop of ________ under the road",
+          "answer": "wire"
+        },
+        {
+          "number": 40,
+          "text": "In some European towns, there were fewer ________ after the lights were removed",
+          "answer": "accidents",
+          "acceptedAnswers": [
+            "accidents",
+            "accident"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 760" width="480" height="760" font-family="Work Sans, Arial, sans-serif">
+<title>Collecting and using rainwater in a house</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#5f93a8"/></marker></defs>
+<rect x="0" y="0" width="480" height="760" rx="0" fill="#fffcf8" stroke="none" stroke-width="1.5"/><rect x="0" y="380" width="480" height="170" rx="0" fill="#dcc7a8" stroke="none" stroke-width="1.5"/><path d="M0 380 H480" stroke="#7a4f37" stroke-width="3"/>
+<circle cx="44" cy="40" r="22" fill="#d5dde0" stroke="none"/><circle cx="72" cy="30" r="26" fill="#d5dde0" stroke="none"/><circle cx="102" cy="42" r="20" fill="#d5dde0" stroke="none"/><rect x="40" y="40" width="66" height="22" rx="11" fill="#d5dde0" stroke="none" stroke-width="1.5"/><path d="M50 72 l-7 18 M74 72 l-7 18 M98 72 l-7 18 M128 78 l-7 18" stroke="#5f93a8" stroke-width="3" stroke-linecap="round"/>
+<rect x="150" y="140" width="300" height="240" rx="0" fill="#f3e3d4" stroke="#7a4f37" stroke-width="2"/><path d="M126 144 L300 34 L474 144 Z" fill="#c99a7a" stroke="#7a4f37" stroke-width="2"/>
+<rect x="244" y="92" width="112" height="40" rx="4" fill="#cfe2ea" stroke="#3f6676" stroke-width="2"/><text x="300" y="118" font-size="19" fill="#1e180d" font-weight="600" text-anchor="middle" >Small tank</text>
+<path d="M132 146 H96 V214" fill="none" stroke="#5f93a8" stroke-width="5"/><rect x="50" y="214" width="92" height="40" rx="4" fill="#fffcf8" stroke="#1e180d" stroke-width="2"/><text x="96" y="240" font-size="19" fill="#1e180d" font-weight="600" text-anchor="middle" >Filter</text>
+<path d="M96 254 V446 H124" fill="none" stroke="#5f93a8" stroke-width="5" marker-end="url(#a)"/><rect x="132" y="410" width="196" height="96" rx="6" fill="#cfe2ea" stroke="#3f6676" stroke-width="2"/><text x="230" y="450" font-size="20" fill="#1e180d" font-weight="600" text-anchor="middle" >Storage tank</text>
+<text x="230" y="476" font-size="19" fill="#1e180d" font-weight="400" text-anchor="middle" >5,000 litres</text>
+<path d="M328 458 H364" fill="none" stroke="#5f93a8" stroke-width="5"/><rect x="364" y="438" width="76" height="40" rx="4" fill="#fffcf8" stroke="#1e180d" stroke-width="2"/><text x="402" y="464" font-size="19" fill="#1e180d" font-weight="600" text-anchor="middle" >Pump</text>
+<path d="M426 438 V112 H364" fill="none" stroke="#5f93a8" stroke-width="5" marker-end="url(#a)"/><path d="M300 132 V346" fill="none" stroke="#5f93a8" stroke-width="5"/><path d="M300 200 H268" fill="none" stroke="#5f93a8" stroke-width="5" marker-end="url(#a)"/><path d="M300 270 H268" fill="none" stroke="#5f93a8" stroke-width="5" marker-end="url(#a)"/><path d="M300 346 H268" fill="none" stroke="#5f93a8" stroke-width="5" marker-end="url(#a)"/><rect x="162" y="180" width="98" height="40" rx="4" fill="#fffcf8" stroke="#1e180d" stroke-width="2"/><rect x="162" y="250" width="98" height="46" rx="4" fill="#fffcf8" stroke="#1e180d" stroke-width="2"/><rect x="162" y="326" width="98" height="40" rx="4" fill="#fffcf8" stroke="#1e180d" stroke-width="2"/><text x="211" y="206" font-size="18" fill="#1e180d" font-weight="400" text-anchor="middle" >Toilet</text>
+<text x="211" y="269" font-size="18" fill="#1e180d" font-weight="400" text-anchor="middle" >Washing</text>
+<text x="211" y="288" font-size="18" fill="#1e180d" font-weight="400" text-anchor="middle" >machine</text>
+<text x="211" y="352" font-size="18" fill="#1e180d" font-weight="400" text-anchor="middle" >Garden tap</text>
+<circle cx="28" cy="96" r="14" fill="#1e180d" stroke="none"/><text x="28" y="102" font-size="19" fill="#fffcf8" font-weight="600" text-anchor="middle" >1</text>
+<circle cx="28" cy="234" r="14" fill="#1e180d" stroke="none"/><text x="28" y="240" font-size="19" fill="#fffcf8" font-weight="600" text-anchor="middle" >2</text>
+<circle cx="108" cy="484" r="14" fill="#1e180d" stroke="none"/><text x="108" y="490" font-size="19" fill="#fffcf8" font-weight="600" text-anchor="middle" >3</text>
+<circle cx="456" cy="458" r="14" fill="#1e180d" stroke="none"/><text x="456" y="464" font-size="19" fill="#fffcf8" font-weight="600" text-anchor="middle" >4</text>
+<circle cx="326" cy="240" r="14" fill="#1e180d" stroke="none"/><text x="326" y="246" font-size="19" fill="#fffcf8" font-weight="600" text-anchor="middle" >5</text>
+<circle cx="28" cy="582" r="14" fill="#1e180d" stroke="none"/><text x="28" y="588" font-size="19" fill="#fffcf8" font-weight="600" text-anchor="middle" >1</text>
+<text x="52" y="588" font-size="20" fill="#1e180d" font-weight="400" text-anchor="start" >Rain on roof</text>
+<circle cx="28" cy="612" r="14" fill="#1e180d" stroke="none"/><text x="28" y="618" font-size="19" fill="#fffcf8" font-weight="600" text-anchor="middle" >2</text>
+<text x="52" y="618" font-size="20" fill="#1e180d" font-weight="400" text-anchor="start" >Removal of leaves and dirt</text>
+<circle cx="28" cy="642" r="14" fill="#1e180d" stroke="none"/><text x="28" y="648" font-size="19" fill="#fffcf8" font-weight="600" text-anchor="middle" >3</text>
+<text x="52" y="648" font-size="20" fill="#1e180d" font-weight="400" text-anchor="start" >Underground storage</text>
+<circle cx="28" cy="672" r="14" fill="#1e180d" stroke="none"/><text x="28" y="678" font-size="19" fill="#fffcf8" font-weight="600" text-anchor="middle" >4</text>
+<text x="52" y="678" font-size="20" fill="#1e180d" font-weight="400" text-anchor="start" >To small tank under roof</text>
+<circle cx="28" cy="702" r="14" fill="#1e180d" stroke="none"/><text x="28" y="708" font-size="19" fill="#fffcf8" font-weight="600" text-anchor="middle" >5</text>
+<text x="52" y="708" font-size="20" fill="#1e180d" font-weight="400" text-anchor="start" >Use in house and garden</text>
+<text x="14" y="740" font-size="18" fill="#5e5245" font-weight="400" text-anchor="start" font-style="italic">* Storage tank empty: public water supply used</text>
+</svg>

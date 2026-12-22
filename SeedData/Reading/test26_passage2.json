@@ -1,0 +1,162 @@
+{
+  "test": {
+    "title": "Academic Reading Test 26",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "In Praise of the Dung Beetle",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Few creatures have a less glamorous reputation. Dung beetles feed on the waste of other animals, and wherever there are large mammals they appear within minutes, guided by a sense of smell so acute that they can locate a fresh deposit from a considerable distance. On an African savannah a single pile of elephant dung may attract sixteen thousand of them, and it can vanish completely in a couple of hours. There are approximately eight thousand species, on every continent except Antarctica, and they follow three quite different strategies. 'Dwellers' live inside the dung, 'tunnellers' bury it directly underneath, and 'rollers' shape it into a ball and transport it to a safer place."
+      },
+      {
+        "label": "B",
+        "text": "The ancient Egyptians were so impressed by the rollers that they made them sacred. Watching the beetle pushing its ball across the ground, they imagined a god rolling the sun across the sky, and they wore images of the insect as jewellery and buried them with the dead. Contemporary scientists are impressed for considerably more practical reasons. When beetles bury dung, they carry nutrients into the soil that would otherwise be lost, and their tunnels allow air and water to penetrate. They also distribute seeds, and they deprive flies and parasites of a place to breed. A study published in 2006 estimated that they save the American cattle industry 380 million dollars a year."
+      },
+      {
+        "label": "C",
+        "text": "Perhaps the most convincing demonstration of their environmental importance took place in a country that did not have enough of them. Australia possesses hundreds of native species, but these evolved alongside kangaroos, whose droppings are small and dry, and they had little use for the large, wet pats produced by cattle. When Europeans introduced cows in 1788, the dung simply accumulated. By the middle of the twentieth century it was covering enormous areas of grassland, and it had become an ideal breeding environment for flies, which tormented livestock and humans alike. George Bornemissza, an entomologist who had emigrated from Hungary, noticed the difference soon after his arrival in 1950. In the fields of his homeland, he recalled, the dung had always disappeared."
+      },
+      {
+        "label": "D",
+        "text": "Bornemissza proposed that suitable beetles should be imported, and from the mid-1960s he spent two decades searching for them in more than thirty countries. Australia had good reason to be cautious. In 1935 cane toads had been released in Queensland to control an insect pest, with catastrophic consequences for the local wildlife. The government scientists therefore transported only eggs, which were sterilised on the outside to prevent any disease from entering the country, and the beetles were raised for a generation in quarantine before being released. Of the fifty-three species selected, twenty-three became established. In several regions the number of flies fell by as much as ninety per cent, and it is sometimes claimed that the Australian habit of eating outdoors in cafes would have been impossible without them."
+      },
+      {
+        "label": "E",
+        "text": "In the meantime, other researchers had become fascinated by a completely different aspect of the insects' behaviour. Once a roller has made its ball, it must escape quickly, since rivals are always ready to steal it. The most efficient route is a straight line, and this is precisely what the beetle follows, even though it is travelling backwards with its head close to the ground. Marie Dacke, a biologist at Lund University in Sweden, has spent many years establishing how it does this. By day the beetles navigate by the sun, and on moonlit nights by the moon. To her surprise, they also kept to a straight course when there was no moon at all."
+      },
+      {
+        "label": "F",
+        "text": "Dacke and her colleagues suspected that the insects were using the stars, and in 2013 they published the results of an ingenious experiment. They fitted some of the beetles with tiny cardboard caps, which prevented them from seeing the sky, and others with transparent caps of the same weight. The first group wandered aimlessly in every direction, while the second performed normally. The team then moved to a planetarium in Johannesburg, where the night sky could be controlled. When only the brightest stars were displayed, the beetles became confused, but when the pale band of the Milky Way was projected, they travelled almost as directly as they did under a real sky. It was the first evidence that any insect could use the stars to find its way."
+      },
+      {
+        "label": "G",
+        "text": "Notwithstanding their extraordinary abilities, dung beetles are in difficulty. The medicines given to cattle to kill parasites pass into the dung and poison the insects that consume it, and in parts of Europe many species have declined sharply as farmers keep their animals indoors. There is also growing concern about artificial light. Dacke's team has shown that beetles close to a city, unable to see the stars, steer towards bright buildings instead, so that many of them head in the same direction and end up fighting over the same balls. Some farmers have now begun to alter the way they use medicines, and to buy beetles in order to restore the populations on their land. Compared with chemical alternatives, it is a modest investment. The workers, after all, are willing to be paid in dung."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 14,
+      "endNumber": 19,
+      "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "an example of a mistake that influenced a later project",
+          "answer": "D"
+        },
+        {
+          "number": 15,
+          "text": "an explanation of why one kind of beetle needs to move fast",
+          "answer": "E"
+        },
+        {
+          "number": 16,
+          "text": "a religious belief connected with the beetles",
+          "answer": "B"
+        },
+        {
+          "number": 17,
+          "text": "a description of the different ways in which beetles use dung",
+          "answer": "A"
+        },
+        {
+          "number": 18,
+          "text": "ways in which human activity is harming the beetles",
+          "answer": "G"
+        },
+        {
+          "number": 19,
+          "text": "the reason why local beetles could not deal with a problem",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 20,
+      "endNumber": 23,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 20,
+          "text": "Bornemissza wanted to bring foreign beetles to Australia. To avoid introducing ________, only eggs were imported.",
+          "answer": "disease",
+          "acceptedAnswers": [
+            "disease",
+            "diseases"
+          ]
+        },
+        {
+          "number": 21,
+          "text": "The project was successful, and the number of ________ in some areas fell dramatically.",
+          "answer": "flies"
+        },
+        {
+          "number": 22,
+          "text": "In a later experiment, Marie Dacke put small ________ on beetles to stop them from seeing the sky.",
+          "answer": "caps"
+        },
+        {
+          "number": 23,
+          "text": "She found that they were able to travel in a straight line by using the light of the ________ Way.",
+          "answer": "Milky"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 24,
+      "endNumber": 26,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 2? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 24,
+          "text": "Dung beetles are found in every part of the world, including Antarctica.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 25,
+          "text": "Dacke had expected the beetles to lose their way when there was no moon.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 26,
+          "text": "Farmers in Australia now export dung beetles to other countries.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    }
+  ]
+}

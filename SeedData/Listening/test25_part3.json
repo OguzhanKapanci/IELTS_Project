@@ -1,0 +1,451 @@
+{
+  "test": {
+    "title": "Listening Test 25",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "hannah": {
+      "name": "Hannah",
+      "voice": "af_kore",
+      "lang": "en-us"
+    },
+    "luis": {
+      "name": "Luis",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 3,
+    "title": "A survey about the college cafeteria",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test25/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two students, Hannah and Luis, discussing a survey about their college cafeteria. First, you have some time to look at questions 21 to 25."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 25."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "hannah",
+      "text": "Hi, Luis. Did you bring the results? I've been dying to see them."
+    },
+    {
+      "s": "luis",
+      "text": "They're right here. Two hundred and twelve people filled it out, which is way more than I expected."
+    },
+    {
+      "s": "hannah",
+      "text": "Wow! That's fantastic. I thought we'd be lucky to get a hundred. So, how should we present them?"
+    },
+    {
+      "s": "luis",
+      "text": "Well, we asked about five different things, so let's just go through them, one at a time, and write down the main point for each."
+    },
+    {
+      "s": "luis",
+      "text": "Before you ask, yes, I checked them twice. My roommate read the answers out loud and I typed them in, so it only took us one evening. We had to throw away about a dozen, because people had drawn pictures on them instead of answering."
+    },
+    {
+      "s": "hannah",
+      "text": "I'm not surprised. We did hand them out on a Friday afternoon. Were any of the pictures good?"
+    },
+    {
+      "s": "luis",
+      "text": "One of them was a very nice hamburger. OK, let's get started."
+    },
+    {
+      "s": "hannah",
+      "text": "Good plan. The first one was the hot meals. I bet everyone complained about those.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "luis",
+      "text": "No, that's what's interesting. Most people said they were pretty good. But look at this. \"It was pasta again.\" \"Pasta three times this week.\" They just want the menu to change more often.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "OK, so not enough variety. That's easy enough to fix. What about the salad bar?",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "luis",
+      "text": "That one's more of a problem. A big plate of salad costs nine dollars, and a burger's only six. A lot of people said they'd like to eat more healthily, but they can't afford it.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "That's crazy. You'd think it would be the other way around. I'm not surprised they're annoyed. Then there's the coffee.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "luis",
+      "text": "Ah, yes. Nobody had anything bad to say about the taste, or the price. It's just that there's only one machine, and between classes there are thirty people standing in front of it.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "I know, I've given up. By the time you get to the front, your class has started. All right, the seating area?",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "luis",
+      "text": "People like the new chairs. The trouble is, you can't hear yourself think in there. Somebody wrote, \"It's like eating lunch in an airport.\" It's got that hard floor, and there's nothing on the walls, so every sound just bounces around.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "That's so true. I always end up shouting. And the last one was the opening hours.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "luis",
+      "text": "Yes. It closes at six, and that's no good for people who have evening classes. There are about four hundred of them, and they've got nothing but the candy machine.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Right. So it needs to stay open later, at least on weekdays. That's a really clear result.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 26 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "hannah",
+      "text": "So, now we've got to turn this into a presentation. Before we start, though, Professor Ames asked us to say what was wrong with our method. There's always something."
+    },
+    {
+      "s": "luis",
+      "text": "I think I know what it is. The questions were fine, because we tested them first, and we had plenty of answers. But we handed the survey out in the cafeteria itself. So we only heard from the people who go there.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Oh, of course. We never talked to the ones who bring their own lunch. And they're probably the ones who dislike it most! That's a serious weakness. We'll have to admit that.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "luis",
+      "text": "Don't worry, she'll be pleased that we noticed. Now, was there anything in there that really surprised you?"
+    },
+    {
+      "s": "hannah",
+      "text": "Yes, actually. I'd expected the first-year students to be the least satisfied, because they've just left home. But they were the happiest of all. It was the people in their final year who were fed up with it.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "luis",
+      "text": "I guess after four years, anyone would be. I hadn't noticed that. Let's make a chart of it.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Definitely. A bar chart would be best, one bar for each year. I know you love pie charts, but you can't compare four different groups with a pie chart. And please don't put it all in a table, because nobody will read it.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "luis",
+      "text": "All right, all right. Bars it is. What about the comments? Some of them are hilarious.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "I'd love to include a few, but we've only got ten minutes. Why don't we put them on a sheet of paper and hand it out at the end? Then people can read them on the way home, and we won't have to spend time on them.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "luis",
+      "text": "A handout. That's a nice idea. I'll type them up, and I'll take out the rude ones.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Probably wise. And who's going to do the talking?"
+    },
+    {
+      "s": "luis",
+      "text": "Let's split it. I'll do the introduction and the method, and you can do the results, since you're better with numbers."
+    },
+    {
+      "s": "hannah",
+      "text": "Fine. And then there's one more thing I'd like to do. We've gone to all this trouble, so it seems a shame if only our class hears about it. I think we should send a copy to the manager of the cafeteria.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "luis",
+      "text": "Yes! I was talking to him last week, as a matter of fact, and he said he'd love to see it. He seems like a nice guy. He told me that no one ever tells him anything, they just complain to each other.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "hannah",
+      "text": "Great. Let's do that as soon as it's been graded. Who knows, we might even get a second coffee machine."
+    },
+    {
+      "s": "luis",
+      "text": "I'd settle for a day without pasta. OK, shall we meet tomorrow and start on the slides?"
+    },
+    {
+      "s": "hannah",
+      "text": "Sure. Ten o'clock, in the library. I'll bring the coffee, so I'd better leave home at eight."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 21,
+      "endNumber": 25,
+      "instructions": "What problem did people mention with each of the following? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 21–25.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "People have to wait too long."
+        },
+        {
+          "key": "B",
+          "text": "It does not suit students with evening classes."
+        },
+        {
+          "key": "C",
+          "text": "It is too expensive."
+        },
+        {
+          "key": "D",
+          "text": "It is not clean enough."
+        },
+        {
+          "key": "E",
+          "text": "There is not enough choice."
+        },
+        {
+          "key": "F",
+          "text": "The staff are unfriendly."
+        },
+        {
+          "key": "G",
+          "text": "It is too noisy."
+        }
+      ],
+      "layout": {
+        "boxTitle": "Problems",
+        "title": "The college cafeteria"
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 21,
+          "text": "hot meals",
+          "answer": "E"
+        },
+        {
+          "number": 22,
+          "text": "salad bar",
+          "answer": "C"
+        },
+        {
+          "number": 23,
+          "text": "coffee",
+          "answer": "A"
+        },
+        {
+          "number": 24,
+          "text": "seating area",
+          "answer": "G"
+        },
+        {
+          "number": 25,
+          "text": "opening hours",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 26,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 26,
+          "text": "What was the main weakness of the students' method?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "The questions were not tested."
+            },
+            {
+              "key": "B",
+              "text": "Only people in the cafeteria were asked."
+            },
+            {
+              "key": "C",
+              "text": "Too few people answered."
+            }
+          ]
+        },
+        {
+          "number": 27,
+          "text": "What did Hannah find surprising about the results?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "New students were the most satisfied."
+            },
+            {
+              "key": "B",
+              "text": "Older students ate there most often."
+            },
+            {
+              "key": "C",
+              "text": "All the students had similar opinions."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "How will the students show the results?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "in a table"
+            },
+            {
+              "key": "B",
+              "text": "in a pie chart"
+            },
+            {
+              "key": "C",
+              "text": "in a bar chart"
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "What will they do with people's comments?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "leave them out completely"
+            },
+            {
+              "key": "B",
+              "text": "read them aloud"
+            },
+            {
+              "key": "C",
+              "text": "give them out on paper"
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What does Hannah suggest doing after the presentation?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "sending the results to the cafeteria manager"
+            },
+            {
+              "key": "B",
+              "text": "repeating the survey with more people"
+            },
+            {
+              "key": "C",
+              "text": "writing an article about the survey"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

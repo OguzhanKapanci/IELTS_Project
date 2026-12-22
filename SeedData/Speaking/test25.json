@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 25",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 25",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Hannah",
+    "part1": {
+      "topics": [
+        {
+          "name": "Your home town",
+          "intro": "Let's talk about your home town. Where is your home town?",
+          "questions": [
+            "What do you like most about your home town?",
+            "Is it a good place for young people to live? Why or why not?",
+            "Has your home town changed much since you were a child?"
+          ]
+        },
+        {
+          "name": "Tea and coffee",
+          "intro": "Now let's talk about tea and coffee.",
+          "questions": [
+            "Do you prefer tea or coffee? Why?",
+            "When do you usually drink it?",
+            "Do people in your country often invite friends for tea or coffee?",
+            "Did you drink tea or coffee when you were a child?"
+          ]
+        },
+        {
+          "name": "Keys",
+          "intro": "Let's move on to talk about keys.",
+          "questions": [
+            "How many keys do you usually carry with you?",
+            "Have you ever lost your keys?",
+            "Would you like to use your phone instead of a key? Why or why not?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe an animal that you find interesting.",
+      "points": [
+        "what kind of animal it is",
+        "where it lives",
+        "how you learned about it"
+      ],
+      "ending": "and explain why you find this animal interesting.",
+      "roundingOff": "Would you like to see this animal more often?"
+    },
+    "part3": {
+      "theme": "animals and people",
+      "questions": [
+        "Why do people like watching programmes about wild animals?",
+        "How do children benefit from learning about animals?",
+        "What jobs do animals do for people in your country?",
+        "Is it right to keep wild animals in zoos?",
+        "Why are some kinds of animals disappearing?",
+        "Who should be responsible for protecting wild animals, governments or ordinary people?",
+        "Do people who live in cities understand nature less well than people who live in the countryside?",
+        "Will people eat less meat in the future?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

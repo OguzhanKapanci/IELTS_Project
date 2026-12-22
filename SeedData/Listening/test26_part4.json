@@ -1,0 +1,363 @@
+{
+  "test": {
+    "title": "Listening Test 26",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lecturer": {
+      "name": "Lecturer",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: how sea turtles find their way",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test26/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear part of a lecture about sea turtles. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lecturer",
+      "text": "Good morning. Today I'd like to tell you about one of the great travelers of the natural world. I'm going to concentrate on one animal, the loggerhead sea turtle, and in particular on the ones that are born on the beaches of Florida. Their story begins in the middle of the night."
+    },
+    {
+      "s": "lecturer",
+      "text": "Let me introduce the animal first. An adult loggerhead weighs about two hundred and fifty pounds, and it gets its name from its head, which really is enormous."
+    },
+    {
+      "s": "lecturer",
+      "text": "It needs a big one, because it has very powerful jaws, and it can crush a crab as easily as you'd bite into a cracker. They grow slowly, and they live for a long time, probably seventy years or more. But only about one in a thousand gets that far, and you'll soon see why."
+    },
+    {
+      "s": "lecturer",
+      "text": "The female comes out of the ocean, drags herself up the beach, and digs a hole with her back legs. She lays about a hundred eggs, covers them up, and goes back to the water.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "She'll never see them again. And here's the first strange fact. Whether the babies turn out to be male or female isn't decided when the eggs are laid. It depends on the temperature of the sand.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "If it's warm, they'll be female, and if it's cooler, they'll be male. As the climate gets hotter, there are now some beaches in Florida where almost no males are being born.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "After about two months, the eggs hatch. The babies dig their way out together, usually at night, and then they have to get to the ocean as fast as they can, because there are crabs and birds waiting for them.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "How do they know which way to go? They head for the brightest thing they can see. For millions of years, that was the horizon over the ocean, with the moon and the stars reflected in the water.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "But today, it's often a hotel. Thousands of them crawl in the wrong direction every year, and that's why a lot of towns now ask people to turn off their lights during the nesting season.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Once they're in the water, they can't see the moon anymore, because they're too low. So they do something else. They swim straight into the waves.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Close to the shore, waves always come in toward the beach, so if you keep swimming into them, you'll end up in deep water. They keep that up for about a day, without stopping, and they don't even eat.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Then they reach a huge system of currents that goes all the way around the North Atlantic, like a giant wheel. They'll spend the next several years in it, traveling past Portugal and the coast of Africa, before they come back to Florida.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "For a long time, nobody knew where they went. Scientists used to call this period \"the lost years.\" The babies are too small to carry most kinds of equipment, but quite recently, researchers managed to stick tiny solar-powered tags on them.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "And it turned out that a lot of them were living in floating seaweed, which hides them from their enemies and keeps them warm.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "But there's a danger here. If they leave this system of currents, especially in the north, the water's too cold, and they'll die. So how do they know when to turn?",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "In the nineteen nineties, a biologist named Ken Lohmann came up with a brilliant experiment.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "He put baby turtles in a large tank of water, and he gave each of them a tiny swimsuit, attached to a line, so that he could record which way they were swimming. And around the tank, he built a set of coils that let him control the magnetic field.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "When he copied the magnetic field that you'd find near Portugal, the turtles turned south. When he copied the one near the coast of Florida, they swam east.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Now, remember, these babies had never been in the ocean in their lives. They were born with a kind of map inside them. Lohmann compared it to a set of instructions, that says, \"When you feel this, turn left.\"",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "And that isn't the end of the story. About twenty-five years later, when the females are ready to lay their own eggs, they come back. And they don't choose just any beach. They return to the same area where they were born.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The best explanation we have is that every part of the coast has its own magnetic signature, and that they learn it when they hatch. When they get close, they may use their sense of smell as well, but we're less sure about that.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So what are the threats to these animals? Well, there are several. They get caught by accident in fishing nets, and because they have to breathe air, they drown. The good news is that there's a simple solution.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "It's a metal grid that's fitted inside the net, with a kind of door. The shrimp go through, but the turtle's pushed out. In the United States, shrimp boats have had to use these since the late nineteen eighties, and they've saved a huge number of turtles.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Another problem is plastic. A bag floating in the water looks very much like a jellyfish, and that's one of a turtle's favorite foods.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "More recent research suggests that it isn't only the way it looks. After a week in the ocean, plastic starts to smell like food too. So for a turtle, it's almost impossible to resist.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "If you'd like to help, there's something very simple that you can do the next time you're at the beach. If you've dug any holes, or built a sandcastle, make the sand flat again before you go home.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "A hole that looks like nothing to you is a deadly trap for an animal that's two inches long. And if you're ever lucky enough to see a turtle coming out of the water at night, stay still, stay quiet, and don't use a flashlight. She's come a very long way to be there.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "OK, any questions? If not, we'll take a short break, and then I'll show you the film."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. You now have thirty seconds to check your answers to Part 4."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Loggerhead sea turtles",
+        "lines": [
+          {
+            "h": "On the beach"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "h": "In the ocean"
+          },
+          {
+            "q": 33
+          },
+          {
+            "q": 34
+          },
+          {
+            "h": "Ken Lohmann's experiment"
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "h": "Returning to the beach"
+          },
+          {
+            "q": 37
+          },
+          {
+            "h": "Threats"
+          },
+          {
+            "q": 38
+          },
+          {
+            "q": 39
+          },
+          {
+            "h": "How to help"
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "The ________ of the sand decides whether a baby will be male or female",
+          "answer": "temperature"
+        },
+        {
+          "number": 32,
+          "text": "Baby turtles can be confused by ________ from buildings",
+          "answer": "lights",
+          "acceptedAnswers": [
+            "lights",
+            "light"
+          ]
+        },
+        {
+          "number": 33,
+          "text": "To reach deep water, they swim into the ________",
+          "answer": "waves",
+          "acceptedAnswers": [
+            "waves",
+            "wave"
+          ]
+        },
+        {
+          "number": 34,
+          "text": "Many young turtles live in floating ________",
+          "answer": "seaweed"
+        },
+        {
+          "number": 35,
+          "text": "He put baby turtles wearing a type of swimsuit in a ________",
+          "answer": "tank"
+        },
+        {
+          "number": 36,
+          "text": "He showed that they are born with a kind of ________",
+          "answer": "map"
+        },
+        {
+          "number": 37,
+          "text": "Females may also use their sense of ________ to find the beach",
+          "answer": "smell"
+        },
+        {
+          "number": 38,
+          "text": "Shrimp boats must use a grid made of ________",
+          "answer": "metal"
+        },
+        {
+          "number": 39,
+          "text": "Plastic bags look similar to ________",
+          "answer": "jellyfish"
+        },
+        {
+          "number": 40,
+          "text": "Visitors should fill in any ________ that they have made in the sand",
+          "answer": "holes",
+          "acceptedAnswers": [
+            "holes",
+            "hole"
+          ]
+        }
+      ]
+    }
+  ]
+}

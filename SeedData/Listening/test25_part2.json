@@ -1,0 +1,370 @@
+{
+  "test": {
+    "title": "Listening Test 25",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "guide": {
+      "name": "Guide",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 2,
+    "title": "A visit to Harbor Aquarium",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test25/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a guide welcoming a group of visitors to an aquarium. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "Hello, everybody, and welcome to Harbor Aquarium. I'm Kevin, and I look after the visitor program here. I can see a few of you looking at the penguins on the poster already, so don't worry, I'll tell you how to find them in a minute."
+    },
+    {
+      "s": "guide",
+      "text": "First, though, a little bit about the place, and one or two tips to help you make the most of your day."
+    },
+    {
+      "s": "guide",
+      "text": "We've been open for nearly thirty years. The building itself is much older than that. A lot of people guess that it used to be a boat factory, because of the high roof, or a fish market, because, well, you can imagine. In fact, it was a power station.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "It burned coal that came in by ship, and it supplied electricity to half the city until it was closed down in the nineteen eighties. If you look up, you can still see the enormous hooks where the machines used to hang.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "You may have read about us in the newspaper last month. I'm happy to say that it was good news for once. It wasn't about the new parking lot, which is still causing us a few headaches.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "It was because one of our sea turtles, whose name is Pickle, was finally released back into the ocean. She was found on a beach two years ago, tangled up in a fishing net, and she was in very bad shape.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Our vets worked miracles. We put a small transmitter on her shell, and she's already swum about nine hundred miles.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Now, there are feeding times throughout the day, and you'll find a list on the back of your ticket. If you can only make it to one of them, I'd skip the sharks, to be honest.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Everyone expects a lot of splashing and teeth, but they only eat twice a week, and they're very polite about it. The one that you really shouldn't miss is the sea otters, at eleven thirty.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "They crack open the shells on their stomachs, and then they juggle with the pieces. The octopus is fun as well, but it's so crowded in there that you might not see much.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "And one request. You're very welcome to take pictures, and we love it when you share them. But please switch off your flash.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "The glass protects the animals from noise, so you don't have to whisper, but there's nothing to protect them from a bright light. Some of them live hundreds of feet down, where it's dark all the time, and it really does upset them.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "OK, let's take a look at the floor plan. You should each have one. We're standing at the entrance, at the bottom of the plan. Right in front of us, in the middle of the building, is the main tank. It's round, and you can walk all the way around it."
+    },
+    {
+      "s": "guide",
+      "text": "From there, a corridor goes straight on to the theater, at the top. There's another corridor on the left, which takes you to the whale hall, and one on the right, which leads to the outdoor deck."
+    },
+    {
+      "s": "guide",
+      "text": "You probably don't want to carry your coats and bags around all day, so let's start with the lockers. They're very close.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "As you come in through the entrance, they're right here on your right-hand side, before you get to the main tank. They cost a dollar, but you get it back when you leave.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Most of the kids will be asking for the penguins. To find them, walk around the main tank, and take the corridor on the right, as if you were going to the outdoor deck.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "You'll see the penguins about halfway along, on the right-hand side of the corridor. Bring a sweater, because it's freezing in there.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Then there's the touch pool, where you can put your hand in the water and hold a starfish. For that, you need the corridor on the other side of the main tank, the one that goes to the whale hall. Walk along it, and before you reach the hall, you'll see the touch pool on your right.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "My own favorite is the jellyfish room. It's completely dark, except for the tanks, and there's quiet music playing. I go there when I've had a bad day.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "From the main tank, go straight on toward the theater. When you're facing the theater doors, the jellyfish room is just to the right of them.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "If you go to the other side of the theater, to the left of the doors, you'll come to the shark tunnel. It's made of glass, and it's about forty feet long. They swim right over your head. There's sometimes a line, so I'd go first thing in the morning, or after three.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "By that time, you'll be hungry. The café has just been moved. It used to be next to the entrance, on the left, but we needed that room for school groups.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "To get to the new one, go along the corridor to the whale hall, right to the end. When you get to the hall, turn left, and you'll see the café in the corner. It has a wonderful view of the harbor.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "So, that's about it. The whole place is on one floor, so it's easy to get around with a stroller or a wheelchair. If you get lost, just look for somebody in a green shirt. We close at six. Have a great day, and say hello to the penguins for me."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 11,
+          "text": "What was the building originally used as?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "a boat factory"
+            },
+            {
+              "key": "B",
+              "text": "a power station"
+            },
+            {
+              "key": "C",
+              "text": "a fish market"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Why was the aquarium in the news last month?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "A turtle was returned to the ocean."
+            },
+            {
+              "key": "B",
+              "text": "It opened a new parking lot."
+            },
+            {
+              "key": "C",
+              "text": "It won an award for its work with animals."
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Which feeding time does the guide recommend most?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "the sharks"
+            },
+            {
+              "key": "B",
+              "text": "the octopus"
+            },
+            {
+              "key": "C",
+              "text": "the sea otters"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What are visitors asked not to do?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "use a flash"
+            },
+            {
+              "key": "B",
+              "text": "make a noise"
+            },
+            {
+              "key": "C",
+              "text": "share their photographs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 15,
+      "endNumber": 20,
+      "instructions": "Label the plan below. Write the correct letter, A–H, next to questions 15–20.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "layout": {
+        "title": "Harbor Aquarium",
+        "image": "/img/listening/test25_map.svg",
+        "imageAlt": "Floor plan of Harbor Aquarium. The entrance is at the bottom in the middle. The round main tank is in the centre of the building. One corridor goes up from the main tank to the theater at the top, one goes left to the whale hall and one goes right to the outdoor deck. Eight places are marked with the letters A to H."
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 15,
+          "text": "Lockers",
+          "answer": "F"
+        },
+        {
+          "number": 16,
+          "text": "Penguins",
+          "answer": "D"
+        },
+        {
+          "number": 17,
+          "text": "Touch pool",
+          "answer": "G"
+        },
+        {
+          "number": 18,
+          "text": "Jellyfish room",
+          "answer": "B"
+        },
+        {
+          "number": 19,
+          "text": "Shark tunnel",
+          "answer": "A"
+        },
+        {
+          "number": 20,
+          "text": "Café",
+          "answer": "H"
+        }
+      ]
+    }
+  ]
+}

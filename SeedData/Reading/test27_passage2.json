@@ -1,0 +1,228 @@
+{
+  "test": {
+    "title": "Academic Reading Test 27",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "Reading the Rings",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Almost everybody knows that the age of a tree can be determined by counting the rings in its trunk. In regions with distinct seasons, a tree produces pale, porous wood in spring, when growth is rapid, and darker, denser wood in late summer, and the contrast between them creates one visible ring for every year of its life. What is less widely appreciated is that the rings are not identical. A favourable year leaves a wide ring and a drought leaves a narrow one, and since neighbouring trees experience the same weather, they all record the same irregular sequence. The result resembles a printed barcode, and like a barcode it can be compared and matched with others. This simple observation is the foundation of the science of dendrochronology."
+      },
+      {
+        "label": "B",
+        "text": "Its founder was not a botanist but an astronomer. Andrew Ellicott Douglass, who worked at an observatory in Arizona at the beginning of the twentieth century, was investigating whether variations in the activity of the sun influenced the climate of the Earth. Meteorological records in the region extended back only a few decades, so he turned to the pine trees that surrounded him. He soon realised that he could recognise the same pattern in trees that had been felled many kilometres apart. Moreover, if the inner rings of a living tree corresponded to the outer rings of an old beam, the two sequences could be joined together, in a procedure now called cross-dating, and the record extended further into the past than the lifetime of any individual tree."
+      },
+      {
+        "label": "C",
+        "text": "Archaeologists immediately understood the extraordinary significance of this discovery. The south-western United States contains spectacular ruined villages constructed by the ancestors of the Pueblo peoples, but nobody could say when they had been inhabited. By comparing timbers from the ruins, Douglass assembled a sequence covering 585 years. Unfortunately, it was not connected to his sequence from living trees, and there was no means of knowing how long the gap between them might be. In June 1929, at a site in the town of Show Low, his assistants uncovered a charred piece of wood, which was labelled HH-39. Douglass spent the evening examining it by lamplight. Its rings connected the two sequences perfectly, and before midnight he was able to announce the construction dates of dozens of ancient settlements."
+      },
+      {
+        "label": "D",
+        "text": "The technique has since been applied to objects of every description. Specialists at the University of Hamburg, for instance, have used the oak panels on which paintings were executed to demonstrate that certain works attributed to famous artists could not possibly be genuine, because the tree had still been growing when the artist died. Ships, furniture, musical instruments and even the doors of medieval churches have been investigated in the same way. In 2001 American researchers settled a long and bitter argument about a violin known as the Messiah, which some experts had denounced as a nineteenth-century copy. The rings in the wood indicated that it dated from the lifetime of its supposed maker, Antonio Stradivari. Such evidence has limitations, however. It establishes the earliest date at which an object could have been manufactured, but not whether the timber was stored for several years beforehand."
+      },
+      {
+        "label": "E",
+        "text": "An even more remarkable development followed a discovery by a Japanese physicist, Fusa Miyake. In 2012 she reported that trees contained an unusually high concentration of radioactive carbon in the ring corresponding to the year 775, and subsequently she identified a similar event in 993. Both are believed to have been caused by enormous storms on the surface of the sun. Because the effect was experienced simultaneously throughout the world, it provides a marker that can be recognised in any piece of wood. In 2021 researchers exploited it to resolve one of the great uncertainties of medieval history. Timber from a Viking settlement in Newfoundland, on the east coast of Canada, was found to contain the marker, and there were exactly twenty-eight further rings between it and the bark. The trees had therefore been cut down in the year 1021, which demonstrates that Europeans were present in the Americas almost five centuries before Columbus."
+      },
+      {
+        "label": "F",
+        "text": "For climate scientists, meanwhile, trees have fulfilled the ambition that Douglass originally had for them. Continuous sequences now extend back more than twelve thousand years in central Europe, and they provide information about rainfall and temperature long before the invention of the thermometer. Among other purposes, they have been used to investigate the severe droughts that accompanied the decline of several civilisations, and to establish how exceptional present conditions are. Researchers rarely need to harm the trees in order to obtain this information, since a sample no thicker than a pencil can be extracted with a hollow drill, and the hole is quickly sealed by the tree itself. The principal threat comes from elsewhere. Ancient forests are disappearing through fire, disease and commercial exploitation, and with each of them an irreplaceable archive is destroyed that has never been read."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_HEADINGS",
+      "startNumber": 14,
+      "endNumber": 19,
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii. There are more headings than you need.",
+      "optionList": [
+        {
+          "key": "i",
+          "text": "Testing whether objects are what people claim"
+        },
+        {
+          "key": "ii",
+          "text": "A valuable record that is at risk"
+        },
+        {
+          "key": "iii",
+          "text": "A scientist from a different field"
+        },
+        {
+          "key": "iv",
+          "text": "How events on the sun solved a historical puzzle"
+        },
+        {
+          "key": "v",
+          "text": "Why some trees live longer than others"
+        },
+        {
+          "key": "vi",
+          "text": "A natural pattern shared by many trees"
+        },
+        {
+          "key": "vii",
+          "text": "The best kinds of wood for building"
+        },
+        {
+          "key": "viii",
+          "text": "A missing link is found"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "Paragraph A",
+          "answer": "vi"
+        },
+        {
+          "number": 15,
+          "text": "Paragraph B",
+          "answer": "iii"
+        },
+        {
+          "number": 16,
+          "text": "Paragraph C",
+          "answer": "viii"
+        },
+        {
+          "number": 17,
+          "text": "Paragraph D",
+          "answer": "i"
+        },
+        {
+          "number": 18,
+          "text": "Paragraph E",
+          "answer": "iv"
+        },
+        {
+          "number": 19,
+          "text": "Paragraph F",
+          "answer": "ii"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 20,
+      "endNumber": 23,
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 20,
+          "text": "A narrow ring is a sign that there was a ________ in that year.",
+          "answer": "drought"
+        },
+        {
+          "number": 21,
+          "text": "Douglass originally wanted to find out whether changes in the activity of the ________ had an effect on the climate.",
+          "answer": "sun"
+        },
+        {
+          "number": 22,
+          "text": "Tree rings were used to discover the true age of a famous ________.",
+          "answer": "violin"
+        },
+        {
+          "number": 23,
+          "text": "Samples are taken from living trees with a hollow ________.",
+          "answer": "drill"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 24,
+      "endNumber": 26,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 24,
+          "text": "Why was the piece of wood called HH-39 important?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was the oldest piece of wood that had been found."
+            },
+            {
+              "key": "B",
+              "text": "It joined two separate records."
+            },
+            {
+              "key": "C",
+              "text": "It proved that Douglass had made a mistake."
+            },
+            {
+              "key": "D",
+              "text": "It came from a tree that was still alive."
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "What limitation of the technique is mentioned?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "It cannot be used on painted wood."
+            },
+            {
+              "key": "B",
+              "text": "It works only with wood from America."
+            },
+            {
+              "key": "C",
+              "text": "It damages the object that is being tested."
+            },
+            {
+              "key": "D",
+              "text": "It cannot show how long the wood was kept before it was used."
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "text": "What do we learn about the Viking settlement in Newfoundland?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "Its trees were cut down in 1021."
+            },
+            {
+              "key": "B",
+              "text": "It was destroyed by a storm."
+            },
+            {
+              "key": "C",
+              "text": "It was built in 993."
+            },
+            {
+              "key": "D",
+              "text": "It was occupied for almost five centuries."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
