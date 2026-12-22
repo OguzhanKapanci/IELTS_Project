@@ -1,0 +1,181 @@
+{
+  "test": {
+    "title": "Academic Reading Test 21",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "In Stitches: The Story of the Sewing Machine",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "For most of human history, every garment was assembled by hand. An experienced tailor could make perhaps forty stitches a minute, and a simple shirt required more than fourteen hours of concentrated work. Since clothing was so expensive to produce, ordinary families in Europe and North America owned few garments and repaired them repeatedly. The spinning and weaving of cloth had been mechanised by the end of the eighteenth century, which meant that fabric was becoming considerably cheaper and more plentiful, yet the final stage of production remained as slow as it had been for centuries. Numerous inventors recognised the opportunity, but most of them made the same mistake: they attempted to build a machine that imitated the movements of a human hand."
+      },
+      {
+        "label": "",
+        "text": "The first person to put a sewing machine to practical use was Barthélemy Thimonnier, a French tailor who obtained a patent in 1830. His device, constructed largely of wood, used a hooked needle and a single thread to produce a chain stitch similar to that found in embroidery. It was slow by later standards, but it worked, and by 1841 approximately eighty of his machines were making uniforms for the French army in a Paris workshop. Their success was short-lived. A crowd of tailors, convinced that the invention would destroy their livelihoods, broke into the premises and wrecked the equipment. Thimonnier continued to improve his design for years afterwards, but he never recovered financially and died in poverty in 1857."
+      },
+      {
+        "label": "",
+        "text": "In the United States, meanwhile, an inventor named Walter Hunt had devised a machine based on an entirely different principle. Instead of a single thread, it used two: one was carried by a needle with its eye near the point, while the other was passed through the resulting loop by a small shuttle beneath the fabric. The outcome was the lockstitch, which was far less likely to come undone. Remarkably, Hunt did not apply for a patent. According to a frequently repeated account, his daughter warned him that the machine would leave thousands of seamstresses unemployed, and he abandoned the project. It was consequently left to Elias Howe, a mechanic from Massachusetts, to patent a lockstitch machine in 1846. Howe demonstrated its potential by competing against five skilled seamstresses and finishing before any of them, but American manufacturers considered the machine too expensive, and he departed for England in the hope of finding customers there."
+      },
+      {
+        "label": "",
+        "text": "When Howe returned to America in 1849, he discovered that sewing machines were being sold by several companies, many of which had copied features of his design. The most successful of his rivals was soon Isaac Merritt Singer, a former actor with a talent for publicity. Singer's first machine, which appeared in 1851, held the needle vertically rather than horizontally and supported the fabric on a flat table. It could also be operated by a foot pedal, known as a treadle, which left both of the user's hands free to guide the material. Howe took his competitors to court and eventually won, obliging them to pay him a fee for every machine they sold. So many overlapping patents now existed, however, that no manufacturer could build a satisfactory machine without being sued by another. In 1856 the leading companies resolved the dispute by agreeing to share their patents and divide the income, an arrangement later copied by other industries."
+      },
+      {
+        "label": "",
+        "text": "The remaining obstacle was price. In the 1850s a sewing machine cost around a hundred dollars, at a time when a typical American family earned about five hundred dollars a year. Edward Clark, Singer's business partner, introduced a solution in 1856 that would transform the way people shopped: customers could take a machine home after making a small initial payment and pay the remainder in monthly instalments. Sales roughly tripled within a year. The company also offered discounts to people who surrendered an old machine, and employed young women to give demonstrations in elegant showrooms, which helped to persuade sceptical husbands that their wives were capable of operating complicated equipment."
+      },
+      {
+        "label": "",
+        "text": "The consequences were far-reaching. A man's shirt that had taken over fourteen hours to sew by hand could be completed in little more than an hour by machine. Factories producing ready-made clothing expanded rapidly, particularly during the American Civil War, when enormous numbers of uniforms were required. The measurements collected from soldiers subsequently provided manufacturers with the information they needed to establish standard sizes for men. At home, the machine made it possible for families to follow fashion, especially after Ebenezer Butterick began selling paper patterns in graded sizes in 1863."
+      },
+      {
+        "label": "",
+        "text": "Not everyone benefited equally, however. The seamstresses whose labour the machine was supposed to lighten frequently found themselves working equally long hours in crowded workshops for even lower wages, since employers simply expected them to produce more. At home, too, the time saved was often absorbed by rising expectations, as households came to own more clothes and to change them more frequently. The sewing machine had certainly ended the drudgery of hand stitching, but, like many later inventions, it altered the nature of domestic work without necessarily reducing it."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 1,
+      "endNumber": 7,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "By the end of the eighteenth century, cloth was becoming cheaper.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 2,
+          "text": "Thimonnier's sewing machine was made mainly of metal.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 3,
+          "text": "Thimonnier's machines were used to make clothing for soldiers.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 4,
+          "text": "The tailors who destroyed Thimonnier's machines were sent to prison.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 5,
+          "text": "Walter Hunt obtained a patent for his lockstitch machine.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 6,
+          "text": "Howe's demonstration persuaded American manufacturers to buy his machine.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 7,
+          "text": "Howe sold a large number of machines in England.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 8,
+      "endNumber": 13,
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "How the sewing machine became successful",
+        "lines": [
+          {
+            "h": "Singer's machine (1851)"
+          },
+          {
+            "t": "needle was held vertically"
+          },
+          {
+            "q": 8
+          },
+          {
+            "h": "Legal problems"
+          },
+          {
+            "q": 9
+          },
+          {
+            "h": "Selling the machines"
+          },
+          {
+            "q": 10
+          },
+          {
+            "q": 11
+          },
+          {
+            "h": "Effects on clothing"
+          },
+          {
+            "q": 12
+          },
+          {
+            "q": 13
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 8,
+          "text": "foot pedal meant that both the user's ________ were free",
+          "answer": "hands"
+        },
+        {
+          "number": 9,
+          "text": "1856: leading companies agreed to share their ________",
+          "answer": "patents"
+        },
+        {
+          "number": 10,
+          "text": "customers could pay in monthly ________",
+          "answer": "instalments",
+          "acceptedAnswers": [
+            "instalments",
+            "installments"
+          ]
+        },
+        {
+          "number": 11,
+          "text": "________ were available to people who handed in an old machine",
+          "answer": "discounts"
+        },
+        {
+          "number": 12,
+          "text": "standard sizes for men were based on the measurements of ________",
+          "answer": "soldiers"
+        },
+        {
+          "number": 13,
+          "text": "paper ________ for making clothes at home were sold from 1863",
+          "answer": "patterns"
+        }
+      ]
+    }
+  ]
+}

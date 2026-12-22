@@ -5,7 +5,12 @@ namespace IELTS_Project.ViewModels
     // ExamPassage.ContentJson içindeki Writing görev tanımı
     public record WritingTaskDef(int MinWords, int SuggestedMinutes, List<string> Prompt, ChartDef? Chart);
 
-    public record ChartDef(string Type, string Title, string YLabel, List<string> Categories, List<ChartSeriesDef> Series);
+    // Süreç şeması ("process") ve harita ("map") veriden çizilmez: Images resimleri, Facts resimde görünenlerin yazılı halidir
+    // (puanlayıcı ve ekran okuyucular resmi göremez).
+    public record ChartDef(string Type, string Title, string YLabel, List<string> Categories, List<ChartSeriesDef> Series,
+                           List<ChartImageDef>? Images = null, List<string>? Facts = null);
+
+    public record ChartImageDef(string Src, string? Caption);
 
     public record ChartSeriesDef(string Name, List<double> Values);
 

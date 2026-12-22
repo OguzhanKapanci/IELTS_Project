@@ -1,0 +1,202 @@
+{
+  "test": {
+    "title": "Academic Reading Test 22",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "Safe Passage: Helping Wildlife Cross the Road",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Roads kill animals on a scale that few drivers appreciate. According to one estimate, about a million vertebrates die on American roads every day, and the collisions are dangerous for people too, causing some two hundred human deaths each year in the United States alone. Yet the casualties that can be counted represent only part of the damage. Many species are so disturbed by traffic that they refuse to approach a busy highway at all. Small creatures such as frogs and salamanders are particularly vulnerable, since entire populations may attempt to cross a road on a single wet night in spring. For more nervous species a road functions as a wall, dividing a population that was once continuous into isolated fragments. Cut off from potential mates, such groups gradually lose their genetic diversity, and over several generations they become increasingly vulnerable to disease."
+      },
+      {
+        "label": "B",
+        "text": "The most ambitious response has been to build crossings for the exclusive use of wildlife. Some of the earliest were constructed in France in the 1950s, at the request of hunters who wanted deer to move freely between forests. The Netherlands subsequently adopted the idea with enthusiasm and now has hundreds of structures, ranging from small tunnels for badgers to a landscaped bridge near the town of Hilversum that extends for eight hundred metres, spanning a railway line, a road and a sports complex. Elsewhere engineers have produced solutions as varied as the animals themselves. On Christmas Island, in the Indian Ocean, a steep metal bridge carries red crabs over the road during their annual migration, while in Australia ropes are suspended above highways for possums and other species that rarely descend from the trees."
+      },
+      {
+        "label": "C",
+        "text": "The most thoroughly studied examples are in Banff National Park, in the Canadian Rockies, where the country's principal highway cuts through a valley used by bears, wolves and elk. When the road was widened towards the end of the twentieth century, fences were installed on either side, together with a series of underpasses and two bridges covered with vegetation. Critics ridiculed the project as a waste of public money, predicting that no animal would ever learn to use it. The ecologist Tony Clevenger, who monitored the structures for well over a decade, proved them mistaken. Beds of smooth sand recorded the footprints of everything that passed, and were later supplemented by cameras; more than a hundred and fifty thousand crossings were eventually documented. Collisions involving wildlife declined by approximately eighty per cent."
+      },
+      {
+        "label": "D",
+        "text": "What Clevenger's long investigation also revealed was that animals differ considerably in their preferences. Grizzly bears, wolves and elk favoured broad, open bridges with an unobstructed view, whereas black bears and cougars were more comfortable in narrow, dark underpasses. The distinction had practical implications, because an engineer who provided only one type of structure would inevitably exclude some of the animals that the project was intended to protect. Moreover, acceptance takes time. Some of the more cautious species required up to five years before they used the crossings regularly, as mothers gradually introduced their young to the route. Had researchers packed up their equipment after a single season, as frequently happens in studies of this type, they would have concluded that several of the structures were failures."
+      },
+      {
+        "label": "E",
+        "text": "Location and design matter enormously. A crossing is of little use if it leads animals towards a housing estate, so planners must first establish where they naturally travel, using tracking collars, records of previous accidents and the knowledge of local residents. Fencing is equally essential. Research has indicated that crossings without fences do remarkably little to reduce the number of collisions, because most animals will simply take the shortest path. Even the points where a fence ends require careful consideration, because animals may wander around them and become trapped on the road. Bridges must also be covered with sufficient soil to support native plants, and screened by banks of earth that reduce the noise and glare of passing traffic. Human visitors should be excluded wherever possible, since even occasional walkers leave a scent that discourages nervous animals."
+      },
+      {
+        "label": "F",
+        "text": "The principal objection is, inevitably, expense. A large bridge can cost several million dollars, and one near Los Angeles, designed to reconnect an isolated population of mountain lions, has been budgeted at more than ninety million. Economists, however, point out that accidents are costly as well. When vehicle repairs, medical treatment and the loss of animals valued by hunters and tourists are taken into account, a single collision with an elk costs society many thousands of dollars, so that on the most dangerous stretches of road a crossing may pay for itself within a few decades. Cheaper measures such as warning signs are tempting, but drivers rapidly learn to ignore them. More promising are electronic systems that detect large animals near the road and illuminate a signal only when there is genuine danger. Nevertheless, these protect only the animals that attempt to cross; they do nothing for those that are too frightened to try. For that reason, many conservationists regard crossings not as a luxury but as a necessary component of any modern road."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 14,
+      "endNumber": 18,
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "a negative prediction that turned out to be wrong",
+          "answer": "C"
+        },
+        {
+          "number": 15,
+          "text": "a comparison between the price of crossings and the cost of accidents",
+          "answer": "F"
+        },
+        {
+          "number": 16,
+          "text": "an explanation of how short studies can produce misleading results",
+          "answer": "D"
+        },
+        {
+          "number": 17,
+          "text": "an explanation of how dividing a population makes it weaker",
+          "answer": "A"
+        },
+        {
+          "number": 18,
+          "text": "a reference to a crossing for animals that live in trees",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 19,
+      "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Some species took several years to get used to the crossings."
+        },
+        {
+          "key": "B",
+          "text": "Black bears preferred to use wide bridges."
+        },
+        {
+          "key": "C",
+          "text": "Young animals were shown the crossings by their mothers."
+        },
+        {
+          "key": "D",
+          "text": "Wolves used the crossings mainly at night."
+        },
+        {
+          "key": "E",
+          "text": "Most animals stopped using the crossings in winter."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 19,
+          "text": "Which TWO of the following statements are made about the animals in Banff National Park?",
+          "answer": "A"
+        },
+        {
+          "number": 20,
+          "text": "Which TWO of the following statements are made about the animals in Banff National Park?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 21,
+      "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "places where animals can be fed"
+        },
+        {
+          "key": "B",
+          "text": "fences along the road"
+        },
+        {
+          "key": "C",
+          "text": "good lighting at night"
+        },
+        {
+          "key": "D",
+          "text": "knowledge of the routes that animals normally take"
+        },
+        {
+          "key": "E",
+          "text": "a separate path for walkers"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 21,
+          "text": "Which TWO things does the writer say are important if a crossing is to be successful?",
+          "answer": "B"
+        },
+        {
+          "number": 22,
+          "text": "Which TWO things does the writer say are important if a crossing is to be successful?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 23,
+      "endNumber": 26,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 23,
+          "text": "A bridge for wildlife needs enough ________ for local plants to grow.",
+          "answer": "soil"
+        },
+        {
+          "number": 24,
+          "text": "Banks of earth protect animals from the ________ and bright lights of the traffic.",
+          "answer": "noise"
+        },
+        {
+          "number": 25,
+          "text": "People should be kept away from crossings, because they leave a ________ that frightens some animals.",
+          "answer": "scent"
+        },
+        {
+          "number": 26,
+          "text": "Drivers soon pay no attention to ordinary warning ________, so in some places electronic systems are used to show when there is a real danger.",
+          "answer": "signs"
+        }
+      ]
+    }
+  ]
+}

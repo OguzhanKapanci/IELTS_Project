@@ -7,6 +7,7 @@
       "line"  : çizgi grafik (Categories x ekseninde, her Series bir çizgi)
       "pie"   : pasta grafikler (her Series bir pasta; Categories dilimler, değerler yüzde)
       "table" : tablo (Categories satırlar, Series sütunlar)
+      "process", "map" : hazır resim (Images); Facts ekran okuyucular için
 *@
 @{
     var type = (Model.Type ?? "bar").ToLowerInvariant();
@@ -56,7 +57,24 @@
 <figure class="chart chart-@type" aria-label="@Model.Title">
     <figcaption class="chart-title">@Model.Title</figcaption>
 
-    @if (type == "table")
+    @if (Model.Images is { Count: > 0 } images)
+    {
+        @foreach (var image in images)
+        {
+            if (!string.IsNullOrEmpty(image.Caption))
+            {
+                <p class="chart-image-caption">@image.Caption</p>
+            }
+            <img class="chart-image" src="@image.Src" alt="" />
+        }
+        <ul class="visually-hidden">
+            @foreach (var fact in Model.Facts ?? new())
+            {
+                <li>@fact</li>
+            }
+        </ul>
+    }
+    else if (type == "table")
     {
         <div class="chart-table-wrap">
             <table class="chart-table">
@@ -193,7 +211,7 @@
         </svg>
     }
 
-    @if (type != "table")
+    @if (type != "table" && Model.Images is not { Count: > 0 })
     {
         @* Ekran okuyucular için aynı veri tablo halinde *@
         <table class="visually-hidden">

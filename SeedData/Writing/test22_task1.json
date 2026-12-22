@@ -1,0 +1,54 @@
+{
+  "test": {
+    "title": "Writing Test 22",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The maps below show the coastal village of Westhaven in 1990 and today.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "map",
+      "title": "Westhaven in 1990 and today",
+      "yLabel": "",
+      "categories": [],
+      "series": [],
+      "images": [
+        {
+          "src": "/img/writing/test22_map1.svg",
+          "caption": "Westhaven in 1990"
+        },
+        {
+          "src": "/img/writing/test22_map2.svg",
+          "caption": "Westhaven today"
+        }
+      ],
+      "facts": [
+        "1990: a coast road runs from west to east across the village, with the beach and the sea to the south.",
+        "1990: north of the road there are, from west to east, a row of cottages, farmland and a wood.",
+        "1990: south of the road there is a footpath along the beach, with a small harbour at the eastern end and a fish market beside it.",
+        "Today: the coast road is still there, and the cottages have not changed.",
+        "Today: the farmland has been replaced by a hotel with a car park.",
+        "Today: the western half of the wood has been cut down to make room for a golf course; the eastern half remains.",
+        "Today: the footpath has become a wider promenade with a cycle lane.",
+        "Today: the harbour has been enlarged into a marina for yachts.",
+        "Today: a pier has been built from the beach into the sea, to the west of the marina.",
+        "Today: the fish market has been converted into restaurants."
+      ]
+    }
+  },
+  "questionGroups": []
+}

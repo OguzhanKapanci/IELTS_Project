@@ -1,0 +1,357 @@
+{
+  "test": {
+    "title": "Listening Test 22",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "marcus": {
+      "name": "Marcus",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 2,
+    "title": "A tool library for the neighborhood",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test22/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a man named Marcus giving a talk about a tool library, a place where people can borrow tools instead of buying them. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "marcus",
+      "text": "Hi, everyone, and thanks for coming out on such a cold evening. My name's Marcus, and I'm one of the people who run the Eastside Tool Library. If you've never heard of a tool library, it's exactly what it sounds like. It works like an ordinary library, except that instead of books, you borrow drills, ladders, and garden tools."
+    },
+    {
+      "s": "marcus",
+      "text": "We opened four years ago, and people often ask me where the idea came from. There've been one or two articles about us in the newspaper since then, and they usually say that I came up with it myself. I'd love to take the credit, but I can't. The truth is that I was staying with a friend in Portland, and his kitchen shelf fell down. He said, no problem, we'll go to the tool library. I was amazed. I came home and thought, why don't we have one of these? My neighbors thought I was crazy at first, but then they started offering me their old tools.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "marcus",
+      "text": "In the beginning, we kept everything in my garage, and my wife was very patient about it. After six months we had over three hundred items, and I couldn't get my car in anymore. So we looked at a few places. The elementary school offered us part of its basement, but it was too damp, and everything would have rusted. Then the city let us have the old fire station on Grant Street, which had been empty for years. It's perfect for us, because it has those huge doors, so you can drive right in and load up your car.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "marcus",
+      "text": "We now have around two thousand tools, and more than nine hundred members. You might expect that electric drills would be our most popular item, and they do go out a lot, as do ladders, especially in the spring. But last year, the thing that was borrowed most often was actually a carpet cleaner. It makes sense when you think about it. It's big, it's expensive, and you only need it about once a year. We've had to buy two more.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "marcus",
+      "text": "You can keep most things for a week, and you can renew them online if nobody else is waiting. But please do bring them back on time. When we started, we charged people a dollar a day if they were late, but it didn't work, because some people were happy to pay the dollar and keep the tool. So now we do it differently. If something comes back late, you can't take out anything else for a month. Since we made that change, we've hardly had to call anyone.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "marcus",
+      "text": "So, how do you become a member? It's very simple, and it only takes about half an hour. There's a yearly fee, but you decide how much to pay. Most people give around forty dollars, but if you can't afford that, it's fine to give less."
+    },
+    {
+      "s": "marcus",
+      "text": "You do need two things, though. First, we have to see something that proves you live in the city, such as an electric bill or a rental agreement. We used to take everybody's photograph as well, for a membership card, but now it's all done on your phone, so we've stopped doing that. And second, everyone has to take a short safety class. It's twenty minutes long, and we run it every Saturday morning. Even if you've been a carpenter for thirty years, I'm afraid you still have to do it. Our insurance company insists.",
+      "q": [
+        15,
+        16
+      ]
+    },
+    {
+      "s": "marcus",
+      "text": "You don't have to give us your bank details, and nobody has to write you a letter of recommendation. We trust people, and in four years we've lost only six tools."
+    },
+    {
+      "s": "marcus",
+      "text": "Now, there are some things that we don't lend. We're often asked about sewing machines, and yes, we have several of those. We've got tents and other camping equipment too, which surprises people. And you can borrow a lawn mower, as long as you clean it afterward. But we don't have chain saws. We had one for a short time, but they're just too dangerous if you haven't been properly trained. The other thing that we had to give up on is paint sprayers. There's nothing dangerous about those, but nobody ever washed them out properly, so after two or three weeks, they were completely blocked. I'd suggest you rent one from a hardware store.",
+      "q": [
+        17,
+        18
+      ]
+    },
+    {
+      "s": "marcus",
+      "text": "Finally, I'd like to ask for your help. Everything at the tool library is done by volunteers, and at the moment there are thirty of us. We're lucky to have some very talented people who fix the tools when they break, so we're fine there. And our front desk is covered, now that a group of retired teachers has taken it on. But what we're really short of is drivers. People often give us tools when they're moving, or when a relative has died, and we need someone with a truck or a van to go and pick them up. It's usually only one or two trips a month.",
+      "q": [
+        19,
+        20
+      ]
+    },
+    {
+      "s": "marcus",
+      "text": "We'd also love to find some people who can teach. We've started offering evening classes, in things like hanging a door or fixing a faucet, and there's a long waiting list for every one of them. You don't have to be a professional. You just need to be patient and to know what you're doing. A few of you have kindly offered to help with our website, but my daughter's just built us a new one, so we're all set for now.",
+      "q": [
+        19,
+        20
+      ]
+    },
+    {
+      "s": "marcus",
+      "text": "All right, that's enough from me. There are some membership forms on the table by the door, and there's coffee and cake at the back of the room. I'll be here for the next half hour or so if you'd like to ask me anything. Thank you."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 11,
+          "text": "Where did Marcus get the idea for a tool library?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "from an article in a newspaper"
+            },
+            {
+              "key": "B",
+              "text": "from a visit to another city"
+            },
+            {
+              "key": "C",
+              "text": "from a conversation with a neighbor"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Where is the tool library now?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "in the basement of a school"
+            },
+            {
+              "key": "B",
+              "text": "in Marcus's garage"
+            },
+            {
+              "key": "C",
+              "text": "in a former fire station"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Which item was borrowed most often last year?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "a carpet cleaner"
+            },
+            {
+              "key": "B",
+              "text": "an electric drill"
+            },
+            {
+              "key": "C",
+              "text": "a ladder"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What happens if a member returns a tool late?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "They have to pay a fine."
+            },
+            {
+              "key": "B",
+              "text": "They cannot borrow anything for a month."
+            },
+            {
+              "key": "C",
+              "text": "They receive a phone call."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 15,
+      "endNumber": 16,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "show proof of address"
+        },
+        {
+          "key": "B",
+          "text": "provide a photograph"
+        },
+        {
+          "key": "C",
+          "text": "give bank details"
+        },
+        {
+          "key": "D",
+          "text": "attend a safety class"
+        },
+        {
+          "key": "E",
+          "text": "bring a letter of recommendation"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 15,
+          "text": "Which TWO things does a person need to do in order to become a member?",
+          "answer": "A"
+        },
+        {
+          "number": 16,
+          "text": "Which TWO things does a person need to do in order to become a member?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 17,
+      "endNumber": 18,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "sewing machines"
+        },
+        {
+          "key": "B",
+          "text": "paint sprayers"
+        },
+        {
+          "key": "C",
+          "text": "camping equipment"
+        },
+        {
+          "key": "D",
+          "text": "lawn mowers"
+        },
+        {
+          "key": "E",
+          "text": "chain saws"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 17,
+          "text": "Which TWO items can members NOT borrow from the tool library?",
+          "answer": "B"
+        },
+        {
+          "number": 18,
+          "text": "Which TWO items can members NOT borrow from the tool library?",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 19,
+      "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "people to repair tools"
+        },
+        {
+          "key": "B",
+          "text": "people to work at the front desk"
+        },
+        {
+          "key": "C",
+          "text": "people to drive"
+        },
+        {
+          "key": "D",
+          "text": "people to teach classes"
+        },
+        {
+          "key": "E",
+          "text": "people to design a website"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 19,
+          "text": "Which TWO types of volunteers does the tool library need at the moment?",
+          "answer": "C"
+        },
+        {
+          "number": 20,
+          "text": "Which TWO types of volunteers does the tool library need at the moment?",
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}

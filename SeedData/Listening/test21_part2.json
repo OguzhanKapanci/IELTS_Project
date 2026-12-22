@@ -1,0 +1,292 @@
+{
+  "test": {
+    "title": "Listening Test 21",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "guide": {
+      "name": "Guide",
+      "voice": "af_heart",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 2,
+    "title": "Welcome to Pine Hollow Pioneer Village",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test21/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a guide welcoming a group of visitors to Pine Hollow, a museum village with historic buildings. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "Good morning, everybody, and welcome to Pine Hollow Pioneer Village. My name's Ellen, and I've been working here for almost twelve years now. Before I let you loose, I'm going to tell you a little about the village and then explain how to find your way around."
+    },
+    {
+      "s": "guide",
+      "text": "People often assume that there was always a village on this spot, but in fact, in nineteen sixty-eight this was just an empty field. That was the year the state decided to build a new highway through the valley, and dozens of old farm buildings were going to be knocked down to make way for it. A group of local residents couldn't bear to see that happen. So they bought this land, took the buildings apart, piece by piece, and put them back together here. Since then the village has become a popular place for school trips, and it's brought a lot of tourists to the county, but none of that was part of the original plan.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "If you've visited us before, you may notice one or two changes. We've had evening tours in the summer for several years, and those will be starting again in June. What's completely new this season is our program of workshops for adults. Children have always been able to try things like candle making, but now grown-ups can sign up too, and spend a morning learning to weave a basket or bake bread in a wood-burning oven. We'd also hoped to have a bigger parking lot by now, but that's been delayed until next year.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "As you walk around, you'll see members of our staff in historical costume. They aren't actors, and they're not going to perform a show for you. They're actually doing the jobs that people did here in the eighteen fifties, and each of them is an expert. So please don't just take a photograph and walk away. Stop and ask them about what they're doing. They really do love to talk. The only thing we'd ask is that you don't touch the tools, because some of them are extremely sharp, and some are very hot.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "One last piece of advice before we look at the map. We have a lovely restaurant here, and the soup is made from vegetables that we grow in our own garden. But it isn't very big, and we have three school groups with us today. They'll all be going in at twelve thirty. So if I were you, I'd have lunch early, before noon. There's no need to make a reservation, and I'm afraid there's nowhere else to buy food nearby.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "OK, if you could all take a look at the map I've given you, I'll show you where the most popular buildings are. We're standing at the entrance, at the bottom of the map. The river's over on the left-hand side, and the road that runs straight up the middle, from the entrance all the way to the Town Hall, is called Main Street. About halfway up, there's a crossroads. The road to the left goes to the old water mill, and the road to the right goes to the church."
+    },
+    {
+      "s": "guide",
+      "text": "A lot of people like to begin with the bakery, because you can taste the bread while it's still warm. It's very easy to find. Go through the entrance and start walking up Main Street, and it's the first building you'll come to, on your left. You'll probably smell it before you see it.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Then there's the blacksmith, who makes horseshoes and tools. He'll be working until three this afternoon. To get there, keep walking up Main Street toward the crossroads, but don't go across. The blacksmith's shop is on the corner, on your right-hand side, just before you reach the road to the church.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "The schoolhouse is where the children usually have the most fun. You can sit at the old wooden desks and write on a slate. From the crossroads, take the road to the right and walk until you see the church, on the left-hand side of the road. The schoolhouse is directly behind the church. People sometimes look for it on the other side of the road, across from the church, but there's only a vegetable garden there.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "If you'd like to buy some gifts to take home, you'll want the general store. Go straight up Main Street, across the crossroads, and carry on until you can't go any farther. You'll be looking right at the Town Hall, and the general store is just to the left of it. The building on the other side, to the right, is being repaired at the moment, so that one's closed.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Now, something that not everyone notices is the print shop, which is a pity, because they'll print your name on a poster for free. At the crossroads, take the road to the left, as if you were going to the mill. Almost immediately, you'll see the print shop on your right, at the corner. If you get to the river, you've gone too far.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "And finally, the animals. We have two horses, some sheep, and a very noisy goose. For the animal barn, go along the road to the mill, right to the end. When you get to the mill, turn right and follow the path beside the river, so that you're heading north. The barn is at the end of that path, right on the riverbank.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "There's a feeding session at two o'clock, and you're all welcome to join in. Right, I think that's everything. The restrooms are here at the entrance, and if you have any questions, come and find me. Enjoy your day in the eighteen fifties."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 11,
+          "text": "The village was originally created in order to",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "save old buildings from destruction."
+            },
+            {
+              "key": "B",
+              "text": "attract more tourists to the area."
+            },
+            {
+              "key": "C",
+              "text": "teach schoolchildren about history."
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "What is new at the village this season?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "evening tours"
+            },
+            {
+              "key": "B",
+              "text": "workshops for adults"
+            },
+            {
+              "key": "C",
+              "text": "a larger parking lot"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "The guide encourages visitors to",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "watch a performance."
+            },
+            {
+              "key": "B",
+              "text": "try using the old tools."
+            },
+            {
+              "key": "C",
+              "text": "ask the staff questions."
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What does the guide say about lunch?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is a good idea to eat early."
+            },
+            {
+              "key": "B",
+              "text": "It is necessary to reserve a table."
+            },
+            {
+              "key": "C",
+              "text": "There is another place to eat nearby."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 15,
+      "endNumber": 20,
+      "instructions": "Label the map below. Write the correct letter, A–H, next to questions 15–20.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "layout": {
+        "title": "Pine Hollow Pioneer Village",
+        "image": "/img/listening/test21_map.svg",
+        "imageAlt": "Map of Pine Hollow Pioneer Village, with north at the top. The entrance is at the bottom in the middle. Main Street runs north from the entrance to the Town Hall at the top, with a crossroads halfway. The road to the left leads to the mill beside the river, and the road to the right leads to the church, which stands on the north side of the road. Eight places are marked with the letters A to H."
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 15,
+          "text": "Bakery",
+          "answer": "G"
+        },
+        {
+          "number": 16,
+          "text": "Blacksmith",
+          "answer": "F"
+        },
+        {
+          "number": 17,
+          "text": "Schoolhouse",
+          "answer": "D"
+        },
+        {
+          "number": 18,
+          "text": "General store",
+          "answer": "B"
+        },
+        {
+          "number": 19,
+          "text": "Print shop",
+          "answer": "E"
+        },
+        {
+          "number": 20,
+          "text": "Animal barn",
+          "answer": "A"
+        }
+      ]
+    }
+  ]
+}

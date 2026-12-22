@@ -1,0 +1,48 @@
+{
+  "test": {
+    "title": "Writing Test 21",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The diagram below shows how olive oil is produced.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "process",
+      "title": "The production of olive oil",
+      "yLabel": "",
+      "categories": [],
+      "series": [],
+      "images": [
+        {
+          "src": "/img/writing/test21_process.svg",
+          "caption": ""
+        }
+      ],
+      "facts": [
+        "Stage 1: olives are shaken from the trees by a machine and collected in nets (October to December).",
+        "Stage 2: the olives are taken to the mill by truck within 24 hours.",
+        "Stage 3: leaves and stems are blown away by a fan.",
+        "Stage 4: the olives are washed in cold water.",
+        "Stage 5: the olives are crushed into a paste between two heavy stone wheels.",
+        "Stage 6: the paste is stirred slowly for 30 to 40 minutes at a maximum of 27°C.",
+        "Stage 7: the paste is spun in a machine that separates it into oil, water and solid waste. The solid waste is used as animal feed.",
+        "Stage 8: the oil is stored in steel tanks and then put into dark glass bottles for sale."
+      ]
+    }
+  },
+  "questionGroups": []
+}

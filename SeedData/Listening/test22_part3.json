@@ -1,0 +1,464 @@
+{
+  "test": {
+    "title": "Listening Test 22",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "julia": {
+      "name": "Julia",
+      "voice": "af_bella",
+      "lang": "en-us"
+    },
+    "omar": {
+      "name": "Omar",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 3,
+    "title": "Preparing a presentation on tiny houses",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test22/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two architecture students, Julia and Omar, preparing a presentation on tiny houses. First, you have some time to look at questions 21 to 26."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 26."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "omar",
+      "text": "Hey, Julia. Sorry I'm late, the bus took forever. So, have you had a chance to look at the notes I sent you for our presentation?"
+    },
+    {
+      "s": "julia",
+      "text": "Yes, they're really good. I'm so glad you agreed to do tiny houses. I was afraid you'd think it was a silly topic."
+    },
+    {
+      "s": "omar",
+      "text": "Not at all. But what made you think of it in the first place? Was it that article Professor Lang sent around?",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "julia",
+      "text": "No, I haven't even read that yet. It was last summer. My cousin and I rented one for a week, up in the mountains. It was smaller than my bedroom at home, but it had absolutely everything, even a little bathtub. I kept wondering how they'd managed to fit it all in.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "That sounds like fun. I've only ever seen them on TV. In fact, I'd assumed that the whole craze started because of those TV shows. But when I was doing my research, I found out that people were building them long before that."
+    },
+    {
+      "s": "julia",
+      "text": "Right. I read that there were a few enthusiasts back in the nineties."
+    },
+    {
+      "s": "omar",
+      "text": "There were, but it was a tiny group. What really made a difference was the financial crisis in two thousand eight. A lot of families lost their homes, and suddenly people were looking for something they could actually afford. The TV shows only came along later, when it was already popular.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "julia",
+      "text": "That's interesting. We should definitely include that. Now, I think we need a section on the problems, because it's easy to make it sound perfect. What did you find out?"
+    },
+    {
+      "s": "omar",
+      "text": "Well, I expected people to complain about having nowhere to put their things. But most of the owners say they don't mind that, because they got rid of half of their stuff before they moved in. And apparently, they're really cheap to heat, so being cold isn't an issue either."
+    },
+    {
+      "s": "julia",
+      "text": "So what do they complain about?",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "It's finding somewhere to put the house. In a lot of towns it's against the rules to live in anything under a certain size. So people buy the house first, and then they discover there's nowhere they're allowed to park it.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "julia",
+      "text": "Wow. I'd have thought that would be the first thing you'd check."
+    },
+    {
+      "s": "omar",
+      "text": "You would, wouldn't you? OK, what about the cost? I put down that a tiny house costs about sixty thousand dollars, and a normal one is about five times that."
+    },
+    {
+      "s": "julia",
+      "text": "Yes, but that's a bit misleading. If you work out the price for each square foot, a tiny house is actually more expensive. You still need a kitchen and a bathroom, and those are the parts that cost the most.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "I hadn't thought of it like that. You're right, though. I just worked it out, and it's nearly twice as much. OK, I'll add that in.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "julia",
+      "text": "Great. Now, how are we going to start? I don't want to just read out a definition."
+    },
+    {
+      "s": "omar",
+      "text": "No, that's boring. We could show a clip from one of the TV shows. Or we could ask people how many rooms they've got at home, and get them talking."
+    },
+    {
+      "s": "julia",
+      "text": "Or, how about this? We get some tape, and before the class arrives, we mark the outline of a tiny house on the floor. Then everyone has to stand inside it.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "Oh, I love that. People will remember it. Let's do that, and forget about the clip. We won't have time for it anyway.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "julia",
+      "text": "Perfect. And I talked to Professor Lang yesterday, and showed her our outline."
+    },
+    {
+      "s": "omar",
+      "text": "Oh, did you? What did she say? I was worried that she'd want us to do some interviews."
+    },
+    {
+      "s": "julia",
+      "text": "No, she said there isn't time for that. She thought our section on design was very strong. Her only comment was that everything we've got is about the United States. She'd like us to put in some examples from other countries. She mentioned Japan, where people have been designing very small homes for years.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "OK, that shouldn't be too hard. I'll look into it tonight."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 27 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "julia",
+      "text": "So the last thing we need to do is sort out our sources. We've got too many on the list, so let's decide what we think about each of them."
+    },
+    {
+      "s": "omar",
+      "text": "Good idea. Let's start with that documentary, the one called Living Small. Did you manage to watch it?"
+    },
+    {
+      "s": "julia",
+      "text": "I did. It's beautifully filmed, and it's only half an hour long. But did you notice who paid for it? It was made by a company that builds tiny houses.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "Oh, that explains it. I did think it was strange that nobody in it had a single bad thing to say. It's basically one long commercial. I don't think we can rely on it.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "julia",
+      "text": "No, me neither. Let's leave it out. What about the government report on housing? I have to admit, I only looked at the cover."
+    },
+    {
+      "s": "omar",
+      "text": "I read most of it. It's a hundred and twenty pages, and it's not exactly exciting. But the tables at the back are great. They show how many tiny houses there are in each state, and how much they cost. We won't find those numbers anywhere else.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "julia",
+      "text": "OK, so we need that one. I'll use the numbers to make a chart.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "And then there's the architecture book, the big heavy one from the library."
+    },
+    {
+      "s": "julia",
+      "text": "Oh, I really enjoyed that. There isn't a lot of text, and I don't think we'll learn anything new from what there is. But the photographs and the drawings are gorgeous. We could scan some of them for our slides.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "Yes, they're much better than anything I've found online. We'll have to say where they're from, of course. And the last one is that journal article about the psychology of small spaces.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "julia",
+      "text": "Hmm. How did you get on with that?"
+    },
+    {
+      "s": "omar",
+      "text": "Honestly? I read the first page three times, and I still wasn't sure what the writer was trying to say. Every sentence is about five lines long.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "julia",
+      "text": "I'm so relieved to hear you say that. I thought it was just me. I had to look up nearly every word. I think the ideas are probably interesting, but if we can't follow them, we can't explain them to anybody else.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "omar",
+      "text": "Exactly. So we'll drop the article and the documentary, and keep the other two. I think we're in pretty good shape."
+    },
+    {
+      "s": "julia",
+      "text": "So do I. I'll go and buy some tape."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 26,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 21,
+          "text": "Why did Julia suggest tiny houses as a topic?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "She had stayed in one."
+            },
+            {
+              "key": "B",
+              "text": "She had read an article about them."
+            },
+            {
+              "key": "C",
+              "text": "She had seen a TV show about them."
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "According to Omar, tiny houses first became popular because of",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "television programs."
+            },
+            {
+              "key": "B",
+              "text": "a financial crisis."
+            },
+            {
+              "key": "C",
+              "text": "new building materials."
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "What problem do owners of tiny houses mention most often?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "not having enough storage space"
+            },
+            {
+              "key": "B",
+              "text": "keeping the house warm in winter"
+            },
+            {
+              "key": "C",
+              "text": "finding a place where they can put the house"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "What do the students say about the cost of tiny houses?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are expensive for their size."
+            },
+            {
+              "key": "B",
+              "text": "They are becoming cheaper to build."
+            },
+            {
+              "key": "C",
+              "text": "They cost as much as normal houses."
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "How will the students begin their presentation?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "by showing a video clip"
+            },
+            {
+              "key": "B",
+              "text": "by asking the audience questions"
+            },
+            {
+              "key": "C",
+              "text": "by marking a shape on the floor"
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "text": "What does Professor Lang want the students to add?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "interviews with owners"
+            },
+            {
+              "key": "B",
+              "text": "examples from abroad"
+            },
+            {
+              "key": "C",
+              "text": "more information about design"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "What do the students say about each of the following sources? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It contains useful figures."
+        },
+        {
+          "key": "B",
+          "text": "It is difficult to understand."
+        },
+        {
+          "key": "C",
+          "text": "It is out of date."
+        },
+        {
+          "key": "D",
+          "text": "It gives only one side of the story."
+        },
+        {
+          "key": "E",
+          "text": "It is too short."
+        },
+        {
+          "key": "F",
+          "text": "It has attractive pictures."
+        }
+      ],
+      "layout": {
+        "boxTitle": "Comments",
+        "title": "Sources"
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "the documentary",
+          "answer": "D"
+        },
+        {
+          "number": 28,
+          "text": "the government report",
+          "answer": "A"
+        },
+        {
+          "number": 29,
+          "text": "the architecture book",
+          "answer": "F"
+        },
+        {
+          "number": 30,
+          "text": "the journal article",
+          "answer": "B"
+        }
+      ]
+    }
+  ]
+}

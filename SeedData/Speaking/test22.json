@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 22",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 22",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Michael",
+    "part1": {
+      "topics": [
+        {
+          "name": "Work or studies",
+          "intro": "Let's talk about what you do. Do you work or are you a student?",
+          "questions": [
+            "Why did you choose that job or subject?",
+            "What part of your day do you enjoy most?",
+            "Would you like to do something different in the future?"
+          ]
+        },
+        {
+          "name": "Bags",
+          "intro": "Now let's talk about bags.",
+          "questions": [
+            "Do you usually carry a bag when you go out?",
+            "What do you always keep in your bag?",
+            "Have you ever lost a bag?",
+            "Do you prefer bags that are fashionable or bags that are practical? Why?"
+          ]
+        },
+        {
+          "name": "Pets",
+          "intro": "Let's move on to talk about pets.",
+          "questions": [
+            "Did you have a pet when you were a child?",
+            "What kinds of pets are popular in your country?",
+            "Would you like to have a pet in the future? Why or why not?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a river, lake or sea that you enjoyed visiting.",
+      "points": [
+        "where it is",
+        "when you went there",
+        "what you did there"
+      ],
+      "ending": "and explain why you enjoyed visiting this place.",
+      "roundingOff": "Would you like to go there again?"
+    },
+    "part3": {
+      "theme": "water and the natural environment",
+      "questions": [
+        "Why do so many people like to spend their free time near water?",
+        "Why were many big cities built beside rivers or the sea?",
+        "Are the rivers and seas in your country cleaner or dirtier than they were in the past?",
+        "What are the main reasons why water becomes polluted?",
+        "Who should be responsible for cleaning beaches, the government or the people who use them?",
+        "How can children be taught to use less water?",
+        "Do you think tourism does more harm than good to natural places?",
+        "Some people say there will not be enough clean water for everyone in the future. Do you agree?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

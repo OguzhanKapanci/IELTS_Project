@@ -1,0 +1,285 @@
+{
+  "test": {
+    "title": "Academic Reading Test 22",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "In Defence of Small Talk",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Ask people to name the things they dislike about parties, and small talk will appear near the top of the list. Exchanging remarks about the weather, the journey or the weekend is generally regarded as a tedious obligation, a substitute for genuine conversation among people who have nothing to say to one another. Self-help books explain how to escape from it, and a number of fashionable dining clubs have gone so far as to ban it altogether. The contempt is understandable, but it rests on a misconception about what such conversation is for."
+      },
+      {
+        "label": "",
+        "text": "The anthropologist Bronisław Malinowski identified the misconception a century ago. In an essay published in 1923, he observed that a great deal of everyday speech is not intended to communicate information at all. When we ask a neighbour how she is, we are seldom requesting a medical report; we are indicating that we have noticed her and that our intentions are friendly. Malinowski called this 'phatic communion', and regarded it as one of the foundations of social life. Decades later the psychologist Robin Dunbar pursued a related idea, proposing that human language may have developed partly as a replacement for grooming, the patient cleaning of one another's fur by which monkeys and apes maintain their relationships. Dunbar's theory remains controversial, and it would be difficult to prove. Its attraction is that it explains why so much of our conversation appears to be about nothing in particular."
+      },
+      {
+        "label": "",
+        "text": "More recent research has examined what small talk does for us as individuals. In a well-known experiment, Nicholas Epley and Juliana Schroeder of the University of Chicago asked railway commuters to do one of three things on their journey to work: to start a conversation with a stranger, to sit in silence, or to behave as they normally would. Another group of commuters were asked to predict how enjoyable each option would be. The predictions were unambiguous: people expected the silent journey to be more pleasant than the conversation. The results were precisely the reverse. Those who had talked to a stranger reported the most positive journey, and, contrary to what one might suppose, this was true of shy people as well as of outgoing ones. The explanation appears to lie in a simple misunderstanding. Each commuter assumed that other passengers had no wish to be disturbed, and since nobody spoke, nobody discovered that the assumption was false."
+      },
+      {
+        "label": "",
+        "text": "Even the briefest encounters seem to count. Gillian Sandstrom and Elizabeth Dunn, working in Canada, instructed some customers at a busy café to complete their purchase as efficiently as possible, and others to smile, make eye contact and have a short conversation with the person serving them. The second group left in a better mood and with a stronger sense of belonging to the community. Sandstrom attaches considerable importance to what sociologists call weak ties: the numerous people whom we recognise without knowing well, such as the receptionist, the dog owner in the park or the man at the newspaper stand. Such acquaintances cannot replace close friends, but on days when we have more contact with them than usual, we generally feel happier."
+      },
+      {
+        "label": "",
+        "text": "It is sometimes objected that small talk occupies time which could be devoted to more meaningful discussion. An influential study led by Matthias Mehl in 2010, which recorded fragments of students' daily conversations, did indeed find that the happiest participants had fewer trivial exchanges and more substantial ones. Some newspapers concluded that small talk was making people miserable. When Mehl and his colleagues repeated the investigation with a much larger and more varied group of adults, however, the supposed harm disappeared. Deep conversations were still associated with well-being, but small talk was simply neutral. Mehl himself has compared it to the inactive ingredient in a pill: it does nothing by itself, yet the medicine could not be delivered without it."
+      },
+      {
+        "label": "",
+        "text": "That comparison seems to me exactly right. Nobody begins a friendship by discussing their deepest fears. We approach by stages, and the harmless remark about the rain is an invitation that can be accepted or politely declined without embarrassment on either side. The real failing of most small talk is not that it is trivial but that it stops too soon. Research by Epley and others suggests that people underestimate how interested a stranger will be in a more personal answer, and consequently retreat to safe subjects long after they could have abandoned them. A question such as 'What do you enjoy about your work?' demands only slightly more courage than 'What do you do?', and it is considerably more likely to lead somewhere."
+      },
+      {
+        "label": "",
+        "text": "There is, admittedly, a cultural element in all this. In Finland a shared silence is often considered comfortable rather than awkward, and visitors who attempt to fill it may be regarded as insincere. No rule applies everywhere, and people who genuinely prefer to read on the train should not be made to feel guilty. But in societies where growing numbers of people live alone, work from home and pay for their shopping at a machine, the opportunities for casual contact are disappearing, and very few of us seem to have noticed. We design our cities and services to save time, and count every avoided conversation as an improvement. It may be that we have been removing something useful, and that the few minutes we gain are worth rather less than what we have lost."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 31,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "In the first paragraph, the writer suggests that people's dislike of small talk",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "is based on a wrong idea of its purpose."
+            },
+            {
+              "key": "B",
+              "text": "has become stronger in recent years."
+            },
+            {
+              "key": "C",
+              "text": "is limited to people who rarely go to parties."
+            },
+            {
+              "key": "D",
+              "text": "is caused mainly by self-help books."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "What does the writer say about Dunbar's theory?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has been disproved by studies of monkeys and apes."
+            },
+            {
+              "key": "B",
+              "text": "It contradicts the ideas of Malinowski."
+            },
+            {
+              "key": "C",
+              "text": "It offers a reason why many conversations have little content."
+            },
+            {
+              "key": "D",
+              "text": "It is now accepted by most psychologists."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "What does the writer say about the predictions made by commuters?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "They were accurate only in the case of shy people."
+            },
+            {
+              "key": "B",
+              "text": "They were the opposite of what actually happened."
+            },
+            {
+              "key": "C",
+              "text": "They changed after the commuters had made the journey."
+            },
+            {
+              "key": "D",
+              "text": "They depended on the length of the journey."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "The writer mentions the café study in order to show that",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "customers dislike being served too quickly."
+            },
+            {
+              "key": "B",
+              "text": "cafés are good places to make close friends."
+            },
+            {
+              "key": "C",
+              "text": "friendly staff help a business to sell more."
+            },
+            {
+              "key": "D",
+              "text": "very short conversations can have a positive effect."
+            }
+          ]
+        },
+        {
+          "number": 31,
+          "text": "What does the writer say about Mehl's second study?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It involved the same people as the first one."
+            },
+            {
+              "key": "B",
+              "text": "It gave a less negative view of small talk than the first one."
+            },
+            {
+              "key": "C",
+              "text": "It found no benefits in deep conversations."
+            },
+            {
+              "key": "D",
+              "text": "It received more attention from newspapers than the first one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 32,
+      "endNumber": 36,
+      "instructions": "Complete the summary using the list of words, A–I, below. Write the correct letter, A–I.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "courage"
+        },
+        {
+          "key": "B",
+          "text": "early"
+        },
+        {
+          "key": "C",
+          "text": "interest"
+        },
+        {
+          "key": "D",
+          "text": "invitation"
+        },
+        {
+          "key": "E",
+          "text": "late"
+        },
+        {
+          "key": "F",
+          "text": "stages"
+        },
+        {
+          "key": "G",
+          "text": "silence"
+        },
+        {
+          "key": "H",
+          "text": "apology"
+        },
+        {
+          "key": "I",
+          "text": "money"
+        }
+      ],
+      "layout": {
+        "boxTitle": "List of Words",
+        "title": "From small talk to friendship"
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
+          "text": "In the writer's opinion, friendships develop in ________.",
+          "answer": "F"
+        },
+        {
+          "number": 33,
+          "text": "A comment about the weather is a kind of ________, which the other person is free to refuse.",
+          "answer": "D"
+        },
+        {
+          "number": 34,
+          "text": "The main problem with small talk is that it often ends too ________ ...",
+          "answer": "B"
+        },
+        {
+          "number": 35,
+          "text": "... because people do not realise how much ________ strangers will have in a personal answer.",
+          "answer": "C"
+        },
+        {
+          "number": 36,
+          "text": "Asking slightly more personal questions requires only a little extra ________.",
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 37,
+      "endNumber": 40,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 37,
+          "text": "Small talk is viewed in the same way in all cultures.",
+          "answer": "NO"
+        },
+        {
+          "number": 38,
+          "text": "It is acceptable for people to read on trains instead of talking to others.",
+          "answer": "YES"
+        },
+        {
+          "number": 39,
+          "text": "Governments should create more public places where people can meet.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 40,
+          "text": "Most people are aware that casual contact is becoming less common.",
+          "answer": "NO"
+        }
+      ]
+    }
+  ]
+}

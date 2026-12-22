@@ -1,0 +1,28 @@
+{
+  "test": {
+    "title": "Writing Test 22",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 2,
+    "title": "Writing Task 2",
+    "estimatedMinutes": 40,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 250,
+    "suggestedMinutes": 40,
+    "prompt": [
+      "In many large cities today, people hardly know the neighbours who live next door to them.",
+      "What are the causes of this situation?",
+      "What can be done to help people in cities get to know their neighbours?",
+      "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+    ],
+    "chart": null
+  },
+  "questionGroups": []
+}

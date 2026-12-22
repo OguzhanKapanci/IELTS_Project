@@ -1,0 +1,398 @@
+{
+  "test": {
+    "title": "Listening Test 21",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "dana": {
+      "name": "Dana",
+      "voice": "af_kore",
+      "lang": "en-us"
+    },
+    "peter": {
+      "name": "Peter",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 1,
+    "title": "Reporting something lost on a bus",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test21/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a man phoning a bus company about something he has lost. First, you have some time to look at questions 1 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "dana",
+      "text": "Good morning, Metro Transit lost and found. This is Dana. How can I help you?"
+    },
+    {
+      "s": "peter",
+      "text": "Oh, hi. I left something on one of your buses this week, and I'm hoping somebody handed it in."
+    },
+    {
+      "s": "dana",
+      "text": "OK, let's see what we can do. I'll need to take a few details first and fill out a report. Could I have your name, please?"
+    },
+    {
+      "s": "peter",
+      "text": "Sure. It's Peter Hadley."
+    },
+    {
+      "s": "dana",
+      "text": "Is that H-E-A-D-L-E-Y?",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "No, there's no E at the beginning. It's H-A-D-L-E-Y.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "H-A-D-L-E-Y. Got it. And what's the best way for us to reach you?"
+    },
+    {
+      "s": "peter",
+      "text": "My cell phone, I guess. Although I'm in meetings a lot, so maybe an email would be better. You should already have my address, because I've got an online account for my bus pass."
+    },
+    {
+      "s": "dana",
+      "text": "Yes, I can see it here. Great, we'll send you an email if we find anything. Now, when exactly were you on the bus?"
+    },
+    {
+      "s": "peter",
+      "text": "It was Wednesday, so that's March fifteenth. No, hang on. Wednesday was the fourteenth, wasn't it? I had a dentist's appointment that day, and I remember writing down the fourteenth.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "Yes, Wednesday was the fourteenth. And do you know roughly what time it was?",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "It was in the evening. I left work late, so I guess I got on around seven thirty."
+    },
+    {
+      "s": "dana",
+      "text": "OK. And which bus were you on? Do you remember the number?",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "I usually take the seventy-four, which goes straight to my street. But it was running late, so I jumped on the forty-seven instead.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "The forty-seven. That's the one that goes out toward the hospital, right?"
+    },
+    {
+      "s": "peter",
+      "text": "That's right, but I didn't go that far. I got off at the library, because it's only a ten-minute walk from there to my apartment.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "OK, so you got off at the library. And do you remember where you were sitting?"
+    },
+    {
+      "s": "peter",
+      "text": "Near the back, on the left-hand side. I put my bag on the floor by my feet, and then I got a phone call, and I just walked off without it."
+    },
+    {
+      "s": "dana",
+      "text": "It happens all the time, believe me. We had somebody leave a trombone last month. So, it's a bag you've lost. What kind of bag is it?"
+    },
+    {
+      "s": "peter",
+      "text": "It's a backpack. A fairly small one, the kind you'd use for a day's hiking."
+    },
+    {
+      "s": "dana",
+      "text": "We have quite a few of those at the moment. What color is it? I can see a blue one and a black one that came in yesterday.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "No, it's not either of those. Mine's green. It's quite a dark shade, so I suppose in a bad light somebody might think it was black.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "All right. And is there anything on the outside that would help us recognize it? A name tag, for example?"
+    },
+    {
+      "s": "peter",
+      "text": "There's no name on it, unfortunately. But there's a little badge on the front pocket with a picture of a bear on it. My daughter got it from the zoo and pinned it there. She wanted the penguin, but they'd run out.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "That's really useful. Most backpacks look the same, so a badge like that makes a big difference. Now, can you tell me what was inside?"
+    },
+    {
+      "s": "peter",
+      "text": "Well, nothing very valuable. My laptop was in my briefcase, thank goodness. There was a scarf that I'd just bought for my wife's birthday. It was still in the gift box.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "Oh, what a shame. When's her birthday?"
+    },
+    {
+      "s": "peter",
+      "text": "It's this Sunday, so I'm hoping I won't have to buy another one."
+    },
+    {
+      "s": "dana",
+      "text": "Well, let's keep our fingers crossed. Was there anything else in the bag?"
+    },
+    {
+      "s": "peter",
+      "text": "Just a water bottle and an umbrella. Oh, and the most important thing, really. My keys were in there. Not the ones for my apartment, luckily, but the ones for work. My boss isn't very happy about it.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "No, I can imagine. OK, I've got all of that. So what happens now is that I'll check with the drivers and with the cleaning crew, because they often find things at the end of the day. That usually takes about two days."
+    },
+    {
+      "s": "peter",
+      "text": "Great. And if it does turn up, will you mail it to me?"
+    },
+    {
+      "s": "dana",
+      "text": "I'm afraid we can't do that. You'd have to come and collect it in person. Our office used to be at the central bus station, but we moved in January. We're now on Bridge Street, right across from the post office.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "Bridge Street. OK, I know where that is. And what are your hours?",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "dana",
+      "text": "We're open Monday through Saturday, from nine until five. And please bring some photo identification with you, like a driver's license."
+    },
+    {
+      "s": "peter",
+      "text": "Sure, no problem. Is there anything to pay?"
+    },
+    {
+      "s": "dana",
+      "text": "There is a small charge. It was five dollars for years, but it went up recently, so it's now six dollars. You can pay by card or in cash.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "peter",
+      "text": "That's fine. It's a lot cheaper than a new backpack."
+    },
+    {
+      "s": "dana",
+      "text": "It certainly is. We'll keep it for thirty days, so there's no need to rush over as soon as you hear from us. All right, Mr. Hadley, I've filed your report, and you'll hear from us by Friday afternoon at the latest."
+    },
+    {
+      "s": "peter",
+      "text": "That's wonderful. Thanks so much for your help, Dana."
+    },
+    {
+      "s": "dana",
+      "text": "You're very welcome. Good luck, and I hope we find it before Sunday."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 10,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Metro Transit: lost property report",
+        "lines": [
+          {
+            "h": "Customer"
+          },
+          {
+            "q": 1
+          },
+          {
+            "t": "contact by email"
+          },
+          {
+            "h": "Journey"
+          },
+          {
+            "q": 2
+          },
+          {
+            "q": 3
+          },
+          {
+            "q": 4
+          },
+          {
+            "h": "Lost item: a small backpack"
+          },
+          {
+            "q": 5
+          },
+          {
+            "q": 6
+          },
+          {
+            "h": "Contents"
+          },
+          {
+            "q": 7
+          },
+          {
+            "t": "water bottle and umbrella"
+          },
+          {
+            "q": 8
+          },
+          {
+            "h": "Collecting the item"
+          },
+          {
+            "q": 9
+          },
+          {
+            "q": 10
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Name: Peter ________",
+          "answer": "Hadley"
+        },
+        {
+          "number": 2,
+          "text": "Date: Wednesday, March ________",
+          "answer": "14",
+          "acceptedAnswers": [
+            "14",
+            "14th",
+            "fourteenth"
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Bus number: ________",
+          "answer": "47",
+          "acceptedAnswers": [
+            "47",
+            "forty-seven",
+            "forty seven"
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Got off at the ________",
+          "answer": "library"
+        },
+        {
+          "number": 5,
+          "text": "Color: dark ________",
+          "answer": "green"
+        },
+        {
+          "number": 6,
+          "text": "Badge on the front pocket with a picture of a ________",
+          "answer": "bear"
+        },
+        {
+          "number": 7,
+          "text": "A new ________ (a birthday present)",
+          "answer": "scarf"
+        },
+        {
+          "number": 8,
+          "text": "His work ________",
+          "answer": "keys"
+        },
+        {
+          "number": 9,
+          "text": "Office is on ________ Street",
+          "answer": "Bridge"
+        },
+        {
+          "number": 10,
+          "text": "Cost: $________",
+          "answer": "6",
+          "acceptedAnswers": [
+            "6",
+            "six"
+          ]
+        }
+      ]
+    }
+  ]
+}

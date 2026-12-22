@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 21",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 21",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Rachel",
+    "part1": {
+      "topics": [
+        {
+          "name": "Your home town",
+          "intro": "Let's talk about your home town. Where is it?",
+          "questions": [
+            "What do you like most about your home town?",
+            "Is there anything you would like to change about it?",
+            "Has your home town changed much since you were a child?"
+          ]
+        },
+        {
+          "name": "Ice cream",
+          "intro": "Now let's talk about ice cream.",
+          "questions": [
+            "Do you like eating ice cream? Why or why not?",
+            "Did you eat a lot of ice cream when you were a child?",
+            "Is there a shop near your home that sells good ice cream?",
+            "Do people in your country eat ice cream in winter?"
+          ]
+        },
+        {
+          "name": "Maps",
+          "intro": "Let's move on to talk about maps.",
+          "questions": [
+            "How often do you use a map?",
+            "Do you prefer paper maps or maps on your phone? Why?",
+            "Did you learn how to read a map at school?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a person you know who often makes you laugh.",
+      "points": [
+        "who this person is",
+        "how you know this person",
+        "what this person does to make you laugh"
+      ],
+      "ending": "and explain how you feel when you spend time with this person.",
+      "roundingOff": "Do other people find this person funny too?"
+    },
+    "part3": {
+      "theme": "humour and entertainment",
+      "questions": [
+        "What kinds of things make people in your country laugh?",
+        "Do children and adults find the same things funny?",
+        "Why do some jokes not work when they are translated into another language?",
+        "Is it useful for a teacher or a manager to have a good sense of humour?",
+        "How has the way people entertain themselves changed in the last fifty years?",
+        "Do you think people laughed together more before there were smartphones?",
+        "Should governments give money to support theatres and other live entertainment? Why or why not?",
+        "Do you think computers will ever be able to write jokes that are really funny?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

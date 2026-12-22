@@ -1,0 +1,207 @@
+{
+  "test": {
+    "title": "Academic Reading Test 21",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "The Mystery of the Eel",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Few creatures on the dinner tables of Europe have caused as much scientific confusion as the freshwater eel. For thousands of years people trapped them in rivers, lakes and marshes, yet nobody could explain where they came from. Other fish were regularly found full of eggs; eels never were. The Greek philosopher Aristotle, who had dissected numerous specimens, concluded in the fourth century BC that they possessed no sex at all and were generated spontaneously from mud. Later writers proposed equally imaginative explanations, suggesting that young eels grew from morning dew or from fragments of skin that adults rubbed off against rocks. Such theories survived for a surprisingly long time, principally because no one could produce any evidence to contradict them."
+      },
+      {
+        "label": "B",
+        "text": "Progress came slowly. In the seventeenth century the Italian physician Francesco Redi observed that adult eels travelled down rivers to the sea in autumn, and that tiny transparent young ones swam upstream some months later. He concluded, correctly, that the animals must reproduce in salt water. It was not until 1777, however, that another Italian, Carlo Mondini, identified the ovaries of a female eel, proving that the species had reproductive organs after all. Locating a male proved even more frustrating. In 1876 an inexperienced student named Sigmund Freud, long before he became famous for his theories of the mind, was sent to Trieste, where he spent weeks dissecting around four hundred eels. The results were inconclusive, and he never returned to the subject. The fundamental difficulty, as we now understand, is that eels do not develop mature reproductive organs until they have begun their final journey to the ocean."
+      },
+      {
+        "label": "C",
+        "text": "The next breakthrough involved a creature that nobody had previously associated with eels. Zoologists were already familiar with a small, flat, transparent sea animal shaped like a leaf, which had been classified as a separate species. In the 1890s Giovanni Battista Grassi and his colleague Salvatore Calandruccio kept several of these animals in an aquarium and watched in astonishment as they gradually changed into young eels. The 'leaf fish' was simply the larva, the earliest stage of the eel's development. It is now known that the animal undergoes several such transformations during its lifetime. The larva becomes a thin, colourless 'glass eel' as it approaches the coast, then a brownish-yellow eel that may spend twenty years or more in fresh water, and finally a silver eel with considerably enlarged eyes and a stomach that has ceased to function."
+      },
+      {
+        "label": "D",
+        "text": "If larvae could be found at sea, it followed that the smallest of them would be closest to the place where they had hatched. This was the reasoning of Johannes Schmidt, a Danish biologist who began his search in 1904 and persisted with it for nearly two decades, interrupted only by the First World War. Dragging fine nets across the Atlantic from a succession of ships, and persuading the crews of commercial vessels to collect samples on his behalf, he recorded the length of every larva that was captured. The measurements demanded extraordinary patience, as the smallest specimens were only a few millimetres long, but the pattern was unmistakable: the further west he sailed, the shorter the larvae became. In the early 1920s Schmidt announced that the breeding ground lay in the Sargasso Sea, to the south of Bermuda and some six thousand kilometres from the rivers of Europe."
+      },
+      {
+        "label": "E",
+        "text": "Convincing as this conclusion was, it rested on indirect evidence, since neither an adult eel nor an egg had ever been discovered there. Comparable investigations on the other side of the world proved more rewarding. Katsumi Tsukamoto of the University of Tokyo devoted more than thirty years to the Japanese eel, and in 2009 his team successfully collected its eggs near the Mariana Islands in the western Pacific. In the Atlantic, electronic tags have recently supplied some of the missing information. In a study published in 2022, researchers attached satellite transmitters to female eels released from the Azores, and some of them were followed all the way to the Sargasso Sea. Even so, nobody has yet witnessed European eels spawning in the wild."
+      },
+      {
+        "label": "F",
+        "text": "Solving the remaining puzzles has become a matter of urgency. The number of glass eels reaching European coasts has fallen by around ninety per cent since the early 1980s, and the species is now classified as critically endangered. Researchers have identified several contributing factors. Dams and hydroelectric stations obstruct the animals' routes in both directions; industrial pollutants accumulate in their fat; and an introduced parasite damages the swim bladder, the organ that allows them to control their depth. Illegal trade creates additional pressure, because glass eels command extraordinary prices in East Asia, where they are raised to full size on farms. Breeding eels in captivity would relieve this demand, but the larvae have proved exceptionally difficult to feed, and commercial production remains uneconomical. Environmental agencies in several countries have therefore installed specially designed ladders beside dams, covered with bristles or wet gravel, which enable young eels to climb past the obstruction. Such measures are inexpensive and effective, although they can assist only those eels that manage to reach the coast in the first place."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_HEADINGS",
+      "startNumber": 14,
+      "endNumber": 19,
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii. There are more headings than paragraphs.",
+      "optionList": [
+        {
+          "key": "i",
+          "text": "The dangers facing a species and some attempts to help it"
+        },
+        {
+          "key": "ii",
+          "text": "The search for an animal's reproductive organs"
+        },
+        {
+          "key": "iii",
+          "text": "A disagreement between two rival scientists"
+        },
+        {
+          "key": "iv",
+          "text": "Using size to trace the place where a journey begins"
+        },
+        {
+          "key": "v",
+          "text": "Ancient ideas based on imagination rather than evidence"
+        },
+        {
+          "key": "vi",
+          "text": "How eels became a popular food in Europe"
+        },
+        {
+          "key": "vii",
+          "text": "The discovery that one animal takes very different forms"
+        },
+        {
+          "key": "viii",
+          "text": "Stronger evidence, but still an incomplete picture"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "Paragraph A",
+          "answer": "v"
+        },
+        {
+          "number": 15,
+          "text": "Paragraph B",
+          "answer": "ii"
+        },
+        {
+          "number": 16,
+          "text": "Paragraph C",
+          "answer": "vii"
+        },
+        {
+          "number": 17,
+          "text": "Paragraph D",
+          "answer": "iv"
+        },
+        {
+          "number": 18,
+          "text": "Paragraph E",
+          "answer": "viii"
+        },
+        {
+          "number": 19,
+          "text": "Paragraph F",
+          "answer": "i"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 20,
+      "endNumber": 23,
+      "instructions": "Look at the following statements (Questions 20–23) and the list of people below. Match each statement with the correct person, A–G.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Aristotle"
+        },
+        {
+          "key": "B",
+          "text": "Francesco Redi"
+        },
+        {
+          "key": "C",
+          "text": "Carlo Mondini"
+        },
+        {
+          "key": "D",
+          "text": "Sigmund Freud"
+        },
+        {
+          "key": "E",
+          "text": "Giovanni Battista Grassi"
+        },
+        {
+          "key": "F",
+          "text": "Johannes Schmidt"
+        },
+        {
+          "key": "G",
+          "text": "Katsumi Tsukamoto"
+        }
+      ],
+      "layout": {
+        "boxTitle": "List of People"
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 20,
+          "text": "He showed that an animal thought to be a different species was in fact a young eel.",
+          "answer": "E"
+        },
+        {
+          "number": 21,
+          "text": "He was unable to reach a clear conclusion.",
+          "answer": "D"
+        },
+        {
+          "number": 22,
+          "text": "He obtained some of his evidence with the help of people working on ships.",
+          "answer": "F"
+        },
+        {
+          "number": 23,
+          "text": "He used the seasonal movements of eels to work out that they breed in the sea.",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 24,
+      "endNumber": 26,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 24,
+          "text": "The number of young eels arriving in Europe has fallen sharply. Their routes are blocked by dams, and a ________ brought in from elsewhere harms the organ they use to control their depth.",
+          "answer": "parasite"
+        },
+        {
+          "number": 25,
+          "text": "Young eels are also traded illegally and sold to ________ in East Asia, where they are kept until they are fully grown.",
+          "answer": "farms"
+        },
+        {
+          "number": 26,
+          "text": "One cheap and useful measure is to build ________ that help young eels to get past dams.",
+          "answer": "ladders"
+        }
+      ]
+    }
+  ]
+}

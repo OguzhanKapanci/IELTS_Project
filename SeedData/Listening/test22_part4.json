@@ -1,0 +1,259 @@
+{
+  "test": {
+    "title": "Listening Test 22",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lecturer": {
+      "name": "Lecturer",
+      "voice": "af_kore",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: the hidden work of earthworms",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test22/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear part of a lecture about earthworms and their effects on the environment. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lecturer",
+      "text": "Good morning, everyone. Today we're continuing our series on life in the soil, and I'd like to talk about an animal that most of you have probably stepped over many times without giving it a second thought. I'm talking about the earthworm. By the end of this lecture, I hope to convince you that it's one of the most important animals on the planet, although, as we'll see, it isn't welcome everywhere."
+    },
+    {
+      "s": "lecturer",
+      "text": "Let's start with the body of the worm, because it's a very strange one. An earthworm has no eyes, no ears, and no lungs. So how does it breathe? It takes in oxygen through its skin, which has to stay wet for this to work. That's why you see worms on the surface when it rains, and why they die very quickly if they're left out in the sun.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "It doesn't have any teeth, either, and yet it manages to eat tough things like dead leaves. The way it does this is quite clever. It swallows tiny grains of sand along with its food, and these are held in a special part of its stomach, where they grind the food into a paste. Some birds do something very similar with small stones.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The first person to study earthworms seriously was Charles Darwin. We think of him as the man who explained evolution, but he was fascinated by worms for more than forty years, and they were the subject of his very last book. He did some wonderful experiments at home, often with the help of his children. He wanted to know, for instance, whether worms could hear. His son played a bassoon to them, and somebody shouted at them, and they took no notice at all. But when he put their pots on top of a piano and played a single note, they disappeared into their holes at once. They couldn't hear the sound, but they could feel the vibration.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "He was also interested in how quickly worms move soil. He'd noticed that objects left lying in a field slowly sink into the ground, and he thought that worms were responsible, because they're constantly bringing earth up from below and leaving it on the surface. To test this, he had a large, flat stone placed in his garden, and used an instrument to measure how far it sank each year. The answer was only about two millimeters. But over a few centuries, that's enough to bury the floor of a Roman house.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So, why should we care about any of this? Well, worms do a number of jobs for us, completely free of charge."
+    },
+    {
+      "s": "lecturer",
+      "text": "As they move around, they make tunnels, and some of these go down as far as two or three meters. When there's a heavy storm, the water runs down into the tunnels instead of staying on the surface. Fields with a lot of worms can absorb rain several times faster than fields without them, so there's less danger of flooding farther down the valley.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Then there's the material that worms leave behind when they've digested their food. It's rich in the minerals that plants need, and it's in a form that the roots can absorb easily. There are now companies that keep millions of worms in long wooden boxes and feed them on kitchen waste. They sell what the worms produce as fertilizer, and gardeners are prepared to pay a very good price for it.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Unfortunately, the way we farm today isn't always good for worms. Some chemicals harm them, but the biggest problem in most places is plowing. It destroys their tunnels, and it brings them up to the surface, where they're eaten by birds. On farms where the soil is left alone, researchers have often found two or three times as many worms.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So far, I've made it sound as if the more worms we have, the better. But there's a part of the world where that isn't true, and it's the northern part of this continent. During the last cold period, about twenty thousand years ago, the whole area was covered by ice, and any worms that lived there were wiped out. When the forests grew back, they grew without them. So the trees and flowers there developed in a world that had no earthworms at all.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Then European settlers arrived, bringing worms with them by accident, in the soil around their plants. Worms move very slowly by themselves, only about ten meters a year, so they should have taken a very long time to spread. But people have helped them. In particular, they've been carried to remote lakes by visitors who go fishing. At the end of the day, they throw the worms they haven't used onto the ground, thinking that they're being kind.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "And what happens then? In these forests, the ground is covered by a deep layer of dead leaves, which has built up over many years. Young plants need it, and so do insects, salamanders, and birds that nest on the ground. When the worms arrive, they can eat the whole layer in just a few years, leaving bare earth. Some wild flowers have disappeared completely from the places where this has happened.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So the same animal can be a farmer's best friend in one place and a serious pest in another. There's no practical way of removing worms once they've arrived, so the only solution is to stop them from spreading any farther. OK, next time we'll look at something even smaller, the fungi that live around the roots of trees."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. You now have thirty seconds to check your answers to Part 4."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Earthworms",
+        "lines": [
+          {
+            "h": "The body of an earthworm"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "h": "Charles Darwin's experiments"
+          },
+          {
+            "q": 33
+          },
+          {
+            "q": 34
+          },
+          {
+            "h": "Benefits"
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "h": "Threats to earthworms"
+          },
+          {
+            "q": 37
+          },
+          {
+            "h": "Problems in North America"
+          },
+          {
+            "q": 38
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "Worms breathe through their ________",
+          "answer": "skin"
+        },
+        {
+          "number": 32,
+          "text": "Food is ground up with the help of ________",
+          "answer": "sand"
+        },
+        {
+          "number": 33,
+          "text": "Worms reacted when their pots were put on a ________",
+          "answer": "piano"
+        },
+        {
+          "number": 34,
+          "text": "The movement of a large ________ was measured over time",
+          "answer": "stone"
+        },
+        {
+          "number": 35,
+          "text": "Tunnels made by worms reduce the risk of ________",
+          "answer": "flooding",
+          "acceptedAnswers": [
+            "flooding",
+            "floods",
+            "flood"
+          ]
+        },
+        {
+          "number": 36,
+          "text": "Waste from worms is sold as ________",
+          "answer": "fertilizer",
+          "acceptedAnswers": [
+            "fertilizer",
+            "fertiliser"
+          ]
+        },
+        {
+          "number": 37,
+          "text": "The most serious problem is ________",
+          "answer": "plowing",
+          "acceptedAnswers": [
+            "plowing",
+            "ploughing"
+          ]
+        },
+        {
+          "number": 38,
+          "text": "Northern areas lost all their worms when they were covered by ________",
+          "answer": "ice"
+        },
+        {
+          "number": 39,
+          "text": "Worms are carried to new places by people who go ________",
+          "answer": "fishing"
+        },
+        {
+          "number": 40,
+          "text": "Worms destroy the layer of ________ on the forest floor",
+          "answer": "leaves"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "test": {
+    "title": "Academic Reading Test 21",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Should Old Paintings Look Old?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Visitors to a distinguished art gallery generally assume that the paintings on its walls look much as they did when they left the artist's studio. This is practically never the case. Colours fade or darken, wood warps, paint cracks, and the protective varnish that once gave a picture its shine gradually turns yellow and then brown. Most paintings of any age have also been substantially altered by human hands: cleaned, cut down, repainted or 'improved' to suit the taste of a later century. The question that confronts every conservator is therefore not whether to preserve the original, since in a strict sense it no longer exists, but which version of a picture the public ought to see."
+      },
+      {
+        "label": "",
+        "text": "The disagreement is an old one. In 1947 the National Gallery in London exhibited a selection of pictures that had been cleaned during and after the war. Some visitors were delighted by the brilliance of the colours. Others were appalled, and wrote to the newspapers to complain that masterpieces had been ruined. The art historian Ernst Gombrich subsequently argued that certain painters had deliberately applied tinted varnishes to soften their colours, and that restorers who removed every trace of brown might be destroying the artist's intention along with the dirt. The gallery's specialists replied that there was little documentary evidence to support this claim. What strikes the modern reader is how much of the argument on both sides concerned taste rather than fact. Generations of art lovers had grown up with golden-brown pictures, and they had come to regard the brown as an indication of quality."
+      },
+      {
+        "label": "",
+        "text": "A far larger audience followed the cleaning of Michelangelo's ceiling in the Sistine Chapel, which occupied much of the 1980s. When centuries of candle smoke and animal glue were removed, the sombre, shadowy figures that scholars had described for generations were unexpectedly revealed to be painted in vivid pinks, greens and oranges. Critics, the most outspoken of whom was the American professor James Beck, insisted that the restorers had stripped away a final layer of shading which Michelangelo had added after the plaster was dry. The majority of specialists eventually accepted the results, and textbooks had to be rewritten. Yet Beck's broader point deserves more respect than it received at the time: cleaning cannot be undone. If a mistake is made, no subsequent generation will have the opportunity to correct it."
+      },
+      {
+        "label": "",
+        "text": "It was precisely this concern that had led the Italian theorist Cesare Brandi to formulate the principles on which much of modern conservation is based. Writing in the middle of the twentieth century, Brandi maintained that any addition made by a restorer should be recognisable at close range, should be removable, and should never attempt to deceive. One practical consequence was a technique known as tratteggio, in which missing areas are filled with fine vertical lines of colour. From a normal viewing distance the lines blend with the surrounding paint and the image appears complete; from a few centimetres away, the repair is immediately obvious. I find this an admirable compromise. It respects both the viewer, who wants to appreciate the picture, and the historian, who needs to know what is genuine."
+      },
+      {
+        "label": "",
+        "text": "Not every intervention has been so thoughtful. In 2012 an elderly parishioner in the Spanish town of Borja, Cecilia Giménez, attempted to repair a flaking religious painting on the wall of her local church. The result, which was widely compared to a monkey, was ridiculed internationally. What is less frequently mentioned is that the town profited enormously. Tens of thousands of tourists paid a small fee to see the damaged image, and the income helped to support a home for the elderly. It would be absurd to draw the conclusion that amateurs should be encouraged. Nevertheless, the episode demonstrates that the value people attach to a picture does not depend entirely on the skill of the person who painted it."
+      },
+      {
+        "label": "",
+        "text": "Technology may eventually make some of these arguments unnecessary. Museums can now produce digital reconstructions showing how a picture probably appeared when it was new, without touching the object itself. At Harvard, a set of murals by Mark Rothko that had faded badly in sunlight was displayed in 2014 beneath projected light, calculated to restore the lost colours point by point; when the projector was switched off, the faded originals reappeared. Some critics objected that visitors were admiring an illusion. I am inclined to disagree, since nobody was misled: the museum explained the technique carefully, and the paintings were left exactly as they were."
+      },
+      {
+        "label": "",
+        "text": "Such solutions will remain beyond the budget of most institutions for the foreseeable future, and conservators will necessarily go on making difficult judgements with solvents and cotton swabs. What should guide them? Not, I would suggest, the popular belief that there is a single correct appearance to which a picture can be returned. A painting is not only a message from the artist but also an object with a history, and some traces of that history are worth preserving. The wisest restorers intervene as little as possible, record everything they do, and accept that their successors may hold different opinions. The brown varnish so beloved of an earlier generation was a matter of taste, and there is no reason to suppose that our own preference for brightness is any different."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 27,
+      "endNumber": 31,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "Most old paintings have been changed in some way by people.",
+          "answer": "YES"
+        },
+        {
+          "number": 28,
+          "text": "People who complained about the 1947 exhibition relied mainly on facts to support their case.",
+          "answer": "NO"
+        },
+        {
+          "number": 29,
+          "text": "The National Gallery should have asked for the public's opinion before cleaning its pictures.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 30,
+          "text": "The cleaning of the Sistine Chapel ceiling took longer than it should have done.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 31,
+          "text": "James Beck's warning that cleaning is permanent was not taken seriously enough.",
+          "answer": "YES"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 32,
+      "endNumber": 35,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
+          "text": "What does the writer like about the technique called tratteggio?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It can be carried out more quickly than other methods."
+            },
+            {
+              "key": "B",
+              "text": "It meets the needs of two different groups of people."
+            },
+            {
+              "key": "C",
+              "text": "It makes repairs impossible to detect."
+            },
+            {
+              "key": "D",
+              "text": "It uses the same materials as the original artist."
+            }
+          ]
+        },
+        {
+          "number": 33,
+          "text": "The writer refers to the painting in Borja in order to show that",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "amateurs should be allowed to repair works of art."
+            },
+            {
+              "key": "B",
+              "text": "churches are unsuitable places for valuable paintings."
+            },
+            {
+              "key": "C",
+              "text": "people may value an image for reasons other than artistic skill."
+            },
+            {
+              "key": "D",
+              "text": "tourism can have a harmful effect on small towns."
+            }
+          ]
+        },
+        {
+          "number": 34,
+          "text": "What is the writer's opinion of the Rothko display at Harvard?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was honest about what visitors were seeing."
+            },
+            {
+              "key": "B",
+              "text": "It put the paintings at risk of further damage."
+            },
+            {
+              "key": "C",
+              "text": "It should have continued for a longer period."
+            },
+            {
+              "key": "D",
+              "text": "It was less impressive than the original murals."
+            }
+          ]
+        },
+        {
+          "number": 35,
+          "text": "In the final paragraph, the writer suggests that present-day taste in paintings",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "is better informed than it was in the past."
+            },
+            {
+              "key": "B",
+              "text": "is influenced too much by museums."
+            },
+            {
+              "key": "C",
+              "text": "is unlikely to change in the future."
+            },
+            {
+              "key": "D",
+              "text": "is no more correct than that of earlier generations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Complete each sentence with the correct ending, A–H, below. Write the correct letter, A–H.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "had removed something added by the artist himself."
+        },
+        {
+          "key": "B",
+          "text": "had used materials that would soon turn yellow."
+        },
+        {
+          "key": "C",
+          "text": "can show how a picture once looked without affecting it."
+        },
+        {
+          "key": "D",
+          "text": "can be produced by even the smallest museums."
+        },
+        {
+          "key": "E",
+          "text": "used varnish on purpose to make their colours less bright."
+        },
+        {
+          "key": "F",
+          "text": "should leave damaged areas empty."
+        },
+        {
+          "key": "G",
+          "text": "changed what experts believed about an artist's use of colour."
+        },
+        {
+          "key": "H",
+          "text": "should make it possible to see which parts are their own work."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "Ernst Gombrich believed that some artists",
+          "answer": "E"
+        },
+        {
+          "number": 37,
+          "text": "The cleaning of the Sistine Chapel ceiling",
+          "answer": "G"
+        },
+        {
+          "number": 38,
+          "text": "James Beck claimed that the restorers",
+          "answer": "A"
+        },
+        {
+          "number": 39,
+          "text": "Cesare Brandi thought that restorers",
+          "answer": "H"
+        },
+        {
+          "number": 40,
+          "text": "Digital reconstructions",
+          "answer": "C"
+        }
+      ]
+    }
+  ]
+}

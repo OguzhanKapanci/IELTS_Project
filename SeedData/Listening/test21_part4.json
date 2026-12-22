@@ -1,0 +1,258 @@
+{
+  "test": {
+    "title": "Listening Test 21",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lecturer": {
+      "name": "Lecturer",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: the story of the Erie Canal",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test21/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear part of a lecture about the history of the Erie Canal in New York State. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lecturer",
+      "text": "Good afternoon, everyone. In this series of lectures we've been looking at great engineering projects, and the way they've changed the places around them. Today I'd like to talk about one that many Americans have heard of, but few know very much about, and that's the Erie Canal, which was completed in eighteen twenty-five."
+    },
+    {
+      "s": "lecturer",
+      "text": "Let me begin with the problem it was meant to solve. At the beginning of the nineteenth century, almost all of the big cities in the United States were on the east coast. There was excellent farmland farther west, around the Great Lakes, but between the two there was a long range of mountains. If you wanted to send goods across, there was really only one way to do it, and that was by wagon. The roads were terrible, the trip took weeks, and it cost so much that it simply wasn't worth sending grain to the coast. By the time it arrived, the transport had cost more than the grain itself.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So, a number of people suggested digging a canal, from the Hudson River in the east to Lake Erie in the west. It would be over three hundred and sixty miles long. No one in America had ever attempted anything like it. When supporters of the plan went to see the president, Thomas Jefferson, to ask for money, he told them that it was a splendid idea, but that it was a hundred years too early. To think of doing it now, he said, was little short of madness. And so the national government didn't pay for it. It was the State of New York that finally agreed to find the money, and work began in eighteen seventeen.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Now, one of the most remarkable things about the project is who built it. You might imagine that the state would hire a team of experts from Europe, where there were plenty of canals already. But that isn't what happened. In those days there were hardly any trained engineers in the whole country. The men in charge of the work were mostly lawyers and teachers, who'd learned how to measure land. They had to work everything out as they went along.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "And they turned out to be extremely good at it. A large part of the route went through thick forest, for instance. Cutting down the trees was hard enough, but the real difficulty was what was left in the ground afterward. So the workers invented a machine, with enormous wheels, which could pull stumps out of the earth. With one of these, a small team could clear thirty or forty in a single day.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Another problem was the locks, the chambers that raise and lower the boats. These had to be built of stone, and ordinary mortar just falls apart under water. The right kind of cement had to be brought over from Europe, and that was very expensive. Then a young man named Canvass White, who'd walked hundreds of miles in Britain to study its canals, discovered a type of rock, right there in New York State, that could be made into cement. It became harder and harder the longer it stayed in the water. That one discovery saved a fortune.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So, in October of eighteen twenty-five the canal was opened. What was it like to travel on it? Well, slow. There were no engines on the boats, of course."
+    },
+    {
+      "s": "lecturer",
+      "text": "People sometimes suppose that they had sails, but in fact they were pulled along by mules, which walked on a path beside the water. Horses were used now and then, but mules were cheaper to feed, and they didn't get sick as easily. They pulled the boat at about four miles an hour, day and night. But that was still much faster than going by road, and the ride was a great deal smoother.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The results were dramatic. The cost of moving a ton of goods fell by around ninety per cent. Farmers in the west could at last sell what they grew to people in the east, and little villages along the canal turned into cities almost overnight. Rochester is a good example. It had a waterfall to drive its mills, and now it had a way of transporting what they produced, so within a few years it was famous all over the country for its flour. In fact, people started calling it the Flour City.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "But the place that gained the most was at the other end of the route. Before the canal, New York City was important, but Philadelphia was a serious rival, and so were Boston and New Orleans. After it opened, goods from half the continent came down the Hudson River, and New York soon became the busiest port in the country. A good deal of the city's wealth today can be traced back to that time.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So why don't we hear more about the canal now? Well, by the eighteen fifties it already had a competitor. The railroad could run all winter, when the canal was frozen, and it was a lot quicker. The canal was made wider and deeper several times, and it actually went on carrying more and more goods for another thirty years. But in the end it couldn't compete with the railroad, and in the twentieth century trucks took away most of what was left.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The canal is still there, however, and if you go to upstate New York, I'd certainly recommend a visit. You won't see many cargo boats these days. Its main importance now is for tourism. People rent boats for their vacations, and the old path where the animals used to walk has become one of the longest cycling routes in the country. So a project that was once described as crazy is still useful after two hundred years. Next week, we'll be looking at a very different kind of project, the Brooklyn Bridge.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. You now have thirty seconds to check your answers to Part 4."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "The Erie Canal",
+        "lines": [
+          {
+            "h": "Before the canal"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "h": "Building the canal"
+          },
+          {
+            "q": 33
+          },
+          {
+            "q": 34
+          },
+          {
+            "q": 35
+          },
+          {
+            "h": "Using the canal"
+          },
+          {
+            "q": 36
+          },
+          {
+            "h": "Effects"
+          },
+          {
+            "q": 37
+          },
+          {
+            "q": 38
+          },
+          {
+            "h": "Later history"
+          },
+          {
+            "q": 39
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "Goods could only be moved over the mountains by ________",
+          "answer": "wagon",
+          "acceptedAnswers": [
+            "wagon",
+            "wagons"
+          ]
+        },
+        {
+          "number": 32,
+          "text": "President Jefferson said that building the canal at that time would be close to ________",
+          "answer": "madness"
+        },
+        {
+          "number": 33,
+          "text": "There were very few trained ________ in the country",
+          "answer": "engineers"
+        },
+        {
+          "number": 34,
+          "text": "Workers invented a machine to remove ________ from the ground",
+          "answer": "stumps",
+          "acceptedAnswers": [
+            "stumps",
+            "stump"
+          ]
+        },
+        {
+          "number": 35,
+          "text": "A local rock was used to make ________ that became harder under water",
+          "answer": "cement"
+        },
+        {
+          "number": 36,
+          "text": "Boats were usually pulled by ________",
+          "answer": "mules",
+          "acceptedAnswers": [
+            "mules",
+            "mule"
+          ]
+        },
+        {
+          "number": 37,
+          "text": "The city of Rochester became famous for its ________",
+          "answer": "flour"
+        },
+        {
+          "number": 38,
+          "text": "New York City became the country's busiest ________",
+          "answer": "port"
+        },
+        {
+          "number": 39,
+          "text": "From the 1850s, the canal had to compete with the ________",
+          "answer": "railroad",
+          "acceptedAnswers": [
+            "railroad",
+            "railroads"
+          ]
+        },
+        {
+          "number": 40,
+          "text": "Today, the canal is mainly important for ________",
+          "answer": "tourism"
+        }
+      ]
+    }
+  ]
+}

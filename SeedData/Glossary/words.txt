@@ -6947,3 +6947,489 @@ zealand's||
 zealand||
 zero||sıfır
 zoo||hayvanat bahçesi
+aristotle||
+azores||
+banff||
+barth||
+battista||
+beck||
+beck's|beck|
+bermuda||
+borja||
+brandi||
+bronis||
+butterick||
+calandruccio||
+canada||
+carlo||
+carlos||
+carolina||
+cecilia||
+cesare||
+chicago||
+christopher||
+clark||
+clevenger||
+clevenger's|clevenger|
+copenhagen||
+dunn||
+dvorak||
+ebenezer||
+elias||
+epley||
+ernst||
+fantoni||
+francesco||
+freud||
+friedrich||
+gillian||
+gim||
+giovanni||
+glidden||
+gombrich||
+grassi||
+hilversum||
+howe||
+howe's|howe|
+hunt||
+isaac||
+juliana||
+katsumi||
+kyoto||
+latham||
+lemy||
+malinowski||
+malling-hansen||
+mariana||
+matthias||
+mehl||
+mehl's|mehl|
+merritt||
+michelangelo||
+michelangelo's|michelangelo|
+milwaukee||
+mondini||
+nez||
+nicholas||
+nietzsche||
+pellegrino||
+rasmus||
+redi||
+remington||
+rockies||
+rothko||
+salvatore||
+sandstrom||
+schmidt||
+schroeder||
+sholes||
+sigmund||
+singer||
+singer's|singer|
+sistine||
+soule||
+thimonnier||
+thimonnier's|thimonnier|
+tokyo||
+tony||
+trieste||
+tsukamoto||
+turri||
+underwood||
+walter||
+actor||oyuncu
+agreeing|agree|anlaşma, kabul etme
+army||ordu
+clothes||giysiler
+court||mahkeme
+crowded||kalabalık
+daughter||kız evlat
+demonstrations|demonstration|tanıtımlar, gösterimler
+departed|depart|yola çıktı
+divide||bölmek, paylaşmak
+drudgery||sıkıcı ve ağır iş
+embroidery||nakış
+ended|end|sona erdirdi, bitti
+far-reaching||geniş kapsamlı
+financially||mali olarak
+finishing|finish|bitirme
+garment||giysi
+garments|garment|giysiler
+graded||derecelendirilmiş; bedenlere ayrılmış
+hooked||kancalı
+horizontally||yatay olarak
+husbands|husband|kocalar
+imitated|imitate|taklit etti
+instalments|instalment|taksitler
+lighten||hafifletmek
+livelihoods|livelihood|geçim kaynakları
+lockstitch||kilit dikişi
+loop||halka, ilmek
+needle||iğne
+obliging|oblige|zorunlu kılarak
+overlapping|overlap|örtüşen, çakışan
+patents|patent|patentler
+pedal||pedal
+persuade||ikna etmek
+plentiful||bol
+publicity||tanıtım
+rivals|rival|rakipler
+seamstresses|seamstress|kadın terziler
+sew||dikmek
+sewing|sew|dikiş
+shirt||gömlek
+shopped|shop|alışveriş yaptı
+showrooms|showroom|sergi salonları
+shuttle||mekik
+spinning|spin|iplik eğirme; döndürme
+stitch||dikiş
+stitches|stitch|dikişler
+stitching|stitch|dikiş, dikme
+sued|sue|dava edilmiş
+surrendered|surrender|teslim etti
+tailor||terzi
+tailors|tailor|terziler
+talent||yetenek
+thread||iplik
+treadle||ayak pedalı
+undone||çözülmüş, açılmış
+unemployed||işsiz
+uniforms|uniform|üniformalar
+user's|user|kullanıcının
+weaving|weave|dokuma
+wives|wife|eşler (kadın)
+won|win|kazandı
+workshop||atölye
+workshops|workshop|atölyeler
+wrecked|wreck|tahrip etti
+accumulate||birikmek
+agencies|agency|kurumlar
+aquarium||akvaryum
+assist||yardım etmek
+biologist||biyolog
+bladder||kese
+bristles|bristle|sert kıllar
+brownish-yellow||kahverengimsi sarı
+captivity||esaret, tutsaklık
+ceased|cease|durdu, sona erdi
+closest|close|en yakın
+colourless||renksiz
+contradict||çelişmek, yalanlamak
+convincing||inandırıcı
+creates|create|yaratır
+creature||canlı, yaratık
+damages|damage|zarar verir
+dangers|danger|tehlikeler
+demanded|demand|gerektirdi; talep etti
+dew||çiy
+dinner||akşam yemeği
+dissected|dissect|keserek inceledi
+dissecting|dissect|keserek inceleme
+dragging|drag|sürükleyerek
+eel's|eel|yılan balığının
+endangered||nesli tehlikede
+enlarged|enlarge|büyümüş
+fourth||dördüncü
+harms|harm|zarar verir
+illegally||yasa dışı olarak
+imaginative||hayal gücüne dayanan, yaratıcı
+indirect||dolaylı
+inexperienced||deneyimsiz
+japanese||Japon
+ladders|ladder|merdivenler
+leaf||yaprak
+locating|locate|yerini bulma
+marshes|marsh|bataklıklar
+obstruct||engellemek
+obstruction||engel
+organ||organ
+ovaries|ovary|yumurtalıklar
+parasite||asalak, parazit
+patience||sabır
+persuading|persuade|ikna ederek
+relieve||hafifletmek
+rewarding||verimli, tatmin edici
+sex||cinsiyet
+silver||gümüş
+skin||deri
+spawning|spawn|yumurtlama
+specimens|specimen|örnekler
+spontaneously||kendiliğinden
+succession||dizi, art arda gelme
+swam|swim|yüzdü
+tables|table|masalar; tablolar
+tags|tag|etiketler
+theories|theory|kuramlar
+transmitters|transmitter|vericiler
+undergoes|undergo|geçirir (değişim)
+unmistakable||açıkça belli
+urgency||aciliyet
+witnessed|witness|tanık oldu
+zoologists|zoologist|hayvan bilimciler
+admirable||takdire değer
+admiring|admire|hayranlıkla izleyen
+appalled||dehşete düşmüş
+appreciate||değerini anlamak, takdir etmek
+artist||sanatçı
+artist's|artist|sanatçının
+artistic||sanatsal
+beloved||çok sevilen
+blend||karışmak, kaynaşmak
+brightness||parlaklık
+brilliance||parlaklık, canlılık
+brown||kahverengi
+candle||mum
+chapel||küçük kilise, şapel
+confronts|confront|karşısına çıkar
+conservator||koruma uzmanı
+conservators|conservator|koruma uzmanları
+darken||koyulaşmak
+deceive||aldatmak
+delighted||çok memnun
+demonstrates|demonstrate|gösterir
+dirt||kir
+disagree||aynı fikirde olmamak
+displayed|display|sergilendi
+exhibited|exhibit|sergiledi
+flaking|flake|pul pul dökülen
+foreseeable||öngörülebilir
+formulate||formüle etmek, belirlemek
+gallery||galeri
+gallery's|gallery|galerinin
+glue||tutkal
+golden-brown||altın sarısı-kahverengi
+historian||tarihçi
+i||ben
+intention||niyet, amaç
+intervention||müdahale
+lovers|lover|sevenler
+masterpieces|masterpiece|başyapıtlar
+misled|mislead|yanıltılmış
+monkey||maymun
+murals|mural|duvar resimleri
+objected|object|itiraz etti
+oranges|orange|turuncular
+originals|original|asılları, orijinaller
+ought||-meli, -malı (ought to)
+outspoken||sözünü sakınmayan
+painters|painter|ressamlar
+paintings|painting|tablolar, resimler
+parishioner||kilise cemaatinden biri
+pictures|picture|resimler
+pinks|pink|pembeler
+plaster||sıva
+preference||tercih
+present-day||günümüz
+profited|profit|kazanç sağladı
+projected|project|yansıtılan; öngörülen
+projector||projektör
+public's|public|halkın
+reappeared|reappear|yeniden ortaya çıktı
+reconstructions|reconstruction|yeniden canlandırmalar
+refers|refer|değinir
+removable||çıkarılabilir
+repainted|repaint|yeniden boyanmış
+respects|respect|saygı gösterir
+restorer||restorasyon uzmanı
+restorers|restorer|restorasyon uzmanları
+rewritten|rewrite|yeniden yazılmış
+ruined|ruin|mahvedilmiş
+shading||gölgelendirme
+shadowy||gölgeli
+shine||parlaklık
+solvents|solvent|çözücü sıvılar
+sombre||kasvetli, koyu
+strict||katı, kesin
+studio||stüdyo, atölye
+successors|successor|halefler, sonradan gelenler
+suppose||varsaymak, sanmak
+swabs|swab|pamuklu çubuklar
+textbooks|textbook|ders kitapları
+theorist||kuramcı
+tourism||turizm
+tratteggio||ince çizgilerle boya tamamlama tekniği
+varnish||vernik
+varnishes|varnish|vernikler
+viewer||izleyici
+vivid||canlı, parlak
+wants|want|ister
+warps|warp|eğrilir
+wisest|wise|en bilge
+alphabetical||alfabetik
+ambition||hırs, tutku
+apparatus||alet, düzenek
+astonishing||şaşırtıcı
+beautifully||güzelce, çok iyi
+blind||görme engelli
+brass||pirinç (metal)
+clerical||büro işiyle ilgili
+collide||çarpışmak
+company's|company|şirketin
+countess||kontes
+deaf||işitme engelli
+departments|department|daireler, bölümler
+deteriorating|deteriorate|kötüleşen
+director||müdür
+editor||editör
+enabled|enable|sağladı, olanak verdi
+engineered|engineer|tasarlanıp yapılmış
+ensured|ensure|garanti etti, yol açtı
+exclusively||yalnızca
+exhibitions|exhibition|sergiler
+fellow||meslektaş; aynı durumdaki kişi
+imitate||taklit etmek
+impress||basmak; etkilemek
+ingenious||dâhice, ustaca
+keys|key|tuşlar; anahtarlar
+legacy||miras
+men's|man|erkeklerin
+mill||değirmen
+neatly||düzgünce
+numbering|number|numaralama
+nursing||hemşirelik
+paperwork||evrak işi
+pincushion||iğnelik
+print||baskı; basmak
+printer||matbaacı; yazıcı
+prizes|prize|ödüller
+promotion||terfi; tanıtım
+resembling|resemble|benzeyen
+respectable||saygın
+revising|revise|gözden geçirip düzeltme
+rifles|rifle|tüfekler
+roller||silindir, merdane
+salaries|salary|maaşlar
+seldom||nadiren
+sewing-machine||dikiş makinesi
+shorthand||steno, hızlı yazı
+sons|son|oğullar
+stenographers|stenographer|stenograflar
+superior||üstün
+telegraph||telgraf
+transcribe||yazıya dökmek
+typebar||harf kolu
+typebars|typebar|harf kolları
+typewriter||daktilo
+typists|typist|daktilo yazanlar
+underside||alt yüz
+vanished|vanish|ortadan kayboldu
+workforce||iş gücü
+badgers|badger|porsuklar
+bears|bear|ayılar
+bridge||köprü
+budgeted|budget|bütçelendi
+cameras|camera|kameralar
+casualties|casualty|kayıplar, ölü ve yaralılar
+collars|collar|tasmalar
+collision||çarpışma
+collisions|collision|çarpışmalar
+component||parça, unsur
+cougars|cougar|pumalar
+counted|count|sayılan
+crabs|crab|yengeçler
+cross||geçmek
+crossings|crossing|geçitler; geçişler
+deer||geyik
+descend||inmek
+discourages|discourage|caydırır
+elk||Kanada geyiği
+estate||konut alanı, site (housing estate)
+exclude||dışarıda bırakmak
+exclusive||yalnızca birine ait, özel
+expense||masraf
+extends|extend|uzanır
+favoured|favour|tercih etti
+fence||çit
+fences|fence|çitler
+fencing||çit, çitle çevirme
+footprints|footprint|ayak izleri
+freely||serbestçe
+frightened||korkmuş
+frightens|frighten|korkutur
+functions|function|işlev görür
+grizzly||boz ayı
+highway||otoyol
+highways|highway|otoyollar
+illuminate||aydınlatmak
+landscaped||bitkilerle düzenlenmiş
+mates|mate|eşler
+mothers|mother|anneler
+park||park
+path||yol
+possums|possum|opossumlar (keseli hayvan)
+reconnect||yeniden bağlamak
+refuse||reddetmek
+salamanders|salamander|semenderler
+scent||koku
+screened|screen|perdelenmiş
+spanning|span|üzerinden geçen
+steep||dik
+supplemented|supplement|desteklendi, eklendi
+tracking|track|izleme
+underpasses|underpass|alt geçitler
+unobstructed||engelsiz
+valley||vadi
+vehicle||araç
+vertebrates|vertebrate|omurgalılar
+walkers|walker|yürüyenler
+wherever||her nerede
+admittedly||kabul etmek gerekir ki
+anthropologist||antropolog
+apes|ape|kuyruksuz maymunlar
+apology||özür
+attaches|attach|bağlar; verir (önem)
+ban||yasaklamak
+briefest|brief|en kısa
+comment||yorum
+communion||paylaşım, birliktelik
+commuter||işe gidip gelen kişi
+commuters|commuter|işe gidip gelenler
+contempt||küçümseme
+courage||cesaret
+dining|dine|yemek yeme
+disappearing|disappear|kaybolan
+disproved|disprove|çürütülmüş
+embarrassment||utanma
+encounters|encounter|karşılaşmalar
+escape||kaçmak
+essay||deneme yazısı
+everywhere||her yerde
+exchanges|exchange|karşılıklı konuşmalar; alışverişler
+exchanging|exchange|karşılıklı söyleme
+failing||kusur
+fears|fear|korkular
+friendship||arkadaşlık
+friendships|friendship|arkadaşlıklar
+happiest|happy|en mutlu
+inactive||etkisiz
+indicating|indicate|gösteren, belirten
+intentions|intention|niyetler
+invitation||davet
+misconception||yanlış inanış
+miserable||mutsuz
+neutral||nötr, etkisiz
+obligation||zorunluluk
+occupies|occupy|kaplar, alır
+opportunities|opportunity|fırsatlar
+outgoing||dışa dönük
+parties|party|partiler
+phatic||yalnızca bağ kurmaya yarayan (konuşma)
+pill||hap
+politely||kibarca
+proposing|propose|öne sürerek
+pursued|pursue|üzerinde çalıştı, izledi
+receptionist||resepsiyon görevlisi
+remarks|remark|sözler, yorumlar
+requesting|request|isteyen
+retreat||geri çekilmek
+self-help||kişisel gelişim
+shy||çekingen
+silence||sessizlik
+smile||gülümsemek
+sociologists|sociologist|sosyologlar
+talked|talk|konuştu
+tedious||sıkıcı
+trivial||önemsiz
+underestimate||küçümsemek, az tahmin etmek
+viewed|view|görülür
+qwerty||yaygın klavye düzeni

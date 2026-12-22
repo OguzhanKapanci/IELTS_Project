@@ -1,0 +1,410 @@
+{
+  "test": {
+    "title": "Listening Test 21",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "maya": {
+      "name": "Maya",
+      "voice": "af_bella",
+      "lang": "en-us"
+    },
+    "ethan": {
+      "name": "Ethan",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 3,
+    "title": "An experiment on plants and colored light",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test21/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two biology students, Maya and Ethan, talking about an experiment on how the color of light affects plants. First, you have some time to look at questions 21 to 24."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 24."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "maya",
+      "text": "Hi, Ethan. I'm glad you could make it. We need to hand in the plan for our light experiment on Thursday, and I think we still have a few things to decide."
+    },
+    {
+      "s": "ethan",
+      "text": "Yeah, but we've done the hard part, haven't we? We know the question we're asking. Does the color of the light change the way a plant grows?"
+    },
+    {
+      "s": "maya",
+      "text": "Right. And we've agreed to use lettuce. I'm just thinking that Dr. Romero is bound to ask us why. I mean, she used tomatoes in the demonstration she gave us."
+    },
+    {
+      "s": "ethan",
+      "text": "Well, tomatoes are great, but they take months. With lettuce you've got a full-sized plant in five or six weeks, and we have to be finished before the end of the semester. That's the only reason, really. It isn't as if the seeds are any cheaper.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "No, they cost about the same. OK, I'll write that down. So, how did you get on with the background reading?",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "ethan",
+      "text": "Pretty well. I read three articles about indoor farms, you know, those places where they grow vegetables in old warehouses, under purple lights. I'd always thought the purple was just for show, but it's because plants mainly use red and blue light."
+    },
+    {
+      "s": "maya",
+      "text": "I knew that already, from the lecture. What I didn't expect was how much electricity those farms get through. I had to read the figure twice. One of them uses as much as a small town. I'd assumed that the lights they have now were really efficient.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "ethan",
+      "text": "They are, but there are thousands of them, and they're on for sixteen hours a day. We could mention that in our introduction."
+    },
+    {
+      "s": "maya",
+      "text": "Good idea. Now, Dr. Romero gave us the report from last year's group, because they did something similar. What did you think of it?"
+    },
+    {
+      "s": "ethan",
+      "text": "I thought it was well written. They kept the temperature the same the whole time, and they ran the experiment for six weeks, which is plenty."
+    },
+    {
+      "s": "maya",
+      "text": "It is. But they only had two plants under each color. If one of them got sick, that was half of their results gone.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "ethan",
+      "text": "Exactly. That's what I thought, too. You can't prove anything with numbers like that. We should have at least ten.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "Agreed. Ten plants for each color. And how are we going to present it at the end? Most people seem to be giving a talk with slides."
+    },
+    {
+      "s": "ethan",
+      "text": "We could do that. Or a short video, showing the plants getting bigger day by day. That would look amazing."
+    },
+    {
+      "s": "maya",
+      "text": "It would, but neither of us knows how to edit a video, and I don't want to spend a week learning. What about a poster? There's a big display in the science building in May, and people actually stop and read them."
+    },
+    {
+      "s": "ethan",
+      "text": "You know, that's not a bad idea. We could put photographs on it as well. OK, let's go for that. We can always make a video another time.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 25 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "maya",
+      "text": "Great. So let's go through the method, one step at a time, and I'll draw a flow-chart that we can put in the plan."
+    },
+    {
+      "s": "ethan",
+      "text": "OK. The first step is to get the seeds started. We don't put them in soil right away. We spread them out on some wet paper, in a dish, and leave them in a warm place for two days.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "And we cover the dish, so that it doesn't dry out. I've done that before with beans, and it works really well. Then what?"
+    },
+    {
+      "s": "ethan",
+      "text": "Then we choose the strongest seedlings and move them into pots. I was going to suggest ordinary potting soil, but the trouble is that it's already got plant food in it, and that might affect the results. So I think we should use sand instead.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "Sand? Won't they starve?",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "ethan",
+      "text": "No, because we'll add the same amount of liquid plant food to every pot. That way we know exactly what they're getting."
+    },
+    {
+      "s": "maya",
+      "text": "Oh, I see. That's clever. OK, step three. We need to make sure that each group of plants only gets one color of light. So they have to go in separate boxes."
+    },
+    {
+      "s": "ethan",
+      "text": "Yes. I've got some big cardboard ones at home that we can use. And we should line the inside with foil, so that the light gets reflected onto the leaves from every side.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "Would white paint do the same thing?"
+    },
+    {
+      "s": "ethan",
+      "text": "It would, more or less, but it takes ages to dry. Foil's quicker, and there's a roll of it in the lab.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "Fine. Then we put a different colored lamp in each box. Red, blue, green, and one that's just white, so that we have something to compare the others with. And we water them every other day."
+    },
+    {
+      "s": "ethan",
+      "text": "Right. There's something we have to check every day, though, and that's the temperature. Some lamps get warmer than others, and if one box is hotter, the plants might grow faster because of that and not because of the color.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "Good point. I'll put a thermometer in each one, and we can take turns writing down the temperature.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "ethan",
+      "text": "So we leave them for four weeks. Then we take the measurements. I suppose we could count the leaves?"
+    },
+    {
+      "s": "maya",
+      "text": "We could, but it's hard to decide what counts as a leaf when they're tiny. I think we should measure the height of each plant. All you need is a ruler, and nobody can argue with it.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "ethan",
+      "text": "OK, height it is. And is that all? Because a plant can be tall and still be really thin and weak.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "That's true. I read that plants grown under green light often look like that. So there should be one more step. We cut the plants, dry them in the oven in the lab overnight, and then record the weight."
+    },
+    {
+      "s": "ethan",
+      "text": "Why do they have to be dried first?",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "maya",
+      "text": "Because fresh lettuce is nearly all water. If you want to know how much the plant has really grown, it's the dry weight that matters.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "ethan",
+      "text": "Makes sense. Well, I think that's a pretty solid plan. Shall I type it up, and you do the flow-chart?"
+    },
+    {
+      "s": "maya",
+      "text": "Perfect. Let's meet again on Wednesday and check it together before we send it in."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 24,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 21,
+          "text": "Why have the students decided to use lettuce?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "The seeds are inexpensive."
+            },
+            {
+              "key": "B",
+              "text": "It grows quickly."
+            },
+            {
+              "key": "C",
+              "text": "Their lecturer recommended it."
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "What surprised Maya when she was reading about indoor farms?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "the color of the lights"
+            },
+            {
+              "key": "B",
+              "text": "the number of farms"
+            },
+            {
+              "key": "C",
+              "text": "the amount of energy they use"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "What do the students agree was wrong with last year's experiment?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "There were too few plants."
+            },
+            {
+              "key": "B",
+              "text": "It did not last long enough."
+            },
+            {
+              "key": "C",
+              "text": "The temperature was not controlled."
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "How will the students present their results?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "in a talk"
+            },
+            {
+              "key": "B",
+              "text": "in a video"
+            },
+            {
+              "key": "C",
+              "text": "on a poster"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 25,
+      "endNumber": 30,
+      "instructions": "Complete the flow-chart below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Testing the effect of colored light",
+        "flow": [
+          "Leave the seeds on wet {25} for two days.",
+          "Move the strongest seedlings into pots of {26}.",
+          "Put the pots in boxes that are lined with {27}.",
+          "Shine a different color of light in each box and check the {28} every day.",
+          "After four weeks, measure the {29} of each plant.",
+          "Dry the plants in an oven and record their {30}."
+        ]
+      },
+      "questions": [
+        {
+          "number": 25,
+          "text": "Leave the seeds on wet ________ for two days",
+          "answer": "paper"
+        },
+        {
+          "number": 26,
+          "text": "Move the strongest seedlings into pots of ________",
+          "answer": "sand"
+        },
+        {
+          "number": 27,
+          "text": "Put the pots in boxes that are lined with ________",
+          "answer": "foil"
+        },
+        {
+          "number": 28,
+          "text": "Shine a different color of light in each box and check the ________ every day",
+          "answer": "temperature"
+        },
+        {
+          "number": 29,
+          "text": "After four weeks, measure the ________ of each plant",
+          "answer": "height"
+        },
+        {
+          "number": 30,
+          "text": "Dry the plants in an oven and record their ________",
+          "answer": "weight"
+        }
+      ]
+    }
+  ]
+}

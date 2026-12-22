@@ -1,0 +1,437 @@
+{
+  "test": {
+    "title": "Listening Test 22",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "carla": {
+      "name": "Carla",
+      "voice": "af_heart",
+      "lang": "en-us"
+    },
+    "ben": {
+      "name": "Ben",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 1,
+    "title": "Renting a storage unit",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test22/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a woman phoning a storage company to ask about renting some space. First, you have some time to look at questions 1 to 6."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 6."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "ben",
+      "text": "Good afternoon, SafeSpace Storage. Ben speaking. How can I help?"
+    },
+    {
+      "s": "carla",
+      "text": "Hi there. I'm thinking about renting a storage unit, but I've never done it before, so I have quite a few questions."
+    },
+    {
+      "s": "ben",
+      "text": "No problem at all. That's what I'm here for. Can I ask why you need it? Are you moving to a new home?"
+    },
+    {
+      "s": "carla",
+      "text": "Sort of. I'm going abroad for a year. My company has offices in Mexico and Brazil, and I was hoping they'd send me to Brazil, because I speak a little Portuguese. But it turns out I'm going to Canada. Anyway, someone else will be renting my apartment while I'm gone, so I need to get my things out of it.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "Canada, how exciting. I hope you've got a warm coat. So, what kind of things would you be storing? Is it mainly boxes?"
+    },
+    {
+      "s": "carla",
+      "text": "There'll be about twenty boxes, but most of it's furniture. A bed, a couch, a table and some chairs. And there's my piano. That's the thing I'm most worried about, to be honest.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "A piano. OK, that's good to know. We've got a few of those here already, so don't worry. It does mean that you'll need a bit more room, though.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "carla",
+      "text": "Yes, I was looking at the sizes on your website. I thought the ten-by-ten would be enough.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "Ten feet by ten is fine for a small apartment. But with everything you've described, I'd go for the next size up, which is ten feet by fifteen. Otherwise you won't be able to get to anything without taking half of it out again.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "carla",
+      "text": "That makes sense. I might need to send someone in to pick something up while I'm away. OK, let's say the bigger one. How much is that?"
+    },
+    {
+      "s": "ben",
+      "text": "The regular price is a hundred and forty-five dollars a month. But if you sign up for six months or longer, there's a discount, so you'd be paying a hundred and thirty.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "carla",
+      "text": "A hundred and thirty. That's better than I expected. And I can definitely commit to a year.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "Great. And when would you like it to start?"
+    },
+    {
+      "s": "carla",
+      "text": "Well, I fly out on July second, and the new tenant arrives on the first. So I'd need to move everything a few days before that. Could I have it from June thirtieth?",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "The thirtieth is a Sunday, and that's always our busiest time. If you can manage it, I'd suggest the Friday, June twenty-eighth. You'd have the elevator more or less to yourself.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "carla",
+      "text": "Oh, that would be much easier. Yes, let's do the twenty-eighth.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "Perfect. Let me hold one for you, then. Could I take your last name?"
+    },
+    {
+      "s": "carla",
+      "text": "It's Merrick. That's M-E-R-R-I-C-K.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "M-E-R-R-I-C-K. Thank you. And I've got the number you're calling from. All right, that unit is reserved for you until the end of the week, and you don't have to pay anything yet.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 7 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "carla",
+      "text": "That's great, thanks. Now, there are a couple of things I'm not sure about. I noticed you have units outside, that you can drive right up to, and then others inside the building. Which would you recommend?"
+    },
+    {
+      "s": "ben",
+      "text": "People love the outdoor ones, because you can park right next to the door. They're a little cheaper, too. But in your case, I'd say you should definitely be indoors. The building's heated in the winter and cooled in the summer, so it stays at about the same temperature all year long. Musical instruments really suffer if it gets too hot or too cold.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "carla",
+      "text": "Oh, I hadn't even thought about that. Yes, indoors, then. And is there anything I need to buy before I come? What about insurance?",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "That's included in the price, up to five thousand dollars. If you need boxes, we sell them here at the front desk, but it sounds as if you've got those already. What you do have to bring is your own lock. We don't keep a key to any of the units, you see, so nobody can get in there except you.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "carla",
+      "text": "OK, a good strong lock. I'll put that on my list. And how about getting everything from the truck to the unit? I've got a couple of friends helping me, but the couch weighs a ton.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "We have carts that you can use for free. You'll find them next to the elevator. Just bring them back when you've finished."
+    },
+    {
+      "s": "carla",
+      "text": "Wonderful. Oh, and one more question. When I'm away, my sister will be able to come in if I need something, right? She works pretty long hours, so she'd probably have to come late in the evening."
+    },
+    {
+      "s": "ben",
+      "text": "That's fine. The office closes at six, but you don't need us to get in. You'll have a code for the main gate, and it works every day of the week, from six in the morning until ten at night. We used to be open around the clock, but we had a few complaints from the neighbors about the noise.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "carla",
+      "text": "Ten o'clock is late enough for her, I'm sure. Well, it all sounds very good. So what's the next step? Do I pay a deposit online?",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "You can, but a lot of people like to see the place first. It'll give you a better idea of how much is going to fit. We're open this Saturday, if you'd like to come and have a look around.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "carla",
+      "text": "You know, I think I will. I still have to call the moving company, but that can wait until next week. Is eleven o'clock on Saturday OK?",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "Eleven's perfect. Just ask for me at the front desk. We're on Harbor Road, right behind the garden center. There's plenty of parking."
+    },
+    {
+      "s": "carla",
+      "text": "Great. Thanks so much, Ben. You've been really helpful."
+    },
+    {
+      "s": "ben",
+      "text": "You're welcome. See you on Saturday."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "SafeSpace Storage: inquiry",
+        "lines": [
+          {
+            "h": "Customer's situation"
+          },
+          {
+            "q": 1
+          },
+          {
+            "q": 2
+          },
+          {
+            "h": "Storage unit"
+          },
+          {
+            "q": 3
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "h": "Reservation"
+          },
+          {
+            "q": 6
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Going to live in ________ for a year",
+          "answer": "Canada"
+        },
+        {
+          "number": 2,
+          "text": "Needs to store boxes, furniture and a ________",
+          "answer": "piano"
+        },
+        {
+          "number": 3,
+          "text": "Size: 10 feet by ________ feet",
+          "answer": "15",
+          "acceptedAnswers": [
+            "15",
+            "fifteen"
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Price with discount: $________ per month",
+          "answer": "130",
+          "acceptedAnswers": [
+            "130"
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Start date: June ________",
+          "answer": "28",
+          "acceptedAnswers": [
+            "28",
+            "28th",
+            "twenty-eighth",
+            "twenty eighth"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Last name: ________",
+          "answer": "Merrick"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 7,
+      "endNumber": 10,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 7,
+          "text": "Why does Ben recommend an indoor unit?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is less expensive."
+            },
+            {
+              "key": "B",
+              "text": "It is kept at a steady temperature."
+            },
+            {
+              "key": "C",
+              "text": "It is easier to reach by car."
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "text": "What does Carla have to provide herself?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "a lock"
+            },
+            {
+              "key": "B",
+              "text": "insurance"
+            },
+            {
+              "key": "C",
+              "text": "a cart"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "text": "When can customers get into the building?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "only when the office is open"
+            },
+            {
+              "key": "B",
+              "text": "at any time of the day or night"
+            },
+            {
+              "key": "C",
+              "text": "from early morning until late evening"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "text": "What will Carla do next?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "visit the storage company"
+            },
+            {
+              "key": "B",
+              "text": "pay a deposit"
+            },
+            {
+              "key": "C",
+              "text": "call a moving company"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

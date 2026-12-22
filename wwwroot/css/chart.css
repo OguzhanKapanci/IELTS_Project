@@ -46,6 +46,22 @@
     height: auto;
 }
 
+/* Süreç şeması ve haritalar */
+.chart-image {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 6px;
+}
+
+.chart-image-caption {
+    margin: .75rem 0 .5rem;
+    font-weight: 600;
+    text-align: center;
+}
+
 .chart-grid { stroke: var(--c-grid); stroke-width: 1; }
 .chart-axis { stroke: var(--c-axis); stroke-width: 1.2; }
 

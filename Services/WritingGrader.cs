@@ -158,20 +158,32 @@ namespace IELTS_Project.Services
 
             if (task.Chart is { } chart)
             {
-                // Model grafiği göremez; verisini tablo olarak veriyoruz
+                // Model görseli göremez; verisini tablo, şema ve haritayı madde madde yazıyla veriyoruz
                 sb.AppendLine();
-                var kind = chart.Type switch
+                if (chart.Facts is { Count: > 0 } facts)
                 {
-                    "line" => "line graph",
-                    "pie" => "pie charts (one pie per column; values are percentages of each pie)",
-                    "table" => "table",
-                    _ => "bar chart"
-                };
-                sb.AppendLine($"VISUAL TYPE: {kind}");
-                sb.AppendLine($"CHART DATA ({chart.Title}; {chart.YLabel}):");
-                sb.AppendLine("Category | " + string.Join(" | ", chart.Series.Select(s => s.Name)));
-                for (var i = 0; i < chart.Categories.Count; i++)
-                    sb.AppendLine(chart.Categories[i] + " | " + string.Join(" | ", chart.Series.Select(s => s.Values[i].ToString(System.Globalization.CultureInfo.InvariantCulture))));
+                    sb.AppendLine(chart.Type == "map" ? "VISUAL TYPE: maps of the same place at different times" : "VISUAL TYPE: process diagram");
+                    sb.AppendLine($"WHAT THE VISUAL SHOWS ({chart.Title}):");
+                    foreach (var f in facts) sb.AppendLine("- " + f);
+                    sb.AppendLine(chart.Type == "map"
+                        ? "NOTE: this visual contains no numerical data, so never lower a band for missing figures. Expect an overview of the most important changes and a comparison of the two maps, including what stayed the same."
+                        : "NOTE: this visual contains almost no numerical data, so never lower a band for missing figures. Expect an overview (for example the number of stages, or how the process begins and ends) and the stages described in a logical order.");
+                }
+                else
+                {
+                    var kind = chart.Type switch
+                    {
+                        "line" => "line graph",
+                        "pie" => "pie charts (one pie per column; values are percentages of each pie)",
+                        "table" => "table",
+                        _ => "bar chart"
+                    };
+                    sb.AppendLine($"VISUAL TYPE: {kind}");
+                    sb.AppendLine($"CHART DATA ({chart.Title}; {chart.YLabel}):");
+                    sb.AppendLine("Category | " + string.Join(" | ", chart.Series.Select(s => s.Name)));
+                    for (var i = 0; i < chart.Categories.Count; i++)
+                        sb.AppendLine(chart.Categories[i] + " | " + string.Join(" | ", chart.Series.Select(s => s.Values[i].ToString(System.Globalization.CultureInfo.InvariantCulture))));
+                }
             }
 
             var copied = CopiedWordCount(text, string.Join(" ", task.Prompt));
