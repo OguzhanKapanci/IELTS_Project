@@ -15,31 +15,101 @@
     "paragraphs": [
       {
         "label": "A",
-        "text": "In 1588 a Portuguese missionary in what is now Mozambique was irritated by a small brown bird that kept entering his church in order to nibble the candles. João dos Santos observed that the same species had an even more surprising habit. Whenever it discovered a nest of wild bees, it would search for people and attract their attention with persistent calls, flying from tree to tree until they reached the place. For centuries European scientists were inclined to dismiss his account as folklore. The bird is now known as the greater honeyguide, and its scientific name, Indicator indicator, acknowledges that the missionary was telling the truth."
+        "text": "In 1588 a Portuguese missionary in what is now Mozambique was irritated by a small brown bird that kept entering his church in order to nibble the candles. João dos Santos observed that the same species had an even more surprising habit. Whenever it discovered a nest of wild bees, it would search for people and attract their attention with persistent calls, flying from tree to tree until they reached the place. For centuries European scientists were inclined to dismiss his account as folklore. The bird is now known as the greater honeyguide, and its scientific name, Indicator indicator, acknowledges that the missionary was telling the truth.",
+        "answers": [
+          {
+            "q": [17],
+            "s": "For centuries European scientists were inclined to dismiss his account as folklore."
+          }
+        ]
       },
       {
         "label": "B",
-        "text": "The relationship is based on a fair exchange. The honeyguide has the extremely unusual ability to digest wax, which is rich in energy, and it is excellent at locating the nests that contain it. What it cannot do is enter them. The nests are generally hidden in hollow trees or crevices in the rock, and are fiercely defended by thousands of bees, whose stings can easily kill a bird weighing less than fifty grams. Human beings, on the other hand, can subdue the bees with smoke and open the tree with an axe. The people take the honey, and the bird receives the wax that they leave behind. Everybody gains, with the obvious exception of the bees."
+        "text": "The relationship is based on a fair exchange. The honeyguide has the extremely unusual ability to digest wax, which is rich in energy, and it is excellent at locating the nests that contain it. What it cannot do is enter them. The nests are generally hidden in hollow trees or crevices in the rock, and are fiercely defended by thousands of bees, whose stings can easily kill a bird weighing less than fifty grams. Human beings, on the other hand, can subdue the bees with smoke and open the tree with an axe. The people take the honey, and the bird receives the wax that they leave behind. Everybody gains, with the obvious exception of the bees.",
+        "answers": [
+          {
+            "q": [14],
+            "s": "What it cannot do is enter them."
+          },
+          {
+            "q": [14],
+            "s": "The nests are generally hidden in hollow trees or crevices in the rock, and are fiercely defended by thousands of bees, whose stings can easily kill a bird weighing less than fifty grams."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "The first scientific confirmation was provided in 1989 by Hussein Isack, a Kenyan ecologist who had grown up among people familiar with the bird. Together with a German-born colleague, Heinz-Ulrich Reyer, he accompanied honey-hunters of the Boran people for three years. Without assistance, the hunters required an average of almost nine hours to locate a nest. When they were guided by a honeyguide, this was reduced to approximately three. Moreover, the researchers demonstrated that the bird was communicating genuinely useful information. Its behaviour altered as the destination approached: it perched on lower branches, the distance between its stops became shorter, and the character of its call changed."
+        "text": "The first scientific confirmation was provided in 1989 by Hussein Isack, a Kenyan ecologist who had grown up among people familiar with the bird. Together with a German-born colleague, Heinz-Ulrich Reyer, he accompanied honey-hunters of the Boran people for three years. Without assistance, the hunters required an average of almost nine hours to locate a nest. When they were guided by a honeyguide, this was reduced to approximately three. Moreover, the researchers demonstrated that the bird was communicating genuinely useful information. Its behaviour altered as the destination approached: it perched on lower branches, the distance between its stops became shorter, and the character of its call changed.",
+        "answers": [
+          {
+            "q": [19, 20],
+            "s": "Without assistance, the hunters required an average of almost nine hours to locate a nest."
+          },
+          {
+            "q": [19, 20],
+            "s": "When they were guided by a honeyguide, this was reduced to approximately three."
+          },
+          {
+            "q": [19, 20],
+            "s": "Its behaviour altered as the destination approached: it perched on lower branches, the distance between its stops became shorter, and the character of its call changed."
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "Communication also takes place in the opposite direction. In northern Mozambique, honey-hunters of the Yao people summon the birds with a distinctive sound, a loud trill followed by a grunt, which they learned from their fathers. A team directed by the biologist Claire Spottiswoode investigated whether the birds really understood it. As the researchers walked through the forest with the hunters, they played recordings of the traditional call, of ordinary human words, or of another animal. The traditional call doubled the probability that a honeyguide would lead them, and more than tripled the overall chance of finding a nest. The birds had evidently learned that a person who produced this particular sound was a promising partner. In Tanzania, where the Hadza people use a melodious whistle instead, a later experiment established that the local birds responded far more readily to the whistle than to the call used in Mozambique."
+        "text": "Communication also takes place in the opposite direction. In northern Mozambique, honey-hunters of the Yao people summon the birds with a distinctive sound, a loud trill followed by a grunt, which they learned from their fathers. A team directed by the biologist Claire Spottiswoode investigated whether the birds really understood it. As the researchers walked through the forest with the hunters, they played recordings of the traditional call, of ordinary human words, or of another animal. The traditional call doubled the probability that a honeyguide would lead them, and more than tripled the overall chance of finding a nest. The birds had evidently learned that a person who produced this particular sound was a promising partner. In Tanzania, where the Hadza people use a melodious whistle instead, a later experiment established that the local birds responded far more readily to the whistle than to the call used in Mozambique.",
+        "answers": [
+          {
+            "q": [21, 22],
+            "s": "The traditional call doubled the probability that a honeyguide would lead them, and more than tripled the overall chance of finding a nest."
+          },
+          {
+            "q": [21, 22],
+            "s": "In Tanzania, where the Hadza people use a melodious whistle instead, a later experiment established that the local birds responded far more readily to the whistle than to the call used in Mozambique."
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "How a young honeyguide acquires this knowledge is something of a mystery, because it certainly does not learn from its parents. The species has a much darker side. Like the cuckoo, the female deposits her eggs in the nests of other birds, and the chick, although blind and featherless, emerges with a sharp hook on the end of its beak, with which it immediately kills the other chicks. It never meets its real parents. The inclination to guide must therefore be inherited, while the significance of the local human signal is presumably discovered later, perhaps by watching other honeyguides that are already experienced."
+        "text": "How a young honeyguide acquires this knowledge is something of a mystery, because it certainly does not learn from its parents. The species has a much darker side. Like the cuckoo, the female deposits her eggs in the nests of other birds, and the chick, although blind and featherless, emerges with a sharp hook on the end of its beak, with which it immediately kills the other chicks. It never meets its real parents. The inclination to guide must therefore be inherited, while the significance of the local human signal is presumably discovered later, perhaps by watching other honeyguides that are already experienced.",
+        "answers": [
+          {
+            "q": [15],
+            "s": "Like the cuckoo, the female deposits her eggs in the nests of other birds, and the chick, although blind and featherless, emerges with a sharp hook on the end of its beak, with which it immediately kills the other chicks."
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "People who depend on the honeyguide have different opinions about how it should be treated. Among the Yao, it is considered essential to reward the bird, and hunters arrange pieces of wax carefully on a bed of fresh leaves. A widespread belief holds that a honeyguide that has been cheated will take its revenge by leading the hunter to a lion or a poisonous snake next time. The Hadza, by contrast, frequently burn or bury whatever wax remains, explaining that a hungry bird will continue working. No researcher has ever recorded a case of deliberate revenge, although a bird that has been following a trail of its own may well lead people past dangerous animals by accident."
+        "text": "People who depend on the honeyguide have different opinions about how it should be treated. Among the Yao, it is considered essential to reward the bird, and hunters arrange pieces of wax carefully on a bed of fresh leaves. A widespread belief holds that a honeyguide that has been cheated will take its revenge by leading the hunter to a lion or a poisonous snake next time. The Hadza, by contrast, frequently burn or bury whatever wax remains, explaining that a hungry bird will continue working. No researcher has ever recorded a case of deliberate revenge, although a bird that has been following a trail of its own may well lead people past dangerous animals by accident.",
+        "answers": [
+          {
+            "q": [18, 24],
+            "s": "Among the Yao, it is considered essential to reward the bird, and hunters arrange pieces of wax carefully on a bed of fresh leaves."
+          },
+          {
+            "q": [23],
+            "s": "A widespread belief holds that a honeyguide that has been cheated will take its revenge by leading the hunter to a lion or a poisonous snake next time."
+          },
+          {
+            "q": [18, 25],
+            "s": "The Hadza, by contrast, frequently burn or bury whatever wax remains, explaining that a hungry bird will continue working."
+          }
+        ]
       },
       {
         "label": "G",
-        "text": "It has often been claimed that honeyguides also cooperate with the honey badger, a powerful animal that shares the human appetite for honey, but reliable observations are remarkably scarce. The partnership with our own species may be extremely ancient, conceivably dating back to the time when our ancestors first controlled fire. It is, however, disappearing. As inexpensive sugar becomes available, and as families move to the cities, there are fewer hunters to respond to the birds, and in many parts of Africa honeyguides have apparently stopped guiding altogether. Spottiswoode and her colleagues, several of whom are honey-hunters themselves, are now recording the calls of different communities while it is still possible. What would be lost is not a species, for the honeyguide is still common, but a conversation."
+        "text": "It has often been claimed that honeyguides also cooperate with the honey badger, a powerful animal that shares the human appetite for honey, but reliable observations are remarkably scarce. The partnership with our own species may be extremely ancient, conceivably dating back to the time when our ancestors first controlled fire. It is, however, disappearing. As inexpensive sugar becomes available, and as families move to the cities, there are fewer hunters to respond to the birds, and in many parts of Africa honeyguides have apparently stopped guiding altogether. Spottiswoode and her colleagues, several of whom are honey-hunters themselves, are now recording the calls of different communities while it is still possible. What would be lost is not a species, for the honeyguide is still common, but a conversation.",
+        "answers": [
+          {
+            "q": [26],
+            "s": "It has often been claimed that honeyguides also cooperate with the honey badger, a powerful animal that shares the human appetite for honey, but reliable observations are remarkably scarce."
+          },
+          {
+            "q": [16],
+            "s": "As inexpensive sugar becomes available, and as families move to the cities, there are fewer hunters to respond to the birds, and in many parts of Africa honeyguides have apparently stopped guiding altogether."
+          }
+        ]
       }
     ]
   },

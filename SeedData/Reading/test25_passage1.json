@@ -15,27 +15,87 @@
     "paragraphs": [
       {
         "label": "A",
-        "text": "The jigsaw puzzle began life not as an amusement but as a geography lesson. In the 1760s John Spilsbury, a young engraver and mapmaker in London, mounted one of his maps on a thin sheet of mahogany and cut carefully along the national boundaries with a fine saw. The resulting pieces were sold in a box to wealthy families, whose children were expected to learn the position of each country by putting them back together. Spilsbury died at the age of only twenty-nine, but by then he had produced approximately thirty different designs, the royal governess had acquired several for the education of the children of King George III, and several competitors had begun to imitate him, advertising their merchandise as an agreeable combination of entertainment and instruction."
+        "text": "The jigsaw puzzle began life not as an amusement but as a geography lesson. In the 1760s John Spilsbury, a young engraver and mapmaker in London, mounted one of his maps on a thin sheet of mahogany and cut carefully along the national boundaries with a fine saw. The resulting pieces were sold in a box to wealthy families, whose children were expected to learn the position of each country by putting them back together. Spilsbury died at the age of only twenty-nine, but by then he had produced approximately thirty different designs, the royal governess had acquired several for the education of the children of King George III, and several competitors had begun to imitate him, advertising their merchandise as an agreeable combination of entertainment and instruction.",
+        "answers": [
+          {
+            "q": [2],
+            "s": "The resulting pieces were sold in a box to wealthy families, whose children were expected to learn the position of each country by putting them back together."
+          }
+        ]
       },
       {
         "label": "B",
-        "text": "These 'dissected maps', as they were known, remained expensive luxuries for decades, since every individual piece had to be cut by hand. They also differed in one important respect from the puzzles of today. Only the pieces around the edge locked together, while those in the middle simply lay side by side, so that a sneeze or a careless elbow could undo an entire afternoon's work. During the nineteenth century manufacturers gradually introduced other subjects, including historical scenes, alphabets and illustrations from popular stories, and cheaper woods replaced mahogany. The name itself is comparatively recent. The jigsaw, a tool with a narrow blade capable of cutting complicated curves, did not come into general use until the second half of the century, and puzzles were not named after it until about 1906."
+        "text": "These 'dissected maps', as they were known, remained expensive luxuries for decades, since every individual piece had to be cut by hand. They also differed in one important respect from the puzzles of today. Only the pieces around the edge locked together, while those in the middle simply lay side by side, so that a sneeze or a careless elbow could undo an entire afternoon's work. During the nineteenth century manufacturers gradually introduced other subjects, including historical scenes, alphabets and illustrations from popular stories, and cheaper woods replaced mahogany. The name itself is comparatively recent. The jigsaw, a tool with a narrow blade capable of cutting complicated curves, did not come into general use until the second half of the century, and puzzles were not named after it until about 1906.",
+        "answers": [
+          {
+            "q": [7],
+            "s": "Only the pieces around the edge locked together, while those in the middle simply lay side by side, so that a sneeze or a careless elbow could undo an entire afternoon's work."
+          },
+          {
+            "q": [8],
+            "s": "The jigsaw, a tool with a narrow blade capable of cutting complicated curves, did not come into general use until the second half of the century, and puzzles were not named after it until about 1906."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "By that time an unexpected group of customers had appeared. Around 1907 puzzles for adults suddenly became fashionable in the United States, and the enthusiasm soon spread to Britain. They were extraordinarily difficult. The pieces did not interlock, the cutter generally followed the lines between colours so that there were few helpful clues, and there was no picture on the box to indicate what the finished scene should look like. Newspapers reported that respectable people were neglecting their meals and their sleep. The games company Parker Brothers was so overwhelmed by demand that in 1909 it temporarily stopped manufacturing everything else and devoted its entire factory to puzzles. Most of its cutters were women, who were paid according to the number of pieces they produced, and who were encouraged to include shapes representing animals, stars or letters of the alphabet."
+        "text": "By that time an unexpected group of customers had appeared. Around 1907 puzzles for adults suddenly became fashionable in the United States, and the enthusiasm soon spread to Britain. They were extraordinarily difficult. The pieces did not interlock, the cutter generally followed the lines between colours so that there were few helpful clues, and there was no picture on the box to indicate what the finished scene should look like. Newspapers reported that respectable people were neglecting their meals and their sleep. The games company Parker Brothers was so overwhelmed by demand that in 1909 it temporarily stopped manufacturing everything else and devoted its entire factory to puzzles. Most of its cutters were women, who were paid according to the number of pieces they produced, and who were encouraged to include shapes representing animals, stars or letters of the alphabet.",
+        "answers": [
+          {
+            "q": [9],
+            "s": "Around 1907 puzzles for adults suddenly became fashionable in the United States, and the enthusiasm soon spread to Britain."
+          },
+          {
+            "q": [10],
+            "s": "The pieces did not interlock, the cutter generally followed the lines between colours so that there were few helpful clues, and there was no picture on the box to indicate what the finished scene should look like."
+          },
+          {
+            "q": [4],
+            "s": "The games company Parker Brothers was so overwhelmed by demand that in 1909 it temporarily stopped manufacturing everything else and devoted its entire factory to puzzles."
+          },
+          {
+            "q": [11],
+            "s": "Most of its cutters were women, who were paid according to the number of pieces they produced, and who were encouraged to include shapes representing animals, stars or letters of the alphabet."
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "A wooden puzzle of 500 pieces could cost as much as an ordinary worker earned in a week, and this explains the importance of the next development. Cardboard puzzles had existed since the late nineteenth century, but they were regarded as inferior products suitable only for children. In the early 1930s, however, manufacturers perfected the technique of die-cutting, in which a sheet of cardboard is pressed against a pattern of sharp metal strips, so that every piece is cut simultaneously. Puzzles could now be sold for a few cents. It might be supposed that nobody would spend money on games during the Great Depression, when a quarter of American workers were unemployed. In fact the opposite occurred. A puzzle provided many hours of inexpensive entertainment at home, it could subsequently be exchanged with neighbours, and it offered people who had lost their jobs the satisfaction of completing something. At the height of the craze, in early 1933, sales reached ten million a week. Libraries and drugstores rented puzzles by the night, and a new one appeared at newspaper stands every Wednesday."
+        "text": "A wooden puzzle of 500 pieces could cost as much as an ordinary worker earned in a week, and this explains the importance of the next development. Cardboard puzzles had existed since the late nineteenth century, but they were regarded as inferior products suitable only for children. In the early 1930s, however, manufacturers perfected the technique of die-cutting, in which a sheet of cardboard is pressed against a pattern of sharp metal strips, so that every piece is cut simultaneously. Puzzles could now be sold for a few cents. It might be supposed that nobody would spend money on games during the Great Depression, when a quarter of American workers were unemployed. In fact the opposite occurred. A puzzle provided many hours of inexpensive entertainment at home, it could subsequently be exchanged with neighbours, and it offered people who had lost their jobs the satisfaction of completing something. At the height of the craze, in early 1933, sales reached ten million a week. Libraries and drugstores rented puzzles by the night, and a new one appeared at newspaper stands every Wednesday.",
+        "answers": [
+          {
+            "q": [12],
+            "s": "In the early 1930s, however, manufacturers perfected the technique of die-cutting, in which a sheet of cardboard is pressed against a pattern of sharp metal strips, so that every piece is cut simultaneously."
+          },
+          {
+            "q": [13],
+            "s": "At the height of the craze, in early 1933, sales reached ten million a week."
+          },
+          {
+            "q": [1],
+            "s": "Libraries and drugstores rented puzzles by the night, and a new one appeared at newspaper stands every Wednesday."
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "Demand declined as the economy recovered, and wooden puzzles virtually disappeared after the Second World War, when rising wages made cutting by hand prohibitively expensive. A handful of independent craftsmen kept the tradition alive, and since the 1970s there has been a modest revival, supported largely by enthusiastic collectors. Stave Puzzles, a company established in Vermont in 1974, sells hand-cut puzzles for hundreds or even thousands of dollars, some of them designed with deliberate tricks, such as pieces that fit together in more than one way. At the other extreme, manufacturers of cardboard puzzles now compete to produce the largest, and several contain more than forty thousand pieces. Completing one of these requires hundreds of hours, together with a room that nobody else needs."
+        "text": "Demand declined as the economy recovered, and wooden puzzles virtually disappeared after the Second World War, when rising wages made cutting by hand prohibitively expensive. A handful of independent craftsmen kept the tradition alive, and since the 1970s there has been a modest revival, supported largely by enthusiastic collectors. Stave Puzzles, a company established in Vermont in 1974, sells hand-cut puzzles for hundreds or even thousands of dollars, some of them designed with deliberate tricks, such as pieces that fit together in more than one way. At the other extreme, manufacturers of cardboard puzzles now compete to produce the largest, and several contain more than forty thousand pieces. Completing one of these requires hundreds of hours, together with a room that nobody else needs.",
+        "answers": [
+          {
+            "q": [5],
+            "s": "Demand declined as the economy recovered, and wooden puzzles virtually disappeared after the Second World War, when rising wages made cutting by hand prohibitively expensive."
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "Psychologists have naturally investigated what makes the activity so absorbing. A German study published in 2018 found that people who were good at jigsaws also performed well in tests of several mental abilities, including memory and reasoning. However, participants who were asked to complete puzzles for an hour a day over a period of thirty days showed little improvement in comparison with those who were not. The researchers suggested that any benefits might appear only over many years. For most enthusiasts, in any case, such questions are beside the point. When much of the world was obliged to remain at home in the spring of 2020, shops ran out of puzzles within days, just as they had in 1933. In uncertain times, it seems, there is considerable comfort in a problem that definitely has a solution."
+        "text": "Psychologists have naturally investigated what makes the activity so absorbing. A German study published in 2018 found that people who were good at jigsaws also performed well in tests of several mental abilities, including memory and reasoning. However, participants who were asked to complete puzzles for an hour a day over a period of thirty days showed little improvement in comparison with those who were not. The researchers suggested that any benefits might appear only over many years. For most enthusiasts, in any case, such questions are beside the point. When much of the world was obliged to remain at home in the spring of 2020, shops ran out of puzzles within days, just as they had in 1933. In uncertain times, it seems, there is considerable comfort in a problem that definitely has a solution.",
+        "answers": [
+          {
+            "q": [3],
+            "s": "A German study published in 2018 found that people who were good at jigsaws also performed well in tests of several mental abilities, including memory and reasoning."
+          }
+        ]
       }
     ]
   },

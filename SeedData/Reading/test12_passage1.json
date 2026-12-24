@@ -19,19 +19,63 @@
       },
       {
         "label": "",
-        "text": "Under the old system, the cost of a letter was calculated according to the distance it travelled and the number of sheets of paper it contained, and the charge was customarily paid not by the sender but by the person who received it. Prices were high. Sending a single sheet from London to Edinburgh cost more than a shilling, a significant proportion of a labourer's daily wage, and a letter containing two sheets cost twice as much. Members of Parliament and certain officials, by contrast, were entitled to send letters free of charge, a privilege that was extensively abused, since they often signed letters on behalf of acquaintances and relatives."
+        "text": "Under the old system, the cost of a letter was calculated according to the distance it travelled and the number of sheets of paper it contained, and the charge was customarily paid not by the sender but by the person who received it. Prices were high. Sending a single sheet from London to Edinburgh cost more than a shilling, a significant proportion of a labourer's daily wage, and a letter containing two sheets cost twice as much. Members of Parliament and certain officials, by contrast, were entitled to send letters free of charge, a privilege that was extensively abused, since they often signed letters on behalf of acquaintances and relatives.",
+        "answers": [
+          {
+            "q": [1],
+            "s": "Under the old system, the cost of a letter was calculated according to the distance it travelled and the number of sheets of paper it contained, and the charge was customarily paid not by the sender but by the person who received it."
+          },
+          {
+            "q": [2],
+            "s": "Members of Parliament and certain officials, by contrast, were entitled to send letters free of charge, a privilege that was extensively abused, since they often signed letters on behalf of acquaintances and relatives."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The high charges encouraged remarkable ingenuity. Because the receiver paid, it was possible to communicate information simply by writing on the outside of a letter. A widespread trick was for the sender to make small prearranged marks on the cover, which the receiver would examine before courteously refusing to accept the letter and pay for it. In this way a household could learn, for example, that a relative was in good health without spending any money at all. Others circumvented the post altogether, sending letters with travellers, coach drivers or carriers, even though this was officially illegal. As a consequence, the Post Office carried a substantially smaller number of letters than might have been expected in a country of Britain's size and wealth."
+        "text": "The high charges encouraged remarkable ingenuity. Because the receiver paid, it was possible to communicate information simply by writing on the outside of a letter. A widespread trick was for the sender to make small prearranged marks on the cover, which the receiver would examine before courteously refusing to accept the letter and pay for it. In this way a household could learn, for example, that a relative was in good health without spending any money at all. Others circumvented the post altogether, sending letters with travellers, coach drivers or carriers, even though this was officially illegal. As a consequence, the Post Office carried a substantially smaller number of letters than might have been expected in a country of Britain's size and wealth.",
+        "answers": [
+          {
+            "q": [4],
+            "s": "Others circumvented the post altogether, sending letters with travellers, coach drivers or carriers, even though this was officially illegal."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The man responsible for change was Rowland Hill, a former schoolteacher with a particular interest in social reform. In 1837 he published a pamphlet arguing that the real cost of transporting a letter lay not in the journey itself but in the complicated process of calculating and collecting charges. Once a letter was on its way, he pointed out, it cost almost the same to carry it a hundred miles as to carry it ten. He therefore proposed a single low rate of one penny for letters up to half an ounce in weight, regardless of distance, to be paid in advance by the sender. He also argued that the lower price would lead to such an extraordinary increase in the number of letters that the Post Office would lose little or no money, and that the time saved by no longer collecting payment on delivery would make the service considerably faster. Payment would be indicated by an adhesive label attached to the letter, which Hill described as a small piece of paper covered at the back with a glutinous wash."
+        "text": "The man responsible for change was Rowland Hill, a former schoolteacher with a particular interest in social reform. In 1837 he published a pamphlet arguing that the real cost of transporting a letter lay not in the journey itself but in the complicated process of calculating and collecting charges. Once a letter was on its way, he pointed out, it cost almost the same to carry it a hundred miles as to carry it ten. He therefore proposed a single low rate of one penny for letters up to half an ounce in weight, regardless of distance, to be paid in advance by the sender. He also argued that the lower price would lead to such an extraordinary increase in the number of letters that the Post Office would lose little or no money, and that the time saved by no longer collecting payment on delivery would make the service considerably faster. Payment would be indicated by an adhesive label attached to the letter, which Hill described as a small piece of paper covered at the back with a glutinous wash.",
+        "answers": [
+          {
+            "q": [6],
+            "s": "Once a letter was on its way, he pointed out, it cost almost the same to carry it a hundred miles as to carry it ten."
+          },
+          {
+            "q": [7],
+            "s": "Payment would be indicated by an adhesive label attached to the letter, which Hill described as a small piece of paper covered at the back with a glutinous wash."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Senior officials at the Post Office were vigorously opposed to the plan. They argued that the reduced charges would lead to a catastrophic loss of income and that the service would be overwhelmed by the increase in letters. Merchants and many members of the public, however, campaigned enthusiastically in its favour, and in 1839 Parliament approved the reform. The uniform penny rate came into force in January 1840, initially with payment in cash at the post office, and the first adhesive stamp, printed in black and displaying the head of the young Queen Victoria, went on sale in May of that year. A design for prepaid envelopes was introduced at the same time, but it was widely ridiculed and quickly withdrawn."
+        "text": "Senior officials at the Post Office were vigorously opposed to the plan. They argued that the reduced charges would lead to a catastrophic loss of income and that the service would be overwhelmed by the increase in letters. Merchants and many members of the public, however, campaigned enthusiastically in its favour, and in 1839 Parliament approved the reform. The uniform penny rate came into force in January 1840, initially with payment in cash at the post office, and the first adhesive stamp, printed in black and displaying the head of the young Queen Victoria, went on sale in May of that year. A design for prepaid envelopes was introduced at the same time, but it was widely ridiculed and quickly withdrawn.",
+        "answers": [
+          {
+            "q": [8],
+            "s": "They argued that the reduced charges would lead to a catastrophic loss of income and that the service would be overwhelmed by the increase in letters."
+          },
+          {
+            "q": [9],
+            "s": "Merchants and many members of the public, however, campaigned enthusiastically in its favour, and in 1839 Parliament approved the reform."
+          },
+          {
+            "q": [10],
+            "s": "The uniform penny rate came into force in January 1840, initially with payment in cash at the post office, and the first adhesive stamp, printed in black and displaying the head of the young Queen Victoria, went on sale in May of that year."
+          },
+          {
+            "q": [11],
+            "s": "A design for prepaid envelopes was introduced at the same time, but it was widely ridiculed and quickly withdrawn."
+          }
+        ]
       },
       {
         "label": "",
@@ -39,7 +83,17 @@
       },
       {
         "label": "",
-        "text": "Those benefits were considerable. Businesses could distribute bills, orders and advertisements cheaply, and families separated by the migration of workers to the new industrial towns could stay in contact. The growth of letter writing is also thought to have encouraged literacy, since there was now a practical reason for ordinary people to learn to read and write. Other countries soon followed the British example, with Switzerland and Brazil issuing their own stamps within a few years. The principle that Hill established, a single price paid in advance, remains the foundation of postal systems throughout the world."
+        "text": "Those benefits were considerable. Businesses could distribute bills, orders and advertisements cheaply, and families separated by the migration of workers to the new industrial towns could stay in contact. The growth of letter writing is also thought to have encouraged literacy, since there was now a practical reason for ordinary people to learn to read and write. Other countries soon followed the British example, with Switzerland and Brazil issuing their own stamps within a few years. The principle that Hill established, a single price paid in advance, remains the foundation of postal systems throughout the world.",
+        "answers": [
+          {
+            "q": [12],
+            "s": "Businesses could distribute bills, orders and advertisements cheaply, and families separated by the migration of workers to the new industrial towns could stay in contact."
+          },
+          {
+            "q": [13],
+            "s": "The growth of letter writing is also thought to have encouraged literacy, since there was now a practical reason for ordinary people to learn to read and write."
+          }
+        ]
       }
     ]
   },

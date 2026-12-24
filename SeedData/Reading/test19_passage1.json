@@ -15,31 +15,93 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "For most of recorded history, residential and commercial buildings of more than five or six storeys were rare, and the explanation was not simply a matter of engineering. Walls could certainly be built higher, as the magnificent cathedrals of medieval Europe demonstrated, but few occupants were willing to climb dozens of stairs repeatedly every day. In most cities the upper floors of a building were consequently the least desirable, and rooms near the top were usually rented to domestic servants, impoverished students and others who could not afford anything better. The innovation that eventually transformed this pattern was not a new construction material but a safe and dependable method of transporting people vertically: the passenger lift, or elevator, as it is known in North America."
+        "text": "For most of recorded history, residential and commercial buildings of more than five or six storeys were rare, and the explanation was not simply a matter of engineering. Walls could certainly be built higher, as the magnificent cathedrals of medieval Europe demonstrated, but few occupants were willing to climb dozens of stairs repeatedly every day. In most cities the upper floors of a building were consequently the least desirable, and rooms near the top were usually rented to domestic servants, impoverished students and others who could not afford anything better. The innovation that eventually transformed this pattern was not a new construction material but a safe and dependable method of transporting people vertically: the passenger lift, or elevator, as it is known in North America.",
+        "answers": [
+          {
+            "q": [1],
+            "s": "For most of recorded history, residential and commercial buildings of more than five or six storeys were rare, and the explanation was not simply a matter of engineering."
+          },
+          {
+            "q": [1],
+            "s": "Walls could certainly be built higher, as the magnificent cathedrals of medieval Europe demonstrated, but few occupants were willing to climb dozens of stairs repeatedly every day."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Mechanical devices for raising heavy loads have an extremely long history. The Roman architect Vitruvius described a lifting platform operated by ropes and pulleys, and he credited the Greek mathematician Archimedes with building one in about 236 BC. In the Colosseum in Rome, wild animals were raised from cages beneath the arena floor by teams of workers turning large wooden wheels. Comparable machines were employed for centuries in mines, warehouses and monasteries. One of the more remarkable examples was built in 1743 at the palace of Versailles for King Louis XV, who wanted to visit a private apartment on an upper floor without being noticed by his courtiers. His so-called 'flying chair' was moved up and down by servants pulling on ropes inside the walls, and it was balanced by heavy weights so that comparatively little effort was required."
+        "text": "Mechanical devices for raising heavy loads have an extremely long history. The Roman architect Vitruvius described a lifting platform operated by ropes and pulleys, and he credited the Greek mathematician Archimedes with building one in about 236 BC. In the Colosseum in Rome, wild animals were raised from cages beneath the arena floor by teams of workers turning large wooden wheels. Comparable machines were employed for centuries in mines, warehouses and monasteries. One of the more remarkable examples was built in 1743 at the palace of Versailles for King Louis XV, who wanted to visit a private apartment on an upper floor without being noticed by his courtiers. His so-called 'flying chair' was moved up and down by servants pulling on ropes inside the walls, and it was balanced by heavy weights so that comparatively little effort was required.",
+        "answers": [
+          {
+            "q": [2],
+            "s": "The Roman architect Vitruvius described a lifting platform operated by ropes and pulleys, and he credited the Greek mathematician Archimedes with building one in about 236 BC."
+          },
+          {
+            "q": [3],
+            "s": "In the Colosseum in Rome, wild animals were raised from cages beneath the arena floor by teams of workers turning large wooden wheels."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "These early lifts shared a fundamental weakness: if the rope broke, the platform simply fell. This risk was considered acceptable for merchandise, but it made the idea of regularly carrying passengers extremely dangerous. The difficulty was eventually overcome by an American mechanic, Elisha Otis, who in 1852 was working in a bed factory in New York State. Asked to design a hoist capable of carrying heavy machinery to an upper floor, he incorporated a powerful spring attached to the top of the platform. As long as the rope was under tension, the spring was held back, but if the rope suddenly went slack, the spring forced two metal arms outwards into toothed rails fixed to the sides of the shaft, stopping the platform almost immediately."
+        "text": "These early lifts shared a fundamental weakness: if the rope broke, the platform simply fell. This risk was considered acceptable for merchandise, but it made the idea of regularly carrying passengers extremely dangerous. The difficulty was eventually overcome by an American mechanic, Elisha Otis, who in 1852 was working in a bed factory in New York State. Asked to design a hoist capable of carrying heavy machinery to an upper floor, he incorporated a powerful spring attached to the top of the platform. As long as the rope was under tension, the spring was held back, but if the rope suddenly went slack, the spring forced two metal arms outwards into toothed rails fixed to the sides of the shaft, stopping the platform almost immediately.",
+        "answers": [
+          {
+            "q": [5],
+            "s": "The difficulty was eventually overcome by an American mechanic, Elisha Otis, who in 1852 was working in a bed factory in New York State."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Otis recognised that the public would need to be persuaded. In 1854, at an exhibition in New York, he stood on an open platform raised high above the crowd and ordered an assistant to cut the only rope holding it. The platform dropped a few centimetres and then stopped, and Otis is said to have taken off his hat and announced to the audience that everything was safe. Orders followed only slowly at first, but in 1857 the first passenger lift using his safety device was installed in a five-storey department store in New York. It was powered by a steam engine in the basement and travelled at a speed of roughly twelve metres per minute, which would seem extraordinarily slow today."
+        "text": "Otis recognised that the public would need to be persuaded. In 1854, at an exhibition in New York, he stood on an open platform raised high above the crowd and ordered an assistant to cut the only rope holding it. The platform dropped a few centimetres and then stopped, and Otis is said to have taken off his hat and announced to the audience that everything was safe. Orders followed only slowly at first, but in 1857 the first passenger lift using his safety device was installed in a five-storey department store in New York. It was powered by a steam engine in the basement and travelled at a speed of roughly twelve metres per minute, which would seem extraordinarily slow today.",
+        "answers": [
+          {
+            "q": [7],
+            "s": "It was powered by a steam engine in the basement and travelled at a speed of roughly twelve metres per minute, which would seem extraordinarily slow today."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Steam lifts were noisy and required a considerable amount of space, and over the following decades many were replaced by hydraulic systems, in which water under pressure pushed a long piston up beneath the car. These were smoother and could travel considerably faster, but the piston had to be buried in the ground to a depth equal to the height the car rose, which restricted their usefulness in tall buildings. The decisive breakthrough came with electricity. The German engineer Werner von Siemens demonstrated an electric lift at a trade fair in Mannheim in 1880, and within twenty years electric motors had become the standard method of raising lifts. Combined with the steel frames which allowed buildings to rise much higher than before, they made the modern skyscraper possible."
+        "text": "Steam lifts were noisy and required a considerable amount of space, and over the following decades many were replaced by hydraulic systems, in which water under pressure pushed a long piston up beneath the car. These were smoother and could travel considerably faster, but the piston had to be buried in the ground to a depth equal to the height the car rose, which restricted their usefulness in tall buildings. The decisive breakthrough came with electricity. The German engineer Werner von Siemens demonstrated an electric lift at a trade fair in Mannheim in 1880, and within twenty years electric motors had become the standard method of raising lifts. Combined with the steel frames which allowed buildings to rise much higher than before, they made the modern skyscraper possible.",
+        "answers": [
+          {
+            "q": [8],
+            "s": "Steam lifts were noisy and required a considerable amount of space, and over the following decades many were replaced by hydraulic systems, in which water under pressure pushed a long piston up beneath the car."
+          },
+          {
+            "q": [9],
+            "s": "These were smoother and could travel considerably faster, but the piston had to be buried in the ground to a depth equal to the height the car rose, which restricted their usefulness in tall buildings."
+          },
+          {
+            "q": [10],
+            "s": "Combined with the steel frames which allowed buildings to rise much higher than before, they made the modern skyscraper possible."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "For many years every passenger lift had its own operator, who opened and closed the doors, controlled the speed and tried to stop the car level with each floor. Automatic lifts, in which passengers simply pressed a button for the floor they wanted, were commercially available by the early twentieth century, but many people remained suspicious of them. Only after a strike by lift operators in New York in 1945, which left thousands of office employees obliged to climb the stairs, did building owners begin to replace operators on a large scale. To reassure nervous passengers, manufacturers added features such as emergency telephones, so that anyone trapped between floors could call for help, and recorded voices announcing each floor."
+        "text": "For many years every passenger lift had its own operator, who opened and closed the doors, controlled the speed and tried to stop the car level with each floor. Automatic lifts, in which passengers simply pressed a button for the floor they wanted, were commercially available by the early twentieth century, but many people remained suspicious of them. Only after a strike by lift operators in New York in 1945, which left thousands of office employees obliged to climb the stairs, did building owners begin to replace operators on a large scale. To reassure nervous passengers, manufacturers added features such as emergency telephones, so that anyone trapped between floors could call for help, and recorded voices announcing each floor.",
+        "answers": [
+          {
+            "q": [11],
+            "s": "Only after a strike by lift operators in New York in 1945, which left thousands of office employees obliged to climb the stairs, did building owners begin to replace operators on a large scale."
+          },
+          {
+            "q": [12],
+            "s": "To reassure nervous passengers, manufacturers added features such as emergency telephones, so that anyone trapped between floors could call for help, and recorded voices announcing each floor."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The lift has also transformed the way buildings are valued commercially. Before it was invented, the lower floors were the most desirable part of a building; today the most expensive apartments in a residential tower are often found at the top, where the views are most impressive and the noise of the street is furthest away. Lift technology continues to develop. Modern systems in large office towers ask passengers to choose their destination before they enter, and then group together people travelling to similar floors, which considerably reduces the number of stops. Some engineers are also experimenting with cars that can move sideways as well as up and down, which could one day allow architects to design buildings of entirely unprecedented shapes."
+        "text": "The lift has also transformed the way buildings are valued commercially. Before it was invented, the lower floors were the most desirable part of a building; today the most expensive apartments in a residential tower are often found at the top, where the views are most impressive and the noise of the street is furthest away. Lift technology continues to develop. Modern systems in large office towers ask passengers to choose their destination before they enter, and then group together people travelling to similar floors, which considerably reduces the number of stops. Some engineers are also experimenting with cars that can move sideways as well as up and down, which could one day allow architects to design buildings of entirely unprecedented shapes.",
+        "answers": [
+          {
+            "q": [13],
+            "s": "Before it was invented, the lower floors were the most desirable part of a building; today the most expensive apartments in a residential tower are often found at the top, where the views are most impressive and the noise of the street is furthest away."
+          }
+        ]
       }
     ]
   },

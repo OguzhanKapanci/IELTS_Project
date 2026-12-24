@@ -15,27 +15,79 @@
     "paragraphs": [
       {
         "label": "A",
-        "text": "Over the past two decades, beehives have appeared on the roofs of hotels, office towers and even opera houses in cities across Europe and North America. In London alone, the number of registered hives roughly doubled between 2008 and 2013. Much of this enthusiasm was driven by alarming reports of declining bee populations in the countryside, and many new beekeepers believed that by keeping a colony on their roof they were helping to rescue a species in trouble. Some corporations have added hives to their headquarters as part of environmental programmes, and specialist firms now offer to install and manage colonies on behalf of clients who have neither the time nor the expertise to look after the bees themselves. Rooftop honey is even sold in hotel shops and served in their restaurants as a local speciality."
+        "text": "Over the past two decades, beehives have appeared on the roofs of hotels, office towers and even opera houses in cities across Europe and North America. In London alone, the number of registered hives roughly doubled between 2008 and 2013. Much of this enthusiasm was driven by alarming reports of declining bee populations in the countryside, and many new beekeepers believed that by keeping a colony on their roof they were helping to rescue a species in trouble. Some corporations have added hives to their headquarters as part of environmental programmes, and specialist firms now offer to install and manage colonies on behalf of clients who have neither the time nor the expertise to look after the bees themselves. Rooftop honey is even sold in hotel shops and served in their restaurants as a local speciality.",
+        "answers": [
+          {
+            "q": [6],
+            "s": "Much of this enthusiasm was driven by alarming reports of declining bee populations in the countryside, and many new beekeepers believed that by keeping a colony on their roof they were helping to rescue a species in trouble."
+          }
+        ]
       },
       {
         "label": "B",
-        "text": "The honeybee, however, is not the species most at risk. It is a domesticated animal, kept by humans for thousands of years, and its numbers worldwide have in fact risen since the 1960s, primarily because of commercial demand for honey and for pollination services. The pollinators that are genuinely declining are wild bees: the solitary mining bees, mason bees and bumblebees, of which there are more than two hundred species in Britain alone. Unlike honeybees, most of these insects do not live in large colonies, produce no honey and attract little public attention. Bumblebees do form colonies, but these rarely contain more than a few hundred individuals and last for only a single season. Their nests are typically hidden underground, in abandoned burrows or in dense vegetation, where they are rarely noticed. Many solitary species are highly specialised, feeding on a narrow range of flowers and emerging as adults for just a few weeks each year, which makes them particularly vulnerable to the loss of their habitats."
+        "text": "The honeybee, however, is not the species most at risk. It is a domesticated animal, kept by humans for thousands of years, and its numbers worldwide have in fact risen since the 1960s, primarily because of commercial demand for honey and for pollination services. The pollinators that are genuinely declining are wild bees: the solitary mining bees, mason bees and bumblebees, of which there are more than two hundred species in Britain alone. Unlike honeybees, most of these insects do not live in large colonies, produce no honey and attract little public attention. Bumblebees do form colonies, but these rarely contain more than a few hundred individuals and last for only a single season. Their nests are typically hidden underground, in abandoned burrows or in dense vegetation, where they are rarely noticed. Many solitary species are highly specialised, feeding on a narrow range of flowers and emerging as adults for just a few weeks each year, which makes them particularly vulnerable to the loss of their habitats.",
+        "answers": [
+          {
+            "q": [7],
+            "s": "It is a domesticated animal, kept by humans for thousands of years, and its numbers worldwide have in fact risen since the 1960s, primarily because of commercial demand for honey and for pollination services."
+          },
+          {
+            "q": [8],
+            "s": "Unlike honeybees, most of these insects do not live in large colonies, produce no honey and attract little public attention."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "This distinction is significant because honeybees and wild bees feed on the same thing: the pollen and nectar of flowering plants. A single honeybee colony at the height of summer may contain 50,000 workers, which together can collect several kilograms of pollen in a season. Researchers who compared the number of hives in London with the quantity of flowers available concluded that in parts of the city there were already more colonies than local plants could support. Where food is scarce, wild bees, which typically forage within a few hundred metres of their nests, are likely to lose out to honeybees, which can fly several kilometres. Honeybees also tend to concentrate on the most abundant flowers in an area, visiting them in large numbers and quickly removing much of the available nectar. Smaller wild bees, which often depend on a handful of plant species, may therefore find that their principal sources of food have already been exhausted by the time they arrive. The problem is most serious in late summer, when fewer plants are in flower."
+        "text": "This distinction is significant because honeybees and wild bees feed on the same thing: the pollen and nectar of flowering plants. A single honeybee colony at the height of summer may contain 50,000 workers, which together can collect several kilograms of pollen in a season. Researchers who compared the number of hives in London with the quantity of flowers available concluded that in parts of the city there were already more colonies than local plants could support. Where food is scarce, wild bees, which typically forage within a few hundred metres of their nests, are likely to lose out to honeybees, which can fly several kilometres. Honeybees also tend to concentrate on the most abundant flowers in an area, visiting them in large numbers and quickly removing much of the available nectar. Smaller wild bees, which often depend on a handful of plant species, may therefore find that their principal sources of food have already been exhausted by the time they arrive. The problem is most serious in late summer, when fewer plants are in flower.",
+        "answers": [
+          {
+            "q": [4],
+            "s": "A single honeybee colony at the height of summer may contain 50,000 workers, which together can collect several kilograms of pollen in a season."
+          },
+          {
+            "q": [9],
+            "s": "Where food is scarce, wild bees, which typically forage within a few hundred metres of their nests, are likely to lose out to honeybees, which can fly several kilometres."
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "There is also the question of disease. Honeybees can carry viruses and parasites, such as deformed wing virus, which may pass to wild bees when the insects visit the same flowers. Although the extent of this transmission is still being studied, some scientists argue that densely packed urban hives could act as reservoirs of infection. Pathogens are not the only concern. Colonies weakened by illness are more likely to be raided by neighbouring hives, which can spread infection further, and monitoring urban colonies for signs of disease is therefore regarded as an important responsibility – one that is not always carried out consistently by amateur keepers."
+        "text": "There is also the question of disease. Honeybees can carry viruses and parasites, such as deformed wing virus, which may pass to wild bees when the insects visit the same flowers. Although the extent of this transmission is still being studied, some scientists argue that densely packed urban hives could act as reservoirs of infection. Pathogens are not the only concern. Colonies weakened by illness are more likely to be raided by neighbouring hives, which can spread infection further, and monitoring urban colonies for signs of disease is therefore regarded as an important responsibility – one that is not always carried out consistently by amateur keepers.",
+        "answers": [
+          {
+            "q": [3],
+            "s": "Although the extent of this transmission is still being studied, some scientists argue that densely packed urban hives could act as reservoirs of infection."
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "None of this means that urban beekeeping is without value. Hives on public buildings have proved an effective way of educating people about where food comes from, and many schools now use them in science lessons. City honey, often produced from lime trees, garden plants and parks, can be surprisingly varied in flavour, and some beekeepers report that their urban colonies are healthier than rural ones, possibly because cities contain fewer agricultural pesticides. Rooftop hives have also encouraged a broader interest in urban nature. Visitors who come to see the bees frequently ask about the plants that feed them, and some building managers have responded by creating small roof gardens alongside the hives."
+        "text": "None of this means that urban beekeeping is without value. Hives on public buildings have proved an effective way of educating people about where food comes from, and many schools now use them in science lessons. City honey, often produced from lime trees, garden plants and parks, can be surprisingly varied in flavour, and some beekeepers report that their urban colonies are healthier than rural ones, possibly because cities contain fewer agricultural pesticides. Rooftop hives have also encouraged a broader interest in urban nature. Visitors who come to see the bees frequently ask about the plants that feed them, and some building managers have responded by creating small roof gardens alongside the hives.",
+        "answers": [
+          {
+            "q": [2],
+            "s": "Hives on public buildings have proved an effective way of educating people about where food comes from, and many schools now use them in science lessons."
+          },
+          {
+            "q": [11, 12],
+            "s": "City honey, often produced from lime trees, garden plants and parks, can be surprisingly varied in flavour, and some beekeepers report that their urban colonies are healthier than rural ones, possibly because cities contain fewer agricultural pesticides."
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "Conservation groups increasingly recommend that people who want to help bees should begin not with a hive but with plants. Cultivating flowers that bloom at different times of year, leaving areas of grass uncut and providing bare soil or hollow stems for nesting can benefit dozens of wild species simultaneously. As one ecologist put it, keeping honeybees to save bees is rather like keeping chickens to save wild birds. Local councils can contribute too, for example by sowing wildflowers along roadsides and reducing the use of chemical weed killers in parks. Such measures are relatively inexpensive and, unlike additional hives, they increase the total amount of food available to all pollinators rather than introducing new competitors for it."
+        "text": "Conservation groups increasingly recommend that people who want to help bees should begin not with a hive but with plants. Cultivating flowers that bloom at different times of year, leaving areas of grass uncut and providing bare soil or hollow stems for nesting can benefit dozens of wild species simultaneously. As one ecologist put it, keeping honeybees to save bees is rather like keeping chickens to save wild birds. Local councils can contribute too, for example by sowing wildflowers along roadsides and reducing the use of chemical weed killers in parks. Such measures are relatively inexpensive and, unlike additional hives, they increase the total amount of food available to all pollinators rather than introducing new competitors for it.",
+        "answers": [
+          {
+            "q": [13],
+            "s": "Cultivating flowers that bloom at different times of year, leaving areas of grass uncut and providing bare soil or hollow stems for nesting can benefit dozens of wild species simultaneously."
+          },
+          {
+            "q": [1],
+            "s": "As one ecologist put it, keeping honeybees to save bees is rather like keeping chickens to save wild birds."
+          }
+        ]
       }
     ]
   },

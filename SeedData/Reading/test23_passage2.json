@@ -15,31 +15,87 @@
     "paragraphs": [
       {
         "label": "A",
-        "text": "The bell tower of the cathedral at Pisa is probably the most celebrated mistake in the history of architecture. Construction started in 1173, when Pisa was a prosperous maritime republic, on what appeared to be a perfectly suitable site. The builders were unaware that beneath the surface lay a deep layer of soft clay and sand, deposited over thousands of years when the area was covered by water, and they laid foundations barely three metres deep. By the time they had begun the third storey, one side of the structure was already sinking. Then, in about 1178, the work stopped, probably because the city was involved in a succession of military conflicts, and it was not resumed for almost a century."
+        "text": "The bell tower of the cathedral at Pisa is probably the most celebrated mistake in the history of architecture. Construction started in 1173, when Pisa was a prosperous maritime republic, on what appeared to be a perfectly suitable site. The builders were unaware that beneath the surface lay a deep layer of soft clay and sand, deposited over thousands of years when the area was covered by water, and they laid foundations barely three metres deep. By the time they had begun the third storey, one side of the structure was already sinking. Then, in about 1178, the work stopped, probably because the city was involved in a succession of military conflicts, and it was not resumed for almost a century.",
+        "answers": [
+          {
+            "q": [20],
+            "s": "The builders were unaware that beneath the surface lay a deep layer of soft clay and sand, deposited over thousands of years when the area was covered by water, and they laid foundations barely three metres deep."
+          }
+        ]
       },
       {
         "label": "B",
-        "text": "That interruption, modern engineers believe, was extraordinarily fortunate. Clay consists largely of water, and under pressure it gradually becomes more compact and consequently stronger. Calculations suggest that if construction had continued without a break, the foundations would almost certainly have given way and the entire structure would have collapsed. Instead, the soil had sufficient time to adjust to its burden. When building recommenced in 1272, the masons attempted to compensate for the tilt by making the new floors slightly taller on one side than on the other. As a result, the tower is not merely leaning but also curved, rather like a banana. A second interruption, lasting several decades, proved equally beneficial, and the bell chamber was eventually completed in the second half of the fourteenth century."
+        "text": "That interruption, modern engineers believe, was extraordinarily fortunate. Clay consists largely of water, and under pressure it gradually becomes more compact and consequently stronger. Calculations suggest that if construction had continued without a break, the foundations would almost certainly have given way and the entire structure would have collapsed. Instead, the soil had sufficient time to adjust to its burden. When building recommenced in 1272, the masons attempted to compensate for the tilt by making the new floors slightly taller on one side than on the other. As a result, the tower is not merely leaning but also curved, rather like a banana. A second interruption, lasting several decades, proved equally beneficial, and the bell chamber was eventually completed in the second half of the fourteenth century.",
+        "answers": [
+          {
+            "q": [14]
+          },
+          {
+            "q": [21],
+            "s": "When building recommenced in 1272, the masons attempted to compensate for the tilt by making the new floors slightly taller on one side than on the other."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "Later attempts to improve matters were generally less successful. In 1838 an architect named Alessandro Gherardesca excavated a path around the base so that visitors could admire the carved stonework, which had sunk below ground level. Water flooded in, and the tower abruptly tilted further. In 1934 the dictator Benito Mussolini, who regarded the lean as an embarrassment to the nation, ordered that it should be corrected. Engineers drilled hundreds of holes in the foundations and pumped in some eighty tonnes of concrete. The operation had precisely the opposite effect to the one intended, and the tower moved several millimetres towards the south. Subsequent governments commissioned investigations and invited proposals from around the world, but the recommendations were usually filed away and forgotten."
+        "text": "Later attempts to improve matters were generally less successful. In 1838 an architect named Alessandro Gherardesca excavated a path around the base so that visitors could admire the carved stonework, which had sunk below ground level. Water flooded in, and the tower abruptly tilted further. In 1934 the dictator Benito Mussolini, who regarded the lean as an embarrassment to the nation, ordered that it should be corrected. Engineers drilled hundreds of holes in the foundations and pumped in some eighty tonnes of concrete. The operation had precisely the opposite effect to the one intended, and the tower moved several millimetres towards the south. Subsequent governments commissioned investigations and invited proposals from around the world, but the recommendations were usually filed away and forgotten.",
+        "answers": [
+          {
+            "q": [15]
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "By 1990 the top of the tower was approximately four and a half metres out of line, and the angle was increasing every year. What finally persuaded the authorities to intervene was an event in another city. In 1989 a medieval bell tower in Pavia, which had displayed no obvious symptoms of weakness, collapsed without warning, killing four people. The following January the monument at Pisa was closed to the public for the first time in its history, and an international committee was appointed to rescue it. Among its members was John Burland, a professor of soil mechanics from London. According to his calculations, the tower should already have fallen, and for some time his computer models refused to remain standing at all. The committee's responsibilities were complicated by the fact that the building was a protected monument, so any permanent alteration to its appearance was unacceptable."
+        "text": "By 1990 the top of the tower was approximately four and a half metres out of line, and the angle was increasing every year. What finally persuaded the authorities to intervene was an event in another city. In 1989 a medieval bell tower in Pavia, which had displayed no obvious symptoms of weakness, collapsed without warning, killing four people. The following January the monument at Pisa was closed to the public for the first time in its history, and an international committee was appointed to rescue it. Among its members was John Burland, a professor of soil mechanics from London. According to his calculations, the tower should already have fallen, and for some time his computer models refused to remain standing at all. The committee's responsibilities were complicated by the fact that the building was a protected monument, so any permanent alteration to its appearance was unacceptable.",
+        "answers": [
+          {
+            "q": [16]
+          },
+          {
+            "q": [23],
+            "s": "According to his calculations, the tower should already have fallen, and for some time his computer models refused to remain standing at all."
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "The committee's first measures were temporary ones. Six hundred tonnes of lead were stacked on the northern side as a counterweight, and for the first time in centuries the tower moved very slightly back towards the vertical. The lead was so unattractive, however, that it was decided to replace it with underground cables. In September 1995, while the ground was being frozen with liquid nitrogen to keep water out of the excavations, the tower suddenly began to move, tilting as far in a single night as it normally did in a year. Work was halted immediately, and another three hundred tonnes of lead were hurriedly added. Several committee members concluded that nothing could safely be attempted at all."
+        "text": "The committee's first measures were temporary ones. Six hundred tonnes of lead were stacked on the northern side as a counterweight, and for the first time in centuries the tower moved very slightly back towards the vertical. The lead was so unattractive, however, that it was decided to replace it with underground cables. In September 1995, while the ground was being frozen with liquid nitrogen to keep water out of the excavations, the tower suddenly began to move, tilting as far in a single night as it normally did in a year. Work was halted immediately, and another three hundred tonnes of lead were hurriedly added. Several committee members concluded that nothing could safely be attempted at all.",
+        "answers": [
+          {
+            "q": [17]
+          },
+          {
+            "q": [24],
+            "s": "Six hundred tonnes of lead were stacked on the northern side as a counterweight, and for the first time in centuries the tower moved very slightly back towards the vertical."
+          },
+          {
+            "q": [25],
+            "s": "The lead was so unattractive, however, that it was decided to replace it with underground cables."
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "The solution that Burland and his colleagues ultimately adopted was remarkably gentle, and it required no visible intervention whatsoever. Using narrow drills inserted at an angle, they removed small quantities of soil from beneath the northern side, the one that had sunk less, so that the tower settled gradually into the spaces left behind. The technique had first been proposed in 1962 by an Italian engineer, Fernando Terracina, but had attracted little attention. Between 1999 and 2001 about seventy tonnes of earth were extracted, a bucketful or two at a time, while electronic instruments continuously monitored every movement. The top of the tower moved back by more than forty centimetres, returning it to approximately the position it had occupied in the early nineteenth century."
+        "text": "The solution that Burland and his colleagues ultimately adopted was remarkably gentle, and it required no visible intervention whatsoever. Using narrow drills inserted at an angle, they removed small quantities of soil from beneath the northern side, the one that had sunk less, so that the tower settled gradually into the spaces left behind. The technique had first been proposed in 1962 by an Italian engineer, Fernando Terracina, but had attracted little attention. Between 1999 and 2001 about seventy tonnes of earth were extracted, a bucketful or two at a time, while electronic instruments continuously monitored every movement. The top of the tower moved back by more than forty centimetres, returning it to approximately the position it had occupied in the early nineteenth century.",
+        "answers": [
+          {
+            "q": [18]
+          },
+          {
+            "q": [26],
+            "s": "Using narrow drills inserted at an angle, they removed small quantities of soil from beneath the northern side, the one that had sunk less, so that the tower settled gradually into the spaces left behind."
+          }
+        ]
       },
       {
         "label": "G",
-        "text": "The monument was reopened in December 2001, and it is expected to remain stable for at least two hundred years. The committee could, in theory, have continued until the tower was completely upright, but nobody seriously recommended it. The difference in angle is so small that visitors rarely notice it, which was exactly what the engineers had intended. They had succeeded in rescuing a famous building without removing the one characteristic that made it famous."
+        "text": "The monument was reopened in December 2001, and it is expected to remain stable for at least two hundred years. The committee could, in theory, have continued until the tower was completely upright, but nobody seriously recommended it. The difference in angle is so small that visitors rarely notice it, which was exactly what the engineers had intended. They had succeeded in rescuing a famous building without removing the one characteristic that made it famous.",
+        "answers": [
+          {
+            "q": [19]
+          }
+        ]
       }
     ]
   },

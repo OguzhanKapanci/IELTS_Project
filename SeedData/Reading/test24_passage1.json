@@ -15,15 +15,41 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "Before the end of the eighteenth century, information travelled no faster than the horse or ship that carried it. Fires lit on hilltops could warn of an approaching enemy, but they could communicate only a single message, agreed in advance. In 1791 a Frenchman, Claude Chappe, began to experiment with something considerably more sophisticated. Chappe had intended to pursue a career in the Church, but the French Revolution had deprived him of his income, and together with his four brothers he turned to invention instead. Their early trials involved synchronised clocks, and even an electrical system, which they abandoned because no satisfactory method of insulating the wires was available. Eventually they concluded that the most practical solution was also the simplest: it should be possible to see a message."
+        "text": "Before the end of the eighteenth century, information travelled no faster than the horse or ship that carried it. Fires lit on hilltops could warn of an approaching enemy, but they could communicate only a single message, agreed in advance. In 1791 a Frenchman, Claude Chappe, began to experiment with something considerably more sophisticated. Chappe had intended to pursue a career in the Church, but the French Revolution had deprived him of his income, and together with his four brothers he turned to invention instead. Their early trials involved synchronised clocks, and even an electrical system, which they abandoned because no satisfactory method of insulating the wires was available. Eventually they concluded that the most practical solution was also the simplest: it should be possible to see a message.",
+        "answers": [
+          {
+            "q": [1],
+            "s": "Chappe had intended to pursue a career in the Church, but the French Revolution had deprived him of his income, and together with his four brothers he turned to invention instead."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The machine that they developed stood on the roof of a tower. It consisted of a long wooden beam, with a shorter arm attached to each end, and all three parts could be rotated by means of ropes and pulleys. Chappe had established that the human eye distinguishes angles at a distance far more reliably than it distinguishes colours, and the arms could be placed in ninety-eight different positions that were easily recognisable through a telescope. Rather than representing individual letters, most signals referred to the pages and lines of a code book containing more than eight thousand words and phrases. The operators in each tower simply copied whatever they observed at the neighbouring station, so that the message was passed along the line. They were deliberately kept ignorant of its meaning."
+        "text": "The machine that they developed stood on the roof of a tower. It consisted of a long wooden beam, with a shorter arm attached to each end, and all three parts could be rotated by means of ropes and pulleys. Chappe had established that the human eye distinguishes angles at a distance far more reliably than it distinguishes colours, and the arms could be placed in ninety-eight different positions that were easily recognisable through a telescope. Rather than representing individual letters, most signals referred to the pages and lines of a code book containing more than eight thousand words and phrases. The operators in each tower simply copied whatever they observed at the neighbouring station, so that the message was passed along the line. They were deliberately kept ignorant of its meaning.",
+        "answers": [
+          {
+            "q": [3],
+            "s": "Chappe had established that the human eye distinguishes angles at a distance far more reliably than it distinguishes colours, and the arms could be placed in ninety-eight different positions that were easily recognisable through a telescope."
+          },
+          {
+            "q": [4],
+            "s": "They were deliberately kept ignorant of its meaning."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Chappe's proposal was fortunate in its timing. In 1793 France was at war with most of its neighbours, and the government urgently needed to communicate with armies on distant frontiers. A trial was conducted over a distance of about thirty-five kilometres, and its success persuaded the authorities to finance a permanent line of fifteen stations between Paris and the northern city of Lille. In August 1794 it carried its first important news, the recapture of a town from the Austrians, which reached the capital within an hour of the battle's end. A messenger on horseback would have required most of a day. The politicians were astonished, and additional lines were immediately authorised."
+        "text": "Chappe's proposal was fortunate in its timing. In 1793 France was at war with most of its neighbours, and the government urgently needed to communicate with armies on distant frontiers. A trial was conducted over a distance of about thirty-five kilometres, and its success persuaded the authorities to finance a permanent line of fifteen stations between Paris and the northern city of Lille. In August 1794 it carried its first important news, the recapture of a town from the Austrians, which reached the capital within an hour of the battle's end. A messenger on horseback would have required most of a day. The politicians were astonished, and additional lines were immediately authorised.",
+        "answers": [
+          {
+            "q": [5],
+            "s": "In August 1794 it carried its first important news, the recapture of a town from the Austrians, which reached the capital within an hour of the battle's end."
+          },
+          {
+            "q": [5],
+            "s": "A messenger on horseback would have required most of a day."
+          }
+        ]
       },
       {
         "label": "",
@@ -31,15 +57,49 @@
       },
       {
         "label": "",
-        "text": "The disadvantages were nevertheless considerable. The telegraph was useless at night, and fog, heavy rain or even the shimmering air of a hot afternoon could interrupt a message for hours. Operating the equipment was exhausting and monotonous, and the men, who worked alone or in pairs in isolated and unheated towers, could be fined for a moment's inattention. It was also enormously expensive, since every station had to be staffed throughout the hours of daylight whether there was anything to transmit or not. Chappe had suggested that the service might also be used by merchants and newspapers, but the government insisted on reserving it almost entirely for official purposes. The only regular exception was the winning numbers of the national lottery, which were sent to the provinces in order to prevent fraud."
+        "text": "The disadvantages were nevertheless considerable. The telegraph was useless at night, and fog, heavy rain or even the shimmering air of a hot afternoon could interrupt a message for hours. Operating the equipment was exhausting and monotonous, and the men, who worked alone or in pairs in isolated and unheated towers, could be fined for a moment's inattention. It was also enormously expensive, since every station had to be staffed throughout the hours of daylight whether there was anything to transmit or not. Chappe had suggested that the service might also be used by merchants and newspapers, but the government insisted on reserving it almost entirely for official purposes. The only regular exception was the winning numbers of the national lottery, which were sent to the provinces in order to prevent fraud.",
+        "answers": [
+          {
+            "q": [7],
+            "s": "The telegraph was useless at night, and fog, heavy rain or even the shimmering air of a hot afternoon could interrupt a message for hours."
+          },
+          {
+            "q": [8],
+            "s": "Operating the equipment was exhausting and monotonous, and the men, who worked alone or in pairs in isolated and unheated towers, could be fined for a moment's inattention."
+          },
+          {
+            "q": [9],
+            "s": "It was also enormously expensive, since every station had to be staffed throughout the hours of daylight whether there was anything to transmit or not."
+          },
+          {
+            "q": [10],
+            "s": "The only regular exception was the winning numbers of the national lottery, which were sent to the provinces in order to prevent fraud."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The restriction did not discourage two enterprising bankers, the brothers Francois and Joseph Blanc. In 1834 they were trading in government bonds in Bordeaux, where prices followed those in Paris but took several days to do so, because the news arrived by mail coach. The brothers bribed an operator to introduce deliberate errors into official messages. Each error was cancelled by a correction, so that nobody at the final destination noticed anything unusual, but the false signal, visible to anyone with a telescope, told their accomplice which way prices had moved in the capital. The arrangement remained undetected for two years. When the brothers were finally brought to trial, the court discovered that no law existed against the private use of the telegraph, and they escaped with little more than the payment of the legal costs."
+        "text": "The restriction did not discourage two enterprising bankers, the brothers Francois and Joseph Blanc. In 1834 they were trading in government bonds in Bordeaux, where prices followed those in Paris but took several days to do so, because the news arrived by mail coach. The brothers bribed an operator to introduce deliberate errors into official messages. Each error was cancelled by a correction, so that nobody at the final destination noticed anything unusual, but the false signal, visible to anyone with a telescope, told their accomplice which way prices had moved in the capital. The arrangement remained undetected for two years. When the brothers were finally brought to trial, the court discovered that no law existed against the private use of the telegraph, and they escaped with little more than the payment of the legal costs.",
+        "answers": [
+          {
+            "q": [11],
+            "s": "In 1834 they were trading in government bonds in Bordeaux, where prices followed those in Paris but took several days to do so, because the news arrived by mail coach."
+          },
+          {
+            "q": [12],
+            "s": "The brothers bribed an operator to introduce deliberate errors into official messages."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "By then a rival was already emerging. The electric telegraph, demonstrated in the late 1830s, functioned in darkness and in any weather, and required far fewer employees. Supporters of the older technology argued that wires could easily be cut by criminals, whereas a tower could be defended, but the advantages were overwhelming, and the last French stations closed in the 1850s. A number of the towers still survive, some of them restored, and a word that Chappe's contemporaries invented for his machine has outlived it: 'telegraph', from the Greek for 'writing at a distance'."
+        "text": "By then a rival was already emerging. The electric telegraph, demonstrated in the late 1830s, functioned in darkness and in any weather, and required far fewer employees. Supporters of the older technology argued that wires could easily be cut by criminals, whereas a tower could be defended, but the advantages were overwhelming, and the last French stations closed in the 1850s. A number of the towers still survive, some of them restored, and a word that Chappe's contemporaries invented for his machine has outlived it: 'telegraph', from the Greek for 'writing at a distance'.",
+        "answers": [
+          {
+            "q": [13],
+            "s": "Supporters of the older technology argued that wires could easily be cut by criminals, whereas a tower could be defended, but the advantages were overwhelming, and the last French stations closed in the 1850s."
+          }
+        ]
       }
     ]
   },

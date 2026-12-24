@@ -128,6 +128,7 @@ namespace IELTS_Project.ViewModels
         public string Title { get; set; } = string.Empty;
         public List<ResultRowVm> Rows { get; set; } = new();
         public List<TranscriptLineVm> Transcript { get; set; } = new();   // sadece Listening
+        public List<EvidenceParagraphVm> Evidence { get; set; } = new();  // sadece Reading, cevap yerleri işaretliyse
         public int Correct => Rows.Count(r => r.IsCorrect);
         // Bu bölüm deneme çözüldükten sonra yeniden yazıldı: sorular ve metin artık farklı, sadece puan gösterilir
         public bool Revised { get; set; }
@@ -136,4 +137,14 @@ namespace IELTS_Project.ViewModels
     public record ResultRowVm(int Number, string Question, string? UserAnswer, string CorrectAnswer, bool IsCorrect);
 
     public record TranscriptLineVm(string Speaker, string Text, List<int>? Q);
+
+    // Reading sonucunda "Metindeki cevaplar" kutusu: paragraf, cevabın geçtiği ve geçmediği parçalara bölünür.
+    // Questions: cevabı paragrafın tamamı olan sorular (başlık eşleştirme)
+    public record EvidenceParagraphVm(string Label, List<int> Questions, List<EvidencePieceVm> Pieces);
+    public record EvidencePieceVm(string Text, List<int> Questions);
+
+    // Dosyadaki biçim: { "label": "A", "text": "...", "answers": [ { "q": [3], "s": "cevabın geçtiği cümle" } ] }
+    // "s" yoksa cevap paragrafın tamamıdır. Çözme ekranı bu alanı hiç okumaz (bkz. ParagraphVm).
+    public record MarkedParagraphDto(string? Label, string Text, List<AnswerMarkDto>? Answers);
+    public record AnswerMarkDto(List<int> Q, string? S);
 }

@@ -15,31 +15,101 @@
     "paragraphs": [
       {
         "label": "A",
-        "text": "Nobody knows who first discovered that fat and ashes, two of the least hygienic substances in any household, can be combined to make a material that cleans. The earliest archaeological evidence originates from ancient Mesopotamia, where a clay tablet dating from approximately 2500 BC describes a mixture of oil and wood ash that was used for washing wool. It appears that the manufacturers of textiles understood the principle centuries before anybody considered applying it to the human body. The Romans, for all their magnificent public baths, did not wash with soap. They covered themselves in olive oil and removed it, together with the dirt, by means of a specially curved metal instrument. The writer Pliny mentions soap only as an invention of the Gauls, who employed it to give their hair a reddish colour."
+        "text": "Nobody knows who first discovered that fat and ashes, two of the least hygienic substances in any household, can be combined to make a material that cleans. The earliest archaeological evidence originates from ancient Mesopotamia, where a clay tablet dating from approximately 2500 BC describes a mixture of oil and wood ash that was used for washing wool. It appears that the manufacturers of textiles understood the principle centuries before anybody considered applying it to the human body. The Romans, for all their magnificent public baths, did not wash with soap. They covered themselves in olive oil and removed it, together with the dirt, by means of a specially curved metal instrument. The writer Pliny mentions soap only as an invention of the Gauls, who employed it to give their hair a reddish colour.",
+        "answers": [
+          {
+            "q": [2],
+            "s": "They covered themselves in olive oil and removed it, together with the dirt, by means of a specially curved metal instrument."
+          }
+        ]
       },
       {
         "label": "B",
-        "text": "Something resembling modern soap was gradually developed in the eastern Mediterranean. In the Syrian city of Aleppo craftsmen boiled olive oil with an alkaline substance obtained from the ashes of desert plants, added oil from the laurel tree, and left the resulting blocks to mature for several months. The technique was subsequently carried westwards by merchants, and by the Middle Ages there were flourishing workshops in Spain, Italy and southern France. Their product was hard, white and pleasantly scented. In northern Europe, where olives do not grow, manufacturers had to depend on animal fat, and the soap that they obtained was soft, brown and evil-smelling. It was perfectly satisfactory for laundry or for scrubbing floors, but comparatively few people would voluntarily have applied it to their faces."
+        "text": "Something resembling modern soap was gradually developed in the eastern Mediterranean. In the Syrian city of Aleppo craftsmen boiled olive oil with an alkaline substance obtained from the ashes of desert plants, added oil from the laurel tree, and left the resulting blocks to mature for several months. The technique was subsequently carried westwards by merchants, and by the Middle Ages there were flourishing workshops in Spain, Italy and southern France. Their product was hard, white and pleasantly scented. In northern Europe, where olives do not grow, manufacturers had to depend on animal fat, and the soap that they obtained was soft, brown and evil-smelling. It was perfectly satisfactory for laundry or for scrubbing floors, but comparatively few people would voluntarily have applied it to their faces.",
+        "answers": [
+          {
+            "q": [5],
+            "s": "In northern Europe, where olives do not grow, manufacturers had to depend on animal fat, and the soap that they obtained was soft, brown and evil-smelling."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "Good soap consequently remained a luxury for centuries, and governments contributed nothing to making it more accessible. In England it was subject to a tax from 1712 onwards. To prevent manufacturers from working secretly at night, officials fitted locks to the lids of the boiling pans, and factories were obliged by law to produce a minimum quantity in each session, which effectively excluded small producers. The tax was finally abolished in 1853, although it had been a valuable source of income for the state. By that time science had transformed the industry. In 1791 the French chemist Nicolas Leblanc had patented a process for obtaining the necessary alkali from common salt, so that it was no longer necessary to burn whole forests for their ashes, and several decades afterwards his compatriot Michel Chevreul provided the first scientific explanation of what actually happened when soap was manufactured."
+        "text": "Good soap consequently remained a luxury for centuries, and governments contributed nothing to making it more accessible. In England it was subject to a tax from 1712 onwards. To prevent manufacturers from working secretly at night, officials fitted locks to the lids of the boiling pans, and factories were obliged by law to produce a minimum quantity in each session, which effectively excluded small producers. The tax was finally abolished in 1853, although it had been a valuable source of income for the state. By that time science had transformed the industry. In 1791 the French chemist Nicolas Leblanc had patented a process for obtaining the necessary alkali from common salt, so that it was no longer necessary to burn whole forests for their ashes, and several decades afterwards his compatriot Michel Chevreul provided the first scientific explanation of what actually happened when soap was manufactured.",
+        "answers": [
+          {
+            "q": [6],
+            "s": "To prevent manufacturers from working secretly at night, officials fitted locks to the lids of the boiling pans, and factories were obliged by law to produce a minimum quantity in each session, which effectively excluded small producers."
+          },
+          {
+            "q": [7],
+            "s": "In 1791 the French chemist Nicolas Leblanc had patented a process for obtaining the necessary alkali from common salt, so that it was no longer necessary to burn whole forests for their ashes, and several decades afterwards his compatriot Michel Chevreul provided the first scientific explanation of what actually happened when soap was manufactured."
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "Demand was simultaneously increasing for other reasons. Industrial cities were expanding at an alarming rate, and epidemics of cholera and typhus persuaded reformers that cleanliness was a public responsibility. Even hospitals were dangerous. In 1847 Ignaz Semmelweis, a Hungarian doctor working in Vienna, noticed that women were considerably more likely to die after childbirth if they had been attended by medical students who had come directly from examining dead bodies. When he instructed the students to wash their hands in a chlorine solution, the number of deaths fell dramatically. His colleagues were offended by the suggestion that they themselves were responsible, and his advice was widely ignored until after his death."
+        "text": "Demand was simultaneously increasing for other reasons. Industrial cities were expanding at an alarming rate, and epidemics of cholera and typhus persuaded reformers that cleanliness was a public responsibility. Even hospitals were dangerous. In 1847 Ignaz Semmelweis, a Hungarian doctor working in Vienna, noticed that women were considerably more likely to die after childbirth if they had been attended by medical students who had come directly from examining dead bodies. When he instructed the students to wash their hands in a chlorine solution, the number of deaths fell dramatically. His colleagues were offended by the suggestion that they themselves were responsible, and his advice was widely ignored until after his death.",
+        "answers": [
+          {
+            "q": [8],
+            "s": "When he instructed the students to wash their hands in a chlorine solution, the number of deaths fell dramatically."
+          },
+          {
+            "q": [3],
+            "s": "His colleagues were offended by the suggestion that they themselves were responsible, and his advice was widely ignored until after his death."
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "It was a grocer's son from the north of England who made soap an everyday article. Until the 1880s it was generally sold in long anonymous bars, from which the shopkeeper cut a piece and weighed it. William Lever decided to offer small tablets of a consistent quality, wrapped in distinctive packaging and printed with a memorable name, Sunlight. He spent unprecedented sums on advertising, and by 1888 he was successful enough to construct an entire village for his employees near Liverpool, with a school, a hospital and an art gallery. In the United States, meanwhile, a rival company was promoting a soap that floated in the bath. According to a popular story, this quality was the consequence of an accident, when a workman forgot to switch off a machine and too much air was mixed into the soap. Documents discovered in the company's archives in 2004, however, revealed that it had been planned by one of its chemists."
+        "text": "It was a grocer's son from the north of England who made soap an everyday article. Until the 1880s it was generally sold in long anonymous bars, from which the shopkeeper cut a piece and weighed it. William Lever decided to offer small tablets of a consistent quality, wrapped in distinctive packaging and printed with a memorable name, Sunlight. He spent unprecedented sums on advertising, and by 1888 he was successful enough to construct an entire village for his employees near Liverpool, with a school, a hospital and an art gallery. In the United States, meanwhile, a rival company was promoting a soap that floated in the bath. According to a popular story, this quality was the consequence of an accident, when a workman forgot to switch off a machine and too much air was mixed into the soap. Documents discovered in the company's archives in 2004, however, revealed that it had been planned by one of its chemists.",
+        "answers": [
+          {
+            "q": [10],
+            "s": "Until the 1880s it was generally sold in long anonymous bars, from which the shopkeeper cut a piece and weighed it."
+          },
+          {
+            "q": [9],
+            "s": "He spent unprecedented sums on advertising, and by 1888 he was successful enough to construct an entire village for his employees near Liverpool, with a school, a hospital and an art gallery."
+          },
+          {
+            "q": [1],
+            "s": "According to a popular story, this quality was the consequence of an accident, when a workman forgot to switch off a machine and too much air was mixed into the soap."
+          },
+          {
+            "q": [1],
+            "s": "Documents discovered in the company's archives in 2004, however, revealed that it had been planned by one of its chemists."
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "The shortage of fat during the First World War encouraged German chemists to develop synthetic detergents, and these have now replaced traditional soap in most washing machines. In the bathroom the traditional bar has increasingly lost ground to liquid soap in plastic containers. The fundamental chemistry has remained the same. Each molecule of soap has one end that is attracted to water and another that avoids it and attaches itself to grease. When we rub our hands together, dirt is surrounded by these molecules and can be rinsed away, while the fragile outer membrane of many viruses is simply destroyed. This explains why health organisations recommend washing for at least twenty seconds."
+        "text": "The shortage of fat during the First World War encouraged German chemists to develop synthetic detergents, and these have now replaced traditional soap in most washing machines. In the bathroom the traditional bar has increasingly lost ground to liquid soap in plastic containers. The fundamental chemistry has remained the same. Each molecule of soap has one end that is attracted to water and another that avoids it and attaches itself to grease. When we rub our hands together, dirt is surrounded by these molecules and can be rinsed away, while the fragile outer membrane of many viruses is simply destroyed. This explains why health organisations recommend washing for at least twenty seconds.",
+        "answers": [
+          {
+            "q": [4],
+            "s": "Each molecule of soap has one end that is attracted to water and another that avoids it and attaches itself to grease."
+          },
+          {
+            "q": [4],
+            "s": "When we rub our hands together, dirt is surrounded by these molecules and can be rinsed away, while the fragile outer membrane of many viruses is simply destroyed."
+          }
+        ]
       },
       {
         "label": "G",
-        "text": "Recently, nevertheless, the bar has begun to return to fashion, principally because it requires no plastic. There is even a second life for the pieces that hotel guests leave behind. Since 2009 a charity based in Florida has been collecting partly used bars, sterilising them, and pressing them into new ones for distribution in countries where soap is still beyond the reach of many families. It is estimated that hand washing prevents more illness than any single vaccine. Four and a half thousand years after somebody first mixed oil with ashes, relatively few inventions accomplish so much and cost so little."
+        "text": "Recently, nevertheless, the bar has begun to return to fashion, principally because it requires no plastic. There is even a second life for the pieces that hotel guests leave behind. Since 2009 a charity based in Florida has been collecting partly used bars, sterilising them, and pressing them into new ones for distribution in countries where soap is still beyond the reach of many families. It is estimated that hand washing prevents more illness than any single vaccine. Four and a half thousand years after somebody first mixed oil with ashes, relatively few inventions accomplish so much and cost so little.",
+        "answers": [
+          {
+            "q": [12],
+            "s": "Recently, nevertheless, the bar has begun to return to fashion, principally because it requires no plastic."
+          },
+          {
+            "q": [13],
+            "s": "Since 2009 a charity based in Florida has been collecting partly used bars, sterilising them, and pressing them into new ones for distribution in countries where soap is still beyond the reach of many families."
+          }
+        ]
       }
     ]
   },

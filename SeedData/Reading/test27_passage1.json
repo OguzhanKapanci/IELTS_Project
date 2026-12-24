@@ -15,31 +15,93 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "In 1652 an enterprising young man named Pasqua Rosee, who had previously been employed as a servant by an English merchant in Turkey, opened a stall in a narrow lane near the commercial centre of London. The drink he offered was black, bitter and entirely unfamiliar, and many customers compared its flavour to soot or to the leather of old boots. His advertisement nevertheless promised extraordinary benefits: coffee would assist digestion, prevent headaches and discourage sleepiness, a quality that made it particularly suitable for anyone who had business to attend to. Within a few months he was reportedly selling hundreds of cups a day, and by the beginning of the eighteenth century the capital contained several hundred similar establishments."
+        "text": "In 1652 an enterprising young man named Pasqua Rosee, who had previously been employed as a servant by an English merchant in Turkey, opened a stall in a narrow lane near the commercial centre of London. The drink he offered was black, bitter and entirely unfamiliar, and many customers compared its flavour to soot or to the leather of old boots. His advertisement nevertheless promised extraordinary benefits: coffee would assist digestion, prevent headaches and discourage sleepiness, a quality that made it particularly suitable for anyone who had business to attend to. Within a few months he was reportedly selling hundreds of cups a day, and by the beginning of the eighteenth century the capital contained several hundred similar establishments.",
+        "answers": [
+          {
+            "q": [1],
+            "s": "In 1652 an enterprising young man named Pasqua Rosee, who had previously been employed as a servant by an English merchant in Turkey, opened a stall in a narrow lane near the commercial centre of London."
+          },
+          {
+            "q": [2],
+            "s": "The drink he offered was black, bitter and entirely unfamiliar, and many customers compared its flavour to soot or to the leather of old boots."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Their success owed as much to the atmosphere as to the beverage. Until then the principal meeting places had been taverns, where alcohol was served from early in the morning and discussions tended to become less intelligent as the day progressed. Coffee houses offered an alternative that was both inexpensive and sober. Admission cost a penny, and for this modest sum a customer received a dish of coffee, a seat at a long wooden table beside complete strangers, and unlimited access to newspapers and conversation. It was customary to greet each new arrival by demanding the latest information. Because so much could be learned there for so little, the establishments became known as 'penny universities', and foreign visitors were astonished to observe noblemen and tradesmen debating politics at the same table."
+        "text": "Their success owed as much to the atmosphere as to the beverage. Until then the principal meeting places had been taverns, where alcohol was served from early in the morning and discussions tended to become less intelligent as the day progressed. Coffee houses offered an alternative that was both inexpensive and sober. Admission cost a penny, and for this modest sum a customer received a dish of coffee, a seat at a long wooden table beside complete strangers, and unlimited access to newspapers and conversation. It was customary to greet each new arrival by demanding the latest information. Because so much could be learned there for so little, the establishments became known as 'penny universities', and foreign visitors were astonished to observe noblemen and tradesmen debating politics at the same table.",
+        "answers": [
+          {
+            "q": [3],
+            "s": "Admission cost a penny, and for this modest sum a customer received a dish of coffee, a seat at a long wooden table beside complete strangers, and unlimited access to newspapers and conversation."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The welcome was not extended to everybody. Women frequently worked in coffee houses, and a considerable number actually owned them, but respectable ladies did not generally enter as customers. In 1674 an anonymous pamphlet entitled The Women's Petition Against Coffee complained that the drink was transforming energetic husbands into useless chatterers who were never at home. The government had more serious objections. King Charles II was convinced that the coffee houses encouraged criticism of his administration, and in December 1675 he issued a proclamation ordering all of them to close. The public reaction was so hostile that the order was withdrawn within a fortnight, two days before it was due to come into effect. The proprietors had protested that thousands of families depended on the trade for their livelihood, and the authorities evidently preferred criticism to unemployment."
+        "text": "The welcome was not extended to everybody. Women frequently worked in coffee houses, and a considerable number actually owned them, but respectable ladies did not generally enter as customers. In 1674 an anonymous pamphlet entitled The Women's Petition Against Coffee complained that the drink was transforming energetic husbands into useless chatterers who were never at home. The government had more serious objections. King Charles II was convinced that the coffee houses encouraged criticism of his administration, and in December 1675 he issued a proclamation ordering all of them to close. The public reaction was so hostile that the order was withdrawn within a fortnight, two days before it was due to come into effect. The proprietors had protested that thousands of families depended on the trade for their livelihood, and the authorities evidently preferred criticism to unemployment.",
+        "answers": [
+          {
+            "q": [4],
+            "s": "Women frequently worked in coffee houses, and a considerable number actually owned them, but respectable ladies did not generally enter as customers."
+          },
+          {
+            "q": [6],
+            "s": "The public reaction was so hostile that the order was withdrawn within a fortnight, two days before it was due to come into effect."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Individual establishments gradually began to attract particular professions, and several developed into institutions that still exist. Merchants and ship owners assembled at the coffee house of Edward Lloyd, who supplied them with reliable information about the arrival and departure of vessels. Customers seeking insurance for a voyage could find somebody there willing to share the risk, and their arrangements eventually became the international insurance market known as Lloyd's of London. Similarly, dealers who had been expelled from the Royal Exchange for their noisy behaviour transferred their business to Jonathan's Coffee House, where a list of share prices was displayed from 1698. It is generally regarded as the ancestor of the London Stock Exchange."
+        "text": "Individual establishments gradually began to attract particular professions, and several developed into institutions that still exist. Merchants and ship owners assembled at the coffee house of Edward Lloyd, who supplied them with reliable information about the arrival and departure of vessels. Customers seeking insurance for a voyage could find somebody there willing to share the risk, and their arrangements eventually became the international insurance market known as Lloyd's of London. Similarly, dealers who had been expelled from the Royal Exchange for their noisy behaviour transferred their business to Jonathan's Coffee House, where a list of share prices was displayed from 1698. It is generally regarded as the ancestor of the London Stock Exchange.",
+        "answers": [
+          {
+            "q": [7],
+            "s": "Customers seeking insurance for a voyage could find somebody there willing to share the risk, and their arrangements eventually became the international insurance market known as Lloyd's of London."
+          },
+          {
+            "q": [8],
+            "s": "Similarly, dealers who had been expelled from the Royal Exchange for their noisy behaviour transferred their business to Jonathan's Coffee House, where a list of share prices was displayed from 1698."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Science benefited as well. Members of the Royal Society regularly continued their discussions at the Grecian, where Isaac Newton is said to have participated in the dissection of a dolphin. Public lectures on mathematics and astronomy were organised for audiences who had never attended a university, and the instruments used in the demonstrations were frequently sold afterwards. Literature flourished in the neighbourhood of Covent Garden, where the poet John Dryden occupied a favourite chair beside the fire in winter and on the balcony in summer. The founders of the first successful magazines collected material there, and one of them, The Spectator, announced its intention of bringing philosophy out of libraries and colleges and into the coffee houses."
+        "text": "Science benefited as well. Members of the Royal Society regularly continued their discussions at the Grecian, where Isaac Newton is said to have participated in the dissection of a dolphin. Public lectures on mathematics and astronomy were organised for audiences who had never attended a university, and the instruments used in the demonstrations were frequently sold afterwards. Literature flourished in the neighbourhood of Covent Garden, where the poet John Dryden occupied a favourite chair beside the fire in winter and on the balcony in summer. The founders of the first successful magazines collected material there, and one of them, The Spectator, announced its intention of bringing philosophy out of libraries and colleges and into the coffee houses.",
+        "answers": [
+          {
+            "q": [9],
+            "s": "Members of the Royal Society regularly continued their discussions at the Grecian, where Isaac Newton is said to have participated in the dissection of a dolphin."
+          },
+          {
+            "q": [10],
+            "s": "Literature flourished in the neighbourhood of Covent Garden, where the poet John Dryden occupied a favourite chair beside the fire in winter and on the balcony in summer."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "By the second half of the eighteenth century the golden age was over. Some of the most fashionable coffee houses had been converted into private clubs, with expensive subscriptions designed to exclude the very strangers who had once made the conversation so unpredictable. Newspapers could increasingly be delivered to people's homes, and the government, whose trading companies had established extensive interests in India and China, promoted the consumption of tea. Tea was also considerably simpler to prepare in a domestic kitchen, since it did not have to be roasted or ground, and it was enjoyed by the whole family rather than by men alone."
+        "text": "By the second half of the eighteenth century the golden age was over. Some of the most fashionable coffee houses had been converted into private clubs, with expensive subscriptions designed to exclude the very strangers who had once made the conversation so unpredictable. Newspapers could increasingly be delivered to people's homes, and the government, whose trading companies had established extensive interests in India and China, promoted the consumption of tea. Tea was also considerably simpler to prepare in a domestic kitchen, since it did not have to be roasted or ground, and it was enjoyed by the whole family rather than by men alone.",
+        "answers": [
+          {
+            "q": [11],
+            "s": "Some of the most fashionable coffee houses had been converted into private clubs, with expensive subscriptions designed to exclude the very strangers who had once made the conversation so unpredictable."
+          },
+          {
+            "q": [12],
+            "s": "Newspapers could increasingly be delivered to people's homes, and the government, whose trading companies had established extensive interests in India and China, promoted the consumption of tea."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Historians sometimes disagree about how democratic the coffee houses really were, pointing out that a penny was not a negligible amount to a labourer. Their influence is nevertheless difficult to dispute. They demonstrated that ordinary citizens could gather peacefully, exchange information and form opinions without the supervision of the authorities, and they did so at a time when no other institution offered the same opportunity. The customers of a modern coffee shop, each of them gazing silently at a separate screen, may have better coffee than their predecessors, but it is doubtful whether they are having a better time."
+        "text": "Historians sometimes disagree about how democratic the coffee houses really were, pointing out that a penny was not a negligible amount to a labourer. Their influence is nevertheless difficult to dispute. They demonstrated that ordinary citizens could gather peacefully, exchange information and form opinions without the supervision of the authorities, and they did so at a time when no other institution offered the same opportunity. The customers of a modern coffee shop, each of them gazing silently at a separate screen, may have better coffee than their predecessors, but it is doubtful whether they are having a better time.",
+        "answers": [
+          {
+            "q": [13],
+            "s": "Historians sometimes disagree about how democratic the coffee houses really were, pointing out that a penny was not a negligible amount to a labourer."
+          }
+        ]
       }
     ]
   },

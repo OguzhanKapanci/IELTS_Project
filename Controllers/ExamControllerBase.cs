@@ -320,6 +320,7 @@ namespace IELTS_Project.Controllers
                     Title = p.Title,
                     Revised = p.QuestionsRevisedAt > attempt.SubmittedAt,
                     Transcript = Skill == ExamSkill.Listening ? Parse<List<TranscriptLineVm>>(p.ContentJson) ?? new() : new(),
+                    Evidence = Skill == ExamSkill.Reading ? BuildEvidence(p.ContentJson) : new(),
                     Rows = p.QuestionGroups
                         .SelectMany(g => g.Questions.Select(q => (Group: g, Question: q)))
                         .OrderBy(x => x.Question.Number)
@@ -336,6 +337,36 @@ namespace IELTS_Project.Controllers
             };
 
             return View("~/Views/Shared/Exam/Result.cshtml", vm);
+        }
+
+        // Metni, cevapların geçtiği cümlelerden böler. Hiç işaret yoksa boş liste (kutu gösterilmez).
+        private static List<EvidenceParagraphVm> BuildEvidence(string contentJson)
+        {
+            var paragraphs = Parse<List<MarkedParagraphDto>>(contentJson) ?? new();
+            if (!paragraphs.Any(p => p.Answers is { Count: > 0 })) return new();
+
+            return paragraphs.Select(p =>
+            {
+                var marks = (p.Answers ?? new())
+                    .Where(a => a.S != null)
+                    .Select(a => (Start: p.Text.IndexOf(a.S!, StringComparison.Ordinal), Mark: a))
+                    .Where(x => x.Start >= 0)
+                    .OrderBy(x => x.Start);
+
+                var pieces = new List<EvidencePieceVm>();
+                var pos = 0;
+                foreach (var (start, mark) in marks)
+                {
+                    if (start < pos) continue;
+                    if (start > pos) pieces.Add(new(p.Text[pos..start], new()));
+                    pieces.Add(new(mark.S!, mark.Q));
+                    pos = start + mark.S!.Length;
+                }
+                if (pos < p.Text.Length) pieces.Add(new(p.Text[pos..], new()));
+
+                var whole = (p.Answers ?? new()).Where(a => a.S == null).SelectMany(a => a.Q).ToList();
+                return new EvidenceParagraphVm(p.Label ?? "", whole, pieces);
+            }).ToList();
         }
 
         // Çoktan seçmeli soruda "B" yerine "B — a railway yard." göster

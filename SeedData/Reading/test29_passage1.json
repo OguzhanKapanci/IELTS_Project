@@ -15,11 +15,43 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "In January 1869 a young professor of economics at a military academy near Vienna published an article in one of the city's leading newspapers. Emanuel Herrmann had calculated that a remarkable quantity of time, paper and money was being wasted on formal correspondence. Conventional letters demanded an elaborate greeting, several paragraphs of polite conversation and an equally elaborate conclusion, even when the writer merely wished to confirm an appointment. Herrmann proposed that the post office should sell a small card, without an envelope, which could be sent for less than the price of an ordinary letter. The authorities responded with extraordinary speed. On 1 October of the same year the first official postcards were placed on sale throughout Austria-Hungary, and almost three million were purchased within three months."
+        "text": "In January 1869 a young professor of economics at a military academy near Vienna published an article in one of the city's leading newspapers. Emanuel Herrmann had calculated that a remarkable quantity of time, paper and money was being wasted on formal correspondence. Conventional letters demanded an elaborate greeting, several paragraphs of polite conversation and an equally elaborate conclusion, even when the writer merely wished to confirm an appointment. Herrmann proposed that the post office should sell a small card, without an envelope, which could be sent for less than the price of an ordinary letter. The authorities responded with extraordinary speed. On 1 October of the same year the first official postcards were placed on sale throughout Austria-Hungary, and almost three million were purchased within three months.",
+        "answers": [
+          {
+            "q": [1],
+            "s": "Conventional letters demanded an elaborate greeting, several paragraphs of polite conversation and an equally elaborate conclusion, even when the writer merely wished to confirm an appointment."
+          },
+          {
+            "q": [2],
+            "s": "The authorities responded with extraordinary speed."
+          },
+          {
+            "q": [2],
+            "s": "On 1 October of the same year the first official postcards were placed on sale throughout Austria-Hungary, and almost three million were purchased within three months."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The idea had in fact been suggested before. Four years earlier Heinrich von Stephan, a senior postal official in Prussia, had put forward a similar plan, but it had been rejected on the grounds that respectable people would never permit their private messages to be read by servants and postmen. The objection proved to be mistaken. Once the Austrian experiment had succeeded, other governments hurried to imitate it. Britain introduced its own postcard exactly one year later, at half the cost of a letter, and at the principal post office in London the crowds were so large that policemen had to be summoned to keep order. The early cards were extremely plain. One side was reserved for the address and the other for the message, and there was no illustration of any description."
+        "text": "The idea had in fact been suggested before. Four years earlier Heinrich von Stephan, a senior postal official in Prussia, had put forward a similar plan, but it had been rejected on the grounds that respectable people would never permit their private messages to be read by servants and postmen. The objection proved to be mistaken. Once the Austrian experiment had succeeded, other governments hurried to imitate it. Britain introduced its own postcard exactly one year later, at half the cost of a letter, and at the principal post office in London the crowds were so large that policemen had to be summoned to keep order. The early cards were extremely plain. One side was reserved for the address and the other for the message, and there was no illustration of any description.",
+        "answers": [
+          {
+            "q": [4],
+            "s": "Four years earlier Heinrich von Stephan, a senior postal official in Prussia, had put forward a similar plan, but it had been rejected on the grounds that respectable people would never permit their private messages to be read by servants and postmen."
+          },
+          {
+            "q": [5],
+            "s": "Britain introduced its own postcard exactly one year later, at half the cost of a letter, and at the principal post office in London the crowds were so large that policemen had to be summoned to keep order."
+          },
+          {
+            "q": [6],
+            "s": "The early cards were extremely plain."
+          },
+          {
+            "q": [6],
+            "s": "One side was reserved for the address and the other for the message, and there was no illustration of any description."
+          }
+        ]
       },
       {
         "label": "",
@@ -27,19 +59,51 @@
       },
       {
         "label": "",
-        "text": "The following years are generally described as the golden age of the postcard. By 1910 the British alone were posting more than eight hundred million of them annually. In large cities the mail was delivered several times a day, so that it was perfectly possible to send a card in the morning suggesting a meeting in the afternoon, and to receive a reply before lunch. Photographers travelled from village to village, recording shops, weddings, floods and railway accidents, and their work now constitutes an invaluable historical archive. Collecting became a national obsession. Practically every household possessed an album, which was displayed in the living room for the entertainment of guests, and special magazines informed enthusiasts about new designs."
+        "text": "The following years are generally described as the golden age of the postcard. By 1910 the British alone were posting more than eight hundred million of them annually. In large cities the mail was delivered several times a day, so that it was perfectly possible to send a card in the morning suggesting a meeting in the afternoon, and to receive a reply before lunch. Photographers travelled from village to village, recording shops, weddings, floods and railway accidents, and their work now constitutes an invaluable historical archive. Collecting became a national obsession. Practically every household possessed an album, which was displayed in the living room for the entertainment of guests, and special magazines informed enthusiasts about new designs.",
+        "answers": [
+          {
+            "q": [8],
+            "s": "Practically every household possessed an album, which was displayed in the living room for the entertainment of guests, and special magazines informed enthusiasts about new designs."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The First World War brought this period to an end. Many of the finest cards had been printed in Germany, and the supply was interrupted immediately. Soldiers continued to send enormous numbers home, but in 1918 the British government, in urgent need of revenue, doubled the price of posting a card. By the time peace had been restored, the telephone was beginning to take over the function of arranging everyday matters. The postcard survived by becoming something different. It was no longer a substitute for the letter but a souvenir, sent principally by people on holiday, and its message became correspondingly predictable. In Britain it was above all associated with the seaside, and with the comic drawings of artists such as Donald McGill, whose jokes were considered so indecent that he was prosecuted in 1954."
+        "text": "The First World War brought this period to an end. Many of the finest cards had been printed in Germany, and the supply was interrupted immediately. Soldiers continued to send enormous numbers home, but in 1918 the British government, in urgent need of revenue, doubled the price of posting a card. By the time peace had been restored, the telephone was beginning to take over the function of arranging everyday matters. The postcard survived by becoming something different. It was no longer a substitute for the letter but a souvenir, sent principally by people on holiday, and its message became correspondingly predictable. In Britain it was above all associated with the seaside, and with the comic drawings of artists such as Donald McGill, whose jokes were considered so indecent that he was prosecuted in 1954.",
+        "answers": [
+          {
+            "q": [9],
+            "s": "Soldiers continued to send enormous numbers home, but in 1918 the British government, in urgent need of revenue, doubled the price of posting a card."
+          },
+          {
+            "q": [10],
+            "s": "By the time peace had been restored, the telephone was beginning to take over the function of arranging everyday matters."
+          },
+          {
+            "q": [11],
+            "s": "In Britain it was above all associated with the seaside, and with the comic drawings of artists such as Donald McGill, whose jokes were considered so indecent that he was prosecuted in 1954."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "In the second half of the twentieth century photographers competed to make the world appear as colourful as possible. The most celebrated of them was John Hinde, whose company produced views of Ireland in which the sky was invariably blue. Hinde was a perfectionist. His assistants would wait for days for suitable weather, and it is said that he carried a saw in his car, so that he could cut a flowering branch and place it in front of any object that he considered unattractive. Critics dismissed his work as artificial, but it sold in tens of millions, and it has recently been exhibited in several museums of modern art."
+        "text": "In the second half of the twentieth century photographers competed to make the world appear as colourful as possible. The most celebrated of them was John Hinde, whose company produced views of Ireland in which the sky was invariably blue. Hinde was a perfectionist. His assistants would wait for days for suitable weather, and it is said that he carried a saw in his car, so that he could cut a flowering branch and place it in front of any object that he considered unattractive. Critics dismissed his work as artificial, but it sold in tens of millions, and it has recently been exhibited in several museums of modern art.",
+        "answers": [
+          {
+            "q": [12],
+            "s": "His assistants would wait for days for suitable weather, and it is said that he carried a saw in his car, so that he could cut a flowering branch and place it in front of any object that he considered unattractive."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Sales have declined steeply since the arrival of the mobile phone, which allows a traveller to share a photograph within seconds. It would, however, be premature to announce the death of the postcard. In 2005 a Portuguese student named Paulo Magalhães, who enjoyed finding something other than bills in his letterbox, created a website through which strangers could exchange cards. Participants receive the address of somebody chosen at random, and for every card that they send, another arrives from an unexpected corner of the world. More than eighty million have been delivered in this way. The attraction is evidently not speed. A postcard demonstrates that somebody has selected it, written on it by hand and walked to the post office, and it can still be found at the back of a drawer thirty years later."
+        "text": "Sales have declined steeply since the arrival of the mobile phone, which allows a traveller to share a photograph within seconds. It would, however, be premature to announce the death of the postcard. In 2005 a Portuguese student named Paulo Magalhães, who enjoyed finding something other than bills in his letterbox, created a website through which strangers could exchange cards. Participants receive the address of somebody chosen at random, and for every card that they send, another arrives from an unexpected corner of the world. More than eighty million have been delivered in this way. The attraction is evidently not speed. A postcard demonstrates that somebody has selected it, written on it by hand and walked to the post office, and it can still be found at the back of a drawer thirty years later.",
+        "answers": [
+          {
+            "q": [13],
+            "s": "In 2005 a Portuguese student named Paulo Magalhães, who enjoyed finding something other than bills in his letterbox, created a website through which strangers could exchange cards."
+          }
+        ]
       }
     ]
   },

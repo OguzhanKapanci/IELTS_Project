@@ -19,15 +19,41 @@
       },
       {
         "label": "",
-        "text": "The story conventionally begins in 1817 with Karl Drais, a civil servant in the German city of Mannheim. His Laufmaschine, or running machine, consisted of a wooden frame mounted on two wheels of equal size, with a rudimentary saddle and a handlebar that allowed the front wheel to be steered. It had no pedals. Instead, the rider sat astride the frame and pushed against the ground with his feet, rather like a child on a modern balance bike. On its first public demonstration, Drais is said to have covered about thirteen kilometres in less than an hour, considerably faster than walking. Some historians have suggested that he was motivated by a shortage of horses, many of which had died or been slaughtered after the disastrous harvests of 1816, a year in which a volcanic eruption in Indonesia had disrupted the weather across Europe. However, there is no direct evidence that Drais himself had this in mind."
+        "text": "The story conventionally begins in 1817 with Karl Drais, a civil servant in the German city of Mannheim. His Laufmaschine, or running machine, consisted of a wooden frame mounted on two wheels of equal size, with a rudimentary saddle and a handlebar that allowed the front wheel to be steered. It had no pedals. Instead, the rider sat astride the frame and pushed against the ground with his feet, rather like a child on a modern balance bike. On its first public demonstration, Drais is said to have covered about thirteen kilometres in less than an hour, considerably faster than walking. Some historians have suggested that he was motivated by a shortage of horses, many of which had died or been slaughtered after the disastrous harvests of 1816, a year in which a volcanic eruption in Indonesia had disrupted the weather across Europe. However, there is no direct evidence that Drais himself had this in mind.",
+        "answers": [
+          {
+            "q": [1],
+            "s": "Instead, the rider sat astride the frame and pushed against the ground with his feet, rather like a child on a modern balance bike."
+          },
+          {
+            "q": [2],
+            "s": "However, there is no direct evidence that Drais himself had this in mind."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Versions of the running machine soon appeared in France and Britain, where it was known as the hobby horse or dandy horse. For a year or two it was extremely fashionable among wealthy young men in London, and specialist schools were established to instruct people in riding it. The craze disappeared almost as rapidly as it had arisen. The machines were heavy and uncomfortable, they were of little practical use on the rough roads of the time, and riders who used the pavement instead were unpopular with pedestrians. Within a few years, the hobby horse had largely become an object of ridicule. Contemporary cartoonists frequently portrayed its riders as vain and foolish."
+        "text": "Versions of the running machine soon appeared in France and Britain, where it was known as the hobby horse or dandy horse. For a year or two it was extremely fashionable among wealthy young men in London, and specialist schools were established to instruct people in riding it. The craze disappeared almost as rapidly as it had arisen. The machines were heavy and uncomfortable, they were of little practical use on the rough roads of the time, and riders who used the pavement instead were unpopular with pedestrians. Within a few years, the hobby horse had largely become an object of ridicule. Contemporary cartoonists frequently portrayed its riders as vain and foolish.",
+        "answers": [
+          {
+            "q": [3],
+            "s": "For a year or two it was extremely fashionable among wealthy young men in London, and specialist schools were established to instruct people in riding it."
+          },
+          {
+            "q": [3],
+            "s": "The craze disappeared almost as rapidly as it had arisen."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The next significant development did not come until the 1860s, when mechanics in Paris began to attach pedals and cranks directly to the front wheel of a two-wheeled machine. Exactly who was responsible remains a matter of considerable dispute, but the resulting velocipede was manufactured in substantial numbers and generated a new wave of enthusiasm. It was, however, a notoriously difficult machine to ride. Its frame was made of iron, its wheels had wooden spokes and iron tyres, and on the cobbled streets of European cities the vibration was so severe that the British nicknamed it the boneshaker."
+        "text": "The next significant development did not come until the 1860s, when mechanics in Paris began to attach pedals and cranks directly to the front wheel of a two-wheeled machine. Exactly who was responsible remains a matter of considerable dispute, but the resulting velocipede was manufactured in substantial numbers and generated a new wave of enthusiasm. It was, however, a notoriously difficult machine to ride. Its frame was made of iron, its wheels had wooden spokes and iron tyres, and on the cobbled streets of European cities the vibration was so severe that the British nicknamed it the boneshaker.",
+        "answers": [
+          {
+            "q": [5],
+            "s": "The next significant development did not come until the 1860s, when mechanics in Paris began to attach pedals and cranks directly to the front wheel of a two-wheeled machine."
+          }
+        ]
       },
       {
         "label": "",
@@ -35,11 +61,43 @@
       },
       {
         "label": "",
-        "text": "The solution to this difficulty was the so-called safety bicycle. The most influential design was the Rover, produced in 1885 by John Kemp Starley in Coventry, an English city that had become a centre of the cycle manufacturing industry. The Rover had wheels of roughly the same size, and the rider sat between them. The pedals turned a toothed wheel which drove the rear wheel by means of a chain, so that speed was no longer determined by the size of the wheels. Three years later came the final essential element: the pneumatic tyre, developed by John Boyd Dunlop, a vet working in Belfast, who was attempting to make his young son's tricycle more comfortable. Filled with air, the new tyres absorbed a considerable proportion of the shock of uneven roads and made riding far less exhausting."
+        "text": "The solution to this difficulty was the so-called safety bicycle. The most influential design was the Rover, produced in 1885 by John Kemp Starley in Coventry, an English city that had become a centre of the cycle manufacturing industry. The Rover had wheels of roughly the same size, and the rider sat between them. The pedals turned a toothed wheel which drove the rear wheel by means of a chain, so that speed was no longer determined by the size of the wheels. Three years later came the final essential element: the pneumatic tyre, developed by John Boyd Dunlop, a vet working in Belfast, who was attempting to make his young son's tricycle more comfortable. Filled with air, the new tyres absorbed a considerable proportion of the shock of uneven roads and made riding far less exhausting.",
+        "answers": [
+          {
+            "q": [7],
+            "s": "The most influential design was the Rover, produced in 1885 by John Kemp Starley in Coventry, an English city that had become a centre of the cycle manufacturing industry."
+          },
+          {
+            "q": [8],
+            "s": "The Rover had wheels of roughly the same size, and the rider sat between them."
+          },
+          {
+            "q": [9],
+            "s": "The pedals turned a toothed wheel which drove the rear wheel by means of a chain, so that speed was no longer determined by the size of the wheels."
+          },
+          {
+            "q": [10],
+            "s": "Three years later came the final essential element: the pneumatic tyre, developed by John Boyd Dunlop, a vet working in Belfast, who was attempting to make his young son's tricycle more comfortable."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The combination proved irresistible, and the 1890s saw a bicycle boom in Europe and North America. For the first time, large numbers of ordinary people possessed an inexpensive and independent means of travelling beyond their own neighbourhood. The bicycle was especially significant for women, many of whom adopted loose trousers known as bloomers in order to ride more easily, a change in dress that was passionately debated at the time. Cyclists also campaigned vigorously for better road surfaces, and their efforts prepared the way for the motorists who followed soon afterwards. Indeed, many of the skills and businesses of the early motor and aircraft industries originated in cycling: the Wright brothers, for example, ran a bicycle shop before they constructed their first aeroplane."
+        "text": "The combination proved irresistible, and the 1890s saw a bicycle boom in Europe and North America. For the first time, large numbers of ordinary people possessed an inexpensive and independent means of travelling beyond their own neighbourhood. The bicycle was especially significant for women, many of whom adopted loose trousers known as bloomers in order to ride more easily, a change in dress that was passionately debated at the time. Cyclists also campaigned vigorously for better road surfaces, and their efforts prepared the way for the motorists who followed soon afterwards. Indeed, many of the skills and businesses of the early motor and aircraft industries originated in cycling: the Wright brothers, for example, ran a bicycle shop before they constructed their first aeroplane.",
+        "answers": [
+          {
+            "q": [11],
+            "s": "The bicycle was especially significant for women, many of whom adopted loose trousers known as bloomers in order to ride more easily, a change in dress that was passionately debated at the time."
+          },
+          {
+            "q": [12],
+            "s": "Cyclists also campaigned vigorously for better road surfaces, and their efforts prepared the way for the motorists who followed soon afterwards."
+          },
+          {
+            "q": [13],
+            "s": "Indeed, many of the skills and businesses of the early motor and aircraft industries originated in cycling: the Wright brothers, for example, ran a bicycle shop before they constructed their first aeroplane."
+          }
+        ]
       }
     ]
   },

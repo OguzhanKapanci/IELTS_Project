@@ -15,31 +15,97 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "For most of the past century, governments have judged their own success largely by a single number: gross domestic product, or GDP, the total value of the goods and services produced in a country over a year. When GDP rises, politicians claim the credit; when it falls, they are blamed. Yet the economist who did more than anyone to develop the measure, Simon Kuznets, warned the United States Congress in 1934 that the welfare of a nation could scarcely be inferred from a measurement of national income. In recent decades, a growing number of economists, psychologists and political leaders have taken up his warning and asked whether countries should be trying to measure something quite different: how satisfied their citizens are with their lives."
+        "text": "For most of the past century, governments have judged their own success largely by a single number: gross domestic product, or GDP, the total value of the goods and services produced in a country over a year. When GDP rises, politicians claim the credit; when it falls, they are blamed. Yet the economist who did more than anyone to develop the measure, Simon Kuznets, warned the United States Congress in 1934 that the welfare of a nation could scarcely be inferred from a measurement of national income. In recent decades, a growing number of economists, psychologists and political leaders have taken up his warning and asked whether countries should be trying to measure something quite different: how satisfied their citizens are with their lives.",
+        "answers": [
+          {
+            "q": [37],
+            "s": "Yet the economist who did more than anyone to develop the measure, Simon Kuznets, warned the United States Congress in 1934 that the welfare of a nation could scarcely be inferred from a measurement of national income."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The criticisms of GDP are familiar. It counts activities that most people would regard as harmful, such as the cleaning up of an oil spill or the treatment of illnesses caused by pollution, as additions to national wealth. It ignores work that is not paid for, including the care of children and elderly relatives, which is still carried out mainly by women. It says nothing about how income is distributed, so that a country in which the richest tenth of the population takes most of the gains can appear just as successful as one in which they are widely shared. And it takes no account of the depletion of natural resources, so that a nation can increase its GDP in the short term by cutting down its forests."
+        "text": "The criticisms of GDP are familiar. It counts activities that most people would regard as harmful, such as the cleaning up of an oil spill or the treatment of illnesses caused by pollution, as additions to national wealth. It ignores work that is not paid for, including the care of children and elderly relatives, which is still carried out mainly by women. It says nothing about how income is distributed, so that a country in which the richest tenth of the population takes most of the gains can appear just as successful as one in which they are widely shared. And it takes no account of the depletion of natural resources, so that a nation can increase its GDP in the short term by cutting down its forests.",
+        "answers": [
+          {
+            "q": [38],
+            "s": "It counts activities that most people would regard as harmful, such as the cleaning up of an oil spill or the treatment of illnesses caused by pollution, as additions to national wealth."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "An influential challenge to the assumption that economic growth brings greater happiness came from the economist Richard Easterlin in the 1970s. Within a single country at a given moment, he found, richer people did tend to report higher levels of happiness than poorer ones. But over time, as whole countries became richer, average happiness did not seem to rise. Easterlin suggested that people judge their own situation largely by comparing it with that of others around them, so that when everyone's income increases, nobody feels much better off. This finding, which became known as the Easterlin paradox, has been fiercely debated ever since. Later studies using larger sets of data, notably those of Betsey Stevenson and Justin Wolfers, have argued that richer countries are in fact happier on average, and that the link between income and satisfaction does not disappear as countries develop."
+        "text": "An influential challenge to the assumption that economic growth brings greater happiness came from the economist Richard Easterlin in the 1970s. Within a single country at a given moment, he found, richer people did tend to report higher levels of happiness than poorer ones. But over time, as whole countries became richer, average happiness did not seem to rise. Easterlin suggested that people judge their own situation largely by comparing it with that of others around them, so that when everyone's income increases, nobody feels much better off. This finding, which became known as the Easterlin paradox, has been fiercely debated ever since. Later studies using larger sets of data, notably those of Betsey Stevenson and Justin Wolfers, have argued that richer countries are in fact happier on average, and that the link between income and satisfaction does not disappear as countries develop.",
+        "answers": [
+          {
+            "q": [39],
+            "s": "Easterlin suggested that people judge their own situation largely by comparing it with that of others around them, so that when everyone's income increases, nobody feels much better off."
+          },
+          {
+            "q": [32],
+            "s": "Later studies using larger sets of data, notably those of Betsey Stevenson and Justin Wolfers, have argued that richer countries are in fact happier on average, and that the link between income and satisfaction does not disappear as countries develop."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Whatever the precise relationship, there has been a steady increase in official interest in measuring wellbeing directly. The small Himalayan kingdom of Bhutan declared as early as the 1970s that gross national happiness was more important than gross national product, and it later developed a detailed index covering areas such as health, education, culture and the environment. In 2010 the British government asked its national statistics office to begin collecting information on personal wellbeing, and similar surveys are now carried out in many countries. New Zealand went further in 2019, introducing what it called a wellbeing budget, in which spending decisions were supposed to be guided by their expected effect on people's lives rather than on economic growth alone."
+        "text": "Whatever the precise relationship, there has been a steady increase in official interest in measuring wellbeing directly. The small Himalayan kingdom of Bhutan declared as early as the 1970s that gross national happiness was more important than gross national product, and it later developed a detailed index covering areas such as health, education, culture and the environment. In 2010 the British government asked its national statistics office to begin collecting information on personal wellbeing, and similar surveys are now carried out in many countries. New Zealand went further in 2019, introducing what it called a wellbeing budget, in which spending decisions were supposed to be guided by their expected effect on people's lives rather than on economic growth alone.",
+        "answers": [
+          {
+            "q": [33],
+            "s": "The small Himalayan kingdom of Bhutan declared as early as the 1970s that gross national happiness was more important than gross national product, and it later developed a detailed index covering areas such as health, education, culture and the environment."
+          },
+          {
+            "q": [40],
+            "s": "New Zealand went further in 2019, introducing what it called a wellbeing budget, in which spending decisions were supposed to be guided by their expected effect on people's lives rather than on economic growth alone."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Measuring happiness, however, raises difficult questions. Most surveys rely on asking people to rate their satisfaction with life on a scale from nought to ten, and critics argue that such answers are unreliable. They can be influenced by the weather on the day of the survey, by the order in which questions are asked and by cultural attitudes towards expressing emotion. People in some countries may be reluctant to describe themselves as very happy, while in others it is considered impolite to complain. Supporters of these measures reply that, although individual answers may vary, the averages for large groups are remarkably stable and are closely linked to things that can be measured objectively, such as health, employment and the strength of people's social relationships."
+        "text": "Measuring happiness, however, raises difficult questions. Most surveys rely on asking people to rate their satisfaction with life on a scale from nought to ten, and critics argue that such answers are unreliable. They can be influenced by the weather on the day of the survey, by the order in which questions are asked and by cultural attitudes towards expressing emotion. People in some countries may be reluctant to describe themselves as very happy, while in others it is considered impolite to complain. Supporters of these measures reply that, although individual answers may vary, the averages for large groups are remarkably stable and are closely linked to things that can be measured objectively, such as health, employment and the strength of people's social relationships.",
+        "answers": [
+          {
+            "q": [34],
+            "s": "They can be influenced by the weather on the day of the survey, by the order in which questions are asked and by cultural attitudes towards expressing emotion."
+          },
+          {
+            "q": [35],
+            "s": "Supporters of these measures reply that, although individual answers may vary, the averages for large groups are remarkably stable and are closely linked to things that can be measured objectively, such as health, employment and the strength of people's social relationships."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "In my view, the case for abandoning GDP is weaker than its critics suggest, but the case for supplementing it is very strong. Economic growth remains essential for many of the things that make lives better, from hospitals to pensions, and in poorer countries it is still the most reliable route out of hardship. What GDP cannot do is tell governments whether growth is actually improving the lives of the people it is meant to serve. Surveys of wellbeing, for all their imperfections, can draw attention to problems that economic figures conceal, such as loneliness among the elderly or rising anxiety among the young. A government that pays attention to both is likely to make better decisions than one that watches only the rate of growth."
+        "text": "In my view, the case for abandoning GDP is weaker than its critics suggest, but the case for supplementing it is very strong. Economic growth remains essential for many of the things that make lives better, from hospitals to pensions, and in poorer countries it is still the most reliable route out of hardship. What GDP cannot do is tell governments whether growth is actually improving the lives of the people it is meant to serve. Surveys of wellbeing, for all their imperfections, can draw attention to problems that economic figures conceal, such as loneliness among the elderly or rising anxiety among the young. A government that pays attention to both is likely to make better decisions than one that watches only the rate of growth.",
+        "answers": [
+          {
+            "q": [27],
+            "s": "In my view, the case for abandoning GDP is weaker than its critics suggest, but the case for supplementing it is very strong."
+          },
+          {
+            "q": [28],
+            "s": "Economic growth remains essential for many of the things that make lives better, from hospitals to pensions, and in poorer countries it is still the most reliable route out of hardship."
+          },
+          {
+            "q": [29],
+            "s": "Surveys of wellbeing, for all their imperfections, can draw attention to problems that economic figures conceal, such as loneliness among the elderly or rising anxiety among the young."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The danger lies in treating any single measure, whether of income or of happiness, as the sole test of a country's success. Once a number becomes a target, there is always a temptation to improve the number rather than the reality it is supposed to describe. A government that promised to raise national happiness scores might be tempted to influence how the questions are asked, just as governments have sometimes been accused of presenting economic figures in a misleadingly favourable light. The most useful approach is probably a range of indicators, published openly and examined critically, which together give a fuller picture than any one of them could provide alone."
+        "text": "The danger lies in treating any single measure, whether of income or of happiness, as the sole test of a country's success. Once a number becomes a target, there is always a temptation to improve the number rather than the reality it is supposed to describe. A government that promised to raise national happiness scores might be tempted to influence how the questions are asked, just as governments have sometimes been accused of presenting economic figures in a misleadingly favourable light. The most useful approach is probably a range of indicators, published openly and examined critically, which together give a fuller picture than any one of them could provide alone.",
+        "answers": [
+          {
+            "q": [31],
+            "s": "A government that promised to raise national happiness scores might be tempted to influence how the questions are asked, just as governments have sometimes been accused of presenting economic figures in a misleadingly favourable light."
+          },
+          {
+            "q": [36],
+            "s": "The most useful approach is probably a range of indicators, published openly and examined critically, which together give a fuller picture than any one of them could provide alone."
+          }
+        ]
       }
     ]
   },

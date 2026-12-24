@@ -15,27 +15,83 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "For thousands of years, producing fire was a laborious business. Most households kept a tinderbox containing a piece of steel, a flint and some scraps of charred cloth, and lighting a candle on a damp morning could require several minutes of patient effort. Many families therefore preferred never to let the fire go out, and a neighbour whose hearth had gone cold might be seen carrying home a shovelful of glowing coals. Eighteenth-century chemists discovered numerous substances that burst into flame spectacularly, but the devices based on them were expensive, unreliable and frequently more dangerous than the darkness they were intended to banish."
+        "text": "For thousands of years, producing fire was a laborious business. Most households kept a tinderbox containing a piece of steel, a flint and some scraps of charred cloth, and lighting a candle on a damp morning could require several minutes of patient effort. Many families therefore preferred never to let the fire go out, and a neighbour whose hearth had gone cold might be seen carrying home a shovelful of glowing coals. Eighteenth-century chemists discovered numerous substances that burst into flame spectacularly, but the devices based on them were expensive, unreliable and frequently more dangerous than the darkness they were intended to banish.",
+        "answers": [
+          {
+            "q": [1],
+            "s": "Most households kept a tinderbox containing a piece of steel, a flint and some scraps of charred cloth, and lighting a candle on a damp morning could require several minutes of patient effort."
+          },
+          {
+            "q": [2],
+            "s": "Many families therefore preferred never to let the fire go out, and a neighbour whose hearth had gone cold might be seen carrying home a shovelful of glowing coals."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The breakthrough was accidental. In 1826 John Walker, a pharmacist in the English town of Stockton-on-Tees, was stirring a mixture of chemicals when he noticed that a lump had dried on the end of his stick. Attempting to remove it, he scraped the stick across the stone floor, and it immediately caught fire. Walker recognised the commercial possibilities, and the following year he began selling small wooden splints coated with the mixture, together with a folded piece of sandpaper through which they had to be pulled. Friends, reportedly including the scientist Michael Faraday, encouraged him to patent the invention. Walker declined, apparently considering it too trivial, and within a few years a London manufacturer was selling an almost identical product under the name of 'Lucifers'."
+        "text": "The breakthrough was accidental. In 1826 John Walker, a pharmacist in the English town of Stockton-on-Tees, was stirring a mixture of chemicals when he noticed that a lump had dried on the end of his stick. Attempting to remove it, he scraped the stick across the stone floor, and it immediately caught fire. Walker recognised the commercial possibilities, and the following year he began selling small wooden splints coated with the mixture, together with a folded piece of sandpaper through which they had to be pulled. Friends, reportedly including the scientist Michael Faraday, encouraged him to patent the invention. Walker declined, apparently considering it too trivial, and within a few years a London manufacturer was selling an almost identical product under the name of 'Lucifers'.",
+        "answers": [
+          {
+            "q": [3],
+            "s": "Attempting to remove it, he scraped the stick across the stone floor, and it immediately caught fire."
+          },
+          {
+            "q": [4],
+            "s": "Walker recognised the commercial possibilities, and the following year he began selling small wooden splints coated with the mixture, together with a folded piece of sandpaper through which they had to be pulled."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "These early matches had serious disadvantages. They were difficult to ignite, gave off an extremely unpleasant smell, and occasionally dropped burning fragments on to carpets and clothing. Some shopkeepers considered them so hazardous that they refused to keep them on the premises overnight. In the 1830s manufacturers discovered that adding white phosphorus made matches considerably easier to light. Unfortunately, it made them rather too easy. The new matches could be struck on any rough surface, including a wall or the sole of a boot, but they also ignited when they were stepped on, exposed to strong sunlight or simply shaken together in a pocket. White phosphorus was also poisonous, and a single packet contained enough of the substance to kill a person."
+        "text": "These early matches had serious disadvantages. They were difficult to ignite, gave off an extremely unpleasant smell, and occasionally dropped burning fragments on to carpets and clothing. Some shopkeepers considered them so hazardous that they refused to keep them on the premises overnight. In the 1830s manufacturers discovered that adding white phosphorus made matches considerably easier to light. Unfortunately, it made them rather too easy. The new matches could be struck on any rough surface, including a wall or the sole of a boot, but they also ignited when they were stepped on, exposed to strong sunlight or simply shaken together in a pocket. White phosphorus was also poisonous, and a single packet contained enough of the substance to kill a person.",
+        "answers": [
+          {
+            "q": [5],
+            "s": "They were difficult to ignite, gave off an extremely unpleasant smell, and occasionally dropped burning fragments on to carpets and clothing."
+          },
+          {
+            "q": [6],
+            "s": "The new matches could be struck on any rough surface, including a wall or the sole of a boot, but they also ignited when they were stepped on, exposed to strong sunlight or simply shaken together in a pocket."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The people who suffered most were those who produced them. Match-making was among the worst-paid occupations of the nineteenth century, and it was performed predominantly by women and children, many of whom ate their meals in the same rooms in which the chemicals were mixed. Prolonged exposure to phosphorus fumes caused a painful and disfiguring disease that destroyed the bones of the jaw. Employers were well aware of the condition, but generally responded by dismissing anyone who complained of toothache. In 1888 the journalist Annie Besant published an article exposing conditions at the Bryant and May factory in London. When the company attempted to force its employees to sign a statement denying the allegations, approximately 1,400 of them walked out. They had no savings and little experience of organised protest, yet within three weeks the management had agreed to nearly all their demands, including the provision of a separate room for meals."
+        "text": "The people who suffered most were those who produced them. Match-making was among the worst-paid occupations of the nineteenth century, and it was performed predominantly by women and children, many of whom ate their meals in the same rooms in which the chemicals were mixed. Prolonged exposure to phosphorus fumes caused a painful and disfiguring disease that destroyed the bones of the jaw. Employers were well aware of the condition, but generally responded by dismissing anyone who complained of toothache. In 1888 the journalist Annie Besant published an article exposing conditions at the Bryant and May factory in London. When the company attempted to force its employees to sign a statement denying the allegations, approximately 1,400 of them walked out. They had no savings and little experience of organised protest, yet within three weeks the management had agreed to nearly all their demands, including the provision of a separate room for meals.",
+        "answers": [
+          {
+            "q": [7],
+            "s": "Match-making was among the worst-paid occupations of the nineteenth century, and it was performed predominantly by women and children, many of whom ate their meals in the same rooms in which the chemicals were mixed."
+          },
+          {
+            "q": [8],
+            "s": "Employers were well aware of the condition, but generally responded by dismissing anyone who complained of toothache."
+          },
+          {
+            "q": [10],
+            "s": "They had no savings and little experience of organised protest, yet within three weeks the management had agreed to nearly all their demands, including the provision of a separate room for meals."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "A safer alternative had, in fact, existed for decades. A different form of the element, red phosphorus, is neither poisonous nor liable to ignite spontaneously. In 1844 the Swedish chemist Gustaf Erik Pasch had the ingenious idea of separating the ingredients, putting some of them on the head of the match and the phosphorus on the side of the box, so that a flame could be produced only when the two came into contact. His version was too expensive to be successful, but the brothers Johan and Carl Lundstrom improved the manufacturing process, and their safety matches won a medal at the Paris exhibition of 1855. Sweden, which possessed abundant supplies of cheap aspen wood, subsequently dominated the international market for nearly a century."
+        "text": "A safer alternative had, in fact, existed for decades. A different form of the element, red phosphorus, is neither poisonous nor liable to ignite spontaneously. In 1844 the Swedish chemist Gustaf Erik Pasch had the ingenious idea of separating the ingredients, putting some of them on the head of the match and the phosphorus on the side of the box, so that a flame could be produced only when the two came into contact. His version was too expensive to be successful, but the brothers Johan and Carl Lundstrom improved the manufacturing process, and their safety matches won a medal at the Paris exhibition of 1855. Sweden, which possessed abundant supplies of cheap aspen wood, subsequently dominated the international market for nearly a century.",
+        "answers": [
+          {
+            "q": [11],
+            "s": "His version was too expensive to be successful, but the brothers Johan and Carl Lundstrom improved the manufacturing process, and their safety matches won a medal at the Paris exhibition of 1855."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Consumers, however, were reluctant to abandon the older type, which was cheaper and could be struck anywhere. It was governments, rather than customers, that finally brought its manufacture to an end. Finland prohibited white phosphorus matches in 1872, Denmark followed two years later, and an international agreement signed at Berne in 1906 committed several European nations to doing the same. The United States preferred to impose a tax so heavy that production was no longer profitable. By that time the Diamond Match Company had obtained the American rights to a harmless substitute, and in 1911, following an appeal by President Taft, it surrendered its patent so that competitors could use the material as well."
+        "text": "Consumers, however, were reluctant to abandon the older type, which was cheaper and could be struck anywhere. It was governments, rather than customers, that finally brought its manufacture to an end. Finland prohibited white phosphorus matches in 1872, Denmark followed two years later, and an international agreement signed at Berne in 1906 committed several European nations to doing the same. The United States preferred to impose a tax so heavy that production was no longer profitable. By that time the Diamond Match Company had obtained the American rights to a harmless substitute, and in 1911, following an appeal by President Taft, it surrendered its patent so that competitors could use the material as well.",
+        "answers": [
+          {
+            "q": [13],
+            "s": "By that time the Diamond Match Company had obtained the American rights to a harmless substitute, and in 1911, following an appeal by President Taft, it surrendered its patent so that competitors could use the material as well."
+          }
+        ]
       },
       {
         "label": "",

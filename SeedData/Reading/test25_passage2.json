@@ -15,27 +15,85 @@
     "paragraphs": [
       {
         "label": "A",
-        "text": "A gecko can run up a pane of polished glass at a metre per second, stop instantly, and hang from the ceiling by a single toe. The extraordinary ability of these small lizards to defy gravity attracted comment as long ago as the fourth century BC, when Aristotle remarked that they could run up and down a tree in any direction, even with the head downwards. The largest species weigh more than three hundred grams, which makes the performance still more impressive. Yet a satisfactory explanation remained out of reach until remarkably recently. For most of the intervening period, those who considered the matter at all assumed that geckos must employ one of the methods familiar from everyday life."
+        "text": "A gecko can run up a pane of polished glass at a metre per second, stop instantly, and hang from the ceiling by a single toe. The extraordinary ability of these small lizards to defy gravity attracted comment as long ago as the fourth century BC, when Aristotle remarked that they could run up and down a tree in any direction, even with the head downwards. The largest species weigh more than three hundred grams, which makes the performance still more impressive. Yet a satisfactory explanation remained out of reach until remarkably recently. For most of the intervening period, those who considered the matter at all assumed that geckos must employ one of the methods familiar from everyday life.",
+        "answers": [
+          {
+            "q": [14]
+          }
+        ]
       },
       {
         "label": "B",
-        "text": "The obvious candidates were systematically eliminated one after another. Geckos have no glands on their feet that could produce glue, and they leave no sticky footprints. Suction, the principle on which a rubber hook is attached to a bathroom wall, was discounted when laboratory experiments demonstrated that a gecko's foot continues to hold in a vacuum. Nor do the animals simply grip tiny irregularities in the surface, since they are perfectly comfortable on materials that appear completely smooth even when they are examined at a microscopic scale. In the 1960s a German scientist, Uwe Hiller, observed that geckos clung more effectively to some materials than to others, and that the difference depended on the properties of the surface rather than on its roughness. This suggested that the force involved must operate between individual molecules, but he had no means of proving it."
+        "text": "The obvious candidates were systematically eliminated one after another. Geckos have no glands on their feet that could produce glue, and they leave no sticky footprints. Suction, the principle on which a rubber hook is attached to a bathroom wall, was discounted when laboratory experiments demonstrated that a gecko's foot continues to hold in a vacuum. Nor do the animals simply grip tiny irregularities in the surface, since they are perfectly comfortable on materials that appear completely smooth even when they are examined at a microscopic scale. In the 1960s a German scientist, Uwe Hiller, observed that geckos clung more effectively to some materials than to others, and that the difference depended on the properties of the surface rather than on its roughness. This suggested that the force involved must operate between individual molecules, but he had no means of proving it.",
+        "answers": [
+          {
+            "q": [15]
+          },
+          {
+            "q": [20],
+            "s": "In the 1960s a German scientist, Uwe Hiller, observed that geckos clung more effectively to some materials than to others, and that the difference depended on the properties of the surface rather than on its roughness."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "Increasingly sophisticated microscopes revealed what the unaided eye could not. The pads on a gecko's toes are covered with millions of extremely fine hairs called setae, each of them approximately a tenth of a millimetre long. Every one of these hairs divides at its tip into hundreds of branches, and each branch terminates in a flat structure so minute that it can be seen only with an electron microscope. In 2000 a team led by the American biologists Kellar Autumn and Robert Full succeeded in measuring the force exerted by a single hair. It was astonishingly strong. If all the hairs on a gecko's feet were employed at the same moment, they could in theory support the weight of two adult humans. Two years later the same researchers demonstrated that the attraction is caused by van der Waals forces, the extremely weak attraction that exists between any two molecules when they are almost touching. A single contact is negligible, but a gecko makes billions of them."
+        "text": "Increasingly sophisticated microscopes revealed what the unaided eye could not. The pads on a gecko's toes are covered with millions of extremely fine hairs called setae, each of them approximately a tenth of a millimetre long. Every one of these hairs divides at its tip into hundreds of branches, and each branch terminates in a flat structure so minute that it can be seen only with an electron microscope. In 2000 a team led by the American biologists Kellar Autumn and Robert Full succeeded in measuring the force exerted by a single hair. It was astonishingly strong. If all the hairs on a gecko's feet were employed at the same moment, they could in theory support the weight of two adult humans. Two years later the same researchers demonstrated that the attraction is caused by van der Waals forces, the extremely weak attraction that exists between any two molecules when they are almost touching. A single contact is negligible, but a gecko makes billions of them.",
+        "answers": [
+          {
+            "q": [16]
+          },
+          {
+            "q": [21],
+            "s": "Two years later the same researchers demonstrated that the attraction is caused by van der Waals forces, the extremely weak attraction that exists between any two molecules when they are almost touching."
+          },
+          {
+            "q": [21],
+            "s": "A single contact is negligible, but a gecko makes billions of them."
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "This raises an intriguing question. If the grip is so powerful, how does the animal ever lift its feet? The answer lies in the angle of the hairs. They adhere only when they are pressed against a surface and pulled slightly backwards. When the angle between hair and surface increases beyond about thirty degrees, the contact is broken without any effort. A gecko therefore peels its toes away from the tip, in much the same way as a person removes a strip of adhesive tape, and it can do so fifteen times a second. The arrangement has another remarkable characteristic, which is that it cleans itself without any assistance from the animal. Particles of dirt are attracted more strongly to the wall than to the hairs, so that after a few steps on a clean surface, dusty feet have recovered most of their grip."
+        "text": "This raises an intriguing question. If the grip is so powerful, how does the animal ever lift its feet? The answer lies in the angle of the hairs. They adhere only when they are pressed against a surface and pulled slightly backwards. When the angle between hair and surface increases beyond about thirty degrees, the contact is broken without any effort. A gecko therefore peels its toes away from the tip, in much the same way as a person removes a strip of adhesive tape, and it can do so fifteen times a second. The arrangement has another remarkable characteristic, which is that it cleans itself without any assistance from the animal. Particles of dirt are attracted more strongly to the wall than to the hairs, so that after a few steps on a clean surface, dusty feet have recovered most of their grip.",
+        "answers": [
+          {
+            "q": [17]
+          },
+          {
+            "q": [22],
+            "s": "Particles of dirt are attracted more strongly to the wall than to the hairs, so that after a few steps on a clean surface, dusty feet have recovered most of their grip."
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "Engineers immediately recognised the commercial possibilities. Ordinary adhesives lose their strength after being used once or twice, leave marks behind, and frequently fail in extreme temperatures. A material that imitated the gecko's foot would suffer from none of these drawbacks. The first artificial versions, produced in 2003, functioned impressively in the laboratory, but the hairs quickly became tangled and the material was practically useless after a few applications. Subsequent experimental designs replaced the hairs with microscopic wedges made of silicone rubber. In 2014 a team at Stanford University used pads of this type to enable a man weighing seventy kilograms to climb a vertical glass wall, and robots equipped with similar pads have been tested aboard the International Space Station, where they might one day be used to collect the thousands of pieces of debris that orbit the Earth."
+        "text": "Engineers immediately recognised the commercial possibilities. Ordinary adhesives lose their strength after being used once or twice, leave marks behind, and frequently fail in extreme temperatures. A material that imitated the gecko's foot would suffer from none of these drawbacks. The first artificial versions, produced in 2003, functioned impressively in the laboratory, but the hairs quickly became tangled and the material was practically useless after a few applications. Subsequent experimental designs replaced the hairs with microscopic wedges made of silicone rubber. In 2014 a team at Stanford University used pads of this type to enable a man weighing seventy kilograms to climb a vertical glass wall, and robots equipped with similar pads have been tested aboard the International Space Station, where they might one day be used to collect the thousands of pieces of debris that orbit the Earth.",
+        "answers": [
+          {
+            "q": [18]
+          },
+          {
+            "q": [23],
+            "s": "The first artificial versions, produced in 2003, functioned impressively in the laboratory, but the hairs quickly became tangled and the material was practically useless after a few applications."
+          },
+          {
+            "q": [24],
+            "s": "Subsequent experimental designs replaced the hairs with microscopic wedges made of silicone rubber."
+          },
+          {
+            "q": [25, 26],
+            "s": "In 2014 a team at Stanford University used pads of this type to enable a man weighing seventy kilograms to climb a vertical glass wall, and robots equipped with similar pads have been tested aboard the International Space Station, where they might one day be used to collect the thousands of pieces of debris that orbit the Earth."
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "Nature, however, retains some advantages. Artificial versions generally perform satisfactorily on glass but disappointingly on rough or dirty surfaces, whereas a gecko moves from a leaf to a rock to a painted wall without the slightest hesitation. Biologists have also discovered that the living animal is more complicated than the early experiments implied. It can adjust its grip from one moment to the next, and it has difficulty with certain materials, notably the non-stick coating used on frying pans, unless they are wet. Water, which might be expected to aggravate the difficulty, actually improves its performance on that particular surface. After more than two thousand years of observation, it appears, the gecko has not yet surrendered all of its secrets."
+        "text": "Nature, however, retains some advantages. Artificial versions generally perform satisfactorily on glass but disappointingly on rough or dirty surfaces, whereas a gecko moves from a leaf to a rock to a painted wall without the slightest hesitation. Biologists have also discovered that the living animal is more complicated than the early experiments implied. It can adjust its grip from one moment to the next, and it has difficulty with certain materials, notably the non-stick coating used on frying pans, unless they are wet. Water, which might be expected to aggravate the difficulty, actually improves its performance on that particular surface. After more than two thousand years of observation, it appears, the gecko has not yet surrendered all of its secrets.",
+        "answers": [
+          {
+            "q": [19]
+          }
+        ]
       }
     ]
   },

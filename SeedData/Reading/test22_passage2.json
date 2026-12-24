@@ -15,27 +15,91 @@
     "paragraphs": [
       {
         "label": "A",
-        "text": "Roads kill animals on a scale that few drivers appreciate. According to one estimate, about a million vertebrates die on American roads every day, and the collisions are dangerous for people too, causing some two hundred human deaths each year in the United States alone. Yet the casualties that can be counted represent only part of the damage. Many species are so disturbed by traffic that they refuse to approach a busy highway at all. Small creatures such as frogs and salamanders are particularly vulnerable, since entire populations may attempt to cross a road on a single wet night in spring. For more nervous species a road functions as a wall, dividing a population that was once continuous into isolated fragments. Cut off from potential mates, such groups gradually lose their genetic diversity, and over several generations they become increasingly vulnerable to disease."
+        "text": "Roads kill animals on a scale that few drivers appreciate. According to one estimate, about a million vertebrates die on American roads every day, and the collisions are dangerous for people too, causing some two hundred human deaths each year in the United States alone. Yet the casualties that can be counted represent only part of the damage. Many species are so disturbed by traffic that they refuse to approach a busy highway at all. Small creatures such as frogs and salamanders are particularly vulnerable, since entire populations may attempt to cross a road on a single wet night in spring. For more nervous species a road functions as a wall, dividing a population that was once continuous into isolated fragments. Cut off from potential mates, such groups gradually lose their genetic diversity, and over several generations they become increasingly vulnerable to disease.",
+        "answers": [
+          {
+            "q": [17],
+            "s": "For more nervous species a road functions as a wall, dividing a population that was once continuous into isolated fragments."
+          },
+          {
+            "q": [17],
+            "s": "Cut off from potential mates, such groups gradually lose their genetic diversity, and over several generations they become increasingly vulnerable to disease."
+          }
+        ]
       },
       {
         "label": "B",
-        "text": "The most ambitious response has been to build crossings for the exclusive use of wildlife. Some of the earliest were constructed in France in the 1950s, at the request of hunters who wanted deer to move freely between forests. The Netherlands subsequently adopted the idea with enthusiasm and now has hundreds of structures, ranging from small tunnels for badgers to a landscaped bridge near the town of Hilversum that extends for eight hundred metres, spanning a railway line, a road and a sports complex. Elsewhere engineers have produced solutions as varied as the animals themselves. On Christmas Island, in the Indian Ocean, a steep metal bridge carries red crabs over the road during their annual migration, while in Australia ropes are suspended above highways for possums and other species that rarely descend from the trees."
+        "text": "The most ambitious response has been to build crossings for the exclusive use of wildlife. Some of the earliest were constructed in France in the 1950s, at the request of hunters who wanted deer to move freely between forests. The Netherlands subsequently adopted the idea with enthusiasm and now has hundreds of structures, ranging from small tunnels for badgers to a landscaped bridge near the town of Hilversum that extends for eight hundred metres, spanning a railway line, a road and a sports complex. Elsewhere engineers have produced solutions as varied as the animals themselves. On Christmas Island, in the Indian Ocean, a steep metal bridge carries red crabs over the road during their annual migration, while in Australia ropes are suspended above highways for possums and other species that rarely descend from the trees.",
+        "answers": [
+          {
+            "q": [18],
+            "s": "On Christmas Island, in the Indian Ocean, a steep metal bridge carries red crabs over the road during their annual migration, while in Australia ropes are suspended above highways for possums and other species that rarely descend from the trees."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "The most thoroughly studied examples are in Banff National Park, in the Canadian Rockies, where the country's principal highway cuts through a valley used by bears, wolves and elk. When the road was widened towards the end of the twentieth century, fences were installed on either side, together with a series of underpasses and two bridges covered with vegetation. Critics ridiculed the project as a waste of public money, predicting that no animal would ever learn to use it. The ecologist Tony Clevenger, who monitored the structures for well over a decade, proved them mistaken. Beds of smooth sand recorded the footprints of everything that passed, and were later supplemented by cameras; more than a hundred and fifty thousand crossings were eventually documented. Collisions involving wildlife declined by approximately eighty per cent."
+        "text": "The most thoroughly studied examples are in Banff National Park, in the Canadian Rockies, where the country's principal highway cuts through a valley used by bears, wolves and elk. When the road was widened towards the end of the twentieth century, fences were installed on either side, together with a series of underpasses and two bridges covered with vegetation. Critics ridiculed the project as a waste of public money, predicting that no animal would ever learn to use it. The ecologist Tony Clevenger, who monitored the structures for well over a decade, proved them mistaken. Beds of smooth sand recorded the footprints of everything that passed, and were later supplemented by cameras; more than a hundred and fifty thousand crossings were eventually documented. Collisions involving wildlife declined by approximately eighty per cent.",
+        "answers": [
+          {
+            "q": [14],
+            "s": "Critics ridiculed the project as a waste of public money, predicting that no animal would ever learn to use it."
+          },
+          {
+            "q": [14],
+            "s": "The ecologist Tony Clevenger, who monitored the structures for well over a decade, proved them mistaken."
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "What Clevenger's long investigation also revealed was that animals differ considerably in their preferences. Grizzly bears, wolves and elk favoured broad, open bridges with an unobstructed view, whereas black bears and cougars were more comfortable in narrow, dark underpasses. The distinction had practical implications, because an engineer who provided only one type of structure would inevitably exclude some of the animals that the project was intended to protect. Moreover, acceptance takes time. Some of the more cautious species required up to five years before they used the crossings regularly, as mothers gradually introduced their young to the route. Had researchers packed up their equipment after a single season, as frequently happens in studies of this type, they would have concluded that several of the structures were failures."
+        "text": "What Clevenger's long investigation also revealed was that animals differ considerably in their preferences. Grizzly bears, wolves and elk favoured broad, open bridges with an unobstructed view, whereas black bears and cougars were more comfortable in narrow, dark underpasses. The distinction had practical implications, because an engineer who provided only one type of structure would inevitably exclude some of the animals that the project was intended to protect. Moreover, acceptance takes time. Some of the more cautious species required up to five years before they used the crossings regularly, as mothers gradually introduced their young to the route. Had researchers packed up their equipment after a single season, as frequently happens in studies of this type, they would have concluded that several of the structures were failures.",
+        "answers": [
+          {
+            "q": [19, 20],
+            "s": "Some of the more cautious species required up to five years before they used the crossings regularly, as mothers gradually introduced their young to the route."
+          },
+          {
+            "q": [16],
+            "s": "Had researchers packed up their equipment after a single season, as frequently happens in studies of this type, they would have concluded that several of the structures were failures."
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "Location and design matter enormously. A crossing is of little use if it leads animals towards a housing estate, so planners must first establish where they naturally travel, using tracking collars, records of previous accidents and the knowledge of local residents. Fencing is equally essential. Research has indicated that crossings without fences do remarkably little to reduce the number of collisions, because most animals will simply take the shortest path. Even the points where a fence ends require careful consideration, because animals may wander around them and become trapped on the road. Bridges must also be covered with sufficient soil to support native plants, and screened by banks of earth that reduce the noise and glare of passing traffic. Human visitors should be excluded wherever possible, since even occasional walkers leave a scent that discourages nervous animals."
+        "text": "Location and design matter enormously. A crossing is of little use if it leads animals towards a housing estate, so planners must first establish where they naturally travel, using tracking collars, records of previous accidents and the knowledge of local residents. Fencing is equally essential. Research has indicated that crossings without fences do remarkably little to reduce the number of collisions, because most animals will simply take the shortest path. Even the points where a fence ends require careful consideration, because animals may wander around them and become trapped on the road. Bridges must also be covered with sufficient soil to support native plants, and screened by banks of earth that reduce the noise and glare of passing traffic. Human visitors should be excluded wherever possible, since even occasional walkers leave a scent that discourages nervous animals.",
+        "answers": [
+          {
+            "q": [21, 22],
+            "s": "A crossing is of little use if it leads animals towards a housing estate, so planners must first establish where they naturally travel, using tracking collars, records of previous accidents and the knowledge of local residents."
+          },
+          {
+            "q": [21, 22],
+            "s": "Fencing is equally essential."
+          },
+          {
+            "q": [23, 24],
+            "s": "Bridges must also be covered with sufficient soil to support native plants, and screened by banks of earth that reduce the noise and glare of passing traffic."
+          },
+          {
+            "q": [25],
+            "s": "Human visitors should be excluded wherever possible, since even occasional walkers leave a scent that discourages nervous animals."
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "The principal objection is, inevitably, expense. A large bridge can cost several million dollars, and one near Los Angeles, designed to reconnect an isolated population of mountain lions, has been budgeted at more than ninety million. Economists, however, point out that accidents are costly as well. When vehicle repairs, medical treatment and the loss of animals valued by hunters and tourists are taken into account, a single collision with an elk costs society many thousands of dollars, so that on the most dangerous stretches of road a crossing may pay for itself within a few decades. Cheaper measures such as warning signs are tempting, but drivers rapidly learn to ignore them. More promising are electronic systems that detect large animals near the road and illuminate a signal only when there is genuine danger. Nevertheless, these protect only the animals that attempt to cross; they do nothing for those that are too frightened to try. For that reason, many conservationists regard crossings not as a luxury but as a necessary component of any modern road."
+        "text": "The principal objection is, inevitably, expense. A large bridge can cost several million dollars, and one near Los Angeles, designed to reconnect an isolated population of mountain lions, has been budgeted at more than ninety million. Economists, however, point out that accidents are costly as well. When vehicle repairs, medical treatment and the loss of animals valued by hunters and tourists are taken into account, a single collision with an elk costs society many thousands of dollars, so that on the most dangerous stretches of road a crossing may pay for itself within a few decades. Cheaper measures such as warning signs are tempting, but drivers rapidly learn to ignore them. More promising are electronic systems that detect large animals near the road and illuminate a signal only when there is genuine danger. Nevertheless, these protect only the animals that attempt to cross; they do nothing for those that are too frightened to try. For that reason, many conservationists regard crossings not as a luxury but as a necessary component of any modern road.",
+        "answers": [
+          {
+            "q": [15],
+            "s": "When vehicle repairs, medical treatment and the loss of animals valued by hunters and tourists are taken into account, a single collision with an elk costs society many thousands of dollars, so that on the most dangerous stretches of road a crossing may pay for itself within a few decades."
+          },
+          {
+            "q": [26],
+            "s": "Cheaper measures such as warning signs are tempting, but drivers rapidly learn to ignore them."
+          }
+        ]
       }
     ]
   },

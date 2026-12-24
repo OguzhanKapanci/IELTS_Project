@@ -64,8 +64,7 @@
 
 
 
-.rd-empty,
-.rd-revised {
+.rd-empty {
     margin: .5rem 0 0;
     padding: .75rem 1rem;
     border-left: 3px solid var(--accent, #bd8274);
@@ -294,6 +293,26 @@
         align-items: flex-start;
     }
 
+    /* Uzun cevaplar (evapotranspiration gibi) sayfayı sağa taşırmasın */
+    .rd-answers {
+        table-layout: fixed;
+    }
+
+    .rd-answers td {
+        overflow-wrap: break-word;
+        padding-inline: .5rem .25rem;
+    }
+
+    .rd-answers th {
+        padding-inline: .5rem .25rem;
+    }
+
+    .rd-answers .rd-col-num {
+        width: 2.5rem;
+        white-space: nowrap;
+        overflow-wrap: normal;
+    }
+
     .rd-table th:nth-child(2),
     .rd-table td:nth-child(2) {
         display: none;
@@ -361,6 +380,22 @@
     padding-top: .1rem;
 }
 
+/* Konuşmacı renkleri: kırmızı ve yeşil yok, onlar doğru/yanlış numaralarının rengi */
+.sp-1 { color: #8f5a4c; }
+.sp-2 { color: #2f6073; }
+.sp-3 { color: #755a10; }
+.sp-4 { color: #6d4a78; }
+
+[data-theme="dark"] .sp-1 { color: #dfbd9c; }
+[data-theme="dark"] .sp-2 { color: #8fc3d4; }
+[data-theme="dark"] .sp-3 { color: #d9c765; }
+[data-theme="dark"] .sp-4 { color: #cbaad8; }
+
+.sp-1, .sp-2, .sp-3, .sp-4 { font-size: .9375rem; }
+
+/* Krem, koyu temada zeminle aynı renk: cevaplı satır belli olsun */
+[data-theme="dark"] .transcript-line.has-answer { background: #403719; }
+
 .q-tag {
     display: inline-grid;
     place-items: center;
@@ -383,6 +418,61 @@
         grid-template-columns: 1fr;
         gap: .125rem;
     }
+}
+
+/* Reading sonucu: cevapların metindeki yerleri */
+.evidence .transcript-body {
+    max-height: none;
+}
+
+.ev-legend {
+    margin: 0 0 .75rem;
+    color: var(--ink-soft);
+    font-size: .9375rem;
+    line-height: 1.7;
+}
+
+.ev-legend .q-tag:first-of-type { margin-left: 0; }
+
+.ev-text {
+    max-width: 70ch;
+    line-height: 1.85;
+}
+
+.ev-text p {
+    margin: 0 0 1.125rem;
+}
+
+.ev-text .q-tag {
+    margin: 0 .35rem 0 0;
+    line-height: 1;
+}
+
+.ev-label {
+    margin-right: .35rem;
+}
+
+.ev-mark {
+    padding: .15rem .25rem;
+    border-radius: 4px;
+    background: #f3dcae;
+    color: inherit;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+}
+
+[data-theme="dark"] .ev-mark { background: #403719; }
+
+.ev-found {
+    outline: 2px solid var(--clay-deep);
+    outline-offset: 2px;
+}
+
+.ev-jump {
+    padding: .75rem .75rem .75rem 0;   /* satırı büyütmeden parmakla basılacak alanı genişletir */
+    color: var(--clay-deep);
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 /* ---- Writing sonuç ---- */

@@ -15,27 +15,91 @@
     "paragraphs": [
       {
         "label": "A",
-        "text": "In 1833 the young Charles Darwin, sailing past the Cape Verde Islands on board the Beagle, noticed that the ship was becoming covered with a fine brown powder. It irritated the sailors' eyes and damaged the astronomical instruments, and visibility was so poor that several vessels had run aground. Darwin collected five small packets and sent them to a specialist in Berlin, Christian Ehrenberg, who was astonished to discover that they contained dozens of varieties of microscopic organisms. Darwin suspected, correctly, that the powder had been blown from the coast of Africa. What he could not have imagined was the scale on which this occurs. Satellites have since revealed that winds remove roughly 180 million tonnes of dust from the Sahara every year, and that much of it is carried westwards across the Atlantic."
+        "text": "In 1833 the young Charles Darwin, sailing past the Cape Verde Islands on board the Beagle, noticed that the ship was becoming covered with a fine brown powder. It irritated the sailors' eyes and damaged the astronomical instruments, and visibility was so poor that several vessels had run aground. Darwin collected five small packets and sent them to a specialist in Berlin, Christian Ehrenberg, who was astonished to discover that they contained dozens of varieties of microscopic organisms. Darwin suspected, correctly, that the powder had been blown from the coast of Africa. What he could not have imagined was the scale on which this occurs. Satellites have since revealed that winds remove roughly 180 million tonnes of dust from the Sahara every year, and that much of it is carried westwards across the Atlantic.",
+        "answers": [
+          {
+            "q": [19],
+            "s": "Darwin collected five small packets and sent them to a specialist in Berlin, Christian Ehrenberg, who was astonished to discover that they contained dozens of varieties of microscopic organisms."
+          }
+        ]
       },
       {
         "label": "B",
-        "text": "A surprising proportion originates in one place. The Bodele Depression, in northern Chad, occupies less than one per cent of the desert, yet it is generally considered the dustiest location on the planet. Dust storms occur there on approximately a hundred days a year. Two mountain ranges to the north-east act as a funnel, accelerating the wind until it scours the ground beneath. The ground itself is equally unusual. Several thousand years ago the region was covered by an enormous lake, larger than any that exists in Africa today, and its dried bed is composed largely of the shells of tiny water plants known as diatoms. These shells are extremely light, and they are rich in phosphorus, a nutrient without which nothing can grow."
+        "text": "A surprising proportion originates in one place. The Bodele Depression, in northern Chad, occupies less than one per cent of the desert, yet it is generally considered the dustiest location on the planet. Dust storms occur there on approximately a hundred days a year. Two mountain ranges to the north-east act as a funnel, accelerating the wind until it scours the ground beneath. The ground itself is equally unusual. Several thousand years ago the region was covered by an enormous lake, larger than any that exists in Africa today, and its dried bed is composed largely of the shells of tiny water plants known as diatoms. These shells are extremely light, and they are rich in phosphorus, a nutrient without which nothing can grow.",
+        "answers": [
+          {
+            "q": [16],
+            "s": "Two mountain ranges to the north-east act as a funnel, accelerating the wind until it scours the ground beneath."
+          },
+          {
+            "q": [20],
+            "s": "Several thousand years ago the region was covered by an enormous lake, larger than any that exists in Africa today, and its dried bed is composed largely of the shells of tiny water plants known as diatoms."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "The significance of this composition became apparent when scientists turned their attention to South America, several thousand kilometres downwind. The Amazon rainforest appears to be a place of limitless fertility, but its soils are actually remarkably poor. Most of the available nutrients are contained in the vegetation, and although fallen leaves are rapidly recycled, a certain amount of phosphorus is inevitably washed away by rain and carried off by rivers. Unless it were replaced, the forest would gradually decline over a period of centuries. In 2015 a team led by Hongbin Yu, an atmospheric scientist working with NASA, used seven years of satellite measurements to calculate how much African dust falls on the Amazon basin. The answer was about twenty-eight million tonnes a year, containing approximately 22,000 tonnes of phosphorus. That is almost exactly the quantity which the forest is estimated to lose."
+        "text": "The significance of this composition became apparent when scientists turned their attention to South America, several thousand kilometres downwind. The Amazon rainforest appears to be a place of limitless fertility, but its soils are actually remarkably poor. Most of the available nutrients are contained in the vegetation, and although fallen leaves are rapidly recycled, a certain amount of phosphorus is inevitably washed away by rain and carried off by rivers. Unless it were replaced, the forest would gradually decline over a period of centuries. In 2015 a team led by Hongbin Yu, an atmospheric scientist working with NASA, used seven years of satellite measurements to calculate how much African dust falls on the Amazon basin. The answer was about twenty-eight million tonnes a year, containing approximately 22,000 tonnes of phosphorus. That is almost exactly the quantity which the forest is estimated to lose.",
+        "answers": [
+          {
+            "q": [14],
+            "s": "The Amazon rainforest appears to be a place of limitless fertility, but its soils are actually remarkably poor."
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "Such a neat correspondence is irresistible to journalists, but it should be treated with caution. The researchers themselves emphasised that seven years is a very short time, and their measurements varied enormously: the quantity of dust transported in the most active year was almost twice that in the least active. Curiously, the variation seemed to be connected with conditions not in the Bodele but in the Sahel, the semi-arid region along the southern edge of the Sahara. When the Sahel had received above-average rainfall, less dust crossed the ocean in the following year. Whether this is because additional vegetation protects the soil, or because the same changes in the winds affect both, has yet to be determined. Other scientists have since suggested that smoke from fires in southern Africa may supply the Amazon with as much phosphorus as the Sahara does."
+        "text": "Such a neat correspondence is irresistible to journalists, but it should be treated with caution. The researchers themselves emphasised that seven years is a very short time, and their measurements varied enormously: the quantity of dust transported in the most active year was almost twice that in the least active. Curiously, the variation seemed to be connected with conditions not in the Bodele but in the Sahel, the semi-arid region along the southern edge of the Sahara. When the Sahel had received above-average rainfall, less dust crossed the ocean in the following year. Whether this is because additional vegetation protects the soil, or because the same changes in the winds affect both, has yet to be determined. Other scientists have since suggested that smoke from fires in southern Africa may supply the Amazon with as much phosphorus as the Sahara does.",
+        "answers": [
+          {
+            "q": [21],
+            "s": "The researchers themselves emphasised that seven years is a very short time, and their measurements varied enormously: the quantity of dust transported in the most active year was almost twice that in the least active."
+          },
+          {
+            "q": [17],
+            "s": "Other scientists have since suggested that smoke from fires in southern Africa may supply the Amazon with as much phosphorus as the Sahara does."
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "The dust also influences the regions over which it passes. Iron contained in the particles nourishes the microscopic plants that form the foundation of the ocean's food chain. The hot, dry layer of air in which the dust travels, sometimes four kilometres above the surface, appears to discourage the formation of hurricanes, and meteorologists have learned to monitor it during the summer months. Other effects are less welcome. In June 2020 an exceptionally dense cloud, nicknamed 'Godzilla' by the press, turned the skies over the Caribbean grey and reduced the air quality on several islands to dangerous levels. Doctors in the region have long reported that more people require treatment for breathing difficulties when dust is present, although the connection has proved difficult to measure precisely."
+        "text": "The dust also influences the regions over which it passes. Iron contained in the particles nourishes the microscopic plants that form the foundation of the ocean's food chain. The hot, dry layer of air in which the dust travels, sometimes four kilometres above the surface, appears to discourage the formation of hurricanes, and meteorologists have learned to monitor it during the summer months. Other effects are less welcome. In June 2020 an exceptionally dense cloud, nicknamed 'Godzilla' by the press, turned the skies over the Caribbean grey and reduced the air quality on several islands to dangerous levels. Doctors in the region have long reported that more people require treatment for breathing difficulties when dust is present, although the connection has proved difficult to measure precisely.",
+        "answers": [
+          {
+            "q": [23],
+            "s": "Iron contained in the particles nourishes the microscopic plants that form the foundation of the ocean's food chain."
+          },
+          {
+            "q": [24],
+            "s": "The hot, dry layer of air in which the dust travels, sometimes four kilometres above the surface, appears to discourage the formation of hurricanes, and meteorologists have learned to monitor it during the summer months."
+          },
+          {
+            "q": [18],
+            "s": "In June 2020 an exceptionally dense cloud, nicknamed 'Godzilla' by the press, turned the skies over the Caribbean grey and reduced the air quality on several islands to dangerous levels."
+          },
+          {
+            "q": [18],
+            "s": "Doctors in the region have long reported that more people require treatment for breathing difficulties when dust is present, although the connection has proved difficult to measure precisely."
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "What will happen in a warmer world is uncertain. Some models predict that winds over the Sahara will weaken during the present century, and that the quantity of dust will consequently diminish; others anticipate the reverse, as drought and overgrazing expose additional soil. Either outcome would have consequences for ecosystems thousands of kilometres away. Geologists have drilled into the sea floor off the coast of Africa and extracted long cylinders of mud, whose layers preserve a record of dust stretching back many thousands of years. They indicate that the quantity has altered dramatically in the past, falling to perhaps half of its present level when the Sahara was green and dotted with lakes. The arrangement that sustains the forest today, in other words, is neither permanent nor inevitable. It is simply the current state of a system that connects one of the emptiest places on Earth with one of the most crowded."
+        "text": "What will happen in a warmer world is uncertain. Some models predict that winds over the Sahara will weaken during the present century, and that the quantity of dust will consequently diminish; others anticipate the reverse, as drought and overgrazing expose additional soil. Either outcome would have consequences for ecosystems thousands of kilometres away. Geologists have drilled into the sea floor off the coast of Africa and extracted long cylinders of mud, whose layers preserve a record of dust stretching back many thousands of years. They indicate that the quantity has altered dramatically in the past, falling to perhaps half of its present level when the Sahara was green and dotted with lakes. The arrangement that sustains the forest today, in other words, is neither permanent nor inevitable. It is simply the current state of a system that connects one of the emptiest places on Earth with one of the most crowded.",
+        "answers": [
+          {
+            "q": [25],
+            "s": "Some models predict that winds over the Sahara will weaken during the present century, and that the quantity of dust will consequently diminish; others anticipate the reverse, as drought and overgrazing expose additional soil."
+          },
+          {
+            "q": [26],
+            "s": "Geologists have drilled into the sea floor off the coast of Africa and extracted long cylinders of mud, whose layers preserve a record of dust stretching back many thousands of years."
+          },
+          {
+            "q": [15],
+            "s": "They indicate that the quantity has altered dramatically in the past, falling to perhaps half of its present level when the Sahara was green and dotted with lakes."
+          }
+        ]
       }
     ]
   },

@@ -15,31 +15,105 @@
     "paragraphs": [
       {
         "label": "A",
-        "text": "Few creatures have a less glamorous reputation. Dung beetles feed on the waste of other animals, and wherever there are large mammals they appear within minutes, guided by a sense of smell so acute that they can locate a fresh deposit from a considerable distance. On an African savannah a single pile of elephant dung may attract sixteen thousand of them, and it can vanish completely in a couple of hours. There are approximately eight thousand species, on every continent except Antarctica, and they follow three quite different strategies. 'Dwellers' live inside the dung, 'tunnellers' bury it directly underneath, and 'rollers' shape it into a ball and transport it to a safer place."
+        "text": "Few creatures have a less glamorous reputation. Dung beetles feed on the waste of other animals, and wherever there are large mammals they appear within minutes, guided by a sense of smell so acute that they can locate a fresh deposit from a considerable distance. On an African savannah a single pile of elephant dung may attract sixteen thousand of them, and it can vanish completely in a couple of hours. There are approximately eight thousand species, on every continent except Antarctica, and they follow three quite different strategies. 'Dwellers' live inside the dung, 'tunnellers' bury it directly underneath, and 'rollers' shape it into a ball and transport it to a safer place.",
+        "answers": [
+          {
+            "q": [17, 24],
+            "s": "There are approximately eight thousand species, on every continent except Antarctica, and they follow three quite different strategies."
+          },
+          {
+            "q": [17],
+            "s": "'Dwellers' live inside the dung, 'tunnellers' bury it directly underneath, and 'rollers' shape it into a ball and transport it to a safer place."
+          }
+        ]
       },
       {
         "label": "B",
-        "text": "The ancient Egyptians were so impressed by the rollers that they made them sacred. Watching the beetle pushing its ball across the ground, they imagined a god rolling the sun across the sky, and they wore images of the insect as jewellery and buried them with the dead. Contemporary scientists are impressed for considerably more practical reasons. When beetles bury dung, they carry nutrients into the soil that would otherwise be lost, and their tunnels allow air and water to penetrate. They also distribute seeds, and they deprive flies and parasites of a place to breed. A study published in 2006 estimated that they save the American cattle industry 380 million dollars a year."
+        "text": "The ancient Egyptians were so impressed by the rollers that they made them sacred. Watching the beetle pushing its ball across the ground, they imagined a god rolling the sun across the sky, and they wore images of the insect as jewellery and buried them with the dead. Contemporary scientists are impressed for considerably more practical reasons. When beetles bury dung, they carry nutrients into the soil that would otherwise be lost, and their tunnels allow air and water to penetrate. They also distribute seeds, and they deprive flies and parasites of a place to breed. A study published in 2006 estimated that they save the American cattle industry 380 million dollars a year.",
+        "answers": [
+          {
+            "q": [16],
+            "s": "The ancient Egyptians were so impressed by the rollers that they made them sacred."
+          },
+          {
+            "q": [16],
+            "s": "Watching the beetle pushing its ball across the ground, they imagined a god rolling the sun across the sky, and they wore images of the insect as jewellery and buried them with the dead."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "Perhaps the most convincing demonstration of their environmental importance took place in a country that did not have enough of them. Australia possesses hundreds of native species, but these evolved alongside kangaroos, whose droppings are small and dry, and they had little use for the large, wet pats produced by cattle. When Europeans introduced cows in 1788, the dung simply accumulated. By the middle of the twentieth century it was covering enormous areas of grassland, and it had become an ideal breeding environment for flies, which tormented livestock and humans alike. George Bornemissza, an entomologist who had emigrated from Hungary, noticed the difference soon after his arrival in 1950. In the fields of his homeland, he recalled, the dung had always disappeared."
+        "text": "Perhaps the most convincing demonstration of their environmental importance took place in a country that did not have enough of them. Australia possesses hundreds of native species, but these evolved alongside kangaroos, whose droppings are small and dry, and they had little use for the large, wet pats produced by cattle. When Europeans introduced cows in 1788, the dung simply accumulated. By the middle of the twentieth century it was covering enormous areas of grassland, and it had become an ideal breeding environment for flies, which tormented livestock and humans alike. George Bornemissza, an entomologist who had emigrated from Hungary, noticed the difference soon after his arrival in 1950. In the fields of his homeland, he recalled, the dung had always disappeared.",
+        "answers": [
+          {
+            "q": [19],
+            "s": "Australia possesses hundreds of native species, but these evolved alongside kangaroos, whose droppings are small and dry, and they had little use for the large, wet pats produced by cattle."
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "Bornemissza proposed that suitable beetles should be imported, and from the mid-1960s he spent two decades searching for them in more than thirty countries. Australia had good reason to be cautious. In 1935 cane toads had been released in Queensland to control an insect pest, with catastrophic consequences for the local wildlife. The government scientists therefore transported only eggs, which were sterilised on the outside to prevent any disease from entering the country, and the beetles were raised for a generation in quarantine before being released. Of the fifty-three species selected, twenty-three became established. In several regions the number of flies fell by as much as ninety per cent, and it is sometimes claimed that the Australian habit of eating outdoors in cafes would have been impossible without them."
+        "text": "Bornemissza proposed that suitable beetles should be imported, and from the mid-1960s he spent two decades searching for them in more than thirty countries. Australia had good reason to be cautious. In 1935 cane toads had been released in Queensland to control an insect pest, with catastrophic consequences for the local wildlife. The government scientists therefore transported only eggs, which were sterilised on the outside to prevent any disease from entering the country, and the beetles were raised for a generation in quarantine before being released. Of the fifty-three species selected, twenty-three became established. In several regions the number of flies fell by as much as ninety per cent, and it is sometimes claimed that the Australian habit of eating outdoors in cafes would have been impossible without them.",
+        "answers": [
+          {
+            "q": [14],
+            "s": "Australia had good reason to be cautious."
+          },
+          {
+            "q": [14],
+            "s": "In 1935 cane toads had been released in Queensland to control an insect pest, with catastrophic consequences for the local wildlife."
+          },
+          {
+            "q": [20],
+            "s": "The government scientists therefore transported only eggs, which were sterilised on the outside to prevent any disease from entering the country, and the beetles were raised for a generation in quarantine before being released."
+          },
+          {
+            "q": [21],
+            "s": "In several regions the number of flies fell by as much as ninety per cent, and it is sometimes claimed that the Australian habit of eating outdoors in cafes would have been impossible without them."
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "In the meantime, other researchers had become fascinated by a completely different aspect of the insects' behaviour. Once a roller has made its ball, it must escape quickly, since rivals are always ready to steal it. The most efficient route is a straight line, and this is precisely what the beetle follows, even though it is travelling backwards with its head close to the ground. Marie Dacke, a biologist at Lund University in Sweden, has spent many years establishing how it does this. By day the beetles navigate by the sun, and on moonlit nights by the moon. To her surprise, they also kept to a straight course when there was no moon at all."
+        "text": "In the meantime, other researchers had become fascinated by a completely different aspect of the insects' behaviour. Once a roller has made its ball, it must escape quickly, since rivals are always ready to steal it. The most efficient route is a straight line, and this is precisely what the beetle follows, even though it is travelling backwards with its head close to the ground. Marie Dacke, a biologist at Lund University in Sweden, has spent many years establishing how it does this. By day the beetles navigate by the sun, and on moonlit nights by the moon. To her surprise, they also kept to a straight course when there was no moon at all.",
+        "answers": [
+          {
+            "q": [15],
+            "s": "Once a roller has made its ball, it must escape quickly, since rivals are always ready to steal it."
+          },
+          {
+            "q": [25],
+            "s": "To her surprise, they also kept to a straight course when there was no moon at all."
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "Dacke and her colleagues suspected that the insects were using the stars, and in 2013 they published the results of an ingenious experiment. They fitted some of the beetles with tiny cardboard caps, which prevented them from seeing the sky, and others with transparent caps of the same weight. The first group wandered aimlessly in every direction, while the second performed normally. The team then moved to a planetarium in Johannesburg, where the night sky could be controlled. When only the brightest stars were displayed, the beetles became confused, but when the pale band of the Milky Way was projected, they travelled almost as directly as they did under a real sky. It was the first evidence that any insect could use the stars to find its way."
+        "text": "Dacke and her colleagues suspected that the insects were using the stars, and in 2013 they published the results of an ingenious experiment. They fitted some of the beetles with tiny cardboard caps, which prevented them from seeing the sky, and others with transparent caps of the same weight. The first group wandered aimlessly in every direction, while the second performed normally. The team then moved to a planetarium in Johannesburg, where the night sky could be controlled. When only the brightest stars were displayed, the beetles became confused, but when the pale band of the Milky Way was projected, they travelled almost as directly as they did under a real sky. It was the first evidence that any insect could use the stars to find its way.",
+        "answers": [
+          {
+            "q": [22],
+            "s": "They fitted some of the beetles with tiny cardboard caps, which prevented them from seeing the sky, and others with transparent caps of the same weight."
+          },
+          {
+            "q": [23],
+            "s": "When only the brightest stars were displayed, the beetles became confused, but when the pale band of the Milky Way was projected, they travelled almost as directly as they did under a real sky."
+          }
+        ]
       },
       {
         "label": "G",
-        "text": "Notwithstanding their extraordinary abilities, dung beetles are in difficulty. The medicines given to cattle to kill parasites pass into the dung and poison the insects that consume it, and in parts of Europe many species have declined sharply as farmers keep their animals indoors. There is also growing concern about artificial light. Dacke's team has shown that beetles close to a city, unable to see the stars, steer towards bright buildings instead, so that many of them head in the same direction and end up fighting over the same balls. Some farmers have now begun to alter the way they use medicines, and to buy beetles in order to restore the populations on their land. Compared with chemical alternatives, it is a modest investment. The workers, after all, are willing to be paid in dung."
+        "text": "Notwithstanding their extraordinary abilities, dung beetles are in difficulty. The medicines given to cattle to kill parasites pass into the dung and poison the insects that consume it, and in parts of Europe many species have declined sharply as farmers keep their animals indoors. There is also growing concern about artificial light. Dacke's team has shown that beetles close to a city, unable to see the stars, steer towards bright buildings instead, so that many of them head in the same direction and end up fighting over the same balls. Some farmers have now begun to alter the way they use medicines, and to buy beetles in order to restore the populations on their land. Compared with chemical alternatives, it is a modest investment. The workers, after all, are willing to be paid in dung.",
+        "answers": [
+          {
+            "q": [18],
+            "s": "The medicines given to cattle to kill parasites pass into the dung and poison the insects that consume it, and in parts of Europe many species have declined sharply as farmers keep their animals indoors."
+          },
+          {
+            "q": [18],
+            "s": "Dacke's team has shown that beetles close to a city, unable to see the stars, steer towards bright buildings instead, so that many of them head in the same direction and end up fighting over the same balls."
+          }
+        ]
       }
     ]
   },

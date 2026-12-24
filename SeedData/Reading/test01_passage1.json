@@ -15,31 +15,89 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "For most of human history, people whose eyesight weakened with age had little alternative but to accept it. The condition now known as presbyopia, in which the lens of the eye gradually loses its ability to focus on nearby objects, typically begins in a person's forties. In the ancient world it could bring a premature end to the professional life of a scribe, a weaver or a jeweller. Some assistance was available. The Roman writer Seneca is said to have read small letters by looking at them through a glass globe filled with water, and polished crystals were occasionally used to enlarge images. Yet none of these devices could be worn, and for many centuries the idea of correcting vision with lenses held in front of the eyes does not seem to have occurred to anyone."
+        "text": "For most of human history, people whose eyesight weakened with age had little alternative but to accept it. The condition now known as presbyopia, in which the lens of the eye gradually loses its ability to focus on nearby objects, typically begins in a person's forties. In the ancient world it could bring a premature end to the professional life of a scribe, a weaver or a jeweller. Some assistance was available. The Roman writer Seneca is said to have read small letters by looking at them through a glass globe filled with water, and polished crystals were occasionally used to enlarge images. Yet none of these devices could be worn, and for many centuries the idea of correcting vision with lenses held in front of the eyes does not seem to have occurred to anyone.",
+        "answers": [
+          {
+            "q": [7],
+            "s": "The condition now known as presbyopia, in which the lens of the eye gradually loses its ability to focus on nearby objects, typically begins in a person's forties."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The first significant step came from the Arab scholar Ibn al-Haytham, who completed his Book of Optics in about 1021. Rejecting the ancient Greek belief that the eye sends out rays which touch the objects it sees, he argued that vision occurs when light reflected from objects enters the eye. He also described in considerable detail how curved pieces of glass bend light. His work was translated into Latin around 1200 and was studied extensively by European scholars. Among them was the English friar Roger Bacon, who suggested in the 1260s that a segment of a glass sphere laid on a page would make the letters appear larger and could therefore be beneficial to elderly people with weak eyesight."
+        "text": "The first significant step came from the Arab scholar Ibn al-Haytham, who completed his Book of Optics in about 1021. Rejecting the ancient Greek belief that the eye sends out rays which touch the objects it sees, he argued that vision occurs when light reflected from objects enters the eye. He also described in considerable detail how curved pieces of glass bend light. His work was translated into Latin around 1200 and was studied extensively by European scholars. Among them was the English friar Roger Bacon, who suggested in the 1260s that a segment of a glass sphere laid on a page would make the letters appear larger and could therefore be beneficial to elderly people with weak eyesight.",
+        "answers": [
+          {
+            "q": [9],
+            "s": "Rejecting the ancient Greek belief that the eye sends out rays which touch the objects it sees, he argued that vision occurs when light reflected from objects enters the eye."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Wearable spectacles appeared in northern Italy towards the end of the thirteenth century, although the name of their inventor has been lost. The earliest unambiguous reference comes from a sermon delivered in Florence in 1306 by a monk called Giordano da Pisa. He told his audience that it was not yet twenty years since the art of making eyeglasses had been discovered, and that he himself had spoken to the man who first made them. His remark suggests that the invention can be dated to the 1280s, although no surviving document records the event itself. The craft seems to have developed among the glassmakers of Venice, whose guild issued regulations in 1300 forbidding its members to pass off ordinary glass as more valuable rock crystal when making what were described as 'reading discs'."
+        "text": "Wearable spectacles appeared in northern Italy towards the end of the thirteenth century, although the name of their inventor has been lost. The earliest unambiguous reference comes from a sermon delivered in Florence in 1306 by a monk called Giordano da Pisa. He told his audience that it was not yet twenty years since the art of making eyeglasses had been discovered, and that he himself had spoken to the man who first made them. His remark suggests that the invention can be dated to the 1280s, although no surviving document records the event itself. The craft seems to have developed among the glassmakers of Venice, whose guild issued regulations in 1300 forbidding its members to pass off ordinary glass as more valuable rock crystal when making what were described as 'reading discs'.",
+        "answers": [
+          {
+            "q": [11],
+            "s": "He told his audience that it was not yet twenty years since the art of making eyeglasses had been discovered, and that he himself had spoken to the man who first made them."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "These early spectacles were fundamentally different from those worn today. They consisted of two convex lenses, each set in a round frame of bone, metal or leather, joined by a rivet above the nose. The wearer therefore had to hold them in place by hand or balance them precariously on the face. Because they magnified nearby objects, they helped only people who were long-sighted. Those who could not see distant objects clearly had to wait until the middle of the fifteenth century, when concave lenses, which correct short sight, began to be manufactured. Pope Leo X, who was famously short-sighted, is portrayed holding such a lens in a portrait painted by Raphael in about 1517."
+        "text": "These early spectacles were fundamentally different from those worn today. They consisted of two convex lenses, each set in a round frame of bone, metal or leather, joined by a rivet above the nose. The wearer therefore had to hold them in place by hand or balance them precariously on the face. Because they magnified nearby objects, they helped only people who were long-sighted. Those who could not see distant objects clearly had to wait until the middle of the fifteenth century, when concave lenses, which correct short sight, began to be manufactured. Pope Leo X, who was famously short-sighted, is portrayed holding such a lens in a portrait painted by Raphael in about 1517.",
+        "answers": [
+          {
+            "q": [13],
+            "s": "Because they magnified nearby objects, they helped only people who were long-sighted."
+          },
+          {
+            "q": [1, 13],
+            "s": "Those who could not see distant objects clearly had to wait until the middle of the fifteenth century, when concave lenses, which correct short sight, began to be manufactured."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The invention of printing in the fifteenth century dramatically increased demand. As affordable books spread across Europe, more people learned to read and many of them discovered that their eyesight was insufficient to do so comfortably. Spectacle-making became an established trade in cities such as Nuremberg, where craftsmen produced large numbers of inexpensive glasses that were carried from town to town by travelling salesmen. In some cities, spectacle-makers became so numerous that local authorities introduced regulations to control the quality of their products. Buyers generally chose a pair simply by trying on several until they found one that appeared satisfactory, since there was as yet no scientific method of measuring a person's eyesight."
+        "text": "The invention of printing in the fifteenth century dramatically increased demand. As affordable books spread across Europe, more people learned to read and many of them discovered that their eyesight was insufficient to do so comfortably. Spectacle-making became an established trade in cities such as Nuremberg, where craftsmen produced large numbers of inexpensive glasses that were carried from town to town by travelling salesmen. In some cities, spectacle-makers became so numerous that local authorities introduced regulations to control the quality of their products. Buyers generally chose a pair simply by trying on several until they found one that appeared satisfactory, since there was as yet no scientific method of measuring a person's eyesight.",
+        "answers": [
+          {
+            "q": [2],
+            "s": "The invention of printing in the fifteenth century dramatically increased demand."
+          },
+          {
+            "q": [2],
+            "s": "As affordable books spread across Europe, more people learned to read and many of them discovered that their eyesight was insufficient to do so comfortably."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Keeping spectacles on the face remained a persistent problem for centuries. Some wearers tied them on with ribbons that looped around the ears, while others used frames that gripped the nose so tightly that they were painful to wear for long. Rigid side-pieces that rested on the ears were advertised by a London optician, Edward Scarlett, in the 1720s, and over the following decades they gradually became standard. Later in the same century, the American statesman Benjamin Franklin, who was tired of constantly switching between two pairs of glasses, had the lenses of each pair cut in half and fitted together in a single frame, creating what are now called bifocals. He may not have been the first person to think of the idea, but his enthusiasm for it certainly helped to popularise it."
+        "text": "Keeping spectacles on the face remained a persistent problem for centuries. Some wearers tied them on with ribbons that looped around the ears, while others used frames that gripped the nose so tightly that they were painful to wear for long. Rigid side-pieces that rested on the ears were advertised by a London optician, Edward Scarlett, in the 1720s, and over the following decades they gradually became standard. Later in the same century, the American statesman Benjamin Franklin, who was tired of constantly switching between two pairs of glasses, had the lenses of each pair cut in half and fitted together in a single frame, creating what are now called bifocals. He may not have been the first person to think of the idea, but his enthusiasm for it certainly helped to popularise it.",
+        "answers": [
+          {
+            "q": [3],
+            "s": "Rigid side-pieces that rested on the ears were advertised by a London optician, Edward Scarlett, in the 1720s, and over the following decades they gradually became standard."
+          },
+          {
+            "q": [4],
+            "s": "Later in the same century, the American statesman Benjamin Franklin, who was tired of constantly switching between two pairs of glasses, had the lenses of each pair cut in half and fitted together in a single frame, creating what are now called bifocals."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The nineteenth century brought a more scientific approach. In 1825 the British astronomer George Airy designed lenses to correct his own astigmatism, a condition in which the surface of the eye is unevenly curved. In 1862 the Dutch ophthalmologist Herman Snellen published his famous chart of letters in decreasing sizes, which allowed eyesight to be measured accurately for the first time. During the twentieth century, plastic lenses, which were lighter and less likely to break, gradually replaced glass, and contact lenses offered an alternative to frames altogether. Even so, the underlying principle behind the spectacles worn by Giordano's contemporaries has hardly changed. Meanwhile, international health organisations estimate that approximately a billion people still live with poor vision simply because they cannot obtain a suitable pair of glasses."
+        "text": "The nineteenth century brought a more scientific approach. In 1825 the British astronomer George Airy designed lenses to correct his own astigmatism, a condition in which the surface of the eye is unevenly curved. In 1862 the Dutch ophthalmologist Herman Snellen published his famous chart of letters in decreasing sizes, which allowed eyesight to be measured accurately for the first time. During the twentieth century, plastic lenses, which were lighter and less likely to break, gradually replaced glass, and contact lenses offered an alternative to frames altogether. Even so, the underlying principle behind the spectacles worn by Giordano's contemporaries has hardly changed. Meanwhile, international health organisations estimate that approximately a billion people still live with poor vision simply because they cannot obtain a suitable pair of glasses.",
+        "answers": [
+          {
+            "q": [5],
+            "s": "In 1862 the Dutch ophthalmologist Herman Snellen published his famous chart of letters in decreasing sizes, which allowed eyesight to be measured accurately for the first time."
+          },
+          {
+            "q": [6],
+            "s": "During the twentieth century, plastic lenses, which were lighter and less likely to break, gradually replaced glass, and contact lenses offered an alternative to frames altogether."
+          }
+        ]
       }
     ]
   },

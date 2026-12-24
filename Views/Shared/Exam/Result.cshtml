@@ -41,6 +41,10 @@
         {
             <text>Her bölümün altında konuşmanın metnini açıp cevapların geçtiği yerleri görebilirsin.</text>
         }
+        else if (Model.Parts.Any(p => !p.Revised && p.Evidence.Count > 0))
+        {
+            <text>Her passage'ın altındaki kutuyu açıp cevapların metinde geçtiği yerleri görebilirsin.</text>
+        }
     </p>
 
     @foreach (var part in Model.Parts)
@@ -48,21 +52,25 @@
         <section class="rd-part">
             @if (part.Revised)
             {
-                @* Deneme çözüldükten sonra bu bölüm yeniden yazıldı: eski cevaplar yeni sorularla eşleşmez *@
+                @* Deneme çözüldükten sonra bu bölüm yeniden yazıldı: eski cevaplar yeni sorularla eşleşmez, yalnızca puan görünür *@
                 <h2>
                     @(isListening ? "Part" : "Passage") @part.Order
                     <span>@part.Correct / @part.Rows.Count</span>
                 </h2>
-                <p class="rd-revised">Bu bölüm sen çözdükten sonra yenilendi. Puanın aynen duruyor, ama soruları ve metni değiştiği için eski cevaplarını burada gösteremiyoruz.</p>
             }
             else
             {
+                // Metinde yeri olan sorular (tablodaki numara oraya götürür) ve metinde yeri olmayanlar (Not Given)
+                var located = part.Evidence.SelectMany(p => p.Questions.Concat(p.Pieces.SelectMany(x => x.Questions))).ToHashSet();
+                var notGiven = part.Rows.Where(r => r.CorrectAnswer == "NOT GIVEN").Select(r => r.Number).ToList();
+                var anchored = new HashSet<int>();
+
                 <h2>
                     @(isListening ? "Part" : "Passage") @part.Order: @part.Title
                     <span>@part.Correct / @part.Rows.Count</span>
                 </h2>
 
-                <table class="rd-table">
+                <table class="rd-table rd-answers">
                     <thead>
                         <tr>
                             <th class="rd-col-num">#</th>
@@ -75,7 +83,16 @@
                         @foreach (var r in part.Rows)
                         {
                             <tr class="@(r.IsCorrect ? "is-correct" : "is-wrong")">
-                                <td class="rd-col-num">@r.Number</td>
+                                <td class="rd-col-num">
+                                    @if (located.Contains(r.Number))
+                                    {
+                                        <a class="ev-jump" href="#cevap-@r.Number" aria-label="Soru @r.Number: cevabın metindeki yeri" title="Metindeki yerini göster">@r.Number</a>
+                                    }
+                                    else
+                                    {
+                                        @r.Number
+                                    }
+                                </td>
                                 <td>@r.Question</td>
                                 <td>
                                     @if (r.UserAnswer == null)
@@ -94,8 +111,56 @@
                     </tbody>
                 </table>
 
+                @if (part.Evidence.Count > 0)
+                {
+                    <details class="transcript evidence">
+                        <summary>Metindeki cevaplar</summary>
+                        <div class="transcript-body">
+                            <p class="ev-legend">
+                                Numara, cevabı o cümlede olan sorudur.
+                                <span class="q-tag is-correct" aria-hidden="true">✓</span> doğru yaptığın,
+                                <span class="q-tag is-wrong" aria-hidden="true">✗</span> yanlış yaptığın ya da boş bıraktığın soru.
+                            </p>
+                            @if (notGiven.Count > 0)
+                            {
+                                <p class="ev-legend"><strong>@string.Join(", ", notGiven):</strong> Cevap NOT GIVEN, metinde bu bilgi verilmiyor.</p>
+                            }
+                            <div class="ev-text" lang="en">
+                                @foreach (var p in part.Evidence)
+                                {
+                                    <p>
+                                        @foreach (var n in p.Questions)
+                                        {
+                                            <span class="q-tag @(correctNumbers.Contains(n) ? "is-correct" : "is-wrong")" id="@(anchored.Add(n) ? $"cevap-{n}" : null)" title="Soru @n: cevap bu paragrafın tamamında">@n</span>
+                                        }
+                                        @if (p.Label != "")
+                                        {
+                                            <strong class="ev-label">@p.Label</strong>
+                                        }
+                                        @foreach (var piece in p.Pieces)
+                                        {
+                                            if (piece.Questions.Count == 0)
+                                            {
+                                                @piece.Text
+                                            }
+                                            else
+                                            {
+                                                <mark class="ev-mark">@foreach (var n in piece.Questions)
+                                                {<span class="q-tag @(correctNumbers.Contains(n) ? "is-correct" : "is-wrong")" id="@(anchored.Add(n) ? $"cevap-{n}" : null)" title="Soru @n'in cevabı bu cümlede">@n</span>}@piece.Text</mark>
+                                            }
+                                        }
+                                    </p>
+                                }
+                            </div>
+                        </div>
+                    </details>
+                }
+
                 @if (part.Transcript.Count > 0)
                 {
+                    // Her konuşmacının kendi rengi var (konuşmaya giriş sırasına göre)
+                    var speakers = part.Transcript.Select(l => l.Speaker).Distinct().ToList();
+
                     <details class="transcript">
                         <summary>Konuşma metnini göster</summary>
                         <div class="transcript-body">
@@ -103,7 +168,7 @@
                             {
                                 var hasAnswer = line.Q is { Count: > 0 };
                                 <p class="transcript-line @(hasAnswer ? "has-answer" : "")">
-                                    <span class="transcript-speaker">@line.Speaker</span>
+                                    <span class="transcript-speaker sp-@(speakers.IndexOf(line.Speaker) % 4 + 1)">@line.Speaker</span>
                                     <span class="transcript-text">
                                         @line.Text
                                         @if (hasAnswer)
@@ -147,5 +212,18 @@
     <script>
         // Gönderim başarılı: sınav ekranında saklanan taslağı sil
         try { localStorage.removeItem('attempt-@Model.AttemptId'); localStorage.removeItem('listening-pos-@Model.AttemptId'); } catch (e) { }
+
+        // Tablodaki soru numarası: o passage'ın kutusunu açar ve cevabın cümlesine götürür
+        document.addEventListener('click', e => {
+            const link = e.target.closest('.ev-jump');
+            const target = link && document.getElementById(link.hash.slice(1));
+            if (!target) return;
+            e.preventDefault();
+            target.closest('details').open = true;
+            const spot = target.closest('.ev-mark') || target;
+            target.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+            document.querySelectorAll('.ev-found').forEach(x => x.classList.remove('ev-found'));
+            spot.classList.add('ev-found');
+        });
     </script>
 }

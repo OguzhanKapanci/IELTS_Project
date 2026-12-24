@@ -19,31 +19,93 @@
       },
       {
         "label": "",
-        "text": "The enthusiasm for praise owes a good deal to the self-esteem movement, which became influential in the United States in the 1970s and 1980s. Its advocates argued that numerous social problems, from poor academic performance to crime, could be traced to people's low opinion of themselves, and that raising children's self-esteem would therefore improve both their behaviour and their achievement. Schools introduced programmes designed to make pupils feel good about themselves, and in some cases teachers were instructed to avoid criticism altogether. When researchers subsequently reviewed the evidence, however, they found that high self-esteem was much more likely to be a consequence of success than a cause of it. Children who performed well academically tended to feel positive about themselves, but making children feel good did little to improve their results."
+        "text": "The enthusiasm for praise owes a good deal to the self-esteem movement, which became influential in the United States in the 1970s and 1980s. Its advocates argued that numerous social problems, from poor academic performance to crime, could be traced to people's low opinion of themselves, and that raising children's self-esteem would therefore improve both their behaviour and their achievement. Schools introduced programmes designed to make pupils feel good about themselves, and in some cases teachers were instructed to avoid criticism altogether. When researchers subsequently reviewed the evidence, however, they found that high self-esteem was much more likely to be a consequence of success than a cause of it. Children who performed well academically tended to feel positive about themselves, but making children feel good did little to improve their results.",
+        "answers": [
+          {
+            "q": [27],
+            "s": "When researchers subsequently reviewed the evidence, however, they found that high self-esteem was much more likely to be a consequence of success than a cause of it."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The most influential research on praise itself was carried out by the psychologists Claudia Mueller and Carol Dweck in the late 1990s. In a series of experiments, children aged around ten were given a set of relatively straightforward puzzles and then praised in one of two ways. Some were told that they must be very clever; others were told that they must have worked very hard. The children were then offered a choice between a more demanding set of puzzles, from which they could learn something new, and an easier set, on which they were certain to do well. Most of those praised for their intelligence chose the easy puzzles, while a large majority of those praised for their effort chose the more challenging ones."
+        "text": "The most influential research on praise itself was carried out by the psychologists Claudia Mueller and Carol Dweck in the late 1990s. In a series of experiments, children aged around ten were given a set of relatively straightforward puzzles and then praised in one of two ways. Some were told that they must be very clever; others were told that they must have worked very hard. The children were then offered a choice between a more demanding set of puzzles, from which they could learn something new, and an easier set, on which they were certain to do well. Most of those praised for their intelligence chose the easy puzzles, while a large majority of those praised for their effort chose the more challenging ones.",
+        "answers": [
+          {
+            "q": [28, 37],
+            "s": "Most of those praised for their intelligence chose the easy puzzles, while a large majority of those praised for their effort chose the more challenging ones."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The differences became more pronounced when all the children were subsequently given puzzles that were too difficult for them to solve. Those who had been praised for intelligence enjoyed the task less, abandoned it more quickly and, on a final set of easier puzzles, performed worse than they had at the start. Many of them also exaggerated their scores when asked to report them to other children. Dweck's explanation was that praising ability teaches children that intelligence is fixed: if success shows that they are clever, then failure must show that they are not, and so they avoid situations in which they might fail. Praising effort, by contrast, encourages the belief that ability can be developed through practice, an attitude which Dweck later called a 'growth mindset'."
+        "text": "The differences became more pronounced when all the children were subsequently given puzzles that were too difficult for them to solve. Those who had been praised for intelligence enjoyed the task less, abandoned it more quickly and, on a final set of easier puzzles, performed worse than they had at the start. Many of them also exaggerated their scores when asked to report them to other children. Dweck's explanation was that praising ability teaches children that intelligence is fixed: if success shows that they are clever, then failure must show that they are not, and so they avoid situations in which they might fail. Praising effort, by contrast, encourages the belief that ability can be developed through practice, an attitude which Dweck later called a 'growth mindset'.",
+        "answers": [
+          {
+            "q": [29],
+            "s": "Dweck's explanation was that praising ability teaches children that intelligence is fixed: if success shows that they are clever, then failure must show that they are not, and so they avoid situations in which they might fail."
+          },
+          {
+            "q": [38],
+            "s": "Praising effort, by contrast, encourages the belief that ability can be developed through practice, an attitude which Dweck later called a 'growth mindset'."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "These findings were enormously influential. Books and training courses for teachers disseminated the message internationally, and in many schools, posters urging pupils to develop a growth mindset appeared on classroom walls. Yet the results of attempts to change children's beliefs on a large scale have been less impressive than the original studies suggested. Several large-scale trials have found that brief growth-mindset programmes produce, on average, only small improvements in school grades, and some have found no measurable effect at all. Dweck herself has expressed concern that her ideas have often been applied superficially, for example by teachers who praise effort even when a child's approach is evidently unsuccessful."
+        "text": "These findings were enormously influential. Books and training courses for teachers disseminated the message internationally, and in many schools, posters urging pupils to develop a growth mindset appeared on classroom walls. Yet the results of attempts to change children's beliefs on a large scale have been less impressive than the original studies suggested. Several large-scale trials have found that brief growth-mindset programmes produce, on average, only small improvements in school grades, and some have found no measurable effect at all. Dweck herself has expressed concern that her ideas have often been applied superficially, for example by teachers who praise effort even when a child's approach is evidently unsuccessful.",
+        "answers": [
+          {
+            "q": [30],
+            "s": "Yet the results of attempts to change children's beliefs on a large scale have been less impressive than the original studies suggested."
+          },
+          {
+            "q": [30],
+            "s": "Several large-scale trials have found that brief growth-mindset programmes produce, on average, only small improvements in school grades, and some have found no measurable effect at all."
+          },
+          {
+            "q": [32],
+            "s": "Dweck herself has expressed concern that her ideas have often been applied superficially, for example by teachers who praise effort even when a child's approach is evidently unsuccessful."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "I would argue that this last point is the most important. Praise for effort is not helpful in itself; what matters is whether it directs children's attention to the processes that lead to improvement. Telling a child who has struggled for an hour without making noticeable progress that they have 'worked really hard' may inadvertently teach them that effort is all that counts. Considerably more valuable is feedback that identifies what the child did well and what they might try next, such as a different strategy, a closer reading of the question or a request for assistance. In this sense, the best praise is hardly praise at all, but information."
+        "text": "I would argue that this last point is the most important. Praise for effort is not helpful in itself; what matters is whether it directs children's attention to the processes that lead to improvement. Telling a child who has struggled for an hour without making noticeable progress that they have 'worked really hard' may inadvertently teach them that effort is all that counts. Considerably more valuable is feedback that identifies what the child did well and what they might try next, such as a different strategy, a closer reading of the question or a request for assistance. In this sense, the best praise is hardly praise at all, but information.",
+        "answers": [
+          {
+            "q": [33],
+            "s": "Praise for effort is not helpful in itself; what matters is whether it directs children's attention to the processes that lead to improvement."
+          },
+          {
+            "q": [34, 39],
+            "s": "Considerably more valuable is feedback that identifies what the child did well and what they might try next, such as a different strategy, a closer reading of the question or a request for assistance."
+          },
+          {
+            "q": [39],
+            "s": "In this sense, the best praise is hardly praise at all, but information."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "It is also worth remembering that praise is not perceived in the same way by every child. Research by Eddie Brummelman and his colleagues in the Netherlands has found that inflated praise, such as telling a child that an ordinary drawing is 'incredibly beautiful', can make children with low self-esteem less willing to take on challenges, perhaps because they feel obliged to live up to an unrealistic standard. Older children, too, may interpret praise for an undemanding task as an indication that the adult has a low opinion of their ability. Teachers who praise frequently and indiscriminately therefore risk making their praise meaningless."
+        "text": "It is also worth remembering that praise is not perceived in the same way by every child. Research by Eddie Brummelman and his colleagues in the Netherlands has found that inflated praise, such as telling a child that an ordinary drawing is 'incredibly beautiful', can make children with low self-esteem less willing to take on challenges, perhaps because they feel obliged to live up to an unrealistic standard. Older children, too, may interpret praise for an undemanding task as an indication that the adult has a low opinion of their ability. Teachers who praise frequently and indiscriminately therefore risk making their praise meaningless.",
+        "answers": [
+          {
+            "q": [40],
+            "s": "Research by Eddie Brummelman and his colleagues in the Netherlands has found that inflated praise, such as telling a child that an ordinary drawing is 'incredibly beautiful', can make children with low self-esteem less willing to take on challenges, perhaps because they feel obliged to live up to an unrealistic standard."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "None of this means that adults should stop praising children. Warmth and encouragement matter, and children who never hear an appreciative word about their work are unlikely to thrive. Nevertheless, the research does suggest that praise is most effective when it is sincere, specific and connected to something the child can control. The aim is not to make children feel clever, but to help them become better learners, which is a fundamentally different objective."
+        "text": "None of this means that adults should stop praising children. Warmth and encouragement matter, and children who never hear an appreciative word about their work are unlikely to thrive. Nevertheless, the research does suggest that praise is most effective when it is sincere, specific and connected to something the child can control. The aim is not to make children feel clever, but to help them become better learners, which is a fundamentally different objective.",
+        "answers": [
+          {
+            "q": [36],
+            "s": "None of this means that adults should stop praising children."
+          }
+        ]
       }
     ]
   },

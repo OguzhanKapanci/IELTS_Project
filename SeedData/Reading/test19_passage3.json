@@ -15,23 +15,73 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "Walk into almost any new office building today and you are likely to find the same scene: long rows of desks without walls between them, a few glass-fronted meeting rooms, perhaps a kitchen area with sofas and a table-tennis table. The open-plan office has become so familiar that it is easy to forget it was once a radical idea. Its supporters have always claimed that removing walls encourages employees to talk to one another, share ideas and work as a team. Its critics have argued, with increasing confidence in recent years, that it achieves almost exactly the opposite. Having spent much of my career studying the way people use workplaces, I have come to believe that both sides have overlooked something important."
+        "text": "Walk into almost any new office building today and you are likely to find the same scene: long rows of desks without walls between them, a few glass-fronted meeting rooms, perhaps a kitchen area with sofas and a table-tennis table. The open-plan office has become so familiar that it is easy to forget it was once a radical idea. Its supporters have always claimed that removing walls encourages employees to talk to one another, share ideas and work as a team. Its critics have argued, with increasing confidence in recent years, that it achieves almost exactly the opposite. Having spent much of my career studying the way people use workplaces, I have come to believe that both sides have overlooked something important.",
+        "answers": [
+          {
+            "q": [32],
+            "s": "Having spent much of my career studying the way people use workplaces, I have come to believe that both sides have overlooked something important."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The idea is older than many people realise. In the early twentieth century, large companies arranged their clerks in rows of identical desks, closely supervised by managers who sat at the front, in an arrangement deliberately modelled on the factory floor. The aim was efficiency and control, not creativity. A very different vision emerged in Germany in the late 1950s, when a team of consultants proposed the 'office landscape', in which desks were grouped irregularly according to which employees needed to communicate with each other, separated by plants and low screens. This approach was intended to reflect the actual flow of work in an organisation rather than its hierarchy, and it was widely admired. Yet as the idea spread, it was frequently reduced to its cheapest form: rows of desks packed as closely together as possible."
+        "text": "The idea is older than many people realise. In the early twentieth century, large companies arranged their clerks in rows of identical desks, closely supervised by managers who sat at the front, in an arrangement deliberately modelled on the factory floor. The aim was efficiency and control, not creativity. A very different vision emerged in Germany in the late 1950s, when a team of consultants proposed the 'office landscape', in which desks were grouped irregularly according to which employees needed to communicate with each other, separated by plants and low screens. This approach was intended to reflect the actual flow of work in an organisation rather than its hierarchy, and it was widely admired. Yet as the idea spread, it was frequently reduced to its cheapest form: rows of desks packed as closely together as possible.",
+        "answers": [
+          {
+            "q": [27],
+            "s": "In the early twentieth century, large companies arranged their clerks in rows of identical desks, closely supervised by managers who sat at the front, in an arrangement deliberately modelled on the factory floor."
+          },
+          {
+            "q": [33],
+            "s": "A very different vision emerged in Germany in the late 1950s, when a team of consultants proposed the 'office landscape', in which desks were grouped irregularly according to which employees needed to communicate with each other, separated by plants and low screens."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "That, I believe, is the heart of the matter. Whatever the stated reasons for adopting an open plan, the most persuasive argument for many organisations has been financial. Fitting more people into less space reduces the cost of rent, heating and lighting, and in cities where office space is expensive, the savings can be considerable. There is nothing wrong with saving money, of course, but it is worth being transparent about the motive. When a company announces that it is removing private offices in order to improve collaboration, employees are entitled to be a little sceptical."
+        "text": "That, I believe, is the heart of the matter. Whatever the stated reasons for adopting an open plan, the most persuasive argument for many organisations has been financial. Fitting more people into less space reduces the cost of rent, heating and lighting, and in cities where office space is expensive, the savings can be considerable. There is nothing wrong with saving money, of course, but it is worth being transparent about the motive. When a company announces that it is removing private offices in order to improve collaboration, employees are entitled to be a little sceptical.",
+        "answers": [
+          {
+            "q": [34],
+            "s": "Whatever the stated reasons for adopting an open plan, the most persuasive argument for many organisations has been financial."
+          },
+          {
+            "q": [36],
+            "s": "There is nothing wrong with saving money, of course, but it is worth being transparent about the motive."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The research evidence certainly gives them substantial grounds for doubt. In one widely reported study, researchers at Harvard Business School used electronic badges to record the interactions of employees at two companies before and after they moved from individual workspaces to an open plan. Contrary to what management had expected, face-to-face conversation fell by around seventy per cent, while the use of email and instant messaging increased. The researchers suggested that when people feel constantly observed, they withdraw into their own work, often wearing headphones as a signal that they do not wish to be disturbed. Other studies have found that noise, particularly overheard conversation, is the most common complaint in open-plan offices, and that it is especially harmful to tasks requiring concentration, such as writing or calculation."
+        "text": "The research evidence certainly gives them substantial grounds for doubt. In one widely reported study, researchers at Harvard Business School used electronic badges to record the interactions of employees at two companies before and after they moved from individual workspaces to an open plan. Contrary to what management had expected, face-to-face conversation fell by around seventy per cent, while the use of email and instant messaging increased. The researchers suggested that when people feel constantly observed, they withdraw into their own work, often wearing headphones as a signal that they do not wish to be disturbed. Other studies have found that noise, particularly overheard conversation, is the most common complaint in open-plan offices, and that it is especially harmful to tasks requiring concentration, such as writing or calculation.",
+        "answers": [
+          {
+            "q": [35],
+            "s": "Contrary to what management had expected, face-to-face conversation fell by around seventy per cent, while the use of email and instant messaging increased."
+          },
+          {
+            "q": [28],
+            "s": "Other studies have found that noise, particularly overheard conversation, is the most common complaint in open-plan offices, and that it is especially harmful to tasks requiring concentration, such as writing or calculation."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "It would be easy to conclude from this that the open-plan office has simply failed, and that we should return to the corridors of closed rooms that were common in the middle of the twentieth century. I do not accept this conclusion. Private offices have their own disadvantages: they are expensive, they tend to reflect status rather than need, and they can isolate people from their colleagues to an unhealthy degree. Newcomers, in particular, often learn a great deal simply by overhearing how experienced colleagues deal with difficult problems, an advantage that largely disappears behind closed doors."
+        "text": "It would be easy to conclude from this that the open-plan office has simply failed, and that we should return to the corridors of closed rooms that were common in the middle of the twentieth century. I do not accept this conclusion. Private offices have their own disadvantages: they are expensive, they tend to reflect status rather than need, and they can isolate people from their colleagues to an unhealthy degree. Newcomers, in particular, often learn a great deal simply by overhearing how experienced colleagues deal with difficult problems, an advantage that largely disappears behind closed doors.",
+        "answers": [
+          {
+            "q": [38],
+            "s": "It would be easy to conclude from this that the open-plan office has simply failed, and that we should return to the corridors of closed rooms that were common in the middle of the twentieth century."
+          },
+          {
+            "q": [38],
+            "s": "I do not accept this conclusion."
+          },
+          {
+            "q": [39],
+            "s": "Newcomers, in particular, often learn a great deal simply by overhearing how experienced colleagues deal with difficult problems, an advantage that largely disappears behind closed doors."
+          }
+        ]
       },
       {
         "label": "",
@@ -39,11 +89,27 @@
       },
       {
         "label": "",
-        "text": "This approach has real promise, but it is not without problems of its own. Studies of activity-based offices have found that many employees continue to sit in the same place every day, partly from habit and partly because searching for a free desk each morning is tiresome. Others complain that they lose the sense of belonging that comes from having a place of one's own, however small. And if the number of quiet spaces is insufficient, as is often the case when such schemes are introduced primarily to reduce costs, the result is simply an open-plan office with fewer desks than employees."
+        "text": "This approach has real promise, but it is not without problems of its own. Studies of activity-based offices have found that many employees continue to sit in the same place every day, partly from habit and partly because searching for a free desk each morning is tiresome. Others complain that they lose the sense of belonging that comes from having a place of one's own, however small. And if the number of quiet spaces is insufficient, as is often the case when such schemes are introduced primarily to reduce costs, the result is simply an open-plan office with fewer desks than employees.",
+        "answers": [
+          {
+            "q": [29],
+            "s": "Studies of activity-based offices have found that many employees continue to sit in the same place every day, partly from habit and partly because searching for a free desk each morning is tiresome."
+          },
+          {
+            "q": [30],
+            "s": "And if the number of quiet spaces is insufficient, as is often the case when such schemes are introduced primarily to reduce costs, the result is simply an open-plan office with fewer desks than employees."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "What, then, should organisations do? The answer is less dramatic than either side of the debate would like. Before designing a workplace, managers should find out what their employees actually spend their time doing, and provide different spaces in proportion to those needs. They should also give staff a genuine say in how the space is used, since people tolerate a great deal more when they feel they have some control over their environment. Above all, they should stop expecting the layout of an office to transform the culture of an organisation on its own. Walls, or the absence of them, certainly matter; but they matter far less than the way people are managed and the trust that exists between them."
+        "text": "What, then, should organisations do? The answer is less dramatic than either side of the debate would like. Before designing a workplace, managers should find out what their employees actually spend their time doing, and provide different spaces in proportion to those needs. They should also give staff a genuine say in how the space is used, since people tolerate a great deal more when they feel they have some control over their environment. Above all, they should stop expecting the layout of an office to transform the culture of an organisation on its own. Walls, or the absence of them, certainly matter; but they matter far less than the way people are managed and the trust that exists between them.",
+        "answers": [
+          {
+            "q": [31],
+            "s": "They should also give staff a genuine say in how the space is used, since people tolerate a great deal more when they feel they have some control over their environment."
+          }
+        ]
       }
     ]
   },

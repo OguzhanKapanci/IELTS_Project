@@ -19,27 +19,75 @@
       },
       {
         "label": "B",
-        "text": "Trees cool their surroundings in two distinct ways. The first and most obvious is shade: a broad canopy intercepts sunlight before it can heat roads, walls and roofs, which would otherwise absorb energy during the day and release it slowly after dark. The second is evapotranspiration, the process by which trees draw water from the soil and release it as vapour through microscopic pores in their leaves. Converting liquid water into vapour requires energy, and this energy is taken from the surrounding air. A single mature tree can release several hundred litres of water on a hot day, producing a cooling effect that researchers have compared to that of a domestic air-conditioning unit running continuously for many hours."
+        "text": "Trees cool their surroundings in two distinct ways. The first and most obvious is shade: a broad canopy intercepts sunlight before it can heat roads, walls and roofs, which would otherwise absorb energy during the day and release it slowly after dark. The second is evapotranspiration, the process by which trees draw water from the soil and release it as vapour through microscopic pores in their leaves. Converting liquid water into vapour requires energy, and this energy is taken from the surrounding air. A single mature tree can release several hundred litres of water on a hot day, producing a cooling effect that researchers have compared to that of a domestic air-conditioning unit running continuously for many hours.",
+        "answers": [
+          {
+            "q": [23, 24],
+            "s": "The second is evapotranspiration, the process by which trees draw water from the soil and release it as vapour through microscopic pores in their leaves."
+          },
+          {
+            "q": [14],
+            "s": "A single mature tree can release several hundred litres of water on a hot day, producing a cooling effect that researchers have compared to that of a domestic air-conditioning unit running continuously for many hours."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "Measuring these effects across an entire city is considerably more complicated than measuring them beneath a single tree. In one study in a large Australian city, researchers attached temperature sensors to bicycles and recorded readings as volunteers cycled through different neighbourhoods. Streets with at least 40 per cent canopy cover were, on average, around 5°C cooler in the late afternoon than streets with almost none. Interestingly, the benefit was not distributed evenly: small, isolated trees made relatively little difference, and the strongest cooling occurred where neighbouring canopies joined together to form a continuous roof over the street. The researchers also observed that the cooling effect persisted after sunset, when shaded surfaces released far less stored heat than exposed asphalt – a finding of particular significance, because high night-time temperatures prevent the human body from recovering after an exhausting day."
+        "text": "Measuring these effects across an entire city is considerably more complicated than measuring them beneath a single tree. In one study in a large Australian city, researchers attached temperature sensors to bicycles and recorded readings as volunteers cycled through different neighbourhoods. Streets with at least 40 per cent canopy cover were, on average, around 5°C cooler in the late afternoon than streets with almost none. Interestingly, the benefit was not distributed evenly: small, isolated trees made relatively little difference, and the strongest cooling occurred where neighbouring canopies joined together to form a continuous roof over the street. The researchers also observed that the cooling effect persisted after sunset, when shaded surfaces released far less stored heat than exposed asphalt – a finding of particular significance, because high night-time temperatures prevent the human body from recovering after an exhausting day.",
+        "answers": [
+          {
+            "q": [18],
+            "s": "Interestingly, the benefit was not distributed evenly: small, isolated trees made relatively little difference, and the strongest cooling occurred where neighbouring canopies joined together to form a continuous roof over the street."
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "Not every species performs equally well. Trees with large, dense crowns provide the most shade, but some of them consume so much water that they struggle in dry summers, which is precisely when cooling is most needed. Others release chemical compounds that can react with traffic fumes and contribute to the formation of ground-level ozone, a harmful pollutant. Urban foresters therefore recommend planting a combination of species, selected not only for the shade they provide but also for their tolerance of drought, heat and the poor, compacted soils typical of city streets. A varied population has a further advantage: it is far less likely to be wiped out by a single pest or disease. Species native to a region have traditionally been preferred, although in rapidly warming cities some planners now deliberately select trees from hotter climates that are expected to cope better with future conditions."
+        "text": "Not every species performs equally well. Trees with large, dense crowns provide the most shade, but some of them consume so much water that they struggle in dry summers, which is precisely when cooling is most needed. Others release chemical compounds that can react with traffic fumes and contribute to the formation of ground-level ozone, a harmful pollutant. Urban foresters therefore recommend planting a combination of species, selected not only for the shade they provide but also for their tolerance of drought, heat and the poor, compacted soils typical of city streets. A varied population has a further advantage: it is far less likely to be wiped out by a single pest or disease. Species native to a region have traditionally been preferred, although in rapidly warming cities some planners now deliberately select trees from hotter climates that are expected to cope better with future conditions.",
+        "answers": [
+          {
+            "q": [15],
+            "s": "Others release chemical compounds that can react with traffic fumes and contribute to the formation of ground-level ozone, a harmful pollutant."
+          },
+          {
+            "q": [25],
+            "s": "Urban foresters therefore recommend planting a combination of species, selected not only for the shade they provide but also for their tolerance of drought, heat and the poor, compacted soils typical of city streets."
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "Planting, however, is only the beginning. Young street trees face harsh conditions, and in some cities as many as a third die within their first five years. Common causes include a shortage of water, damage from vehicles and soil so tightly compressed by foot traffic that roots cannot spread. Regular watering during the first two or three summers, often neglected once the planting ceremonies are over, is widely regarded as the most important single factor in survival. Some local authorities have responded by installing underground 'soil cells', plastic frameworks that support the pavement above while leaving loose, uncompressed soil below for roots to grow into. Although these systems are expensive to install, studies suggest that trees grown in them reach a larger size and live considerably longer, which makes them cheaper over the lifetime of the tree."
+        "text": "Planting, however, is only the beginning. Young street trees face harsh conditions, and in some cities as many as a third die within their first five years. Common causes include a shortage of water, damage from vehicles and soil so tightly compressed by foot traffic that roots cannot spread. Regular watering during the first two or three summers, often neglected once the planting ceremonies are over, is widely regarded as the most important single factor in survival. Some local authorities have responded by installing underground 'soil cells', plastic frameworks that support the pavement above while leaving loose, uncompressed soil below for roots to grow into. Although these systems are expensive to install, studies suggest that trees grown in them reach a larger size and live considerably longer, which makes them cheaper over the lifetime of the tree.",
+        "answers": [
+          {
+            "q": [19, 20],
+            "s": "Common causes include a shortage of water, damage from vehicles and soil so tightly compressed by foot traffic that roots cannot spread."
+          },
+          {
+            "q": [16, 26],
+            "s": "Some local authorities have responded by installing underground 'soil cells', plastic frameworks that support the pavement above while leaving loose, uncompressed soil below for roots to grow into."
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "There is also the question of who benefits. In many cities, maps of tree cover closely resemble maps of income: wealthier districts are leafy, while poorer areas, often built quickly and with little planning, have far fewer trees and noticeably higher summer temperatures. Several cities, including Los Angeles and Paris, have announced plans to plant tens of thousands of trees, with priority given to the hottest and least green neighbourhoods. Critics point out, however, that new trees can push up property values and rents, so that the residents they were intended to help may eventually be forced to move elsewhere. Some programmes have attempted to address this concern by involving local residents in decisions about where trees should be planted and by combining planting schemes with measures to protect existing tenants."
+        "text": "There is also the question of who benefits. In many cities, maps of tree cover closely resemble maps of income: wealthier districts are leafy, while poorer areas, often built quickly and with little planning, have far fewer trees and noticeably higher summer temperatures. Several cities, including Los Angeles and Paris, have announced plans to plant tens of thousands of trees, with priority given to the hottest and least green neighbourhoods. Critics point out, however, that new trees can push up property values and rents, so that the residents they were intended to help may eventually be forced to move elsewhere. Some programmes have attempted to address this concern by involving local residents in decisions about where trees should be planted and by combining planting schemes with measures to protect existing tenants.",
+        "answers": [
+          {
+            "q": [17],
+            "s": "Critics point out, however, that new trees can push up property values and rents, so that the residents they were intended to help may eventually be forced to move elsewhere."
+          }
+        ]
       },
       {
         "label": "G",
-        "text": "Trees alone cannot solve the problem of urban heat. Pale roofs, reflective road surfaces and better building design all have a contribution to make. Yet few other measures deliver so many additional benefits simultaneously. Trees absorb rainwater, reducing the risk of flooding after heavy storms; they provide habitats for birds and insects; and a growing body of research links green streets with lower stress levels and improved mental health. For city planners facing ever hotter summers, the advice is increasingly simple: plant early, plant wisely and look after what has already been planted."
+        "text": "Trees alone cannot solve the problem of urban heat. Pale roofs, reflective road surfaces and better building design all have a contribution to make. Yet few other measures deliver so many additional benefits simultaneously. Trees absorb rainwater, reducing the risk of flooding after heavy storms; they provide habitats for birds and insects; and a growing body of research links green streets with lower stress levels and improved mental health. For city planners facing ever hotter summers, the advice is increasingly simple: plant early, plant wisely and look after what has already been planted.",
+        "answers": [
+          {
+            "q": [21, 22],
+            "s": "Trees absorb rainwater, reducing the risk of flooding after heavy storms; they provide habitats for birds and insects; and a growing body of research links green streets with lower stress levels and improved mental health."
+          }
+        ]
       }
     ]
   },

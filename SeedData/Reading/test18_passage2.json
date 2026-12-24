@@ -15,31 +15,97 @@
     "paragraphs": [
       {
         "label": "A",
-        "text": "Although oceans cover more than seventy per cent of the Earth's surface, the shape of the seabed is less well known than the surface of Mars. Until the early twentieth century, the only way to measure the depth of the sea was to lower a weighted rope or wire until it touched the bottom, a process known as sounding. In deep water a single measurement could take several hours, and because ships drifted with the currents while the line was being lowered, the results were often inaccurate. Sailors had long known that some of the most dangerous waters lay over uneven ground, but they had no practical means of charting it. Consequently, most nineteenth-century charts recorded depths only near coastlines and along major shipping routes, leaving the open ocean almost entirely blank."
+        "text": "Although oceans cover more than seventy per cent of the Earth's surface, the shape of the seabed is less well known than the surface of Mars. Until the early twentieth century, the only way to measure the depth of the sea was to lower a weighted rope or wire until it touched the bottom, a process known as sounding. In deep water a single measurement could take several hours, and because ships drifted with the currents while the line was being lowered, the results were often inaccurate. Sailors had long known that some of the most dangerous waters lay over uneven ground, but they had no practical means of charting it. Consequently, most nineteenth-century charts recorded depths only near coastlines and along major shipping routes, leaving the open ocean almost entirely blank.",
+        "answers": [
+          {
+            "q": [16],
+            "s": "In deep water a single measurement could take several hours, and because ships drifted with the currents while the line was being lowered, the results were often inaccurate."
+          }
+        ]
       },
       {
         "label": "B",
-        "text": "The invention of the echo sounder in the 1920s transformed this work. The device sent a pulse of sound downwards and measured the time taken for the echo to return. Since sound travels through seawater at roughly 1,500 metres per second, the depth could be calculated almost instantly. Within a few years, a single research expedition was able to take tens of thousands of soundings in the South Atlantic, revealing a seabed far more rugged than scientists had anticipated. The technology had originally been developed to detect submarines and icebergs, and its scientific potential was recognised almost by accident. Echo sounders soon became standard equipment on naval and research vessels, and by the middle of the century they had revealed vast underwater mountain chains running through the centre of several oceans."
+        "text": "The invention of the echo sounder in the 1920s transformed this work. The device sent a pulse of sound downwards and measured the time taken for the echo to return. Since sound travels through seawater at roughly 1,500 metres per second, the depth could be calculated almost instantly. Within a few years, a single research expedition was able to take tens of thousands of soundings in the South Atlantic, revealing a seabed far more rugged than scientists had anticipated. The technology had originally been developed to detect submarines and icebergs, and its scientific potential was recognised almost by accident. Echo sounders soon became standard equipment on naval and research vessels, and by the middle of the century they had revealed vast underwater mountain chains running through the centre of several oceans.",
+        "answers": [
+          {
+            "q": [24],
+            "s": "The invention of the echo sounder in the 1920s transformed this work."
+          },
+          {
+            "q": [19],
+            "s": "Since sound travels through seawater at roughly 1,500 metres per second, the depth could be calculated almost instantly."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "Early echo sounders measured only the depth directly beneath the ship. Modern multibeam systems, introduced in the 1970s, send out a fan of sound beams and can map a strip of seabed several kilometres wide in a single pass. The resulting maps are detailed enough to show individual shipwrecks, but the method is slow and extremely expensive: a single research vessel would need hundreds of years to survey the entire ocean floor in this way. Interpreting the data also requires considerable expertise, because readings can be distorted by the movement of the ship and by layers of water at different temperatures, and these distortions must be corrected before a reliable map can be produced."
+        "text": "Early echo sounders measured only the depth directly beneath the ship. Modern multibeam systems, introduced in the 1970s, send out a fan of sound beams and can map a strip of seabed several kilometres wide in a single pass. The resulting maps are detailed enough to show individual shipwrecks, but the method is slow and extremely expensive: a single research vessel would need hundreds of years to survey the entire ocean floor in this way. Interpreting the data also requires considerable expertise, because readings can be distorted by the movement of the ship and by layers of water at different temperatures, and these distortions must be corrected before a reliable map can be produced.",
+        "answers": [
+          {
+            "q": [20],
+            "s": "Modern multibeam systems, introduced in the 1970s, send out a fan of sound beams and can map a strip of seabed several kilometres wide in a single pass."
+          },
+          {
+            "q": [21],
+            "s": "The resulting maps are detailed enough to show individual shipwrecks, but the method is slow and extremely expensive: a single research vessel would need hundreds of years to survey the entire ocean floor in this way."
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "Satellites offer a faster, though far less detailed, alternative. Large underwater mountains exert a slight gravitational pull on the water above them, so the sea surface rises by a few metres over them. By measuring the height of the sea surface with radar, scientists can estimate the shape of the seabed below. This technique has produced maps of the whole ocean floor, but it cannot detect features smaller than a few kilometres across. Because the method relies on observations from space rather than from ships, it can cover remote regions that are rarely visited, such as the Southern Ocean, within a few years."
+        "text": "Satellites offer a faster, though far less detailed, alternative. Large underwater mountains exert a slight gravitational pull on the water above them, so the sea surface rises by a few metres over them. By measuring the height of the sea surface with radar, scientists can estimate the shape of the seabed below. This technique has produced maps of the whole ocean floor, but it cannot detect features smaller than a few kilometres across. Because the method relies on observations from space rather than from ships, it can cover remote regions that are rarely visited, such as the Southern Ocean, within a few years.",
+        "answers": [
+          {
+            "q": [14],
+            "s": "Large underwater mountains exert a slight gravitational pull on the water above them, so the sea surface rises by a few metres over them."
+          },
+          {
+            "q": [14, 22],
+            "s": "By measuring the height of the sea surface with radar, scientists can estimate the shape of the seabed below."
+          },
+          {
+            "q": [23],
+            "s": "This technique has produced maps of the whole ocean floor, but it cannot detect features smaller than a few kilometres across."
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "In 2017 an international project set itself the ambitious goal of mapping the entire seabed to modern standards by 2030. Rather than relying only on dedicated survey ships, it collects data from fishing boats, cargo vessels and private yachts fitted with echo sounders, as well as from existing government archives. Contributors range from small fishing cooperatives to some of the world's largest shipping companies. By the early 2020s, roughly a quarter of the ocean floor had been mapped in high resolution. The organisers estimate that the project will require the participation of thousands of vessels, and they have developed inexpensive data loggers that can be connected to a boat's existing equipment and record measurements automatically during ordinary voyages."
+        "text": "In 2017 an international project set itself the ambitious goal of mapping the entire seabed to modern standards by 2030. Rather than relying only on dedicated survey ships, it collects data from fishing boats, cargo vessels and private yachts fitted with echo sounders, as well as from existing government archives. Contributors range from small fishing cooperatives to some of the world's largest shipping companies. By the early 2020s, roughly a quarter of the ocean floor had been mapped in high resolution. The organisers estimate that the project will require the participation of thousands of vessels, and they have developed inexpensive data loggers that can be connected to a boat's existing equipment and record measurements automatically during ordinary voyages.",
+        "answers": [
+          {
+            "q": [18],
+            "s": "Rather than relying only on dedicated survey ships, it collects data from fishing boats, cargo vessels and private yachts fitted with echo sounders, as well as from existing government archives."
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "Accurate seabed maps have an extensive range of applications. They are essential for the safe navigation of ships and for laying the cables that carry most international internet traffic. They also help scientists predict how tsunamis will travel towards the coast, since the speed and height of these waves are influenced by the depth and shape of the ocean floor. Biologists, meanwhile, use the maps to locate underwater mountains, which are often rich in marine life. Detailed maps are also used to plan offshore wind farms, to manage fisheries and to understand how ocean currents transport heat around the planet, which is essential for climate research."
+        "text": "Accurate seabed maps have an extensive range of applications. They are essential for the safe navigation of ships and for laying the cables that carry most international internet traffic. They also help scientists predict how tsunamis will travel towards the coast, since the speed and height of these waves are influenced by the depth and shape of the ocean floor. Biologists, meanwhile, use the maps to locate underwater mountains, which are often rich in marine life. Detailed maps are also used to plan offshore wind farms, to manage fisheries and to understand how ocean currents transport heat around the planet, which is essential for climate research.",
+        "answers": [
+          {
+            "q": [25],
+            "s": "They are essential for the safe navigation of ships and for laying the cables that carry most international internet traffic."
+          },
+          {
+            "q": [17],
+            "s": "They also help scientists predict how tsunamis will travel towards the coast, since the speed and height of these waves are influenced by the depth and shape of the ocean floor."
+          },
+          {
+            "q": [26],
+            "s": "Biologists, meanwhile, use the maps to locate underwater mountains, which are often rich in marine life."
+          }
+        ]
       },
       {
         "label": "G",
-        "text": "Not everyone welcomes this progress. Some environmental groups are concerned that detailed maps will make it easier for companies to locate valuable minerals on the deep seabed, opening fragile ecosystems to mining before their biology is properly understood. Others argue that knowledge of the seabed is a prerequisite for protecting it, since it is difficult to establish marine reserves in areas whose features remain unknown. How the new maps are eventually used is therefore likely to depend on decisions made by governments rather than by the scientists who produce them."
+        "text": "Not everyone welcomes this progress. Some environmental groups are concerned that detailed maps will make it easier for companies to locate valuable minerals on the deep seabed, opening fragile ecosystems to mining before their biology is properly understood. Others argue that knowledge of the seabed is a prerequisite for protecting it, since it is difficult to establish marine reserves in areas whose features remain unknown. How the new maps are eventually used is therefore likely to depend on decisions made by governments rather than by the scientists who produce them.",
+        "answers": [
+          {
+            "q": [15],
+            "s": "Some environmental groups are concerned that detailed maps will make it easier for companies to locate valuable minerals on the deep seabed, opening fragile ecosystems to mining before their biology is properly understood."
+          }
+        ]
       }
     ]
   },

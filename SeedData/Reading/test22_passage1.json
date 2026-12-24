@@ -15,31 +15,93 @@
     "paragraphs": [
       {
         "label": "A",
-        "text": "The idea of writing by machine is much older than the machine itself. In 1714 an English engineer named Henry Mill was granted a patent for an apparatus that could impress letters on paper so neatly that they could not be distinguished from print. No drawing or example has survived, and it is uncertain whether the device was ever constructed. Over the following century and a half, dozens of inventors in Europe and America returned to the problem. Several of them were motivated less by commercial ambition than by a wish to help blind people to communicate. The Italian Pellegrino Turri, for instance, built a machine in the early 1800s so that a blind friend, Countess Carolina Fantoni, could write to him in private. The machine has disappeared, but some of her letters still exist."
+        "text": "The idea of writing by machine is much older than the machine itself. In 1714 an English engineer named Henry Mill was granted a patent for an apparatus that could impress letters on paper so neatly that they could not be distinguished from print. No drawing or example has survived, and it is uncertain whether the device was ever constructed. Over the following century and a half, dozens of inventors in Europe and America returned to the problem. Several of them were motivated less by commercial ambition than by a wish to help blind people to communicate. The Italian Pellegrino Turri, for instance, built a machine in the early 1800s so that a blind friend, Countess Carolina Fantoni, could write to him in private. The machine has disappeared, but some of her letters still exist.",
+        "answers": [
+          {
+            "q": [3],
+            "s": "The Italian Pellegrino Turri, for instance, built a machine in the early 1800s so that a blind friend, Countess Carolina Fantoni, could write to him in private."
+          }
+        ]
       },
       {
         "label": "B",
-        "text": "One of the most ingenious early devices was the Writing Ball, created by Rasmus Malling-Hansen, the director of a school for deaf children in Copenhagen, and patented in 1870. Its keys were arranged over the surface of a brass hemisphere resembling a large pincushion, with the most frequently used letters placed beneath the strongest fingers. The philosopher Friedrich Nietzsche, whose eyesight was deteriorating, bought one in 1882. It was beautifully engineered and won prizes at international exhibitions, but it had to be made by hand, and its price ensured that relatively few were sold."
+        "text": "One of the most ingenious early devices was the Writing Ball, created by Rasmus Malling-Hansen, the director of a school for deaf children in Copenhagen, and patented in 1870. Its keys were arranged over the surface of a brass hemisphere resembling a large pincushion, with the most frequently used letters placed beneath the strongest fingers. The philosopher Friedrich Nietzsche, whose eyesight was deteriorating, bought one in 1882. It was beautifully engineered and won prizes at international exhibitions, but it had to be made by hand, and its price ensured that relatively few were sold.",
+        "answers": [
+          {
+            "q": [6],
+            "s": "One of the most ingenious early devices was the Writing Ball, created by Rasmus Malling-Hansen, the director of a school for deaf children in Copenhagen, and patented in 1870."
+          },
+          {
+            "q": [7],
+            "s": "Its keys were arranged over the surface of a brass hemisphere resembling a large pincushion, with the most frequently used letters placed beneath the strongest fingers."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "The first typewriter to achieve commercial success came from Milwaukee, in the United States. Christopher Latham Sholes, a newspaper editor and printer, had originally been developing a machine to number the pages of books. When a fellow inventor, Carlos Glidden, asked why it could not print letters as well, Sholes changed direction. Together with a mechanic named Samuel Soule, the two men patented a typewriter in 1868. Their early versions were unreliable, and Sholes spent the next five years revising them, sending successive models to professional stenographers, who tested them so severely that many were destroyed. The process was discouraging, but it exposed weaknesses that the inventors would never have discovered by themselves."
+        "text": "The first typewriter to achieve commercial success came from Milwaukee, in the United States. Christopher Latham Sholes, a newspaper editor and printer, had originally been developing a machine to number the pages of books. When a fellow inventor, Carlos Glidden, asked why it could not print letters as well, Sholes changed direction. Together with a mechanic named Samuel Soule, the two men patented a typewriter in 1868. Their early versions were unreliable, and Sholes spent the next five years revising them, sending successive models to professional stenographers, who tested them so severely that many were destroyed. The process was discouraging, but it exposed weaknesses that the inventors would never have discovered by themselves.",
+        "answers": [
+          {
+            "q": [8],
+            "s": "Christopher Latham Sholes, a newspaper editor and printer, had originally been developing a machine to number the pages of books."
+          },
+          {
+            "q": [4],
+            "s": "Their early versions were unreliable, and Sholes spent the next five years revising them, sending successive models to professional stenographers, who tested them so severely that many were destroyed."
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "It was during this period that the arrangement of keys now known as QWERTY emerged. The popular explanation is that Sholes separated letters that often occurred together because neighbouring typebars, the metal arms that struck the paper, tended to collide and jam. Some historians question this account. Researchers at Kyoto University have proposed that the layout was influenced by telegraph operators, who used the early machines to transcribe messages and found an alphabetical arrangement confusing. Whatever the truth, the layout has outlived the mechanical problem it was supposedly designed to solve, and alternatives such as the Dvorak keyboard, introduced in the 1930s and claimed to be faster, have never seriously threatened it."
+        "text": "It was during this period that the arrangement of keys now known as QWERTY emerged. The popular explanation is that Sholes separated letters that often occurred together because neighbouring typebars, the metal arms that struck the paper, tended to collide and jam. Some historians question this account. Researchers at Kyoto University have proposed that the layout was influenced by telegraph operators, who used the early machines to transcribe messages and found an alphabetical arrangement confusing. Whatever the truth, the layout has outlived the mechanical problem it was supposedly designed to solve, and alternatives such as the Dvorak keyboard, introduced in the 1930s and claimed to be faster, have never seriously threatened it.",
+        "answers": [
+          {
+            "q": [1],
+            "s": "The popular explanation is that Sholes separated letters that often occurred together because neighbouring typebars, the metal arms that struck the paper, tended to collide and jam."
+          },
+          {
+            "q": [1],
+            "s": "Researchers at Kyoto University have proposed that the layout was influenced by telegraph operators, who used the early machines to transcribe messages and found an alphabetical arrangement confusing."
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "In 1873 the project was taken over by E. Remington and Sons, a company that manufactured rifles and sewing machines and was searching for new products now that the Civil War had ended. The influence of its other merchandise was obvious: the first Remington typewriter, released the following year, was decorated with painted flowers and mounted on a sewing-machine stand, and the paper was moved to the next line by means of a foot pedal. It printed only capital letters, and because the type struck the underside of the roller, typists could not see what they had written until several lines later. At 125 dollars it was also expensive, and fewer than five thousand were sold."
+        "text": "In 1873 the project was taken over by E. Remington and Sons, a company that manufactured rifles and sewing machines and was searching for new products now that the Civil War had ended. The influence of its other merchandise was obvious: the first Remington typewriter, released the following year, was decorated with painted flowers and mounted on a sewing-machine stand, and the paper was moved to the next line by means of a foot pedal. It printed only capital letters, and because the type struck the underside of the roller, typists could not see what they had written until several lines later. At 125 dollars it was also expensive, and fewer than five thousand were sold.",
+        "answers": [
+          {
+            "q": [5, 9],
+            "s": "The influence of its other merchandise was obvious: the first Remington typewriter, released the following year, was decorated with painted flowers and mounted on a sewing-machine stand, and the paper was moved to the next line by means of a foot pedal."
+          },
+          {
+            "q": [10],
+            "s": "It printed only capital letters, and because the type struck the underside of the roller, typists could not see what they had written until several lines later."
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "Two improvements transformed its fortunes. A model introduced in 1878 had a shift key, which enabled each typebar to carry both a capital and a small letter. Then, in the 1890s, the Underwood company produced a machine on which the type struck the front of the roller, so that the words were visible as they appeared, and mistakes could be noticed immediately. The design was so superior that competitors were obliged to imitate it, and the basic form of the typewriter hardly changed for the next sixty years. By that time growing businesses, banks and government departments were generating paperwork on an unprecedented scale, and they needed a faster means of producing it."
+        "text": "Two improvements transformed its fortunes. A model introduced in 1878 had a shift key, which enabled each typebar to carry both a capital and a small letter. Then, in the 1890s, the Underwood company produced a machine on which the type struck the front of the roller, so that the words were visible as they appeared, and mistakes could be noticed immediately. The design was so superior that competitors were obliged to imitate it, and the basic form of the typewriter hardly changed for the next sixty years. By that time growing businesses, banks and government departments were generating paperwork on an unprecedented scale, and they needed a faster means of producing it.",
+        "answers": [
+          {
+            "q": [12],
+            "s": "The design was so superior that competitors were obliged to imitate it, and the basic form of the typewriter hardly changed for the next sixty years."
+          }
+        ]
       },
       {
         "label": "G",
-        "text": "The social consequences were considerable. Office work had previously been done almost exclusively by male clerks, who wrote everything by hand. Typing was a new occupation, which no one yet considered to be men's work, and employers discovered that educated women would accept lower salaries. In 1870 women accounted for less than three per cent of American clerical workers; by 1930 they made up about half. Commercial schools offering instruction in typing and shorthand opened in numerous cities, and their advertisements were addressed principally to young women. The work was often monotonous and seldom led to promotion, but it offered a respectable alternative to teaching, nursing or domestic service. When word processors and personal computers replaced the typewriter in the 1980s, it vanished from offices with astonishing speed. Its most familiar legacy lies beneath the fingers of anyone who sends an email: a keyboard arranged by a newspaper editor in Milwaukee a century and a half ago."
+        "text": "The social consequences were considerable. Office work had previously been done almost exclusively by male clerks, who wrote everything by hand. Typing was a new occupation, which no one yet considered to be men's work, and employers discovered that educated women would accept lower salaries. In 1870 women accounted for less than three per cent of American clerical workers; by 1930 they made up about half. Commercial schools offering instruction in typing and shorthand opened in numerous cities, and their advertisements were addressed principally to young women. The work was often monotonous and seldom led to promotion, but it offered a respectable alternative to teaching, nursing or domestic service. When word processors and personal computers replaced the typewriter in the 1980s, it vanished from offices with astonishing speed. Its most familiar legacy lies beneath the fingers of anyone who sends an email: a keyboard arranged by a newspaper editor in Milwaukee a century and a half ago.",
+        "answers": [
+          {
+            "q": [13],
+            "s": "Typing was a new occupation, which no one yet considered to be men's work, and employers discovered that educated women would accept lower salaries."
+          },
+          {
+            "q": [2],
+            "s": "In 1870 women accounted for less than three per cent of American clerical workers; by 1930 they made up about half."
+          }
+        ]
       }
     ]
   },

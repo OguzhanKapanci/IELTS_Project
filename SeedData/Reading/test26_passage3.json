@@ -15,31 +15,101 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "On the night of 13 February 1945 the Church of Our Lady in Dresden, one of the most magnificent baroque buildings in Europe, was hit during an air raid. It stood for two more days, burning, and then collapsed. For approximately half a century the ruins were left undisturbed in the middle of the city, partly because the government of East Germany had no money to rebuild a church, and partly because they constituted such an effective memorial to the destruction. After the reunification of Germany, local citizens launched an appeal, donations arrived from all over the world, and in 2005 the church was reopened. It contains some eight thousand of the original stones, which can easily be recognised because they are darker than the new ones. Visitors are frequently moved to tears. Certain architects and conservationists are moved to something closer to indignation."
+        "text": "On the night of 13 February 1945 the Church of Our Lady in Dresden, one of the most magnificent baroque buildings in Europe, was hit during an air raid. It stood for two more days, burning, and then collapsed. For approximately half a century the ruins were left undisturbed in the middle of the city, partly because the government of East Germany had no money to rebuild a church, and partly because they constituted such an effective memorial to the destruction. After the reunification of Germany, local citizens launched an appeal, donations arrived from all over the world, and in 2005 the church was reopened. It contains some eight thousand of the original stones, which can easily be recognised because they are darker than the new ones. Visitors are frequently moved to tears. Certain architects and conservationists are moved to something closer to indignation.",
+        "answers": [
+          {
+            "q": [35],
+            "s": "For approximately half a century the ruins were left undisturbed in the middle of the city, partly because the government of East Germany had no money to rebuild a church, and partly because they constituted such an effective memorial to the destruction."
+          },
+          {
+            "q": [27],
+            "s": "After the reunification of Germany, local citizens launched an appeal, donations arrived from all over the world, and in 2005 the church was reopened."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Their fundamental objection was expressed most powerfully in the nineteenth century, by the English critic John Ruskin. Restoration, he declared, was 'a lie from beginning to end', since the spirit of a building is given only by the hands of the workmen who first made it, and can never be recalled. Many contemporary specialists take a similar view. The Venice Charter of 1964, which has influenced professional conservation practice ever since, insists that restoration must stop at the point where guesswork begins, and that any new work should be clearly distinguishable from the old. To reconstruct a vanished building is, on this account, to commit a kind of fraud. It deceives the public about what is authentic, and it transforms history into commercial entertainment."
+        "text": "Their fundamental objection was expressed most powerfully in the nineteenth century, by the English critic John Ruskin. Restoration, he declared, was 'a lie from beginning to end', since the spirit of a building is given only by the hands of the workmen who first made it, and can never be recalled. Many contemporary specialists take a similar view. The Venice Charter of 1964, which has influenced professional conservation practice ever since, insists that restoration must stop at the point where guesswork begins, and that any new work should be clearly distinguishable from the old. To reconstruct a vanished building is, on this account, to commit a kind of fraud. It deceives the public about what is authentic, and it transforms history into commercial entertainment.",
+        "answers": [
+          {
+            "q": [36],
+            "s": "Restoration, he declared, was 'a lie from beginning to end', since the spirit of a building is given only by the hands of the workmen who first made it, and can never be recalled."
+          },
+          {
+            "q": [37],
+            "s": "The Venice Charter of 1964, which has influenced professional conservation practice ever since, insists that restoration must stop at the point where guesswork begins, and that any new work should be clearly distinguishable from the old."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Personally, I find the argument about deception considerably less persuasive than its supporters do. A forged banknote is harmful because the person who accepts it does not know the truth. There is hardly a visitor to Dresden, on the other hand, who is unaware of what happened there, and the rebuilt church, with its patches of dark stone, communicates its own history more eloquently than any information board. Nor is it obvious that age resides in materials alone. The great shrine at Ise in Japan is dismantled and built again on the adjacent site every twenty years, as it has been for well over a thousand, and the carpenters pass on their techniques in the process. The Japanese do not regard it as a copy. They would be puzzled by the question."
+        "text": "Personally, I find the argument about deception considerably less persuasive than its supporters do. A forged banknote is harmful because the person who accepts it does not know the truth. There is hardly a visitor to Dresden, on the other hand, who is unaware of what happened there, and the rebuilt church, with its patches of dark stone, communicates its own history more eloquently than any information board. Nor is it obvious that age resides in materials alone. The great shrine at Ise in Japan is dismantled and built again on the adjacent site every twenty years, as it has been for well over a thousand, and the carpenters pass on their techniques in the process. The Japanese do not regard it as a copy. They would be puzzled by the question.",
+        "answers": [
+          {
+            "q": [29],
+            "s": "There is hardly a visitor to Dresden, on the other hand, who is unaware of what happened there, and the rebuilt church, with its patches of dark stone, communicates its own history more eloquently than any information board."
+          },
+          {
+            "q": [30],
+            "s": "Nor is it obvious that age resides in materials alone."
+          },
+          {
+            "q": [30, 38],
+            "s": "The great shrine at Ise in Japan is dismantled and built again on the adjacent site every twenty years, as it has been for well over a thousand, and the carpenters pass on their techniques in the process."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "A considerably more serious difficulty, in my view, concerns which particular past is being recovered. Practically every historic building has been altered repeatedly, and anyone who proposes to rebuild one must first decide on a date. In the centre of Berlin, a modern parliament building erected by the East German government was demolished in order to accommodate a reconstruction of the eighteenth-century royal palace that had previously occupied the site. The new palace, completed in 2020, has historic walls on three sides and a plain modern one on the fourth. To its admirers it repairs a wound in the city. To its critics it removes one chapter of German history because another is considered more attractive. Both interpretations seem to me completely accurate, and that is precisely the problem."
+        "text": "A considerably more serious difficulty, in my view, concerns which particular past is being recovered. Practically every historic building has been altered repeatedly, and anyone who proposes to rebuild one must first decide on a date. In the centre of Berlin, a modern parliament building erected by the East German government was demolished in order to accommodate a reconstruction of the eighteenth-century royal palace that had previously occupied the site. The new palace, completed in 2020, has historic walls on three sides and a plain modern one on the fourth. To its admirers it repairs a wound in the city. To its critics it removes one chapter of German history because another is considered more attractive. Both interpretations seem to me completely accurate, and that is precisely the problem.",
+        "answers": [
+          {
+            "q": [31],
+            "s": "To its critics it removes one chapter of German history because another is considered more attractive."
+          },
+          {
+            "q": [31],
+            "s": "Both interpretations seem to me completely accurate, and that is precisely the problem."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Compare this with Warsaw. In 1944 the occupying army systematically destroyed the Old Town, not because it possessed any military value but because it mattered to the Poles. When the surviving inhabitants returned, they reconstructed it, street by street, using paintings by the eighteenth-century artist Bernardo Bellotto as their guide. They did so before many of them had satisfactory accommodation of their own. In 1980 the result was placed on the World Heritage List, not in spite of being a reconstruction but because of it. What was being protected there was not merely an architectural collection. It was the determination of a people not to be erased, and it would have been a curious sort of purity that told them to leave the rubble where it lay."
+        "text": "Compare this with Warsaw. In 1944 the occupying army systematically destroyed the Old Town, not because it possessed any military value but because it mattered to the Poles. When the surviving inhabitants returned, they reconstructed it, street by street, using paintings by the eighteenth-century artist Bernardo Bellotto as their guide. They did so before many of them had satisfactory accommodation of their own. In 1980 the result was placed on the World Heritage List, not in spite of being a reconstruction but because of it. What was being protected there was not merely an architectural collection. It was the determination of a people not to be erased, and it would have been a curious sort of purity that told them to leave the rubble where it lay.",
+        "answers": [
+          {
+            "q": [39],
+            "s": "When the surviving inhabitants returned, they reconstructed it, street by street, using paintings by the eighteenth-century artist Bernardo Bellotto as their guide."
+          },
+          {
+            "q": [32],
+            "s": "It was the determination of a people not to be erased, and it would have been a curious sort of purity that told them to leave the rubble where it lay."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "What distinguishes the two cases, I would argue, is not the quality of the workmanship but the identity of those who wanted the work done, and their reasons for wanting it. Reconstruction is justified when it answers a genuine need in the community that suffered the loss, and when it is undertaken by people who remember, or whose grandparents remembered, what was there. It is much harder to justify when its principal purpose is to attract visitors or to flatter a government. In recent years a number of towns have pulled down perfectly serviceable modern housing in order to put up 'old' streets full of souvenir shops. These places are not dishonest, exactly. They are merely empty, reproductions without any significance."
+        "text": "What distinguishes the two cases, I would argue, is not the quality of the workmanship but the identity of those who wanted the work done, and their reasons for wanting it. Reconstruction is justified when it answers a genuine need in the community that suffered the loss, and when it is undertaken by people who remember, or whose grandparents remembered, what was there. It is much harder to justify when its principal purpose is to attract visitors or to flatter a government. In recent years a number of towns have pulled down perfectly serviceable modern housing in order to put up 'old' streets full of souvenir shops. These places are not dishonest, exactly. They are merely empty, reproductions without any significance.",
+        "answers": [
+          {
+            "q": [33],
+            "s": "They are merely empty, reproductions without any significance."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Technological developments will make such controversies increasingly frequent. It is already possible to scan a building so precisely that every imperfection could be reproduced, and when the roof of Notre-Dame in Paris burned in 2019, detailed digital records of the cathedral were available to those who restored it. Architects who proposed a transparent roof or a garden in its place were politely disregarded. I confess that I was relieved, although I am not certain that I had a philosophical principle to support me. Perhaps no universally applicable rule is possible. The ability to rebuild anything does not oblige us to rebuild everything, and there will always be ruins that say more than any roof could. The question to ask is not whether a building is authentic, but who would miss it if it were not there."
+        "text": "Technological developments will make such controversies increasingly frequent. It is already possible to scan a building so precisely that every imperfection could be reproduced, and when the roof of Notre-Dame in Paris burned in 2019, detailed digital records of the cathedral were available to those who restored it. Architects who proposed a transparent roof or a garden in its place were politely disregarded. I confess that I was relieved, although I am not certain that I had a philosophical principle to support me. Perhaps no universally applicable rule is possible. The ability to rebuild anything does not oblige us to rebuild everything, and there will always be ruins that say more than any roof could. The question to ask is not whether a building is authentic, but who would miss it if it were not there.",
+        "answers": [
+          {
+            "q": [34],
+            "s": "I confess that I was relieved, although I am not certain that I had a philosophical principle to support me."
+          },
+          {
+            "q": [40],
+            "s": "The ability to rebuild anything does not oblige us to rebuild everything, and there will always be ruins that say more than any roof could."
+          }
+        ]
       }
     ]
   },

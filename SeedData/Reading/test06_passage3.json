@@ -15,35 +15,95 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "Few ideas about human achievement have spread as widely as the claim that almost anyone can become world-class at almost anything, provided they practise enough. Its scientific roots lie in a 1993 study by the psychologist K. Anders Ericsson and his colleagues, who asked violin students at a music academy in Berlin to estimate how many hours they had practised since childhood. The students whom their teachers judged to be the most accomplished had accumulated, on average, around 10,000 hours of solitary practice by the age of twenty – considerably more than their less successful classmates."
+        "text": "Few ideas about human achievement have spread as widely as the claim that almost anyone can become world-class at almost anything, provided they practise enough. Its scientific roots lie in a 1993 study by the psychologist K. Anders Ericsson and his colleagues, who asked violin students at a music academy in Berlin to estimate how many hours they had practised since childhood. The students whom their teachers judged to be the most accomplished had accumulated, on average, around 10,000 hours of solitary practice by the age of twenty – considerably more than their less successful classmates.",
+        "answers": [
+          {
+            "q": [27],
+            "s": "Its scientific roots lie in a 1993 study by the psychologist K. Anders Ericsson and his colleagues, who asked violin students at a music academy in Berlin to estimate how many hours they had practised since childhood."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The finding reached a mass audience in 2008, when the journalist Malcolm Gladwell described a '10,000-hour rule' in his best-selling book Outliers. In popular culture, the figure quickly hardened into a kind of threshold: practise for 10,000 hours, the reasoning went, and expertise will inevitably follow. Ericsson himself was uncomfortable with this interpretation. The number, he pointed out, was simply an average for one particular group of musicians; it was not a fixed requirement, and in some fields people had reached international level in far less time, while in others they had needed much longer."
+        "text": "The finding reached a mass audience in 2008, when the journalist Malcolm Gladwell described a '10,000-hour rule' in his best-selling book Outliers. In popular culture, the figure quickly hardened into a kind of threshold: practise for 10,000 hours, the reasoning went, and expertise will inevitably follow. Ericsson himself was uncomfortable with this interpretation. The number, he pointed out, was simply an average for one particular group of musicians; it was not a fixed requirement, and in some fields people had reached international level in far less time, while in others they had needed much longer.",
+        "answers": [
+          {
+            "q": [32],
+            "s": "Ericsson himself was uncomfortable with this interpretation."
+          },
+          {
+            "q": [28],
+            "s": "The number, he pointed out, was simply an average for one particular group of musicians; it was not a fixed requirement, and in some fields people had reached international level in far less time, while in others they had needed much longer."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "More importantly, Ericsson argued that the amount of practice mattered less than its quality. What distinguished the best performers was not merely the time they had spent playing, but what he called 'deliberate practice': activity designed specifically to improve performance, usually under the guidance of a teacher, focused on weaknesses rather than strengths, and accompanied by immediate feedback. Such practice, he acknowledged, is rarely enjoyable. Playing pieces that one already knows well is pleasant; repeating a difficult passage slowly, again and again, until the errors disappear is not. Ericsson also stressed that such practice gradually builds detailed mental representations – internal models of what good performance looks, sounds and feels like – which allow experts to monitor and correct their own work."
+        "text": "More importantly, Ericsson argued that the amount of practice mattered less than its quality. What distinguished the best performers was not merely the time they had spent playing, but what he called 'deliberate practice': activity designed specifically to improve performance, usually under the guidance of a teacher, focused on weaknesses rather than strengths, and accompanied by immediate feedback. Such practice, he acknowledged, is rarely enjoyable. Playing pieces that one already knows well is pleasant; repeating a difficult passage slowly, again and again, until the errors disappear is not. Ericsson also stressed that such practice gradually builds detailed mental representations – internal models of what good performance looks, sounds and feels like – which allow experts to monitor and correct their own work.",
+        "answers": [
+          {
+            "q": [36, 37],
+            "s": "What distinguished the best performers was not merely the time they had spent playing, but what he called 'deliberate practice': activity designed specifically to improve performance, usually under the guidance of a teacher, focused on weaknesses rather than strengths, and accompanied by immediate feedback."
+          },
+          {
+            "q": [29],
+            "s": "Such practice, he acknowledged, is rarely enjoyable."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "For two decades, this view dominated research on expertise. Yet critics increasingly questioned whether practice could explain as much as its supporters claimed. In 2014, a team led by the psychologist Brooke Macnamara combined the results of 88 earlier studies covering music, games, sport, education and professional work. They found that deliberate practice accounted for roughly a quarter of the differences in performance between individuals in games such as chess, around a fifth in music and slightly less in sport. In education, the figure fell to just 4 per cent, and in professional fields it was below 1 per cent. The authors offered a possible explanation for these differences: in highly structured activities such as chess or classical music, the rules are stable and effective training methods are well established, whereas in many professions the demands change constantly and there is no agreed way to practise."
+        "text": "For two decades, this view dominated research on expertise. Yet critics increasingly questioned whether practice could explain as much as its supporters claimed. In 2014, a team led by the psychologist Brooke Macnamara combined the results of 88 earlier studies covering music, games, sport, education and professional work. They found that deliberate practice accounted for roughly a quarter of the differences in performance between individuals in games such as chess, around a fifth in music and slightly less in sport. In education, the figure fell to just 4 per cent, and in professional fields it was below 1 per cent. The authors offered a possible explanation for these differences: in highly structured activities such as chess or classical music, the rules are stable and effective training methods are well established, whereas in many professions the demands change constantly and there is no agreed way to practise.",
+        "answers": [
+          {
+            "q": [30],
+            "s": "In education, the figure fell to just 4 per cent, and in professional fields it was below 1 per cent."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Research on chess players reveals a similar pattern. Fernand Gobet and Guillermo Campitelli found that the time players needed to reach master level varied enormously: some achieved it after roughly 3,000 hours of serious study, whereas others had still not reached it after more than 25,000. Clearly, hours alone could not account for such a difference. The same research also found that players who had begun competing seriously at an early age were more likely to become masters, even when the total amount of practice was taken into account."
+        "text": "Research on chess players reveals a similar pattern. Fernand Gobet and Guillermo Campitelli found that the time players needed to reach master level varied enormously: some achieved it after roughly 3,000 hours of serious study, whereas others had still not reached it after more than 25,000. Clearly, hours alone could not account for such a difference. The same research also found that players who had begun competing seriously at an early age were more likely to become masters, even when the total amount of practice was taken into account.",
+        "answers": [
+          {
+            "q": [31],
+            "s": "Fernand Gobet and Guillermo Campitelli found that the time players needed to reach master level varied enormously: some achieved it after roughly 3,000 hours of serious study, whereas others had still not reached it after more than 25,000."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "What else, then, contributes to expert performance? Researchers have pointed to factors such as the age at which training begins, the capacity of working memory, personality traits such as conscientiousness and, in some activities, physical characteristics that cannot be altered by training. A basketball player's height is the most obvious example, but there are subtler ones. Studies of twins suggest that the inclination to practise in the first place may itself be partly inherited, which makes it extremely difficult to separate the effects of practice from those of underlying ability. Others emphasise the role of opportunity: a gifted child without access to good teachers, suitable equipment or sufficient time to train is unlikely to fulfil that potential, however determined he or she may be."
+        "text": "What else, then, contributes to expert performance? Researchers have pointed to factors such as the age at which training begins, the capacity of working memory, personality traits such as conscientiousness and, in some activities, physical characteristics that cannot be altered by training. A basketball player's height is the most obvious example, but there are subtler ones. Studies of twins suggest that the inclination to practise in the first place may itself be partly inherited, which makes it extremely difficult to separate the effects of practice from those of underlying ability. Others emphasise the role of opportunity: a gifted child without access to good teachers, suitable equipment or sufficient time to train is unlikely to fulfil that potential, however determined he or she may be.",
+        "answers": [
+          {
+            "q": [38, 39],
+            "s": "Researchers have pointed to factors such as the age at which training begins, the capacity of working memory, personality traits such as conscientiousness and, in some activities, physical characteristics that cannot be altered by training."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "None of this means that practice is unimportant. Even the critics accept that nobody reaches the top of a demanding field without years of hard work; the disagreement is about whether practice is sufficient as well as necessary. In my view, the debate has too often been framed in simple, all-or-nothing terms. The question that matters for most people is not whether they could become the next world chess champion, but how they can become better at something they care about; and here, the principles of deliberate practice – clear goals, expert guidance and honest feedback – remain extremely valuable."
+        "text": "None of this means that practice is unimportant. Even the critics accept that nobody reaches the top of a demanding field without years of hard work; the disagreement is about whether practice is sufficient as well as necessary. In my view, the debate has too often been framed in simple, all-or-nothing terms. The question that matters for most people is not whether they could become the next world chess champion, but how they can become better at something they care about; and here, the principles of deliberate practice – clear goals, expert guidance and honest feedback – remain extremely valuable.",
+        "answers": [
+          {
+            "q": [34],
+            "s": "In my view, the debate has too often been framed in simple, all-or-nothing terms."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The popular version of the 10,000-hour rule did, however, have one unfortunate consequence. By implying that natural differences between people are irrelevant, it encouraged some to blame themselves when years of effort failed to produce exceptional results. A more realistic message would be that practice will make almost anyone better, but it will not make everyone equally good. Accepting this need not be discouraging. It simply allows people to set goals that reflect both their efforts and their circumstances, and to value progress for its own sake rather than only in comparison with others."
+        "text": "The popular version of the 10,000-hour rule did, however, have one unfortunate consequence. By implying that natural differences between people are irrelevant, it encouraged some to blame themselves when years of effort failed to produce exceptional results. A more realistic message would be that practice will make almost anyone better, but it will not make everyone equally good. Accepting this need not be discouraging. It simply allows people to set goals that reflect both their efforts and their circumstances, and to value progress for its own sake rather than only in comparison with others.",
+        "answers": [
+          {
+            "q": [35],
+            "s": "By implying that natural differences between people are irrelevant, it encouraged some to blame themselves when years of effort failed to produce exceptional results."
+          },
+          {
+            "q": [40],
+            "s": "A more realistic message would be that practice will make almost anyone better, but it will not make everyone equally good."
+          }
+        ]
       }
     ]
   },

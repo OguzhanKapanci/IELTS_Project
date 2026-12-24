@@ -19,27 +19,91 @@
       },
       {
         "label": "B",
-        "text": "To understand both the threat and the response, it is essential to know something about coral itself. A reef is built by colonies of tiny animals called polyps, each of which produces a hard skeleton of limestone. Living inside the tissues of the polyps are microscopic algae, which use sunlight to produce food through photosynthesis and pass much of it to their hosts. The algae also give corals their colour. When the water becomes too warm for too long, however, the relationship breaks down and the polyps expel the algae, leaving the white skeleton visible through their transparent tissue. This process, known as bleaching, is not immediately fatal, and corals can recover if temperatures fall quickly. If the heat persists, though, they starve."
+        "text": "To understand both the threat and the response, it is essential to know something about coral itself. A reef is built by colonies of tiny animals called polyps, each of which produces a hard skeleton of limestone. Living inside the tissues of the polyps are microscopic algae, which use sunlight to produce food through photosynthesis and pass much of it to their hosts. The algae also give corals their colour. When the water becomes too warm for too long, however, the relationship breaks down and the polyps expel the algae, leaving the white skeleton visible through their transparent tissue. This process, known as bleaching, is not immediately fatal, and corals can recover if temperatures fall quickly. If the heat persists, though, they starve.",
+        "answers": [
+          {
+            "q": [23],
+            "s": "Living inside the tissues of the polyps are microscopic algae, which use sunlight to produce food through photosynthesis and pass much of it to their hosts."
+          },
+          {
+            "q": [14],
+            "s": "When the water becomes too warm for too long, however, the relationship breaks down and the polyps expel the algae, leaving the white skeleton visible through their transparent tissue."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "The most widely used restoration technique is known as coral gardening, an approach that deliberately borrows its methods from forestry. Small fragments are cut from healthy corals and grown in underwater nurseries, often hanging from frames that resemble trees or from lines suspended in the water, where they are safe from predators and sediment. Once they have grown sufficiently large, they are transplanted onto damaged areas of reef and attached with cement or plastic ties. Much of this work is carried out by volunteers, including recreational divers, which has the additional benefit of raising public awareness of the problems that reefs face. The technique has been particularly successful with fast-growing branching species in the Caribbean, where hundreds of thousands of corals have now been planted."
+        "text": "The most widely used restoration technique is known as coral gardening, an approach that deliberately borrows its methods from forestry. Small fragments are cut from healthy corals and grown in underwater nurseries, often hanging from frames that resemble trees or from lines suspended in the water, where they are safe from predators and sediment. Once they have grown sufficiently large, they are transplanted onto damaged areas of reef and attached with cement or plastic ties. Much of this work is carried out by volunteers, including recreational divers, which has the additional benefit of raising public awareness of the problems that reefs face. The technique has been particularly successful with fast-growing branching species in the Caribbean, where hundreds of thousands of corals have now been planted.",
+        "answers": [
+          {
+            "q": [16],
+            "s": "The most widely used restoration technique is known as coral gardening, an approach that deliberately borrows its methods from forestry."
+          },
+          {
+            "q": [24],
+            "s": "Small fragments are cut from healthy corals and grown in underwater nurseries, often hanging from frames that resemble trees or from lines suspended in the water, where they are safe from predators and sediment."
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "Slow-growing species presented a much greater problem, since some of the massive, boulder-shaped corals that form the foundations of reefs may grow by only a few millimetres a year. A solution emerged from an unexpected accident. A researcher in Florida who was moving corals between tanks noticed that a few tiny pieces which had broken off and been left behind had grown back remarkably quickly. Further experiments demonstrated that cutting corals into fragments of around a centimetre could speed up their growth many times over. Moreover, when fragments from the same colony were placed close together, they grew towards one another and eventually fused into a single, larger colony. This technique, called microfragmentation, makes it possible to produce in a few years a coral that would naturally take decades to reach the same size."
+        "text": "Slow-growing species presented a much greater problem, since some of the massive, boulder-shaped corals that form the foundations of reefs may grow by only a few millimetres a year. A solution emerged from an unexpected accident. A researcher in Florida who was moving corals between tanks noticed that a few tiny pieces which had broken off and been left behind had grown back remarkably quickly. Further experiments demonstrated that cutting corals into fragments of around a centimetre could speed up their growth many times over. Moreover, when fragments from the same colony were placed close together, they grew towards one another and eventually fused into a single, larger colony. This technique, called microfragmentation, makes it possible to produce in a few years a coral that would naturally take decades to reach the same size.",
+        "answers": [
+          {
+            "q": [15],
+            "s": "A solution emerged from an unexpected accident."
+          },
+          {
+            "q": [15],
+            "s": "A researcher in Florida who was moving corals between tanks noticed that a few tiny pieces which had broken off and been left behind had grown back remarkably quickly."
+          },
+          {
+            "q": [19, 20],
+            "s": "Further experiments demonstrated that cutting corals into fragments of around a centimetre could speed up their growth many times over."
+          },
+          {
+            "q": [19, 20],
+            "s": "Moreover, when fragments from the same colony were placed close together, they grew towards one another and eventually fused into a single, larger colony."
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "Both of these methods rely on copying existing corals, which means that the restored reef has very little genetic variety. A different approach makes use of the natural reproductive cycle. On many reefs, corals release vast quantities of eggs and sperm into the water on just a few nights each year, usually shortly after a full moon. Researchers collect this spawn, rear the resulting larvae in tanks and then release them onto damaged reefs, where they can settle and grow. Rearing larvae is delicate work, however, and only a small proportion of them survive long enough to become established on the reef. Because each larva is the product of sexual reproduction, the new corals are genetically diverse, which may make the reef as a whole better able to survive future changes."
+        "text": "Both of these methods rely on copying existing corals, which means that the restored reef has very little genetic variety. A different approach makes use of the natural reproductive cycle. On many reefs, corals release vast quantities of eggs and sperm into the water on just a few nights each year, usually shortly after a full moon. Researchers collect this spawn, rear the resulting larvae in tanks and then release them onto damaged reefs, where they can settle and grow. Rearing larvae is delicate work, however, and only a small proportion of them survive long enough to become established on the reef. Because each larva is the product of sexual reproduction, the new corals are genetically diverse, which may make the reef as a whole better able to survive future changes.",
+        "answers": [
+          {
+            "q": [18],
+            "s": "On many reefs, corals release vast quantities of eggs and sperm into the water on just a few nights each year, usually shortly after a full moon."
+          },
+          {
+            "q": [25],
+            "s": "Researchers collect this spawn, rear the resulting larvae in tanks and then release them onto damaged reefs, where they can settle and grow."
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "Some scientists are going further still. Since rising temperatures are the greatest threat to reefs, they argue, the most useful corals to plant are those that can withstand heat. Some research groups are therefore identifying individual corals that have survived bleaching events and using them as parents, in the hope of breeding populations that can tolerate higher temperatures. Others are experimenting with exposing young corals to gradually increasing heat. These ideas, sometimes described as assisted evolution, are controversial. Critics worry about the unintended consequences of altering wild populations, and point out that corals selected for heat tolerance might prove less able to cope with other stresses."
+        "text": "Some scientists are going further still. Since rising temperatures are the greatest threat to reefs, they argue, the most useful corals to plant are those that can withstand heat. Some research groups are therefore identifying individual corals that have survived bleaching events and using them as parents, in the hope of breeding populations that can tolerate higher temperatures. Others are experimenting with exposing young corals to gradually increasing heat. These ideas, sometimes described as assisted evolution, are controversial. Critics worry about the unintended consequences of altering wild populations, and point out that corals selected for heat tolerance might prove less able to cope with other stresses.",
+        "answers": [
+          {
+            "q": [26],
+            "s": "Some research groups are therefore identifying individual corals that have survived bleaching events and using them as parents, in the hope of breeding populations that can tolerate higher temperatures."
+          },
+          {
+            "q": [17],
+            "s": "Critics worry about the unintended consequences of altering wild populations, and point out that corals selected for heat tolerance might prove less able to cope with other stresses."
+          }
+        ]
       },
       {
         "label": "G",
-        "text": "Even the most enthusiastic supporters of restoration acknowledge its limitations. Most projects cover areas of a few hectares at most, a tiny fraction of the world's reefs, and the cost of planting corals by hand is considerable. Restored areas, moreover, remain vulnerable to the same pressures that damaged them in the first place. For this reason, most researchers regard restoration as a way of buying time rather than as a solution in itself. Unless the emissions that are warming the oceans are reduced, and local threats such as pollution are controlled, the corals that are planted today may simply bleach and die like those that came before them."
+        "text": "Even the most enthusiastic supporters of restoration acknowledge its limitations. Most projects cover areas of a few hectares at most, a tiny fraction of the world's reefs, and the cost of planting corals by hand is considerable. Restored areas, moreover, remain vulnerable to the same pressures that damaged them in the first place. For this reason, most researchers regard restoration as a way of buying time rather than as a solution in itself. Unless the emissions that are warming the oceans are reduced, and local threats such as pollution are controlled, the corals that are planted today may simply bleach and die like those that came before them.",
+        "answers": [
+          {
+            "q": [21, 22],
+            "s": "Most projects cover areas of a few hectares at most, a tiny fraction of the world's reefs, and the cost of planting corals by hand is considerable."
+          }
+        ]
       }
     ]
   },

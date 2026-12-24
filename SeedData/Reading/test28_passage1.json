@@ -15,27 +15,83 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "Most of us operate a zip several times a day without giving it a moment's consideration, unless it refuses to move. Yet this apparently simple device, in which two rows of interlocking teeth are pushed together by a small sliding component, required more than sixty years of experimentation before it functioned reliably, and a further twenty before anybody could be persuaded that it belonged on clothing. The earliest known attempt was made by the American inventor Elias Howe, who is remembered principally for his contribution to the development of the sewing machine. In 1851 he obtained a patent for what he described as an 'Automatic, Continuous Clothing Closure', but he was preoccupied with his more profitable invention and made no serious effort to sell the idea."
+        "text": "Most of us operate a zip several times a day without giving it a moment's consideration, unless it refuses to move. Yet this apparently simple device, in which two rows of interlocking teeth are pushed together by a small sliding component, required more than sixty years of experimentation before it functioned reliably, and a further twenty before anybody could be persuaded that it belonged on clothing. The earliest known attempt was made by the American inventor Elias Howe, who is remembered principally for his contribution to the development of the sewing machine. In 1851 he obtained a patent for what he described as an 'Automatic, Continuous Clothing Closure', but he was preoccupied with his more profitable invention and made no serious effort to sell the idea.",
+        "answers": [
+          {
+            "q": [1],
+            "s": "The earliest known attempt was made by the American inventor Elias Howe, who is remembered principally for his contribution to the development of the sewing machine."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Four decades later another American, Whitcomb Judson, approached the problem independently. Judson was a travelling salesman with a passion for mechanical gadgets, and his 'clasp locker' was intended for high boots, which were then fashionable and which had to be fastened laboriously with a long row of buttons. He demonstrated it at the Chicago World's Fair of 1893, where more than twenty million visitors were invited to admire the achievements of modern engineering. Unfortunately, practically nobody noticed it. According to several accounts, the only significant order came from the postal service, which purchased twenty of the fasteners for its mailbags and never requested any more. The device was complicated to manufacture, it rusted, and it had an embarrassing tendency to spring open without warning."
+        "text": "Four decades later another American, Whitcomb Judson, approached the problem independently. Judson was a travelling salesman with a passion for mechanical gadgets, and his 'clasp locker' was intended for high boots, which were then fashionable and which had to be fastened laboriously with a long row of buttons. He demonstrated it at the Chicago World's Fair of 1893, where more than twenty million visitors were invited to admire the achievements of modern engineering. Unfortunately, practically nobody noticed it. According to several accounts, the only significant order came from the postal service, which purchased twenty of the fasteners for its mailbags and never requested any more. The device was complicated to manufacture, it rusted, and it had an embarrassing tendency to spring open without warning.",
+        "answers": [
+          {
+            "q": [2],
+            "s": "Judson was a travelling salesman with a passion for mechanical gadgets, and his 'clasp locker' was intended for high boots, which were then fashionable and which had to be fastened laboriously with a long row of buttons."
+          },
+          {
+            "q": [3],
+            "s": "According to several accounts, the only significant order came from the postal service, which purchased twenty of the fasteners for its mailbags and never requested any more."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "What transformed this unpromising object into a commercial product was the determination of an employee. Gideon Sundback, an electrical engineer who had emigrated from Sweden, joined Judson's company in 1906 and was soon placed in charge of design. His first improvements were disappointing, but after the death of his wife in 1911 he buried himself in his work, and by December 1913 he had arrived at a radically different solution. Instead of hooks he used rows of identical metal teeth, each of them shaped like a tiny spoon, with a projection on one side and a corresponding hollow on the other, so that every tooth rested securely in its neighbour. He also increased their number from four to about ten per inch. Equally important, he designed the machinery that could stamp out the teeth and attach them to a strip of fabric at considerable speed, with very little waste."
+        "text": "What transformed this unpromising object into a commercial product was the determination of an employee. Gideon Sundback, an electrical engineer who had emigrated from Sweden, joined Judson's company in 1906 and was soon placed in charge of design. His first improvements were disappointing, but after the death of his wife in 1911 he buried himself in his work, and by December 1913 he had arrived at a radically different solution. Instead of hooks he used rows of identical metal teeth, each of them shaped like a tiny spoon, with a projection on one side and a corresponding hollow on the other, so that every tooth rested securely in its neighbour. He also increased their number from four to about ten per inch. Equally important, he designed the machinery that could stamp out the teeth and attach them to a strip of fabric at considerable speed, with very little waste.",
+        "answers": [
+          {
+            "q": [4],
+            "s": "Instead of hooks he used rows of identical metal teeth, each of them shaped like a tiny spoon, with a projection on one side and a corresponding hollow on the other, so that every tooth rested securely in its neighbour."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Even so, clothing manufacturers were reluctant to adopt it. They complained that it was expensive, and that customers would not understand how to use it. The first substantial orders came instead from more practical quarters. During the First World War a tailor in New York used the fastener for belts in which sailors could carry their money, since naval uniforms had no pockets, and thousands were sold within months. It was subsequently used for flying suits and tobacco pouches. Its present name was introduced in 1923 by the B. F. Goodrich Company, which had fitted it to a new design of rubber boot. An executive, delighted by the sound that it produced, is said to have named the boots 'Zippers', and before long the public was applying the word to the fastener itself."
+        "text": "Even so, clothing manufacturers were reluctant to adopt it. They complained that it was expensive, and that customers would not understand how to use it. The first substantial orders came instead from more practical quarters. During the First World War a tailor in New York used the fastener for belts in which sailors could carry their money, since naval uniforms had no pockets, and thousands were sold within months. It was subsequently used for flying suits and tobacco pouches. Its present name was introduced in 1923 by the B. F. Goodrich Company, which had fitted it to a new design of rubber boot. An executive, delighted by the sound that it produced, is said to have named the boots 'Zippers', and before long the public was applying the word to the fastener itself.",
+        "answers": [
+          {
+            "q": [5],
+            "s": "During the First World War a tailor in New York used the fastener for belts in which sailors could carry their money, since naval uniforms had no pockets, and thousands were sold within months."
+          },
+          {
+            "q": [6],
+            "s": "Its present name was introduced in 1923 by the B. F. Goodrich Company, which had fitted it to a new design of rubber boot."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The fashion industry was finally won over in the 1930s, and children were responsible. An advertising campaign argued that clothes with zips encouraged independence, because even very young children could dress themselves without assistance. At about the same time the Paris designer Elsa Schiaparelli began to incorporate brightly coloured zips in her evening gowns, making no attempt to hide them, and what had been regarded as a merely industrial component became a decorative feature. In 1937 French designers started to use zips in men's trousers, and an American magazine enthusiastically declared that the new arrangement would eliminate the possibility of 'unintentional and embarrassing disarray'. By the end of the following decade the button had been driven out of a large part of the wardrobe."
+        "text": "The fashion industry was finally won over in the 1930s, and children were responsible. An advertising campaign argued that clothes with zips encouraged independence, because even very young children could dress themselves without assistance. At about the same time the Paris designer Elsa Schiaparelli began to incorporate brightly coloured zips in her evening gowns, making no attempt to hide them, and what had been regarded as a merely industrial component became a decorative feature. In 1937 French designers started to use zips in men's trousers, and an American magazine enthusiastically declared that the new arrangement would eliminate the possibility of 'unintentional and embarrassing disarray'. By the end of the following decade the button had been driven out of a large part of the wardrobe.",
+        "answers": [
+          {
+            "q": [7],
+            "s": "An advertising campaign argued that clothes with zips encouraged independence, because even very young children could dress themselves without assistance."
+          },
+          {
+            "q": [8],
+            "s": "At about the same time the Paris designer Elsa Schiaparelli began to incorporate brightly coloured zips in her evening gowns, making no attempt to hide them, and what had been regarded as a merely industrial component became a decorative feature."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Today approximately half of the world's zips are believed to be produced by a single Japanese company. Tadao Yoshida established the business in Tokyo in 1934, and after its premises were destroyed by bombing during the Second World War he rebuilt it on an unusual principle. Rather than relying on suppliers, the company, known as YKK, would control every stage of production. It melts its own brass, spins its own thread, constructs its own machines and even manufactures the cardboard boxes in which the finished articles are transported. Yoshida maintained that no enterprise could prosper unless it also brought benefits to others. Clothing manufacturers appreciate a more practical consideration: a zip accounts for only a tiny proportion of the price of a jacket, but if it fails the entire garment is generally thrown away."
+        "text": "Today approximately half of the world's zips are believed to be produced by a single Japanese company. Tadao Yoshida established the business in Tokyo in 1934, and after its premises were destroyed by bombing during the Second World War he rebuilt it on an unusual principle. Rather than relying on suppliers, the company, known as YKK, would control every stage of production. It melts its own brass, spins its own thread, constructs its own machines and even manufactures the cardboard boxes in which the finished articles are transported. Yoshida maintained that no enterprise could prosper unless it also brought benefits to others. Clothing manufacturers appreciate a more practical consideration: a zip accounts for only a tiny proportion of the price of a jacket, but if it fails the entire garment is generally thrown away.",
+        "answers": [
+          {
+            "q": [10],
+            "s": "Tadao Yoshida established the business in Tokyo in 1934, and after its premises were destroyed by bombing during the Second World War he rebuilt it on an unusual principle."
+          },
+          {
+            "q": [11],
+            "s": "It melts its own brass, spins its own thread, constructs its own machines and even manufactures the cardboard boxes in which the finished articles are transported."
+          },
+          {
+            "q": [12],
+            "s": "Clothing manufacturers appreciate a more practical consideration: a zip accounts for only a tiny proportion of the price of a jacket, but if it fails the entire garment is generally thrown away."
+          }
+        ]
       },
       {
         "label": "",

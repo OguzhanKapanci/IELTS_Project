@@ -15,31 +15,105 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "In the kitchen of my apartment there is a toaster that belonged to my grandmother. It was manufactured in 1956, it weighs approximately as much as a small dog, and it has been repaired on four occasions, twice by her and twice by me. The one I purchased for my office three years ago has already been thrown away. When a tiny plastic component snapped, I discovered that the case had been sealed with glue, that no replacement parts were available, and that a new toaster would cost less than an hour of a technician's time. I mention this not out of nostalgia, for my grandmother's toaster burns the bread with great consistency, but because the difference between the two machines was not an accident. Somebody decided on it."
+        "text": "In the kitchen of my apartment there is a toaster that belonged to my grandmother. It was manufactured in 1956, it weighs approximately as much as a small dog, and it has been repaired on four occasions, twice by her and twice by me. The one I purchased for my office three years ago has already been thrown away. When a tiny plastic component snapped, I discovered that the case had been sealed with glue, that no replacement parts were available, and that a new toaster would cost less than an hour of a technician's time. I mention this not out of nostalgia, for my grandmother's toaster burns the bread with great consistency, but because the difference between the two machines was not an accident. Somebody decided on it.",
+        "answers": [
+          {
+            "q": [27],
+            "s": "I mention this not out of nostalgia, for my grandmother's toaster burns the bread with great consistency, but because the difference between the two machines was not an accident."
+          },
+          {
+            "q": [27],
+            "s": "Somebody decided on it."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The suspicion that manufacturers deliberately produce goods that will not last is nearly a century old, and on at least one occasion it was entirely justified. In 1924 representatives of the leading manufacturers of electric light bulbs met in Geneva and established an organisation known as the Phoebus cartel. Its members agreed that no household bulb should last longer than a thousand hours, although many of those already on sale lasted considerably more, and factories whose products exceeded the limit were obliged to pay a fine. It would be convenient to conclude that every broken appliance is the consequence of a similar conspiracy. The truth, I am afraid, is less dramatic and rather more uncomfortable. Most products are fragile because we have repeatedly demonstrated that we prefer them to be cheap."
+        "text": "The suspicion that manufacturers deliberately produce goods that will not last is nearly a century old, and on at least one occasion it was entirely justified. In 1924 representatives of the leading manufacturers of electric light bulbs met in Geneva and established an organisation known as the Phoebus cartel. Its members agreed that no household bulb should last longer than a thousand hours, although many of those already on sale lasted considerably more, and factories whose products exceeded the limit were obliged to pay a fine. It would be convenient to conclude that every broken appliance is the consequence of a similar conspiracy. The truth, I am afraid, is less dramatic and rather more uncomfortable. Most products are fragile because we have repeatedly demonstrated that we prefer them to be cheap.",
+        "answers": [
+          {
+            "q": [36],
+            "s": "Its members agreed that no household bulb should last longer than a thousand hours, although many of those already on sale lasted considerably more, and factories whose products exceeded the limit were obliged to pay a fine."
+          },
+          {
+            "q": [28],
+            "s": "Most products are fragile because we have repeatedly demonstrated that we prefer them to be cheap."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Economists sometimes defend this arrangement. If replacing an object costs less than repairing it, they maintain, then replacement is by definition the efficient solution, and any attempt to interfere with it will merely make consumers poorer. The calculation is flawless as far as it goes. What it omits is everything that does not appear on the receipt: the mines from which the metals were extracted, the electricity consumed in manufacturing, and the villages in distant countries where our discarded electronics are eventually dismantled, often by children. The majority of the environmental damage caused by a mobile phone, for example, occurs before its owner has even switched it on. Keeping it for an additional year or two is therefore among the most effective things that an individual can do, and it demands no sacrifice beyond a little indifference to fashion."
+        "text": "Economists sometimes defend this arrangement. If replacing an object costs less than repairing it, they maintain, then replacement is by definition the efficient solution, and any attempt to interfere with it will merely make consumers poorer. The calculation is flawless as far as it goes. What it omits is everything that does not appear on the receipt: the mines from which the metals were extracted, the electricity consumed in manufacturing, and the villages in distant countries where our discarded electronics are eventually dismantled, often by children. The majority of the environmental damage caused by a mobile phone, for example, occurs before its owner has even switched it on. Keeping it for an additional year or two is therefore among the most effective things that an individual can do, and it demands no sacrifice beyond a little indifference to fashion.",
+        "answers": [
+          {
+            "q": [29],
+            "s": "What it omits is everything that does not appear on the receipt: the mines from which the metals were extracted, the electricity consumed in manufacturing, and the villages in distant countries where our discarded electronics are eventually dismantled, often by children."
+          },
+          {
+            "q": [31],
+            "s": "The majority of the environmental damage caused by a mobile phone, for example, occurs before its owner has even switched it on."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Governments have begun to respond. Since 2021 manufacturers of certain products sold in France have been required to display a score out of ten, indicating how easily the item can be repaired, and the European Union has introduced legislation obliging companies to supply spare parts for washing machines and refrigerators for a minimum of seven to ten years. Industry representatives protested that customers would injure themselves, or that commercial secrets would be revealed. Neither prediction has been fulfilled. Nevertheless, I would not wish to exaggerate what legislation can accomplish. A right to repair is worth very little to people who have never held a screwdriver, and who would not dream of opening a machine even if the manufacturer begged them to."
+        "text": "Governments have begun to respond. Since 2021 manufacturers of certain products sold in France have been required to display a score out of ten, indicating how easily the item can be repaired, and the European Union has introduced legislation obliging companies to supply spare parts for washing machines and refrigerators for a minimum of seven to ten years. Industry representatives protested that customers would injure themselves, or that commercial secrets would be revealed. Neither prediction has been fulfilled. Nevertheless, I would not wish to exaggerate what legislation can accomplish. A right to repair is worth very little to people who have never held a screwdriver, and who would not dream of opening a machine even if the manufacturer begged them to.",
+        "answers": [
+          {
+            "q": [37],
+            "s": "Since 2021 manufacturers of certain products sold in France have been required to display a score out of ten, indicating how easily the item can be repaired, and the European Union has introduced legislation obliging companies to supply spare parts for washing machines and refrigerators for a minimum of seven to ten years."
+          },
+          {
+            "q": [38],
+            "s": "Industry representatives protested that customers would injure themselves, or that commercial secrets would be revealed."
+          },
+          {
+            "q": [30],
+            "s": "A right to repair is worth very little to people who have never held a screwdriver, and who would not dream of opening a machine even if the manufacturer begged them to."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "That is why I attach such importance to a more modest development. In 2009 a Dutch journalist, Martine Postma, organised an event in Amsterdam at which volunteers with practical skills helped visitors to mend their broken possessions, free of charge, over a cup of coffee. There are now more than two thousand of these 'repair cafes' in dozens of countries. I have been assisting at one for several years, principally with lamps. In terms of tonnes of waste prevented, our contribution is certainly insignificant. What we observe every month, however, is a transformation in the expression of somebody who has just seen the inside of a familiar object for the first time, and who has realised that it is not magic. That person will never be quite so helpless again."
+        "text": "That is why I attach such importance to a more modest development. In 2009 a Dutch journalist, Martine Postma, organised an event in Amsterdam at which volunteers with practical skills helped visitors to mend their broken possessions, free of charge, over a cup of coffee. There are now more than two thousand of these 'repair cafes' in dozens of countries. I have been assisting at one for several years, principally with lamps. In terms of tonnes of waste prevented, our contribution is certainly insignificant. What we observe every month, however, is a transformation in the expression of somebody who has just seen the inside of a familiar object for the first time, and who has realised that it is not magic. That person will never be quite so helpless again.",
+        "answers": [
+          {
+            "q": [39],
+            "s": "In 2009 a Dutch journalist, Martine Postma, organised an event in Amsterdam at which volunteers with practical skills helped visitors to mend their broken possessions, free of charge, over a cup of coffee."
+          },
+          {
+            "q": [33],
+            "s": "In terms of tonnes of waste prevented, our contribution is certainly insignificant."
+          },
+          {
+            "q": [33],
+            "s": "What we observe every month, however, is a transformation in the expression of somebody who has just seen the inside of a familiar object for the first time, and who has realised that it is not magic."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "There is an aesthetic argument as well. We have been taught to regard perfection and newness as the same thing, so that a scratch on a telephone is experienced as a minor tragedy. Other traditions have been wiser. The Japanese technique of kintsugi, in which broken pottery is reassembled with lacquer and powdered gold, makes no attempt to conceal the damage. On the contrary, the golden lines declare that the bowl has a history, and that somebody considered it worth the trouble. Certain museums now value such pieces more highly than undamaged ones."
+        "text": "There is an aesthetic argument as well. We have been taught to regard perfection and newness as the same thing, so that a scratch on a telephone is experienced as a minor tragedy. Other traditions have been wiser. The Japanese technique of kintsugi, in which broken pottery is reassembled with lacquer and powdered gold, makes no attempt to conceal the damage. On the contrary, the golden lines declare that the bowl has a history, and that somebody considered it worth the trouble. Certain museums now value such pieces more highly than undamaged ones.",
+        "answers": [
+          {
+            "q": [40],
+            "s": "The Japanese technique of kintsugi, in which broken pottery is reassembled with lacquer and powdered gold, makes no attempt to conceal the damage."
+          },
+          {
+            "q": [34],
+            "s": "Certain museums now value such pieces more highly than undamaged ones."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "I do not imagine that we shall ever return to the world of my grandmother, who darned socks by the light of a bulb that had been designed to fail. Nor would she have wished us to, since she repaired things because she was poor, and would cheerfully have thrown away the toaster if she had been able to afford another. But necessity taught her something that abundance has allowed us to forget, namely that ownership is a relationship and not merely a transaction. We are responsible for what we buy, and the responsibility does not end when the guarantee does."
+        "text": "I do not imagine that we shall ever return to the world of my grandmother, who darned socks by the light of a bulb that had been designed to fail. Nor would she have wished us to, since she repaired things because she was poor, and would cheerfully have thrown away the toaster if she had been able to afford another. But necessity taught her something that abundance has allowed us to forget, namely that ownership is a relationship and not merely a transaction. We are responsible for what we buy, and the responsibility does not end when the guarantee does.",
+        "answers": [
+          {
+            "q": [35],
+            "s": "Nor would she have wished us to, since she repaired things because she was poor, and would cheerfully have thrown away the toaster if she had been able to afford another."
+          }
+        ]
       }
     ]
   },

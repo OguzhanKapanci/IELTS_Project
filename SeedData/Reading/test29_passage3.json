@@ -15,31 +15,101 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "My uncle owned four hundred and twelve corkscrews, although he did not drink wine. They hung in rows on the wall of his garage, each with a handwritten label indicating where and when it had been acquired, and nobody was permitted to touch them. When I asked him, as a child, what they were for, he appeared genuinely puzzled by the question. Approximately a third of adults are thought to collect something at some stage of their lives, and among children the proportion is far higher. Considered objectively, the habit is distinctly peculiar. We devote time, money and living space to objects that we have specifically decided not to use."
+        "text": "My uncle owned four hundred and twelve corkscrews, although he did not drink wine. They hung in rows on the wall of his garage, each with a handwritten label indicating where and when it had been acquired, and nobody was permitted to touch them. When I asked him, as a child, what they were for, he appeared genuinely puzzled by the question. Approximately a third of adults are thought to collect something at some stage of their lives, and among children the proportion is far higher. Considered objectively, the habit is distinctly peculiar. We devote time, money and living space to objects that we have specifically decided not to use.",
+        "answers": [
+          {
+            "q": [27],
+            "s": "We devote time, money and living space to objects that we have specifically decided not to use."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Psychologists have offered a variety of explanations, not all of them flattering. Sigmund Freud, who himself accumulated more than two thousand ancient figurines, attributed the urge to experiences in infancy, a theory that is seldom taken seriously today. A more influential account was provided by Russell Belk, a specialist in consumer behaviour, who argued in the 1980s that possessions become part of what he called the 'extended self'. We do not merely have our things, according to Belk; to some degree we are our things, which is why the victims of a burglary so often describe a feeling of personal violation. A collection, being the product of thousands of individual decisions, is an especially powerful statement of identity. I find this persuasive. My uncle was a shy man, and the corkscrews were by far the most talkative thing about him."
+        "text": "Psychologists have offered a variety of explanations, not all of them flattering. Sigmund Freud, who himself accumulated more than two thousand ancient figurines, attributed the urge to experiences in infancy, a theory that is seldom taken seriously today. A more influential account was provided by Russell Belk, a specialist in consumer behaviour, who argued in the 1980s that possessions become part of what he called the 'extended self'. We do not merely have our things, according to Belk; to some degree we are our things, which is why the victims of a burglary so often describe a feeling of personal violation. A collection, being the product of thousands of individual decisions, is an especially powerful statement of identity. I find this persuasive. My uncle was a shy man, and the corkscrews were by far the most talkative thing about him.",
+        "answers": [
+          {
+            "q": [34],
+            "s": "Sigmund Freud, who himself accumulated more than two thousand ancient figurines, attributed the urge to experiences in infancy, a theory that is seldom taken seriously today."
+          },
+          {
+            "q": [32],
+            "s": "A more influential account was provided by Russell Belk, a specialist in consumer behaviour, who argued in the 1980s that possessions become part of what he called the 'extended self'."
+          },
+          {
+            "q": [28],
+            "s": "My uncle was a shy man, and the corkscrews were by far the most talkative thing about him."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Others have concentrated on the activity rather than the object. The sociologists Brenda Danet and Tamar Katriel, who interviewed collectors of all ages in Israel, observed that collecting closely resembles a game. The participants establish rules for themselves, deciding what does and does not count, and then pursue a goal that is challenging but conceivably attainable, such as completing a series. In a world where most of our work is never really finished, they suggested, it is deeply satisfying to create a small territory in which perfection is possible. This would explain why the rules matter so intensely to collectors and appear so arbitrary to everybody else. My uncle rejected any corkscrew with a plastic handle, and he did so with real indignation."
+        "text": "Others have concentrated on the activity rather than the object. The sociologists Brenda Danet and Tamar Katriel, who interviewed collectors of all ages in Israel, observed that collecting closely resembles a game. The participants establish rules for themselves, deciding what does and does not count, and then pursue a goal that is challenging but conceivably attainable, such as completing a series. In a world where most of our work is never really finished, they suggested, it is deeply satisfying to create a small territory in which perfection is possible. This would explain why the rules matter so intensely to collectors and appear so arbitrary to everybody else. My uncle rejected any corkscrew with a plastic handle, and he did so with real indignation.",
+        "answers": [
+          {
+            "q": [33],
+            "s": "The participants establish rules for themselves, deciding what does and does not count, and then pursue a goal that is challenging but conceivably attainable, such as completing a series."
+          },
+          {
+            "q": [35],
+            "s": "In a world where most of our work is never really finished, they suggested, it is deeply satisfying to create a small territory in which perfection is possible."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "There is, however, a paradox here. If completion is the objective, collectors ought to be delighted when they achieve it, and frequently they are not. The French philosopher Jean Baudrillard maintained that the missing item is in reality the most important one, because it is the search that gives the collection its life, and he suspected that many collectors secretly dread finding it. I once met a woman who had spent nineteen years looking for a particular teapot. When she finally discovered it, in a perfectly ordinary market, she was miserable for a month, and then began to collect milk jugs."
+        "text": "There is, however, a paradox here. If completion is the objective, collectors ought to be delighted when they achieve it, and frequently they are not. The French philosopher Jean Baudrillard maintained that the missing item is in reality the most important one, because it is the search that gives the collection its life, and he suspected that many collectors secretly dread finding it. I once met a woman who had spent nineteen years looking for a particular teapot. When she finally discovered it, in a perfectly ordinary market, she was miserable for a month, and then began to collect milk jugs.",
+        "answers": [
+          {
+            "q": [31],
+            "s": "The French philosopher Jean Baudrillard maintained that the missing item is in reality the most important one, because it is the search that gives the collection its life, and he suspected that many collectors secretly dread finding it."
+          },
+          {
+            "q": [29],
+            "s": "I once met a woman who had spent nineteen years looking for a particular teapot."
+          },
+          {
+            "q": [29],
+            "s": "When she finally discovered it, in a perfectly ordinary market, she was miserable for a month, and then began to collect milk jugs."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "It should be emphasised that collecting is not the same as hoarding, although the two are regularly confused by journalists and by exasperated relatives. Hoarding is a recognised disorder, in which people experience severe distress at the prospect of discarding anything, however worthless, until their homes become dangerous. The collector, by contrast, is selective, organised and usually proud to display the results. The distinction is not one of quantity. A person with ten thousand carefully catalogued stamps is a collector, while somebody who cannot part with two hundred empty yoghurt pots probably requires assistance."
+        "text": "It should be emphasised that collecting is not the same as hoarding, although the two are regularly confused by journalists and by exasperated relatives. Hoarding is a recognised disorder, in which people experience severe distress at the prospect of discarding anything, however worthless, until their homes become dangerous. The collector, by contrast, is selective, organised and usually proud to display the results. The distinction is not one of quantity. A person with ten thousand carefully catalogued stamps is a collector, while somebody who cannot part with two hundred empty yoghurt pots probably requires assistance.",
+        "answers": [
+          {
+            "q": [30],
+            "s": "The collector, by contrast, is selective, organised and usually proud to display the results."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Whether collections have any value beyond the pleasure that they give their owners is a question on which opinions differ. Many are undoubtedly a burden to those who inherit them. Yet we should remember that a surprising number of the world's great museums originated in the enthusiasm of a private individual. The British Museum was founded in 1753 on the collection of a doctor, Hans Sloane, which comprised over seventy thousand objects, and natural history would be immeasurably poorer without the beetles and butterflies assembled by amateurs. Scientists have recently begun to use such collections in order to trace the effects of a changing climate. The people who caught the insects could not have imagined this purpose. They merely kept accurate labels, which turns out to have been sufficient."
+        "text": "Whether collections have any value beyond the pleasure that they give their owners is a question on which opinions differ. Many are undoubtedly a burden to those who inherit them. Yet we should remember that a surprising number of the world's great museums originated in the enthusiasm of a private individual. The British Museum was founded in 1753 on the collection of a doctor, Hans Sloane, which comprised over seventy thousand objects, and natural history would be immeasurably poorer without the beetles and butterflies assembled by amateurs. Scientists have recently begun to use such collections in order to trace the effects of a changing climate. The people who caught the insects could not have imagined this purpose. They merely kept accurate labels, which turns out to have been sufficient.",
+        "answers": [
+          {
+            "q": [36],
+            "s": "Many are undoubtedly a burden to those who inherit them."
+          },
+          {
+            "q": [38],
+            "s": "Scientists have recently begun to use such collections in order to trace the effects of a changing climate."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The digital age might have been expected to bring the practice to an end. Why should anybody fill a room with records when practically all the music ever recorded can be summoned with a finger? Instead, sales of vinyl records have increased almost every year since 2006, and a considerable proportion of the buyers admit that they do not possess anything to play them on. It appears that access is not the same as ownership, and that we still want something to hold. When my uncle died, a museum politely declined the corkscrews, and they were divided among his nephews and nieces. Mine is an ugly thing in the shape of a parrot. According to the label, it was purchased in Lisbon on 4 May 1971, and I would not dream of opening a bottle with it."
+        "text": "The digital age might have been expected to bring the practice to an end. Why should anybody fill a room with records when practically all the music ever recorded can be summoned with a finger? Instead, sales of vinyl records have increased almost every year since 2006, and a considerable proportion of the buyers admit that they do not possess anything to play them on. It appears that access is not the same as ownership, and that we still want something to hold. When my uncle died, a museum politely declined the corkscrews, and they were divided among his nephews and nieces. Mine is an ugly thing in the shape of a parrot. According to the label, it was purchased in Lisbon on 4 May 1971, and I would not dream of opening a bottle with it.",
+        "answers": [
+          {
+            "q": [39],
+            "s": "Instead, sales of vinyl records have increased almost every year since 2006, and a considerable proportion of the buyers admit that they do not possess anything to play them on."
+          },
+          {
+            "q": [40],
+            "s": "According to the label, it was purchased in Lisbon on 4 May 1971, and I would not dream of opening a bottle with it."
+          }
+        ]
       }
     ]
   },

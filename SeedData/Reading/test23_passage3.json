@@ -15,31 +15,113 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "In 1999 the chairman of Coca-Cola, Douglas Ivester, told a Brazilian magazine about an interesting experiment. The company was developing vending machines equipped with thermometers, which would automatically charge more for a cold drink when the weather was hot. Since people desire a cold drink more on a summer afternoon, he reasoned, it was fair that it should be more expensive. The public did not agree. Newspapers accused the company of exploiting thirsty customers, a competitor promised that it would never do such a thing, and the plan was hastily abandoned. To an economist, the controversy is puzzling. To practically anybody else, it is not puzzling at all."
+        "text": "In 1999 the chairman of Coca-Cola, Douglas Ivester, told a Brazilian magazine about an interesting experiment. The company was developing vending machines equipped with thermometers, which would automatically charge more for a cold drink when the weather was hot. Since people desire a cold drink more on a summer afternoon, he reasoned, it was fair that it should be more expensive. The public did not agree. Newspapers accused the company of exploiting thirsty customers, a competitor promised that it would never do such a thing, and the plan was hastily abandoned. To an economist, the controversy is puzzling. To practically anybody else, it is not puzzling at all.",
+        "answers": [
+          {
+            "q": [27],
+            "s": "Newspapers accused the company of exploiting thirsty customers, a competitor promised that it would never do such a thing, and the plan was hastily abandoned."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Economists have traditionally regarded prices simply as signals, containing information about supply and demand. When something becomes scarce, a higher price encourages suppliers to provide more of it, and ensures that the limited quantity available goes to those who want it most. According to this argument, a fair price is merely one on which a buyer and a seller agree. The difficulty is that human beings persistently refuse to behave like the characters in economics textbooks. In 1986 the psychologist Daniel Kahneman and two economists, Jack Knetsch and Richard Thaler, asked people to consider a shop that had been selling snow shovels for fifteen dollars and raised the price to twenty on the morning after a severe snowstorm. More than eighty per cent of them considered this unfair."
+        "text": "Economists have traditionally regarded prices simply as signals, containing information about supply and demand. When something becomes scarce, a higher price encourages suppliers to provide more of it, and ensures that the limited quantity available goes to those who want it most. According to this argument, a fair price is merely one on which a buyer and a seller agree. The difficulty is that human beings persistently refuse to behave like the characters in economics textbooks. In 1986 the psychologist Daniel Kahneman and two economists, Jack Knetsch and Richard Thaler, asked people to consider a shop that had been selling snow shovels for fifteen dollars and raised the price to twenty on the morning after a severe snowstorm. More than eighty per cent of them considered this unfair.",
+        "answers": [
+          {
+            "q": [28],
+            "s": "When something becomes scarce, a higher price encourages suppliers to provide more of it, and ensures that the limited quantity available goes to those who want it most."
+          },
+          {
+            "q": [29],
+            "s": "In 1986 the psychologist Daniel Kahneman and two economists, Jack Knetsch and Richard Thaler, asked people to consider a shop that had been selling snow shovels for fifteen dollars and raised the price to twenty on the morning after a severe snowstorm."
+          },
+          {
+            "q": [29],
+            "s": "More than eighty per cent of them considered this unfair."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "What the same researchers also demonstrated was that people do not automatically object to every increase. If a shop's own costs have risen, customers will generally tolerate paying more. What they resent is the suspicion that somebody is deliberately profiting from their misfortune. I find this distinction entirely understandable. We depend on shops in much the same way as we depend on neighbours, and we expect them to behave decently when we are in difficulty. A retailer who doubles the price of candles during a power cut may be sending a useful economic signal, but he is also telling us what kind of person he is, and customers have remarkably long memories."
+        "text": "What the same researchers also demonstrated was that people do not automatically object to every increase. If a shop's own costs have risen, customers will generally tolerate paying more. What they resent is the suspicion that somebody is deliberately profiting from their misfortune. I find this distinction entirely understandable. We depend on shops in much the same way as we depend on neighbours, and we expect them to behave decently when we are in difficulty. A retailer who doubles the price of candles during a power cut may be sending a useful economic signal, but he is also telling us what kind of person he is, and customers have remarkably long memories.",
+        "answers": [
+          {
+            "q": [30],
+            "s": "If a shop's own costs have risen, customers will generally tolerate paying more."
+          },
+          {
+            "q": [36],
+            "s": "What they resent is the suspicion that somebody is deliberately profiting from their misfortune."
+          },
+          {
+            "q": [36],
+            "s": "I find this distinction entirely understandable."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Yet our sense of fairness is also remarkably easy to manipulate. Few people complain that a cinema ticket is cheaper on a Tuesday afternoon, although this is precisely the same as saying that it is more expensive on a Saturday night. Restaurants that offer reduced prices to early diners are considered generous; an establishment that introduced a supplement at eight o'clock would be considered greedy. Everything depends on which price is presented as the normal one. Had Ivester announced that his machines would offer a discount in cold weather, he would probably have been congratulated."
+        "text": "Yet our sense of fairness is also remarkably easy to manipulate. Few people complain that a cinema ticket is cheaper on a Tuesday afternoon, although this is precisely the same as saying that it is more expensive on a Saturday night. Restaurants that offer reduced prices to early diners are considered generous; an establishment that introduced a supplement at eight o'clock would be considered greedy. Everything depends on which price is presented as the normal one. Had Ivester announced that his machines would offer a discount in cold weather, he would probably have been congratulated.",
+        "answers": [
+          {
+            "q": [31],
+            "s": "Yet our sense of fairness is also remarkably easy to manipulate."
+          },
+          {
+            "q": [32],
+            "s": "Few people complain that a cinema ticket is cheaper on a Tuesday afternoon, although this is precisely the same as saying that it is more expensive on a Saturday night."
+          },
+          {
+            "q": [32],
+            "s": "Restaurants that offer reduced prices to early diners are considered generous; an establishment that introduced a supplement at eight o'clock would be considered greedy."
+          },
+          {
+            "q": [31],
+            "s": "Everything depends on which price is presented as the normal one."
+          },
+          {
+            "q": [37],
+            "s": "Had Ivester announced that his machines would offer a discount in cold weather, he would probably have been congratulated."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Familiarity matters as well. When American airlines began to vary their fares from day to day in the 1980s, passengers were bewildered to discover that the person in the next seat had paid half as much. Nowadays hardly anyone expects two passengers to have paid the same amount, and most of us have learned to book early or to be flexible. It would be tempting to conclude that people can become accustomed to anything, and that the current indignation about the constantly changing prices of concert tickets and taxi rides will eventually disappear. I am not convinced. Airline fares follow a pattern that travellers can learn and use to their own advantage. A price that alters while you are looking at it, for reasons that are never explained, offers no such opportunity."
+        "text": "Familiarity matters as well. When American airlines began to vary their fares from day to day in the 1980s, passengers were bewildered to discover that the person in the next seat had paid half as much. Nowadays hardly anyone expects two passengers to have paid the same amount, and most of us have learned to book early or to be flexible. It would be tempting to conclude that people can become accustomed to anything, and that the current indignation about the constantly changing prices of concert tickets and taxi rides will eventually disappear. I am not convinced. Airline fares follow a pattern that travellers can learn and use to their own advantage. A price that alters while you are looking at it, for reasons that are never explained, offers no such opportunity.",
+        "answers": [
+          {
+            "q": [33],
+            "s": "Airline fares follow a pattern that travellers can learn and use to their own advantage."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "This, it seems to me, is the genuine problem with the newest forms of pricing. Online retailers now possess an extraordinary quantity of information about their customers: where they live, what they have bought before, even what sort of telephone they are using. In principle it would be possible to calculate the maximum that each individual is willing to pay, and to charge precisely that. Companies almost invariably deny doing so, and convincing evidence is scarce. Nevertheless, the very possibility is damaging, because it destroys the assumption on which ordinary shopping is based, namely that the figure on the label is the same for everyone. It is worth remembering that fixed prices are themselves a fairly recent invention. Until the nineteenth century most goods were sold by bargaining, and the shopkeepers who first attached a label to their merchandise, several of them for religious reasons, did so because they believed that all customers deserved equal treatment."
+        "text": "This, it seems to me, is the genuine problem with the newest forms of pricing. Online retailers now possess an extraordinary quantity of information about their customers: where they live, what they have bought before, even what sort of telephone they are using. In principle it would be possible to calculate the maximum that each individual is willing to pay, and to charge precisely that. Companies almost invariably deny doing so, and convincing evidence is scarce. Nevertheless, the very possibility is damaging, because it destroys the assumption on which ordinary shopping is based, namely that the figure on the label is the same for everyone. It is worth remembering that fixed prices are themselves a fairly recent invention. Until the nineteenth century most goods were sold by bargaining, and the shopkeepers who first attached a label to their merchandise, several of them for religious reasons, did so because they believed that all customers deserved equal treatment.",
+        "answers": [
+          {
+            "q": [39],
+            "s": "Companies almost invariably deny doing so, and convincing evidence is scarce."
+          },
+          {
+            "q": [34],
+            "s": "Nevertheless, the very possibility is damaging, because it destroys the assumption on which ordinary shopping is based, namely that the figure on the label is the same for everyone."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "None of this means that prices should never change. Charging more for electricity in the early evening, for example, persuades people to run their washing machines at night, which reduces the need for additional power stations and benefits everybody. The test, I would suggest, is not whether a price varies but whether the seller would be comfortable explaining why. A business that can say openly, 'It costs more now, and here is the reason', has little to fear from its customers. An organisation that prefers to keep the reason to itself has probably already answered the question of whether its price is fair."
+        "text": "None of this means that prices should never change. Charging more for electricity in the early evening, for example, persuades people to run their washing machines at night, which reduces the need for additional power stations and benefits everybody. The test, I would suggest, is not whether a price varies but whether the seller would be comfortable explaining why. A business that can say openly, 'It costs more now, and here is the reason', has little to fear from its customers. An organisation that prefers to keep the reason to itself has probably already answered the question of whether its price is fair.",
+        "answers": [
+          {
+            "q": [35],
+            "s": "Charging more for electricity in the early evening, for example, persuades people to run their washing machines at night, which reduces the need for additional power stations and benefits everybody."
+          },
+          {
+            "q": [40],
+            "s": "An organisation that prefers to keep the reason to itself has probably already answered the question of whether its price is fair."
+          }
+        ]
       }
     ]
   },

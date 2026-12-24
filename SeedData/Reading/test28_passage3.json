@@ -15,31 +15,93 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "Early one morning last spring I stood on a bridge in Venice and attempted to photograph a canal. It was impossible, because on the opposite bridge approximately forty people were attempting to photograph me, or at any rate the view of which I had become an unfortunate part. We regarded one another with mutual irritation. Each of us, I suspect, was thinking that the city would be delightful if only it were not for the tourists, and it occurred to none of us to include himself or herself in the calculation. This comfortable illusion, that a tourist is always somebody else, seems to me the proper starting point for any discussion of the subject."
+        "text": "Early one morning last spring I stood on a bridge in Venice and attempted to photograph a canal. It was impossible, because on the opposite bridge approximately forty people were attempting to photograph me, or at any rate the view of which I had become an unfortunate part. We regarded one another with mutual irritation. Each of us, I suspect, was thinking that the city would be delightful if only it were not for the tourists, and it occurred to none of us to include himself or herself in the calculation. This comfortable illusion, that a tourist is always somebody else, seems to me the proper starting point for any discussion of the subject.",
+        "answers": [
+          {
+            "q": [27],
+            "s": "Each of us, I suspect, was thinking that the city would be delightful if only it were not for the tourists, and it occurred to none of us to include himself or herself in the calculation."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The case against tourism has become familiar. Residents of popular destinations are driven out by rising rents, as apartments are converted into holiday accommodation. Fragile environments are damaged: in 2018 the authorities in Thailand were obliged to close Maya Bay, which had been made famous by a Hollywood film, after the majority of its coral had been destroyed by the anchors of visiting boats. Inhabitants of Barcelona and the Canary Islands have organised demonstrations demanding immediate restrictions. According to one widely quoted study, tourism is responsible for approximately eight per cent of the world's greenhouse gas emissions, to which aviation makes a substantial contribution. Some commentators have accordingly reached a radical conclusion. The responsible traveller, they argue, is the one who does not travel."
+        "text": "The case against tourism has become familiar. Residents of popular destinations are driven out by rising rents, as apartments are converted into holiday accommodation. Fragile environments are damaged: in 2018 the authorities in Thailand were obliged to close Maya Bay, which had been made famous by a Hollywood film, after the majority of its coral had been destroyed by the anchors of visiting boats. Inhabitants of Barcelona and the Canary Islands have organised demonstrations demanding immediate restrictions. According to one widely quoted study, tourism is responsible for approximately eight per cent of the world's greenhouse gas emissions, to which aviation makes a substantial contribution. Some commentators have accordingly reached a radical conclusion. The responsible traveller, they argue, is the one who does not travel.",
+        "answers": [
+          {
+            "q": [28],
+            "s": "Fragile environments are damaged: in 2018 the authorities in Thailand were obliged to close Maya Bay, which had been made famous by a Hollywood film, after the majority of its coral had been destroyed by the anchors of visiting boats."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "I have considerable sympathy with this position, but I notice that it is expressed most confidently by people who have already been everywhere. It is easy to recommend the pleasures of the local park when one has seen the Himalayas. Moreover, the argument generally overlooks those for whom tourism is not an amusement but an occupation. Before the pandemic, roughly one in ten of the world's jobs depended on it, directly or indirectly, and in many small island nations the proportion was far higher. When the visitors disappeared in 2020, the canals of Venice were celebrated around the world for their clear water. Rather less attention was given to the hotel cleaners, guides and fishermen, in poorer countries, who had abruptly lost their income. Environmental campaigners seldom mentioned them."
+        "text": "I have considerable sympathy with this position, but I notice that it is expressed most confidently by people who have already been everywhere. It is easy to recommend the pleasures of the local park when one has seen the Himalayas. Moreover, the argument generally overlooks those for whom tourism is not an amusement but an occupation. Before the pandemic, roughly one in ten of the world's jobs depended on it, directly or indirectly, and in many small island nations the proportion was far higher. When the visitors disappeared in 2020, the canals of Venice were celebrated around the world for their clear water. Rather less attention was given to the hotel cleaners, guides and fishermen, in poorer countries, who had abruptly lost their income. Environmental campaigners seldom mentioned them.",
+        "answers": [
+          {
+            "q": [29],
+            "s": "I have considerable sympathy with this position, but I notice that it is expressed most confidently by people who have already been everywhere."
+          },
+          {
+            "q": [30],
+            "s": "When the visitors disappeared in 2020, the canals of Venice were celebrated around the world for their clear water."
+          },
+          {
+            "q": [30],
+            "s": "Rather less attention was given to the hotel cleaners, guides and fishermen, in poorer countries, who had abruptly lost their income."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Defenders of travel like to claim that it makes us better people. Mark Twain declared that it was fatal to prejudice, and the sentence has decorated travel brochures ever since. I should very much like to believe it. Unfortunately, the scientific evidence is considerably less encouraging than the brochures. Psychologists who have studied contact between different groups report that it does indeed reduce hostility, but principally when the participants meet as equals and cooperate in pursuit of a common objective. A fortnight beside a swimming pool, in which the only local inhabitants one encounters are carrying drinks, satisfies neither condition. It is entirely possible to travel around the world and to return with every one of one's opinions undisturbed."
+        "text": "Defenders of travel like to claim that it makes us better people. Mark Twain declared that it was fatal to prejudice, and the sentence has decorated travel brochures ever since. I should very much like to believe it. Unfortunately, the scientific evidence is considerably less encouraging than the brochures. Psychologists who have studied contact between different groups report that it does indeed reduce hostility, but principally when the participants meet as equals and cooperate in pursuit of a common objective. A fortnight beside a swimming pool, in which the only local inhabitants one encounters are carrying drinks, satisfies neither condition. It is entirely possible to travel around the world and to return with every one of one's opinions undisturbed.",
+        "answers": [
+          {
+            "q": [32],
+            "s": "Psychologists who have studied contact between different groups report that it does indeed reduce hostility, but principally when the participants meet as equals and cooperate in pursuit of a common objective."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "What, then, can be done? Several governments have experimented with charges. Since 2024 Venice has required day visitors to pay a small fee on its busiest dates, and Bhutan has for decades demanded a considerable daily sum from foreign tourists, which contributes to health care and education. Such measures raise useful revenue. Their effect on numbers is another matter. In Venice, a payment of five euros proved to be no obstacle to people who had already spent several hundred on reaching the city, and critics complained that the authorities were merely selling tickets to a museum in which people happened to live. A charge high enough to discourage visitors, on the other hand, turns travel into a privilege of the wealthy, which is precisely what it was two hundred years ago. I find it difficult to regard that as progress."
+        "text": "What, then, can be done? Several governments have experimented with charges. Since 2024 Venice has required day visitors to pay a small fee on its busiest dates, and Bhutan has for decades demanded a considerable daily sum from foreign tourists, which contributes to health care and education. Such measures raise useful revenue. Their effect on numbers is another matter. In Venice, a payment of five euros proved to be no obstacle to people who had already spent several hundred on reaching the city, and critics complained that the authorities were merely selling tickets to a museum in which people happened to live. A charge high enough to discourage visitors, on the other hand, turns travel into a privilege of the wealthy, which is precisely what it was two hundred years ago. I find it difficult to regard that as progress.",
+        "answers": [
+          {
+            "q": [31],
+            "s": "Since 2024 Venice has required day visitors to pay a small fee on its busiest dates, and Bhutan has for decades demanded a considerable daily sum from foreign tourists, which contributes to health care and education."
+          },
+          {
+            "q": [33],
+            "s": "In Venice, a payment of five euros proved to be no obstacle to people who had already spent several hundred on reaching the city, and critics complained that the authorities were merely selling tickets to a museum in which people happened to live."
+          },
+          {
+            "q": [34],
+            "s": "A charge high enough to discourage visitors, on the other hand, turns travel into a privilege of the wealthy, which is precisely what it was two hundred years ago."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "A more promising approach, in my opinion, is to consider not how many of us travel but how we do so. The greatest pressure is caused by what the industry calls the short break. Somebody who flies to four cities for a weekend each generates approximately four times the emissions of somebody who stays in one place for a month, sees little beyond the most celebrated monuments, and contributes almost nothing to the neighbourhoods in between. A person who remains for several weeks will inevitably begin to buy vegetables, get lost, and be bored. I attach particular importance to boredom. It is generally on the day when there is nothing left to see that one falls into conversation with the man at the bakery."
+        "text": "A more promising approach, in my opinion, is to consider not how many of us travel but how we do so. The greatest pressure is caused by what the industry calls the short break. Somebody who flies to four cities for a weekend each generates approximately four times the emissions of somebody who stays in one place for a month, sees little beyond the most celebrated monuments, and contributes almost nothing to the neighbourhoods in between. A person who remains for several weeks will inevitably begin to buy vegetables, get lost, and be bored. I attach particular importance to boredom. It is generally on the day when there is nothing left to see that one falls into conversation with the man at the bakery.",
+        "answers": [
+          {
+            "q": [37, 38],
+            "s": "Somebody who flies to four cities for a weekend each generates approximately four times the emissions of somebody who stays in one place for a month, sees little beyond the most celebrated monuments, and contributes almost nothing to the neighbourhoods in between."
+          },
+          {
+            "q": [35],
+            "s": "It is generally on the day when there is nothing left to see that one falls into conversation with the man at the bakery."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "I am conscious that this recommendation is also a luxury, since not everybody has a month to spare. But most of us could travel half as often and stay twice as long, and I suspect that we would remember more. The question with which I began was the wrong one. Tourists should not necessarily stay at home. They should, however, stay somewhere, for long enough to discover that it is not a view but a place, and that other people were living there before they arrived."
+        "text": "I am conscious that this recommendation is also a luxury, since not everybody has a month to spare. But most of us could travel half as often and stay twice as long, and I suspect that we would remember more. The question with which I began was the wrong one. Tourists should not necessarily stay at home. They should, however, stay somewhere, for long enough to discover that it is not a view but a place, and that other people were living there before they arrived.",
+        "answers": [
+          {
+            "q": [39],
+            "s": "But most of us could travel half as often and stay twice as long, and I suspect that we would remember more."
+          }
+        ]
       }
     ]
   },

@@ -15,31 +15,97 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "In the park near my home there is a climbing frame which has been designed, as far as I can determine, by lawyers. It is low, smooth and brightly coloured, and it stands on a thick rubber surface that would be appropriate for the landing of a small aircraft. On most afternoons it is deserted. The children are fifty metres away, in a row of overgrown trees behind the car park, where they are doing something with a rope that their parents would prefer not to see. I have come to regard this scene as a summary of everything that has gone wrong with our attitude to childhood."
+        "text": "In the park near my home there is a climbing frame which has been designed, as far as I can determine, by lawyers. It is low, smooth and brightly coloured, and it stands on a thick rubber surface that would be appropriate for the landing of a small aircraft. On most afternoons it is deserted. The children are fifty metres away, in a row of overgrown trees behind the car park, where they are doing something with a rope that their parents would prefer not to see. I have come to regard this scene as a summary of everything that has gone wrong with our attitude to childhood.",
+        "answers": [
+          {
+            "q": [27],
+            "s": "On most afternoons it is deserted."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The available statistics are remarkable. In 1971 approximately eighty per cent of English children aged seven and eight walked to school without an adult. By 1990 the figure had collapsed to nine per cent, and there is little reason to suppose that it has recovered. Nothing comparable had happened to the actual level of danger. Attacks by strangers, which parents mention most frequently as the reason for their anxiety, were extremely rare in 1971 and are extremely rare today. The increase in traffic is a more rational concern, although it is worth recalling who is sitting in many of the cars that surround the school gates every morning. What has changed most dramatically is not the neighbourhood but our tolerance of uncertainty."
+        "text": "The available statistics are remarkable. In 1971 approximately eighty per cent of English children aged seven and eight walked to school without an adult. By 1990 the figure had collapsed to nine per cent, and there is little reason to suppose that it has recovered. Nothing comparable had happened to the actual level of danger. Attacks by strangers, which parents mention most frequently as the reason for their anxiety, were extremely rare in 1971 and are extremely rare today. The increase in traffic is a more rational concern, although it is worth recalling who is sitting in many of the cars that surround the school gates every morning. What has changed most dramatically is not the neighbourhood but our tolerance of uncertainty.",
+        "answers": [
+          {
+            "q": [28],
+            "s": "Attacks by strangers, which parents mention most frequently as the reason for their anxiety, were extremely rare in 1971 and are extremely rare today."
+          },
+          {
+            "q": [29],
+            "s": "The increase in traffic is a more rational concern, although it is worth recalling who is sitting in many of the cars that surround the school gates every morning."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Yet children actively seek out risk, and they do so everywhere. The Norwegian psychologist Ellen Sandseter, who has spent many hours observing playgrounds, identified six categories of dangerous play, including great heights, high speed, the use of sharp tools, and the possibility of getting lost. She concluded that the attraction serves an important developmental purpose. A child who climbs slightly higher than is comfortable experiences fear, discovers that it can be controlled, and is subsequently less afraid. Youngsters who are prevented from doing so do not become safer. They simply arrive at adolescence without having practised. It cannot be proved that the disappearance of adventurous play has caused the rise in anxiety among teenagers, and I would be suspicious of anybody who claimed otherwise, but the connection is at least plausible."
+        "text": "Yet children actively seek out risk, and they do so everywhere. The Norwegian psychologist Ellen Sandseter, who has spent many hours observing playgrounds, identified six categories of dangerous play, including great heights, high speed, the use of sharp tools, and the possibility of getting lost. She concluded that the attraction serves an important developmental purpose. A child who climbs slightly higher than is comfortable experiences fear, discovers that it can be controlled, and is subsequently less afraid. Youngsters who are prevented from doing so do not become safer. They simply arrive at adolescence without having practised. It cannot be proved that the disappearance of adventurous play has caused the rise in anxiety among teenagers, and I would be suspicious of anybody who claimed otherwise, but the connection is at least plausible.",
+        "answers": [
+          {
+            "q": [31],
+            "s": "It cannot be proved that the disappearance of adventurous play has caused the rise in anxiety among teenagers, and I would be suspicious of anybody who claimed otherwise, but the connection is at least plausible."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "There was a time when this was better understood. In 1943, during the German occupation of Denmark, the landscape architect Carl Theodor Sørensen opened what became known as a 'junk playground' on the outskirts of Copenhagen. He had noticed that children ignored the playgrounds that he had carefully designed, and preferred to amuse themselves on building sites. He therefore provided old planks, bricks, hammers and nails, together with one adult who was instructed not to interfere. The idea was introduced to Britain by Lady Allen of Hurtwood, who famously remarked that a broken bone was better than a broken spirit. Visitors were horrified by the untidiness, but the number of accidents was, by most accounts, surprisingly low."
+        "text": "There was a time when this was better understood. In 1943, during the German occupation of Denmark, the landscape architect Carl Theodor Sørensen opened what became known as a 'junk playground' on the outskirts of Copenhagen. He had noticed that children ignored the playgrounds that he had carefully designed, and preferred to amuse themselves on building sites. He therefore provided old planks, bricks, hammers and nails, together with one adult who was instructed not to interfere. The idea was introduced to Britain by Lady Allen of Hurtwood, who famously remarked that a broken bone was better than a broken spirit. Visitors were horrified by the untidiness, but the number of accidents was, by most accounts, surprisingly low.",
+        "answers": [
+          {
+            "q": [32],
+            "s": "He had noticed that children ignored the playgrounds that he had carefully designed, and preferred to amuse themselves on building sites."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "This last observation is less paradoxical than it sounds. When we believe that we are protected, we take less care. Several researchers have reported that the introduction of soft surfaces has not been followed by the expected reduction in broken arms, conceivably because children misjudge the consequences of a fall. In New Zealand, a number of primary schools participated in an experiment in which the rules at break time were relaxed, so that pupils could climb trees and construct their own ramps. Experienced teachers had anticipated chaos. What several of them reported afterwards was that there was less bullying, since the children were too absorbed in what they were doing to be bored."
+        "text": "This last observation is less paradoxical than it sounds. When we believe that we are protected, we take less care. Several researchers have reported that the introduction of soft surfaces has not been followed by the expected reduction in broken arms, conceivably because children misjudge the consequences of a fall. In New Zealand, a number of primary schools participated in an experiment in which the rules at break time were relaxed, so that pupils could climb trees and construct their own ramps. Experienced teachers had anticipated chaos. What several of them reported afterwards was that there was less bullying, since the children were too absorbed in what they were doing to be bored.",
+        "answers": [
+          {
+            "q": [33],
+            "s": "What several of them reported afterwards was that there was less bullying, since the children were too absorbed in what they were doing to be bored."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "I do not wish to be misunderstood. A risk is something that a child can see and evaluate; a hazard is something that he or she cannot. A tall tree is a risk, whereas a rotten branch is a hazard, and it is entirely reasonable to expect adults to remove the second. Nor am I suggesting that parents are foolish. A mother who allows her nine-year-old to take the bus alone must reckon not only with a tiny probability of disaster but with the near certainty of being criticised, and in some countries even of being reported to the authorities. Individual courage is of limited value in such circumstances. If the majority of children in a street play outside, each of them is safe and nobody is judged. If only one does, that child is neither."
+        "text": "I do not wish to be misunderstood. A risk is something that a child can see and evaluate; a hazard is something that he or she cannot. A tall tree is a risk, whereas a rotten branch is a hazard, and it is entirely reasonable to expect adults to remove the second. Nor am I suggesting that parents are foolish. A mother who allows her nine-year-old to take the bus alone must reckon not only with a tiny probability of disaster but with the near certainty of being criticised, and in some countries even of being reported to the authorities. Individual courage is of limited value in such circumstances. If the majority of children in a street play outside, each of them is safe and nobody is judged. If only one does, that child is neither.",
+        "answers": [
+          {
+            "q": [34],
+            "s": "A tall tree is a risk, whereas a rotten branch is a hazard, and it is entirely reasonable to expect adults to remove the second."
+          },
+          {
+            "q": [36],
+            "s": "A mother who allows her nine-year-old to take the bus alone must reckon not only with a tiny probability of disaster but with the near certainty of being criticised, and in some countries even of being reported to the authorities."
+          },
+          {
+            "q": [37],
+            "s": "If the majority of children in a street play outside, each of them is safe and nobody is judged."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The solution must consequently be a collective one. Some cities now close residential streets to traffic for a few hours each week, which costs next to nothing, and the results have been encouraging. Insurance companies and local councils could be required to consider the benefits of an activity as well as its dangers. Above all, we might try to remember our own childhoods honestly. When I ask adults to describe their happiest memory of playing, they almost never mention a toy, and there is practically never a grown-up in the picture. There is generally a river, or a roof, or a fire. Then they look slightly embarrassed, and add that of course they would never permit their own children to do such a thing."
+        "text": "The solution must consequently be a collective one. Some cities now close residential streets to traffic for a few hours each week, which costs next to nothing, and the results have been encouraging. Insurance companies and local councils could be required to consider the benefits of an activity as well as its dangers. Above all, we might try to remember our own childhoods honestly. When I ask adults to describe their happiest memory of playing, they almost never mention a toy, and there is practically never a grown-up in the picture. There is generally a river, or a roof, or a fire. Then they look slightly embarrassed, and add that of course they would never permit their own children to do such a thing.",
+        "answers": [
+          {
+            "q": [38],
+            "s": "The solution must consequently be a collective one."
+          },
+          {
+            "q": [39],
+            "s": "Some cities now close residential streets to traffic for a few hours each week, which costs next to nothing, and the results have been encouraging."
+          },
+          {
+            "q": [40],
+            "s": "Insurance companies and local councils could be required to consider the benefits of an activity as well as its dangers."
+          },
+          {
+            "q": [35],
+            "s": "Then they look slightly embarrassed, and add that of course they would never permit their own children to do such a thing."
+          }
+        ]
       }
     ]
   },

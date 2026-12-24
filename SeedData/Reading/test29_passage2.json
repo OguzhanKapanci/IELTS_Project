@@ -15,27 +15,85 @@
     "paragraphs": [
       {
         "label": "A",
-        "text": "In 2009 visitors to the American Museum of Natural History in New York were invited to admire a length of brilliant golden cloth, more than three metres long and decorated with traditional patterns from Madagascar. The colour had not been produced with dye. The cloth had been woven entirely from the silk of the golden orb spider, and its manufacture had occupied approximately eighty people for four years. Every morning they collected wild spiders from telephone poles, placed them gently in a hand-operated machine that extracted the silk, and released them in the evening. More than a million spiders were required. The organisers, Simon Peers and Nicholas Godley, readily acknowledged that their method would never have any commercial application. It was simply an attempt to discover whether something so extraordinary could be done."
+        "text": "In 2009 visitors to the American Museum of Natural History in New York were invited to admire a length of brilliant golden cloth, more than three metres long and decorated with traditional patterns from Madagascar. The colour had not been produced with dye. The cloth had been woven entirely from the silk of the golden orb spider, and its manufacture had occupied approximately eighty people for four years. Every morning they collected wild spiders from telephone poles, placed them gently in a hand-operated machine that extracted the silk, and released them in the evening. More than a million spiders were required. The organisers, Simon Peers and Nicholas Godley, readily acknowledged that their method would never have any commercial application. It was simply an attempt to discover whether something so extraordinary could be done.",
+        "answers": [
+          {
+            "q": [14]
+          },
+          {
+            "q": [20],
+            "s": "The colour had not been produced with dye."
+          }
+        ]
       },
       {
         "label": "B",
-        "text": "The attraction of the material is easily explained. Weight for weight, the best spider silk is several times stronger than steel, but its most remarkable characteristic is the combination of strength with elasticity. Steel cable resists a heavy load but snaps if it is suddenly stretched. The thread by which a spider suspends itself can extend by about a third of its original length without breaking, absorbing an enormous quantity of energy in the process. This is precisely what is needed to stop a fast-moving insect, and it explains why silk is considered tougher than Kevlar, the synthetic fibre used in bulletproof clothing. Furthermore, whereas Kevlar is manufactured with concentrated acid at high temperatures, the spider achieves a superior result at the temperature of an ordinary garden, using little more than water and digested flies."
+        "text": "The attraction of the material is easily explained. Weight for weight, the best spider silk is several times stronger than steel, but its most remarkable characteristic is the combination of strength with elasticity. Steel cable resists a heavy load but snaps if it is suddenly stretched. The thread by which a spider suspends itself can extend by about a third of its original length without breaking, absorbing an enormous quantity of energy in the process. This is precisely what is needed to stop a fast-moving insect, and it explains why silk is considered tougher than Kevlar, the synthetic fibre used in bulletproof clothing. Furthermore, whereas Kevlar is manufactured with concentrated acid at high temperatures, the spider achieves a superior result at the temperature of an ordinary garden, using little more than water and digested flies.",
+        "answers": [
+          {
+            "q": [15]
+          },
+          {
+            "q": [21],
+            "s": "Steel cable resists a heavy load but snaps if it is suddenly stretched."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "The process takes place inside the animal's abdomen. A typical web-building spider possesses up to seven different kinds of gland, each of which produces a silk with particular properties: one for the framework of the web, another for the sticky spiral that traps the insects, a third for wrapping them, a fourth for protecting the eggs, and so on. The silk is stored as a concentrated liquid, composed of extremely long protein molecules. As it is drawn through a narrow, tapering tube towards the exit, water is removed and the acidity increases, and the molecules arrange themselves in parallel. The liquid thus becomes solid in a fraction of a second. Nothing is squandered, moreover. Many species consume their damaged web at the end of the night and use the same protein to construct a new one."
+        "text": "The process takes place inside the animal's abdomen. A typical web-building spider possesses up to seven different kinds of gland, each of which produces a silk with particular properties: one for the framework of the web, another for the sticky spiral that traps the insects, a third for wrapping them, a fourth for protecting the eggs, and so on. The silk is stored as a concentrated liquid, composed of extremely long protein molecules. As it is drawn through a narrow, tapering tube towards the exit, water is removed and the acidity increases, and the molecules arrange themselves in parallel. The liquid thus becomes solid in a fraction of a second. Nothing is squandered, moreover. Many species consume their damaged web at the end of the night and use the same protein to construct a new one.",
+        "answers": [
+          {
+            "q": [16]
+          },
+          {
+            "q": [23],
+            "s": "A typical web-building spider possesses up to seven different kinds of gland, each of which produces a silk with particular properties: one for the framework of the web, another for the sticky spiral that traps the insects, a third for wrapping them, a fourth for protecting the eggs, and so on."
+          },
+          {
+            "q": [24],
+            "s": "As it is drawn through a narrow, tapering tube towards the exit, water is removed and the acidity increases, and the molecules arrange themselves in parallel."
+          },
+          {
+            "q": [25],
+            "s": "Many species consume their damaged web at the end of the night and use the same protein to construct a new one."
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "Since the material is so desirable, it may appear surprising that nobody has established a spider farm. The possibility was in fact investigated three centuries ago. In 1709 a French magistrate, François-Xavier Bon, presented the Academy of Sciences with stockings and gloves made of spider silk, and the academy asked one of its members, René de Réaumur, to examine whether an industry could be based on it. His conclusion was discouraging. Silkworms live contentedly side by side and eat nothing but leaves. Spiders require living insects, and if they are kept together they prefer to eat one another. Réaumur calculated in addition that several hundred thousand of them would be needed to produce a single kilogram, and the project was quietly abandoned."
+        "text": "Since the material is so desirable, it may appear surprising that nobody has established a spider farm. The possibility was in fact investigated three centuries ago. In 1709 a French magistrate, François-Xavier Bon, presented the Academy of Sciences with stockings and gloves made of spider silk, and the academy asked one of its members, René de Réaumur, to examine whether an industry could be based on it. His conclusion was discouraging. Silkworms live contentedly side by side and eat nothing but leaves. Spiders require living insects, and if they are kept together they prefer to eat one another. Réaumur calculated in addition that several hundred thousand of them would be needed to produce a single kilogram, and the project was quietly abandoned.",
+        "answers": [
+          {
+            "q": [17]
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "Modern researchers have therefore attempted to manage without the spider. When the relevant genes had been identified around 1990, scientists began to transfer them to other organisms. Bacteria and yeast have been persuaded to manufacture the protein, and a Canadian company attracted considerable publicity by breeding goats that produced it in their milk. Each of these methods, however, encountered the same obstacle. Obtaining the protein is comparatively straightforward, but transforming it into a fibre is not, because no machine has been able to reproduce exactly what happens in the final few millimetres of the spider's body. The artificial threads were consequently much weaker than natural ones. A promising alternative was announced in 2023, when a Chinese team reported that it had introduced a spider gene into silkworms, which are already equipped with the necessary apparatus. The resulting fibre was reported to be six times tougher than Kevlar."
+        "text": "Modern researchers have therefore attempted to manage without the spider. When the relevant genes had been identified around 1990, scientists began to transfer them to other organisms. Bacteria and yeast have been persuaded to manufacture the protein, and a Canadian company attracted considerable publicity by breeding goats that produced it in their milk. Each of these methods, however, encountered the same obstacle. Obtaining the protein is comparatively straightforward, but transforming it into a fibre is not, because no machine has been able to reproduce exactly what happens in the final few millimetres of the spider's body. The artificial threads were consequently much weaker than natural ones. A promising alternative was announced in 2023, when a Chinese team reported that it had introduced a spider gene into silkworms, which are already equipped with the necessary apparatus. The resulting fibre was reported to be six times tougher than Kevlar.",
+        "answers": [
+          {
+            "q": [18]
+          },
+          {
+            "q": [22],
+            "s": "Obtaining the protein is comparatively straightforward, but transforming it into a fibre is not, because no machine has been able to reproduce exactly what happens in the final few millimetres of the spider's body."
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "If such a material can eventually be manufactured on an industrial scale, its uses are unlikely to be confined to cables and protective clothing. The ancient Greeks are said to have covered wounds with cobwebs, and contemporary surgeons are interested for similar reasons, since the human body appears to tolerate the protein exceptionally well. Experiments suggest that it could serve as a support along which damaged nerves can grow back, and that it would gradually dissolve when it was no longer required. Fine surgical thread and artificial ligaments are among the other possibilities. An additional advantage is environmental. Unlike synthetic fibres, which are derived from oil and survive for centuries, silk breaks down harmlessly in the soil. Perhaps the spider's greatest lesson is not how to make something strong, but how to make something strong that knows when to disappear."
+        "text": "If such a material can eventually be manufactured on an industrial scale, its uses are unlikely to be confined to cables and protective clothing. The ancient Greeks are said to have covered wounds with cobwebs, and contemporary surgeons are interested for similar reasons, since the human body appears to tolerate the protein exceptionally well. Experiments suggest that it could serve as a support along which damaged nerves can grow back, and that it would gradually dissolve when it was no longer required. Fine surgical thread and artificial ligaments are among the other possibilities. An additional advantage is environmental. Unlike synthetic fibres, which are derived from oil and survive for centuries, silk breaks down harmlessly in the soil. Perhaps the spider's greatest lesson is not how to make something strong, but how to make something strong that knows when to disappear.",
+        "answers": [
+          {
+            "q": [19]
+          },
+          {
+            "q": [26],
+            "s": "Experiments suggest that it could serve as a support along which damaged nerves can grow back, and that it would gradually dissolve when it was no longer required."
+          }
+        ]
       }
     ]
   },

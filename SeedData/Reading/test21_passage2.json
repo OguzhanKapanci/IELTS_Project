@@ -15,27 +15,97 @@
     "paragraphs": [
       {
         "label": "A",
-        "text": "Few creatures on the dinner tables of Europe have caused as much scientific confusion as the freshwater eel. For thousands of years people trapped them in rivers, lakes and marshes, yet nobody could explain where they came from. Other fish were regularly found full of eggs; eels never were. The Greek philosopher Aristotle, who had dissected numerous specimens, concluded in the fourth century BC that they possessed no sex at all and were generated spontaneously from mud. Later writers proposed equally imaginative explanations, suggesting that young eels grew from morning dew or from fragments of skin that adults rubbed off against rocks. Such theories survived for a surprisingly long time, principally because no one could produce any evidence to contradict them."
+        "text": "Few creatures on the dinner tables of Europe have caused as much scientific confusion as the freshwater eel. For thousands of years people trapped them in rivers, lakes and marshes, yet nobody could explain where they came from. Other fish were regularly found full of eggs; eels never were. The Greek philosopher Aristotle, who had dissected numerous specimens, concluded in the fourth century BC that they possessed no sex at all and were generated spontaneously from mud. Later writers proposed equally imaginative explanations, suggesting that young eels grew from morning dew or from fragments of skin that adults rubbed off against rocks. Such theories survived for a surprisingly long time, principally because no one could produce any evidence to contradict them.",
+        "answers": [
+          {
+            "q": [14]
+          }
+        ]
       },
       {
         "label": "B",
-        "text": "Progress came slowly. In the seventeenth century the Italian physician Francesco Redi observed that adult eels travelled down rivers to the sea in autumn, and that tiny transparent young ones swam upstream some months later. He concluded, correctly, that the animals must reproduce in salt water. It was not until 1777, however, that another Italian, Carlo Mondini, identified the ovaries of a female eel, proving that the species had reproductive organs after all. Locating a male proved even more frustrating. In 1876 an inexperienced student named Sigmund Freud, long before he became famous for his theories of the mind, was sent to Trieste, where he spent weeks dissecting around four hundred eels. The results were inconclusive, and he never returned to the subject. The fundamental difficulty, as we now understand, is that eels do not develop mature reproductive organs until they have begun their final journey to the ocean."
+        "text": "Progress came slowly. In the seventeenth century the Italian physician Francesco Redi observed that adult eels travelled down rivers to the sea in autumn, and that tiny transparent young ones swam upstream some months later. He concluded, correctly, that the animals must reproduce in salt water. It was not until 1777, however, that another Italian, Carlo Mondini, identified the ovaries of a female eel, proving that the species had reproductive organs after all. Locating a male proved even more frustrating. In 1876 an inexperienced student named Sigmund Freud, long before he became famous for his theories of the mind, was sent to Trieste, where he spent weeks dissecting around four hundred eels. The results were inconclusive, and he never returned to the subject. The fundamental difficulty, as we now understand, is that eels do not develop mature reproductive organs until they have begun their final journey to the ocean.",
+        "answers": [
+          {
+            "q": [15]
+          },
+          {
+            "q": [23],
+            "s": "In the seventeenth century the Italian physician Francesco Redi observed that adult eels travelled down rivers to the sea in autumn, and that tiny transparent young ones swam upstream some months later."
+          },
+          {
+            "q": [23],
+            "s": "He concluded, correctly, that the animals must reproduce in salt water."
+          },
+          {
+            "q": [21],
+            "s": "The results were inconclusive, and he never returned to the subject."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "The next breakthrough involved a creature that nobody had previously associated with eels. Zoologists were already familiar with a small, flat, transparent sea animal shaped like a leaf, which had been classified as a separate species. In the 1890s Giovanni Battista Grassi and his colleague Salvatore Calandruccio kept several of these animals in an aquarium and watched in astonishment as they gradually changed into young eels. The 'leaf fish' was simply the larva, the earliest stage of the eel's development. It is now known that the animal undergoes several such transformations during its lifetime. The larva becomes a thin, colourless 'glass eel' as it approaches the coast, then a brownish-yellow eel that may spend twenty years or more in fresh water, and finally a silver eel with considerably enlarged eyes and a stomach that has ceased to function."
+        "text": "The next breakthrough involved a creature that nobody had previously associated with eels. Zoologists were already familiar with a small, flat, transparent sea animal shaped like a leaf, which had been classified as a separate species. In the 1890s Giovanni Battista Grassi and his colleague Salvatore Calandruccio kept several of these animals in an aquarium and watched in astonishment as they gradually changed into young eels. The 'leaf fish' was simply the larva, the earliest stage of the eel's development. It is now known that the animal undergoes several such transformations during its lifetime. The larva becomes a thin, colourless 'glass eel' as it approaches the coast, then a brownish-yellow eel that may spend twenty years or more in fresh water, and finally a silver eel with considerably enlarged eyes and a stomach that has ceased to function.",
+        "answers": [
+          {
+            "q": [16]
+          },
+          {
+            "q": [20],
+            "s": "In the 1890s Giovanni Battista Grassi and his colleague Salvatore Calandruccio kept several of these animals in an aquarium and watched in astonishment as they gradually changed into young eels."
+          },
+          {
+            "q": [20],
+            "s": "The 'leaf fish' was simply the larva, the earliest stage of the eel's development."
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "If larvae could be found at sea, it followed that the smallest of them would be closest to the place where they had hatched. This was the reasoning of Johannes Schmidt, a Danish biologist who began his search in 1904 and persisted with it for nearly two decades, interrupted only by the First World War. Dragging fine nets across the Atlantic from a succession of ships, and persuading the crews of commercial vessels to collect samples on his behalf, he recorded the length of every larva that was captured. The measurements demanded extraordinary patience, as the smallest specimens were only a few millimetres long, but the pattern was unmistakable: the further west he sailed, the shorter the larvae became. In the early 1920s Schmidt announced that the breeding ground lay in the Sargasso Sea, to the south of Bermuda and some six thousand kilometres from the rivers of Europe."
+        "text": "If larvae could be found at sea, it followed that the smallest of them would be closest to the place where they had hatched. This was the reasoning of Johannes Schmidt, a Danish biologist who began his search in 1904 and persisted with it for nearly two decades, interrupted only by the First World War. Dragging fine nets across the Atlantic from a succession of ships, and persuading the crews of commercial vessels to collect samples on his behalf, he recorded the length of every larva that was captured. The measurements demanded extraordinary patience, as the smallest specimens were only a few millimetres long, but the pattern was unmistakable: the further west he sailed, the shorter the larvae became. In the early 1920s Schmidt announced that the breeding ground lay in the Sargasso Sea, to the south of Bermuda and some six thousand kilometres from the rivers of Europe.",
+        "answers": [
+          {
+            "q": [17]
+          },
+          {
+            "q": [22],
+            "s": "Dragging fine nets across the Atlantic from a succession of ships, and persuading the crews of commercial vessels to collect samples on his behalf, he recorded the length of every larva that was captured."
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "Convincing as this conclusion was, it rested on indirect evidence, since neither an adult eel nor an egg had ever been discovered there. Comparable investigations on the other side of the world proved more rewarding. Katsumi Tsukamoto of the University of Tokyo devoted more than thirty years to the Japanese eel, and in 2009 his team successfully collected its eggs near the Mariana Islands in the western Pacific. In the Atlantic, electronic tags have recently supplied some of the missing information. In a study published in 2022, researchers attached satellite transmitters to female eels released from the Azores, and some of them were followed all the way to the Sargasso Sea. Even so, nobody has yet witnessed European eels spawning in the wild."
+        "text": "Convincing as this conclusion was, it rested on indirect evidence, since neither an adult eel nor an egg had ever been discovered there. Comparable investigations on the other side of the world proved more rewarding. Katsumi Tsukamoto of the University of Tokyo devoted more than thirty years to the Japanese eel, and in 2009 his team successfully collected its eggs near the Mariana Islands in the western Pacific. In the Atlantic, electronic tags have recently supplied some of the missing information. In a study published in 2022, researchers attached satellite transmitters to female eels released from the Azores, and some of them were followed all the way to the Sargasso Sea. Even so, nobody has yet witnessed European eels spawning in the wild.",
+        "answers": [
+          {
+            "q": [18]
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "Solving the remaining puzzles has become a matter of urgency. The number of glass eels reaching European coasts has fallen by around ninety per cent since the early 1980s, and the species is now classified as critically endangered. Researchers have identified several contributing factors. Dams and hydroelectric stations obstruct the animals' routes in both directions; industrial pollutants accumulate in their fat; and an introduced parasite damages the swim bladder, the organ that allows them to control their depth. Illegal trade creates additional pressure, because glass eels command extraordinary prices in East Asia, where they are raised to full size on farms. Breeding eels in captivity would relieve this demand, but the larvae have proved exceptionally difficult to feed, and commercial production remains uneconomical. Environmental agencies in several countries have therefore installed specially designed ladders beside dams, covered with bristles or wet gravel, which enable young eels to climb past the obstruction. Such measures are inexpensive and effective, although they can assist only those eels that manage to reach the coast in the first place."
+        "text": "Solving the remaining puzzles has become a matter of urgency. The number of glass eels reaching European coasts has fallen by around ninety per cent since the early 1980s, and the species is now classified as critically endangered. Researchers have identified several contributing factors. Dams and hydroelectric stations obstruct the animals' routes in both directions; industrial pollutants accumulate in their fat; and an introduced parasite damages the swim bladder, the organ that allows them to control their depth. Illegal trade creates additional pressure, because glass eels command extraordinary prices in East Asia, where they are raised to full size on farms. Breeding eels in captivity would relieve this demand, but the larvae have proved exceptionally difficult to feed, and commercial production remains uneconomical. Environmental agencies in several countries have therefore installed specially designed ladders beside dams, covered with bristles or wet gravel, which enable young eels to climb past the obstruction. Such measures are inexpensive and effective, although they can assist only those eels that manage to reach the coast in the first place.",
+        "answers": [
+          {
+            "q": [19]
+          },
+          {
+            "q": [24],
+            "s": "Dams and hydroelectric stations obstruct the animals' routes in both directions; industrial pollutants accumulate in their fat; and an introduced parasite damages the swim bladder, the organ that allows them to control their depth."
+          },
+          {
+            "q": [25],
+            "s": "Illegal trade creates additional pressure, because glass eels command extraordinary prices in East Asia, where they are raised to full size on farms."
+          },
+          {
+            "q": [26],
+            "s": "Environmental agencies in several countries have therefore installed specially designed ladders beside dams, covered with bristles or wet gravel, which enable young eels to climb past the obstruction."
+          },
+          {
+            "q": [26],
+            "s": "Such measures are inexpensive and effective, although they can assist only those eels that manage to reach the coast in the first place."
+          }
+        ]
       }
     ]
   },

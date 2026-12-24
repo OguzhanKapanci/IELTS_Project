@@ -15,31 +15,97 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "In the autumn of 1906, the scientist Francis Galton visited a livestock fair in Plymouth, in the south-west of England, where visitors were invited to guess the weight of an ox once it had been slaughtered and prepared for sale. Around eight hundred people paid a small fee to take part. Galton, who had a lifelong interest in measurement, afterwards borrowed the tickets on which they had written their estimates. He had no high opinion of the judgement of ordinary people and expected the results to show how unreliable it was. Instead, he found that the middle value of all the guesses was 1,207 pounds, less than one per cent away from the true weight of 1,198 pounds. When he reported the finding in the journal Nature the following year, he admitted that the result reflected more credit on public judgement than he had expected."
+        "text": "In the autumn of 1906, the scientist Francis Galton visited a livestock fair in Plymouth, in the south-west of England, where visitors were invited to guess the weight of an ox once it had been slaughtered and prepared for sale. Around eight hundred people paid a small fee to take part. Galton, who had a lifelong interest in measurement, afterwards borrowed the tickets on which they had written their estimates. He had no high opinion of the judgement of ordinary people and expected the results to show how unreliable it was. Instead, he found that the middle value of all the guesses was 1,207 pounds, less than one per cent away from the true weight of 1,198 pounds. When he reported the finding in the journal Nature the following year, he admitted that the result reflected more credit on public judgement than he had expected.",
+        "answers": [
+          {
+            "q": [37],
+            "s": "He had no high opinion of the judgement of ordinary people and expected the results to show how unreliable it was."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Galton's experiment has since become the classic illustration of a phenomenon now widely known as the wisdom of crowds, a phrase popularised by the journalist James Surowiecki in a book of that name published in 2004. The basic principle is statistical. Each individual estimate contains some error, but if the errors are random, those that are too high will tend to cancel out those that are too low. As a result, the average will be closer to the truth than most of the individual guesses. The effect has been demonstrated many times, with tasks ranging from estimating the number of sweets in a jar to predicting the outcome of elections and sporting events."
+        "text": "Galton's experiment has since become the classic illustration of a phenomenon now widely known as the wisdom of crowds, a phrase popularised by the journalist James Surowiecki in a book of that name published in 2004. The basic principle is statistical. Each individual estimate contains some error, but if the errors are random, those that are too high will tend to cancel out those that are too low. As a result, the average will be closer to the truth than most of the individual guesses. The effect has been demonstrated many times, with tasks ranging from estimating the number of sweets in a jar to predicting the outcome of elections and sporting events.",
+        "answers": [
+          {
+            "q": [38],
+            "s": "Each individual estimate contains some error, but if the errors are random, those that are too high will tend to cancel out those that are too low."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Surowiecki was careful to stress, however, that crowds are wise only under certain conditions. The members of the group must hold a diversity of opinions, drawing on different information and approaches. Their judgements must be independent, so that one person's estimate is not influenced by another's. And there must be some method of combining their judgements into a single answer. When these conditions are not met, crowds can be remarkably foolish. Financial bubbles, in which investors pay ever higher prices for assets simply because others are doing the same, are a familiar example of what happens when independence breaks down and people follow the herd."
+        "text": "Surowiecki was careful to stress, however, that crowds are wise only under certain conditions. The members of the group must hold a diversity of opinions, drawing on different information and approaches. Their judgements must be independent, so that one person's estimate is not influenced by another's. And there must be some method of combining their judgements into a single answer. When these conditions are not met, crowds can be remarkably foolish. Financial bubbles, in which investors pay ever higher prices for assets simply because others are doing the same, are a familiar example of what happens when independence breaks down and people follow the herd.",
+        "answers": [
+          {
+            "q": [30],
+            "s": "Surowiecki was careful to stress, however, that crowds are wise only under certain conditions."
+          },
+          {
+            "q": [27],
+            "s": "Financial bubbles, in which investors pay ever higher prices for assets simply because others are doing the same, are a familiar example of what happens when independence breaks down and people follow the herd."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The fragility of the effect was demonstrated in an experiment carried out in Switzerland in 2011 by Jan Lorenz and his colleagues. Participants were asked to estimate a series of quantities, such as the number of murders recorded in the country in a particular year, and were offered small payments for accurate answers. Some participants answered without any knowledge of what others had said, while others were shown the estimates of the rest of their group before answering again. Exposure to the opinions of others reduced the range of the estimates without making the group's average any more accurate. At the same time, participants became more confident in their answers. The researchers considered this combination particularly worrying, since it suggests that social influence can make groups more certain while leaving them no closer to the truth."
+        "text": "The fragility of the effect was demonstrated in an experiment carried out in Switzerland in 2011 by Jan Lorenz and his colleagues. Participants were asked to estimate a series of quantities, such as the number of murders recorded in the country in a particular year, and were offered small payments for accurate answers. Some participants answered without any knowledge of what others had said, while others were shown the estimates of the rest of their group before answering again. Exposure to the opinions of others reduced the range of the estimates without making the group's average any more accurate. At the same time, participants became more confident in their answers. The researchers considered this combination particularly worrying, since it suggests that social influence can make groups more certain while leaving them no closer to the truth.",
+        "answers": [
+          {
+            "q": [39],
+            "s": "Exposure to the opinions of others reduced the range of the estimates without making the group's average any more accurate."
+          },
+          {
+            "q": [39],
+            "s": "At the same time, participants became more confident in their answers."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Organisations have nevertheless found ways to put collective judgement to practical use. In prediction markets, participants buy and sell contracts whose value depends on whether a particular event occurs, such as the election of a candidate or the launch of a product by a certain date. The prices at which the contracts trade can be interpreted as the group's estimate of the probability of the event, and in a number of cases such markets have produced forecasts that compare favourably with those of opinion polls and experts. Several large companies have experimented with internal markets in which employees bet on matters such as whether a project will be completed on schedule, although many of these schemes were later abandoned."
+        "text": "Organisations have nevertheless found ways to put collective judgement to practical use. In prediction markets, participants buy and sell contracts whose value depends on whether a particular event occurs, such as the election of a candidate or the launch of a product by a certain date. The prices at which the contracts trade can be interpreted as the group's estimate of the probability of the event, and in a number of cases such markets have produced forecasts that compare favourably with those of opinion polls and experts. Several large companies have experimented with internal markets in which employees bet on matters such as whether a project will be completed on schedule, although many of these schemes were later abandoned.",
+        "answers": [
+          {
+            "q": [28],
+            "s": "The prices at which the contracts trade can be interpreted as the group's estimate of the probability of the event, and in a number of cases such markets have produced forecasts that compare favourably with those of opinion polls and experts."
+          },
+          {
+            "q": [40],
+            "s": "Several large companies have experimented with internal markets in which employees bet on matters such as whether a project will be completed on schedule, although many of these schemes were later abandoned."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Research into forecasting has also shown that the quality of the individuals in a crowd still matters. In a forecasting tournament funded by an agency of the United States government, the psychologist Philip Tetlock and his colleagues recruited thousands of volunteers to predict political and economic events. A small proportion of them, whom Tetlock called 'superforecasters', proved consistently more accurate than the rest, and when they were placed in teams and their forecasts were combined, they performed better still. The lesson appears to be that combining judgements is most powerful when the individuals involved are themselves well informed and willing to revise their views in the light of new evidence."
+        "text": "Research into forecasting has also shown that the quality of the individuals in a crowd still matters. In a forecasting tournament funded by an agency of the United States government, the psychologist Philip Tetlock and his colleagues recruited thousands of volunteers to predict political and economic events. A small proportion of them, whom Tetlock called 'superforecasters', proved consistently more accurate than the rest, and when they were placed in teams and their forecasts were combined, they performed better still. The lesson appears to be that combining judgements is most powerful when the individuals involved are themselves well informed and willing to revise their views in the light of new evidence.",
+        "answers": [
+          {
+            "q": [29],
+            "s": "A small proportion of them, whom Tetlock called 'superforecasters', proved consistently more accurate than the rest, and when they were placed in teams and their forecasts were combined, they performed better still."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "What, then, should we conclude about the wisdom of crowds? In my view, the idea is both more useful and more limited than its popularity suggests. It is not a reason to trust public opinion on every question, still less to dismiss the value of expertise. Many of the questions on which societies must decide involve values rather than facts, and averaging opinions cannot settle them. But where a question has a factual answer and the conditions Surowiecki described can be maintained, combining many independent judgements is one of the cheapest and most reliable ways of reducing error. The greatest danger lies not in crowds themselves but in the ease with which, in an age of constant communication, their independence can be lost."
+        "text": "What, then, should we conclude about the wisdom of crowds? In my view, the idea is both more useful and more limited than its popularity suggests. It is not a reason to trust public opinion on every question, still less to dismiss the value of expertise. Many of the questions on which societies must decide involve values rather than facts, and averaging opinions cannot settle them. But where a question has a factual answer and the conditions Surowiecki described can be maintained, combining many independent judgements is one of the cheapest and most reliable ways of reducing error. The greatest danger lies not in crowds themselves but in the ease with which, in an age of constant communication, their independence can be lost.",
+        "answers": [
+          {
+            "q": [33, 34],
+            "s": "It is not a reason to trust public opinion on every question, still less to dismiss the value of expertise."
+          },
+          {
+            "q": [31],
+            "s": "Many of the questions on which societies must decide involve values rather than facts, and averaging opinions cannot settle them."
+          },
+          {
+            "q": [35],
+            "s": "But where a question has a factual answer and the conditions Surowiecki described can be maintained, combining many independent judgements is one of the cheapest and most reliable ways of reducing error."
+          },
+          {
+            "q": [36],
+            "s": "The greatest danger lies not in crowds themselves but in the ease with which, in an age of constant communication, their independence can be lost."
+          }
+        ]
       }
     ]
   },

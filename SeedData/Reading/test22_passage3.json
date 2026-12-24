@@ -15,31 +15,109 @@
     "paragraphs": [
       {
         "label": "",
-        "text": "Ask people to name the things they dislike about parties, and small talk will appear near the top of the list. Exchanging remarks about the weather, the journey or the weekend is generally regarded as a tedious obligation, a substitute for genuine conversation among people who have nothing to say to one another. Self-help books explain how to escape from it, and a number of fashionable dining clubs have gone so far as to ban it altogether. The contempt is understandable, but it rests on a misconception about what such conversation is for."
+        "text": "Ask people to name the things they dislike about parties, and small talk will appear near the top of the list. Exchanging remarks about the weather, the journey or the weekend is generally regarded as a tedious obligation, a substitute for genuine conversation among people who have nothing to say to one another. Self-help books explain how to escape from it, and a number of fashionable dining clubs have gone so far as to ban it altogether. The contempt is understandable, but it rests on a misconception about what such conversation is for.",
+        "answers": [
+          {
+            "q": [27],
+            "s": "The contempt is understandable, but it rests on a misconception about what such conversation is for."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "The anthropologist Bronisław Malinowski identified the misconception a century ago. In an essay published in 1923, he observed that a great deal of everyday speech is not intended to communicate information at all. When we ask a neighbour how she is, we are seldom requesting a medical report; we are indicating that we have noticed her and that our intentions are friendly. Malinowski called this 'phatic communion', and regarded it as one of the foundations of social life. Decades later the psychologist Robin Dunbar pursued a related idea, proposing that human language may have developed partly as a replacement for grooming, the patient cleaning of one another's fur by which monkeys and apes maintain their relationships. Dunbar's theory remains controversial, and it would be difficult to prove. Its attraction is that it explains why so much of our conversation appears to be about nothing in particular."
+        "text": "The anthropologist Bronisław Malinowski identified the misconception a century ago. In an essay published in 1923, he observed that a great deal of everyday speech is not intended to communicate information at all. When we ask a neighbour how she is, we are seldom requesting a medical report; we are indicating that we have noticed her and that our intentions are friendly. Malinowski called this 'phatic communion', and regarded it as one of the foundations of social life. Decades later the psychologist Robin Dunbar pursued a related idea, proposing that human language may have developed partly as a replacement for grooming, the patient cleaning of one another's fur by which monkeys and apes maintain their relationships. Dunbar's theory remains controversial, and it would be difficult to prove. Its attraction is that it explains why so much of our conversation appears to be about nothing in particular.",
+        "answers": [
+          {
+            "q": [28],
+            "s": "Its attraction is that it explains why so much of our conversation appears to be about nothing in particular."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "More recent research has examined what small talk does for us as individuals. In a well-known experiment, Nicholas Epley and Juliana Schroeder of the University of Chicago asked railway commuters to do one of three things on their journey to work: to start a conversation with a stranger, to sit in silence, or to behave as they normally would. Another group of commuters were asked to predict how enjoyable each option would be. The predictions were unambiguous: people expected the silent journey to be more pleasant than the conversation. The results were precisely the reverse. Those who had talked to a stranger reported the most positive journey, and, contrary to what one might suppose, this was true of shy people as well as of outgoing ones. The explanation appears to lie in a simple misunderstanding. Each commuter assumed that other passengers had no wish to be disturbed, and since nobody spoke, nobody discovered that the assumption was false."
+        "text": "More recent research has examined what small talk does for us as individuals. In a well-known experiment, Nicholas Epley and Juliana Schroeder of the University of Chicago asked railway commuters to do one of three things on their journey to work: to start a conversation with a stranger, to sit in silence, or to behave as they normally would. Another group of commuters were asked to predict how enjoyable each option would be. The predictions were unambiguous: people expected the silent journey to be more pleasant than the conversation. The results were precisely the reverse. Those who had talked to a stranger reported the most positive journey, and, contrary to what one might suppose, this was true of shy people as well as of outgoing ones. The explanation appears to lie in a simple misunderstanding. Each commuter assumed that other passengers had no wish to be disturbed, and since nobody spoke, nobody discovered that the assumption was false.",
+        "answers": [
+          {
+            "q": [29],
+            "s": "The predictions were unambiguous: people expected the silent journey to be more pleasant than the conversation."
+          },
+          {
+            "q": [29],
+            "s": "The results were precisely the reverse."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Even the briefest encounters seem to count. Gillian Sandstrom and Elizabeth Dunn, working in Canada, instructed some customers at a busy café to complete their purchase as efficiently as possible, and others to smile, make eye contact and have a short conversation with the person serving them. The second group left in a better mood and with a stronger sense of belonging to the community. Sandstrom attaches considerable importance to what sociologists call weak ties: the numerous people whom we recognise without knowing well, such as the receptionist, the dog owner in the park or the man at the newspaper stand. Such acquaintances cannot replace close friends, but on days when we have more contact with them than usual, we generally feel happier."
+        "text": "Even the briefest encounters seem to count. Gillian Sandstrom and Elizabeth Dunn, working in Canada, instructed some customers at a busy café to complete their purchase as efficiently as possible, and others to smile, make eye contact and have a short conversation with the person serving them. The second group left in a better mood and with a stronger sense of belonging to the community. Sandstrom attaches considerable importance to what sociologists call weak ties: the numerous people whom we recognise without knowing well, such as the receptionist, the dog owner in the park or the man at the newspaper stand. Such acquaintances cannot replace close friends, but on days when we have more contact with them than usual, we generally feel happier.",
+        "answers": [
+          {
+            "q": [30],
+            "s": "Even the briefest encounters seem to count."
+          },
+          {
+            "q": [30],
+            "s": "The second group left in a better mood and with a stronger sense of belonging to the community."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "It is sometimes objected that small talk occupies time which could be devoted to more meaningful discussion. An influential study led by Matthias Mehl in 2010, which recorded fragments of students' daily conversations, did indeed find that the happiest participants had fewer trivial exchanges and more substantial ones. Some newspapers concluded that small talk was making people miserable. When Mehl and his colleagues repeated the investigation with a much larger and more varied group of adults, however, the supposed harm disappeared. Deep conversations were still associated with well-being, but small talk was simply neutral. Mehl himself has compared it to the inactive ingredient in a pill: it does nothing by itself, yet the medicine could not be delivered without it."
+        "text": "It is sometimes objected that small talk occupies time which could be devoted to more meaningful discussion. An influential study led by Matthias Mehl in 2010, which recorded fragments of students' daily conversations, did indeed find that the happiest participants had fewer trivial exchanges and more substantial ones. Some newspapers concluded that small talk was making people miserable. When Mehl and his colleagues repeated the investigation with a much larger and more varied group of adults, however, the supposed harm disappeared. Deep conversations were still associated with well-being, but small talk was simply neutral. Mehl himself has compared it to the inactive ingredient in a pill: it does nothing by itself, yet the medicine could not be delivered without it.",
+        "answers": [
+          {
+            "q": [31],
+            "s": "When Mehl and his colleagues repeated the investigation with a much larger and more varied group of adults, however, the supposed harm disappeared."
+          },
+          {
+            "q": [31],
+            "s": "Deep conversations were still associated with well-being, but small talk was simply neutral."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "That comparison seems to me exactly right. Nobody begins a friendship by discussing their deepest fears. We approach by stages, and the harmless remark about the rain is an invitation that can be accepted or politely declined without embarrassment on either side. The real failing of most small talk is not that it is trivial but that it stops too soon. Research by Epley and others suggests that people underestimate how interested a stranger will be in a more personal answer, and consequently retreat to safe subjects long after they could have abandoned them. A question such as 'What do you enjoy about your work?' demands only slightly more courage than 'What do you do?', and it is considerably more likely to lead somewhere."
+        "text": "That comparison seems to me exactly right. Nobody begins a friendship by discussing their deepest fears. We approach by stages, and the harmless remark about the rain is an invitation that can be accepted or politely declined without embarrassment on either side. The real failing of most small talk is not that it is trivial but that it stops too soon. Research by Epley and others suggests that people underestimate how interested a stranger will be in a more personal answer, and consequently retreat to safe subjects long after they could have abandoned them. A question such as 'What do you enjoy about your work?' demands only slightly more courage than 'What do you do?', and it is considerably more likely to lead somewhere.",
+        "answers": [
+          {
+            "q": [32, 33],
+            "s": "We approach by stages, and the harmless remark about the rain is an invitation that can be accepted or politely declined without embarrassment on either side."
+          },
+          {
+            "q": [34],
+            "s": "The real failing of most small talk is not that it is trivial but that it stops too soon."
+          },
+          {
+            "q": [35],
+            "s": "Research by Epley and others suggests that people underestimate how interested a stranger will be in a more personal answer, and consequently retreat to safe subjects long after they could have abandoned them."
+          },
+          {
+            "q": [36],
+            "s": "A question such as 'What do you enjoy about your work?' demands only slightly more courage than 'What do you do?', and it is considerably more likely to lead somewhere."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "There is, admittedly, a cultural element in all this. In Finland a shared silence is often considered comfortable rather than awkward, and visitors who attempt to fill it may be regarded as insincere. No rule applies everywhere, and people who genuinely prefer to read on the train should not be made to feel guilty. But in societies where growing numbers of people live alone, work from home and pay for their shopping at a machine, the opportunities for casual contact are disappearing, and very few of us seem to have noticed. We design our cities and services to save time, and count every avoided conversation as an improvement. It may be that we have been removing something useful, and that the few minutes we gain are worth rather less than what we have lost."
+        "text": "There is, admittedly, a cultural element in all this. In Finland a shared silence is often considered comfortable rather than awkward, and visitors who attempt to fill it may be regarded as insincere. No rule applies everywhere, and people who genuinely prefer to read on the train should not be made to feel guilty. But in societies where growing numbers of people live alone, work from home and pay for their shopping at a machine, the opportunities for casual contact are disappearing, and very few of us seem to have noticed. We design our cities and services to save time, and count every avoided conversation as an improvement. It may be that we have been removing something useful, and that the few minutes we gain are worth rather less than what we have lost.",
+        "answers": [
+          {
+            "q": [37],
+            "s": "There is, admittedly, a cultural element in all this."
+          },
+          {
+            "q": [37],
+            "s": "In Finland a shared silence is often considered comfortable rather than awkward, and visitors who attempt to fill it may be regarded as insincere."
+          },
+          {
+            "q": [38],
+            "s": "No rule applies everywhere, and people who genuinely prefer to read on the train should not be made to feel guilty."
+          },
+          {
+            "q": [40],
+            "s": "But in societies where growing numbers of people live alone, work from home and pay for their shopping at a machine, the opportunities for casual contact are disappearing, and very few of us seem to have noticed."
+          }
+        ]
       }
     ]
   },

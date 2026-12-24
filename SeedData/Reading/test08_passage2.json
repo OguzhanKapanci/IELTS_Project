@@ -15,27 +15,83 @@
     "paragraphs": [
       {
         "label": "A",
-        "text": "Every day, millions of people spend part of their lives standing in line: at supermarket checkouts, in airports, outside popular restaurants and on the telephone, listening to recorded music while they wait for an operator. Estimates of the total time involved vary enormously, but surveys in several countries suggest that the average adult spends the equivalent of several days a year waiting in one kind of queue or another. For businesses, this matters considerably. A customer who leaves a shop because the line is too long represents a lost sale, and one who has endured a frustrating wait may decide not to return at all. It is hardly surprising, then, that the study of queues has become a serious field of research, drawing on mathematics, economics and, increasingly, psychology."
+        "text": "Every day, millions of people spend part of their lives standing in line: at supermarket checkouts, in airports, outside popular restaurants and on the telephone, listening to recorded music while they wait for an operator. Estimates of the total time involved vary enormously, but surveys in several countries suggest that the average adult spends the equivalent of several days a year waiting in one kind of queue or another. For businesses, this matters considerably. A customer who leaves a shop because the line is too long represents a lost sale, and one who has endured a frustrating wait may decide not to return at all. It is hardly surprising, then, that the study of queues has become a serious field of research, drawing on mathematics, economics and, increasingly, psychology.",
+        "answers": [
+          {
+            "q": [17],
+            "s": "Estimates of the total time involved vary enormously, but surveys in several countries suggest that the average adult spends the equivalent of several days a year waiting in one kind of queue or another."
+          }
+        ]
       },
       {
         "label": "B",
-        "text": "The mathematical study of queues began in the early twentieth century, when the Danish engineer Agner Krarup Erlang investigated how many lines a telephone exchange needed in order to handle calls without excessive delays. His work laid the foundations of what is now known as queueing theory, which is used to design everything from call centres to computer networks. One of its most practical findings concerns the arrangement of lines. When customers form separate queues in front of several counters, a single slow transaction can hold up everyone behind it while other counters stand idle. A single line that feeds all the counters, by contrast, makes far more efficient use of the staff available. It is for this reason that banks and post offices in many countries have adopted the familiar winding queue."
+        "text": "The mathematical study of queues began in the early twentieth century, when the Danish engineer Agner Krarup Erlang investigated how many lines a telephone exchange needed in order to handle calls without excessive delays. His work laid the foundations of what is now known as queueing theory, which is used to design everything from call centres to computer networks. One of its most practical findings concerns the arrangement of lines. When customers form separate queues in front of several counters, a single slow transaction can hold up everyone behind it while other counters stand idle. A single line that feeds all the counters, by contrast, makes far more efficient use of the staff available. It is for this reason that banks and post offices in many countries have adopted the familiar winding queue.",
+        "answers": [
+          {
+            "q": [14],
+            "s": "The mathematical study of queues began in the early twentieth century, when the Danish engineer Agner Krarup Erlang investigated how many lines a telephone exchange needed in order to handle calls without excessive delays."
+          },
+          {
+            "q": [21, 22],
+            "s": "A single line that feeds all the counters, by contrast, makes far more efficient use of the staff available."
+          }
+        ]
       },
       {
         "label": "C",
-        "text": "Efficiency, however, is only part of the story. In an influential article published in 1985, the business consultant David Maister argued that the experience of waiting depends less on its actual length than on how it is perceived. Among his observations was that unoccupied time feels longer than occupied time, which is why restaurants hand menus to customers who are waiting for a table and why lifts in many buildings are surrounded by mirrors. Maister also noted that waits feel longer when people are anxious, when they do not know how long the wait will last, and when no explanation is given for a delay. A passenger who is told that a train will be twenty minutes late because of a signal failure is generally calmer than one who is simply left standing on the platform."
+        "text": "Efficiency, however, is only part of the story. In an influential article published in 1985, the business consultant David Maister argued that the experience of waiting depends less on its actual length than on how it is perceived. Among his observations was that unoccupied time feels longer than occupied time, which is why restaurants hand menus to customers who are waiting for a table and why lifts in many buildings are surrounded by mirrors. Maister also noted that waits feel longer when people are anxious, when they do not know how long the wait will last, and when no explanation is given for a delay. A passenger who is told that a train will be twenty minutes late because of a signal failure is generally calmer than one who is simply left standing on the platform.",
+        "answers": [
+          {
+            "q": [19, 20],
+            "s": "Among his observations was that unoccupied time feels longer than occupied time, which is why restaurants hand menus to customers who are waiting for a table and why lifts in many buildings are surrounded by mirrors."
+          },
+          {
+            "q": [19, 20, 23, 24],
+            "s": "Maister also noted that waits feel longer when people are anxious, when they do not know how long the wait will last, and when no explanation is given for a delay."
+          }
+        ]
       },
       {
         "label": "D",
-        "text": "A frequently quoted example of these principles comes from an airport in the United States. Passengers had complained persistently about the time they spent waiting for their luggage, even though the airport had hired additional staff and reduced the average wait to around eight minutes, well within industry standards. Closer analysis showed that passengers walked for only about a minute from their gate to the baggage hall and then spent the remaining seven minutes standing still. The solution was to move the arrival gates further from the baggage hall, so that passengers spent most of the time walking. The total time was unchanged, but complaints fell almost to zero."
+        "text": "A frequently quoted example of these principles comes from an airport in the United States. Passengers had complained persistently about the time they spent waiting for their luggage, even though the airport had hired additional staff and reduced the average wait to around eight minutes, well within industry standards. Closer analysis showed that passengers walked for only about a minute from their gate to the baggage hall and then spent the remaining seven minutes standing still. The solution was to move the arrival gates further from the baggage hall, so that passengers spent most of the time walking. The total time was unchanged, but complaints fell almost to zero.",
+        "answers": [
+          {
+            "q": [25],
+            "s": "Closer analysis showed that passengers walked for only about a minute from their gate to the baggage hall and then spent the remaining seven minutes standing still."
+          },
+          {
+            "q": [15, 26],
+            "s": "The solution was to move the arrival gates further from the baggage hall, so that passengers spent most of the time walking."
+          },
+          {
+            "q": [15, 26],
+            "s": "The total time was unchanged, but complaints fell almost to zero."
+          }
+        ]
       },
       {
         "label": "E",
-        "text": "Perhaps the strongest emotion associated with queuing is a sense of fairness. Richard Larson, a professor at the Massachusetts Institute of Technology who has studied queues for several decades, has argued that people are often more upset by someone pushing in ahead of them than by the length of the wait itself. Research has found that customers in systems with several lines frequently feel aggrieved when a neighbouring line moves faster, even if their own wait is no longer than average. The single winding queue has the advantage of guaranteeing that people are served in the order in which they arrived, which removes this source of frustration entirely. Social norms reinforce the principle. In many cultures, queue-jumping is regarded as a serious breach of good manners, and people who attempt it are likely to be challenged."
+        "text": "Perhaps the strongest emotion associated with queuing is a sense of fairness. Richard Larson, a professor at the Massachusetts Institute of Technology who has studied queues for several decades, has argued that people are often more upset by someone pushing in ahead of them than by the length of the wait itself. Research has found that customers in systems with several lines frequently feel aggrieved when a neighbouring line moves faster, even if their own wait is no longer than average. The single winding queue has the advantage of guaranteeing that people are served in the order in which they arrived, which removes this source of frustration entirely. Social norms reinforce the principle. In many cultures, queue-jumping is regarded as a serious breach of good manners, and people who attempt it are likely to be challenged.",
+        "answers": [
+          {
+            "q": [18],
+            "s": "Richard Larson, a professor at the Massachusetts Institute of Technology who has studied queues for several decades, has argued that people are often more upset by someone pushing in ahead of them than by the length of the wait itself."
+          },
+          {
+            "q": [21, 22],
+            "s": "The single winding queue has the advantage of guaranteeing that people are served in the order in which they arrived, which removes this source of frustration entirely."
+          }
+        ]
       },
       {
         "label": "F",
-        "text": "Technology is now reshaping the nature of waiting. Theme parks, restaurants and even hospitals increasingly use virtual queues, in which customers receive a time slot or a message on their phone telling them when to return. This allows people to spend the waiting time doing something else, which, in Maister's terms, turns unoccupied time into occupied time. Some theme parks have also been reported to display waiting times that are slightly longer than the real ones, so that visitors are pleasantly surprised when they reach the front sooner than expected. Critics point out, however, that systems which allow customers to pay for priority access may undermine the sense of fairness on which successful queues depend."
+        "text": "Technology is now reshaping the nature of waiting. Theme parks, restaurants and even hospitals increasingly use virtual queues, in which customers receive a time slot or a message on their phone telling them when to return. This allows people to spend the waiting time doing something else, which, in Maister's terms, turns unoccupied time into occupied time. Some theme parks have also been reported to display waiting times that are slightly longer than the real ones, so that visitors are pleasantly surprised when they reach the front sooner than expected. Critics point out, however, that systems which allow customers to pay for priority access may undermine the sense of fairness on which successful queues depend.",
+        "answers": [
+          {
+            "q": [16],
+            "s": "Some theme parks have also been reported to display waiting times that are slightly longer than the real ones, so that visitors are pleasantly surprised when they reach the front sooner than expected."
+          }
+        ]
       },
       {
         "label": "G",
