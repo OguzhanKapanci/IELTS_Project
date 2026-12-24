@@ -35,6 +35,25 @@
     const numbers = navButtons.map(b => Number(b.dataset.q));
     let currentNumber = numbers[0];
 
+    // ---------- Tarayıcı önerileri ----------
+    // Tarayıcı daha önce yazılan cevapları kutunun adına göre hatırlayıp öneriyor. Yazı kutularının adı
+    // her açılışta rastgele olur, eşleşecek geçmiş kalmaz; gerçek adlar gönderim sırasında yerine konur.
+    if ('onformdata' in window) {
+        const realNames = new Map();
+        for (const input of form.querySelectorAll('input.q-input')) {
+            const alias = 'f' + Math.random().toString(36).slice(2, 12) + realNames.size;
+            realNames.set(alias, input.name);
+            input.name = alias;
+        }
+        form.addEventListener('formdata', e => {
+            for (const [alias, name] of realNames) {
+                if (!e.formData.has(alias)) continue;
+                e.formData.set(name, e.formData.get(alias));
+                e.formData.delete(alias);
+            }
+        });
+    }
+
     // ---------- Cevaplar ----------
     function fieldsFor(number) {
         // Sadece cevap alanları: soru kutusunun (div.q) da data-number'ı var, onu dahil etme
@@ -196,6 +215,11 @@
 
     // Tarayıcıdaki taslak gönderimden sonra sonuç sayfasında silinir (gönderim başarısız olursa kaybolmasın)
     form.addEventListener('submit', e => {
+        // Cevap kutusunda Enter'a basmak testi bitirmesin: gönderim yalnızca onay penceresinden yapılır
+        if (!dialog.open) {
+            e.preventDefault();
+            return;
+        }
         if (!sync.beforeSubmit(e)) {
             dialog.close();
             return;
