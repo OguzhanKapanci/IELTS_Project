@@ -1,0 +1,246 @@
+{
+  "test": {
+    "title": "Academic Reading Test 29",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Why Do We Collect Things?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "My uncle owned four hundred and twelve corkscrews, although he did not drink wine. They hung in rows on the wall of his garage, each with a handwritten label indicating where and when it had been acquired, and nobody was permitted to touch them. When I asked him, as a child, what they were for, he appeared genuinely puzzled by the question. Approximately a third of adults are thought to collect something at some stage of their lives, and among children the proportion is far higher. Considered objectively, the habit is distinctly peculiar. We devote time, money and living space to objects that we have specifically decided not to use."
+      },
+      {
+        "label": "",
+        "text": "Psychologists have offered a variety of explanations, not all of them flattering. Sigmund Freud, who himself accumulated more than two thousand ancient figurines, attributed the urge to experiences in infancy, a theory that is seldom taken seriously today. A more influential account was provided by Russell Belk, a specialist in consumer behaviour, who argued in the 1980s that possessions become part of what he called the 'extended self'. We do not merely have our things, according to Belk; to some degree we are our things, which is why the victims of a burglary so often describe a feeling of personal violation. A collection, being the product of thousands of individual decisions, is an especially powerful statement of identity. I find this persuasive. My uncle was a shy man, and the corkscrews were by far the most talkative thing about him."
+      },
+      {
+        "label": "",
+        "text": "Others have concentrated on the activity rather than the object. The sociologists Brenda Danet and Tamar Katriel, who interviewed collectors of all ages in Israel, observed that collecting closely resembles a game. The participants establish rules for themselves, deciding what does and does not count, and then pursue a goal that is challenging but conceivably attainable, such as completing a series. In a world where most of our work is never really finished, they suggested, it is deeply satisfying to create a small territory in which perfection is possible. This would explain why the rules matter so intensely to collectors and appear so arbitrary to everybody else. My uncle rejected any corkscrew with a plastic handle, and he did so with real indignation."
+      },
+      {
+        "label": "",
+        "text": "There is, however, a paradox here. If completion is the objective, collectors ought to be delighted when they achieve it, and frequently they are not. The French philosopher Jean Baudrillard maintained that the missing item is in reality the most important one, because it is the search that gives the collection its life, and he suspected that many collectors secretly dread finding it. I once met a woman who had spent nineteen years looking for a particular teapot. When she finally discovered it, in a perfectly ordinary market, she was miserable for a month, and then began to collect milk jugs."
+      },
+      {
+        "label": "",
+        "text": "It should be emphasised that collecting is not the same as hoarding, although the two are regularly confused by journalists and by exasperated relatives. Hoarding is a recognised disorder, in which people experience severe distress at the prospect of discarding anything, however worthless, until their homes become dangerous. The collector, by contrast, is selective, organised and usually proud to display the results. The distinction is not one of quantity. A person with ten thousand carefully catalogued stamps is a collector, while somebody who cannot part with two hundred empty yoghurt pots probably requires assistance."
+      },
+      {
+        "label": "",
+        "text": "Whether collections have any value beyond the pleasure that they give their owners is a question on which opinions differ. Many are undoubtedly a burden to those who inherit them. Yet we should remember that a surprising number of the world's great museums originated in the enthusiasm of a private individual. The British Museum was founded in 1753 on the collection of a doctor, Hans Sloane, which comprised over seventy thousand objects, and natural history would be immeasurably poorer without the beetles and butterflies assembled by amateurs. Scientists have recently begun to use such collections in order to trace the effects of a changing climate. The people who caught the insects could not have imagined this purpose. They merely kept accurate labels, which turns out to have been sufficient."
+      },
+      {
+        "label": "",
+        "text": "The digital age might have been expected to bring the practice to an end. Why should anybody fill a room with records when practically all the music ever recorded can be summoned with a finger? Instead, sales of vinyl records have increased almost every year since 2006, and a considerable proportion of the buyers admit that they do not possess anything to play them on. It appears that access is not the same as ownership, and that we still want something to hold. When my uncle died, a museum politely declined the corkscrews, and they were divided among his nephews and nieces. Mine is an ugly thing in the shape of a parrot. According to the label, it was purchased in Lisbon on 4 May 1971, and I would not dream of opening a bottle with it."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "What does the writer find strange about collecting in general?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Children lose interest in it so quickly."
+            },
+            {
+              "key": "B",
+              "text": "The objects are deliberately not used."
+            },
+            {
+              "key": "C",
+              "text": "Few people are willing to discuss it."
+            },
+            {
+              "key": "D",
+              "text": "Collectors rarely know what their objects are worth."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "What does the writer say about the uncle in the second paragraph?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "His collection said more about him than he did."
+            },
+            {
+              "key": "B",
+              "text": "He had unhappy experiences as a child."
+            },
+            {
+              "key": "C",
+              "text": "He was upset when he was the victim of a burglary."
+            },
+            {
+              "key": "D",
+              "text": "He could not explain Belk's theory."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "Why does the writer mention the woman who found a teapot?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "to show how expensive collecting can be"
+            },
+            {
+              "key": "B",
+              "text": "to prove that patience is always rewarded"
+            },
+            {
+              "key": "C",
+              "text": "to give an example of a very unusual collection"
+            },
+            {
+              "key": "D",
+              "text": "to illustrate the idea that finding the last object can be disappointing"
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "According to the writer, what is the main difference between collectors and hoarders?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "the size of their homes"
+            },
+            {
+              "key": "B",
+              "text": "the number of objects that they own"
+            },
+            {
+              "key": "C",
+              "text": "the way in which they choose and arrange things"
+            },
+            {
+              "key": "D",
+              "text": "the amount of money that they spend"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 31,
+      "endNumber": 35,
+      "instructions": "Look at the following statements (Questions 31–35) and the list of people below. Match each statement with the correct person or people, A–D. You may use any letter more than once.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Sigmund Freud"
+        },
+        {
+          "key": "B",
+          "text": "Russell Belk"
+        },
+        {
+          "key": "C",
+          "text": "Jean Baudrillard"
+        },
+        {
+          "key": "D",
+          "text": "Brenda Danet and Tamar Katriel"
+        }
+      ],
+      "layout": {
+        "boxTitle": "List of People"
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 31,
+          "text": "Looking for an object matters more than having it.",
+          "answer": "C"
+        },
+        {
+          "number": 32,
+          "text": "The things that we own form part of our personality.",
+          "answer": "B"
+        },
+        {
+          "number": 33,
+          "text": "Collectors invent their own system of what is allowed.",
+          "answer": "D"
+        },
+        {
+          "number": 34,
+          "text": "The desire to collect has its origin in the first years of life.",
+          "answer": "A"
+        },
+        {
+          "number": 35,
+          "text": "People enjoy collecting because it is something that can be completed, unlike most jobs.",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "It is always a pleasure to inherit a collection.",
+          "answer": "NO"
+        },
+        {
+          "number": 37,
+          "text": "Museums should pay more for private collections.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 38,
+          "text": "Amateur collections of insects have proved useful to science.",
+          "answer": "YES"
+        },
+        {
+          "number": 39,
+          "text": "People who buy vinyl records always intend to listen to them.",
+          "answer": "NO"
+        },
+        {
+          "number": 40,
+          "text": "The writer is unwilling to use the corkscrew that belonged to the uncle.",
+          "answer": "YES"
+        }
+      ]
+    }
+  ]
+}

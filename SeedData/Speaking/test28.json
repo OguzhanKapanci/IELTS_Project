@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 28",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 28",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Ryan",
+    "part1": {
+      "topics": [
+        {
+          "name": "Your home",
+          "intro": "Let's talk about your home. Do you live in a house or an apartment?",
+          "questions": [
+            "Which room do you spend the most time in?",
+            "Is there anything that you would like to change about your home?",
+            "Would you like to live somewhere different in the future?"
+          ]
+        },
+        {
+          "name": "Flowers",
+          "intro": "Now let's talk about flowers.",
+          "questions": [
+            "Do you like having flowers in your home? Why or why not?",
+            "On what occasions do people in your country give flowers?",
+            "Have you ever grown flowers yourself?"
+          ]
+        },
+        {
+          "name": "Sunglasses",
+          "intro": "Let's move on to talk about sunglasses.",
+          "questions": [
+            "How often do you wear sunglasses?",
+            "Do you think that sunglasses are more about fashion or about protecting your eyes?",
+            "Would you spend a lot of money on a pair of sunglasses?",
+            "Have you ever lost a pair of sunglasses?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a small shop or café that you like going to.",
+      "points": [
+        "where it is",
+        "what it sells",
+        "how often you go there"
+      ],
+      "ending": "and explain why you like going to this shop or café.",
+      "roundingOff": "Do your friends go there too?"
+    },
+    "part3": {
+      "theme": "local businesses and shopping",
+      "questions": [
+        "What kinds of small shops are common in your country?",
+        "Why do some people prefer small shops to large supermarkets?",
+        "What are the difficulties of running a small business?",
+        "How has online shopping changed town centres?",
+        "Should governments help small businesses? How?",
+        "Do you think that people buy more things than they need?",
+        "Why do some shops attract more customers than others?",
+        "Will there still be shops in towns fifty years from now?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

@@ -1,0 +1,459 @@
+{
+  "test": {
+    "title": "Listening Test 30",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "holly": {
+      "name": "Holly",
+      "voice": "af_bella",
+      "lang": "en-us"
+    },
+    "greg": {
+      "name": "Greg",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 1,
+    "title": "Renting equipment for a ski trip",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test30/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a man phoning a ski store to rent some equipment. First, you have some time to look at questions 1 to 6."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 6."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "holly",
+      "text": "Snowline Rentals, good afternoon. This is Holly."
+    },
+    {
+      "s": "greg",
+      "text": "Hi, Holly. I'm coming up to the mountain with my family, and we need to rent some equipment. Can I do that over the phone, or do we have to come in?"
+    },
+    {
+      "s": "holly",
+      "text": "You can do most of it now. Then when you get here, we'll just check that everything fits. Have you skied before?"
+    },
+    {
+      "s": "greg",
+      "text": "I have, but it was a long time ago. My wife's pretty good, and the kids are complete beginners."
+    },
+    {
+      "s": "holly",
+      "text": "Sounds like most families. OK, let me take your name first.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "greg",
+      "text": "It's Greg Dunleavy. D-U-N-L-E-A-V-Y.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "holly",
+      "text": "D-U-N-L-E-A-V-Y. Great. And when are you coming, Greg?",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "greg",
+      "text": "We were hoping for February the fourteenth, but the hotel was full. So we'll be there from the twenty-first.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "holly",
+      "text": "The twenty-first of February. That's a good choice, actually. It's a lot quieter that week. And how long are you staying?",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "greg",
+      "text": "Five days. We go home on the twenty-sixth.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "holly",
+      "text": "All right. And where are you staying? I'm only asking because we can deliver to some of the hotels.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "greg",
+      "text": "We're not in a hotel now. We've rented a cabin. It's right behind the church, I think.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "holly",
+      "text": "Oh, I know those cabins. They're lovely. We don't deliver there, unfortunately, but it's only a five-minute walk. So, let's talk about sizes. How old are the children?",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "greg",
+      "text": "Ella's nine, and Max is six. He'll be seven in the summer.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "holly",
+      "text": "Six. OK, that's good news for you, because anyone under seven gets their skis for free. You'd only have to pay for his boots.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "greg",
+      "text": "Really? That's a nice surprise. Don't tell Ella.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "holly",
+      "text": "I won't say a word. Now, I'll need their height, and yours, but you can send me those by email. What I need from you now is the shoe size. The kids' feet will probably have grown by then, so we'll measure those here. What's yours?",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "greg",
+      "text": "I'm usually an eleven, but in ski boots, I seem to need something bigger. Last time I had elevens, and I lost two toenails. So let's say twelve.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "holly",
+      "text": "Ouch. Twelve it is. And your wife has her own boots?",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "greg",
+      "text": "She's got her own everything. Boots, skis, the lot. The only thing that she'd like to rent is a helmet. Hers is about fifteen years old, and there's a crack in it.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "holly",
+      "text": "Then she definitely needs a new helmet. They're not just for show. I'll add one for her.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 7 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "holly",
+      "text": "So, let me go through what we've got. There are three different packages for skis and boots, and the main difference is the quality of the skis."
+    },
+    {
+      "s": "greg",
+      "text": "I don't think I'll notice the difference, to be honest. I'll be lying in the snow most of the time."
+    },
+    {
+      "s": "holly",
+      "text": "Then the Basic package is fine for you. That's twenty-four dollars a day. The skis are a little older, but they're very easy to turn. The only thing that isn't included is the poles. They're three dollars extra.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "greg",
+      "text": "Poles. OK. I'd better have those, or I won't be able to stand up.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "holly",
+      "text": "Then there's the Silver package, which is thirty-eight dollars a day. You get newer skis, and it includes a locker at the bottom of the lift. So you don't have to carry everything back to the cabin at night.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "greg",
+      "text": "A locker! Now, that does sound good. My arms still remember the last time.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "holly",
+      "text": "A lot of people choose it just for that. And then there's Gold. That's for people who really know what they're doing, so I don't think that you'll need it. It's fifty-five dollars a day, and you can change your skis whenever you like, if the snow's different, for example.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "greg",
+      "text": "Fifty-five a day? No, that would be wasted on me. I'll take the Silver one for myself, and for Ella as well. What about lessons? The kids will need some.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "holly",
+      "text": "We don't teach, but we work with the ski school next door. If you rent from us, you get ten percent off a group lesson. They start at nine thirty every morning, and they meet by the clock. You can't miss it, it's enormous. It's been ten minutes slow for as long as I can remember.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "greg",
+      "text": "By the clock, at nine thirty. Real time, or clock time?",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "holly",
+      "text": "Ha! Real time. And I'd book those soon, because the groups are small."
+    },
+    {
+      "s": "greg",
+      "text": "I'll do it tonight. Do I need to pay for the equipment now?"
+    },
+    {
+      "s": "holly",
+      "text": "Just a deposit of fifty dollars. You can cancel up to a week before, and you'll get all of it back."
+    },
+    {
+      "s": "greg",
+      "text": "That's fair. Should we come and pick up everything on the first morning?"
+    },
+    {
+      "s": "holly",
+      "text": "I'd come the evening before, if you can. We're open until eight. In the morning, there's a line out the door, and everybody's in a hurry, and everybody's wearing the wrong socks."
+    },
+    {
+      "s": "greg",
+      "text": "The evening before. Good tip. What kind of socks should we bring?"
+    },
+    {
+      "s": "holly",
+      "text": "Just one pair each, thin ones. People think that two pairs are warmer, but they aren't. They only give you blisters."
+    },
+    {
+      "s": "greg",
+      "text": "I never knew that. That explains a lot about my toenails. Thanks, Holly. You've been really helpful."
+    },
+    {
+      "s": "holly",
+      "text": "My pleasure. Send me those heights when you get a chance, and I'll see you on the twentieth."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Snowline Rentals: customer details",
+        "lines": [
+          {
+            "q": 1
+          },
+          {
+            "q": 2
+          },
+          {
+            "q": 3
+          },
+          {
+            "h": "Family"
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "q": 6
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Name: Greg ________",
+          "answer": "Dunleavy"
+        },
+        {
+          "number": 2,
+          "text": "First day of stay: February ________",
+          "answer": "21",
+          "acceptedAnswers": [
+            "21",
+            "21st",
+            "twenty-first",
+            "twenty first"
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Staying in a ________ behind the church",
+          "answer": "cabin"
+        },
+        {
+          "number": 4,
+          "text": "Ella is nine and Max is ________ years old",
+          "answer": "6",
+          "acceptedAnswers": [
+            "6",
+            "six"
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Greg's boot size: ________",
+          "answer": "12",
+          "acceptedAnswers": [
+            "12",
+            "twelve"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Greg's wife wants to rent a ________",
+          "answer": "helmet"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 10,
+      "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Packages and lessons",
+        "table": {
+          "columns": [
+            "",
+            "Price",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Basic package",
+              "$24 a day",
+              "{7} are not included"
+            ],
+            [
+              "Silver package",
+              "$38 a day",
+              "newer skis; the price includes a {8}"
+            ],
+            [
+              "Gold package",
+              "${9} a day",
+              "skis can be changed at any time"
+            ],
+            [
+              "Group lessons",
+              "10% discount",
+              "start at 9:30; meet by the {10}"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 7,
+          "text": "Basic package: ________ are not included",
+          "answer": "poles",
+          "acceptedAnswers": [
+            "poles"
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Silver package: the price includes a ________",
+          "answer": "locker"
+        },
+        {
+          "number": 9,
+          "text": "Gold package: $________ a day",
+          "answer": "55",
+          "acceptedAnswers": [
+            "55",
+            "fifty-five",
+            "fifty five"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Group lessons: meet by the ________",
+          "answer": "clock"
+        }
+      ]
+    }
+  ]
+}

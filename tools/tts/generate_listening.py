@@ -95,17 +95,18 @@ def split_text(text: str) -> list[str]:
     return pieces
 
 
-def speak_steady(text: str, voice: str, lang: str, speed: float) -> np.ndarray:
+def speak_steady(text: str, voice: str, lang: str, speed: float,
+                 max_rate: float = MAX_RATE, target_rate: float = TARGET_RATE) -> np.ndarray:
     """Repliği okur; çok hızlı çıktıysa bölerek ve gerekirse yavaşlatarak yeniden okur."""
     samples = speak(text, voice, lang, speed)
-    if len(text) <= MIN_CHECK_LENGTH or rate(text, samples) <= MAX_RATE:
+    if len(text) <= MIN_CHECK_LENGTH or rate(text, samples) <= max_rate:
         return samples
 
     parts = []
     for piece in split_text(text):
         part = speak(piece, voice, lang, speed)
-        if rate(piece, part) > TARGET_RATE + 1:
-            part = speak(piece, voice, lang, round(speed * TARGET_RATE / rate(piece, part), 2))
+        if rate(piece, part) > target_rate + 1:
+            part = speak(piece, voice, lang, round(speed * target_rate / rate(piece, part), 2))
         if parts:
             parts.append(silence(GAP_PIECE))
         parts.append(part)

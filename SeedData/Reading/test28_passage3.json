@@ -1,0 +1,255 @@
+{
+  "test": {
+    "title": "Academic Reading Test 28",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Should Tourists Stay at Home?",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "Early one morning last spring I stood on a bridge in Venice and attempted to photograph a canal. It was impossible, because on the opposite bridge approximately forty people were attempting to photograph me, or at any rate the view of which I had become an unfortunate part. We regarded one another with mutual irritation. Each of us, I suspect, was thinking that the city would be delightful if only it were not for the tourists, and it occurred to none of us to include himself or herself in the calculation. This comfortable illusion, that a tourist is always somebody else, seems to me the proper starting point for any discussion of the subject."
+      },
+      {
+        "label": "",
+        "text": "The case against tourism has become familiar. Residents of popular destinations are driven out by rising rents, as apartments are converted into holiday accommodation. Fragile environments are damaged: in 2018 the authorities in Thailand were obliged to close Maya Bay, which had been made famous by a Hollywood film, after the majority of its coral had been destroyed by the anchors of visiting boats. Inhabitants of Barcelona and the Canary Islands have organised demonstrations demanding immediate restrictions. According to one widely quoted study, tourism is responsible for approximately eight per cent of the world's greenhouse gas emissions, to which aviation makes a substantial contribution. Some commentators have accordingly reached a radical conclusion. The responsible traveller, they argue, is the one who does not travel."
+      },
+      {
+        "label": "",
+        "text": "I have considerable sympathy with this position, but I notice that it is expressed most confidently by people who have already been everywhere. It is easy to recommend the pleasures of the local park when one has seen the Himalayas. Moreover, the argument generally overlooks those for whom tourism is not an amusement but an occupation. Before the pandemic, roughly one in ten of the world's jobs depended on it, directly or indirectly, and in many small island nations the proportion was far higher. When the visitors disappeared in 2020, the canals of Venice were celebrated around the world for their clear water. Rather less attention was given to the hotel cleaners, guides and fishermen, in poorer countries, who had abruptly lost their income. Environmental campaigners seldom mentioned them."
+      },
+      {
+        "label": "",
+        "text": "Defenders of travel like to claim that it makes us better people. Mark Twain declared that it was fatal to prejudice, and the sentence has decorated travel brochures ever since. I should very much like to believe it. Unfortunately, the scientific evidence is considerably less encouraging than the brochures. Psychologists who have studied contact between different groups report that it does indeed reduce hostility, but principally when the participants meet as equals and cooperate in pursuit of a common objective. A fortnight beside a swimming pool, in which the only local inhabitants one encounters are carrying drinks, satisfies neither condition. It is entirely possible to travel around the world and to return with every one of one's opinions undisturbed."
+      },
+      {
+        "label": "",
+        "text": "What, then, can be done? Several governments have experimented with charges. Since 2024 Venice has required day visitors to pay a small fee on its busiest dates, and Bhutan has for decades demanded a considerable daily sum from foreign tourists, which contributes to health care and education. Such measures raise useful revenue. Their effect on numbers is another matter. In Venice, a payment of five euros proved to be no obstacle to people who had already spent several hundred on reaching the city, and critics complained that the authorities were merely selling tickets to a museum in which people happened to live. A charge high enough to discourage visitors, on the other hand, turns travel into a privilege of the wealthy, which is precisely what it was two hundred years ago. I find it difficult to regard that as progress."
+      },
+      {
+        "label": "",
+        "text": "A more promising approach, in my opinion, is to consider not how many of us travel but how we do so. The greatest pressure is caused by what the industry calls the short break. Somebody who flies to four cities for a weekend each generates approximately four times the emissions of somebody who stays in one place for a month, sees little beyond the most celebrated monuments, and contributes almost nothing to the neighbourhoods in between. A person who remains for several weeks will inevitably begin to buy vegetables, get lost, and be bored. I attach particular importance to boredom. It is generally on the day when there is nothing left to see that one falls into conversation with the man at the bakery."
+      },
+      {
+        "label": "",
+        "text": "I am conscious that this recommendation is also a luxury, since not everybody has a month to spare. But most of us could travel half as often and stay twice as long, and I suspect that we would remember more. The question with which I began was the wrong one. Tourists should not necessarily stay at home. They should, however, stay somewhere, for long enough to discover that it is not a view but a place, and that other people were living there before they arrived."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 27,
+      "endNumber": 31,
+      "instructions": "Complete each sentence with the correct ending, A–G, below. Write the correct letter, A–G.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "have often seen a great deal of the world themselves."
+        },
+        {
+          "key": "B",
+          "text": "helps to pay for services such as schools and hospitals."
+        },
+        {
+          "key": "C",
+          "text": "are not aware of the damage caused by flying."
+        },
+        {
+          "key": "D",
+          "text": "did not think of themselves as part of the problem."
+        },
+        {
+          "key": "E",
+          "text": "has led to an increase in the number of wealthy visitors."
+        },
+        {
+          "key": "F",
+          "text": "harmed the living things on the sea bed."
+        },
+        {
+          "key": "G",
+          "text": "received more attention than the people who had lost their jobs."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "Visitors to Venice whom the writer saw on the bridge",
+          "answer": "D"
+        },
+        {
+          "number": 28,
+          "text": "The boats that visited Maya Bay",
+          "answer": "F"
+        },
+        {
+          "number": 29,
+          "text": "People who say that nobody should travel",
+          "answer": "A"
+        },
+        {
+          "number": 30,
+          "text": "The clear water in the canals of Venice in 2020",
+          "answer": "G"
+        },
+        {
+          "number": 31,
+          "text": "The money that Bhutan collects from foreign tourists",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 32,
+      "endNumber": 35,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
+          "text": "What does the writer say about the idea that travel reduces prejudice?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has been completely disproved by psychologists."
+            },
+            {
+              "key": "B",
+              "text": "It was not what Mark Twain really believed."
+            },
+            {
+              "key": "C",
+              "text": "It is true only in certain circumstances."
+            },
+            {
+              "key": "D",
+              "text": "It applies mainly to people who travel alone."
+            }
+          ]
+        },
+        {
+          "number": 33,
+          "text": "What point does the writer make about the fee in Venice?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was introduced without asking the residents."
+            },
+            {
+              "key": "B",
+              "text": "It was too low to change people's behaviour."
+            },
+            {
+              "key": "C",
+              "text": "It should be used to open more museums."
+            },
+            {
+              "key": "D",
+              "text": "It was unfair to people who live in the city."
+            }
+          ]
+        },
+        {
+          "number": 34,
+          "text": "Why does the writer object to very high charges for tourists?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "They would harm the hotel industry."
+            },
+            {
+              "key": "B",
+              "text": "They are difficult to collect."
+            },
+            {
+              "key": "C",
+              "text": "They would not raise enough money."
+            },
+            {
+              "key": "D",
+              "text": "They would prevent ordinary people from travelling."
+            }
+          ]
+        },
+        {
+          "number": 35,
+          "text": "Why does the writer value boredom?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "It leads to contact with local people."
+            },
+            {
+              "key": "B",
+              "text": "It encourages people to go home sooner."
+            },
+            {
+              "key": "C",
+              "text": "It gives travellers time to rest."
+            },
+            {
+              "key": "D",
+              "text": "It makes people visit more monuments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "The writer has stopped travelling by plane.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 37,
+          "text": "Four weekend trips are likely to cause more emissions than one long stay.",
+          "answer": "YES"
+        },
+        {
+          "number": 38,
+          "text": "Tourists on short breaks spend a lot of money outside the most famous areas.",
+          "answer": "NO"
+        },
+        {
+          "number": 39,
+          "text": "Most people would be able to make fewer but longer trips.",
+          "answer": "YES"
+        },
+        {
+          "number": 40,
+          "text": "Employers should give their staff longer holidays.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    }
+  ]
+}

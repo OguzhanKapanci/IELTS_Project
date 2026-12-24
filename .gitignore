@@ -25,3 +25,6 @@ tools/tts/out/
 
 # Geliştirme ayarları (yerel test hesabı bilgileri içerir): asla commit'lenmez
 appsettings.Development.json
+
+# Python
+__pycache__/

@@ -1,0 +1,344 @@
+{
+  "test": {
+    "title": "Listening Test 28",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "owner": {
+      "name": "Owner",
+      "voice": "af_heart",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 2,
+    "title": "Classes at a pottery studio",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test28/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear the owner of a pottery studio talking to people at an open evening. First, you have some time to look at questions 11 to 15."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 15."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "owner",
+      "text": "Good evening, everybody, and thank you for coming out in this rain. My name's Laura, and I'm the owner of Second Street Pottery. I'll talk for about ten minutes, and after that you're welcome to look around, ask questions, and get your hands dirty."
+    },
+    {
+      "s": "owner",
+      "text": "Let me tell you how all this started. I'm not one of those people who knew what they wanted to be when they were six. I was an accountant for twelve years. I took a pottery class because my doctor told me that I had to do something about my stress. I'd actually signed up for yoga, but it was full. Well, six months later I was selling bowls at the weekend market, and a year after that I gave up my job.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "owner",
+      "text": "We've been in this building since the spring. You might remember it as a gas station. A few people have asked me whether we moved because the old studio was too small. It was small, and I did complain about it. But the real reason was that the owner sold the land, and they're putting up apartments there. I was very upset at the time. Now I think it's the best thing that ever happened to us. We've got light, we've got parking, and we've got a roof that doesn't leak.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "owner",
+      "text": "Now, people always think that they need to be artistic. You really don't. I've taught hundreds of beginners, and the ones who do well aren't the ones who can draw, or the ones with strong hands. They're the ones who don't mind making a mess of things. Your first pot will fall over. So will your second. If you can laugh about it and start again, you'll be fine.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "owner",
+      "text": "What should you bring? We provide the clay, the tools, and an apron. You can wear whatever you like, because clay washes out of nearly everything. What I would say is, take your rings off before you leave home. Every week we find one in the clay. And if you've got long fingernails, you might want to cut them, but that's up to you.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "s": "owner",
+      "text": "One more thing before I tell you about the classes. A lot of people are surprised that they can't take their work home the same day. The clay has to dry slowly, and then it's fired in the oven twice, so you'll have to wait for about three weeks. We used to mail the finished pieces to people, but too many of them got broken. So now we'll send you an email, and you can come by and pick them up.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 16 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "owner",
+      "text": "OK, so let's take a look at what's on this fall. There's a list on the back of your chair, but it was printed before we'd finished planning, so there are a few gaps in it. Grab a pen, if you've got one."
+    },
+    {
+      "s": "owner",
+      "text": "The first is called First Steps, and it's for complete beginners. That's on Monday evenings, for six weeks. You'll learn how to use the wheel, and by the end of the course, everybody will have made a mug. We used to start with a plate, because it sounds easier. It isn't. They crack.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "owner",
+      "text": "Then on Wednesday mornings we've got Hand Building. There's no wheel in this one. You make things with your fingers and a few simple tools, so it's very relaxing. This term, the class is going to make lamps. You make the base out of clay, and then an electrician comes in for the last session to help you with the wiring. So you'll go home with something that actually works.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "owner",
+      "text": "On Saturdays, we have the family class. It's from ten until noon. Children have to be at least five, and there must be an adult with them. I don't mean an adult who sits in the corner with a phone. This time, they'll all be making animals. Last year, it was masks, and some of them were so scary that my assistant wouldn't stay in the room with them. So please, make something cute.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "owner",
+      "text": "If you've already got some experience, you might like Color and Glaze, on Thursday evenings. A glaze is the shiny coating that goes on the outside of a pot. You can buy it in a jar, of course, but in this class you'll learn how to mix your own from natural materials. We've found that you can get a beautiful soft green by using ash. I get it from my neighbor's fireplace. Some people use sand as well, but that's harder to work with.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "owner",
+      "text": "And finally, there's something new. Once a month, on a Friday night, we're going to have an evening called Clay and Music. It isn't really a class. You come with your friends, there's a live band, and you make whatever you like. The ticket's twenty-five dollars, and that includes a pizza. You're welcome to bring your own drinks. We tried this out in July, and it was so much fun that people didn't want to go home.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "owner",
+      "text": "So, those are the classes. They're all limited to ten people, and the Monday one usually fills up first, so don't wait too long. If you sign up tonight, you'll get ten percent off. Right, that's enough from me. There's hot chocolate by the door, there's a wheel in the middle of the room, and there's a very large bucket of clay. Who wants to go first?"
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 15,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 11,
+          "text": "Why did Laura start doing pottery?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "She wanted to earn some extra money."
+            },
+            {
+              "key": "B",
+              "text": "She needed to feel less stressed."
+            },
+            {
+              "key": "C",
+              "text": "She had always wanted to be an artist."
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Why did the studio move to a new building?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "The land was sold."
+            },
+            {
+              "key": "B",
+              "text": "The old studio was too small."
+            },
+            {
+              "key": "C",
+              "text": "The roof of the old studio leaked."
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "According to Laura, which people do well in her classes?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "people who are good at drawing"
+            },
+            {
+              "key": "B",
+              "text": "people who have strong hands"
+            },
+            {
+              "key": "C",
+              "text": "people who do not worry about mistakes"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What does Laura advise people to do before a class?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "remove their rings"
+            },
+            {
+              "key": "B",
+              "text": "put on old clothes"
+            },
+            {
+              "key": "C",
+              "text": "buy an apron"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "text": "How do people get their finished work?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "They take it home on the same day."
+            },
+            {
+              "key": "B",
+              "text": "It is sent to them by mail."
+            },
+            {
+              "key": "C",
+              "text": "They collect it from the studio."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 16,
+      "endNumber": 20,
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Fall classes at Second Street Pottery",
+        "table": {
+          "columns": [
+            "Class",
+            "When",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "First Steps",
+              "Monday evenings",
+              "everyone makes a {16}"
+            ],
+            [
+              "Hand Building",
+              "Wednesday mornings",
+              "students make {17}"
+            ],
+            [
+              "Family class",
+              "Saturdays, 10 a.m.",
+              "for children over five; this time people will make {18}"
+            ],
+            [
+              "Color and Glaze",
+              "Thursday evenings",
+              "a green color can be made with {19}"
+            ],
+            [
+              "Clay and Music",
+              "one Friday a month",
+              "the ticket includes a {20}"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 16,
+          "text": "First Steps: everyone makes a ________",
+          "answer": "mug",
+          "acceptedAnswers": [
+            "mug",
+            "mugs"
+          ]
+        },
+        {
+          "number": 17,
+          "text": "Hand Building: students make ________",
+          "answer": "lamps",
+          "acceptedAnswers": [
+            "lamps",
+            "lamp"
+          ]
+        },
+        {
+          "number": 18,
+          "text": "Family class: this time people will make ________",
+          "answer": "animals",
+          "acceptedAnswers": [
+            "animals",
+            "animal"
+          ]
+        },
+        {
+          "number": 19,
+          "text": "Color and Glaze: a green color can be made with ________",
+          "answer": "ash",
+          "acceptedAnswers": [
+            "ash",
+            "ashes"
+          ]
+        },
+        {
+          "number": 20,
+          "text": "Clay and Music: the ticket includes a ________",
+          "answer": "pizza"
+        }
+      ]
+    }
+  ]
+}

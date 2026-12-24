@@ -1,0 +1,54 @@
+{
+  "test": {
+    "title": "Writing Test 30",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The maps below show an area called Kingsmill in 2000 and today.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "map",
+      "title": "Kingsmill in 2000 and today",
+      "yLabel": "",
+      "categories": [],
+      "series": [],
+      "images": [
+        {
+          "src": "/img/writing/test30_map1.svg",
+          "caption": "Kingsmill in 2000"
+        },
+        {
+          "src": "/img/writing/test30_map2.svg",
+          "caption": "Kingsmill today"
+        }
+      ],
+      "facts": [
+        "2000: a canal runs from west to east across the north of the area, and Mill Road runs from west to east across the south.",
+        "2000: between the canal and the road there are, from west to east, a warehouse, a large factory and a car park.",
+        "2000: there is an area of empty land in the north-east, between the car park and the canal.",
+        "2000: there is a row of houses on the south side of Mill Road.",
+        "Today: the canal, Mill Road and the houses are still there and have not changed.",
+        "Today: the warehouse has been converted into an arts centre.",
+        "Today: the factory has been replaced by apartments on its western side and a public garden on its eastern side.",
+        "Today: the car park has become smaller, and there is now a bus stop next to it on Mill Road.",
+        "Today: a primary school has been built on the empty land.",
+        "Today: there is a footpath along the south side of the canal, and a footbridge crosses the canal north of the garden."
+      ]
+    }
+  },
+  "questionGroups": []
+}

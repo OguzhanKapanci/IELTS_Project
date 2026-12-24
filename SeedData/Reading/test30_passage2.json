@@ -1,0 +1,158 @@
+{
+  "test": {
+    "title": "Academic Reading Test 30",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "The Soggy Solution",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Peatlands are not places that inspire affection. Flat, waterlogged and treacherous, they have traditionally been regarded as worthless wilderness, the territory of ghosts and criminals, and any government that succeeded in draining them was congratulated on its achievement. Only in recent decades have scientists appreciated how mistaken this attitude was. Although peatlands occupy a mere three per cent of the land surface of the Earth, they are believed to contain approximately twice as much carbon as all the world's forests combined. Whether that carbon remains where it is will have a considerable influence on the climate of the future."
+      },
+      {
+        "label": "B",
+        "text": "The explanation lies in what does not happen there. In an ordinary wood, leaves and branches that fall to the ground are consumed by bacteria and fungi, which return the carbon to the atmosphere within a few years. In a peatland the soil is permanently saturated, and contains practically no oxygen. Under these conditions decomposition almost ceases, and each successive generation of vegetation is buried beneath the next. The accumulation is extraordinarily slow, amounting to roughly one millimetre a year, so that a layer three metres deep represents three thousand years of growth. The same environment can preserve much else. In 1950 two brothers digging in a Danish bog discovered the body of a man so perfectly preserved that they immediately informed the police. He had been dead for more than two thousand years, and scientists were nevertheless able to determine the contents of his last meal, a vegetarian porridge."
+      },
+      {
+        "label": "C",
+        "text": "The architect of most northern peatlands is an unassuming moss known as sphagnum. It has no roots, but its leaves consist largely of empty cells, which allow it to absorb up to twenty times its own weight in water, rather like a sponge. It also makes its surroundings acidic, thereby discouraging competitors as well as bacteria. During the First World War, when cotton was in short supply, volunteers throughout Britain gathered enormous quantities of the moss, which was dried and used as a dressing for wounds. It proved to be not merely an acceptable substitute but in several respects a superior alternative, because it held considerably more liquid and because its acidity prevented infection."
+      },
+      {
+        "label": "D",
+        "text": "As soon as a peatland is drained, the process goes into reverse. Air penetrates the soil, the microscopic organisms resume their activities, and carbon that has remained underground since the last ice age escapes as carbon dioxide. Worse still, dry peat burns, and the fires can continue beneath the surface for months. In the 1990s the Indonesian government attempted to convert an enormous area of swamp forest on the island of Borneo into rice fields. The soil turned out to be entirely unsuitable, and hardly any rice was ever harvested, but thousands of kilometres of drainage channels had already been excavated. In the dry season of 2015 the drained peat caught fire once again, and for several weeks the daily emissions of Indonesia exceeded those of the entire economy of the United States. Damaged peatlands are now thought to be responsible for around five per cent of all the greenhouse gases produced by human activity."
+      },
+      {
+        "label": "E",
+        "text": "Fortunately the damage can frequently be halted by a remarkably simple method, which is to put the water back. In the Flow Country, a vast expanse of bog in the far north of Scotland, thousands of hectares were ploughed and planted with foreign conifers in the 1980s, chiefly because wealthy investors were offered generous tax advantages. The plantations performed disappointingly, and the threatened birds that nested there disappeared. Conservationists have subsequently been removing the trees and blocking the ditches with dams made of peat, plastic or timber. Within a few years the moss begins to spread again, and the birds return. Studies suggest, however, that patience is essential: it takes at least ten years before a restored bog absorbs more carbon than it releases. In 2024 the region was declared a World Heritage Site, the first peatland to be recognised in this way principally for its own sake."
+      },
+      {
+        "label": "F",
+        "text": "Restoration is considerably more controversial where people earn their living from agriculture. In the Netherlands and northern Germany some of the most productive dairy farms occupy former bogs, and the farmers cannot be expected to abandon them without compensation. One alternative is to raise the level of the water and to cultivate plants that actually prefer wet conditions. Reeds can be used as a building material and for insulation, while moss itself could replace the peat that is still sold in bags to gardeners. The difficulty at present is economic rather than technical, since relatively few manufacturers purchase such products, and a farmer who converts a field is taking a considerable risk."
+      },
+      {
+        "label": "G",
+        "text": "There are undoubtedly discoveries still to be made. As recently as 2017 a team of British and Congolese researchers announced that a swamp in the centre of Africa concealed the largest tropical peatland in the world, covering an area greater than that of England. They had reached it on foot, sometimes advancing only a few hundred metres in a day, and had measured the depth by pushing metal poles into the mud. The site is almost undisturbed, although companies have already expressed an interest in the oil that may lie beneath it. In this particular case nothing needs to be restored. The least expensive method of protecting a peatland is not to damage it in the first place."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 14,
+      "endNumber": 17,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 14,
+          "text": "Peat forms in places where the soil is so wet that it holds hardly any ________.",
+          "answer": "oxygen"
+        },
+        {
+          "number": 15,
+          "text": "In northern regions the most important plant is a type of ________ called sphagnum.",
+          "answer": "moss"
+        },
+        {
+          "number": 16,
+          "text": "Its leaves can hold large amounts of water, in a similar way to a ________.",
+          "answer": "sponge"
+        },
+        {
+          "number": 17,
+          "text": "In wartime it was used on wounds, because there was not enough ________.",
+          "answer": "cotton"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 18,
+      "endNumber": 22,
+      "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 18,
+          "text": "an example of a project that was based on a wrong idea about the soil",
+          "answer": "D"
+        },
+        {
+          "number": 19,
+          "text": "a reason why farmers might not want to grow plants that prefer wet fields",
+          "answer": "F"
+        },
+        {
+          "number": 20,
+          "text": "a comparison between two natural stores of carbon",
+          "answer": "A"
+        },
+        {
+          "number": 21,
+          "text": "a description of how researchers worked in a place that was difficult to reach",
+          "answer": "G"
+        },
+        {
+          "number": 22,
+          "text": "an account of an accidental discovery",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 23,
+      "endNumber": 26,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 2? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 23,
+          "text": "The peat fires in Indonesia in 2015 were started deliberately.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 24,
+          "text": "Investors planted trees in the Flow Country mainly in order to help the environment.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 25,
+          "text": "A restored bog starts to take in more carbon than it gives out after one or two years.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 26,
+          "text": "Oil companies are interested in the peatland that was described in 2017.",
+          "answer": "TRUE"
+        }
+      ]
+    }
+  ]
+}

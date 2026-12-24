@@ -1,0 +1,263 @@
+{
+  "test": {
+    "title": "Academic Reading Test 30",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 3,
+    "title": "Let Them Climb",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "",
+        "text": "In the park near my home there is a climbing frame which has been designed, as far as I can determine, by lawyers. It is low, smooth and brightly coloured, and it stands on a thick rubber surface that would be appropriate for the landing of a small aircraft. On most afternoons it is deserted. The children are fifty metres away, in a row of overgrown trees behind the car park, where they are doing something with a rope that their parents would prefer not to see. I have come to regard this scene as a summary of everything that has gone wrong with our attitude to childhood."
+      },
+      {
+        "label": "",
+        "text": "The available statistics are remarkable. In 1971 approximately eighty per cent of English children aged seven and eight walked to school without an adult. By 1990 the figure had collapsed to nine per cent, and there is little reason to suppose that it has recovered. Nothing comparable had happened to the actual level of danger. Attacks by strangers, which parents mention most frequently as the reason for their anxiety, were extremely rare in 1971 and are extremely rare today. The increase in traffic is a more rational concern, although it is worth recalling who is sitting in many of the cars that surround the school gates every morning. What has changed most dramatically is not the neighbourhood but our tolerance of uncertainty."
+      },
+      {
+        "label": "",
+        "text": "Yet children actively seek out risk, and they do so everywhere. The Norwegian psychologist Ellen Sandseter, who has spent many hours observing playgrounds, identified six categories of dangerous play, including great heights, high speed, the use of sharp tools, and the possibility of getting lost. She concluded that the attraction serves an important developmental purpose. A child who climbs slightly higher than is comfortable experiences fear, discovers that it can be controlled, and is subsequently less afraid. Youngsters who are prevented from doing so do not become safer. They simply arrive at adolescence without having practised. It cannot be proved that the disappearance of adventurous play has caused the rise in anxiety among teenagers, and I would be suspicious of anybody who claimed otherwise, but the connection is at least plausible."
+      },
+      {
+        "label": "",
+        "text": "There was a time when this was better understood. In 1943, during the German occupation of Denmark, the landscape architect Carl Theodor Sørensen opened what became known as a 'junk playground' on the outskirts of Copenhagen. He had noticed that children ignored the playgrounds that he had carefully designed, and preferred to amuse themselves on building sites. He therefore provided old planks, bricks, hammers and nails, together with one adult who was instructed not to interfere. The idea was introduced to Britain by Lady Allen of Hurtwood, who famously remarked that a broken bone was better than a broken spirit. Visitors were horrified by the untidiness, but the number of accidents was, by most accounts, surprisingly low."
+      },
+      {
+        "label": "",
+        "text": "This last observation is less paradoxical than it sounds. When we believe that we are protected, we take less care. Several researchers have reported that the introduction of soft surfaces has not been followed by the expected reduction in broken arms, conceivably because children misjudge the consequences of a fall. In New Zealand, a number of primary schools participated in an experiment in which the rules at break time were relaxed, so that pupils could climb trees and construct their own ramps. Experienced teachers had anticipated chaos. What several of them reported afterwards was that there was less bullying, since the children were too absorbed in what they were doing to be bored."
+      },
+      {
+        "label": "",
+        "text": "I do not wish to be misunderstood. A risk is something that a child can see and evaluate; a hazard is something that he or she cannot. A tall tree is a risk, whereas a rotten branch is a hazard, and it is entirely reasonable to expect adults to remove the second. Nor am I suggesting that parents are foolish. A mother who allows her nine-year-old to take the bus alone must reckon not only with a tiny probability of disaster but with the near certainty of being criticised, and in some countries even of being reported to the authorities. Individual courage is of limited value in such circumstances. If the majority of children in a street play outside, each of them is safe and nobody is judged. If only one does, that child is neither."
+      },
+      {
+        "label": "",
+        "text": "The solution must consequently be a collective one. Some cities now close residential streets to traffic for a few hours each week, which costs next to nothing, and the results have been encouraging. Insurance companies and local councils could be required to consider the benefits of an activity as well as its dangers. Above all, we might try to remember our own childhoods honestly. When I ask adults to describe their happiest memory of playing, they almost never mention a toy, and there is practically never a grown-up in the picture. There is generally a river, or a roof, or a fire. Then they look slightly embarrassed, and add that of course they would never permit their own children to do such a thing."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 27,
+      "endNumber": 31,
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "The climbing frame in the park is popular with children.",
+          "answer": "NO"
+        },
+        {
+          "number": 28,
+          "text": "Parents today have good reason to be more afraid of strangers than in 1971.",
+          "answer": "NO"
+        },
+        {
+          "number": 29,
+          "text": "Cars that take children to school add to the traffic problem.",
+          "answer": "YES"
+        },
+        {
+          "number": 30,
+          "text": "Girls are less interested in dangerous play than boys.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 31,
+          "text": "There is proof that teenagers are more anxious because they did not take risks as children.",
+          "answer": "NO"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 32,
+      "endNumber": 35,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 32,
+          "text": "What gave Sørensen the idea for his playground?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "a visit to Britain"
+            },
+            {
+              "key": "B",
+              "text": "the places where children chose to play"
+            },
+            {
+              "key": "C",
+              "text": "a lack of money during the war"
+            },
+            {
+              "key": "D",
+              "text": "complaints about accidents"
+            }
+          ]
+        },
+        {
+          "number": 33,
+          "text": "What do we learn about the experiment in New Zealand?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "The teachers refused to continue it."
+            },
+            {
+              "key": "B",
+              "text": "It led to more broken arms."
+            },
+            {
+              "key": "C",
+              "text": "Pupils had to follow stricter rules."
+            },
+            {
+              "key": "D",
+              "text": "Pupils treated each other better."
+            }
+          ]
+        },
+        {
+          "number": 34,
+          "text": "Why does the writer mention a rotten branch?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "to give an example of a danger that adults should deal with"
+            },
+            {
+              "key": "B",
+              "text": "to explain why children should not climb trees"
+            },
+            {
+              "key": "C",
+              "text": "to describe an accident that happened in the park"
+            },
+            {
+              "key": "D",
+              "text": "to show that children understand risks well"
+            }
+          ]
+        },
+        {
+          "number": 35,
+          "text": "What does the writer suggest about adults in the final paragraph?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "They have forgotten how to play."
+            },
+            {
+              "key": "B",
+              "text": "They buy too many toys for their children."
+            },
+            {
+              "key": "C",
+              "text": "They enjoyed freedom that they do not give to their own children."
+            },
+            {
+              "key": "D",
+              "text": "They were unhappier as children than they admit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 36,
+      "endNumber": 40,
+      "instructions": "Complete the summary using the list of words, A–H, below. Write the correct letter, A–H.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "cost"
+        },
+        {
+          "key": "B",
+          "text": "group"
+        },
+        {
+          "key": "C",
+          "text": "school"
+        },
+        {
+          "key": "D",
+          "text": "advantages"
+        },
+        {
+          "key": "E",
+          "text": "criticism"
+        },
+        {
+          "key": "F",
+          "text": "accidents"
+        },
+        {
+          "key": "G",
+          "text": "action"
+        },
+        {
+          "key": "H",
+          "text": "insurance"
+        }
+      ],
+      "layout": {
+        "boxTitle": "List of Words",
+        "title": "Changing attitudes to risk"
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 36,
+          "text": "The writer does not blame individual parents. A mother who lets a young child travel alone can be almost certain that she will face ________.",
+          "answer": "E"
+        },
+        {
+          "number": 37,
+          "text": "One brave parent cannot change this. Children who play outside are safe only when they are part of a ________.",
+          "answer": "B"
+        },
+        {
+          "number": 38,
+          "text": "What is needed is therefore ________ by the whole community.",
+          "answer": "G"
+        },
+        {
+          "number": 39,
+          "text": "For example, some streets are closed to traffic for a short time, at very little ________.",
+          "answer": "A"
+        },
+        {
+          "number": 40,
+          "text": "In addition, councils should be made to think about the ________ of an activity, and not only the dangers.",
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}

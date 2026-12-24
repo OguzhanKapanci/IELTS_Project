@@ -1,0 +1,488 @@
+{
+  "test": {
+    "title": "Listening Test 28",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "gina": {
+      "name": "Gina",
+      "voice": "af_bella",
+      "lang": "en-us"
+    },
+    "jason": {
+      "name": "Jason",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 1,
+    "title": "Registering at a dental clinic",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test28/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a man phoning a dental clinic to register as a new patient. First, you have some time to look at questions 1 to 6."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 6."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "gina",
+      "text": "Good morning, Parkview Dental Clinic. This is Gina speaking."
+    },
+    {
+      "s": "jason",
+      "text": "Oh, hi. I just moved to the area, and I'm looking for a dentist. Are you taking new patients at the moment?"
+    },
+    {
+      "s": "gina",
+      "text": "We are, yes. If you've got five minutes, I can take your details over the phone, and then you won't have to fill out a long form when you get here."
+    },
+    {
+      "s": "jason",
+      "text": "That sounds good. I hate forms. Go ahead."
+    },
+    {
+      "s": "gina",
+      "text": "Me too, and I'm the one who has to type them all in. So, what's your name, please?",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "It's Jason Halvorsen. The last name's H-A-L-V-O-R-S-E-N.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "gina",
+      "text": "H-A-L-V-O-R-S-E-N. Is that Norwegian?",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "It is. My grandfather came from Bergen. I've never been there, but I do have the name."
+    },
+    {
+      "s": "gina",
+      "text": "And what's your address, Jason?",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "It's four seventeen Willow Avenue. No, wait, sorry. Four seventeen was my old place. I still get that wrong. It's two sixty-three. Two six three, Willow Avenue.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "gina",
+      "text": "Two sixty-three. Don't worry, it took me a year to learn mine. And do you work near there?",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "Pretty close. I'm at the bakery on Main Street. I was a cook in a hotel before that, but I like this a lot better, apart from getting up at four in the morning.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "gina",
+      "text": "Oh, I know that bakery! Your cinnamon rolls are the reason that half of our patients come to see us.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "I'll take that as a compliment."
+    },
+    {
+      "s": "gina",
+      "text": "It was meant as one. OK, now a few health questions. Are you taking any medicine right now?",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "No, nothing at all.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "gina",
+      "text": "And do you have any allergies? A lot of people have a problem with penicillin, for example.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "No, I've had that before, and it was fine. But I'm allergic to latex. You know, those rubber gloves that doctors wear. My hands swell up like balloons.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "gina",
+      "text": "Latex. I'm glad you told me. We've got a different kind that we can use, so I'll put a note on your file in big red letters.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "Thanks. I'd appreciate that."
+    },
+    {
+      "s": "gina",
+      "text": "And when was your last checkup? A rough date is fine.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "Uh, this is a bit embarrassing. I want to say two years ago. But I was still living in Denver then, so it must be more than that. It's three years. Yeah, three.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "gina",
+      "text": "Three years. Believe me, I've heard a lot worse. Somebody told me \"nineteen\" last week, and he was quite proud of it. One last thing for the form. How did you hear about us?",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "I looked online first, but there were so many clinics, and they all had five stars. So in the end I just asked my neighbor. She's been coming to you for years, and she said that you were very gentle.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "gina",
+      "text": "Aw, that's nice to hear. I'll put down \"neighbor.\"",
+      "q": [
+        6
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 7 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "gina",
+      "text": "So, is there anything in particular that's bothering you, or do you just want a checkup?",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "Well, there is something. It isn't exactly a pain. I thought I'd broken a tooth when I bit into a piece of candy, but I checked in the mirror, and they're all there. It's just that whenever I drink something cold, one of them really hurts for a second or two.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "gina",
+      "text": "OK, that's very common, and it's usually easy to treat. I'll let the dentist know. Now, let's find you a time. We've got two dentists, Dr. Meyer and Dr. Ortiz.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "I don't mind which one. What matters is the time. I finish work at noon, so any afternoon would be OK, except Wednesday. That's when I take care of my niece.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "gina",
+      "text": "Let's see. Dr. Meyer's on vacation until the fifteenth. Dr. Ortiz could see you on Tuesday at nine, but you'd be at work. How about Thursday at two thirty?",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "Thursday's perfect. I'll be there.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "gina",
+      "text": "Great. Try to come about fifteen minutes early, if you can. You've already answered most of the questions, so it's not for the paperwork. It's because we always take an X-ray the first time, before you see the dentist. And you don't need to stop eating before you come, or anything like that.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "Got it. So, how much is this going to cost me? I don't have any insurance until I've been in my job for six months.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "gina",
+      "text": "That's OK, a lot of our patients don't. The first visit's normally a hundred and twenty dollars, and that covers the checkup and the X-ray. Cleaning's extra. But we have a special price for new patients this month, so you'd pay eighty.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "Eighty, instead of a hundred and twenty? That's a relief. And if I need more work done, do I have to pay for it all at once?",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "gina",
+      "text": "No, you can spread it over a few months. We don't charge any interest. A lot of people do that.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "jason",
+      "text": "That's really helpful. Oh, and is there somewhere to leave a bike? I usually ride everywhere."
+    },
+    {
+      "s": "gina",
+      "text": "Yes, there's a rack right outside the front door, and we can see it from the desk, so it's pretty safe. We're on the second floor, above the pharmacy. The elevator's a little slow, so most people just take the stairs."
+    },
+    {
+      "s": "jason",
+      "text": "Perfect. Thanks a lot, Gina. I feel better already."
+    },
+    {
+      "s": "gina",
+      "text": "You're welcome. We'll send you a text message the day before, so you don't forget. See you on Thursday, Jason. And if there happen to be any cinnamon rolls left over at the end of the morning, nobody here would complain."
+    },
+    {
+      "s": "jason",
+      "text": "I'll see what I can do."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 6,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Parkview Dental Clinic: new patient",
+        "lines": [
+          {
+            "q": 1
+          },
+          {
+            "q": 2
+          },
+          {
+            "q": 3
+          },
+          {
+            "h": "Health"
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "h": "Other information"
+          },
+          {
+            "q": 6
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Name: Jason ________",
+          "answer": "Halvorsen"
+        },
+        {
+          "number": 2,
+          "text": "Address: ________ Willow Avenue",
+          "answer": "263"
+        },
+        {
+          "number": 3,
+          "text": "Works in a ________",
+          "answer": "bakery"
+        },
+        {
+          "number": 4,
+          "text": "Is allergic to ________",
+          "answer": "latex"
+        },
+        {
+          "number": 5,
+          "text": "Last checkup: ________ years ago",
+          "answer": "3",
+          "acceptedAnswers": [
+            "3",
+            "three"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Found out about the clinic from a ________",
+          "answer": "neighbor",
+          "acceptedAnswers": [
+            "neighbor",
+            "neighbour"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 7,
+      "endNumber": 10,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 7,
+          "text": "What problem does Jason have?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "He has broken a tooth."
+            },
+            {
+              "key": "B",
+              "text": "A tooth hurts when he has cold drinks."
+            },
+            {
+              "key": "C",
+              "text": "He finds it painful to eat candy."
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "text": "When is Jason's appointment?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tuesday morning"
+            },
+            {
+              "key": "B",
+              "text": "Wednesday afternoon"
+            },
+            {
+              "key": "C",
+              "text": "Thursday afternoon"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Why should Jason arrive early?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "to have an X-ray"
+            },
+            {
+              "key": "B",
+              "text": "to complete some forms"
+            },
+            {
+              "key": "C",
+              "text": "to have his teeth cleaned"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "text": "What does Gina say about the cost?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "Jason's insurance will cover it."
+            },
+            {
+              "key": "B",
+              "text": "Jason will pay less than the usual price."
+            },
+            {
+              "key": "C",
+              "text": "Jason must pay for everything on the day."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

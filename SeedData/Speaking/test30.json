@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 30",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 30",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Hannah",
+    "part1": {
+      "topics": [
+        {
+          "name": "Your home town",
+          "intro": "Let's talk about your home town. Is your home town a big city or a small place?",
+          "questions": [
+            "What is your home town famous for?",
+            "Where would you take a visitor in your home town?",
+            "Would you like to live there for the rest of your life?"
+          ]
+        },
+        {
+          "name": "Perfume",
+          "intro": "Now let's talk about perfume.",
+          "questions": [
+            "Do you ever wear perfume? Why or why not?",
+            "Is perfume a good present, in your opinion?",
+            "Is there a smell that reminds you of your childhood?"
+          ]
+        },
+        {
+          "name": "Libraries",
+          "intro": "Let's move on to talk about libraries.",
+          "questions": [
+            "Do you ever go to a library?",
+            "Did you use the library at your school?",
+            "Do you prefer to study in a library or at home? Why?",
+            "Are libraries popular with young people in your country?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a song or a piece of music that is special to you.",
+      "points": [
+        "what the song or piece of music is",
+        "when you first heard it",
+        "how often you listen to it"
+      ],
+      "ending": "and explain why it is special to you.",
+      "roundingOff": "Do other people in your family like this music?"
+    },
+    "part3": {
+      "theme": "music and culture",
+      "questions": [
+        "What kinds of music are popular in your country?",
+        "Do young people and older people like the same kinds of music?",
+        "Why do people enjoy going to concerts?",
+        "Is traditional music still important today?",
+        "How has the internet changed the way people listen to music?",
+        "Do you think music can change the way people feel?",
+        "Should governments spend money on music and the arts?",
+        "Will computers write most of our music in the future?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

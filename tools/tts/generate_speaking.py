@@ -21,28 +21,18 @@ from pathlib import Path
 import numpy as np
 import soundfile as sf
 
+from generate_listening import speak_steady
+
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
-MODEL = HERE / "models" / "kokoro-v1.0.fp16.onnx"
-VOICES = HERE / "models" / "voices-v1.0.bin"
 OUT = ROOT / "wwwroot" / "audio" / "speaking"
 
 SAMPLE_RATE = 24000
 LANG = "en-gb"
 SPEED = 0.85        # görevli sakin ve anlaşılır konuşur (Kokoro 1.0 hızında dakikada ~200 kelime okur, sınav için fazla hızlı)
+MAX_RATE = 18.5     # karakter/saniye; Part 2 yönergesi gibi uzun metin bundan hızlı çıkarsa bölünüp yavaşlatılır
+TARGET_RATE = 16.0
 TAIL = 0.15         # cümle sonunda kısa sessizlik
-
-_kokoro = None
-
-
-def kokoro():
-    global _kokoro
-    if _kokoro is None:
-        from kokoro_onnx import Kokoro
-        print("Model yükleniyor...")
-        _kokoro = Kokoro(str(MODEL), str(VOICES))
-    return _kokoro
-
 
 def main() -> None:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
@@ -57,10 +47,8 @@ def main() -> None:
 
     started = time.time()
     for i, c in enumerate(todo, 1):
-        samples, sr = kokoro().create(c["text"], voice=c["voice"], speed=SPEED, lang=c.get("lang", LANG))
-        if sr != SAMPLE_RATE:
-            raise RuntimeError(f"Beklenmeyen örnekleme hızı: {sr}")
-        audio = np.concatenate([samples.astype(np.float32), np.zeros(int(SAMPLE_RATE * TAIL), dtype=np.float32)])
+        samples = speak_steady(c["text"], c["voice"], c.get("lang", LANG), SPEED, MAX_RATE, TARGET_RATE)
+        audio = np.concatenate([samples, np.zeros(int(SAMPLE_RATE * TAIL), dtype=np.float32)])
         out = ROOT / "wwwroot" / c["path"]
         out.parent.mkdir(parents=True, exist_ok=True)
         sf.write(out, audio, SAMPLE_RATE, format="MP3")

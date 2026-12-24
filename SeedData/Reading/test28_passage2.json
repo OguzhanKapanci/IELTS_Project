@@ -1,0 +1,213 @@
+{
+  "test": {
+    "title": "Academic Reading Test 28",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 2,
+    "title": "The Bird That Leads People to Honey",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "In 1588 a Portuguese missionary in what is now Mozambique was irritated by a small brown bird that kept entering his church in order to nibble the candles. João dos Santos observed that the same species had an even more surprising habit. Whenever it discovered a nest of wild bees, it would search for people and attract their attention with persistent calls, flying from tree to tree until they reached the place. For centuries European scientists were inclined to dismiss his account as folklore. The bird is now known as the greater honeyguide, and its scientific name, Indicator indicator, acknowledges that the missionary was telling the truth."
+      },
+      {
+        "label": "B",
+        "text": "The relationship is based on a fair exchange. The honeyguide has the extremely unusual ability to digest wax, which is rich in energy, and it is excellent at locating the nests that contain it. What it cannot do is enter them. The nests are generally hidden in hollow trees or crevices in the rock, and are fiercely defended by thousands of bees, whose stings can easily kill a bird weighing less than fifty grams. Human beings, on the other hand, can subdue the bees with smoke and open the tree with an axe. The people take the honey, and the bird receives the wax that they leave behind. Everybody gains, with the obvious exception of the bees."
+      },
+      {
+        "label": "C",
+        "text": "The first scientific confirmation was provided in 1989 by Hussein Isack, a Kenyan ecologist who had grown up among people familiar with the bird. Together with a German-born colleague, Heinz-Ulrich Reyer, he accompanied honey-hunters of the Boran people for three years. Without assistance, the hunters required an average of almost nine hours to locate a nest. When they were guided by a honeyguide, this was reduced to approximately three. Moreover, the researchers demonstrated that the bird was communicating genuinely useful information. Its behaviour altered as the destination approached: it perched on lower branches, the distance between its stops became shorter, and the character of its call changed."
+      },
+      {
+        "label": "D",
+        "text": "Communication also takes place in the opposite direction. In northern Mozambique, honey-hunters of the Yao people summon the birds with a distinctive sound, a loud trill followed by a grunt, which they learned from their fathers. A team directed by the biologist Claire Spottiswoode investigated whether the birds really understood it. As the researchers walked through the forest with the hunters, they played recordings of the traditional call, of ordinary human words, or of another animal. The traditional call doubled the probability that a honeyguide would lead them, and more than tripled the overall chance of finding a nest. The birds had evidently learned that a person who produced this particular sound was a promising partner. In Tanzania, where the Hadza people use a melodious whistle instead, a later experiment established that the local birds responded far more readily to the whistle than to the call used in Mozambique."
+      },
+      {
+        "label": "E",
+        "text": "How a young honeyguide acquires this knowledge is something of a mystery, because it certainly does not learn from its parents. The species has a much darker side. Like the cuckoo, the female deposits her eggs in the nests of other birds, and the chick, although blind and featherless, emerges with a sharp hook on the end of its beak, with which it immediately kills the other chicks. It never meets its real parents. The inclination to guide must therefore be inherited, while the significance of the local human signal is presumably discovered later, perhaps by watching other honeyguides that are already experienced."
+      },
+      {
+        "label": "F",
+        "text": "People who depend on the honeyguide have different opinions about how it should be treated. Among the Yao, it is considered essential to reward the bird, and hunters arrange pieces of wax carefully on a bed of fresh leaves. A widespread belief holds that a honeyguide that has been cheated will take its revenge by leading the hunter to a lion or a poisonous snake next time. The Hadza, by contrast, frequently burn or bury whatever wax remains, explaining that a hungry bird will continue working. No researcher has ever recorded a case of deliberate revenge, although a bird that has been following a trail of its own may well lead people past dangerous animals by accident."
+      },
+      {
+        "label": "G",
+        "text": "It has often been claimed that honeyguides also cooperate with the honey badger, a powerful animal that shares the human appetite for honey, but reliable observations are remarkably scarce. The partnership with our own species may be extremely ancient, conceivably dating back to the time when our ancestors first controlled fire. It is, however, disappearing. As inexpensive sugar becomes available, and as families move to the cities, there are fewer hunters to respond to the birds, and in many parts of Africa honeyguides have apparently stopped guiding altogether. Spottiswoode and her colleagues, several of whom are honey-hunters themselves, are now recording the calls of different communities while it is still possible. What would be lost is not a species, for the honeyguide is still common, but a conversation."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 14,
+      "endNumber": 18,
+      "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 14,
+          "text": "an explanation of why the bird needs help to obtain its food",
+          "answer": "B"
+        },
+        {
+          "number": 15,
+          "text": "a description of how a young bird behaves towards others in the nest",
+          "answer": "E"
+        },
+        {
+          "number": 16,
+          "text": "reasons why the cooperation between birds and people is becoming less common",
+          "answer": "G"
+        },
+        {
+          "number": 17,
+          "text": "an example of an early report that was not believed",
+          "answer": "A"
+        },
+        {
+          "number": 18,
+          "text": "different ideas about whether the bird should be given anything",
+          "answer": "F"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 19,
+      "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It spends most of its time in the highest branches."
+        },
+        {
+          "key": "B",
+          "text": "It helps people to find nests more quickly."
+        },
+        {
+          "key": "C",
+          "text": "It prefers to guide people that it knows."
+        },
+        {
+          "key": "D",
+          "text": "It changes its behaviour when it is close to a nest."
+        },
+        {
+          "key": "E",
+          "text": "It can remember the position of a nest for several years."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 19,
+          "text": "Which TWO of the following did Isack and Reyer discover about the honeyguide?",
+          "answer": "B"
+        },
+        {
+          "number": 20,
+          "text": "Which TWO of the following did Isack and Reyer discover about the honeyguide?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 21,
+      "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "They are kept secret from outsiders."
+        },
+        {
+          "key": "B",
+          "text": "They imitate the sound of the bird itself."
+        },
+        {
+          "key": "C",
+          "text": "They vary from one region to another."
+        },
+        {
+          "key": "D",
+          "text": "They frighten the bees away."
+        },
+        {
+          "key": "E",
+          "text": "They make it more likely that a nest will be found."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 21,
+          "text": "Which TWO of the following statements are made about the calls that honey-hunters use?",
+          "answer": "C"
+        },
+        {
+          "number": 22,
+          "text": "Which TWO of the following statements are made about the calls that honey-hunters use?",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 23,
+      "endNumber": 26,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 23,
+          "text": "Many people believe that a honeyguide which is not rewarded will take its ________.",
+          "answer": "revenge",
+          "acceptedAnswers": [
+            "revenge"
+          ]
+        },
+        {
+          "number": 24,
+          "text": "For this reason, the Yao put wax on a layer of ________ for the bird.",
+          "answer": "leaves",
+          "acceptedAnswers": [
+            "leaves"
+          ]
+        },
+        {
+          "number": 25,
+          "text": "The Hadza often destroy the wax, because they think that a ________ bird is more useful.",
+          "answer": "hungry"
+        },
+        {
+          "number": 26,
+          "text": "Honeyguides are also said to work with an animal called the honey ________, but there is little evidence of this.",
+          "answer": "badger"
+        }
+      ]
+    }
+  ]
+}

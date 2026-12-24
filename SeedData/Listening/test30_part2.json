@@ -1,0 +1,315 @@
+{
+  "test": {
+    "title": "Listening Test 30",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "manager": {
+      "name": "Manager",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 2,
+    "title": "Volunteering at the Lyric Theater",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test30/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a theater manager talking to a group of new volunteers. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "manager",
+      "text": "Good evening, everyone, and welcome to the Lyric Theater. I'm Danny, and I'm the house manager. It's so good to see some new faces. I'll tell you a little bit about the place, and then we'll go through the different jobs that you can do. Don't worry about writing it all down. There's a handout at the end."
+    },
+    {
+      "s": "manager",
+      "text": "As you may know, this building's nearly a hundred years old. It opened as a movie theater, and for a while, in the seventies, it was a roller-skating rink. You can still see the marks on the floor. Then it stood empty for eleven years. The city wanted to pull it down. What saved it wasn't a rich businessman, and it wasn't the government. It was the people who lived on this street. They went from door to door, and they collected enough money to fix the roof. So when I say that this theater belongs to the town, I really mean it.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "manager",
+      "text": "We put on about forty shows a year. Some people think that we only do plays, and we do have a few of those. There's also a comedy night, once a month. But what keeps us alive is music. More than half of our shows are concerts, and those are the ones that sell out. So if you don't like noise, you might want to bring something to put in your ears.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "manager",
+      "text": "Now, what do you get out of it, apart from the joy of my company? I'm afraid that we can't pay you, or give you free parking. We've got eleven spaces, and the band usually takes ten of them. But for every three evenings that you work, you'll get two tickets to any show you like. A lot of our volunteers give them away as birthday presents.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "manager",
+      "text": "There's one rule that I'm quite strict about. You can wear whatever you want, as long as it's dark. You can eat popcorn. You can even sit down, if there's an empty seat. But please be here an hour before the show starts. If you're late, there's nobody to open the doors, and I've got two hundred people standing in the rain. If you're sick, that's fine. Just call me.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "manager",
+      "text": "OK, let's talk about the jobs. There are six of them, and most people try a few before they settle on one. I'll tell you honestly what each of them is like."
+    },
+    {
+      "s": "manager",
+      "text": "Let's start with the box office. That's where people pick up their tickets. It gets busy for about forty minutes, and then it goes completely quiet. You'd think that you'd have to be good at math, but the computer does all of that. What you do need is a training session, because of the computer system. It's two hours long, and you can't work there until you've done it. We run one on the first Monday of every month.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "s": "manager",
+      "text": "Then there's the coat check. In the summer, there's nothing to do. In January, you'll be buried under three hundred wet coats. I won't lie to you, it isn't the most exciting job in the building. But it's the only one where people give you tips, and you can keep them. One of our students paid for a whole semester's worth of books that way.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "manager",
+      "text": "The ushers show people to their seats. If you'd like to see the show, that's the job for you, because once everybody's sitting down, you can stay and watch. The trouble is that everyone knows that. So it's the most popular one, and there's a waiting list at the moment. I can put your name on it, but it might take a couple of months.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "manager",
+      "text": "The snack bar's always looking for people. It's fast, it's hot, and you'll smell of popcorn for two days. Because we sell wine and beer there, the law says that you've got to be twenty-one or over. I'm sorry about that, because I know that a few of you are still in high school. There are plenty of other things for you to do.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "manager",
+      "text": "Some of you might be more interested in what goes on behind the curtain. The backstage team moves the furniture, and helps with the lights. It's a wonderful group of people. But you should know that it goes on long after the audience has left. Everything has to be taken apart and put on a truck, and sometimes that isn't finished until one or two in the morning. So don't sign up for it if you've got work early the next day.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "manager",
+      "text": "And the last one's posters. This one's a bit different, because you don't have to come to the theater in the evening at all. We give you a pile of posters and a map, and you go around the stores and the cafés, and ask them to put one in the window. You can do it whenever you like, and you'll get plenty of fresh air. It's perfect if you've got a dog, by the way. Nobody says no to a dog.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "manager",
+      "text": "So, that's the list. If you're not sure, just put down two or three, and we'll find something that suits you. Now, before you go, I'd like to take you up onto the stage. I do this with every new group. Stand in the middle, look out at the seats, and say something, anything, in a loud voice. You'll understand why nobody ever wants to leave. Follow me, and watch out for the third step. It's older than I am."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 11,
+          "text": "Who saved the theater from being pulled down?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "a businessman"
+            },
+            {
+              "key": "B",
+              "text": "the government"
+            },
+            {
+              "key": "C",
+              "text": "local residents"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Which type of show is the most common at the theater?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "concerts"
+            },
+            {
+              "key": "B",
+              "text": "plays"
+            },
+            {
+              "key": "C",
+              "text": "comedy nights"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "What do volunteers receive for their work?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "free parking"
+            },
+            {
+              "key": "B",
+              "text": "free tickets"
+            },
+            {
+              "key": "C",
+              "text": "a small payment"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What does the manager insist on?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "wearing a uniform"
+            },
+            {
+              "key": "B",
+              "text": "arriving on time"
+            },
+            {
+              "key": "C",
+              "text": "standing during the show"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 15,
+      "endNumber": 20,
+      "instructions": "What does the manager say about each of the following jobs? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "There is a minimum age for this job."
+        },
+        {
+          "key": "B",
+          "text": "It can be done at any time of day."
+        },
+        {
+          "key": "C",
+          "text": "It is possible to earn some money."
+        },
+        {
+          "key": "D",
+          "text": "It is only available in summer."
+        },
+        {
+          "key": "E",
+          "text": "It can finish very late."
+        },
+        {
+          "key": "F",
+          "text": "Training is necessary."
+        },
+        {
+          "key": "G",
+          "text": "Volunteers need to be good at math."
+        },
+        {
+          "key": "H",
+          "text": "It is not available immediately."
+        }
+      ],
+      "layout": {
+        "boxTitle": "Comments",
+        "title": "Jobs for volunteers"
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 15,
+          "text": "box office",
+          "answer": "F"
+        },
+        {
+          "number": 16,
+          "text": "coat check",
+          "answer": "C"
+        },
+        {
+          "number": 17,
+          "text": "ushers",
+          "answer": "H"
+        },
+        {
+          "number": 18,
+          "text": "snack bar",
+          "answer": "A"
+        },
+        {
+          "number": 19,
+          "text": "backstage team",
+          "answer": "E"
+        },
+        {
+          "number": 20,
+          "text": "posters",
+          "answer": "B"
+        }
+      ]
+    }
+  ]
+}

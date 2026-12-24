@@ -8338,3 +8338,489 @@ wound||yara
 marsh||bataklık; bir soyadı
 frost||don, ayaz; bir soyadı
 qr||QR (karekod)
+allen||
+aumur||
+austria-hungary||
+barcelona||
+baudrillard||
+belk||
+bon||
+borneo||
+brenda||
+chevreul||
+claire||
+danet||
+donald||
+eiffel||
+ellen||
+elsa||
+emanuel||
+fran||
+gideon||
+godley||
+goodrich||
+heinrich||
+heinz-ulrich||
+herrmann||
+himalayas||
+hinde||
+hollywood||
+hurtwood||
+hussein||
+ignaz||
+isack||
+israel||
+jean||
+judson||
+judson's|judson|
+katriel||
+leblanc||
+lisbon||
+liverpool||
+madagascar||
+magalh||
+mcgill||
+mesopotamia||
+michel||
+mozambique||
+ois-xavier||
+paulo||
+peers||
+pliny||
+prussia||
+rensen||
+reyer||
+russell||
+sandseter||
+santos||
+schiaparelli||
+semmelweis||
+sloane||
+spottiswoode||
+stephan||
+sundback||
+tadao||
+tamar||
+tanzania||
+thailand||
+theodor||
+twain||
+vienna||
+whitcomb||
+ykk||
+yoshida||
+abdomen||karın
+accordingly||buna göre, bu nedenle
+accumulation||birikme, birikim
+acid||asit
+acidic||asitli
+acidity||asitlik
+acknowledges|acknowledge|kabul eder
+acquires|acquire|edinir
+adolescence||ergenlik
+adopt||benimsemek
+advancing|advance|ilerleyen, ilerleme
+adventurous||maceralı, maceracı
+afternoons|afternoon|öğleden sonralar
+album||albüm
+alkali||alkali
+alkaline||alkali (sıfat)
+alterations|alteration|değişiklikler
+amounting|amount|tutarında olan, varan
+anchors|anchor|çapalar
+arbitrary||keyfî
+archaeological||arkeolojik
+arranging|arrange|düzenleme, ayarlama
+ashes|ash|küller
+attainable||ulaşılabilir
+austrian||Avusturyalı, Avusturya'ya ait
+avoids|avoid|kaçınır
+bacteria||bakteriler
+badger||porsuk
+bags|bag|çantalar, torbalar
+baths|bath|hamamlar; banyolar
+bay||koy
+beak||gaga
+bearing|bear|taşıyan
+belts|belt|kemerler
+bog||bataklık, turbalık
+bogs|bog|bataklıklar, turbalıklar
+bombing||bombardıman
+breaking|break|kırılma, kırma
+brilliant||parlak
+brochures|brochure|broşürler
+bulletproof||kurşun geçirmez
+bullying||zorbalık
+burglary||ev hırsızlığı
+busiest|busy|en yoğun
+buttons|button|düğmeler
+cable||kablo, halat
+campaigners|campaigner|kampanyacılar
+canals|canal|kanallar
+card||kart
+cards|card|kartlar
+castles|castle|kaleler, şatolar
+catalogued|catalogue|kataloglanmış
+categories|category|kategoriler
+ceases|cease|durur, sona erer
+certainty||kesinlik
+chaos||kargaşa
+cheated|cheat|aldatılmış
+chick||civciv, yavru kuş
+chiefly||başlıca
+childbirth||doğum
+childhoods|childhood|çocukluklar
+chlorine||klor
+clasp||toka, kopça
+cleaners|cleaner|temizlikçiler
+cleanliness||temizlik
+climbed|climb|tırmandı
+climbs|climb|tırmanır
+closure||kapatma, kapama
+cobwebs|cobweb|örümcek ağları
+colourful||renkli
+communicating|communicate|iletişim kuran
+compatriot||vatandaş, yurttaş
+conceivably||belki de, muhtemelen
+confidently||güvenle
+confined|confine|sınırlı
+congolese||Kongolu
+conifers|conifer|kozalaklı ağaçlar
+consist||oluşmak
+constitutes|constitute|oluşturur
+constructs|construct|inşa eder, yapar
+contentedly||memnun biçimde
+converts|convert|dönüştürür
+cooperate||iş birliği yapmak
+corkscrew||tirbuşon
+corkscrews|corkscrew|tirbuşonlar
+correspondingly||buna bağlı olarak
+crevices|crevice|yarıklar
+cuckoo||guguk kuşu
+decomposition||çürüme, ayrışma
+decorative||süsleyici, dekoratif
+delightful||hoş, çok güzel
+derived|derive|elde edilmiş, türetilmiş
+deserted||ıssız, terk edilmiş
+detergents|detergent|deterjanlar
+developmental||gelişimsel
+devote||ayırmak, adamak
+digest||sindirmek
+digested|digest|sindirilmiş
+digging|dig|kazma, kazan
+disarray||dağınıklık
+disaster||felaket
+discarding|discard|atma
+discovers|discover|keşfeder
+disorder||bozukluk, düzensizlik
+dissolve||çözünmek
+distinctly||belirgin biçimde
+distress||sıkıntı, üzüntü
+distribution||dağıtım
+ditches|ditch|hendekler
+diving|dive|dalış
+documents|document|belgeler
+drained|drain|suyu boşaltılmış, kurutulmuş
+draining|drain|suyunu boşaltma, kurutma
+drawer||çekmece
+dread||çok korkmak
+dressing||yara pansumanı, sargı
+elasticity||esneklik
+embarrassed|embarrass|utanmış
+embarrassing||utandırıcı
+emerges|emerge|ortaya çıkar
+employee||çalışan
+engraving||gravür
+enterprise||girişim, işletme
+envelope||zarf
+epidemics|epidemic|salgınlar
+equals|equal|eşitler; eşittir
+euros|euro|avrolar
+evaluate||değerlendirmek
+evil-smelling||kötü kokulu
+exasperated||bıkkın, sabrı taşmış
+executive||yönetici
+exit||çıkış
+expanse||geniş alan
+experiences|experience|deneyimler; yaşar
+experimentation||deneme, deneyler yapma
+fast-moving||hızlı hareket eden
+fastened|fasten|bağlanmış, tutturulmuş
+fastener||tutturucu, bağlayıcı
+fasteners|fastener|tutturucular, bağlayıcılar
+fastening||tutturma, bağlantı
+fathers|father|babalar
+featherless||tüysüz
+fibre||lif
+figurines|figurine|küçük heykeller
+finger||parmak
+fishermen|fisherman|balıkçılar
+flattering||gurur okşayıcı
+flourishing||gelişen, canlı
+folklore||halk masalı, folklor
+founded|found|kuruldu
+furthermore||üstelik
+gadgets|gadget|küçük aletler
+garage||garaj
+gases|gas|gazlar
+gauls|gaul|Galyalılar
+gently||nazikçe
+german-born||Almanya doğumlu
+german-speaking||Almanca konuşulan
+ghosts|ghost|hayaletler
+gland||salgı bezi
+gloves|glove|eldivenler
+goats|goat|keçiler
+gowns|gown|uzun elbiseler
+grease||yağ, gres
+greeks|greek|Yunanlar
+greenhouse||sera
+greeting||selamlama
+grocer's|grocer|bakkalın
+grown-up||yetişkin
+grunt||homurtu
+guests|guest|misafirler
+guides|guide|rehberler
+guiding|guide|yol gösterme
+hammers|hammer|çekiçler
+hand-operated||elle çalıştırılan
+harmlessly||zararsızca
+hazard||gizli tehlike
+heights|height|yükseklikler
+hide||saklamak
+hoarding||istifçilik
+honestly||dürüstçe
+honey-hunters|honey-hunter|bal avcıları
+honeyguide||balkılavuzu (kuş)
+honeyguides|honeyguide|balkılavuzu kuşları
+hook-and-loop||cırt cırtlı
+hooks|hook|kancalar
+horrified|horrify|dehşete düşmüş
+hostility||düşmanlık
+hungarian||Macar
+hungry||aç
+hunter||avcı
+hurried|hurry|acele etti
+hygienic||hijyenik
+inch||inç (2,54 cm)
+incorporate||dahil etmek, katmak
+indecent||edepsiz, ahlaka aykırı
+indicator||gösterge
+indirectly||dolaylı olarak
+indonesian||Endonezyalı, Endonezya'ya ait
+infancy||bebeklik
+inherit||miras almak
+inspire||ilham vermek, uyandırmak
+interlocking||birbirine geçen
+introduction||getirilme, tanıtım
+invaluable||paha biçilmez
+irritation||sinirlenme
+jacket||ceket
+jugs|jug|sürahiler
+junk||hurda
+kenyan||Kenyalı
+labels|label|etiketler
+laboriously||zahmetle
+landing|land|iniş
+laundry||çamaşır
+laurel||defne
+lawyers|lawyer|avukatlar
+letterbox||posta kutusu
+lids|lid|kapaklar
+ligaments|ligament|bağlar (eklem)
+lion||aslan
+load||yük
+locker||dolap; kilitleyici
+locks|lock|kilitler
+lunch||öğle yemeği
+magistrate||yargıç, sulh hâkimi
+mailbags|mailbag|posta torbaları
+margins|margin|kenar boşlukları
+melodious||melodili
+melts|melt|eritir
+membrane||zar
+memorable||akılda kalan
+mere||sadece, yalnızca
+misjudge||yanlış değerlendirmek
+missionary||misyoner
+misunderstood|misunderstand|yanlış anlaşılmış
+molecule||molekül
+monuments|monument|anıtlar
+moss||yosun
+mutual||karşılıklı
+nails|nail|çiviler; tırnaklar
+nephews|nephew|erkek yeğenler
+nerves|nerve|sinirler
+nested|nest|yuva yaptı
+nibble||kemirmek
+nieces|niece|kız yeğenler
+nine-year-old||dokuz yaşındaki
+observing|observe|gözlemleme
+obsession||saplantı, tutku
+obtaining|obtain|elde etme
+october||ekim ayı
+offended|offend|gücenmiş
+olive||zeytin
+olives|olive|zeytinler
+orb||küre
+outskirts||kenar mahalleler, dış kesimler
+overgrown||bakımsız büyümüş
+overlooks|overlook|gözden kaçırır
+packaging||ambalaj
+pandemic||küresel salgın
+paradoxical||çelişkili
+passion||tutku
+peace||barış
+peat||turba
+peatland||turbalık
+peatlands|peatland|turbalıklar
+peculiar||tuhaf
+penetrates|penetrate|içine girer
+perched|perch|tünedi
+perfectionist||mükemmeliyetçi
+permit||izin vermek
+photographers|photographer|fotoğrafçılar
+playground||oyun alanı
+playgrounds|playground|oyun alanları
+ploughed|plough|sürülmüş (toprak)
+police||polis
+policemen|policeman|polis memurları
+pool||havuz
+porridge||lapa
+postcard||kartpostal
+postcards|postcard|kartpostallar
+posting|post|postalama
+postmen|postman|postacılar
+pots|pot|kaplar, tencereler
+pouches|pouch|küçük torbalar, keseler
+prejudice||ön yargı
+preoccupied||kafası meşgul
+pressing|press|presleme, bastırma
+prevents|prevent|önler
+projection||çıkıntı
+promoting|promote|tanıtan
+proper||uygun, doğru
+prosecuted|prosecute|yargılandı
+prospect||olasılık, düşünce
+prosper||başarılı olmak, gelişmek
+protein||protein
+pursuit||peşinde koşma
+quarters|quarter|çevreler; çeyrekler
+quietly||sessizce
+radically||kökten
+ramps|ramp|rampalar
+rational||mantıklı
+reckon||hesaba katmak; sanmak
+recommendation||öneri
+reddish||kırmızımsı
+reeds|reed|sazlar, kamışlar
+reformers|reformer|reformcular
+refuses|refuse|reddeder
+relaxed|relax|gevşetilmiş; rahat
+requested|request|istedi
+restrictions|restriction|kısıtlamalar
+resume||kaldığı yerden devam etmek
+revenge||intikam
+revenue||gelir
+rinsed|rinse|durulanmış
+rotten||çürük
+rub||ovmak, sürtmek
+rusted|rust|paslandı
+salesman||satıcı
+satisfies|satisfy|karşılar
+saturated||suya doymuş
+scented||kokulu
+sciences|science|bilimler
+scrubbing|scrub|fırçalayarak temizleme
+seaside||deniz kıyısı
+secretly||gizlice
+securely||sağlamca
+seek||aramak
+serves|serve|hizmet eder
+shares|share|paylaşır
+shopkeeper||dükkâncı
+silkworms|silkworm|ipek böcekleri
+sliding|slide|kayan
+snake||yılan
+snaps|snap|kopar
+soap||sabun
+son||oğul
+sphagnum||turba yosunu
+spider||örümcek
+spider's|spider|örümceğin
+spiders|spider|örümcekler
+spins|spin|eğirir; döner
+spiral||sarmal
+spoon||kaşık
+squandered|squander|israf edilmiş
+squeeze||sıkmak, sıkıştırmak
+steeply||hızla, dik biçimde
+sterilising|sterilise|sterilize etme
+stimulus||itici güç, uyaran
+stings|sting|iğneler, sokmalar
+stockings|stocking|uzun çoraplar
+subdue||yatıştırmak
+suggestion||öneri
+summon||çağırmak
+summoned|summon|çağrıldı
+surgeons|surgeon|cerrahlar
+surgical||cerrahi
+suspect||şüphelenmek, tahmin etmek
+suspends|suspend|asar
+swamp||bataklık
+sympathy||anlayış, sempati
+syrian||Suriyeli, Suriye'ye ait
+tablet||tablet
+tablets|tablet|tabletler, kalıplar
+talkative||konuşkan
+tapering|taper|gittikçe daralan
+teapot||çaydanlık
+textiles|textile|kumaşlar
+thus||böylece
+tobacco||tütün
+tooth||diş
+toy||oyuncak
+trail||iz, patika
+transfer||aktarmak
+traps|trap|tuzağa düşürür
+traveller||gezgin
+treacherous||tehlikeli, aldatıcı
+trill||titrek ötüş
+typhus||tifüs
+ugly||çirkin
+unassuming||gösterişsiz
+uncle||amca, dayı
+unintentional||istemeden yapılan
+unpromising||umut vermeyen
+untidiness||dağınıklık
+urge||istek, dürtü
+urgent||acil
+vaccine||aşı
+vegetarian||etsiz, vejetaryen
+victims|victim|kurbanlar
+violation||ihlal
+voluntarily||gönüllü olarak
+wardrobe||gardırop
+waterlogged||suya doymuş
+web-building||ağ ören
+weddings|wedding|düğünler
+whistle||ıslık
+wife||eş, karı
+wilderness||yabani doğa
+workman||işçi
+worthless||değersiz
+wounds|wound|yaralar
+woven|weave|dokunmuş
+wrapping|wrap|sarma
+yao||Yao (halkı)
+yeast||maya
+yoghurt||yoğurt
+youngsters|youngster|gençler
+zip||fermuar
+zippers|zipper|fermuarlar
+zips|zip|fermuarlar
+boran||Boran (halkı)
+hadza||Hadza (halkı)
+kevlar||Kevlar (çok sağlam yapay lif)
+engineer's|engineer|mühendisin
+dos||

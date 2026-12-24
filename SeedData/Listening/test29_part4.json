@@ -1,0 +1,259 @@
+{
+  "test": {
+    "title": "Listening Test 29",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lecturer": {
+      "name": "Lecturer",
+      "voice": "af_bella",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: the history of ketchup",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test29/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear part of a lecture about the history of ketchup. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lecturer",
+      "text": "Good afternoon, everybody. In this course, we've been looking at the way that foods travel, and how they change as they go. Today's example is one that nearly all of you have at home. If I asked you to name the most American food in the world, some of you would probably say ketchup. And yet it started out on the other side of the planet, and for most of its history, it had nothing to do with tomatoes."
+    },
+    {
+      "s": "lecturer",
+      "text": "The story begins on the coast of southern China. The people there made a sauce out of fish, which they packed in salt and left in the sun for several weeks. In one of the local languages, it was called something like \"ke-tsiap.\" It was thin, and brown, and very strong. Because it didn't go bad, it was perfect for long journeys, and it was sailors and merchants who carried it to Indonesia and Malaysia.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "That's where the British came across it, around the end of the seventeenth century. They loved it, and when they got home, they tried to make it themselves. The trouble was that nobody had written the recipe down. So they experimented. They tried oysters, they tried nuts, and they even tried beer. But the most popular kind, by far, was made from mushrooms. Jane Austen's family had a recipe for it. If you'd asked for ketchup in England around eighteen hundred, that's what you'd have been given.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "People sometimes ask me about the spelling, by the way. You'll see \"ketchup,\" \"catchup,\" and \"catsup,\" and I've heard some very heated arguments about which one's correct. They're all just different attempts to write down a word that English speakers had only ever heard. All three were in use by seventeen thirty or so, and there's never been any difference in what was inside the bottle."
+    },
+    {
+      "s": "lecturer",
+      "text": "So, where were the tomatoes? Well, a lot of people in Europe and North America were afraid of them. The tomato plant belongs to the same family as some very dangerous plants, and people believed that the fruit was full of poison. They grew it in their gardens, but only because it was pretty.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The first person that we know of who published a recipe for tomato ketchup was a scientist from Philadelphia, James Mease, in eighteen twelve. He called tomatoes \"love apples.\" His version had spices in it, and brandy, but there wasn't any sugar. That came much later. It would have tasted much more like a soup than like the stuff that you put on your fries.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Then, in the eighteen thirties, something rather strange happened. A doctor in Ohio announced that tomatoes were good for you, and that they could cure all kinds of problems, especially problems with the stomach. Before long, you could buy tomato pills, and people took them like medicine. They didn't work, of course, and some of them turned out to have no tomato in them at all. But it did change people's minds. Nobody was afraid of tomatoes after that.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "By the middle of the century, there were companies selling ketchup in bottles. But I wouldn't have wanted to eat it. The season for tomatoes is only about two months long, so the factories had to store the pulp for the rest of the year, and they didn't do it very well. A lot of it was rotten. To hide this, they added chemicals to stop it from getting any worse, and they put in coal tar, to give it a nice red color. One writer at the time described it as \"filthy.\"",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "This is where Henry Heinz comes into the story. He started selling his ketchup in eighteen seventy-six. In those days, most sauces were sold in brown or green bottles, so that you couldn't see what was inside. Heinz put his in clear glass. It was a very simple idea, but a brilliant one. He was telling people that he had nothing to hide.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "A bit later, his company found a way to do without the chemicals altogether. They used riper tomatoes, and they added a lot more vinegar, which stops bacteria from growing. To balance that, they had to put in more sugar as well. And so, more or less by accident, they created the taste that we know today. It's sweet, it's sour, and it's salty, all at the same time. In nineteen six, a new law on clean food was passed in Washington, and Heinz supported it. His competitors had to change, and he was already there.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Now, there was one problem left, and you've all had it. The ketchup won't come out of the bottle, and then, all of a sudden, it all does. That's because of the way that it behaves. It's thick when it's standing still, but it gets thinner when you shake it. In nineteen eighty-three, the company brought out a bottle that you could squeeze. It was made of plastic, and it was a huge success. A few years later, they turned it upside down.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Today, you'll find a bottle in about nine out of ten American kitchens. But it's still changing as it travels. In the Philippines, they make it out of bananas, because there weren't enough tomatoes there during the Second World War. They color it red, so you might not notice until you taste it. In Sweden, they put it on pasta. In a way, it's back to where it started. Every country takes the name, and makes the sauce out of whatever it's got.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So, for next week, I'd like you to go to a supermarket and choose one product that you think of as typical of this country. Find out where it really came from. I promise that you'll be surprised."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. You now have thirty seconds to check your answers to Part 4."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "The history of ketchup",
+        "lines": [
+          {
+            "h": "Origins"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "h": "The arrival of the tomato"
+          },
+          {
+            "q": 33
+          },
+          {
+            "q": 34
+          },
+          {
+            "q": 35
+          },
+          {
+            "h": "Ketchup as a product"
+          },
+          {
+            "q": 36
+          },
+          {
+            "q": 37
+          },
+          {
+            "q": 38
+          },
+          {
+            "q": 39
+          },
+          {
+            "h": "Around the world"
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "In China, the original sauce was made from ________",
+          "answer": "fish"
+        },
+        {
+          "number": 32,
+          "text": "In England, ketchup was usually made from ________",
+          "answer": "mushrooms",
+          "acceptedAnswers": [
+            "mushrooms",
+            "mushroom"
+          ]
+        },
+        {
+          "number": 33,
+          "text": "Many people thought that tomatoes contained ________",
+          "answer": "poison"
+        },
+        {
+          "number": 34,
+          "text": "The recipe of 1812 did not contain any ________",
+          "answer": "sugar"
+        },
+        {
+          "number": 35,
+          "text": "1830s: tomatoes were sold in the form of ________",
+          "answer": "pills",
+          "acceptedAnswers": [
+            "pills",
+            "pill"
+          ]
+        },
+        {
+          "number": 36,
+          "text": "Factories added coal tar to improve the ________ of the ketchup",
+          "answer": "color",
+          "acceptedAnswers": [
+            "color",
+            "colour"
+          ]
+        },
+        {
+          "number": 37,
+          "text": "Heinz sold his ketchup in bottles made of clear ________",
+          "answer": "glass"
+        },
+        {
+          "number": 38,
+          "text": "The company used more ________ instead of chemicals",
+          "answer": "vinegar"
+        },
+        {
+          "number": 39,
+          "text": "1983: a bottle made of ________ was introduced",
+          "answer": "plastic"
+        },
+        {
+          "number": 40,
+          "text": "In the Philippines, ketchup is made from ________",
+          "answer": "bananas",
+          "acceptedAnswers": [
+            "bananas",
+            "banana"
+          ]
+        }
+      ]
+    }
+  ]
+}

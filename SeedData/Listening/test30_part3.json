@@ -1,0 +1,470 @@
+{
+  "test": {
+    "title": "Listening Test 30",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "priya": {
+      "name": "Priya",
+      "voice": "af_kore",
+      "lang": "en-us"
+    },
+    "sam": {
+      "name": "Sam",
+      "voice": "am_michael",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 3,
+    "title": "Evaluating a museum app",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test30/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two students, Priya and Sam, discussing an app that they tested at a museum. First, you have some time to look at questions 21 to 27."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 27."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "priya",
+      "text": "Hey, Sam. How are your feet? Mine still hurt from Saturday."
+    },
+    {
+      "s": "sam",
+      "text": "Mine too. Four hours in the history museum, staring at a phone. My mother asked me what the exhibits were like, and I had to admit that I'd hardly looked at them."
+    },
+    {
+      "s": "priya",
+      "text": "That's probably something that we should put in the report! So, we've got to evaluate the app, and then make some suggestions. Where shall we start?"
+    },
+    {
+      "s": "sam",
+      "text": "Let's start with what we liked. I don't want to sound too negative."
+    },
+    {
+      "s": "priya",
+      "text": "Good idea. For me, the best part was the voices. They could've used one actor for everything, but they got real people. There was that woman who used to work in the cotton mill. When she talked about the noise, I got goosebumps.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Yes, me too. I've got that at the top of my list. What did you think of the map? It was supposed to show you where you were.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "It thought that I was in the parking lot for most of the morning. No, the map was hopeless. But I'll tell you what did impress me. You could choose how long you wanted to stay. You just typed in \"one hour,\" and it planned a route for you.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Oh, yes, that was clever. My cousin's got two little kids, and she never has more than forty minutes. She'd love that. So that's our two. I was going to say the games, but, honestly, they were a bit childish. And it only works in English, which isn't great for tourists.",
+      "q": [
+        21,
+        22
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "No, we'll come back to that one."
+    },
+    {
+      "s": "sam",
+      "text": "OK. So now the harder part. We had to test five different features, and say what the problem was with each of them. Have you got your notes?"
+    },
+    {
+      "s": "priya",
+      "text": "Right here. The first one was the quiz. I got nine out of ten.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Show-off. I got nine as well, though, and I hadn't even been to half of the rooms. That's the trouble with it. You could answer most of the questions without looking at anything. \"What color is the red dress?\"",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "Ha! OK, so it's not challenging enough. Then there was the camera feature. You point your phone at an object, and it tells you what it is.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "When it worked, it was like magic. But did you notice what it did to your phone? Mine was full when we went in, and it was dead by lunchtime.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "I noticed. I had to borrow a charger from the lady in the coat check. So that one uses too much power.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Right. And the audio stories. We both loved the voices, but some of them went on forever. There was one about a teapot that lasted for nine minutes.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "I know. I sat down on the floor in the end. Nobody's going to stand in front of a teapot for that long. Two minutes would be plenty.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "OK, that's three. What about the message board, where visitors can leave comments?",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "I liked the idea. But I read through about fifty of them, and hardly any were about the museum. People were selling bikes. Somebody was looking for a roommate. No one seems to be checking what goes on there.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "So somebody needs to control it. And the last one was the timeline. You know, where you slide your finger along, and it shows you what was happening in each year.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "I couldn't read it. It was light gray letters on a white background, and they were tiny. I thought that it was just my eyes, but there was an older man next to me, and he was holding his phone about an inch from his nose.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Same here. OK, I've got all of that.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 28 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 28 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "priya",
+      "text": "So, now for our suggestions. Dr. Allen wants us to pick just one main thing that they should change first. I'd say the languages. A third of the visitors come from abroad.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "That's important, but it would cost a fortune. They'd have to record everything again. What about making it work without the internet? The signal in there was awful. I kept losing it every time I went downstairs.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "That's true. If you can't open it, it doesn't matter how good it is. And if people could download the whole thing at home, that would solve it. You're right. Let's go with that.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "Great. And how should we present all of this? Last time, we wrote twenty pages, and Dr. Allen said that she'd fallen asleep on page four.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "She did say that, didn't she? We could make a poster, but there's too much detail. What if we make a short video? We could film the screen while we're using the app, and talk over it. Then people can see the problems for themselves.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "I really like that. The part where it says that you're in the parking lot, that'll be great.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "There's one thing that we still need, though. It's only been the two of us, and we're both twenty. I think that we should find out how older visitors get on with it.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "You mean, go back again? My feet have only just forgiven me.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "No, we don't need to go back. My grandfather and his friends meet at the community center on Wednesdays. We could take a couple of phones, and just watch them. We don't even need to ask them any questions.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "sam",
+      "text": "OK, I'm in. As long as we can sit down.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "priya",
+      "text": "There'll be chairs, and there'll be cake. My grandfather's never been to a meeting without cake."
+    },
+    {
+      "s": "sam",
+      "text": "Then why didn't we start there? Wednesday it is."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 21,
+      "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "the map of the museum"
+        },
+        {
+          "key": "B",
+          "text": "the voices of real people"
+        },
+        {
+          "key": "C",
+          "text": "the games"
+        },
+        {
+          "key": "D",
+          "text": "the possibility of choosing the length of the visit"
+        },
+        {
+          "key": "E",
+          "text": "the choice of languages"
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 21,
+          "text": "Which TWO things did both students like about the app?",
+          "answer": "B"
+        },
+        {
+          "number": 22,
+          "text": "Which TWO things did both students like about the app?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 23,
+      "endNumber": 27,
+      "instructions": "What problem do the students identify with each of the following features? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 23–27.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "They are too long."
+        },
+        {
+          "key": "B",
+          "text": "It gives information that is not correct."
+        },
+        {
+          "key": "C",
+          "text": "It is too easy."
+        },
+        {
+          "key": "D",
+          "text": "It is difficult to read."
+        },
+        {
+          "key": "E",
+          "text": "It costs extra money."
+        },
+        {
+          "key": "F",
+          "text": "Nobody is controlling it."
+        },
+        {
+          "key": "G",
+          "text": "It uses a lot of battery power."
+        }
+      ],
+      "layout": {
+        "boxTitle": "Problems",
+        "title": "Features of the app"
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 23,
+          "text": "the quiz",
+          "answer": "C"
+        },
+        {
+          "number": 24,
+          "text": "the camera feature",
+          "answer": "G"
+        },
+        {
+          "number": 25,
+          "text": "the audio stories",
+          "answer": "A"
+        },
+        {
+          "number": 26,
+          "text": "the message board",
+          "answer": "F"
+        },
+        {
+          "number": 27,
+          "text": "the timeline",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 28,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 28,
+          "text": "What do the students think the museum should do first?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "add more languages"
+            },
+            {
+              "key": "B",
+              "text": "improve the internet signal in the building"
+            },
+            {
+              "key": "C",
+              "text": "make the app work without the internet"
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "How will the students present their results?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "in a video"
+            },
+            {
+              "key": "B",
+              "text": "on a poster"
+            },
+            {
+              "key": "C",
+              "text": "in a long report"
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "What will the students do on Wednesday?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "visit the museum again"
+            },
+            {
+              "key": "B",
+              "text": "watch older people using the app"
+            },
+            {
+              "key": "C",
+              "text": "interview visitors to the museum"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

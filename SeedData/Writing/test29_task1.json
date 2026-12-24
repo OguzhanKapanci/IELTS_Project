@@ -1,0 +1,65 @@
+{
+  "test": {
+    "title": "Writing Test 29",
+    "skill": "Writing",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 2
+  },
+  "passage": {
+    "order": 1,
+    "title": "Writing Task 1",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "minWords": 150,
+    "suggestedMinutes": 20,
+    "prompt": [
+      "The bar chart below shows the average number of hours per week that students at three types of school spent on four activities outside lessons in 2023.",
+      "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+    ],
+    "chart": {
+      "type": "bar",
+      "title": "Weekly hours spent on activities outside lessons, 2023",
+      "yLabel": "Hours per week",
+      "categories": [
+        "Homework",
+        "Sport",
+        "Music and art",
+        "Computer games"
+      ],
+      "series": [
+        {
+          "name": "Primary school",
+          "values": [
+            2.5,
+            4.5,
+            3.5,
+            5
+          ]
+        },
+        {
+          "name": "Lower secondary school",
+          "values": [
+            6,
+            5.5,
+            2.5,
+            9
+          ]
+        },
+        {
+          "name": "Upper secondary school",
+          "values": [
+            12.5,
+            3,
+            1.5,
+            7.5
+          ]
+        }
+      ]
+    }
+  },
+  "questionGroups": []
+}

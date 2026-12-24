@@ -1,0 +1,75 @@
+{
+  "test": {
+    "title": "Speaking Test 29",
+    "skill": "Speaking",
+    "module": "Academic",
+    "totalMinutes": 20,
+    "totalQuestions": 3
+  },
+  "passage": {
+    "order": 1,
+    "title": "Speaking Test 29",
+    "estimatedMinutes": 14,
+    "isApproved": true,
+    "audioPath": null
+  },
+  "task": {
+    "examinerName": "Olivia",
+    "part1": {
+      "topics": [
+        {
+          "name": "Work or studies",
+          "intro": "Let's talk about what you do. Do you work or are you a student?",
+          "questions": [
+            "Why did you choose that job or subject?",
+            "What is the busiest part of your day?",
+            "Do you work or study better in the morning or in the evening?"
+          ]
+        },
+        {
+          "name": "Parks",
+          "intro": "Now let's talk about parks.",
+          "questions": [
+            "Is there a park near your home?",
+            "What do people usually do in parks in your country?",
+            "Did you often go to a park when you were a child?"
+          ]
+        },
+        {
+          "name": "Puzzles",
+          "intro": "Let's move on to talk about puzzles.",
+          "questions": [
+            "Do you enjoy doing puzzles? Why or why not?",
+            "Do you prefer word puzzles or number puzzles?",
+            "Did you do puzzles with your family when you were young?",
+            "Do you think puzzles are good for older people?"
+          ]
+        }
+      ]
+    },
+    "part2": {
+      "topic": "Describe a time when you got lost.",
+      "points": [
+        "where you were",
+        "who you were with",
+        "how you found your way"
+      ],
+      "ending": "and explain how you felt when you were lost.",
+      "roundingOff": "Has the same thing happened to you again since then?"
+    },
+    "part3": {
+      "theme": "finding the way and exploring new places",
+      "questions": [
+        "What do people usually do when they get lost?",
+        "Are some people naturally better at finding their way than others?",
+        "How have mobile phones changed the way we travel?",
+        "Do we depend too much on technology to find places?",
+        "Is it important for children to explore their area on their own?",
+        "What makes a city easy for visitors to get around?",
+        "Why do some people like travelling to places that they know nothing about?",
+        "Will there be any unknown places left to explore in the future?"
+      ]
+    }
+  },
+  "questionGroups": []
+}

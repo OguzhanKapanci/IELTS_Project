@@ -1,0 +1,463 @@
+{
+  "test": {
+    "title": "Listening Test 29",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "zoe": {
+      "name": "Zoe",
+      "voice": "af_heart",
+      "lang": "en-us"
+    },
+    "ben": {
+      "name": "Ben",
+      "voice": "am_michael",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 3,
+    "title": "Making a short film",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test29/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two students, Zoe and Ben, discussing a short film that they are going to make for their course. First, you have some time to look at questions 21 to 24."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 24."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "zoe",
+      "text": "Hi, Ben. Have you got a minute? We need to talk about the film. It's due in four weeks, and we haven't shot a single second of it."
+    },
+    {
+      "s": "ben",
+      "text": "I know, I know. I've been thinking about it all weekend, though. That counts for something, doesn't it?"
+    },
+    {
+      "s": "zoe",
+      "text": "It depends what you were thinking! So, it's got to be a documentary, no longer than eight minutes, about a person or a place in this town. Did you see the list of last year's films?",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "I did. I watched about six of them. They looked great, I have to say. The pictures were beautiful. But I couldn't understand half of what people were saying. There was wind, there was traffic, and in one of them there was a lawnmower.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "zoe",
+      "text": "Yes, I noticed that as well. So let's make sure that ours sounds good, even if it doesn't look like Hollywood.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "Agreed. So, who's it going to be about? You said something about the man who repairs clocks.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "zoe",
+      "text": "Mr. Novak. I went to see him, and he's lovely, but he doesn't want to be on camera. He said that he had a face for radio. Then I thought about the woman who drives the night bus.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "Oh, that's a great idea. She must have some stories.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "zoe",
+      "text": "She does. I rode with her on Friday, from eleven until two in the morning, and she never stopped talking. She knows everybody. There's a nurse who gets on every night with a flask of soup, and they share it. And she's already said yes.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "Then that's settled. It's her.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "zoe",
+      "text": "Good. Now, there's one thing that worries me, and that's the light. It's a bus, at night. We're going to be filming in the dark.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "There are lights inside the bus, though. I'm more worried about the bus company. We can't just walk on with a camera. We'll need permission, and big companies can take forever to answer.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "zoe",
+      "text": "You're right. I hadn't thought of that. I'll write to them today. If they say no, we don't have a film at all.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "OK. And how about the equipment? The college will lend us a camera, but only for three days.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "zoe",
+      "text": "I asked Professor Diaz about that. She said that she'd rather we used our phones. She thinks people are more relaxed in front of a phone, and they forget that it's there. The only thing that she told us to borrow is a good microphone.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "That makes sense, after what we said about the sound. And it's one less heavy thing to carry around at two in the morning.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 25 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "zoe",
+      "text": "So, let's work out what we have to do, step by step. I'll write it down. Then we can put some dates next to it."
+    },
+    {
+      "s": "ben",
+      "text": "Well, before we film anything, we need to get to know her a bit better. What if we just sit down and have a coffee with her, without a camera, and ask her about her life?",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "zoe",
+      "text": "Yes. And we'll make a list of questions out of whatever she tells us. If we walk in with the questions already written, we'll miss all the good stuff.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "Good. So, first the coffee, then the questions. After that, I think we should draw the whole film. You know, little pictures, like a comic book. They don't have to be good. It's just so that we know which shots we need.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "zoe",
+      "text": "My drawings look like potatoes, so you can do those. All right, and then we start filming.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "Not quite. I'd like to do a test first. We'll get on the bus for one stop, record thirty seconds, and listen to it. If the engine's too loud, we'll need to put the microphone somewhere else.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "zoe",
+      "text": "OK, a test of the sound. That's sensible. Then we do the real thing. How many nights do you think we'll need?",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "Two should be enough. On the first one, we'll do the interview, when the bus is empty, at the end of the line. On the second one, we'll get all the other things. The streets, the rain, the passengers getting on and off.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "zoe",
+      "text": "We'll have to ask the passengers, won't we? We can't just film people's faces. They'll have to sign something.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "Yes, there's a form for that on the college website. I'll print out about thirty copies. So that's a signature from every passenger who's in the film.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "zoe",
+      "text": "Then there's the editing. That's the part I like. We'll probably have three hours of film, and we've got to get it down to eight minutes. The best advice I ever heard was to do it with your eyes shut. You put the voice in order first, and then you add the pictures.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "Really? So you start with her voice. I'd have done it the other way around. But I like that. It'll keep the story clear.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "zoe",
+      "text": "And at the very end, before we hand it in, I think we need to show it to someone who knows nothing about it. My roommate would be perfect. She falls asleep in everything. If she stays awake, we're fine.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "ben",
+      "text": "That's a tough test! OK, so we try it out on your roommate. And I think that we should show it to the driver as well, before anybody else sees it. It's her life, after all.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "zoe",
+      "text": "Of course. I've already promised her that. She said that she'd bring her whole family."
+    },
+    {
+      "s": "ben",
+      "text": "Then we'd better make it good. So, are you going to write to the bus company now?"
+    },
+    {
+      "s": "zoe",
+      "text": "I'm doing it as we speak. \"Dear Sir or Madam, we'd like to spend two nights on your bus.\""
+    },
+    {
+      "s": "ben",
+      "text": "Perfect. What could possibly go wrong?"
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 24,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 21,
+          "text": "What did the students think of last year's films?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "They were too long."
+            },
+            {
+              "key": "B",
+              "text": "The sound was poor."
+            },
+            {
+              "key": "C",
+              "text": "The pictures were not very good."
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "Who will the students make their film about?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "a man who repairs clocks"
+            },
+            {
+              "key": "B",
+              "text": "a nurse"
+            },
+            {
+              "key": "C",
+              "text": "a bus driver"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "What is Ben most worried about?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "getting permission to film"
+            },
+            {
+              "key": "B",
+              "text": "filming in the dark"
+            },
+            {
+              "key": "C",
+              "text": "finishing the film on time"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "What does Professor Diaz advise the students to do?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "borrow a camera from the college"
+            },
+            {
+              "key": "B",
+              "text": "film with their phones"
+            },
+            {
+              "key": "C",
+              "text": "use as little equipment as possible"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 25,
+      "endNumber": 30,
+      "instructions": "Complete the flow-chart below. Choose SIX answers from the box and write the correct letter, A–H, next to questions 25–30.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "sound"
+        },
+        {
+          "key": "B",
+          "text": "light"
+        },
+        {
+          "key": "C",
+          "text": "roommate"
+        },
+        {
+          "key": "D",
+          "text": "questions"
+        },
+        {
+          "key": "E",
+          "text": "professor"
+        },
+        {
+          "key": "F",
+          "text": "signature"
+        },
+        {
+          "key": "G",
+          "text": "drawings"
+        },
+        {
+          "key": "H",
+          "text": "voice"
+        }
+      ],
+      "layout": {
+        "boxTitle": "Options",
+        "title": "Making the film",
+        "flow": [
+          "Write a list of {25} after meeting the woman.",
+          "Make {26} of the shots that are needed.",
+          "Do a test of the {27}.",
+          "Film for two nights. Collect a {28} from each passenger who is filmed.",
+          "Edit the film, beginning with the {29}.",
+          "Show the film to a {30} before anyone else on the course sees it."
+        ]
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 25,
+          "text": "Write a list of ________ after meeting the woman",
+          "answer": "D"
+        },
+        {
+          "number": 26,
+          "text": "Make ________ of the shots that are needed",
+          "answer": "G"
+        },
+        {
+          "number": 27,
+          "text": "Do a test of the ________",
+          "answer": "A"
+        },
+        {
+          "number": 28,
+          "text": "Collect a ________ from each passenger who is filmed",
+          "answer": "F"
+        },
+        {
+          "number": 29,
+          "text": "Edit the film, beginning with the ________",
+          "answer": "H"
+        },
+        {
+          "number": 30,
+          "text": "Show the film to a ________",
+          "answer": "C"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "test": {
+    "title": "Listening Test 29",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "guide": {
+      "name": "Guide",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 2,
+    "title": "An open day at a flying museum",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test29/part2.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 2. You will hear a man talking to visitors at the start of an open day at a flying museum. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "Good morning, folks, and welcome to the Millfield Flying Museum. It's great to see so many of you here, and for once the sun's actually out. My name's Frank. I used to fly some of the planes that you're going to see today, so if you think that they look old, please be kind."
+    },
+    {
+      "s": "guide",
+      "text": "Let me give you a little history. A lot of visitors assume that Millfield was an air force base, because of the big hangars. Others have heard that it was built by an airline. In fact, for its first thirty years, it was used for carrying mail. The pilots flew the letters across the mountains at night, with nothing but a flashlight and a map. The museum came much later, in nineteen eighty-four, when a group of retired pilots got together and saved the place from being turned into a parking lot.",
+      "q": [
+        11
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Everything that you see here is looked after by volunteers. We've got about ninety of them. You'd expect most of them to be pilots or engineers, and we do have a few of those. But the largest group is actually teachers. I don't know why. Maybe after thirty years in a classroom, a jet engine seems nice and quiet. We're always looking for more people, so if you've got a free morning, come and have a word with me.",
+      "q": [
+        12
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "Now, I've got one change to tell you about. Your program says that there'll be a flying display at two o'clock. It's still going to happen, but not until three thirty. It isn't because of the weather. The forecast's perfect. It's just that one of our pilots is getting married today, and he promised to come straight here after the ceremony. So if you see a man in a very nice suit running across the grass, let him through.",
+      "q": [
+        13
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "If you're here with children, there's something new for them this year. They can sit in the seat of a real plane, a little yellow one, and have their picture taken. That's free. You'll see a line for the balloon rides as well, but they have to be over twelve for that. And we used to let kids paint an old plane, but I'm sorry to say that we ran out of plane.",
+      "q": [
+        14
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "guide",
+      "text": "OK, let me help you find your way around. Take a look at the map in your program. We're here at the main gate, on the left-hand side. The road in front of you is Main Road, and it runs all the way along to the control tower, on the far right of the map. About halfway along, there's another road that goes off to the left. That's North Road, and it takes you up to the big hangar at the top."
+    },
+    {
+      "s": "guide",
+      "text": "First of all, if you need a wheelchair, or you've lost something, or someone, go to the information tent. You won't have to walk far. As soon as you come through the main gate, it's right there on your left. There's always somebody in it, and they've got a drawer full of single gloves.",
+      "q": [
+        15
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "The most popular thing here is the flight simulator, where you can try to land a plane without hurting anybody. To get there, go along Main Road, and turn left into North Road. It's in the building right on the corner, on the right-hand side as you turn. You'll have to book a time, so I'd do that first.",
+      "q": [
+        16
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "You'll probably want a cup of coffee at some point. If you keep going up North Road, about halfway along, you'll see a pond on your left. The café's directly across the road from the pond. It's got a few tables outside, and the ducks know exactly what time lunch is.",
+      "q": [
+        17
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "If you'd like to see the helicopters, go right up to the end of North Road, where the big hangar is. They used to be inside, but there wasn't enough room for them. So now they're outside. When you're standing in front of the hangar, look to your left, and you'll see them there on the grass.",
+      "q": [
+        18
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "There's also a workshop where you can build a model plane, and take it home with you. For that one, don't turn into North Road. Stay on Main Road, and keep going, as if you were walking to the control tower. The workshop's the last building on your left, just before you get to the tower. It's five dollars, and that includes the glue, and somebody to help you get it off your fingers.",
+      "q": [
+        19
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "And last of all, there's the gift shop. People always ask me where it is, because it's tiny. Remember the pond, on North Road? The shop's on that same side, squeezed in between the pond and the road. It looks a bit like a garden shed, and that's because it was one. My wife knitted the little pilots in the window, so please buy a few of those, or I'll be hearing about it all week.",
+      "q": [
+        20
+      ]
+    },
+    {
+      "s": "guide",
+      "text": "That's about everything. Please don't cross the yellow line beside the runway, even if your hat blows over it. We've got people who'll get it back for you. The restrooms are inside the big hangar. We close at five, and I'll be walking around all day, so stop me and ask me anything. Just don't ask me to land the simulator. Enjoy yourselves!"
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 2. You now have thirty seconds to check your answers to Part 2."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 11,
+      "endNumber": 14,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 11,
+          "text": "What was Millfield first used for?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "transporting mail"
+            },
+            {
+              "key": "B",
+              "text": "training air force pilots"
+            },
+            {
+              "key": "C",
+              "text": "passenger flights"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "What job did the largest group of volunteers use to do?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "pilot"
+            },
+            {
+              "key": "B",
+              "text": "engineer"
+            },
+            {
+              "key": "C",
+              "text": "teacher"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Why will the flying display start late?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "The weather is bad."
+            },
+            {
+              "key": "B",
+              "text": "One of the pilots is attending a wedding."
+            },
+            {
+              "key": "C",
+              "text": "There is a problem with a plane."
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "What can children do for the first time this year?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "go up in a balloon"
+            },
+            {
+              "key": "B",
+              "text": "paint a plane"
+            },
+            {
+              "key": "C",
+              "text": "have a photo taken in a plane"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 15,
+      "endNumber": 20,
+      "instructions": "Label the map below. Write the correct letter, A–H, next to questions 15–20.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "layout": {
+        "title": "Millfield Flying Museum",
+        "image": "/img/listening/test29_map.svg",
+        "imageAlt": "Map of Millfield Flying Museum. The main gate is on the left. Main Road runs from the gate to the control tower on the right. North Road goes up from the middle of Main Road to the big hangar at the top, and there is a pond to the left of North Road. Eight places are marked with the letters A to H."
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 15,
+          "text": "Information tent",
+          "answer": "H"
+        },
+        {
+          "number": 16,
+          "text": "Flight simulator",
+          "answer": "E"
+        },
+        {
+          "number": 17,
+          "text": "Café",
+          "answer": "D"
+        },
+        {
+          "number": 18,
+          "text": "Helicopters",
+          "answer": "A"
+        },
+        {
+          "number": 19,
+          "text": "Model plane workshop",
+          "answer": "G"
+        },
+        {
+          "number": 20,
+          "text": "Gift shop",
+          "answer": "C"
+        }
+      ]
+    }
+  ]
+}

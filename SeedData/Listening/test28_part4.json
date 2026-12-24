@@ -1,0 +1,254 @@
+{
+  "test": {
+    "title": "Listening Test 28",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lecturer": {
+      "name": "Lecturer",
+      "voice": "am_fenrir",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: how emperor penguins survive the winter",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test28/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear part of a lecture about emperor penguins. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lecturer",
+      "text": "Good morning, everyone. Over the last few weeks, we've looked at how animals deal with extreme heat. Today, we're going in the opposite direction. I want to talk about an animal that has its young in the worst place, and at the worst time, that you could possibly choose. It's the emperor penguin, and it breeds in Antarctica, in the middle of winter."
+    },
+    {
+      "s": "lecturer",
+      "text": "Let me give you an idea of the conditions. It's dark for most of the day. The temperature can drop to minus fifty, and the wind can reach a hundred and twenty miles an hour. Almost every other animal has gone north by then. The emperors do the reverse. In April, they come out of the ocean, and they walk across the ice to the place where they breed. For some of them, that's a journey of more than fifty miles, on legs that are only a few inches long. When they get tired of walking, they lie down on their stomachs and slide.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "You may be wondering why any animal would do this. The answer's really a question of timing. It takes about five months for a chick to grow up. If the penguins waited for the spring, like everybody else, the young ones would still be small when the next winter arrived. By starting in the coldest months, they make sure that the chicks are ready to go to sea in the summer, when there's plenty to eat."
+    },
+    {
+      "s": "lecturer",
+      "text": "So, how do they stay warm? First of all, there's their size. The emperor's the largest of all the penguins. It can weigh up to ninety pounds, and big bodies lose heat more slowly than small ones. Under the skin, there's a layer of fat that's more than an inch thick. That's not only there to keep out the cold. It's also their food supply, as we'll see in a minute.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Then there are the feathers. People used to say that penguins had more feathers than any other bird, but when somebody actually counted them, a few years ago, that turned out to be wrong. What matters is the soft down underneath, close to the skin. It traps a layer of air, and it's the air that keeps them warm. It works in exactly the same way as the jacket that you wore this morning.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Their feet are a different problem. They're standing on ice all day, and there aren't any feathers there. The answer's in the blood. In the legs, the warm blood that's going down passes very close to the cold blood that's coming back up. The heat moves across from one to the other. So the feet stay just above freezing, and hardly any heat's lost through the ice. They also rock back on their heels, and use their tail as a kind of third leg.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Now, in May or June, the female lays a single egg. She passes it to the male, and this is a very delicate moment. If it touches the ice for more than a minute or two, it'll freeze. He balances it on his feet, and he covers it with a fold of warm skin. Then she leaves. She's lost a third of her weight, and she has to go back to the ocean to feed.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The male stays there, holding the egg, for about sixty-five days. During that time, he doesn't eat anything. If you count the journey and the time that he spent finding a partner, he goes without food for nearly four months. The only thing that he ever swallows is snow. By the end, he may have lost almost half of his body weight.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "He couldn't survive that alone. So, what the males do is to stand together in a big group, which is called a huddle. There can be several thousand birds in it, packed so tightly that you couldn't push your hand between them. In the middle, it can get as warm as a summer's day in Florida. In fact, sometimes it's too hot, and you'll see steam coming off the birds.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "For years, people wondered how they shared the warm places. Do the strongest birds stay in the middle? To find out, researchers from Germany set up a camera above a colony, and they took a picture every second or so. When they played the pictures back at high speed, they saw something wonderful. Every thirty to sixty seconds, all the penguins took tiny steps, just a few inches, and the movement traveled through the whole group, like a wave. Nobody's in charge. But over a few hours, birds from the outside end up in the middle, and the ones in the middle end up outside.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "In July or August, the egg hatches. If the mother isn't back yet, the father can feed the chick for a few days, with a kind of milk that he makes in his throat. When she does arrive, there are thousands of birds, and they all look the same. She finds her partner by his voice. She calls, he answers, and she can pick him out from all the noise around him. Then he hands over the chick, and it's finally his turn to go and eat.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Emperor penguins have been doing this for a very long time, but they need one thing, and that's ice that stays solid until December, when the chicks have grown their waterproof feathers. In recent years, it's been breaking up early in several places, and the chicks have drowned. Nobody could count these colonies on foot. Scientists actually find them from space, using satellites. They can't see the birds, but they can see the brown stains that they leave on the ice. It's not very elegant, but it works, and it's how we know that the numbers are falling.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "All right, let's stop there. For next time, please read chapter nine, which is about seals. And if anybody complains to you about the cold on the way home, you know what to tell them."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. You now have thirty seconds to check your answers to Part 4."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "The emperor penguin",
+        "lines": [
+          {
+            "h": "Breeding in winter"
+          },
+          {
+            "q": 31
+          },
+          {
+            "h": "Keeping warm"
+          },
+          {
+            "q": 32
+          },
+          {
+            "q": 33
+          },
+          {
+            "q": 34
+          },
+          {
+            "h": "Looking after the egg"
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "q": 37
+          },
+          {
+            "q": 38
+          },
+          {
+            "h": "After the egg hatches"
+          },
+          {
+            "q": 39
+          },
+          {
+            "h": "The future"
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "To rest from walking, the penguins slide on their ________",
+          "answer": "stomachs",
+          "acceptedAnswers": [
+            "stomachs",
+            "stomach"
+          ]
+        },
+        {
+          "number": 32,
+          "text": "A thick layer of ________ keeps them warm and gives them energy",
+          "answer": "fat"
+        },
+        {
+          "number": 33,
+          "text": "The soft feathers near the skin hold a layer of ________",
+          "answer": "air"
+        },
+        {
+          "number": 34,
+          "text": "The ________ is used as an extra leg",
+          "answer": "tail"
+        },
+        {
+          "number": 35,
+          "text": "The male keeps the egg on his ________",
+          "answer": "feet"
+        },
+        {
+          "number": 36,
+          "text": "For nearly four months, the male swallows only ________",
+          "answer": "snow"
+        },
+        {
+          "number": 37,
+          "text": "Males stand close together in a group called a ________",
+          "answer": "huddle"
+        },
+        {
+          "number": 38,
+          "text": "A ________ was used to discover how the birds share the warm places",
+          "answer": "camera"
+        },
+        {
+          "number": 39,
+          "text": "The female recognizes her partner by his ________",
+          "answer": "voice"
+        },
+        {
+          "number": 40,
+          "text": "Researchers use ________ to find groups of penguins",
+          "answer": "satellites",
+          "acceptedAnswers": [
+            "satellites",
+            "satellite"
+          ]
+        }
+      ]
+    }
+  ]
+}

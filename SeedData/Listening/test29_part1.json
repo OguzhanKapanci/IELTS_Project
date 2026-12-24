@@ -1,0 +1,424 @@
+{
+  "test": {
+    "title": "Listening Test 29",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "amy": {
+      "name": "Amy",
+      "voice": "af_kore",
+      "lang": "en-us"
+    },
+    "neil": {
+      "name": "Neil",
+      "voice": "am_puck",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 1,
+    "title": "Arranging a washing machine repair",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test29/part1.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 1. You will hear a man phoning a repair company about his washing machine. First, you have some time to look at questions 1 to 6."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 1 to 6."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "amy",
+      "text": "Good morning, Homefix Repairs. My name's Amy. How can I help?"
+    },
+    {
+      "s": "neil",
+      "text": "Hi, Amy. It's my washing machine. It's making a terrible noise, and this morning there was water all over the floor."
+    },
+    {
+      "s": "amy",
+      "text": "Oh, no. What a way to start the day! Have you turned it off?"
+    },
+    {
+      "s": "neil",
+      "text": "I have, and I've got every towel in the house down on the floor."
+    },
+    {
+      "s": "amy",
+      "text": "Good, that's the first thing to do. OK, let me take a few details, and we'll send somebody out. What's your name?",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "neil",
+      "text": "Neil Castellano. That's C-A-S-T-E-L-L-A-N-O.",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "amy",
+      "text": "C-A-S-T-E-L-L-A-N-O. Two Ls. Thanks, Neil. And what's the address?",
+      "q": [
+        1
+      ]
+    },
+    {
+      "s": "neil",
+      "text": "Fifty-eight Orchard Lane. It's a bit hard to find, because there isn't a number on the house. There's a school on the corner, and we're the one with the red door. You really can't miss the door.",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "amy",
+      "text": "A red door. That's helpful. I'll tell the engineer. Now, what kind of machine is it?",
+      "q": [
+        2
+      ]
+    },
+    {
+      "s": "neil",
+      "text": "It's a Wexford. I think it's the Wexford Three Hundred. Hang on, there's a label on the back. No, I'm wrong. It says Wexford Five Fifty.",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "amy",
+      "text": "Five fifty. Oh, those are usually pretty good. How old is it?",
+      "q": [
+        3
+      ]
+    },
+    {
+      "s": "neil",
+      "text": "We got it when we moved in, so that's, um, six years ago. No, wait. My son was a baby, and he's just turned eight. So it's eight years old.",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "amy",
+      "text": "Eight years. All right. It isn't under guarantee any more, then. But don't give up on it yet. We see machines that are fifteen or twenty years old, and they're still going strong. You said that it was making a noise. Could you describe it?",
+      "q": [
+        4
+      ]
+    },
+    {
+      "s": "neil",
+      "text": "It sounds like somebody shaking a box of coins. My wife thinks that there really are coins in it, because I never empty my pockets. But I've looked, and I can't see anything.",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "amy",
+      "text": "She might be right, you know. Last week, our engineer pulled a whole spoon out of one. And at what point does it start? Is it when the machine fills up with water?",
+      "q": [
+        5
+      ]
+    },
+    {
+      "s": "neil",
+      "text": "No, it's fine at that point. It washes the clothes quite happily. It's right at the end, when it starts to spin. The whole thing shakes, and it actually moves across the floor.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "s": "amy",
+      "text": "When it spins. OK. That gives us a pretty good idea of what's wrong.",
+      "q": [
+        6
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 7 to 10."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "neil",
+      "text": "So when could somebody come? I've got two kids and a dog, so I'm going to run out of clean clothes pretty fast."
+    },
+    {
+      "s": "amy",
+      "text": "Let's see. We're really busy this week. I could do Friday morning, but I'm guessing that you don't want to wait that long. Oh, hold on. Somebody's just canceled. How about tomorrow? That's Wednesday, in the afternoon.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "neil",
+      "text": "Wednesday afternoon would be wonderful. What time?",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "amy",
+      "text": "I can't give you an exact time, but it'll be between one and four.",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "neil",
+      "text": "That's fine. I'm working from home tomorrow anyway. Will he call before he comes?",
+      "q": [
+        7
+      ]
+    },
+    {
+      "s": "amy",
+      "text": "She. It's Rita. She's been with us for longer than anyone, and she can fix just about anything. She'll send you a message when she's half an hour away. There's one thing that you could do for her before she gets there. Could you take everything out of the closet next to the machine, if there is one? She'll need some space to work.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "neil",
+      "text": "There isn't a closet, but the machine's under a shelf, and it's full of paint cans. I'll clear the shelf tonight.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "amy",
+      "text": "The shelf. Perfect. And is there anywhere for her to park the van?",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "neil",
+      "text": "Yes, the driveway will be empty.",
+      "q": [
+        8
+      ]
+    },
+    {
+      "s": "amy",
+      "text": "Great. So, about the cost. We charge sixty-five dollars for the visit, and that includes the first half hour. After that, it's twenty dollars for every extra fifteen minutes. Any parts are on top of that, of course.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "neil",
+      "text": "Sixty-five for the visit. OK. And if it turns out that it isn't worth fixing?",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "amy",
+      "text": "Then she'll tell you, and you'll only pay for the visit. We don't sell machines, so she's got no reason to say anything that isn't true.",
+      "q": [
+        9
+      ]
+    },
+    {
+      "s": "neil",
+      "text": "That's good to know. My neighbor had a very different experience with another company. They told her that she needed a new one, and it turned out to be a sock."
+    },
+    {
+      "s": "amy",
+      "text": "It's nearly always a sock! Now, she won't be able to take a check. You can pay by card, on the spot, or in cash, if you prefer. And please hold on to the receipt, because the repair's guaranteed for ninety days. If anything goes wrong in that time, we'll come back for free, but we do need to see the receipt.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "neil",
+      "text": "Receipt. Got it. I'll stick it on the fridge.",
+      "q": [
+        10
+      ]
+    },
+    {
+      "s": "amy",
+      "text": "Good idea. Is there anything else I can help you with today?"
+    },
+    {
+      "s": "neil",
+      "text": "Yes, actually. What should I do with a floor covered in wet towels, and no washing machine?"
+    },
+    {
+      "s": "amy",
+      "text": "Ha! There's a laundromat on Fourth Street, and the coffee next door is excellent. I'd take a book, and call it a morning off."
+    },
+    {
+      "s": "neil",
+      "text": "You know, that's the best advice I've had all day. Thanks, Amy."
+    },
+    {
+      "s": "amy",
+      "text": "You're welcome, Neil. Rita will see you tomorrow."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 1. You now have thirty seconds to check your answers to Part 1."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 1,
+      "endNumber": 10,
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "Homefix Repairs: customer details",
+        "lines": [
+          {
+            "q": 1
+          },
+          {
+            "t": "Address: 58 Orchard Lane"
+          },
+          {
+            "q": 2
+          },
+          {
+            "h": "Washing machine"
+          },
+          {
+            "q": 3
+          },
+          {
+            "q": 4
+          },
+          {
+            "q": 5
+          },
+          {
+            "q": 6
+          },
+          {
+            "h": "Visit"
+          },
+          {
+            "q": 7
+          },
+          {
+            "q": 8
+          },
+          {
+            "h": "Payment"
+          },
+          {
+            "q": 9
+          },
+          {
+            "q": 10
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Name: Neil ________",
+          "answer": "Castellano"
+        },
+        {
+          "number": 2,
+          "text": "The house has a red ________",
+          "answer": "door"
+        },
+        {
+          "number": 3,
+          "text": "Model: Wexford ________",
+          "answer": "550"
+        },
+        {
+          "number": 4,
+          "text": "Age: ________ years",
+          "answer": "8",
+          "acceptedAnswers": [
+            "8",
+            "eight"
+          ]
+        },
+        {
+          "number": 5,
+          "text": "The noise is similar to ________ in a box",
+          "answer": "coins",
+          "acceptedAnswers": [
+            "coins",
+            "coin"
+          ]
+        },
+        {
+          "number": 6,
+          "text": "The noise starts when the machine begins to ________",
+          "answer": "spin",
+          "acceptedAnswers": [
+            "spin",
+            "spins"
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Day: ________, between one and four",
+          "answer": "Wednesday"
+        },
+        {
+          "number": 8,
+          "text": "Before the visit: clear the ________ above the machine",
+          "answer": "shelf"
+        },
+        {
+          "number": 9,
+          "text": "Cost of the visit: $________",
+          "answer": "65",
+          "acceptedAnswers": [
+            "65",
+            "sixty-five",
+            "sixty five"
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Neil should keep the ________ for 90 days",
+          "answer": "receipt"
+        }
+      ]
+    }
+  ]
+}

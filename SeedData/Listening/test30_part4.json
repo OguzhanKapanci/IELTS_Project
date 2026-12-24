@@ -1,0 +1,251 @@
+{
+  "test": {
+    "title": "Listening Test 30",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "lecturer": {
+      "name": "Lecturer",
+      "voice": "af_heart",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 4,
+    "title": "Lecture: the engineering of the woodpecker",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test30/part4.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 4. You will hear part of a lecture about woodpeckers. First, you have some time to look at questions 31 to 40."
+    },
+    {
+      "pause": 45
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "lecturer",
+      "text": "Good morning, everyone. This term, we've been looking at animals from an engineer's point of view, and today I'd like to introduce you to one that does something that looks completely crazy. It hits its head against a tree, up to twenty times a second, and as many as ten thousand times a day. If you or I tried that, we'd be in the hospital within a minute. I'm talking, of course, about the woodpecker."
+    },
+    {
+      "s": "lecturer",
+      "text": "Let me say a few words about the family first. There are more than two hundred species, and you'll find them almost everywhere, apart from Australia and the Antarctic. The smallest ones would fit in a coffee cup, and the biggest are larger than a crow. Most of them live in forests, but there are some that live in the desert, where they make their holes in a cactus instead."
+    },
+    {
+      "s": "lecturer",
+      "text": "So, why do they do it? There are three main reasons. The first is food. Under the bark of a tree, there are insects, and the woodpecker can hear them moving. It makes a hole, and it pulls them out. Its favorite food in many places is ants, and one large woodpecker can eat hundreds of them in a single meal.",
+      "q": [
+        31
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The second reason is to make a home. A pair of woodpeckers will spend two or three weeks digging out a hole for their nest. They usually choose a tree that's old or sick, because the wood's softer. They hardly ever use the same hole twice, and that's very good news for other animals. Owls, ducks, squirrels, and even some bees move into the old holes. So in many forests, if you lose the woodpecker, you lose a lot of its neighbors, too.",
+      "q": [
+        32
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "And the third reason is communication. That loud drumming that you hear in the spring has nothing to do with food. Woodpeckers don't really have a song, so they use the tree as an instrument. It's a way of saying, \"This is my territory,\" or \"I'm looking for a partner.\" They want to be as loud as possible, so they'll often choose something hollow. And if there's a house nearby, they may discover that metal is even better. Every spring, people call the police because somebody's hammering on their chimney at five in the morning.",
+      "q": [
+        33
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Now, let's look at the equipment. First, the feet. Most birds have three toes at the front, and one at the back. A woodpecker has two and two, so it can hold on to the trunk like a clamp. Then there's the tail. The feathers are unusually stiff, and the bird presses them against the tree. So it's sitting on a kind of stool, with three legs, and that keeps it steady while it's working.",
+      "q": [
+        34
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "The beak's like a chisel, and it never wears out, because it never stops growing. And just before each hit, a thick, clear eyelid closes over the eye. That does two jobs. It keeps the eye from popping out, which would be unfortunate, and it protects it from dust and small pieces of wood.",
+      "q": [
+        35
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "But the strangest part is the tongue. In some species, it's four or five inches long, and there simply isn't room for that in a bird's mouth. So where does it go? It's attached to a set of thin bones, and these go down, around the back of the skull, over the top of the head, and in some cases they end near the nose. When the bird wants to reach an insect, the whole thing slides forward. The end's covered in something sticky, rather like glue, and in some species it has tiny hooks as well.",
+      "q": [
+        36
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So now for the big question. Why don't they get a headache? For a long time, the textbooks had a very nice answer. There's a layer of spongy bone at the front of the skull, and people said that it worked like a helmet. It was supposed to absorb the shock. Engineers liked this idea so much that they copied it, and designed new kinds of packaging and sports equipment.",
+      "q": [
+        37
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "Then, in twenty twenty-two, a team from Belgium decided to test it. They filmed six woodpeckers at very high speed, and they measured how the beak and the eye moved. If the skull was absorbing the shock, then the eye should have slowed down more gently than the beak. It didn't. They stopped at exactly the same moment. The whole head was behaving like a hammer. And when you think about it, that makes sense. If you put a cushion on the end of a hammer, you'd have to hit a lot harder to get the same result.",
+      "q": [
+        38
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "So what does protect them? The answer's surprisingly simple. It's size. A woodpecker's brain weighs about as much as two paper clips. The smaller something is, the less it suffers when it stops suddenly. It's the same reason that an ant can fall off a table and walk away. According to the researchers, a woodpecker would have to hit the tree twice as fast before it hurt itself.",
+      "q": [
+        39
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "I think there's a useful lesson here. The old explanation was neat, it was in all the books, and everybody repeated it, including me. Nobody had checked. So the next time that somebody tells you that a design has been copied from nature, ask them for the evidence. Don't be afraid to ask, even if it's your professor.",
+      "q": [
+        40
+      ]
+    },
+    {
+      "s": "lecturer",
+      "text": "OK, that's all for today. If you go out of the back door and stand quietly under the big oak, you've got a very good chance of hearing one. Just don't stand too close, or you'll get wood chips in your coffee."
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 4. You now have thirty seconds to check your answers to Part 4."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 31,
+      "endNumber": 40,
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": 1,
+      "layout": {
+        "title": "The woodpecker",
+        "lines": [
+          {
+            "h": "Why woodpeckers hit trees"
+          },
+          {
+            "q": 31
+          },
+          {
+            "q": 32
+          },
+          {
+            "q": 33
+          },
+          {
+            "h": "How the body is adapted"
+          },
+          {
+            "q": 34
+          },
+          {
+            "q": 35
+          },
+          {
+            "q": 36
+          },
+          {
+            "h": "Why they are not injured"
+          },
+          {
+            "q": 37
+          },
+          {
+            "q": 38
+          },
+          {
+            "q": 39
+          },
+          {
+            "h": "Conclusion"
+          },
+          {
+            "q": 40
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 31,
+          "text": "In many places, they mainly eat ________",
+          "answer": "ants",
+          "acceptedAnswers": [
+            "ants",
+            "ant"
+          ]
+        },
+        {
+          "number": 32,
+          "text": "Empty ________ are used later by other animals",
+          "answer": "holes",
+          "acceptedAnswers": [
+            "holes",
+            "hole"
+          ]
+        },
+        {
+          "number": 33,
+          "text": "To make a louder noise, they sometimes use things made of ________",
+          "answer": "metal"
+        },
+        {
+          "number": 34,
+          "text": "The ________ is pressed against the tree to support the bird",
+          "answer": "tail"
+        },
+        {
+          "number": 35,
+          "text": "A special eyelid protects the eye from ________ and pieces of wood",
+          "answer": "dust"
+        },
+        {
+          "number": 36,
+          "text": "The ________ is so long that it goes around the skull",
+          "answer": "tongue"
+        },
+        {
+          "number": 37,
+          "text": "Old theory: part of the skull worked like a ________",
+          "answer": "helmet"
+        },
+        {
+          "number": 38,
+          "text": "2022: a study showed that the head works like a ________",
+          "answer": "hammer"
+        },
+        {
+          "number": 39,
+          "text": "The birds are protected because their ________ is very small",
+          "answer": "brain"
+        },
+        {
+          "number": 40,
+          "text": "People should ask for ________ before they believe a claim",
+          "answer": "evidence"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "test": {
+    "title": "Academic Reading Test 30",
+    "skill": "Reading",
+    "module": "Academic",
+    "totalMinutes": 60,
+    "totalQuestions": 40
+  },
+  "passage": {
+    "order": 1,
+    "title": "A Clean Start: The Story of Soap",
+    "estimatedMinutes": 20,
+    "isApproved": true,
+    "audioPath": null,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Nobody knows who first discovered that fat and ashes, two of the least hygienic substances in any household, can be combined to make a material that cleans. The earliest archaeological evidence originates from ancient Mesopotamia, where a clay tablet dating from approximately 2500 BC describes a mixture of oil and wood ash that was used for washing wool. It appears that the manufacturers of textiles understood the principle centuries before anybody considered applying it to the human body. The Romans, for all their magnificent public baths, did not wash with soap. They covered themselves in olive oil and removed it, together with the dirt, by means of a specially curved metal instrument. The writer Pliny mentions soap only as an invention of the Gauls, who employed it to give their hair a reddish colour."
+      },
+      {
+        "label": "B",
+        "text": "Something resembling modern soap was gradually developed in the eastern Mediterranean. In the Syrian city of Aleppo craftsmen boiled olive oil with an alkaline substance obtained from the ashes of desert plants, added oil from the laurel tree, and left the resulting blocks to mature for several months. The technique was subsequently carried westwards by merchants, and by the Middle Ages there were flourishing workshops in Spain, Italy and southern France. Their product was hard, white and pleasantly scented. In northern Europe, where olives do not grow, manufacturers had to depend on animal fat, and the soap that they obtained was soft, brown and evil-smelling. It was perfectly satisfactory for laundry or for scrubbing floors, but comparatively few people would voluntarily have applied it to their faces."
+      },
+      {
+        "label": "C",
+        "text": "Good soap consequently remained a luxury for centuries, and governments contributed nothing to making it more accessible. In England it was subject to a tax from 1712 onwards. To prevent manufacturers from working secretly at night, officials fitted locks to the lids of the boiling pans, and factories were obliged by law to produce a minimum quantity in each session, which effectively excluded small producers. The tax was finally abolished in 1853, although it had been a valuable source of income for the state. By that time science had transformed the industry. In 1791 the French chemist Nicolas Leblanc had patented a process for obtaining the necessary alkali from common salt, so that it was no longer necessary to burn whole forests for their ashes, and several decades afterwards his compatriot Michel Chevreul provided the first scientific explanation of what actually happened when soap was manufactured."
+      },
+      {
+        "label": "D",
+        "text": "Demand was simultaneously increasing for other reasons. Industrial cities were expanding at an alarming rate, and epidemics of cholera and typhus persuaded reformers that cleanliness was a public responsibility. Even hospitals were dangerous. In 1847 Ignaz Semmelweis, a Hungarian doctor working in Vienna, noticed that women were considerably more likely to die after childbirth if they had been attended by medical students who had come directly from examining dead bodies. When he instructed the students to wash their hands in a chlorine solution, the number of deaths fell dramatically. His colleagues were offended by the suggestion that they themselves were responsible, and his advice was widely ignored until after his death."
+      },
+      {
+        "label": "E",
+        "text": "It was a grocer's son from the north of England who made soap an everyday article. Until the 1880s it was generally sold in long anonymous bars, from which the shopkeeper cut a piece and weighed it. William Lever decided to offer small tablets of a consistent quality, wrapped in distinctive packaging and printed with a memorable name, Sunlight. He spent unprecedented sums on advertising, and by 1888 he was successful enough to construct an entire village for his employees near Liverpool, with a school, a hospital and an art gallery. In the United States, meanwhile, a rival company was promoting a soap that floated in the bath. According to a popular story, this quality was the consequence of an accident, when a workman forgot to switch off a machine and too much air was mixed into the soap. Documents discovered in the company's archives in 2004, however, revealed that it had been planned by one of its chemists."
+      },
+      {
+        "label": "F",
+        "text": "The shortage of fat during the First World War encouraged German chemists to develop synthetic detergents, and these have now replaced traditional soap in most washing machines. In the bathroom the traditional bar has increasingly lost ground to liquid soap in plastic containers. The fundamental chemistry has remained the same. Each molecule of soap has one end that is attracted to water and another that avoids it and attaches itself to grease. When we rub our hands together, dirt is surrounded by these molecules and can be rinsed away, while the fragile outer membrane of many viruses is simply destroyed. This explains why health organisations recommend washing for at least twenty seconds."
+      },
+      {
+        "label": "G",
+        "text": "Recently, nevertheless, the bar has begun to return to fashion, principally because it requires no plastic. There is even a second life for the pieces that hotel guests leave behind. Since 2009 a charity based in Florida has been collecting partly used bars, sterilising them, and pressing them into new ones for distribution in countries where soap is still beyond the reach of many families. It is estimated that hand washing prevents more illness than any single vaccine. Four and a half thousand years after somebody first mixed oil with ashes, relatively few inventions accomplish so much and cost so little."
+      }
+    ]
+  },
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 1,
+      "endNumber": 5,
+      "instructions": "Reading Passage 1 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 1,
+          "text": "a reference to a belief about a product that turned out to be false",
+          "answer": "E"
+        },
+        {
+          "number": 2,
+          "text": "a description of a method of cleaning the body without soap",
+          "answer": "A"
+        },
+        {
+          "number": 3,
+          "text": "an example of professionals who refused to accept a new idea",
+          "answer": "D"
+        },
+        {
+          "number": 4,
+          "text": "an explanation of how soap removes dirt",
+          "answer": "F"
+        },
+        {
+          "number": 5,
+          "text": "a reason why the quality of soap was different in different regions",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 6,
+      "endNumber": 9,
+      "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "Important dates in the history of soap",
+        "table": {
+          "columns": [
+            "Date",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1712",
+              "a tax was introduced; officials put {6} on the equipment used for boiling soap"
+            ],
+            [
+              "1791",
+              "Leblanc found a way to obtain alkali from {7}"
+            ],
+            [
+              "1847",
+              "Semmelweis told medical {8} to wash their hands"
+            ],
+            [
+              "1888",
+              "Lever built a {9} for his workers"
+            ]
+          ]
+        }
+      },
+      "questions": [
+        {
+          "number": 6,
+          "text": "1712: officials put ________ on the equipment used for boiling soap",
+          "answer": "locks",
+          "acceptedAnswers": [
+            "locks"
+          ]
+        },
+        {
+          "number": 7,
+          "text": "1791: Leblanc found a way to obtain alkali from ________",
+          "answer": "salt"
+        },
+        {
+          "number": 8,
+          "text": "1847: Semmelweis told medical ________ to wash their hands",
+          "answer": "students",
+          "acceptedAnswers": [
+            "students"
+          ]
+        },
+        {
+          "number": 9,
+          "text": "1888: Lever built a ________ for his workers",
+          "answer": "village"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 10,
+      "endNumber": 13,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 10,
+          "text": "Before Lever, shopkeepers sold soap by weight.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 11,
+          "text": "Lever's soap was cheaper than that of other companies.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 12,
+          "text": "Bars of soap are becoming less popular because of concerns about the environment.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 13,
+          "text": "The charity in Florida uses soap from hotels to make new bars.",
+          "answer": "TRUE"
+        }
+      ]
+    }
+  ]
+}

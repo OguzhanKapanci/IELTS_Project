@@ -1,0 +1,485 @@
+{
+  "test": {
+    "title": "Listening Test 28",
+    "skill": "Listening",
+    "module": "Academic",
+    "totalMinutes": 33,
+    "totalQuestions": 40
+  },
+  "speakers": {
+    "narrator": {
+      "name": "Narrator",
+      "voice": "am_michael",
+      "lang": "en-us"
+    },
+    "nina": {
+      "name": "Nina",
+      "voice": "af_kore",
+      "lang": "en-us"
+    },
+    "owen": {
+      "name": "Owen",
+      "voice": "am_michael",
+      "lang": "en-us"
+    }
+  },
+  "speed": 1.0,
+  "passage": {
+    "order": 3,
+    "title": "A presentation on the history of toys",
+    "estimatedMinutes": 10,
+    "isApproved": true,
+    "audioPath": "/audio/listening/test28/part3.mp3"
+  },
+  "script": [
+    {
+      "narrator": "Part 3. You will hear two students, Nina and Owen, discussing a presentation on the history of toys. First, you have some time to look at questions 21 to 26."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen carefully and answer questions 21 to 26."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "nina",
+      "text": "Hi, Owen. Sorry I'm late. I stopped by the toy museum on the way here, and I completely lost track of time."
+    },
+    {
+      "s": "owen",
+      "text": "I'm not surprised. I did the same thing on Sunday. I only went in to check one date, and I came out two hours later."
+    },
+    {
+      "s": "nina",
+      "text": "It's dangerous, that place! So, are we happy with the topic? I know that you wanted to do something on video games.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "owen",
+      "text": "I did, but I've changed my mind. Half of the class is doing something about computers. When I looked at the list, we were the only ones who'd picked something from before nineteen fifty. I think that'll make people listen.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "That's what I thought. Plus, Professor Lang must be tired of hearing about screens.",
+      "q": [
+        21
+      ]
+    },
+    {
+      "s": "owen",
+      "text": "So, let's talk about the old toys. What surprised you the most? For me, it was that Roman kids had dolls with arms and legs that moved.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "I'd read about those already. No, what amazed me was the wheels. You know those little clay animals from Mexico, with wheels on their feet? They're about fifteen hundred years old. But the people who made them never used the wheel for anything else. No carts, nothing. It was only on toys.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "owen",
+      "text": "That's incredible. We have to put that in. It would be a great way to begin.",
+      "q": [
+        22
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "It would. Now, there's something that I'm not sure about. The book by Harmon says that children in the Middle Ages didn't really have toys, because they were treated like small adults.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "owen",
+      "text": "Yes, I read that. It's a famous idea, but it's from the nineteen sixties. Since then, people have found hundreds of toys from that time, a lot of them in the mud beside the River Thames. There were little metal knights, and tiny pots and pans.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "So Harmon was just wrong.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "owen",
+      "text": "Well, he didn't have the evidence. We should mention the book, but only to show how ideas have changed.",
+      "q": [
+        23
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "OK. Then there's the part about factories. When did toys get cheap enough for ordinary families?",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "owen",
+      "text": "Around eighteen fifty or so, in Germany. The thing that I found interesting was how they did it. You'd think it was machines, but at first it wasn't. Each family in a village made just one part. One family did nothing but horses' legs, all year round.",
+      "q": [
+        24
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "Right. So, what are we going to show people? I was going to make some slides with photographs, and I know that you wanted a video.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "owen",
+      "text": "I've had a better idea. My grandmother's got a box of toys from the nineteen forties. She says that we can borrow them, as long as we're careful. We could pass them around while we're talking.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "Oh, that's so much better than pictures. People remember things that they've held in their hands. Let's do that.",
+      "q": [
+        25
+      ]
+    },
+    {
+      "s": "owen",
+      "text": "And how do you want to finish?",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "We could give everybody a quiz, but we'd never have time. I was thinking that we could ask them a question. \"Which toy from today will be in a museum in a hundred years?\" And let them talk about it for a couple of minutes.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "s": "owen",
+      "text": "Yes, I like that. It gets everybody involved. Much better than reading out a summary.",
+      "q": [
+        26
+      ]
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30."
+    },
+    {
+      "pause": 30
+    },
+    {
+      "narrator": "Now listen and answer questions 27 to 30."
+    },
+    {
+      "pause": 1.5
+    },
+    {
+      "s": "nina",
+      "text": "OK, so we've got four toys to talk about in detail. Shall we decide what the main point is for each one? Otherwise we'll go on forever."
+    },
+    {
+      "s": "owen",
+      "text": "Good idea. Let's start with the yo-yo. Everybody says how old it is, so I'd rather say something different.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "Me too. What I like is the story of Pedro Flores. He came to California from the Philippines, and he was working in a hotel. He started making yo-yos in nineteen twenty-eight, and a year later, he had six hundred people working for him.",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "owen",
+      "text": "That's a great story. Let's focus on that, then. How one person turned it into a big business. What about the teddy bear?",
+      "q": [
+        27
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "Well, that's named after President Roosevelt. He refused to shoot a bear that had been tied to a tree, and somebody drew a cartoon about it in a newspaper.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "owen",
+      "text": "Right, and then a shop in New York put a toy bear in the window and called it \"Teddy's bear.\" So for that one, the main point is where the name came from.",
+      "q": [
+        28
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "Exactly. And then there's the kite. Kites are fun, of course. But they've done a lot of serious work as well. They were used to measure the weather, and to carry a camera, and once, they even helped to build a bridge at Niagara Falls. A boy flew the first line across.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "owen",
+      "text": "I'd never heard that! So kites weren't only for playing with. They were useful to scientists and engineers. That's the point to make.",
+      "q": [
+        29
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "Yes. And the last one's the spinning top. I had trouble with that one. There's no inventor, and there isn't really a story.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "owen",
+      "text": "No, but look at where they've been found. Egypt, China, Peru, Australia. These were people who'd never met each other, and they all came up with the same thing.",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "Oh, that's nice. So it was invented again and again, in different parts of the world. That says something about children, doesn't it?",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "owen",
+      "text": "It does. OK, I think we're nearly there. How long have we got? Twelve minutes?",
+      "q": [
+        30
+      ]
+    },
+    {
+      "s": "nina",
+      "text": "Fifteen, with questions. If you write up the first half, I'll do these four, and we can put it all together on Tuesday."
+    },
+    {
+      "s": "owen",
+      "text": "Deal. And I'll pick up the box from my grandmother. She's already told me that if anything happens to the little tin train, I shouldn't bother coming home."
+    },
+    {
+      "s": "nina",
+      "text": "Then maybe we don't pass that one around!"
+    },
+    {
+      "pause": 2
+    },
+    {
+      "narrator": "That is the end of Part 3. You now have thirty seconds to check your answers to Part 3."
+    },
+    {
+      "pause": 30
+    }
+  ],
+  "questionGroups": [
+    {
+      "order": 1,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 21,
+      "endNumber": 26,
+      "instructions": "Choose the correct letter, A, B or C.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 21,
+          "text": "Why are the students happy with their topic?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "Their professor suggested it."
+            },
+            {
+              "key": "B",
+              "text": "There is a museum near the college."
+            },
+            {
+              "key": "C",
+              "text": "It is different from what other students are doing."
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "What surprised Nina most about ancient toys?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "the use of wheels on toys in Mexico"
+            },
+            {
+              "key": "B",
+              "text": "the moving parts of Roman dolls"
+            },
+            {
+              "key": "C",
+              "text": "the age of the clay that was used"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "What do the students decide about Harmon's book?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "They will not mention it."
+            },
+            {
+              "key": "B",
+              "text": "They will use it as an example of an old idea."
+            },
+            {
+              "key": "C",
+              "text": "They will recommend it to the class."
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "What does Owen say about the toy industry in Germany?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "It used the first modern machines."
+            },
+            {
+              "key": "B",
+              "text": "Each family worked on a single part."
+            },
+            {
+              "key": "C",
+              "text": "It produced toys only for rich families."
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "What will the students use in their presentation?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "a video"
+            },
+            {
+              "key": "B",
+              "text": "photographs"
+            },
+            {
+              "key": "C",
+              "text": "real toys"
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "text": "How will the students end their presentation?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "with a class discussion"
+            },
+            {
+              "key": "B",
+              "text": "with a quiz"
+            },
+            {
+              "key": "C",
+              "text": "with a summary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 27,
+      "endNumber": 30,
+      "instructions": "What will be the students' main point about each of the following toys? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It was invented in several places."
+        },
+        {
+          "key": "B",
+          "text": "How it got its name is interesting."
+        },
+        {
+          "key": "C",
+          "text": "It used to be dangerous for children."
+        },
+        {
+          "key": "D",
+          "text": "One person made it a commercial success."
+        },
+        {
+          "key": "E",
+          "text": "It is less popular than it was."
+        },
+        {
+          "key": "F",
+          "text": "It had practical uses."
+        }
+      ],
+      "layout": {
+        "boxTitle": "Main points",
+        "title": "Toys to discuss"
+      },
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "the yo-yo",
+          "answer": "D"
+        },
+        {
+          "number": 28,
+          "text": "the teddy bear",
+          "answer": "B"
+        },
+        {
+          "number": 29,
+          "text": "the kite",
+          "answer": "F"
+        },
+        {
+          "number": 30,
+          "text": "the spinning top",
+          "answer": "A"
+        }
+      ]
+    }
+  ]
+}
