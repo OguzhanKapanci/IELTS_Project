@@ -108,31 +108,31 @@
       "optionList": [
         {
           "key": "i",
-          "text": "The limits of what can be grown"
-        },
-        {
-          "key": "ii",
-          "text": "Where the idea came from"
-        },
-        {
-          "key": "iii",
-          "text": "How the farms actually work"
-        },
-        {
-          "key": "iv",
-          "text": "The case in favour"
-        },
-        {
-          "key": "v",
-          "text": "The price of replacing the sun"
-        },
-        {
-          "key": "vi",
           "text": "Financial difficulties"
         },
         {
-          "key": "vii",
+          "key": "ii",
+          "text": "Traditional farmers respond"
+        },
+        {
+          "key": "iii",
+          "text": "The search for new crop varieties"
+        },
+        {
+          "key": "iv",
           "text": "A more modest future role"
+        },
+        {
+          "key": "v",
+          "text": "The case in favour"
+        },
+        {
+          "key": "vi",
+          "text": "The limits of what can be grown"
+        },
+        {
+          "key": "vii",
+          "text": "Where the idea came from"
         },
         {
           "key": "viii",
@@ -140,11 +140,11 @@
         },
         {
           "key": "ix",
-          "text": "Traditional farmers respond"
+          "text": "The price of replacing the sun"
         },
         {
           "key": "x",
-          "text": "The search for new crop varieties"
+          "text": "How the farms actually work"
         }
       ],
       "wordLimit": null,
@@ -152,37 +152,37 @@
         {
           "number": 14,
           "text": "Paragraph A",
-          "answer": "ii"
+          "answer": "vii"
         },
         {
           "number": 15,
           "text": "Paragraph B",
-          "answer": "iii"
+          "answer": "x"
         },
         {
           "number": 16,
           "text": "Paragraph C",
-          "answer": "iv"
+          "answer": "v"
         },
         {
           "number": 17,
           "text": "Paragraph D",
-          "answer": "v"
+          "answer": "ix"
         },
         {
           "number": 18,
           "text": "Paragraph E",
-          "answer": "i"
+          "answer": "vi"
         },
         {
           "number": 19,
           "text": "Paragraph F",
-          "answer": "vi"
+          "answer": "i"
         },
         {
           "number": 20,
           "text": "Paragraph G",
-          "answer": "vii"
+          "answer": "iv"
         }
       ]
     },

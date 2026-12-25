@@ -256,67 +256,67 @@
       "optionList": [
         {
           "key": "A",
-          "text": "must be booked"
-        },
-        {
-          "key": "B",
-          "text": "has the longest opening hours"
-        },
-        {
-          "key": "C",
-          "text": "will be staffed by young people"
-        },
-        {
-          "key": "D",
-          "text": "can be split into two"
-        },
-        {
-          "key": "E",
           "text": "was paid for by a donor"
         },
         {
-          "key": "F",
-          "text": "can only be used with supervision"
+          "key": "B",
+          "text": "will be staffed by young people"
         },
         {
-          "key": "G",
+          "key": "C",
           "text": "will be finished first"
         },
         {
-          "key": "H",
+          "key": "D",
+          "text": "can only be used with supervision"
+        },
+        {
+          "key": "E",
+          "text": "has the longest opening hours"
+        },
+        {
+          "key": "F",
           "text": "is free for members only"
+        },
+        {
+          "key": "G",
+          "text": "must be booked"
+        },
+        {
+          "key": "H",
+          "text": "can be split into two"
         }
       ],
       "questions": [
         {
           "number": 15,
           "text": "café",
-          "answer": "C"
+          "answer": "B"
         },
         {
           "number": 16,
           "text": "main hall",
-          "answer": "D"
+          "answer": "H"
         },
         {
           "number": 17,
           "text": "music studio",
-          "answer": "A"
+          "answer": "G"
         },
         {
           "number": 18,
           "text": "study room",
-          "answer": "B"
+          "answer": "E"
         },
         {
           "number": 19,
           "text": "art room",
-          "answer": "E"
+          "answer": "A"
         },
         {
           "number": 20,
           "text": "roof terrace",
-          "answer": "F"
+          "answer": "D"
         }
       ]
     }

@@ -186,6 +186,67 @@
         </section>
     }
 
+    @if (Model.TimeNote != null || Model.OverallStatus != null && !Model.IsPending && !anyFailed)
+    {
+        <section class="rd-part">
+            <h2>Genel değerlendirme <span>Task 1 ve Task 2 birlikte</span></h2>
+
+            @if (Model.TimeNote != null)
+            {
+                <p class="w-length-note">@Model.TimeNote</p>
+            }
+
+            @if (Model.IsPending || anyFailed)
+            {
+                @* Görevler puanlanmadan ortak değerlendirme yapılmaz; üstteki bildirim yeterli *@
+            }
+            else if (Model.OverallStatus == GradingStatus.Pending && ViewData["OverallFull"] is true)
+            {
+                <p class="muted">Bugünkü yapay zekâ kapasitemiz doldu; genel değerlendirmen yarın kendiliğinden eklenecek.</p>
+            }
+            else if (Model.OverallStatus == GradingStatus.Pending)
+            {
+                <div class="w-notice" id="overallNotice" role="status" data-status-url="@Url.Action("Status", new { id = Model.AttemptId })">
+                    <span class="w-spinner" aria-hidden="true"></span>
+                    <div>
+                        <strong>Genel değerlendirmen hazırlanıyor.</strong>
+                        <span class="muted">Puanların hazır; sonuç ve tavsiyeler birazdan burada olacak.</span>
+                    </div>
+                </div>
+            }
+            else if (Model.OverallStatus == GradingStatus.Failed)
+            {
+                <div class="w-notice is-error" role="alert">
+                    <div>
+                        <strong>Genel değerlendirme hazırlanamadı.</strong>
+                        <span class="muted">Puanların bundan etkilenmedi; tekrar deneyebilirsin.</span>
+                    </div>
+                    <form asp-action="Retry" asp-route-id="@Model.AttemptId" method="post">
+                        <button type="submit" class="btn-ink btn-sm">Tekrar dene</button>
+                    </form>
+                </div>
+            }
+            else if (Model.Overall != null)
+            {
+                <div class="sp-conclusion">
+                    <h3 class="w-subhead">Sonuç ve tavsiye</h3>
+                    <p class="sp-conclusion-text">@Model.Overall.Conclusion</p>
+                    @if (Model.Overall.Improvements.Count > 0)
+                    {
+                        <p class="sp-part-label">Bundan sonra şunları çalış</p>
+                        <ul class="sp-part-list">
+                            @foreach (var s in Model.Overall.Improvements)
+                            {
+                                <li>@s</li>
+                            }
+                        </ul>
+                    }
+                    <p class="sp-conclusion-links">Yeni kelimeler için: <a asp-controller="Vocabulary" asp-action="Words">Kelime listeleri</a></p>
+                </div>
+            }
+        </section>
+    }
+
     <div class="rd-actions">
         @if (ViewData["MockExamId"] is int mockId)
         {
@@ -214,13 +275,15 @@
 
         // Değerlendirme sürüyorsa birkaç saniyede bir sor, bitince sayfayı yenile
         (function () {
-            const notice = document.getElementById('pendingNotice');
+            const overall = document.getElementById('overallNotice');
+            const notice = document.getElementById('pendingNotice') || overall;
             if (!notice) return;
+            const key = notice === overall ? 'overallDone' : 'done';
             const url = notice.dataset.statusUrl;
             const poll = async () => {
                 try {
                     const res = await fetch(url, { headers: { 'Accept': 'application/json' } });
-                    if (res.ok && (await res.json()).done) { location.reload(); return; }
+                    if (res.ok && (await res.json())[key]) { location.reload(); return; }
                 } catch (e) { /* ağ hatası: tekrar dene */ }
                 setTimeout(poll, 4000);
             };

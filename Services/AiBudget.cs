@@ -14,6 +14,7 @@ namespace IELTS_Project.Services
         // Dolar cinsinden ortalama maliyet (elle ölçüldü). Model ya da fiyat değişirse güncellenmeli.
         // Bir Speaking sınavı = canlı oturum + puanlama.
         public const decimal WritingTaskCost = 0.035m;
+        public const decimal WritingOverallCost = 0.015m; // sınav başına bir kez
         public const decimal SpeakingSessionCost = 0.05m;
         public const decimal SpeakingGradingCost = 0.03m;
         public const decimal StudyPlanCost = 0.03m;
@@ -38,6 +39,7 @@ namespace IELTS_Project.Services
         public static decimal CostOf(AiUsageKind kind) => kind switch
         {
             AiUsageKind.WritingTask => WritingTaskCost,
+            AiUsageKind.WritingOverall => WritingOverallCost,
             AiUsageKind.SpeakingSession => SpeakingSessionCost,
             AiUsageKind.SpeakingGrading => SpeakingGradingCost,
             AiUsageKind.StudyPlan => StudyPlanCost,

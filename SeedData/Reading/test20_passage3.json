@@ -266,15 +266,15 @@
       "optionList": [
         {
           "key": "A",
-          "text": "challenges"
-        },
-        {
-          "key": "B",
           "text": "developed"
         },
         {
+          "key": "B",
+          "text": "punishment"
+        },
+        {
           "key": "C",
-          "text": "information"
+          "text": "confidence"
         },
         {
           "key": "D",
@@ -282,7 +282,7 @@
         },
         {
           "key": "E",
-          "text": "punishment"
+          "text": "competition"
         },
         {
           "key": "F",
@@ -290,11 +290,11 @@
         },
         {
           "key": "G",
-          "text": "confidence"
+          "text": "information"
         },
         {
           "key": "H",
-          "text": "competition"
+          "text": "challenges"
         }
       ],
       "wordLimit": null,
@@ -302,17 +302,17 @@
         {
           "number": 37,
           "text": "Mueller and Dweck found that children praised for being clever tended to avoid ________ ...",
-          "answer": "A"
+          "answer": "H"
         },
         {
           "number": 38,
           "text": "... while praising effort helps children to see ability as something that can be ________.",
-          "answer": "B"
+          "answer": "A"
         },
         {
           "number": 39,
           "text": "The writer argues that the most useful feedback gives children ________ about how to improve.",
-          "answer": "C"
+          "answer": "G"
         },
         {
           "number": 40,

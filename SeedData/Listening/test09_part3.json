@@ -290,58 +290,58 @@
       "optionList": [
         {
           "key": "A",
-          "text": "Most of it is sold without packaging."
-        },
-        {
-          "key": "B",
           "text": "Customers prefer it to be packaged."
         },
         {
-          "key": "C",
-          "text": "Packaging is required by law."
-        },
-        {
-          "key": "D",
-          "text": "Packaging has increased recently."
-        },
-        {
-          "key": "E",
+          "key": "B",
           "text": "The packaging cannot be recycled locally."
         },
         {
+          "key": "C",
+          "text": "Packaging has increased recently."
+        },
+        {
+          "key": "D",
+          "text": "Packaging is required by law."
+        },
+        {
+          "key": "E",
+          "text": "Most of it is sold without packaging."
+        },
+        {
           "key": "F",
-          "text": "A refill system was unsuccessful."
+          "text": "The students disagree about why it is packaged."
         },
         {
           "key": "G",
-          "text": "The students disagree about why it is packaged."
+          "text": "A refill system was unsuccessful."
         }
       ],
       "questions": [
         {
           "number": 23,
           "text": "fruit",
-          "answer": "A"
+          "answer": "E"
         },
         {
           "number": 24,
           "text": "bread",
-          "answer": "B"
+          "answer": "A"
         },
         {
           "number": 25,
           "text": "meat",
-          "answer": "C"
+          "answer": "D"
         },
         {
           "number": 26,
           "text": "snacks",
-          "answer": "E"
+          "answer": "B"
         },
         {
           "number": 27,
           "text": "cleaning products",
-          "answer": "F"
+          "answer": "G"
         }
       ]
     },

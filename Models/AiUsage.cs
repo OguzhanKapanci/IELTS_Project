@@ -2,7 +2,7 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace IELTS_Project.Models
 {
-    public enum AiUsageKind { WritingTask, SpeakingSession, SpeakingGrading, StudyPlan }
+    public enum AiUsageKind { WritingTask, SpeakingSession, SpeakingGrading, StudyPlan, WritingOverall }
 
     // OpenAI'ye giden her ücretli istek için bir satır (günlük harcama sınırı bunları toplar).
     // Kullanıcı bilgisi tutulmaz; hesap silinse de o günün harcaması doğru kalır.

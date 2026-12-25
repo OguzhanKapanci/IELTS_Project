@@ -696,6 +696,12 @@ namespace IELTS_Project.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(450)");
 
+                    b.Property<string>("WritingOverallJson")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int?>("WritingOverallStatus")
+                        .HasColumnType("int");
+
                     b.HasKey("Id");
 
                     b.HasIndex("ExamTestId");

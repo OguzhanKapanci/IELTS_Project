@@ -148,6 +148,11 @@ namespace IELTS_Project.Models
         // Writing / Speaking: yapay zekâ değerlendirmesi bitince dolan genel band
         public double? Band { get; set; }
 
+        // Writing: iki görev puanlandıktan sonra hazırlanan ortak "Sonuç ve tavsiye" (WritingOverallFeedback, JSON).
+        // Durum null ise deneme bu özellikten önce çözülmüştür; genel değerlendirmesi yoktur.
+        public GradingStatus? WritingOverallStatus { get; set; }
+        public string? WritingOverallJson { get; set; }
+
         // Speaking: bu deneme için açılan canlı oturum sayısı (kötüye kullanımı ve masrafı sınırlamak için)
         public int RealtimeSessions { get; set; }
 

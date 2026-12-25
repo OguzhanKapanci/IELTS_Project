@@ -112,27 +112,27 @@
       "optionList": [
         {
           "key": "i",
-          "text": "An alternative to a destructive custom"
+          "text": "Government funding for public research"
         },
         {
           "key": "ii",
-          "text": "An old practice transformed by technology"
+          "text": "What participants gain"
         },
         {
           "key": "iii",
-          "text": "A surprisingly enthusiastic public response"
+          "text": "An old practice transformed by technology"
         },
         {
           "key": "iv",
-          "text": "Covering ground that experts cannot"
+          "text": "The high cost of training volunteers"
         },
         {
           "key": "v",
-          "text": "Doubts about reliability and how they are handled"
+          "text": "Why amateurs disappeared from science"
         },
         {
           "key": "vi",
-          "text": "What participants gain"
+          "text": "Covering ground that experts cannot"
         },
         {
           "key": "vii",
@@ -140,15 +140,15 @@
         },
         {
           "key": "viii",
-          "text": "The high cost of training volunteers"
+          "text": "An alternative to a destructive custom"
         },
         {
           "key": "ix",
-          "text": "Why amateurs disappeared from science"
+          "text": "Doubts about reliability and how they are handled"
         },
         {
           "key": "x",
-          "text": "Government funding for public research"
+          "text": "A surprisingly enthusiastic public response"
         }
       ],
       "wordLimit": null,
@@ -156,32 +156,32 @@
         {
           "number": 14,
           "text": "Paragraph A",
-          "answer": "i"
+          "answer": "viii"
         },
         {
           "number": 15,
           "text": "Paragraph B",
-          "answer": "ii"
+          "answer": "iii"
         },
         {
           "number": 16,
           "text": "Paragraph C",
-          "answer": "iii"
+          "answer": "x"
         },
         {
           "number": 17,
           "text": "Paragraph D",
-          "answer": "iv"
+          "answer": "vi"
         },
         {
           "number": 18,
           "text": "Paragraph E",
-          "answer": "v"
+          "answer": "ix"
         },
         {
           "number": 19,
           "text": "Paragraph F",
-          "answer": "vi"
+          "answer": "ii"
         },
         {
           "number": 20,

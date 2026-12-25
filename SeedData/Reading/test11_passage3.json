@@ -257,27 +257,27 @@
       "optionList": [
         {
           "key": "A",
-          "text": "young"
-        },
-        {
-          "key": "B",
           "text": "typing"
         },
         {
-          "key": "C",
-          "text": "examinations"
+          "key": "B",
+          "text": "cost"
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "competition"
         },
         {
+          "key": "D",
+          "text": "examinations"
+        },
+        {
           "key": "E",
-          "text": "evidence"
+          "text": "older"
         },
         {
           "key": "F",
-          "text": "older"
+          "text": "evidence"
         },
         {
           "key": "G",
@@ -285,7 +285,7 @@
         },
         {
           "key": "H",
-          "text": "cost"
+          "text": "young"
         },
         {
           "key": "I",
@@ -297,22 +297,22 @@
         {
           "number": 36,
           "text": "The writer believes that handwriting should still be taught carefully to ________ children ...",
-          "answer": "A"
+          "answer": "H"
         },
         {
           "number": 37,
           "text": "... and that ________ should be introduced before pupils need to write long pieces of work.",
-          "answer": "B"
+          "answer": "A"
         },
         {
           "number": 38,
           "text": "Handwriting also remains necessary because many ________ are still taken on paper.",
-          "answer": "C"
+          "answer": "D"
         },
         {
           "number": 39,
           "text": "In the writer's view, the two skills are not in ________ with each other ...",
-          "answer": "D"
+          "answer": "C"
         },
         {
           "number": 40,

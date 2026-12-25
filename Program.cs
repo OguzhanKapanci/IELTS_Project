@@ -85,10 +85,11 @@ builder.Services.AddScoped<ExamImportService>();
 builder.Services.AddSingleton<AiBudget>();         // günlük yapay zekâ harcama sınırı
 builder.Services.AddHttpClient<OpenAIClient>(client =>
 {
-    client.BaseAddress = new Uri("https://api.openai.com/");
+    client.BaseAddress = new Uri(builder.Configuration["OpenAI:BaseUrl"] ?? "https://api.openai.com/"); // BaseUrl: yalnızca sahte sunucuyla deneme için
     client.Timeout = TimeSpan.FromMinutes(3);
 });
 builder.Services.AddScoped<WritingGrader>();
+builder.Services.AddScoped<WritingOverallGrader>();
 builder.Services.AddScoped<SpeakingGrader>();
 builder.Services.AddScoped<MembershipService>();   // üyelik planları ve hakları
 builder.Services.AddScoped<ProgressService>();     // İlerleme paneli

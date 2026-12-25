@@ -47,6 +47,9 @@ namespace IELTS_Project.ViewModels
         double LengthPenalty = 0,      // kelime sınırının altında kalındığı için görev bandından düşülen (sistem hesaplar)
         int? CountedWords = null);     // kesinti hesabındaki kelime sayısı (sorudan kopyalananlar hariç)
 
+    // İki görevin ortak değerlendirmesi (sonuç sayfasının sonundaki "Sonuç ve tavsiye")
+    public record WritingOverallFeedback(string Conclusion, List<string> Improvements);
+
     // ---- Sonuç sayfası ----
     public class WritingResultVm
     {
@@ -57,6 +60,11 @@ namespace IELTS_Project.ViewModels
         public TimeSpan? Duration { get; set; }
         public DateTime SubmittedAt { get; set; }
         public bool IsPending => Tasks.Any(t => t.Status == GradingStatus.Pending);
+
+        // Görevler puanlandıktan sonra hazırlanan ortak değerlendirme ve süre notu
+        public GradingStatus? OverallStatus { get; set; }
+        public WritingOverallFeedback? Overall { get; set; }
+        public string? TimeNote { get; set; }
         public List<WritingResultTaskVm> Tasks { get; set; } = new();
     }
 

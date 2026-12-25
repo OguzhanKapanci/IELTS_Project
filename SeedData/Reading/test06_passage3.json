@@ -277,39 +277,39 @@
       "optionList": [
         {
           "key": "A",
-          "text": "weaknesses"
-        },
-        {
-          "key": "B",
-          "text": "feedback"
-        },
-        {
-          "key": "C",
-          "text": "memory"
-        },
-        {
-          "key": "D",
-          "text": "physical"
-        },
-        {
-          "key": "E",
-          "text": "better"
-        },
-        {
-          "key": "F",
           "text": "strengths"
         },
         {
-          "key": "G",
+          "key": "B",
           "text": "motivation"
         },
         {
-          "key": "H",
+          "key": "C",
           "text": "famous"
         },
         {
-          "key": "I",
+          "key": "D",
+          "text": "weaknesses"
+        },
+        {
+          "key": "E",
+          "text": "memory"
+        },
+        {
+          "key": "F",
+          "text": "better"
+        },
+        {
+          "key": "G",
           "text": "competition"
+        },
+        {
+          "key": "H",
+          "text": "physical"
+        },
+        {
+          "key": "I",
+          "text": "feedback"
         }
       ],
       "wordLimit": null,
@@ -317,27 +317,27 @@
         {
           "number": 36,
           "text": "Ericsson believed that improvement comes from deliberate practice, which targets a performer's ________ ...",
-          "answer": "A"
+          "answer": "D"
         },
         {
           "number": 37,
           "text": "... and gives them immediate ________.",
-          "answer": "B"
+          "answer": "I"
         },
         {
           "number": 38,
           "text": "Later research suggested that other factors also matter, such as the age at which training starts, working ________ and personality.",
-          "answer": "C"
+          "answer": "E"
         },
         {
           "number": 39,
           "text": "In some activities, ________ characteristics that training cannot change are also important.",
-          "answer": "D"
+          "answer": "H"
         },
         {
           "number": 40,
           "text": "The writer concludes that practice makes almost everyone ________, although not equally good.",
-          "answer": "E"
+          "answer": "F"
         }
       ]
     }

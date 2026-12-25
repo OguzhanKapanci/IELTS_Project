@@ -29,7 +29,7 @@ namespace IELTS_Project.Services
         }
 
         public static decimal Cost(int writingTasks, int speaking, int studyPlans)
-            => writingTasks * AiBudget.WritingTaskCost
+            => writingTasks * (AiBudget.WritingTaskCost + AiBudget.WritingOverallCost / 2) // iki göreve bir genel değerlendirme
              + speaking * (AiBudget.SpeakingSessionCost + AiBudget.SpeakingGradingCost)
              + studyPlans * AiBudget.StudyPlanCost;
 

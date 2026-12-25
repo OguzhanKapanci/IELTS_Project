@@ -135,18 +135,18 @@
       "instructions": "What does Jack say about each of the following possible solutions? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.",
       "layout": { "boxTitle": "Comments", "title": "Possible solutions" },
       "optionList": [
-        { "key": "A", "text": "It would be opposed by local businesses." },
+        { "key": "A", "text": "It was unsuccessful elsewhere." },
         { "key": "B", "text": "It would be too expensive." },
-        { "key": "C", "text": "It could be introduced quickly." },
-        { "key": "D", "text": "More information is needed." },
-        { "key": "E", "text": "It was unsuccessful elsewhere." },
-        { "key": "F", "text": "It is popular with children." }
+        { "key": "C", "text": "It would be opposed by local businesses." },
+        { "key": "D", "text": "It is popular with children." },
+        { "key": "E", "text": "More information is needed." },
+        { "key": "F", "text": "It could be introduced quickly." }
       ],
       "questions": [
-        { "number": 27, "text": "closing the road to cars", "answer": "A" },
-        { "number": 28, "text": "a walking bus", "answer": "C" },
-        { "number": 29, "text": "more space for bicycles", "answer": "D" },
-        { "number": 30, "text": "different start and finishing times", "answer": "E" }
+        { "number": 27, "text": "closing the road to cars", "answer": "C" },
+        { "number": 28, "text": "a walking bus", "answer": "F" },
+        { "number": 29, "text": "more space for bicycles", "answer": "E" },
+        { "number": 30, "text": "different start and finishing times", "answer": "A" }
       ]
     }
   ]

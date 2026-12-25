@@ -183,7 +183,9 @@ namespace IELTS_Project.Services
                 {
                     var status = (int)response.StatusCode;
                     var retryable = response.StatusCode == HttpStatusCode.TooManyRequests || status >= 500;
-                    throw new GradingException($"OpenAI hata döndürdü ({status}): {ErrorMessage(json)}", retryable);
+                    // 429 iki anlama gelir: çok sık istek (beklemek çözer) ya da hesapta bakiye bitti (beklemek çözmez)
+                    var rateLimited = response.StatusCode == HttpStatusCode.TooManyRequests && !json.Contains("insufficient_quota");
+                    throw new GradingException($"OpenAI hata döndürdü ({status}): {ErrorMessage(json)}", retryable) { RateLimited = rateLimited };
                 }
                 return json;
             }
@@ -209,6 +211,8 @@ namespace IELTS_Project.Services
     {
         public bool Retryable { get; }
         public bool MayBeCharged { get; init; }   // istek yanıtsız kaldı ama OpenAI işlemiş (ve ücretlendirmiş) olabilir
+
+        public bool RateLimited { get; init; }    // OpenAI "dakikadaki istek sınırı aşıldı" dedi
 
         public GradingException(string message, bool retryable) : base(message)
         {

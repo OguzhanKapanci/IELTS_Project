@@ -273,31 +273,31 @@
       "optionList": [
         {
           "key": "A",
-          "text": "was first used to describe an illness."
-        },
-        {
-          "key": "B",
-          "text": "tend to experience more nostalgia."
-        },
-        {
-          "key": "C",
-          "text": "have sometimes exaggerated its benefits."
-        },
-        {
-          "key": "D",
           "text": "were prepared to spend more money."
         },
         {
-          "key": "E",
-          "text": "use reminders of the past to help the people they care for."
+          "key": "B",
+          "text": "were less interested in buying new products."
         },
         {
-          "key": "F",
+          "key": "C",
+          "text": "tend to experience more nostalgia."
+        },
+        {
+          "key": "D",
+          "text": "have sometimes exaggerated its benefits."
+        },
+        {
+          "key": "E",
           "text": "has been shown to cure depression in the long term."
         },
         {
+          "key": "F",
+          "text": "was first used to describe an illness."
+        },
+        {
           "key": "G",
-          "text": "were less interested in buying new products."
+          "text": "use reminders of the past to help the people they care for."
         }
       ],
       "wordLimit": null,
@@ -305,27 +305,27 @@
         {
           "number": 36,
           "text": "Hofer's term 'nostalgia'",
-          "answer": "A"
+          "answer": "F"
         },
         {
           "number": 37,
           "text": "People who feel lonely",
-          "answer": "B"
+          "answer": "C"
         },
         {
           "number": 38,
           "text": "Popular articles about nostalgia",
-          "answer": "C"
+          "answer": "D"
         },
         {
           "number": 39,
           "text": "Participants who felt nostalgic in Lasaleta's experiments",
-          "answer": "D"
+          "answer": "A"
         },
         {
           "number": 40,
           "text": "Some care homes",
-          "answer": "E"
+          "answer": "G"
         }
       ]
     }

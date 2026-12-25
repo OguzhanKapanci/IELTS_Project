@@ -265,7 +265,7 @@
       "optionList": [
         {
           "key": "A",
-          "text": "Ruth Okafor"
+          "text": "Paul Barnes"
         },
         {
           "key": "B",
@@ -273,11 +273,11 @@
         },
         {
           "key": "C",
-          "text": "Sofia Lindqvist"
+          "text": "Ruth Okafor"
         },
         {
           "key": "D",
-          "text": "Paul Barnes"
+          "text": "Sofia Lindqvist"
         }
       ],
       "wordLimit": null,
@@ -285,7 +285,7 @@
         {
           "number": 36,
           "text": "Boredom tells us that we should change what we are doing.",
-          "answer": "A"
+          "answer": "C"
         },
         {
           "number": 37,
@@ -295,17 +295,17 @@
         {
           "number": 38,
           "text": "Being bored often is connected with harmful behaviour.",
-          "answer": "C"
+          "answer": "D"
         },
         {
           "number": 39,
           "text": "Children who are sometimes bored learn to amuse themselves.",
-          "answer": "D"
+          "answer": "A"
         },
         {
           "number": 40,
           "text": "How people react to boredom is more important than the feeling itself.",
-          "answer": "A"
+          "answer": "C"
         }
       ]
     }

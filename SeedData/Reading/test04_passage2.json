@@ -111,23 +111,23 @@
       "optionList": [
         {
           "key": "i",
-          "text": "A widespread pattern with a natural cause"
-        },
-        {
-          "key": "ii",
           "text": "How a hormone affects the timing of sleep"
         },
         {
-          "key": "iii",
-          "text": "Why teenagers find it easy to stay awake"
-        },
-        {
-          "key": "iv",
+          "key": "ii",
           "text": "The effects of a clash with daily routines"
         },
         {
+          "key": "iii",
+          "text": "The role of diet in teenage sleep"
+        },
+        {
+          "key": "iv",
+          "text": "A widespread pattern with a natural cause"
+        },
+        {
           "key": "v",
-          "text": "Measurable benefits of a timetable change"
+          "text": "How sleep needs change in adulthood"
         },
         {
           "key": "vi",
@@ -135,11 +135,11 @@
         },
         {
           "key": "vii",
-          "text": "The role of diet in teenage sleep"
+          "text": "Measurable benefits of a timetable change"
         },
         {
           "key": "viii",
-          "text": "How sleep needs change in adulthood"
+          "text": "Why teenagers find it easy to stay awake"
         }
       ],
       "wordLimit": null,
@@ -147,27 +147,27 @@
         {
           "number": 14,
           "text": "Paragraph A",
-          "answer": "i"
+          "answer": "iv"
         },
         {
           "number": 15,
           "text": "Paragraph B",
-          "answer": "ii"
+          "answer": "i"
         },
         {
           "number": 16,
           "text": "Paragraph C",
-          "answer": "iii"
+          "answer": "viii"
         },
         {
           "number": 17,
           "text": "Paragraph D",
-          "answer": "iv"
+          "answer": "ii"
         },
         {
           "number": 18,
           "text": "Paragraph E",
-          "answer": "v"
+          "answer": "vii"
         },
         {
           "number": 19,

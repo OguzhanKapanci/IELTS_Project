@@ -226,6 +226,7 @@ namespace IELTS_Project.Controllers
             }
 
             attempt.SubmittedAt = DateTime.UtcNow;
+            attempt.WritingOverallStatus = GradingStatus.Pending;
             await _db.SaveChangesAsync();
 
             foreach (var s in attempt.WritingSubmissions) _queue.Enqueue(GradingJob.Writing(s.Id));
@@ -258,6 +259,8 @@ namespace IELTS_Project.Controllers
                 Band = attempt.Band,
                 Duration = ExamClock.Duration(attempt),
                 SubmittedAt = attempt.SubmittedAt.Value,
+                OverallStatus = attempt.WritingOverallStatus,
+                Overall = attempt.WritingOverallJson == null ? null : JsonSerializer.Deserialize<WritingOverallFeedback>(attempt.WritingOverallJson, JsonOptions),
                 Tasks = attempt.WritingSubmissions
                     .OrderBy(w => w.ExamPassage.Order)
                     .Select(w => new WritingResultTaskVm
@@ -272,9 +275,13 @@ namespace IELTS_Project.Controllers
                         Error = w.Error
                     }).ToList()
             };
+            vm.TimeNote = WritingTime.Check(attempt.UsedSeconds, attempt.ExamTest.TotalMinutes, vm.Tasks
+                .Select(t => new WritingOverallTask(t.Order, t.Def, t.Text, t.WordCount, t.Band, t.Feedback)).ToList()).StudentNote();
+
             // Çok kısa yazılar yapay zekâya gitmez, hemen sonuçlanır; "yarın" notu yalnızca yapay zekâ bekleyenler için
             ViewData["AiFull"] = vm.Tasks.Any(t => t.Status == GradingStatus.Pending && t.WordCount >= GradingWorker.MinWritingWords)
                                  && await _budget.IsFullAsync(AiUsageKind.WritingTask);
+            ViewData["OverallFull"] = !vm.IsPending && vm.OverallStatus == GradingStatus.Pending && await _budget.IsFullAsync(AiUsageKind.WritingOverall);
             return View(vm);
         }
 
@@ -288,7 +295,12 @@ namespace IELTS_Project.Controllers
                 .ToListAsync();
             if (statuses.Count == 0) return NotFound();
 
-            return Json(new { done = statuses.All(s => s != GradingStatus.Pending) });
+            // Önce görevler, sonra ikisinin ortak değerlendirmesi biter. Bir görev puanlanamadıysa ortak değerlendirme beklenmez.
+            // Sayfa ikisinde de yenilenir: puanlar hazır olunca, sonra genel değerlendirme gelince.
+            var tasksDone = statuses.All(s => s != GradingStatus.Pending);
+            var overallPending = tasksDone && statuses.All(s => s == GradingStatus.Graded)
+                && await _db.TestAttempts.AnyAsync(a => a.Id == id && a.UserId == UserId && a.WritingOverallStatus == GradingStatus.Pending);
+            return Json(new { done = tasksDone, overallDone = tasksDone && !overallPending });
         }
 
         // POST /Writing/Retry/12  -> başarısız olan değerlendirmeleri yeniden sıraya al
@@ -306,7 +318,13 @@ namespace IELTS_Project.Controllers
                 w.GradingTries = 0;
                 w.Error = null;
             }
+            // Görevler puanlanmış, yalnızca genel değerlendirme hazırlanamamış olabilir
+            var overall = failed.Count > 0 ? null : await _db.TestAttempts
+                .FirstOrDefaultAsync(a => a.Id == id && a.UserId == UserId && a.WritingOverallStatus == GradingStatus.Failed);
+            if (overall != null) overall.WritingOverallStatus = GradingStatus.Pending;
+
             await _db.SaveChangesAsync();
+            if (overall != null) _queue.Enqueue(GradingJob.WritingOverall(overall.Id));
             failed.ForEach(w => _queue.Enqueue(GradingJob.Writing(w.Id)));
 
             return RedirectToAction(nameof(Result), new { id });

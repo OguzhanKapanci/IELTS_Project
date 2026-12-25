@@ -123,7 +123,7 @@
       "optionList": [
         {
           "key": "A",
-          "text": "were arranged in a similar way to factories."
+          "text": "may not provide enough quiet places to work."
         },
         {
           "key": "B",
@@ -131,23 +131,23 @@
         },
         {
           "key": "C",
-          "text": "often choose to sit in the same place each day."
-        },
-        {
-          "key": "D",
-          "text": "may not provide enough quiet places to work."
-        },
-        {
-          "key": "E",
           "text": "are more willing to accept the disadvantages of their workplace."
         },
         {
+          "key": "D",
+          "text": "were arranged in a similar way to factories."
+        },
+        {
+          "key": "E",
+          "text": "can change the culture of an organisation by itself."
+        },
+        {
           "key": "F",
-          "text": "are less likely to communicate by email."
+          "text": "often choose to sit in the same place each day."
         },
         {
           "key": "G",
-          "text": "can change the culture of an organisation by itself."
+          "text": "are less likely to communicate by email."
         }
       ],
       "wordLimit": null,
@@ -155,7 +155,7 @@
         {
           "number": 27,
           "text": "Offices in the early twentieth century",
-          "answer": "A"
+          "answer": "D"
         },
         {
           "number": 28,
@@ -165,17 +165,17 @@
         {
           "number": 29,
           "text": "Employees in activity-based offices",
-          "answer": "C"
+          "answer": "F"
         },
         {
           "number": 30,
           "text": "Schemes introduced mainly to save money",
-          "answer": "D"
+          "answer": "A"
         },
         {
           "number": 31,
           "text": "Staff who feel they have some control over their surroundings",
-          "answer": "E"
+          "answer": "C"
         }
       ]
     },

@@ -103,19 +103,19 @@
       "optionList": [
         {
           "key": "i",
-          "text": "An unexpected resource in a dry landscape"
+          "text": "Why a promising scheme came to an end"
         },
         {
           "key": "ii",
-          "text": "A device powered by nature alone"
+          "text": "An unexpected resource in a dry landscape"
         },
         {
           "key": "iii",
-          "text": "Creatures and plants that pointed the way"
+          "text": "Government funding for desert research"
         },
         {
           "key": "iv",
-          "text": "Why a promising scheme came to an end"
+          "text": "Creatures and plants that pointed the way"
         },
         {
           "key": "v",
@@ -123,15 +123,15 @@
         },
         {
           "key": "vi",
-          "text": "Where the method works and how it may improve"
+          "text": "A device powered by nature alone"
         },
         {
           "key": "vii",
-          "text": "The rising cost of delivering water by truck"
+          "text": "Where the method works and how it may improve"
         },
         {
           "key": "viii",
-          "text": "Government funding for desert research"
+          "text": "The rising cost of delivering water by truck"
         }
       ],
       "wordLimit": null,
@@ -139,22 +139,22 @@
         {
           "number": 14,
           "text": "Paragraph A",
-          "answer": "i"
+          "answer": "ii"
         },
         {
           "number": 15,
           "text": "Paragraph B",
-          "answer": "ii"
+          "answer": "vi"
         },
         {
           "number": 16,
           "text": "Paragraph C",
-          "answer": "iii"
+          "answer": "iv"
         },
         {
           "number": 17,
           "text": "Paragraph D",
-          "answer": "iv"
+          "answer": "i"
         },
         {
           "number": 18,
@@ -164,7 +164,7 @@
         {
           "number": 19,
           "text": "Paragraph F",
-          "answer": "vi"
+          "answer": "vii"
         }
       ]
     },
