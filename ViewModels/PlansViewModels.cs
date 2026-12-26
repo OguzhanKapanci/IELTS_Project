@@ -8,10 +8,11 @@ namespace IELTS_Project.ViewModels
 
         // Giriş yapmış kullanıcı için
         public MembershipPlan? Current { get; set; }
+        public string? CurrentName { get; set; }   // satılmayan planda (Sınırsız, yönetici) kart yok, ad yine görünür
         public DateTime? ExpiresAt { get; set; }
         public bool PaidExpired { get; set; }
 
-        // İlerleme sayfasından gelindiyse önerilen üst paket (?oner=Ten)
+        // İlerleme sayfasından gelindiyse önerilen üst paket (?oner=Twenty)
         public MembershipPlan? Suggested { get; set; }
     }
 
@@ -22,6 +23,7 @@ namespace IELTS_Project.ViewModels
         public string Name { get; set; } = string.Empty;
         public string Summary { get; set; } = string.Empty;
         public string Duration { get; set; } = string.Empty;
+        public string? TestCount { get; set; }   // dört bölümün toplamı; sınırsız planda yok
         public string Tagline { get; set; } = string.Empty;
         public List<(string Icon, string Text, bool Included)> Features { get; set; } = new();
 
@@ -61,12 +63,13 @@ namespace IELTS_Project.ViewModels
                 Name = r.Name,
                 Summary = r.Summary,
                 Duration = r.Months == 0 ? "Süresiz" : $"{r.Months} ay",
+                TestCount = r.MaxTestNumber is int max ? $"{max * 4} bölüm testi" : null,
                 Tagline = r.Plan switch
                 {
                     MembershipPlan.Free => "Sınavı tanı",
-                    MembershipPlan.Five => "Düzenli pratik",
-                    MembershipPlan.Ten => "Kapsamlı hazırlık",
-                    _ => "Sınırsız hazırlık"
+                    MembershipPlan.Ten => "Düzenli pratik",
+                    MembershipPlan.Twenty => "Kapsamlı hazırlık",
+                    _ => "Eksiksiz hazırlık"
                 },
                 Features =
                 {

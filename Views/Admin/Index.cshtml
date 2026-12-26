@@ -65,7 +65,7 @@
                 <label for="plan">Plan</label>
                 <select id="plan" name="plan" class="ad-select">
                     <option value="">Hepsi</option>
-                    @foreach (var p in Plans.All)
+                    @foreach (var p in Plans.Assignable)
                     {
                         <option value="@p.Plan" selected="@(Model.Plan == p.Plan)">@p.Name</option>
                     }

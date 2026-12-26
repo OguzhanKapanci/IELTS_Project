@@ -19,11 +19,11 @@
       },
       {
         "label": "",
-        "text": "Chocolate is made from the seeds of the cacao tree, a small tree that grows only in hot, humid regions within approximately twenty degrees of the equator. The seeds, which are generally called beans, grow inside large pods that sprout directly from the trunk. Each pod contains between thirty and fifty beans surrounded by a sweet, sticky pulp, and the beans develop their characteristic flavour only after they have been fermented, dried and roasted. Archaeologists have found traces of cacao on pottery in Ecuador that is more than five thousand years old, but it was the peoples of Mesoamerica, the region that now includes Mexico and much of Central America, who transformed it into something exceptional. The Maya and later the Aztecs roasted and ground the beans, mixed them with water and spices such as chilli, and poured the liquid from one vessel to another to create a layer of foam, which was regarded as the most desirable part of the drink.",
+        "text": "Chocolate is made from the seeds of the cacao tree, a small tree that grows only in hot, humid regions within approximately twenty degrees of the equator. The seeds, which are generally called beans, grow inside large pods that sprout directly from the trunk. Each pod contains between thirty and fifty beans surrounded by a sweet, sticky pulp, and the beans develop their characteristic flavour only after they have been fermented, dried and roasted. The oldest known traces of cacao, which are more than five thousand years old, were found by archaeologists on pottery in Ecuador, but it was the peoples of Mesoamerica, the region that now includes Mexico and much of Central America, who transformed it into something exceptional. The Maya and later the Aztecs roasted and ground the beans, mixed them with water and spices such as chilli, and poured the liquid from one vessel to another to create a layer of foam, which was regarded as the most desirable part of the drink.",
         "answers": [
           {
             "q": [5],
-            "s": "Archaeologists have found traces of cacao on pottery in Ecuador that is more than five thousand years old, but it was the peoples of Mesoamerica, the region that now includes Mexico and much of Central America, who transformed it into something exceptional."
+            "s": "The oldest known traces of cacao, which are more than five thousand years old, were found by archaeologists on pottery in Ecuador, but it was the peoples of Mesoamerica, the region that now includes Mexico and much of Central America, who transformed it into something exceptional."
           },
           {
             "q": [6],
@@ -237,7 +237,9 @@
           "text": "What kind of farms grow nearly all of this cacao?",
           "answer": "family farms",
           "acceptedAnswers": [
-            "family farms"
+            "family farms",
+            "family",
+            "small family"
           ]
         }
       ]

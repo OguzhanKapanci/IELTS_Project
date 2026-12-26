@@ -16,7 +16,6 @@
     };
     string Icon(string key) => $"<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">{icons[key]}</svg>";
 
-    var current = signedIn && Model.Current is { } c ? Model.Plans.First(p => p.Plan == c) : null;
 }
 
 <div class="container py-5 pl-page">
@@ -25,14 +24,14 @@
         <h1>Planlar</h1>
     </header>
 
-    @if (current != null)
+    @if (Model.CurrentName != null)
     {
         <div class="pl-current">
             <span class="pl-current-icon">@Html.Raw(Icon("check"))</span>
             <div>
                 <p class="pl-current-label">Şu anki planın</p>
                 <p class="pl-current-name">
-                    <strong>@current.Name</strong>
+                    <strong>@Model.CurrentName</strong>
                     @if (Model.ExpiresAt is DateTime until)
                     {
                         <span>@until.ToLocalTime().ToString("d MMMM yyyy") tarihine kadar geçerli</span>
@@ -49,7 +48,7 @@
     <ul class="pl-grid">
         @foreach (var p in Model.Plans)
         {
-            var isCurrent = current?.Plan == p.Plan;
+            var isCurrent = Model.Current == p.Plan;
             var isSuggested = !isCurrent && Model.Suggested == p.Plan;
             <li class="pl-card@(isCurrent ? " is-current" : "")@(isSuggested ? " is-suggested" : "")" id="@(isSuggested ? "oner" : null)">
                 <div class="pl-top">
@@ -66,6 +65,10 @@
 
                 <h2 class="pl-tagline">@p.Tagline</h2>
                 <p class="pl-duration">@p.Duration</p>
+                @if (p.TestCount != null)
+                {
+                    <p class="pl-count">@p.TestCount</p>
+                }
 
                 <div class="pl-cta">
                     @if (isCurrent)

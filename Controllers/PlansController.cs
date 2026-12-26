@@ -26,6 +26,7 @@ namespace IELTS_Project.Controllers
             {
                 var current = await _membership.GetAsync(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
                 vm.Current = current.Rules.Plan;
+                vm.CurrentName = current.Rules.Name;
                 vm.ExpiresAt = current.ExpiresAt;
                 vm.PaidExpired = current.PaidExpired;
             }

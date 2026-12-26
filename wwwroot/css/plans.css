@@ -138,14 +138,20 @@
 }
 
 .pl-duration {
-    margin: 0 0 1.25rem;
+    margin: 0 0 .25rem;
     font-family: var(--font-display);
     font-style: italic;
     font-size: 1.125rem;
     color: var(--clay-deep);
 }
 
+.pl-count {
+    margin: 0;
+    font-weight: 600;
+}
+
 .pl-cta {
+    margin-top: 1.25rem;
     min-height: 2.75rem;
     margin-bottom: 1.5rem;
 }

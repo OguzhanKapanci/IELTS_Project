@@ -242,7 +242,11 @@
         {
           "number": 40,
           "text": "successful projects involve local ________",
-          "answer": "communities"
+          "answer": "communities",
+          "acceptedAnswers": [
+            "communities",
+            "people"
+          ]
         }
       ]
     }

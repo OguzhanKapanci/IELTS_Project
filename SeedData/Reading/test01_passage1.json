@@ -157,7 +157,11 @@
         {
           "number": 2,
           "text": "the spread of ________ led to many more people needing glasses",
-          "answer": "printing"
+          "answer": "printing",
+          "acceptedAnswers": [
+            "printing",
+            "books"
+          ]
         },
         {
           "number": 3,

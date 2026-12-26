@@ -13,7 +13,7 @@ namespace IELTS_Project.Services
     public class ProgressService
     {
         // Çalışma planı kuralları (yapay zekâ masrafı kontrol altında kalsın):
-        //  - üyelik planının hakkı: ücretsizde yok, 5'li pakette haftada 1, 10'luda haftada 2, sınırsızda günde 1
+        //  - üyelik planının hakkı: ücretsizde yok, 10'lu pakette haftada 1, 20'lide 2, 30'luda 3
         //  - ilk plan: dört bölümün her birinden en az bir test
         //  - sonraki planlar: son plandan bu yana en az bir yeni test
 
@@ -152,7 +152,10 @@ namespace IELTS_Project.Services
                 vm.Plan = saved == null ? null : StudyPlanGenerator.FixMockDay(saved);
                 vm.PlanCreatedAt = last.CreatedAt;
             }
-            ApplyPlanRule(vm, last, await _membership.StudyPlanQuotaAsync(userId));
+            // Tarihe göre sayılır: eski denemeler silinip toplam azalsa da plandan sonra çözülen test sayılsın.
+            // (Plan hazırlanırken biten test, toplam farkıyla yakalanır.)
+            var newSincePlan = last == null ? 0 : attempts.Count(a => a.SubmittedAt > last.CreatedAt);
+            ApplyPlanRule(vm, last, newSincePlan, await _membership.StudyPlanQuotaAsync(userId));
 
             // ---- Test hakkı bitmiş bölümler: bir üst paket önerilir ----
             var membership = await _membership.GetAsync(userId);
@@ -207,7 +210,7 @@ namespace IELTS_Project.Services
             return vm;
         }
 
-        private static void ApplyPlanRule(ProgressVm vm, StudyPlan? last, (PlanRules Rules, int Used, DateTime? NextAt, DateTime PeriodStart) quota)
+        private static void ApplyPlanRule(ProgressVm vm, StudyPlan? last, int newSincePlan, (PlanRules Rules, int Used, DateTime? NextAt, DateTime PeriodStart) quota)
         {
             vm.MissingSkills = vm.Skills.Where(s => s.Count == 0).Select(s => s.Skill).ToList();
 
@@ -215,7 +218,7 @@ namespace IELTS_Project.Services
             {
                 vm.CanCreatePlan = false;
                 vm.PlanNeedsUpgrade = true;
-                vm.PlanHint = "Çalışma planı ücretsiz planda yok; 5'li, 10'lu ve Sınırsız pakette var.";
+                vm.PlanHint = "Çalışma planı ücretsiz planda yok; bütün paketlerde var.";
                 return;
             }
 
@@ -237,7 +240,7 @@ namespace IELTS_Project.Services
                 return;
             }
 
-            vm.NewTestsSincePlan = Math.Max(0, vm.SubmittedCount - last.BasedOnAttempts);
+            vm.NewTestsSincePlan = Math.Max(newSincePlan, vm.SubmittedCount - last.BasedOnAttempts);
             // Son plandan sonra paket değiştiyse (yükseltme) yeni test çözmeden de yeni plan alınabilir: açılan testler programa girer
             // Yöneticide yeni test şartı aranmaz
             vm.CanCreatePlan = quota.Rules == Plans.Admin || vm.NewTestsSincePlan > 0 || last.CreatedAt < quota.PeriodStart;

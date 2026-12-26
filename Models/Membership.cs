@@ -4,9 +4,11 @@ namespace IELTS_Project.Models
     public enum MembershipPlan
     {
         Free = 0,
-        Five = 1,
+        Five = 1,       // eski 5'li paket, artık satılmıyor; 10'lu gibi çalışır (Plans.For)
         Ten = 2,
-        Unlimited = 3
+        Unlimited = 3,  // satılmıyor, yalnızca yönetici verir
+        Twenty = 4,
+        Thirty = 5
     }
 
     // Bir planın kuralları. null = sınır yok.
@@ -35,16 +37,22 @@ namespace IELTS_Project.Models
             Months: 0, MaxTestNumber: 1, MaxRunsPerTest: 1, MockCountsPerTest: false, MaxMocks: 1,
             StudyPlans: 0, StudyPlanPeriod: TimeSpan.FromDays(7), VocabPerDay: null);
 
-        public static readonly PlanRules Five = new(
-            MembershipPlan.Five, "5'li paket", "Her bölümde ilk 5 test",
-            Months: 1, MaxTestNumber: 5, MaxRunsPerTest: 2, MockCountsPerTest: true, MaxMocks: null,
-            StudyPlans: 1, StudyPlanPeriod: TimeSpan.FromDays(7), VocabPerDay: null);
-
         public static readonly PlanRules Ten = new(
             MembershipPlan.Ten, "10'lu paket", "Her bölümde ilk 10 test",
             Months: 2, MaxTestNumber: 10, MaxRunsPerTest: 2, MockCountsPerTest: true, MaxMocks: null,
+            StudyPlans: 1, StudyPlanPeriod: TimeSpan.FromDays(7), VocabPerDay: null);
+
+        public static readonly PlanRules Twenty = new(
+            MembershipPlan.Twenty, "20'li paket", "Her bölümde ilk 20 test",
+            Months: 3, MaxTestNumber: 20, MaxRunsPerTest: 2, MockCountsPerTest: true, MaxMocks: null,
             StudyPlans: 2, StudyPlanPeriod: TimeSpan.FromDays(7), VocabPerDay: null);
 
+        public static readonly PlanRules Thirty = new(
+            MembershipPlan.Thirty, "30'lu paket", "Her bölümde 30 test",
+            Months: 3, MaxTestNumber: 30, MaxRunsPerTest: 2, MockCountsPerTest: true, MaxMocks: null,
+            StudyPlans: 3, StudyPlanPeriod: TimeSpan.FromDays(7), VocabPerDay: null);
+
+        // Satılmaz, Planlar sayfasında görünmez; yönetici elle verebilir
         public static readonly PlanRules Unlimited = new(
             MembershipPlan.Unlimited, "Sınırsız", "Bütün testler, istediğin kadar",
             Months: 3, MaxTestNumber: null, MaxRunsPerTest: null, MockCountsPerTest: true, MaxMocks: null,
@@ -56,21 +64,26 @@ namespace IELTS_Project.Models
             Name = "Yönetici (sınırsız)", StudyPlans = int.MaxValue
         };
 
-        public static readonly PlanRules[] All = { Free, Five, Ten, Unlimited };
+        // Satılan planlar (Planlar sayfası)
+        public static readonly PlanRules[] All = { Free, Ten, Twenty, Thirty };
 
-        // Bir üst paket (Sınırsız'da yok)
+        // Yöneticinin verebildiği planlar
+        public static readonly PlanRules[] Assignable = { Free, Ten, Twenty, Thirty, Unlimited };
+
+        // Bir üst paket (30'lu ve Sınırsız'da yok)
         public static PlanRules? Next(MembershipPlan plan) => plan switch
         {
-            MembershipPlan.Free => Five,
-            MembershipPlan.Five => Ten,
-            MembershipPlan.Ten => Unlimited,
+            MembershipPlan.Free => Ten,
+            MembershipPlan.Five or MembershipPlan.Ten => Twenty,
+            MembershipPlan.Twenty => Thirty,
             _ => null
         };
 
         public static PlanRules For(MembershipPlan plan) => plan switch
         {
-            MembershipPlan.Five => Five,
-            MembershipPlan.Ten => Ten,
+            MembershipPlan.Five or MembershipPlan.Ten => Ten,
+            MembershipPlan.Twenty => Twenty,
+            MembershipPlan.Thirty => Thirty,
             MembershipPlan.Unlimited => Unlimited,
             _ => Free
         };

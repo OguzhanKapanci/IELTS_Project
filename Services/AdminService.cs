@@ -63,7 +63,7 @@ namespace IELTS_Project.Services
             if (plan == MembershipPlan.Free)
                 users = users.Where(u => u.Plan == MembershipPlan.Free || u.PlanExpiresAt == null || u.PlanExpiresAt <= now);
             else if (plan != null)
-                users = users.Where(u => u.Plan == plan && u.PlanExpiresAt > now);
+                users = users.Where(u => (u.Plan == plan || (plan == MembershipPlan.Ten && u.Plan == MembershipPlan.Five)) && u.PlanExpiresAt > now);
 
             vm.MatchCount = await users.CountAsync();
             var rows = await RowsAsync(users.OrderByDescending(u => u.CreatedAt).ThenBy(u => u.Id)

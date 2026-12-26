@@ -115,7 +115,7 @@
                     @if (Model.Plan == null && Model.PlanNeedsUpgrade)
                     {
                         <h3>Sana özel çalışma planı paketlerde</h3>
-                        <p class="muted">Koçun son testlerine bakıp sana 3 öncelik ve 7 günlük bir program hazırlar. 5'li, 10'lu ve Sınırsız pakette var.</p>
+                        <p class="muted">Koçun son testlerine bakıp dört bölüm için öneriler ve 7 günlük bir program hazırlar. Bütün paketlerde var.</p>
                         <a asp-controller="Plans" asp-action="Index" class="btn-line">Planları gör</a>
                     }
                     else if (Model.Plan == null && Model.MissingSkills.Count > 0)
@@ -127,7 +127,7 @@
                     else if (Model.CanCreatePlan)
                     {
                         <h3>@(Model.Plan == null ? "İlk çalışma planın hazırlanmaya hazır" : "Yeni haftanın analizi hazır")</h3>
-                        <p class="muted">Son testlerine bakıp sana özel 3 öncelik ve 7 günlük bir program hazırlaması için koçundan analiz iste.</p>
+                        <p class="muted">Son testlerine bakıp dört bölüm için sana özel öneriler ve 7 günlük bir program hazırlaması için koçundan analiz iste.</p>
                         <a asp-controller="Progress" asp-action="Index" asp-fragment="plan" class="btn-ink">Son testlerimi analiz et</a>
                     }
                     else if (Model.Plan is { } plan)
@@ -343,7 +343,7 @@
                     <span class="step-num">3</span>
                     <div>
                         <h3>Haftalık planını uygula</h3>
-                        <p>Gerekçeleriyle 3 öncelik ve 7 günlük somut bir program. Bir hafta sonra, yeni testlerini çözdükten sonra planını yenile ve gelişimini gör.</p>
+                        <p>Dört bölüm için gerekçeli öneriler ve 7 günlük somut bir program. Yeni testlerini çözdükten sonra planını yenile ve gelişimini gör.</p>
                     </div>
                 </li>
             </ol>

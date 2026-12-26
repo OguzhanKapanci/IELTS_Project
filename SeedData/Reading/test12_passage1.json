@@ -194,7 +194,11 @@
         {
           "number": 7,
           "text": "Hill's proposal: payment shown by an adhesive ________",
-          "answer": "label"
+          "answer": "label",
+          "acceptedAnswers": [
+            "label",
+            "stamp"
+          ]
         },
         {
           "number": 8,
