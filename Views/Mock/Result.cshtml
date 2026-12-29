@@ -89,6 +89,11 @@
         (örneğin 6.25 → 6.5, 6.75 → 7.0). Writing ve Speaking puanları yapay zekâ tarafından verilen tahmini puanlardır.
     </p>
 
+    @if (!Model.IsPending && !Model.AnyFailed)
+    {
+        <partial name="_NextStep" />
+    }
+
     <div class="rd-actions">
         <a asp-action="Index" class="btn-ink">Yeni tam deneme</a>
         <a asp-controller="Home" asp-action="Index" class="btn-line">Ana sayfa</a>

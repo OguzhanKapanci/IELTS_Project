@@ -1,0 +1,23 @@
+@inject IELTS_Project.Services.MembershipService Membership
+@{
+    // Ücretsiz hesapta sonuç sayfalarının altında: sonuçtan sonra ne yapılabileceği.
+    // Paketi olan görmez; tam denemenin bölümlerinde değil, tam denemenin genel sonucunda gösterilir.
+    var userId = User.FindFirst(System.Security.Claims.ClaimTypes.NameIdentifier)?.Value;
+    var show = userId != null
+               && ViewData["MockExamId"] is not int
+               && (await Membership.GetAsync(userId)).Rules.Plan == MembershipPlan.Free;
+}
+@if (show)
+{
+    <aside class="next-step" aria-labelledby="nextStepTitle">
+        <h2 id="nextStepTitle">Sırada ne var?</h2>
+        <p>
+            Puanını ve eksiklerini gördün. Dijital koçun bunlara bakıp sana özel öncelikler ve 7 günlük bir çalışma programı hazırlayabilir.
+            Bu program ve yeni testler paketlerde.
+        </p>
+        <div class="next-step-actions">
+            <a asp-controller="Plans" asp-action="Index" class="btn-ink">Paketleri gör</a>
+            <a asp-controller="Progress" asp-action="Index" class="btn-line">İlerlememi gör</a>
+        </div>
+    </aside>
+}

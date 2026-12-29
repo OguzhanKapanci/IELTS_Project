@@ -260,7 +260,7 @@
                         {
                             var list = Model.QuestionTypes.Where(t => t.Skill == skill).ToList();
                             <div>
-                                <h4 class="pg-skillhead">@skill</h4>
+                                <h4 class="pg-skillhead" lang="en">@skill</h4>
                                 @if (list.Count == 0)
                                 {
                                     <p class="muted">Henüz @skill testi çözmedin.</p>

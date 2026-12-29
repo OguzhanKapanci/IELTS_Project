@@ -247,6 +247,11 @@
         </section>
     }
 
+    @if (!Model.IsPending && !anyFailed)
+    {
+        <partial name="_NextStep" />
+    }
+
     <div class="rd-actions">
         @if (ViewData["MockExamId"] is int mockId)
         {

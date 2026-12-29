@@ -1,4 +1,5 @@
-﻿using IELTS_Project.Models;
+﻿using System.Text.Json;
+using IELTS_Project.Models;
 
 namespace IELTS_Project.ViewModels
 {
@@ -76,14 +77,41 @@ namespace IELTS_Project.ViewModels
 
     public static class QuestionTypeNames
     {
-        public static string Turkish(QuestionType t) => t switch
+        // Eşleştirme ve boşluk doldurma, sınavda birbirinden farklı görevleri kapsar (harita, tablo, akış şeması…).
+        // Hangisi olduğu grubun düzeninden (LayoutJson), düzen yoksa İngilizce yönergesinden anlaşılır.
+        public static string Turkish(QuestionType t, string? instructions, string? layoutJson)
+        {
+            if (t is not (QuestionType.MatchingInformation or QuestionType.SentenceCompletion)) return Turkish(t);
+
+            if (HasLayout(layoutJson, "image")) return "Harita ya da plan üzerinde işaretleme";
+            if (HasLayout(layoutJson, "flow")) return "Akış şeması tamamlama";
+            if (HasLayout(layoutJson, "table")) return "Tablo doldurma";
+
+            bool Says(string text) => instructions?.Contains(text, StringComparison.OrdinalIgnoreCase) == true;
+            if (t == QuestionType.SentenceCompletion)
+                return HasLayout(layoutJson, "lines") || Says("complete the notes") ? "Not ya da form doldurma" : "Cümle tamamlama";
+
+            if (Says("which paragraph contains")) return "Bilginin geçtiği paragrafı bulma";
+            if (Says("correct ending")) return "Cümlenin sonunu bulma";
+            if (Says("complete the summary")) return Turkish(QuestionType.SummaryCompletion);
+            if (Says("list of people") || Says("list of researchers")) return "Görüşü sahibiyle eşleştirme";
+            return "Kutudan eşleştirme";
+        }
+
+        private static bool HasLayout(string? layoutJson, string part)
+        {
+            if (string.IsNullOrWhiteSpace(layoutJson)) return false;
+            using var doc = JsonDocument.Parse(layoutJson);
+            return doc.RootElement.ValueKind == JsonValueKind.Object
+                   && doc.RootElement.TryGetProperty(part, out var value) && value.ValueKind != JsonValueKind.Null;
+        }
+
+        private static string Turkish(QuestionType t) => t switch
         {
             QuestionType.TrueFalseNotGiven => "Doğru / Yanlış / Verilmemiş",
             QuestionType.YesNoNotGiven => "Evet / Hayır / Verilmemiş",
-            QuestionType.MatchingInformation => "Eşleştirme",
             QuestionType.MatchingHeadings => "Paragraf başlığı eşleştirme",
             QuestionType.MultipleChoice => "Çoktan seçmeli",
-            QuestionType.SentenceCompletion => "Boşluk doldurma (cümle, form, not)",
             QuestionType.SummaryCompletion => "Özet tamamlama",
             QuestionType.ShortAnswer => "Kısa cevap",
             QuestionType.ChooseMultiple => "Birden fazla seçenek seçme",

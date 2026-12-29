@@ -17,7 +17,11 @@ namespace IELTS_Project.Services
         //  - ilk plan: dört bölümün her birinden en az bir test
         //  - sonraki planlar: son plandan bu yana en az bir yeni test
 
-        private const int RecentAttemptsPerSkill = 8;   // zayıf nokta istatistikleri son denemelerden
+        // Soru türü yüzdeleri her bölümün kendi son 5 testinden (eski sonuçlar gelişimi gizlemesin).
+        // Nadir türlerde (harita, akış şeması…) bu testlerde 10'dan az soru varsa, o türün çıktığı testlerde
+        // 10 soru dolana kadar geriye gidilir; böylece seyrek çıkan tür panelden kaybolmaz.
+        private const int RecentAttemptsPerSkill = 5;
+        private const int EnoughQuestionsPerType = 10;
         private const int RecentGraded = 6;             // kriter ortalamaları son değerlendirmelerden
 
         private static readonly ExamSkill[] Skills = { ExamSkill.Listening, ExamSkill.Reading, ExamSkill.Writing, ExamSkill.Speaking };
@@ -81,24 +85,42 @@ namespace IELTS_Project.Services
                 vm.EstimatedOverall = BandScoring.RoundHalf(vm.Skills.Average(s => s.Latest!.Value));
 
             // ---- Reading / Listening: soru türlerine göre başarı (son denemelerden) ----
-            var recentIds = attempts
+            var examAttempts = attempts
                 .Where(a => a.Skill is ExamSkill.Listening or ExamSkill.Reading)
                 .GroupBy(a => a.Skill)
-                .SelectMany(g => g.TakeLast(RecentAttemptsPerSkill))
-                .Select(a => a.Id)
                 .ToList();
+            // Denemenin kendi bölümündeki sırası: 0 = en son çözülen
+            var age = examAttempts.SelectMany(g => g.Reverse().Select((a, i) => (a.Id, Age: i))).ToDictionary(x => x.Id, x => x.Age);
+            var examIds = age.Keys.ToList();
 
             var answers = await _db.AttemptAnswers
-                .Where(x => recentIds.Contains(x.TestAttemptId))
+                .Where(x => examIds.Contains(x.TestAttemptId))
                 // Sonradan yeniden yazılan bölümlerin eski cevapları yeni soru türleriyle karışmasın
                 .Where(x => x.Question.QuestionGroup.ExamPassage.QuestionsRevisedAt == null
                             || x.Question.QuestionGroup.ExamPassage.QuestionsRevisedAt < x.TestAttempt.SubmittedAt)
-                .Select(x => new { x.TestAttempt.ExamTest.Skill, x.Question.QuestionGroup.Type, x.IsCorrect })
+                .Select(x => new { x.TestAttemptId, x.TestAttempt.ExamTest.Skill, GroupId = x.Question.QuestionGroupId, x.IsCorrect })
                 .ToListAsync();
 
+            var groupIds = answers.Select(x => x.GroupId).Distinct().ToList();
+            var typeNames = (await _db.QuestionGroups
+                    .Where(g => groupIds.Contains(g.Id))
+                    .Select(g => new { g.Id, g.Type, g.Instructions, g.LayoutJson })
+                    .ToListAsync())
+                .ToDictionary(g => g.Id, g => QuestionTypeNames.Turkish(g.Type, g.Instructions, g.LayoutJson));
+
             vm.QuestionTypes = answers
-                .GroupBy(x => (x.Skill, x.Type))
-                .Select(g => new TypeStatVm(g.Key.Skill, QuestionTypeNames.Turkish(g.Key.Type), g.Count(x => x.IsCorrect), g.Count()))
+                .GroupBy(x => (x.Skill, Name: typeNames[x.GroupId]))
+                .Select(g =>
+                {
+                    int correct = 0, total = 0;
+                    foreach (var attempt in g.GroupBy(x => age[x.TestAttemptId]).OrderBy(a => a.Key))
+                    {
+                        if (attempt.Key >= RecentAttemptsPerSkill && total >= EnoughQuestionsPerType) break;
+                        correct += attempt.Count(x => x.IsCorrect);
+                        total += attempt.Count();
+                    }
+                    return new TypeStatVm(g.Key.Skill, g.Key.Name, correct, total);
+                })
                 .Where(s => s.Total >= 3)
                 .OrderBy(s => s.Percent)
                 .ToList();
