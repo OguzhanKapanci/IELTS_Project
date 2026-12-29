@@ -8,84 +8,98 @@
   },
   "passage": {
     "order": 1,
-    "title": "The Great Stink",
+    "title": "The Tea Clippers",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
-        "label": "A",
-        "text": "In the summer of 1858, London experienced an unusually long spell of hot weather. The River Thames, which for centuries had received the city's waste, began to smell so badly that the period became known as 'the Great Stink'. Curtains in the Houses of Parliament, which stand beside the river, were soaked in chemicals in an attempt to block out the smell, and politicians seriously discussed moving their work to another city. Newspapers of the time described the river as an enormous open sewer, and temperatures in the shade reached the mid-thirties on several days that June. Members of Parliament were said to hold handkerchiefs over their noses as they walked through the building, and committee rooms overlooking the river became almost unusable.",
+        "label": "",
+        "text": "In the middle of the nineteenth century, the arrival of the first tea of the season was one of the most eagerly anticipated events of the London commercial calendar. Tea had become the national beverage of Britain, and virtually all of it was imported from China, where it was harvested in the spring and then transported by sea on a voyage of approximately sixteen thousand miles. Because tea was thought to lose some of its flavour during prolonged periods in the hold of a ship, the first cargo to reach London could be sold at a considerably higher price than those that followed. This straightforward commercial reality gave rise to a remarkable period in maritime history, in which specially constructed ships competed annually to be the first home.",
         "answers": [
           {
-            "q": [5, 13],
-            "s": "Curtains in the Houses of Parliament, which stand beside the river, were soaked in chemicals in an attempt to block out the smell, and politicians seriously discussed moving their work to another city."
+            "q": [8],
+            "s": "Because tea was thought to lose some of its flavour during prolonged periods in the hold of a ship, the first cargo to reach London could be sold at a considerably higher price than those that followed."
           }
         ]
       },
       {
-        "label": "B",
-        "text": "The problem had been growing for decades. London's population had more than doubled in the first half of the nineteenth century, to around 2.5 million. At the same time, the flushing toilet had become increasingly popular among wealthier households. Ironically, this improvement made matters worse: the toilets emptied into old cesspits, which overflowed into street drains and, eventually, into the Thames, the same river from which much of the city's drinking water was taken. Waste from slaughterhouses, tanneries and other industries added to the problem, and because the Thames is tidal, much of the sewage was carried back upstream by the incoming tide rather than flowing out to sea. Many poorer households had no water supply of their own and depended on shared pumps and standpipes, which were often fed from contaminated sources.",
+        "label": "",
+        "text": "The ships that participated were known as clippers, a name generally explained by the fact that they could 'clip' days off the time taken by ordinary merchant vessels. The earliest clippers originated in the United States in the 1840s. They were exceptionally long and narrow, with sharp bows designed to cut through the waves rather than push against them, and they carried an extraordinary area of sail. Contemporary observers frequently described them as the most beautiful vessels ever constructed. What they gained in speed, however, they lost in cargo space. They were consequently expensive to operate, and they were economically viable only for valuable commodities that needed to be delivered rapidly. Tea, together with passengers and correspondence, was ideally suited to them.",
         "answers": [
           {
-            "q": [7],
-            "s": "Ironically, this improvement made matters worse: the toilets emptied into old cesspits, which overflowed into street drains and, eventually, into the Thames, the same river from which much of the city's drinking water was taken."
+            "q": [10],
+            "s": "What they gained in speed, however, they lost in cargo space."
           }
         ]
       },
       {
-        "label": "C",
-        "text": "London had also suffered several outbreaks of cholera, a disease that killed tens of thousands of people. Most doctors at the time believed that it was spread by 'miasma', or bad air. The physician John Snow had argued in 1854 that cholera was carried in contaminated water, after mapping the cases around a single water pump in Soho, but his ideas were not widely accepted. It was the fear of bad smells, rather than an understanding of the true cause of the disease, that finally pushed Parliament to act. Snow's map showed that the deaths were concentrated around the pump, and after he persuaded local officials to remove its handle, the number of new cases in the area declined. Even so, the official explanation for the outbreak continued to emphasise bad air. It was only in the following decades, as scientists identified the micro-organisms responsible for infectious diseases, that germ theory gradually replaced the idea of miasma.",
+        "label": "",
+        "text": "Until 1849, foreign ships were prevented from carrying goods between China and Britain by a series of regulations known as the Navigation Acts, which had been introduced to protect British shipping from foreign competition. When these regulations were abolished, American clippers immediately entered the trade. In 1850, the American ship Oriental arrived in London ninety-seven days after leaving Hong Kong with a cargo of tea, a voyage considerably faster than any British vessel could manage at the time. Her arrival caused considerable alarm among British shipowners, and the Admiralty was even given permission to make drawings of her hull while she was being repaired in London. Within a few years, shipyards in Britain, particularly in Scotland, were constructing clippers of their own.",
         "answers": [
           {
             "q": [11],
-            "s": "Most doctors at the time believed that it was spread by 'miasma', or bad air."
+            "s": "Until 1849, foreign ships were prevented from carrying goods between China and Britain by a series of regulations known as the Navigation Acts, which had been introduced to protect British shipping from foreign competition."
           },
           {
-            "q": [8],
-            "s": "The physician John Snow had argued in 1854 that cholera was carried in contaminated water, after mapping the cases around a single water pump in Soho, but his ideas were not widely accepted."
+            "q": [13],
+            "s": "Her arrival caused considerable alarm among British shipowners, and the Admiralty was even given permission to make drawings of her hull while she was being repaired in London."
           }
         ]
       },
       {
-        "label": "D",
-        "text": "Within weeks, Parliament passed a law giving the Metropolitan Board of Works the money and the power to build a new sewer system. The engineer in charge, Joseph Bazalgette, designed a network of intercepting sewers running parallel to the river, which collected waste before it could reach the Thames and carried it east, downstream of the city. Over 1,700 kilometres of street sewers fed into 132 kilometres of main sewers, and more than 300 million bricks were used. Pumping stations, including the elaborately decorated building at Crossness in south-east London, raised the sewage at low points in the system so that it could continue its journey eastwards. The work was carried out largely by hand, employing thousands of labourers, and the main system was completed in the mid-1870s.",
+        "label": "",
+        "text": "British clippers soon developed a distinctive character. Many were built using a method known as composite construction, in which a frame of iron was covered with planks of wood. The iron frame was stronger than a wooden equivalent and occupied less space, leaving additional room for cargo. The wooden planks, meanwhile, could be covered with copper sheets, which protected the hull from the marine organisms that would otherwise attach themselves to it and slow the ship down. Captains were deliberately selected for their daring as much as for their skill, and a successful captain could earn a substantial financial reward. The crews, by contrast, worked in exhausting conditions, and on a fast passage they might have little opportunity to rest for weeks at a time.",
         "answers": [
           {
-            "q": [1, 2],
-            "s": "The engineer in charge, Joseph Bazalgette, designed a network of intercepting sewers running parallel to the river, which collected waste before it could reach the Thames and carried it east, downstream of the city."
+            "q": [1],
+            "s": "Many were built using a method known as composite construction, in which a frame of iron was covered with planks of wood."
+          },
+          {
+            "q": [2],
+            "s": "The wooden planks, meanwhile, could be covered with copper sheets, which protected the hull from the marine organisms that would otherwise attach themselves to it and slow the ship down."
           },
           {
             "q": [3],
-            "s": "Over 1,700 kilometres of street sewers fed into 132 kilometres of main sewers, and more than 300 million bricks were used."
+            "s": "Captains were deliberately selected for their daring as much as for their skill, and a successful captain could earn a substantial financial reward."
           }
         ]
       },
       {
-        "label": "E",
-        "text": "Bazalgette is remembered above all for his foresight. When calculating the size of the pipes, he worked out the width needed for the existing population and then doubled it, reasoning that the work would only ever be done once. This decision is the main reason why the system was able to cope with London's growth for more than a century. Building the sewers along the river also created new embankments, which provided space for roads, gardens and, later, an underground railway line. Bazalgette also insisted on high-quality materials, specifying a strong cement that was tested regularly during construction, which helped the tunnels to survive with relatively little maintenance. Some sections of the network are now more than 150 years old and still carry sewage every day.",
+        "label": "",
+        "text": "The most celebrated contest took place in 1866. At the end of May, a group of ships loaded with the new season's tea left the Chinese port of Fuzhou within a few days of one another. After crossing the Indian Ocean and rounding the Cape of Good Hope, three of them were still close together as they approached the English Channel in early September. Two, the Taeping and the Ariel, sailed up the Channel almost side by side, and both docked in London on the same day, ninety-nine days after setting out, with the Serica arriving only a few hours later. Because the result was so close, the proprietors of the two leading ships agreed to share the premium that had been offered to the winner. The race was followed with enormous interest in the national newspapers, and significant sums of money were wagered on its outcome. Historians have since suggested that the excitement owed as much to this coverage as to the race itself.",
         "answers": [
-          {
-            "q": [10],
-            "s": "When calculating the size of the pipes, he worked out the width needed for the existing population and then doubled it, reasoning that the work would only ever be done once."
-          },
-          {
-            "q": [10],
-            "s": "This decision is the main reason why the system was able to cope with London's growth for more than a century."
-          },
           {
             "q": [4],
-            "s": "Building the sewers along the river also created new embankments, which provided space for roads, gardens and, later, an underground railway line."
+            "s": "At the end of May, a group of ships loaded with the new season's tea left the Chinese port of Fuzhou within a few days of one another."
+          },
+          {
+            "q": [5],
+            "s": "Because the result was so close, the proprietors of the two leading ships agreed to share the premium that had been offered to the winner."
           }
         ]
       },
       {
-        "label": "F",
-        "text": "By the end of the twentieth century, however, even Bazalgette's system was overwhelmed. During heavy rain, the sewers overflowed into the Thames, and millions of tonnes of untreated sewage entered the river each year. To solve the problem, a new 25-kilometre 'super sewer', the Thames Tideway Tunnel, was built deep beneath the river. Like its Victorian predecessor, it has been designed to serve the city for at least a hundred years. Construction took more than seven years and involved tunnelling to depths of around sixty-six metres beneath the river, making it one of the largest infrastructure projects ever undertaken by the British water industry. The tunnel intercepts overflows from the original Victorian sewers and carries them to a treatment works in east London, so that they no longer reach the river.",
+        "label": "",
+        "text": "Ironically, the clippers reached the peak of their development just as their usefulness was coming to an end. Steamships had existed for several decades, but early engines consumed so much coal that long voyages were uneconomical. By the 1860s, however, substantially more efficient engines had been developed, and in 1869 the opening of the Suez Canal shortened the route between Europe and China by thousands of miles. Steamships could navigate the canal without difficulty, but sailing ships could not, because the winds in the Red Sea were unreliable and the cost of being towed was prohibitive. Within a few years, steamships had taken over the overwhelming majority of the tea trade, and the price advantage enjoyed by the first cargo of the season disappeared.",
         "answers": [
           {
-            "q": [12],
-            "s": "Like its Victorian predecessor, it has been designed to serve the city for at least a hundred years."
+            "q": [6],
+            "s": "Steamships could navigate the canal without difficulty, but sailing ships could not, because the winds in the Red Sea were unreliable and the cost of being towed was prohibitive."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "Many clippers found employment in alternative trades, most notably carrying wool from Australia, where speed continued to bring a commercial advantage. The best known of them, the Cutty Sark, was launched in Scotland in 1869, the same year in which the canal opened. She made only eight voyages in the tea trade before being transferred to the wool route, on which she established several records. After passing through the hands of numerous successive owners, she was eventually preserved in a dry dock at Greenwich, in London, where she has been accessible to the public since 1957. Severely damaged by fire in 2007 during restoration work, she was painstakingly repaired and reopened in 2012, and she is now the last surviving example of the tea clippers.",
+        "answers": [
+          {
+            "q": [7],
+            "s": "Many clippers found employment in alternative trades, most notably carrying wool from Australia, where speed continued to bring a commercial advantage."
+          },
+          {
+            "q": [7],
+            "s": "She made only eight voyages in the tea trade before being transferred to the wool route, on which she established several records."
           }
         ]
       }
@@ -94,44 +108,94 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "SUMMARY_COMPLETION",
+      "type": "SENTENCE_COMPLETION",
       "startNumber": 1,
-      "endNumber": 4,
-      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "endNumber": 7,
+      "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
       "options": null,
       "wordLimit": 1,
+      "layout": {
+        "title": "British tea clippers",
+        "table": {
+          "columns": [
+            "Topic",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Construction",
+              "a frame of {1} covered with planks of wood"
+            ],
+            [
+              "Protecting the hull",
+              "{2} sheets prevented marine organisms from slowing the ship"
+            ],
+            [
+              "Captains",
+              "chosen for their {3} as well as their skill"
+            ],
+            [
+              "The race of 1866",
+              "ships left the port of {4}; two arrived on the same day and their owners shared the {5}"
+            ],
+            [
+              "Decline",
+              "efficient steam engines; Suez Canal opened; sailing ships troubled by unreliable {6} in the Red Sea"
+            ],
+            [
+              "The Cutty Sark",
+              "later carried {7} from Australia; now open to the public at Greenwich"
+            ]
+          ]
+        }
+      },
       "questions": [
         {
           "number": 1,
-          "text": "Bazalgette's intercepting sewers ran ________ to the river.",
-          "answer": "parallel"
+          "text": "Construction: a frame of ________ covered with planks of wood",
+          "answer": "iron"
         },
         {
           "number": 2,
-          "text": "They carried the waste east, ________ of the city.",
-          "answer": "downstream"
+          "text": "Protecting the hull: ________ sheets",
+          "answer": "copper"
         },
         {
           "number": 3,
-          "text": "More than 300 million ________ were used in the construction.",
-          "answer": "bricks"
+          "text": "Captains: chosen for their ________ as well as their skill",
+          "answer": "daring"
         },
         {
           "number": 4,
-          "text": "Building the sewers also created new ________ along the river.",
-          "answer": "embankments",
+          "text": "The race of 1866: ships left the port of ________",
+          "answer": "Fuzhou"
+        },
+        {
+          "number": 5,
+          "text": "The race of 1866: the owners shared the ________",
+          "answer": "premium"
+        },
+        {
+          "number": 6,
+          "text": "Decline: unreliable ________ in the Red Sea",
+          "answer": "winds",
           "acceptedAnswers": [
-            "embankments",
-            "embankment"
+            "winds",
+            "wind"
           ]
+        },
+        {
+          "number": 7,
+          "text": "The Cutty Sark: later carried ________ from Australia",
+          "answer": "wool"
         }
       ]
     },
     {
       "order": 2,
       "type": "TRUE_FALSE_NOT_GIVEN",
-      "startNumber": 5,
-      "endNumber": 9,
+      "startNumber": 8,
+      "endNumber": 13,
       "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
       "options": [
         "TRUE",
@@ -141,67 +205,34 @@
       "wordLimit": null,
       "questions": [
         {
-          "number": 5,
-          "text": "Politicians considered leaving London because of the smell from the river.",
+          "number": 8,
+          "text": "Tea was believed to taste better if it reached Britain quickly.",
           "answer": "TRUE"
         },
         {
-          "number": 6,
-          "text": "London's population doubled again in the second half of the nineteenth century.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 7,
-          "text": "The spread of flushing toilets improved the condition of the Thames.",
-          "answer": "FALSE"
-        },
-        {
-          "number": 8,
-          "text": "John Snow's theory about cholera was quickly accepted by other doctors.",
-          "answer": "FALSE"
-        },
-        {
           "number": 9,
-          "text": "Bazalgette had previously worked on railway projects.",
+          "text": "The name 'clipper' was first used in a British newspaper.",
           "answer": "NOT GIVEN"
-        }
-      ]
-    },
-    {
-      "order": 3,
-      "type": "MATCHING_INFORMATION",
-      "startNumber": 10,
-      "endNumber": 13,
-      "instructions": "Reading Passage 1 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D",
-        "E",
-        "F"
-      ],
-      "wordLimit": null,
-      "questions": [
+        },
         {
           "number": 10,
-          "text": "the reason why a system lasted for so long",
-          "answer": "E"
+          "text": "Clippers could carry more cargo than ordinary merchant ships.",
+          "answer": "FALSE"
         },
         {
           "number": 11,
-          "text": "a mistaken belief about the cause of a disease",
-          "answer": "C"
+          "text": "The Navigation Acts were intended to support British shipping.",
+          "answer": "TRUE"
         },
         {
           "number": 12,
-          "text": "a recent project intended to last for a century",
-          "answer": "F"
+          "text": "The Oriental's voyage to London was the fastest ever made by an American ship.",
+          "answer": "NOT GIVEN"
         },
         {
           "number": 13,
-          "text": "an attempt to reduce an unpleasant effect inside a building",
-          "answer": "A"
+          "text": "The British authorities were not allowed to examine the Oriental while she was in London.",
+          "answer": "FALSE"
         }
       ]
     }

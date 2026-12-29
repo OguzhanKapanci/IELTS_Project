@@ -12,23 +12,23 @@
       "voice": "am_michael",
       "lang": "en-us"
     },
-    "guide": {
-      "name": "Guide",
-      "voice": "af_heart",
+    "dan": {
+      "name": "Dan",
+      "voice": "am_adam",
       "lang": "en-us"
     }
   },
-  "speed": 1.0,
+  "speed": 1.1,
   "passage": {
     "order": 2,
-    "title": "Welcome to Pine Hollow Pioneer Village",
+    "title": "Joining a hiking club",
     "estimatedMinutes": 10,
     "isApproved": true,
     "audioPath": "/audio/listening/test21/part2.mp3"
   },
   "script": [
     {
-      "narrator": "Part 2. You will hear a guide welcoming a group of visitors to Pine Hollow, a museum village with historic buildings. First, you have some time to look at questions 11 to 14."
+      "narrator": "Part 2. You will hear the leader of a hiking club talking to new members. First, you have some time to look at questions 11 to 14."
     },
     {
       "pause": 30
@@ -40,33 +40,33 @@
       "pause": 1.5
     },
     {
-      "s": "guide",
-      "text": "Good morning, everybody, and welcome to Pine Hollow Pioneer Village. My name's Ellen, and I've been working here for almost twelve years now. Before I let you loose, I'm going to tell you a little about the village and then explain how to find your way around."
+      "s": "dan",
+      "text": "Hi, everyone, and welcome to the Valley Trails Hiking Club. I'm Dan Kowalski, and I've been leading hikes with the club for about twelve years now. It's great to see so many new faces tonight."
     },
     {
-      "s": "guide",
-      "text": "People often assume that there was always a village on this spot, but in fact, in nineteen sixty-eight this was just an empty field. That was the year the state decided to build a new highway through the valley, and dozens of old farm buildings were going to be knocked down to make way for it. A group of local residents couldn't bear to see that happen. So they bought this land, took the buildings apart, piece by piece, and put them back together here. Since then the village has become a popular place for school trips, and it's brought a lot of tourists to the county, but none of that was part of the original plan.",
+      "s": "dan",
+      "text": "The club was founded more than forty years ago, and for most of that time, our members were mainly retired people. That's changed a lot over the last couple of years. We still do roughly the same number of hikes, and the membership fee hasn't gone up, but we now have far more members in their twenties and thirties, and that's brought a lot of new energy into the club.",
       "q": [
         11
       ]
     },
     {
-      "s": "guide",
-      "text": "If you've visited us before, you may notice one or two changes. We've had evening tours in the summer for several years, and those will be starting again in June. What's completely new this season is our program of workshops for adults. Children have always been able to try things like candle making, but now grown-ups can sign up too, and spend a morning learning to weave a basket or bake bread in a wood-burning oven. We'd also hoped to have a bigger parking lot by now, but that's been delayed until next year.",
+      "s": "dan",
+      "text": "Speaking of the fee, a lot of people ask what it pays for. You'll still need to get yourselves to the start of each hike, and you should buy your own maps, although the leaders always carry them too. What the fee does cover is insurance, so if anyone is injured on a club hike, the costs are taken care of.",
       "q": [
         12
       ]
     },
     {
-      "s": "guide",
-      "text": "As you walk around, you'll see members of our staff in historical costume. They aren't actors, and they're not going to perform a show for you. They're actually doing the jobs that people did here in the eighteen fifties, and each of them is an expert. So please don't just take a photograph and walk away. Stop and ask them about what they're doing. They really do love to talk. The only thing we'd ask is that you don't touch the tools, because some of them are extremely sharp, and some are very hot.",
+      "s": "dan",
+      "text": "Now, equipment. The most important thing is your boots. They don't need to be expensive, and they certainly shouldn't be new. Brand-new boots are the most common cause of blisters. If you don't have any suitable boots yet, don't rush out and buy some. The club has a collection of boots in different sizes that members have donated, and you're welcome to borrow a pair until you know what you need.",
       "q": [
         13
       ]
     },
     {
-      "s": "guide",
-      "text": "One last piece of advice before we look at the map. We have a lovely restaurant here, and the soup is made from vegetables that we grow in our own garden. But it isn't very big, and we have three school groups with us today. They'll all be going in at twelve thirty. So if I were you, I'd have lunch early, before noon. There's no need to make a reservation, and I'm afraid there's nowhere else to buy food nearby.",
+      "s": "dan",
+      "text": "Finally, the weather. People often ask whether we cancel hikes when it rains. The answer is no. If you only hike when it's sunny, you won't hike very much around here! But we will cancel if there's any chance of thunderstorms, because being on an exposed ridge in a storm is genuinely dangerous. Leaders will send a message by seven a.m. on the day if a hike is called off.",
       "q": [
         14
       ]
@@ -87,54 +87,58 @@
       "pause": 1.5
     },
     {
-      "s": "guide",
-      "text": "OK, if you could all take a look at the map I've given you, I'll show you where the most popular buildings are. We're standing at the entrance, at the bottom of the map. The river's over on the left-hand side, and the road that runs straight up the middle, from the entrance all the way to the Town Hall, is called Main Street. About halfway up, there's a crossroads. The road to the left goes to the old water mill, and the road to the right goes to the church."
+      "s": "dan",
+      "text": "All of our leaders have first aid training, and each of them carries a small emergency kit. But please let your leader know before the hike starts if you have any medical conditions, or if you're carrying medication, just in case."
     },
     {
-      "s": "guide",
-      "text": "A lot of people like to begin with the bakery, because you can taste the bread while it's still warm. It's very easy to find. Go through the entrance and start walking up Main Street, and it's the first building you'll come to, on your left. You'll probably smell it before you see it.",
+      "s": "dan",
+      "text": "OK, I'd like to tell you about some of the hikes we have coming up over the next couple of months."
+    },
+    {
+      "s": "dan",
+      "text": "First, the Cedar Falls Loop. It's about eight miles, through forest most of the way, and it ends at a beautiful waterfall with a deep pool underneath. If the weather's warm, bring your swimsuit, because most people go for a swim before heading back.",
       "q": [
         15
       ]
     },
     {
-      "s": "guide",
-      "text": "Then there's the blacksmith, who makes horseshoes and tools. He'll be working until three this afternoon. To get there, keep walking up Main Street toward the crossroads, but don't go across. The blacksmith's shop is on the corner, on your right-hand side, just before you reach the road to the church.",
+      "s": "dan",
+      "text": "Then there's Eagle Ridge. The views from the top are spectacular, but the last part of the trail goes over a section of large rocks, and you'll need to use your hands to climb up in places. It's not technical climbing, but if you're nervous about heights, it might not be for you.",
       "q": [
         16
       ]
     },
     {
-      "s": "guide",
-      "text": "The schoolhouse is where the children usually have the most fun. You can sit at the old wooden desks and write on a slate. From the crossroads, take the road to the right and walk until you see the church, on the left-hand side of the road. The schoolhouse is directly behind the church. People sometimes look for it on the other side of the road, across from the church, but there's only a vegetable garden there.",
+      "s": "dan",
+      "text": "The Sunrise Hike on Mount Harlan is always popular. As the name suggests, we aim to reach the top just as the sun comes up, which means starting at about four in the morning. So you'll need to bring a flashlight or a head lamp, because the first two hours are in complete darkness.",
       "q": [
         17
       ]
     },
     {
-      "s": "guide",
-      "text": "If you'd like to buy some gifts to take home, you'll want the general store. Go straight up Main Street, across the crossroads, and carry on until you can't go any farther. You'll be looking right at the Town Hall, and the general store is just to the left of it. The building on the other side, to the right, is being repaired at the moment, so that one's closed.",
+      "s": "dan",
+      "text": "The Lakeshore Trail is completely flat, and it's only about four miles long, so it's an ideal first hike if you haven't done much walking before. We usually see lots of birds along the shore, too.",
       "q": [
         18
       ]
     },
     {
-      "s": "guide",
-      "text": "Now, something that not everyone notices is the print shop, which is a pity, because they'll print your name on a poster for free. At the crossroads, take the road to the left, as if you were going to the mill. Almost immediately, you'll see the print shop on your right, at the corner. If you get to the river, you've gone too far.",
+      "s": "dan",
+      "text": "Bear Creek Canyon is in a state wildlife area, and the rules there are quite strict. You won't be able to bring your dog on that one, I'm afraid, even on a leash. There are plenty of other hikes where dogs are welcome.",
       "q": [
         19
       ]
     },
     {
-      "s": "guide",
-      "text": "And finally, the animals. We have two horses, some sheep, and a very noisy goose. For the animal barn, go along the road to the mill, right to the end. When you get to the mill, turn right and follow the path beside the river, so that you're heading north. The barn is at the end of that path, right on the riverbank.",
+      "s": "dan",
+      "text": "And last but not least, the Old Mill Path. It's a gentle walk along the river to the old flour mill, which has been turned into a restaurant. We always finish there with lunch, and it's become a bit of a club tradition.",
       "q": [
         20
       ]
     },
     {
-      "s": "guide",
-      "text": "There's a feeding session at two o'clock, and you're all welcome to join in. Right, I think that's everything. The restrooms are here at the entrance, and if you have any questions, come and find me. Enjoy your day in the eighteen fifties."
+      "s": "dan",
+      "text": "You can sign up for any of these on our website. Please register at least two days in advance, so that the leaders know how many people to expect."
     },
     {
       "pause": 2
@@ -153,81 +157,83 @@
       "startNumber": 11,
       "endNumber": 14,
       "instructions": "Choose the correct letter, A, B or C.",
-      "wordLimit": null,
+      "layout": {
+        "title": "Valley Trails Hiking Club"
+      },
       "questions": [
         {
           "number": 11,
-          "text": "The village was originally created in order to",
-          "answer": "A",
+          "text": "How has the club changed in recent years?",
+          "answer": "C",
           "options": [
             {
               "key": "A",
-              "text": "save old buildings from destruction."
+              "text": "It organizes more hikes."
             },
             {
               "key": "B",
-              "text": "attract more tourists to the area."
+              "text": "The membership fee has increased."
             },
             {
               "key": "C",
-              "text": "teach schoolchildren about history."
+              "text": "It has more young members."
             }
           ]
         },
         {
           "number": 12,
-          "text": "What is new at the village this season?",
+          "text": "What does the membership fee pay for?",
           "answer": "B",
           "options": [
             {
               "key": "A",
-              "text": "evening tours"
+              "text": "transport to the start of hikes"
             },
             {
               "key": "B",
-              "text": "workshops for adults"
+              "text": "insurance"
             },
             {
               "key": "C",
-              "text": "a larger parking lot"
+              "text": "maps"
             }
           ]
         },
         {
           "number": 13,
-          "text": "The guide encourages visitors to",
-          "answer": "C",
+          "text": "What does the speaker say about boots?",
+          "answer": "A",
           "options": [
             {
               "key": "A",
-              "text": "watch a performance."
+              "text": "New members can borrow them from the club."
             },
             {
               "key": "B",
-              "text": "try using the old tools."
+              "text": "Members should buy a new pair before their first hike."
             },
             {
               "key": "C",
-              "text": "ask the staff questions."
+              "text": "Expensive boots are less likely to cause blisters."
             }
           ]
         },
         {
           "number": 14,
-          "text": "What does the guide say about lunch?",
-          "answer": "A",
+          "text": "Hikes will be cancelled if",
+          "answer": "B",
           "options": [
             {
               "key": "A",
-              "text": "It is a good idea to eat early."
+              "text": "rain is forecast."
             },
             {
               "key": "B",
-              "text": "It is necessary to reserve a table."
+              "text": "there may be thunderstorms."
             },
             {
               "key": "C",
-              "text": "There is another place to eat nearby."
+              "text": "too few people sign up."
             }
           ]
         }
@@ -238,53 +244,75 @@
       "type": "MATCHING_INFORMATION",
       "startNumber": 15,
       "endNumber": 20,
-      "instructions": "Label the map below. Write the correct letter, A–H, next to questions 15–20.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D",
-        "E",
-        "F",
-        "G",
-        "H"
-      ],
+      "instructions": "What does the speaker say about each of the following hikes? Choose SIX answers from the box and write the correct letter, A–H, next to questions 15–20.",
       "layout": {
-        "title": "Pine Hollow Pioneer Village",
-        "image": "/img/listening/test21_map.svg",
-        "imageAlt": "Map of Pine Hollow Pioneer Village, with north at the top. The entrance is at the bottom in the middle. Main Street runs north from the entrance to the Town Hall at the top, with a crossroads halfway. The road to the left leads to the mill beside the river, and the road to the right leads to the church, which stands on the north side of the road. Eight places are marked with the letters A to H."
+        "boxTitle": "Features",
+        "title": "Hikes"
       },
-      "wordLimit": null,
+      "optionList": [
+        {
+          "key": "A",
+          "text": "suitable for beginners"
+        },
+        {
+          "key": "B",
+          "text": "an opportunity to swim"
+        },
+        {
+          "key": "C",
+          "text": "the longest hike"
+        },
+        {
+          "key": "D",
+          "text": "a light is needed"
+        },
+        {
+          "key": "E",
+          "text": "transport is provided"
+        },
+        {
+          "key": "F",
+          "text": "dogs are not allowed"
+        },
+        {
+          "key": "G",
+          "text": "ends with a meal"
+        },
+        {
+          "key": "H",
+          "text": "involves some climbing"
+        }
+      ],
       "questions": [
         {
           "number": 15,
-          "text": "Bakery",
-          "answer": "G"
+          "text": "Cedar Falls Loop",
+          "answer": "B"
         },
         {
           "number": 16,
-          "text": "Blacksmith",
-          "answer": "F"
+          "text": "Eagle Ridge",
+          "answer": "H"
         },
         {
           "number": 17,
-          "text": "Schoolhouse",
+          "text": "Sunrise Hike",
           "answer": "D"
         },
         {
           "number": 18,
-          "text": "General store",
-          "answer": "B"
+          "text": "Lakeshore Trail",
+          "answer": "A"
         },
         {
           "number": 19,
-          "text": "Print shop",
-          "answer": "E"
+          "text": "Bear Creek Canyon",
+          "answer": "F"
         },
         {
           "number": 20,
-          "text": "Animal barn",
-          "answer": "A"
+          "text": "Old Mill Path",
+          "answer": "G"
         }
       ]
     }

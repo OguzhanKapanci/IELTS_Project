@@ -8,88 +8,86 @@
   },
   "passage": {
     "order": 2,
-    "title": "The Secret of Roman Concrete",
+    "title": "Harvesting Water from Fog",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
         "label": "A",
-        "text": "The Pantheon in Rome has stood for almost nineteen hundred years. Its dome, more than forty-three metres across, is still the largest in the world made of unreinforced concrete. Its survival is all the more remarkable given that the building has been exposed to earthquakes, floods and nearly two millennia of weather. Many modern concrete structures, by contrast, begin to show cracks within a few decades, and bridges and car parks built in the 1960s and 1970s are already being repaired or demolished. This contrast has led engineers to ask a question that would once have seemed absurd: did the Romans know something about building that we have since forgotten? The Romans built with concrete on an enormous scale, using it for harbours, aqueducts, bath complexes and apartment blocks, and a remarkable number of these structures remain standing today. Ordinary modern concrete buildings, by contrast, are typically designed to last for around a century.",
+        "text": "On the coast of the Atacama Desert in northern Chile, one of the driest places on Earth, measurable rainfall may not occur for years at a time. Yet on many mornings the hills above the sea are enveloped in thick fog, carried inland from the Pacific Ocean by the wind. For centuries this fog was simply a feature of the landscape, admired by travellers but of no practical value to the small fishing communities living below, who depended on water delivered by truck at considerable cost. In some villages the price of this water was several times higher than that paid by residents of the nearest city, and supplies could be interrupted for days whenever the coastal road was damaged by landslides. In the last few decades, however, scientists and local inhabitants have begun to regard the fog as a valuable resource, capturing a proportion of the moisture it contains with a surprisingly straightforward technology.",
         "answers": [
           {
-            "q": [14],
-            "s": "Its dome, more than forty-three metres across, is still the largest in the world made of unreinforced concrete."
+            "q": [14]
           }
         ]
       },
       {
         "label": "B",
-        "text": "Roman concrete was made in a very different way from the modern material. Modern concrete is based on Portland cement, invented in the nineteenth century, which is produced by heating limestone and clay to around 1,450°C. Roman builders instead mixed lime with a volcanic ash known as pozzolana, named after the town of Pozzuoli near Naples, where it was found in large quantities. Lumps of rock or broken brick were then added to give the material its bulk and strength. The proportions varied according to the purpose of the structure, and builders appear to have adapted their recipes to the materials available locally. Lightweight volcanic rock was sometimes used for the upper parts of domes, reducing their weight without significantly weakening them.",
+        "text": "A fog collector is essentially a large sheet of fine plastic mesh stretched between two posts and positioned at right angles to the prevailing wind. The mesh is usually made from a type of plastic netting similar to that used to shade crops from the sun, so it is inexpensive and widely available. As fog passes through the mesh, microscopic droplets of water strike the individual fibres and cling to them. Gradually they combine into larger drops, which eventually become sufficiently heavy to run down the mesh into a gutter at the bottom, from where the water flows through a pipe into a storage container. No energy is needed apart from that supplied by the wind itself, and the collectors can be built and maintained with ordinary tools. A standard collector measuring approximately forty square metres can produce several hundred litres of water on a foggy day, although the quantity varies considerably from one location to another and from one season to the next.",
         "answers": [
           {
-            "q": [20],
-            "s": "Modern concrete is based on Portland cement, invented in the nineteenth century, which is produced by heating limestone and clay to around 1,450°C."
+            "q": [15]
           },
           {
-            "q": [24],
-            "s": "Roman builders instead mixed lime with a volcanic ash known as pozzolana, named after the town of Pozzuoli near Naples, where it was found in large quantities."
-          },
-          {
-            "q": [16],
-            "s": "The proportions varied according to the purpose of the structure, and builders appear to have adapted their recipes to the materials available locally."
+            "q": [20, 21],
+            "s": "No energy is needed apart from that supplied by the wind itself, and the collectors can be built and maintained with ordinary tools."
           }
         ]
       },
       {
         "label": "C",
-        "text": "For many years, the durability of Roman concrete was something of a mystery. Researchers had noticed small white lumps of lime scattered throughout ancient samples, but most assumed these were simply a sign of careless mixing or poor-quality materials. In 2023, however, a team led by scientists at the Massachusetts Institute of Technology proposed a different explanation. They argued that the Romans had used a technique known as 'hot mixing', adding quicklime directly to the mixture. This produced intense heat and left the lime fragments behind on purpose. The team used advanced imaging and chemical analysis to examine the lumps and concluded that they had formed at high temperatures, which is consistent with the use of quicklime. Earlier researchers, lacking such techniques, had little reason to question the assumption of poor workmanship. Hot mixing also shortens the time the concrete needs to set, which would have allowed Roman builders to work more quickly.",
+        "text": "The idea was inspired partly by observations of the natural world. In the Namib Desert of south-western Africa, a species of beetle obtains drinking water by standing on the crest of sand dunes in the early morning, facing the breeze, and allowing fog to condense on its back, from where the droplets roll towards its mouth. Early travellers to the Canary Islands described trees that seemed to 'rain' in misty weather, as moisture gathered on their leaves and dripped to the ground below, where local inhabitants collected it in pools. Scientists who investigated these examples realised that any surface which interrupts the movement of fog will capture some of its moisture, and that the principal challenge was to identify a material that would do so efficiently.",
         "answers": [
           {
-            "q": [21],
-            "s": "Researchers had noticed small white lumps of lime scattered throughout ancient samples, but most assumed these were simply a sign of careless mixing or poor-quality materials."
-          },
-          {
-            "q": [17],
-            "s": "Hot mixing also shortens the time the concrete needs to set, which would have allowed Roman builders to work more quickly."
+            "q": [16]
           }
         ]
       },
       {
         "label": "D",
-        "text": "The lumps, the researchers believe, allow the concrete to repair itself. When a crack forms and water enters it, the water dissolves some of the lime, which then reacts to form calcium carbonate and fills the gap. In laboratory tests, cracks in samples made using the hot-mixing method had closed completely within two weeks, whereas cracks in similar samples made without lime fragments did not close at all. The researchers suggest that this capacity may help to explain why Roman structures have survived earthquakes and centuries of weathering that would have destroyed many modern buildings, and they are now investigating whether similar self-healing mixtures could be produced commercially.",
+        "text": "The first large-scale modern project was established in the late 1980s near the Chilean village of Chungungo, where around one hundred collectors on a nearby mountain supplied water to several hundred residents. For a time it was regarded internationally as a model for the rest of the world. Yet the project also revealed the difficulties involved. After some years the village was connected to a conventional water supply, and with less need for the collectors, nobody took responsibility for repairing them. Within a decade most had been abandoned. Researchers concluded that technical success alone was not sufficient: a fog-harvesting scheme needs a community that feels it owns the equipment and is prepared to look after it. As one engineer involved in the scheme later observed, the collectors themselves performed perfectly well; it was the arrangements for maintaining them that failed.",
         "answers": [
           {
-            "q": [22],
-            "s": "In laboratory tests, cracks in samples made using the hot-mixing method had closed completely within two weeks, whereas cracks in similar samples made without lime fragments did not close at all."
+            "q": [17]
           }
         ]
       },
       {
         "label": "E",
-        "text": "Roman structures built in the sea are even more remarkable. Harbour walls along the Mediterranean coast have survived two thousand years of waves, while modern marine concrete is often expected to last only about fifty years. The geologist Marie Jackson discovered that seawater filtering through Roman harbour concrete reacts with the volcanic ash to grow rare minerals inside it. As a result, the material actually becomes stronger over time rather than weaker. One of these minerals, a rare crystal known as aluminous tobermorite, grows in the spaces within the concrete and reinforces it, much as fibres strengthen a composite material. Producing this mineral in a laboratory normally requires extremely high temperatures.",
+        "text": "One project which has put this lesson into successful practice is in south-western Morocco, where a local organisation called Dar Si Hmad began testing collectors on the slopes of Mount Boutmezguida in 2011. Water from the nets is now piped to more than a dozen villages, saving women and girls, who traditionally fetched water from distant wells, many hours of walking each week. From the outset, villagers were consulted about where the pipes should be installed, and several were trained to monitor the system and carry out repairs. The organisation also runs an educational programme in which children learn about water, weather and the local environment, in the hope that the next generation will continue to value the project. Families who once spent much of their income on water from trucks now pay only a small monthly charge, which is used to keep the infrastructure in good condition.",
         "answers": [
           {
-            "q": [25],
-            "s": "The geologist Marie Jackson discovered that seawater filtering through Roman harbour concrete reacts with the volcanic ash to grow rare minerals inside it."
+            "q": [18]
+          },
+          {
+            "q": [22, 23],
+            "s": "Water from the nets is now piped to more than a dozen villages, saving women and girls, who traditionally fetched water from distant wells, many hours of walking each week."
+          },
+          {
+            "q": [22, 23],
+            "s": "From the outset, villagers were consulted about where the pipes should be installed, and several were trained to monitor the system and carry out repairs."
           }
         ]
       },
       {
         "label": "F",
-        "text": "This does not mean that modern builders should simply copy the Romans. Roman concrete sets slowly and is much weaker under compression than modern concrete, so it could not be used for tall buildings. Nor did the Romans use steel reinforcement, which allows modern concrete to span long distances but is also a major cause of its decay, since the steel rusts and expands. Engineers also point out that modern construction must meet safety standards and deadlines that make slow-setting materials impractical for most projects. Nevertheless, cement production is responsible for around eight per cent of the world's carbon dioxide emissions, and some engineers believe that lessons from Roman methods could help to produce longer-lasting materials that need replacing less often. Some companies are already experimenting with cements in which volcanic ash or industrial by-products replace part of the Portland cement, reducing emissions during manufacture. Such materials may never equal the longevity of Roman concrete, but they show how ancient practice can inform modern innovation.",
+        "text": "Fog harvesting is not, however, a universal solution for dry regions. It works only where fog is frequent, where the wind carries it steadily in one direction, and where there are hills high enough to intercept it, conditions found principally along certain coastlines and mountain ranges. Because the amount of fog can change considerably from one year to the next, a potential site usually has to be monitored for at least a full year before any permanent collectors are constructed. The water may also require treatment if the fog has passed over polluted industrial areas. Researchers are currently evaluating new mesh designs, some modelled on the surfaces of desert plants and insects, which may collect several times as much water as the traditional plastic net. Others maintain that the principal obstacle is not technology but money, since few of the communities that would benefit can afford even the relatively low cost of establishing a system.",
         "answers": [
           {
-            "q": [19],
-            "s": "Roman concrete sets slowly and is much weaker under compression than modern concrete, so it could not be used for tall buildings."
+            "q": [19]
           },
           {
-            "q": [23],
-            "s": "Nor did the Romans use steel reinforcement, which allows modern concrete to span long distances but is also a major cause of its decay, since the steel rusts and expands."
+            "q": [24],
+            "s": "It works only where fog is frequent, where the wind carries it steadily in one direction, and where there are hills high enough to intercept it, conditions found principally along certain coastlines and mountain ranges."
+          },
+          {
+            "q": [25],
+            "s": "The water may also require treatment if the fog has passed over polluted industrial areas."
           },
           {
             "q": [26],
-            "s": "Nevertheless, cement production is responsible for around eight per cent of the world's carbon dioxide emissions, and some engineers believe that lessons from Roman methods could help to produce longer-lasting materials that need replacing less often."
+            "s": "Others maintain that the principal obstacle is not technology but money, since few of the communities that would benefit can afford even the relatively low cost of establishing a system."
           }
         ]
       }
@@ -98,178 +96,185 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "TRUE_FALSE_NOT_GIVEN",
+      "type": "MATCHING_HEADINGS",
       "startNumber": 14,
       "endNumber": 19,
-      "instructions": "Do the following statements agree with the information given in Reading Passage 2? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
-      "options": [
-        "TRUE",
-        "FALSE",
-        "NOT GIVEN"
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii. There are more headings than paragraphs.",
+      "optionList": [
+        {
+          "key": "i",
+          "text": "Why a promising scheme came to an end"
+        },
+        {
+          "key": "ii",
+          "text": "An unexpected resource in a dry landscape"
+        },
+        {
+          "key": "iii",
+          "text": "Government funding for desert research"
+        },
+        {
+          "key": "iv",
+          "text": "Creatures and plants that pointed the way"
+        },
+        {
+          "key": "v",
+          "text": "Putting local people at the centre"
+        },
+        {
+          "key": "vi",
+          "text": "A device powered by nature alone"
+        },
+        {
+          "key": "vii",
+          "text": "Where the method works and how it may improve"
+        },
+        {
+          "key": "viii",
+          "text": "The rising cost of delivering water by truck"
+        }
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 14,
-          "text": "The dome of the Pantheon is larger than any other dome made of unreinforced concrete.",
-          "answer": "TRUE"
+          "text": "Paragraph A",
+          "answer": "ii"
         },
         {
           "number": 15,
-          "text": "Pozzolana could only be found in the area around Pozzuoli.",
-          "answer": "NOT GIVEN"
+          "text": "Paragraph B",
+          "answer": "vi"
         },
         {
           "number": 16,
-          "text": "Roman builders used the same recipe for concrete in every part of the empire.",
-          "answer": "FALSE"
+          "text": "Paragraph C",
+          "answer": "iv"
         },
         {
           "number": 17,
-          "text": "Using quicklime allowed Roman concrete to set more quickly.",
-          "answer": "TRUE"
+          "text": "Paragraph D",
+          "answer": "i"
         },
         {
           "number": 18,
-          "text": "Marie Jackson has succeeded in producing aluminous tobermorite in a laboratory.",
-          "answer": "NOT GIVEN"
+          "text": "Paragraph E",
+          "answer": "v"
         },
         {
           "number": 19,
-          "text": "Roman concrete performs better under compression than modern concrete.",
-          "answer": "FALSE"
+          "text": "Paragraph F",
+          "answer": "vii"
         }
       ]
     },
     {
       "order": 2,
-      "type": "MULTIPLE_CHOICE",
+      "type": "CHOOSE_MULTIPLE",
       "startNumber": 20,
-      "endNumber": 23,
-      "instructions": "Choose the correct letter, A, B, C or D.",
+      "endNumber": 21,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "They need no energy other than the wind."
+        },
+        {
+          "key": "B",
+          "text": "They are expensive to manufacture."
+        },
+        {
+          "key": "C",
+          "text": "They can be repaired using ordinary tools."
+        },
+        {
+          "key": "D",
+          "text": "They work best during periods of heavy rain."
+        },
+        {
+          "key": "E",
+          "text": "They must be moved when the seasons change."
+        }
+      ],
       "wordLimit": null,
       "questions": [
         {
           "number": 20,
-          "text": "How is modern Portland cement produced?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "by mixing lime with volcanic ash"
-            },
-            {
-              "key": "B",
-              "text": "by heating limestone and clay"
-            },
-            {
-              "key": "C",
-              "text": "by adding quicklime to water"
-            },
-            {
-              "key": "D",
-              "text": "by grinding broken brick into powder"
-            }
-          ]
+          "text": "Which TWO features of fog collectors are mentioned in the passage?",
+          "answer": "A"
         },
         {
           "number": 21,
-          "text": "Before 2023, most researchers believed that the white lumps in Roman concrete",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "had been added deliberately."
-            },
-            {
-              "key": "B",
-              "text": "were the result of later repairs."
-            },
-            {
-              "key": "C",
-              "text": "showed that the concrete had been poorly made."
-            },
-            {
-              "key": "D",
-              "text": "were caused by contact with seawater."
-            }
-          ]
-        },
-        {
-          "number": 22,
-          "text": "In the laboratory tests, cracks in samples made without lime fragments",
-          "answer": "D",
-          "options": [
-            {
-              "key": "A",
-              "text": "closed within two weeks."
-            },
-            {
-              "key": "B",
-              "text": "closed more slowly."
-            },
-            {
-              "key": "C",
-              "text": "became wider."
-            },
-            {
-              "key": "D",
-              "text": "did not close."
-            }
-          ]
-        },
-        {
-          "number": 23,
-          "text": "According to paragraph F, one reason why modern concrete decays is that",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "it sets too slowly."
-            },
-            {
-              "key": "B",
-              "text": "the steel inside it rusts."
-            },
-            {
-              "key": "C",
-              "text": "it is weak under compression."
-            },
-            {
-              "key": "D",
-              "text": "it contains too little lime."
-            }
-          ]
+          "text": "Which TWO features of fog collectors are mentioned in the passage?",
+          "answer": "C"
         }
       ]
     },
     {
       "order": 3,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 22,
+      "endNumber": 23,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Farmers are able to grow more crops."
+        },
+        {
+          "key": "B",
+          "text": "Women and girls spend less time collecting water."
+        },
+        {
+          "key": "C",
+          "text": "Tourists have started to visit the area."
+        },
+        {
+          "key": "D",
+          "text": "Local people have learned to maintain the system."
+        },
+        {
+          "key": "E",
+          "text": "The villages sell their surplus water."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 22,
+          "text": "Which TWO benefits of the project in Morocco are mentioned in the passage?",
+          "answer": "B"
+        },
+        {
+          "number": 23,
+          "text": "Which TWO benefits of the project in Morocco are mentioned in the passage?",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "order": 4,
       "type": "SUMMARY_COMPLETION",
       "startNumber": 24,
       "endNumber": 26,
-      "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
       "options": null,
-      "wordLimit": 2,
+      "wordLimit": 1,
       "questions": [
         {
           "number": 24,
-          "text": "Roman builders mixed lime with a volcanic ash called ________.",
-          "answer": "pozzolana"
+          "text": "Fog harvesting is only possible where fog is frequent, the wind is steady and there are ________ high enough to catch the fog.",
+          "answer": "hills"
         },
         {
           "number": 25,
-          "text": "In Roman harbour walls, seawater reacts with the ash to grow rare ________.",
-          "answer": "minerals"
+          "text": "If the fog has passed over polluted areas, the water may need ________.",
+          "answer": "treatment"
         },
         {
           "number": 26,
-          "text": "Cement production causes about eight per cent of the world's ________ emissions.",
-          "answer": "carbon dioxide",
-          "acceptedAnswers": [
-            "carbon dioxide",
-            "CO2"
-          ]
+          "text": "Some experts believe the biggest obstacle is a lack of ________.",
+          "answer": "money"
         }
       ]
     }

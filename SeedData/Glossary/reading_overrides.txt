@@ -71,328 +71,596 @@ test01_passage3|recovered|toparlandı, iyileşti
 test01_passage3|room|oda
 test01_passage3|times|zamanlar
 test01_passage3|treated|ele aldı, tedavi etti
-test02_passage1|attraction|turistik çekicilik
-test02_passage1|band|şerit, kuşak
-test02_passage1|dimming|kısma (ışığı)
-test02_passage1|direct|yönlendirmek
-test02_passage1|drawn|çekilen
-test02_passage1|end|uç
-test02_passage1|even|eşit dağılan, düzgün; bile
-test02_passage1|far|uzak; çok
-test02_passage1|fitting|takma
-test02_passage1|harder|daha zor
-test02_passage1|lay|yumurtlamak
-test02_passage1|lives|yaşar
-test02_passage1|measures|önlemler
-test02_passage1|once|-dikten sonra
-test02_passage1|orange|turuncu
-test02_passage1|raise|yükseltmek (raise the alarm: alarm vermek)
-test02_passage1|right|hak (in its own right: başlı başına)
-test02_passage1|saved|tasarruf etti
-test02_passage1|shift|vardiya
-test02_passage1|since|çünkü; -den beri
-test02_passage2|building|inşa
-test02_passage2|crane|vinç
-test02_passage2|decline|gerileme
-test02_passage2|fit|yerleştirmek, sığdırmak
-test02_passage2|fixing|sabitleme, belirleme
-test02_passage2|halt|durdurmak
-test02_passage2|handle|ele almak, taşımak
-test02_passage2|hold|ambar (geminin)
-test02_passage2|individual|tek tek, ayrı
-test02_passage2|led|yol açtı
-test02_passage2|lost|kaybedilen
-test02_passage2|marked|işaret etti
-test02_passage2|meant|anlamına geldi
-test02_passage2|once|-dikten sonra
-test02_passage2|organised|düzenlenen
+test02_passage1|account|anlatım, kaynak
+test02_passage1|around|etrafında; yaklaşık
+test02_passage1|bar|bar
+test02_passage1|blocks|kalıplar, bloklar
+test02_passage1|building|inşa etmek
+test02_passage1|concerned|ile ilgiliydi
+test02_passage1|cool|serinletmek
+test02_passage1|demand|talep
+test02_passage1|employed|çalıştırdı
+test02_passage1|export|ihracat
+test02_passage1|exports|ihraç ürünleri
+test02_passage1|following|sonraki
+test02_passage1|fortunes|talih, servet
+test02_passage1|generation|nesil
+test02_passage1|half|yarı
+test02_passage1|height|zirve
+test02_passage1|hold|ambar (geminin)
+test02_passage1|house|ev, depo (ice house: buzhane)
+test02_passage1|left|ayrıldı
+test02_passage1|little|az
+test02_passage1|lost|kaybetti
+test02_passage1|lumps|parçalar, topaklar
+test02_passage1|marked|işaretledi
+test02_passage1|once|bir zamanlar
+test02_passage1|packed|sıkıştırılmış, paketlenmiş
+test02_passage1|paid|ödenen
+test02_passage1|rail|demiryolu
+test02_passage1|run|çalıştırmak, işletmek
+test02_passage1|scale|ölçek
+test02_passage1|sentence|ceza
+test02_passage1|set|koyuldu (set about)
+test02_passage1|shavings|talaş, yonga
+test02_passage1|since|çünkü
+test02_passage1|state|hal, durum
+test02_passage1|states|devletler
+test02_passage1|subscription|bağış, katkı
+test02_passage1|traded|ticaret yaptı
+test02_passage1|uniform|tek tip, eşit
+test02_passage1|used|kullanılan; alışkın (used to)
+test02_passage1|warm|ılık, sıcak
+test02_passage1|waste|atık
+test02_passage1|wood|odun, tahta
+test02_passage1|yet|yine de, oysa
+test02_passage2|access|erişim
+test02_passage2|acts|işlev görür
+test02_passage2|around|çevresinde; yaklaşık
+test02_passage2|ask|istemek
+test02_passage2|bank|banka
+test02_passage2|banks|bankalar
+test02_passage2|capable|yetenekli
+test02_passage2|care|özen
+test02_passage2|charge|ücret
+test02_passage2|civil|iç (civil war: iç savaş)
+test02_passage2|close|yakın
+test02_passage2|concrete|beton
+test02_passage2|copy|kopya
+test02_passage2|crop|ekin, ürün
+test02_passage2|cut|oyulmuş; kesmek
+test02_passage2|damage|hasar
+test02_passage2|deposit|emanet etmek, bırakmak
+test02_passage2|far|çok
+test02_passage2|field|tarla
+test02_passage2|fields|tarlalar
+test02_passage2|form|oluşturmak
+test02_passage2|free|ücretsiz
+test02_passage2|freezing|donma noktası
+test02_passage2|held|tutulan
+test02_passage2|housed|barındırılan
+test02_passage2|just|tam, en az o kadar
+test02_passage2|last|son
+test02_passage2|leads|uzanır, çıkar
+test02_passage2|line|hat
+test02_passage2|living|canlı
+test02_passage2|lost|kaybolmuş
+test02_passage2|material|materyal, malzeme
+test02_passage2|note|belirtmek
 test02_passage2|packed|paketlenmiş
-test02_passage2|rail|demiryolu
-test02_passage2|ran|oturdu (ran aground: karaya oturdu)
-test02_passage2|states|devletler
-test02_passage2|strikes|grevler
-test02_passage2|train|tren
-test02_passage2|unions|sendikalar
-test02_passage2|vessel|gemi
-test02_passage2|view|bakış (point of view: bakış açısı)
-test02_passage2|volume|hacim
-test02_passage2|yet|yine de, oysa
-test02_passage3|bear|katlanmak, dayanmak
-test02_passage3|body|bütün, birikim (body of research: araştırmalar)
-test02_passage3|complete|tamamlamak
-test02_passage3|content|memnun, halinden hoşnut
-test02_passage3|dull|sıkıcı
-test02_passage3|engaged|meşgul
-test02_passage3|far|çok
-test02_passage3|free|boş
-test02_passage3|interests|ilgi alanları
-test02_passage3|just|bir o kadar, tam
-test02_passage3|lead|yol açmak
-test02_passage3|leaves|bırakır
-test02_passage3|led|yürütülen, yönetilen
-test02_passage3|left|bırakılan
-test02_passage3|matter|mesele
-test02_passage3|organised|düzenlenmiş
-test02_passage3|paid|ödendi
-test02_passage3|passing|geçici
-test02_passage3|poor|kötü
-test02_passage3|since|o zamandan beri
-test02_passage3|spare|boş
-test02_passage3|state|durum
-test02_passage3|straight|doğrudan
-test02_passage3|times|kez
-test02_passage3|train|tren
-test02_passage3|works|işler, çalışır
-test02_passage3|yet|yine de, oysa
-test03_passage1|around|etrafında
-test03_passage1|banks|kıyılar
-test03_passage1|branches|dallar
-test03_passage1|cover|örtü, sığınak
-test03_passage1|drove|yönlendirdi, sağladı
-test03_passage1|fall|düşmek, yüklenmek
-test03_passage1|far|çok
-test03_passage1|fell|kesip devirmek
-test03_passage1|fields|tarlalar
-test03_passage1|free|serbest, özgür
-test03_passage1|individual|tek tek, bireysel
-test03_passage1|last|son
-test03_passage1|measures|önlemler
-test03_passage1|medicine|tıp
-test03_passage1|official|resmi
-test03_passage1|once|bir zamanlar
-test03_passage1|open|açmak
-test03_passage1|opposite|tersi
-test03_passage1|own|sahip olmak
-test03_passage1|provided|şartıyla
-test03_passage1|resort|çare (last resort: son çare)
-test03_passage1|rise|yükselme
+test02_passage2|parent|ana (bitki)
+test02_passage2|plant|bitki
+test02_passage2|planted|ekti
+test02_passage2|policy|poliçe (insurance policy: sigorta poliçesi)
+test02_passage2|prepared|hazırlanan
+test02_passage2|projects|çıkıntı yapar
+test02_passage2|provided|sağlanan
+test02_passage2|recovered|geri kazanılan
+test02_passage2|reproduce|yeniden üretmek, çoğaltmak
+test02_passage2|rise|yükselmek
+test02_passage2|run|işletilen
+test02_passage2|separate|ayrı
+test02_passage2|since|çünkü
+test02_passage2|start|başlangıç
+test02_passage2|vault|mahzen, depo
+test02_passage2|work|çalışma
+test02_passage2|works|işler, çalışır
+test02_passage3|answer|cevap
+test02_passage3|appearance|görünüş
+test02_passage3|argument|argüman, görüş
+test02_passage3|basis|temel
+test02_passage3|body|birikim (body of research)
+test02_passage3|competition|rekabet
+test02_passage3|complete|tamamlanmış; tamamlamak
+test02_passage3|content|içerik
+test02_passage3|device|cihaz
+test02_passage3|either|ya ... ya da; iki (either side: iki taraf)
+test02_passage3|form|yazmak, oluşturmak; biçim
+test02_passage3|forms|formlar
+test02_passage3|gain|kazanmak, elde etmek
+test02_passage3|harder|daha zor
+test02_passage3|joined|bitişik
+test02_passage3|judged|değerlendirilen
+test02_passage3|last|son
+test02_passage3|letter|harf
+test02_passage3|lies|yatar
+test02_passage3|line|çizgi, dizi (line of evidence: kanıt)
+test02_passage3|lost|kaybedilen
+test02_passage3|makes|kılar, yapar
+test02_passage3|matter|önemli olmak
+test02_passage3|note|not
+test02_passage3|once|bir zamanlar
+test02_passage3|order|sıra
+test02_passage3|pieces|parçalar, yazılar
+test02_passage3|record|kaydetmek
+test02_passage3|room|yer
+test02_passage3|saved|kazanılan (zaman)
+test02_passage3|separate|ayrı
+test02_passage3|states|devletler
+test02_passage3|study|çalışma, araştırma
+test02_passage3|style|biçim, tarz
+test02_passage3|taken|alınan; girilen (sınav)
+test02_passage3|tapped|dokunarak yazılan
+test02_passage3|treat|ele almak
+test02_passage3|type|klavyede yazmak
+test02_passage3|versions|biçimler, sürümler
+test02_passage3|way|yol, şekil
+test02_passage3|well|epey (well before: çok önce); iyi
+test02_passage3|work|çalışma; iş
+test03_passage1|arms|kollar
+test03_passage1|building|bina; inşa etme
+test03_passage1|buried|gömülen
+test03_passage1|call|çağırmak (call for help)
+test03_passage1|car|kabin (asansör)
+test03_passage1|cars|kabinler
+test03_passage1|credited|... yaptığını söyledi
+test03_passage1|decisive|belirleyici
+test03_passage1|department|bölüm (department store: büyük mağaza)
+test03_passage1|domestic|ev içi (domestic servant: hizmetçi)
+test03_passage1|driven|çalıştırılan
+test03_passage1|employed|kullanılan
+test03_passage1|fair|fuar
+test03_passage1|fixed|sabitlenmiş
+test03_passage1|floor|kat; zemin
+test03_passage1|floors|katlar
+test03_passage1|following|sonraki
+test03_passage1|found|bulunan
+test03_passage1|group|gruplamak
+test03_passage1|held|tutulan
+test03_passage1|led|yönlendirdi, sevk etti
+test03_passage1|left|bıraktı
+test03_passage1|level|aynı hizada
+test03_passage1|lift|asansör
+test03_passage1|lifts|asansörler
+test03_passage1|made|kıldı
+test03_passage1|matter|mesele
+test03_passage1|minute|dakika
+test03_passage1|move|hareket etmek
+test03_passage1|need|gerekmek
+test03_passage1|off|çıkararak (take off)
+test03_passage1|open|açık
+test03_passage1|operator|görevli, operatör
+test03_passage1|operators|görevliler, operatörler
+test03_passage1|ordered|emretti
+test03_passage1|orders|siparişler
+test03_passage1|pressed|bastı
+test03_passage1|pressure|basınç
+test03_passage1|raised|kaldırılan, yükseltilen
+test03_passage1|rise|yükselmek
 test03_passage1|scale|ölçek
-test03_passage1|set|serbest bırakılan (set free)
-test03_passage1|settle|çökmek, dibe inmek
-test03_passage1|share|paylaşmak
-test03_passage1|term|dönem (long term: uzun vade)
-test03_passage1|thought|düşünülüyor
-test03_passage1|too|de, da
-test03_passage1|trap|tutmak, hapsetmek
-test03_passage1|trial|deneme, araştırma
-test03_passage1|work|işlemek (toprağı)
-test03_passage2|ask|sormak
-test03_passage2|bulk|hacim, ana kütle
-test03_passage2|close|kapanmak
-test03_passage2|concrete|beton
-test03_passage2|form|oluşturmak; biçim
-test03_passage2|forms|oluşur
-test03_passage2|grow|oluşmak, büyümek
-test03_passage2|last|dayanmak, sürmek
-test03_passage2|left|bıraktı
-test03_passage2|lime|kireç
-test03_passage2|mean|anlamına gelmek
-test03_passage2|meet|karşılamak (şartları)
-test03_passage2|named|adı verilen
+test03_passage1|shaft|asansör boşluğu
+test03_passage1|space|yer
+test03_passage1|spring|yay
+test03_passage1|state|eyalet
+test03_passage1|stops|duruşlar
+test03_passage1|store|mağaza
+test03_passage1|story|öykü
+test03_passage1|strike|grev
+test03_passage1|top|üst
+test03_passage1|trapped|mahsur kalan
+test03_passage1|turned|döndürülen
+test03_passage1|used|kullanılan
+test03_passage1|valued|değerlendirilen
+test03_passage1|views|manzaralar
+test03_passage1|working|çalışan
+test03_passage2|back|sırt
+test03_passage2|carried|taşınan
+test03_passage2|catch|yakalamak
+test03_passage2|charge|ücret
+test03_passage2|cling|tutunmak
+test03_passage2|condense|yoğunlaşmak
+test03_passage2|condition|durum
+test03_passage2|crest|tepe, sırt
+test03_passage2|drops|damlalar
+test03_passage2|facing|dönük
+test03_passage2|fetched|getiren, taşıyan
+test03_passage2|few|birkaç; az
+test03_passage2|fine|ince
+test03_passage2|flows|akar
+test03_passage2|gathered|birikti
+test03_passage2|generation|nesil
+test03_passage2|grow|yetiştirmek
+test03_passage2|gutter|oluk
+test03_passage2|intercept|kesmek, yakalamak
+test03_passage2|last|son
+test03_passage2|leaves|yapraklar
+test03_passage2|living|yaşayan
+test03_passage2|maintained|bakımı yapılan
+test03_passage2|model|model, örnek
+test03_passage2|modelled|örnek alınan
+test03_passage2|mount|dağ (Mount)
+test03_passage2|need|ihtiyaç
+test03_passage2|net|ağ
 test03_passage2|once|bir zamanlar
-test03_passage2|poor|kötü
-test03_passage2|practice|uygulama, yöntem
-test03_passage2|scale|ölçek
-test03_passage2|set|sertleşmek, donmak
-test03_passage2|sets|sertleşir
-test03_passage2|since|o zamandan beri; çünkü
-test03_passage2|span|aşmak, uzanmak
-test03_passage2|unreinforced|donatısız, güçlendirilmemiş
-test03_passage3|apply|uygulamak
-test03_passage3|association|ilişki
-test03_passage3|attempt|deneme
-test03_passage3|correct|düzeltmek
-test03_passage3|drawing|çizme
-test03_passage3|drawn|çizdi
-test03_passage3|drew|çizdi
+test03_passage2|paid|ödenen
+test03_passage2|piped|borularla taşınan
+test03_passage2|pointed|gösterdi (yolu)
+test03_passage2|posts|direkler
+test03_passage2|practice|uygulama
+test03_passage2|prepared|hazır, istekli
+test03_passage2|ranges|sıralar (mountain ranges: sıradağlar)
+test03_passage2|rest|geri kalan
+test03_passage2|right|dik (right angle: dik açı)
+test03_passage2|roll|yuvarlanmak
+test03_passage2|run|akmak; yürütmek
+test03_passage2|runs|yürütür
+test03_passage2|saving|kurtarma, tasarruf ettirme
+test03_passage2|scheme|proje
+test03_passage2|shade|gölgelemek
+test03_passage2|sheet|tabaka, örtü
+test03_passage2|since|çünkü
+test03_passage2|square|kare
+test03_passage2|standing|durma
+test03_passage2|strike|çarpmak
+test03_passage2|supply|kaynak, şebeke
+test03_passage2|times|kat; kez
+test03_passage2|trained|eğitilen
+test03_passage2|treatment|arıtma
+test03_passage2|value|değer; değer vermek
+test03_passage2|way|yol
+test03_passage2|work|çalışmak, işe yaramak
+test03_passage2|works|çalışır, işe yarar
+test03_passage3|absence|yokluk
+test03_passage3|aim|amaç
+test03_passage3|answer|cevap
+test03_passage3|argument|gerekçe, sav
+test03_passage3|badges|yaka kartları
+test03_passage3|booths|kabinler
+test03_passage3|building|bina
+test03_passage3|calls|aramalar
+test03_passage3|case|durum
+test03_passage3|certain|emin
+test03_passage3|change|değiştirmek
+test03_passage3|clerks|memurlar
+test03_passage3|course|kurs (of course: elbette)
+test03_passage3|deal|miktar (a great deal: çok); uğraşmak
+test03_passage3|either|iki ... da
+test03_passage3|entitled|hakkı olan
+test03_passage3|experienced|deneyimli
 test03_passage3|far|çok
-test03_passage3|finding|bulan
-test03_passage3|following|-in ardından
-test03_passage3|forming|oluşturma, yazma
-test03_passage3|key|temel, en önemli
-test03_passage3|letter|harf
-test03_passage3|lost|kaybedilmiş
-test03_passage3|matter|önemli olmak
-test03_passage3|pointed|işaret edildi
+test03_passage3|fitting|sığdırma
+test03_passage3|fixed|sabit
+test03_passage3|floor|zemin (factory floor: üretim alanı)
+test03_passage3|flow|akış
+test03_passage3|form|biçim
+test03_passage3|free|boş
+test03_passage3|grounds|gerekçeler
+test03_passage3|harder|daha zor
+test03_passage3|heart|öz, kalp
+test03_passage3|identical|tıpatıp aynı
+test03_passage3|individual|bireysel
+test03_passage3|landscape|manzara (office landscape: ofis peyzajı)
+test03_passage3|layout|yerleşim düzeni
+test03_passage3|like|istemek
+test03_passage3|little|biraz; az
+test03_passage3|managed|yönetilen
+test03_passage3|matter|mesele; önemli olmak
+test03_passage3|missed|gözden kaçırdı
+test03_passage3|move|taşınma
+test03_passage3|need|ihtiyaç
+test03_passage3|observed|gözlemlenen
+test03_passage3|office|ofis
+test03_passage3|once|bir zamanlar
+test03_passage3|open|açık
+test03_passage3|opposite|tersi
+test03_passage3|order|sıra
+test03_passage3|packed|sıkıştırılmış
+test03_passage3|person|kişi (in person: yüz yüze)
+test03_passage3|plan|plan (open plan: açık ofis düzeni)
+test03_passage3|promise|umut, potansiyel
 test03_passage3|record|kaydetmek
-test03_passage3|secure|sağlam, güvenli
-test03_passage3|set|dizi, takım
-test03_passage3|share|paylaşmak, ortak taşımak
-test03_passage3|since|o zamandan beri
-test03_passage3|states|eyaletler
-test03_passage3|struggle|zorlanmak
-test03_passage3|too|de, da; çok
-test03_passage3|treated|davranan, bakan
-test03_passage3|type|klavyede yazmak
-test03_passage3|well|pekâlâ (may well: büyük ihtimalle); iyi
-test03_passage3|yet|yine de; henüz
-test04_passage1|act|yasa
-test04_passage1|breaks|kırılır
-test04_passage1|case|kılıf, dış kısım
-test04_passage1|cast|dökülmek (kalıba)
-test04_passage1|deposit|yatak (maden yatağı)
-test04_passage1|deposits|yataklar (maden)
-test04_passage1|draw|çizmek
-test04_passage1|end|son; uç
+test03_passage3|reduced|indirgendi; azalttı
+test03_passage3|report|rapor
+test03_passage3|return|dönmek
+test03_passage3|save|tasarruf etmek
+test03_passage3|savings|tasarruflar
+test03_passage3|say|söz hakkı; söylemek
+test03_passage3|scene|manzara, görüntü
+test03_passage3|school|okul, fakülte
+test03_passage3|screens|paravanlar
+test03_passage3|sense|anlam; duygu
+test03_passage3|share|paylaşmak
+test03_passage3|since|çünkü
+test03_passage3|space|alan, yer
+test03_passage3|spoke|konuştu
+test03_passage3|spread|yayıldı
+test03_passage3|stated|belirtilen
+test03_passage3|suits|uyar
+test03_passage3|table|masa
+test03_passage3|vision|vizyon, görüş
+test03_passage3|wish|istemek
+test03_passage3|withdraw|içine çekilmek
+test03_passage3|work|iş; çalışmak
+test03_passage3|working|çalışma
+test04_passage1|accounts|oluşturur
+test04_passage1|bark|ağaç kabuğu
+test04_passage1|boards|levhalar
+test04_passage1|caps|kapaklar
+test04_passage1|care|özen
+test04_passage1|cleared|ağaçları kesilip açılan
+test04_passage1|collapse|çökmek
+test04_passage1|course|süre, seyir
+test04_passage1|cut|kesik; kesmek
+test04_passage1|cuts|kesikler
+test04_passage1|fell|kesip devirmek
+test04_passage1|form|oluşmak
+test04_passage1|ground|öğütülen; zemin
 test04_passage1|hard|sert
-test04_passage1|harder|daha sert
-test04_passage1|individual|tek tek, ayrı
-test04_passage1|interest|ilgi
-test04_passage1|lead|kurşun
-test04_passage1|leaves|bırakır
-test04_passage1|letters|harfler; mektuplar
-test04_passage1|line|kaplamak (içini); çizgi
-test04_passage1|mark|iz, işaret
-test04_passage1|marking|işaretleme
-test04_passage1|meant|anlamına geldi
-test04_passage1|measures|önlemler
-test04_passage1|mine|maden
-test04_passage1|moulds|kalıplar
-test04_passage1|occurred|bulunuyordu
-test04_passage1|pockets|cepler (toprak altındaki boşluklar)
-test04_passage1|royalty|kraliyet
-test04_passage1|seams|damarlar (maden)
-test04_passage1|since|çünkü
-test04_passage1|space|uzay
-test04_passage1|states|devletler
-test04_passage1|thought|düşünce
-test04_passage1|times|zamanlar
-test04_passage1|top|üst
-test04_passage1|wood|tahta
-test04_passage1|worked|işletilen, çalıştırılan
-test04_passage1|yet|yine de
-test04_passage2|adopted|benimsedi
-test04_passage2|around|yaklaşık, civarında
-test04_passage2|bodies|vücutlar
-test04_passage2|body|vücut
-test04_passage2|class|ders, sınıf
-test04_passage2|correct|doğru
-test04_passage2|drive|araba sürmek
-test04_passage2|engaged|ilgili, derse katılan
-test04_passage2|fall|dalmak (fall asleep: uykuya dalmak)
-test04_passage2|function|işlev görmek
-test04_passage2|get|kalkmak (get up)
-test04_passage2|got|aldı
-test04_passage2|jet|jet (jet lag: saat farkı yorgunluğu)
+test04_passage1|last|sürmek; son
+test04_passage1|left|bırakılan
+test04_passage1|light|hafif
+test04_passage1|living|canlı
+test04_passage1|lost|kaybetti
+test04_passage1|off|ayırarak, çıkararak
+test04_passage1|official|resmi
+test04_passage1|once|-dikten sonra
+test04_passage1|paid|ücret alan
+test04_passage1|recover|geri kazanmak
+test04_passage1|return|dönmek
+test04_passage1|spring|ilkbahar
+test04_passage1|stem|kaynaklanmak (stem from)
+test04_passage1|strip|soymak
+test04_passage1|study|incelemek
+test04_passage1|taint|bozulma, koku (cork taint: mantar kokusu)
+test04_passage1|term|terim
+test04_passage1|trapped|hapsolmuş
+test04_passage2|access|erişim
+test04_passage2|aim|amaç
+test04_passage2|banks|bankalar
+test04_passage2|breach|ihlal
+test04_passage2|call|çağrı (call centre: çağrı merkezi)
+test04_passage2|calls|aramalar
+test04_passage2|counters|gişeler, kasalar
+test04_passage2|display|göstermek
+test04_passage2|exchange|santral (telephone exchange)
+test04_passage2|far|çok
+test04_passage2|field|alan
+test04_passage2|floor|zemin, kat
+test04_passage2|hired|işe aldı
+test04_passage2|idle|boş, kullanılmadan
+test04_passage2|last|sürmek
+test04_passage2|leaves|ayrılır
+test04_passage2|left|bırakılan
+test04_passage2|lifts|asansörler
+test04_passage2|line|sıra, kuyruk
+test04_passage2|lines|hatlar; sıralar
+test04_passage2|lives|hayatlar
 test04_passage2|lost|kaybedilen
-test04_passage2|low|düşük
-test04_passage2|move|hareket etmek, ilerlemek
-test04_passage2|pressure|baskı
-test04_passage2|proved|kanıtlandı
-test04_passage2|since|çünkü
-test04_passage2|state|eyalet
-test04_passage2|still|daha da; hâlâ
-test04_passage2|subject|ders, konu
-test04_passage2|times|saatler, zamanlar
-test04_passage2|waking|uyanma
-test04_passage2|yet|henüz
-test04_passage3|approach|yaklaşmak
-test04_passage3|body|vücut
-test04_passage3|case|vaka, durum
-test04_passage3|commission|komisyon, kurul
-test04_passage3|concluding|sonucuna varma
-test04_passage3|correct|doğru
-test04_passage3|dismissed|reddedildi, önemsenmedi
-test04_passage3|far|çok
-test04_passage3|guide|yönlendirmek
-test04_passage3|judge|karar vermek, değerlendirmek
-test04_passage3|lie|yatmak, bulunmak
-test04_passage3|once|bir zamanlar
+test04_passage2|measures|önlemler
+test04_passage2|memory|anı, hatıra
+test04_passage2|minute|dakika
+test04_passage2|order|sıra
+test04_passage2|post|posta
+test04_passage2|return|dönmek
+test04_passage2|sense|duygu
+test04_passage2|separate|ayrı
+test04_passage2|slot|dilim (time slot: zaman dilimi)
+test04_passage2|space|yer, alan
+test04_passage2|stand|durmak
+test04_passage2|standing|ayakta durma
+test04_passage2|states|devletler
+test04_passage2|still|hareketsiz
+test04_passage2|table|masa
+test04_passage2|terms|ifadeler
+test04_passage2|times|süreler, zamanlar
+test04_passage2|train|tren
+test04_passage2|upset|üzgün, kızgın
+test04_passage2|yet|yine de, oysa
+test04_passage3|address|ele almak
+test04_passage3|ask|sormak
+test04_passage3|body|birikim (body of research)
+test04_passage3|building|kurma, oluşturma
+test04_passage3|capacity|kapasite, yetenek
+test04_passage3|control|kontrol etmek
+test04_passage3|cost|bedel, maliyet
+test04_passage3|decline|gerileme
+test04_passage3|directions|yol tarifi, yönler
+test04_passage3|draw|çizmek
+test04_passage3|drew|çekti; çizdi
+test04_passage3|fade|kaybolmak, azalmak
+test04_passage3|finding|bulma (finding one's way: yolunu bulma); bulgu
+test04_passage3|fixed|sabit
+test04_passage3|following|izleme, uyma
+test04_passage3|grounds|alanlar (hunting grounds: av alanları)
+test04_passage3|guide|rehber
+test04_passage3|left|sola
+test04_passage3|matter|madde; mesele
+test04_passage3|measure|ölçmek
+test04_passage3|memory|hafıza
+test04_passage3|note|belirtmek
+test04_passage3|opposite|ters, zıt
 test04_passage3|order|sıra
-test04_passage3|ordered|sıraladı
-test04_passage3|present|mevcut, var olan
-test04_passage3|sense|duygu, algı
-test04_passage3|separate|ayrı
-test04_passage3|subject|denek
-test04_passage3|way|yol, şekil
-test04_passage3|work|iş
-test05_passage1|act|harekete geçmek
-test05_passage1|block|engellemek
-test05_passage1|cases|vakalar
-test05_passage1|charge|sorumluluk (in charge: sorumlu)
-test05_passage1|declined|azaldı
-test05_passage1|drains|kanallar, ızgaralar
-test05_passage1|employing|çalıştıran
-test05_passage1|ever|hiç, yalnızca
-test05_passage1|fed|beslendi; akıyordu
-test05_passage1|following|sonraki
-test05_passage1|handle|kol
-test05_passage1|last|dayanmak, sürmek
-test05_passage1|matters|durum, işler
-test05_passage1|official|resmi
-test05_passage1|once|bir kez
-test05_passage1|open|açık
-test05_passage1|passed|çıkardı (yasa)
-test05_passage1|provided|sağladı
-test05_passage1|raised|yükseltti
-test05_passage1|ran|uzanıyordu
-test05_passage1|running|uzanan, giden
+test04_passage3|pointed|belirtti (pointed out)
+test04_passage3|poor|zayıf, kötü
+test04_passage3|prove|kanıtlamak
+test04_passage3|right|sağa
+test04_passage3|sense|duyu (sense of direction: yön duygusu)
+test04_passage3|setting|çıkma (setting off: yola çıkma)
+test04_passage3|since|çünkü
+test04_passage3|study|çalışma, araştırma
+test04_passage3|terms|açı (in terms of: açısından)
+test04_passage3|turn|dönüş
+test05_passage1|acts|yasalar
+test05_passage1|alarm|endişe, telaş
+test05_passage1|bows|pruvalar (geminin ön ucu)
+test05_passage1|cape|burun
+test05_passage1|channel|kanal, boğaz
+test05_passage1|character|karakter, özellik
+test05_passage1|clip|kırpmak, kısaltmak
+test05_passage1|close|yakın
+test05_passage1|competition|rekabet
+test05_passage1|composite|karma
+test05_passage1|contest|yarış
+test05_passage1|coverage|haber yapılması
+test05_passage1|crews|mürettebat
+test05_passage1|crossing|geçme
+test05_passage1|cut|yarmak, kesmek
+test05_passage1|decline|gerileme
+test05_passage1|dock|havuz, rıhtım
+test05_passage1|ever|şimdiye kadar
+test05_passage1|frame|iskelet
+test05_passage1|hold|ambar (geminin)
+test05_passage1|home|eve, yurda
+test05_passage1|hope|umut
+test05_passage1|hull|gövde (geminin)
+test05_passage1|interest|ilgi
+test05_passage1|just|tam
+test05_passage1|last|son
+test05_passage1|launched|denize indirildi
+test05_passage1|leading|öndeki
+test05_passage1|left|ayrıldı
+test05_passage1|loaded|yüklendi; yüklü
+test05_passage1|lost|kaybetti
+test05_passage1|made|yaptı
+test05_passage1|off|-den kısaltarak; kapalı
+test05_passage1|passage|yolculuk, geçiş; metin
+test05_passage1|planks|tahtalar, kalaslar
+test05_passage1|premium|prim, ek ödül
+test05_passage1|race|yarış
+test05_passage1|reality|gerçek
+test05_passage1|records|rekorlar
+test05_passage1|rest|dinlenmek
+test05_passage1|room|yer, alan
+test05_passage1|rounding|etrafından dolaşma
+test05_passage1|sailed|yelkenle geçti
+test05_passage1|season|sezon
+test05_passage1|setting|çıkma (setting out: yola çıkma)
+test05_passage1|share|paylaşmak
+test05_passage1|since|o zamandan beri
 test05_passage1|space|yer, alan
-test05_passage1|spell|dönem, süre
-test05_passage1|stand|durmak, bulunmak
-test05_passage1|treatment|arıtma
-test05_passage1|waste|atık
-test05_passage1|works|işler, tesis
-test05_passage2|act|harekete geçmek
-test05_passage2|ask|istemek
+test05_passage1|spring|ilkbahar
+test05_passage1|states|devletler
+test05_passage1|thought|düşünülüyor
+test05_passage1|through|içinden, yararak
+test05_passage1|towed|çekilen
+test05_passage1|trades|ticaret kolları
+test05_passage1|vessel|gemi
+test05_passage1|wood|tahta
+test05_passage1|work|çalışma
+test05_passage2|access|erişim
+test05_passage2|address|ele almak
+test05_passage2|around|çevresinde
+test05_passage2|atmosphere|ortam, hava
+test05_passage2|base|taban
+test05_passage2|block|engellemek
+test05_passage2|body|birikim (body of research)
+test05_passage2|building|bina
+test05_passage2|care|bakım
+test05_passage2|claims|iddialar
+test05_passage2|complete|tam, bitmiş
+test05_passage2|conditioning|şartlandırma (air conditioning: klima)
+test05_passage2|contact|temas
+test05_passage2|cool|serinletmek
+test05_passage2|cover|kaplamak
+test05_passage2|face|bakmak, dönük olmak
+test05_passage2|faces|yüzeyler
+test05_passage2|fall|düşmek
 test05_passage2|far|çok
-test05_passage2|fear|korkmak, endişelenmek
-test05_passage2|hosts|barındırır
-test05_passage2|interests|ilgi alanları
-test05_passage2|join|katılmak
-test05_passage2|led|yol açtı
-test05_passage2|measure|ölçmek
+test05_passage2|fear|endişelenmek, korkmak
+test05_passage2|fixed|sabitlenmiş
+test05_passage2|form|biçim
+test05_passage2|grow|büyümek
+test05_passage2|growing|büyüme, yetiştirme
+test05_passage2|held|tutulan
+test05_passage2|just|tam
+test05_passage2|layer|tabaka
+test05_passage2|lead|yol açmak
+test05_passage2|leaves|yapraklar
+test05_passage2|living|canlı, yaşayan
+test05_passage2|lost|kaybedilen, ölen
+test05_passage2|made|yapılmış, oluşan
 test05_passage2|measures|önlemler
-test05_passage2|note|belirtmek
-test05_passage2|official|resmi
-test05_passage2|old|eski
-test05_passage2|opposite|tersi
-test05_passage2|paid|ücretli
+test05_passage2|medium|ortam (growing medium: yetiştirme ortamı)
+test05_passage2|modest|küçük, sınırlı
+test05_passage2|office|ofis
+test05_passage2|patches|küçük alanlar, parçalar
 test05_passage2|plant|bitki
-test05_passage2|post|posta
-test05_passage2|present|orada olan, hazır
-test05_passage2|ranges|yaşam alanları
-test05_passage2|sets|kümeler
-test05_passage2|shoot|vurmak, avlamak
-test05_passage2|since|o zamandan beri; çünkü
-test05_passage2|spare|boş
-test05_passage2|spot|fark etmek
-test05_passage2|subject|konu
-test05_passage2|subjects|konular
-test05_passage2|suits|uyar
-test05_passage2|track|takip etmek
-test05_passage2|weight|ağırlık, önem
-test05_passage3|address|ele almak
-test05_passage3|advance|önceden (in advance)
-test05_passage3|appear|çıkmak, yayımlanmak; görünmek
-test05_passage3|attribute|bağlamak, atfetmek
-test05_passage3|clear|net
-test05_passage3|close|yakın
-test05_passage3|content|memnun
-test05_passage3|display|sergi, stant
-test05_passage3|displays|sergiler, stantlar
-test05_passage3|face|karşı karşıya kalmak
-test05_passage3|field|alan
-test05_passage3|filter|filtrelemek
-test05_passage3|interest|ilgi
-test05_passage3|jam|reçel
-test05_passage3|led|yol açtı
-test05_passage3|like|beğenmek; gibi
-test05_passage3|lives|hayatlar
-test05_passage3|mark|Mark (isim)
-test05_passage3|matter|önemli olmak
-test05_passage3|once|-dikten sonra
-test05_passage3|organised|düzenlenmiş
-test05_passage3|present|orada bulunan
-test05_passage3|pressure|baskı
-test05_passage3|proved|çıktı (proved less: daha az olduğu görüldü)
-test05_passage3|raised|yükseltti
-test05_passage3|rise|artmak
-test05_passage3|scheme|plan, program
-test05_passage3|sound|sağlam, mantıklı
-test05_passage3|stand|stant, tezgâh
-test05_passage3|stands|stantlar
-test05_passage3|times|zamanlar
+test05_passage2|planted|ekili
+test05_passage2|report|bildirmek
+test05_passage2|shades|gölgeler, gölge yapar
+test05_passage2|sight|görüntü
+test05_passage2|spell|dönem, süre
+test05_passage2|square|kare
+test05_passage2|supply|su kaynağı, sağlama
+test05_passage2|term|terim
+test05_passage2|times|kat; kez
+test05_passage2|trained|sardırılan, yönlendirilen
+test05_passage2|trap|tutmak, hapsetmek
+test05_passage2|treat|ele almak, görmek
+test05_passage2|turn|sıra (in turn: buna bağlı olarak)
+test05_passage2|view|manzara
+test05_passage2|volume|hacim, miktar
+test05_passage2|way|yol, şekil
+test05_passage3|alternate|dönüşümlü yapmak, geçiş yapmak
+test05_passage3|answer|cevaplamak
+test05_passage3|ask|istemek
+test05_passage3|association|ilişki
+test05_passage3|call|adlandırmak
+test05_passage3|capacity|kapasite, yetenek
+test05_passage3|care|önemsemek
+test05_passage3|case|gerekçe, savunu
+test05_passage3|causes|neden olur
+test05_passage3|characteristic|kendine özgü, tipik
+test05_passage3|claims|iddialar
+test05_passage3|complete|tamamlamak
+test05_passage3|complex|karmaşık
+test05_passage3|conversation|konuşma
+test05_passage3|course|süre, seyir
+test05_passage3|decline|gerileme
+test05_passage3|demand|gerektirmek
+test05_passage3|experienced|deneyimli
+test05_passage3|fairly|oldukça
+test05_passage3|fractions|küçük kısımlar
+test05_passage3|gear|vites
+test05_passage3|heavy|yoğun
+test05_passage3|juggling|aynı anda yürütme
+test05_passage3|led|yönetilen
+test05_passage3|lies|yatar
+test05_passage3|lost|kaybetti; kaybedilen
+test05_passage3|made|yapılan
+test05_passage3|matter|mesele, konu; önemli olmak
+test05_passage3|mean|anlamına gelmek
+test05_passage3|memory|hafıza
+test05_passage3|miss|kaçırmak
+test05_passage3|off|kapalı
+test05_passage3|once|bir kez (at once: aynı anda)
+test05_passage3|paints|çizer (resim)
+test05_passage3|point|nokta, fikir
+test05_passage3|practice|alıştırma, pratik
+test05_passage3|proved|kanıtlandı
+test05_passage3|rate|değerlendirmek
+test05_passage3|running|koşma
+test05_passage3|second|saniye
+test05_passage3|sense|his, duygu
+test05_passage3|set|ayırmak (set aside)
+test05_passage3|subject|konu
+test05_passage3|switch|geçiş; geçmek
+test05_passage3|switched|kapatılan; geçti
+test05_passage3|switches|geçer
+test05_passage3|too|de, da
+test05_passage3|way|yol, şekil
+test05_passage3|wish|dilemek, istemek
+test05_passage3|working|çalışma
 test05_passage3|yet|yine de, oysa
 test06_passage1|around|etrafında; yaklaşık
 test06_passage1|beam|ışık huzmesi
@@ -610,114 +878,83 @@ test07_passage3|thought|düşünce
 test07_passage3|treated|ele alınan
 test07_passage3|turned|döndürülen
 test07_passage3|work|çalışma
-test08_passage1|accounts|oluşturur
-test08_passage1|bark|ağaç kabuğu
-test08_passage1|boards|levhalar
-test08_passage1|caps|kapaklar
-test08_passage1|care|özen
-test08_passage1|cleared|ağaçları kesilip açılan
-test08_passage1|collapse|çökmek
-test08_passage1|course|süre, seyir
-test08_passage1|cut|kesik; kesmek
-test08_passage1|cuts|kesikler
-test08_passage1|fell|kesip devirmek
-test08_passage1|form|oluşmak
-test08_passage1|ground|öğütülen; zemin
-test08_passage1|hard|sert
-test08_passage1|last|sürmek; son
-test08_passage1|left|bırakılan
-test08_passage1|light|hafif
-test08_passage1|living|canlı
-test08_passage1|lost|kaybetti
-test08_passage1|off|ayırarak, çıkararak
-test08_passage1|official|resmi
-test08_passage1|once|-dikten sonra
-test08_passage1|paid|ücret alan
-test08_passage1|recover|geri kazanmak
-test08_passage1|return|dönmek
-test08_passage1|spring|ilkbahar
-test08_passage1|stem|kaynaklanmak (stem from)
-test08_passage1|strip|soymak
-test08_passage1|study|incelemek
-test08_passage1|taint|bozulma, koku (cork taint: mantar kokusu)
-test08_passage1|term|terim
-test08_passage1|trapped|hapsolmuş
-test08_passage2|access|erişim
-test08_passage2|aim|amaç
-test08_passage2|banks|bankalar
-test08_passage2|breach|ihlal
-test08_passage2|call|çağrı (call centre: çağrı merkezi)
-test08_passage2|calls|aramalar
-test08_passage2|counters|gişeler, kasalar
-test08_passage2|display|göstermek
-test08_passage2|exchange|santral (telephone exchange)
-test08_passage2|far|çok
-test08_passage2|field|alan
-test08_passage2|floor|zemin, kat
-test08_passage2|hired|işe aldı
-test08_passage2|idle|boş, kullanılmadan
-test08_passage2|last|sürmek
-test08_passage2|leaves|ayrılır
-test08_passage2|left|bırakılan
-test08_passage2|lifts|asansörler
-test08_passage2|line|sıra, kuyruk
-test08_passage2|lines|hatlar; sıralar
-test08_passage2|lives|hayatlar
-test08_passage2|lost|kaybedilen
-test08_passage2|measures|önlemler
-test08_passage2|memory|anı, hatıra
-test08_passage2|minute|dakika
-test08_passage2|order|sıra
-test08_passage2|post|posta
-test08_passage2|return|dönmek
-test08_passage2|sense|duygu
-test08_passage2|separate|ayrı
-test08_passage2|slot|dilim (time slot: zaman dilimi)
-test08_passage2|space|yer, alan
-test08_passage2|stand|durmak
-test08_passage2|standing|ayakta durma
-test08_passage2|states|devletler
-test08_passage2|still|hareketsiz
-test08_passage2|table|masa
-test08_passage2|terms|ifadeler
-test08_passage2|times|süreler, zamanlar
-test08_passage2|train|tren
-test08_passage2|upset|üzgün, kızgın
-test08_passage2|yet|yine de, oysa
-test08_passage3|address|ele almak
-test08_passage3|ask|sormak
-test08_passage3|body|birikim (body of research)
-test08_passage3|building|kurma, oluşturma
-test08_passage3|capacity|kapasite, yetenek
-test08_passage3|control|kontrol etmek
-test08_passage3|cost|bedel, maliyet
-test08_passage3|decline|gerileme
-test08_passage3|directions|yol tarifi, yönler
-test08_passage3|draw|çizmek
-test08_passage3|drew|çekti; çizdi
-test08_passage3|fade|kaybolmak, azalmak
-test08_passage3|finding|bulma (finding one's way: yolunu bulma); bulgu
-test08_passage3|fixed|sabit
-test08_passage3|following|izleme, uyma
-test08_passage3|grounds|alanlar (hunting grounds: av alanları)
-test08_passage3|guide|rehber
-test08_passage3|left|sola
-test08_passage3|matter|madde; mesele
-test08_passage3|measure|ölçmek
-test08_passage3|memory|hafıza
-test08_passage3|note|belirtmek
-test08_passage3|opposite|ters, zıt
-test08_passage3|order|sıra
-test08_passage3|pointed|belirtti (pointed out)
-test08_passage3|poor|zayıf, kötü
-test08_passage3|prove|kanıtlamak
-test08_passage3|right|sağa
-test08_passage3|sense|duyu (sense of direction: yön duygusu)
-test08_passage3|setting|çıkma (setting off: yola çıkma)
-test08_passage3|since|çünkü
-test08_passage3|study|çalışma, araştırma
-test08_passage3|terms|açı (in terms of: açısından)
-test08_passage3|turn|dönüş
+test08_passage1|age|çağ
+test08_passage1|balance|denge çarkı
+test08_passage1|bearings|yataklar (makine)
+test08_passage1|board|gemi (on board: gemide)
+test08_passage1|champion|savunucu
+test08_passage1|charts|deniz haritaları
+test08_passage1|condition|durum
+test08_passage1|cook|Cook (özel isim, kaptan)
+test08_passage1|copy|kopya
+test08_passage1|deep|derin
+test08_passage1|draw|çizmek
+test08_passage1|fault|hata, kusur
+test08_passage1|fix|belirlemek
+test08_passage1|home|memleket, ana (home port: ana liman)
+test08_passage1|land|kara
+test08_passage1|lost|geri kaldı (saat); kaybetti
+test08_passage1|matter|mesele
+test08_passage1|occupied|kapladı
+test08_passage1|officers|subaylar
+test08_passage1|pieces|parçalar
+test08_passage1|position|konum
+test08_passage1|ran|çalıştı
+test08_passage1|running|çalışan
+test08_passage1|scale|ölçek
+test08_passage1|struck|çarptı
+test08_passage1|supposed|sandı
+test08_passage1|trial|deneme
+test08_passage1|turns|döner
+test08_passage1|watches|saatler
+test08_passage1|watch|cep saati
+test08_passage1|wood|ahşap
+test08_passage2|background|arka plan
+test08_passage2|call|ses, çağrı
+test08_passage2|deep|kalın (ses); derin
+test08_passage2|fall|düşmek (fall silent: susmak)
+test08_passage2|grounds|alanlar (feeding grounds: beslenme alanları)
+test08_passage2|leaves|bırakır
+test08_passage2|level|düzey
+test08_passage2|light|ışık
+test08_passage2|like|gibi
+test08_passage2|order|amaç (in order to: -mek için)
+test08_passage2|permanent|sürekli
+test08_passage2|range|aralık
+test08_passage2|right|gerçek (right whale: bir balina türü)
+test08_passage2|season|mevsim
+test08_passage2|site|alan, yer
+test08_passage2|sound|ses
+test08_passage2|spring|ilkbahar
+test08_passage2|study|araştırma
+test08_passage2|subject|konu
+test08_passage2|young|yavrular
+test08_passage3|affair|ilişki
+test08_passage3|body|vücut
+test08_passage3|closing|kapanış
+test08_passage3|company|arkadaşlık (in company: yalnız değil)
+test08_passage3|concerned|endişeli
+test08_passage3|correct|doğru
+test08_passage3|depression|depresyon
+test08_passage3|end|son
+test08_passage3|fear|korku
+test08_passage3|injury|zarar, yara
+test08_passage3|key|ton (müzik)
+test08_passage3|like|gibi
+test08_passage3|low|düşük
+test08_passage3|merely|yalnızca
+test08_passage3|minor|minör (müzik)
+test08_passage3|moved|duygulanmış
+test08_passage3|movement|bölüm (müzik)
+test08_passage3|pieces|parçalar (müzik)
+test08_passage3|play|oyun (tiyatro); çalmak
+test08_passage3|rise|artış
+test08_passage3|score|puan almak
+test08_passage3|sets|başlatır (sets off: tetikler)
+test08_passage3|shape|biçim
+test08_passage3|state|ruh hali, durum
+test08_passage3|touched|duygulanmış
+test08_passage3|volunteered|kendiliğinden söyledi
 test09_passage1|addressed|giderdi, ele aldı
 test09_passage1|appearance|görünüş
 test09_passage1|apply|uygulamak
@@ -953,142 +1190,71 @@ test10_passage3|stress|vurgulamak
 test10_passage3|times|kez
 test10_passage3|trade|işlem görmek
 test10_passage3|working|çalışan
-test11_passage1|account|anlatım, kaynak
-test11_passage1|around|etrafında; yaklaşık
-test11_passage1|bar|bar
-test11_passage1|blocks|kalıplar, bloklar
-test11_passage1|building|inşa etmek
-test11_passage1|concerned|ile ilgiliydi
-test11_passage1|cool|serinletmek
-test11_passage1|demand|talep
-test11_passage1|employed|çalıştırdı
-test11_passage1|export|ihracat
-test11_passage1|exports|ihraç ürünleri
-test11_passage1|following|sonraki
-test11_passage1|fortunes|talih, servet
+test11_passage1|bark|ağaç kabuğu
+test11_passage1|bed|yatak (toprak tabakası)
+test11_passage1|building|bina
+test11_passage1|cans|konserve kutuları
+test11_passage1|classes|sınıflar
+test11_passage1|core|göbek, orta kısım
+test11_passage1|cut|kesilmiş
+test11_passage1|flesh|meyvenin eti
+test11_passage1|form|biçim
+test11_passage1|fruit|meyve; meyve vermek
 test11_passage1|generation|nesil
-test11_passage1|half|yarı
-test11_passage1|height|zirve
-test11_passage1|hold|ambar (geminin)
-test11_passage1|house|ev, depo (ice house: buzhane)
-test11_passage1|left|ayrıldı
-test11_passage1|little|az
-test11_passage1|lost|kaybetti
-test11_passage1|lumps|parçalar, topaklar
-test11_passage1|marked|işaretledi
-test11_passage1|once|bir zamanlar
-test11_passage1|packed|sıkıştırılmış, paketlenmiş
-test11_passage1|paid|ödenen
-test11_passage1|rail|demiryolu
-test11_passage1|run|çalıştırmak, işletmek
-test11_passage1|scale|ölçek
-test11_passage1|sentence|ceza
-test11_passage1|set|koyuldu (set about)
-test11_passage1|shavings|talaş, yonga
-test11_passage1|since|çünkü
-test11_passage1|state|hal, durum
-test11_passage1|states|devletler
-test11_passage1|subscription|bağış, katkı
-test11_passage1|traded|ticaret yaptı
-test11_passage1|uniform|tek tip, eşit
-test11_passage1|used|kullanılan; alışkın (used to)
-test11_passage1|warm|ılık, sıcak
-test11_passage1|waste|atık
-test11_passage1|wood|odun, tahta
-test11_passage1|yet|yine de, oysa
-test11_passage2|access|erişim
-test11_passage2|acts|işlev görür
-test11_passage2|around|çevresinde; yaklaşık
-test11_passage2|ask|istemek
-test11_passage2|bank|banka
-test11_passage2|banks|bankalar
-test11_passage2|capable|yetenekli
-test11_passage2|care|özen
-test11_passage2|charge|ücret
-test11_passage2|civil|iç (civil war: iç savaş)
+test11_passage1|hand|el
+test11_passage1|hard|sert
+test11_passage1|leading|önde gelen
+test11_passage1|leaves|yapraklar
+test11_passage1|like|gibi
+test11_passage1|material|malzeme
+test11_passage1|plant|bitki
+test11_passage1|reign|saltanat
+test11_passage1|set|yerleştirildi
+test11_passage1|stone|taş
+test11_passage1|waste|israf; atık
+test11_passage2|barrels|variller
 test11_passage2|close|yakın
-test11_passage2|concrete|beton
-test11_passage2|copy|kopya
-test11_passage2|crop|ekin, ürün
-test11_passage2|cut|oyulmuş; kesmek
-test11_passage2|damage|hasar
-test11_passage2|deposit|emanet etmek, bırakmak
-test11_passage2|far|çok
-test11_passage2|field|tarla
-test11_passage2|fields|tarlalar
-test11_passage2|form|oluşturmak
-test11_passage2|free|ücretsiz
-test11_passage2|freezing|donma noktası
-test11_passage2|held|tutulan
-test11_passage2|housed|barındırılan
-test11_passage2|just|tam, en az o kadar
-test11_passage2|last|son
-test11_passage2|leads|uzanır, çıkar
-test11_passage2|line|hat
-test11_passage2|living|canlı
-test11_passage2|lost|kaybolmuş
-test11_passage2|material|materyal, malzeme
-test11_passage2|note|belirtmek
-test11_passage2|packed|paketlenmiş
-test11_passage2|parent|ana (bitki)
-test11_passage2|plant|bitki
-test11_passage2|planted|ekti
-test11_passage2|policy|poliçe (insurance policy: sigorta poliçesi)
-test11_passage2|prepared|hazırlanan
-test11_passage2|projects|çıkıntı yapar
-test11_passage2|provided|sağlanan
-test11_passage2|recovered|geri kazanılan
-test11_passage2|reproduce|yeniden üretmek, çoğaltmak
-test11_passage2|rise|yükselmek
-test11_passage2|run|işletilen
-test11_passage2|separate|ayrı
-test11_passage2|since|çünkü
-test11_passage2|start|başlangıç
-test11_passage2|vault|mahzen, depo
-test11_passage2|work|çalışma
-test11_passage2|works|işler, çalışır
-test11_passage3|answer|cevap
-test11_passage3|appearance|görünüş
-test11_passage3|argument|argüman, görüş
-test11_passage3|basis|temel
-test11_passage3|body|birikim (body of research)
-test11_passage3|competition|rekabet
-test11_passage3|complete|tamamlanmış; tamamlamak
-test11_passage3|content|içerik
-test11_passage3|device|cihaz
-test11_passage3|either|ya ... ya da; iki (either side: iki taraf)
-test11_passage3|form|yazmak, oluşturmak; biçim
-test11_passage3|forms|formlar
-test11_passage3|gain|kazanmak, elde etmek
-test11_passage3|harder|daha zor
-test11_passage3|joined|bitişik
-test11_passage3|judged|değerlendirilen
+test11_passage2|coats|örtüler
+test11_passage2|coat|post, kürk; örtü
+test11_passage2|currents|akımlar
+test11_passage2|expense|maliyet, masraf
+test11_passage2|flies|sinekler; uçar
+test11_passage2|fly|sinek
+test11_passage2|hides|postlar
+test11_passage2|individual|tek hayvan, birey
+test11_passage2|judge|tahmin etmek, değerlendirmek
+test11_passage2|lead|yönlendirmek
+test11_passage2|light|ışık
+test11_passage2|lines|çizgiler
+test11_passage2|matched|uydu, eşleşti
+test11_passage2|meet|birleşmek
+test11_passage2|passed|geçirdi
+test11_passage2|plain|düz, desensiz
+test11_passage2|poor|zayıf
+test11_passage2|present|şu an (at present)
+test11_passage2|school|okul (school of thought: düşünce akımı)
+test11_passage2|stable|ahır
+test11_passage3|argument|görüş, iddia
+test11_passage3|bear|ayı
+test11_passage3|bred|yetiştirdi; üredi
+test11_passage3|cases|durumlar
+test11_passage3|drawn|çıkarmış (sonuç)
+test11_passage3|exchange|değişmek, takas etmek
+test11_passage3|exhibit|sergilemek; sergilenen şey
+test11_passage3|fed|besledi
 test11_passage3|last|son
-test11_passage3|letter|harf
-test11_passage3|lies|yatar
-test11_passage3|line|çizgi, dizi (line of evidence: kanıt)
-test11_passage3|lost|kaybedilen
-test11_passage3|makes|kılar, yapar
-test11_passage3|matter|önemli olmak
-test11_passage3|note|not
-test11_passage3|once|bir zamanlar
-test11_passage3|order|sıra
-test11_passage3|pieces|parçalar, yazılar
-test11_passage3|record|kaydetmek
-test11_passage3|room|yer
-test11_passage3|saved|kazanılan (zaman)
-test11_passage3|separate|ayrı
-test11_passage3|states|devletler
+test11_passage3|mind|zihin (to my mind: bence)
+test11_passage3|notices|bilgi levhaları
+test11_passage3|organised|örgütlenmiş
+test11_passage3|park|park yeri
+test11_passage3|plains|düzlükler
+test11_passage3|power|güç
+test11_passage3|principle|ilke
+test11_passage3|public|halk
+test11_passage3|second|ikinci
+test11_passage3|sense|duyu (sense of proportion: ölçülü bakış)
 test11_passage3|study|çalışma, araştırma
-test11_passage3|style|biçim, tarz
-test11_passage3|taken|alınan; girilen (sınav)
-test11_passage3|tapped|dokunarak yazılan
-test11_passage3|treat|ele almak
-test11_passage3|type|klavyede yazmak
-test11_passage3|versions|biçimler, sürümler
-test11_passage3|way|yol, şekil
-test11_passage3|well|epey (well before: çok önce); iyi
-test11_passage3|work|çalışma; iş
+test11_passage3|wild|vahşi doğa; yabani
 test12_passage1|accounts|hesaplar
 test12_passage1|act|eylem, davranış
 test12_passage1|advance|önceden (in advance)
@@ -1357,168 +1523,67 @@ test13_passage3|subjects|dersler, konular
 test13_passage3|treated|ele alınan
 test13_passage3|way|şekil, yol
 test13_passage3|yet|yine de, oysa
-test14_passage1|acts|yasalar
-test14_passage1|alarm|endişe, telaş
-test14_passage1|bows|pruvalar (geminin ön ucu)
-test14_passage1|cape|burun
-test14_passage1|channel|kanal, boğaz
-test14_passage1|character|karakter, özellik
-test14_passage1|clip|kırpmak, kısaltmak
-test14_passage1|close|yakın
-test14_passage1|competition|rekabet
-test14_passage1|composite|karma
-test14_passage1|contest|yarış
-test14_passage1|coverage|haber yapılması
-test14_passage1|crews|mürettebat
-test14_passage1|crossing|geçme
-test14_passage1|cut|yarmak, kesmek
-test14_passage1|decline|gerileme
-test14_passage1|dock|havuz, rıhtım
-test14_passage1|ever|şimdiye kadar
-test14_passage1|frame|iskelet
-test14_passage1|hold|ambar (geminin)
-test14_passage1|home|eve, yurda
-test14_passage1|hope|umut
-test14_passage1|hull|gövde (geminin)
-test14_passage1|interest|ilgi
-test14_passage1|just|tam
+test14_passage1|adopted|benimsendi
+test14_passage1|body|vücut
+test14_passage1|bulb|cam hazne
+test14_passage1|celebrated|ünlü
+test14_passage1|degrees|derece
+test14_passage1|domestic|evde kullanım, ev içi
+test14_passage1|figure|rakam, değer
+test14_passage1|fixed|belirlendi
+test14_passage1|given|iki (tane) verilen; verilmiş
+test14_passage1|held|tutuldu
 test14_passage1|last|son
-test14_passage1|launched|denize indirildi
-test14_passage1|leading|öndeki
-test14_passage1|left|ayrıldı
-test14_passage1|loaded|yüklendi; yüklü
-test14_passage1|lost|kaybetti
-test14_passage1|made|yaptı
-test14_passage1|off|-den kısaltarak; kapalı
-test14_passage1|passage|yolculuk, geçiş; metin
-test14_passage1|planks|tahtalar, kalaslar
-test14_passage1|premium|prim, ek ödül
-test14_passage1|race|yarış
-test14_passage1|reality|gerçek
-test14_passage1|records|rekorlar
-test14_passage1|rest|dinlenmek
-test14_passage1|room|yer, alan
-test14_passage1|rounding|etrafından dolaşma
-test14_passage1|sailed|yelkenle geçti
-test14_passage1|season|sezon
-test14_passage1|setting|çıkma (setting out: yola çıkma)
-test14_passage1|share|paylaşmak
-test14_passage1|since|o zamandan beri
-test14_passage1|space|yer, alan
-test14_passage1|spring|ilkbahar
+test14_passage1|minus|eksi
+test14_passage1|neck|boyun (camın dar kısmı)
+test14_passage1|opposite|ters
+test14_passage1|order|düzen; sıralama
+test14_passage1|rate|oran, hız
+test14_passage1|readings|ölçümler
+test14_passage1|reading|ölçüm, gösterge değeri
+test14_passage1|scale|ölçek, derece sistemi
 test14_passage1|states|devletler
-test14_passage1|thought|düşünülüyor
-test14_passage1|through|içinden, yararak
-test14_passage1|towed|çekilen
-test14_passage1|trades|ticaret kolları
-test14_passage1|vessel|gemi
-test14_passage1|wood|tahta
-test14_passage1|work|çalışma
-test14_passage2|access|erişim
-test14_passage2|address|ele almak
-test14_passage2|around|çevresinde
-test14_passage2|atmosphere|ortam, hava
-test14_passage2|base|taban
-test14_passage2|block|engellemek
-test14_passage2|body|birikim (body of research)
-test14_passage2|building|bina
-test14_passage2|care|bakım
-test14_passage2|claims|iddialar
-test14_passage2|complete|tam, bitmiş
-test14_passage2|conditioning|şartlandırma (air conditioning: klima)
-test14_passage2|contact|temas
-test14_passage2|cool|serinletmek
-test14_passage2|cover|kaplamak
-test14_passage2|face|bakmak, dönük olmak
-test14_passage2|faces|yüzeyler
-test14_passage2|fall|düşmek
-test14_passage2|far|çok
-test14_passage2|fear|endişelenmek, korkmak
-test14_passage2|fixed|sabitlenmiş
-test14_passage2|form|biçim
-test14_passage2|grow|büyümek
-test14_passage2|growing|büyüme, yetiştirme
-test14_passage2|held|tutulan
-test14_passage2|just|tam
-test14_passage2|layer|tabaka
-test14_passage2|lead|yol açmak
+test14_passage1|steps|kademeler, basamaklar
+test14_passage2|bay|koy
+test14_passage2|current|akıntı
+test14_passage2|floor|taban
+test14_passage2|following|sonraki
+test14_passage2|follow|izlemek, örnek almak
+test14_passage2|force|güç, kuvvet
+test14_passage2|hand|el
+test14_passage2|hold|tutmak, yerinde tutmak
 test14_passage2|leaves|yapraklar
-test14_passage2|living|canlı, yaşayan
-test14_passage2|lost|kaybedilen, ölen
-test14_passage2|made|yapılmış, oluşan
-test14_passage2|measures|önlemler
-test14_passage2|medium|ortam (growing medium: yetiştirme ortamı)
-test14_passage2|modest|küçük, sınırlı
-test14_passage2|office|ofis
-test14_passage2|patches|küçük alanlar, parçalar
-test14_passage2|plant|bitki
-test14_passage2|planted|ekili
-test14_passage2|report|bildirmek
-test14_passage2|shades|gölgeler, gölge yapar
-test14_passage2|sight|görüntü
-test14_passage2|spell|dönem, süre
-test14_passage2|square|kare
-test14_passage2|supply|su kaynağı, sağlama
-test14_passage2|term|terim
-test14_passage2|times|kat; kez
-test14_passage2|trained|sardırılan, yönlendirilen
-test14_passage2|trap|tutmak, hapsetmek
-test14_passage2|treat|ele almak, görmek
-test14_passage2|turn|sıra (in turn: buna bağlı olarak)
-test14_passage2|view|manzara
-test14_passage2|volume|hacim, miktar
-test14_passage2|way|yol, şekil
-test14_passage3|alternate|dönüşümlü yapmak, geçiş yapmak
-test14_passage3|answer|cevaplamak
-test14_passage3|ask|istemek
-test14_passage3|association|ilişki
-test14_passage3|call|adlandırmak
-test14_passage3|capacity|kapasite, yetenek
-test14_passage3|care|önemsemek
-test14_passage3|case|gerekçe, savunu
-test14_passage3|causes|neden olur
-test14_passage3|characteristic|kendine özgü, tipik
-test14_passage3|claims|iddialar
-test14_passage3|complete|tamamlamak
-test14_passage3|complex|karmaşık
-test14_passage3|conversation|konuşma
-test14_passage3|course|süre, seyir
-test14_passage3|decline|gerileme
-test14_passage3|demand|gerektirmek
-test14_passage3|experienced|deneyimli
-test14_passage3|fairly|oldukça
-test14_passage3|fractions|küçük kısımlar
-test14_passage3|gear|vites
-test14_passage3|heavy|yoğun
-test14_passage3|juggling|aynı anda yürütme
-test14_passage3|led|yönetilen
-test14_passage3|lies|yatar
-test14_passage3|lost|kaybetti; kaybedilen
-test14_passage3|made|yapılan
-test14_passage3|matter|mesele, konu; önemli olmak
-test14_passage3|mean|anlamına gelmek
-test14_passage3|memory|hafıza
-test14_passage3|miss|kaçırmak
-test14_passage3|off|kapalı
-test14_passage3|once|bir kez (at once: aynı anda)
-test14_passage3|paints|çizer (resim)
-test14_passage3|point|nokta, fikir
-test14_passage3|practice|alıştırma, pratik
-test14_passage3|proved|kanıtlandı
-test14_passage3|rate|değerlendirmek
-test14_passage3|running|koşma
-test14_passage3|second|saniye
-test14_passage3|sense|his, duygu
-test14_passage3|set|ayırmak (set aside)
-test14_passage3|subject|konu
-test14_passage3|switch|geçiş; geçmek
-test14_passage3|switched|kapatılan; geçti
-test14_passage3|switches|geçer
-test14_passage3|too|de, da
-test14_passage3|way|yol, şekil
-test14_passage3|wish|dilemek, istemek
-test14_passage3|working|çalışma
-test14_passage3|yet|yine de, oysa
+test14_passage2|left|bıraktı; kalan
+test14_passage2|natural|doğal
+test14_passage2|patch|küme, küçük alan
+test14_passage2|reach|ulaşılabilecek mesafe
+test14_passage2|spring|ilkbahar
+test14_passage2|swept|hızla yayıldı
+test14_passage2|thought|düşünülür
+test14_passage2|trapped|hapsolmuş
+test14_passage2|veins|damarlar
+test14_passage3|brutal|acımasız
+test14_passage3|characters|karakterler
+test14_passage3|character|karakter, kişilik
+test14_passage3|claim|iddia
+test14_passage3|deal|çok (a great deal: çokça)
+test14_passage3|duty|görev
+test14_passage3|extract|alıntı, metin parçası
+test14_passage3|faces|yüzler
+test14_passage3|figures|rakamlar
+test14_passage3|finding|bulgu
+test14_passage3|follow|sonucunu doğurmak (it does not follow: bu sonuç çıkmaz)
+test14_passage3|glow|sıcak duygu; parıltı
+test14_passage3|head|baş (turned on its head: tersine çevrildi)
+test14_passage3|matters|meseleler
+test14_passage3|mood|ruh hali
+test14_passage3|movement|hareket (toplumsal)
+test14_passage3|public|halk
+test14_passage3|regard|görmek, saymak
+test14_passage3|reproduce|tekrar elde etmek
+test14_passage3|room|yer
+test14_passage3|sign|imzalamak
+test14_passage3|states|devletler
 test15_passage1|age|çağ
 test15_passage1|boom|patlama, hızlı yükseliş
 test15_passage1|building|inşa etme
@@ -2104,191 +2169,75 @@ test18_passage3|too|çok fazla
 test18_passage3|way|yol
 test18_passage3|work|çalışma
 test18_passage3|works|işler, çalışır
-test19_passage1|arms|kollar
-test19_passage1|building|bina; inşa etme
-test19_passage1|buried|gömülen
-test19_passage1|call|çağırmak (call for help)
-test19_passage1|car|kabin (asansör)
-test19_passage1|cars|kabinler
-test19_passage1|credited|... yaptığını söyledi
-test19_passage1|decisive|belirleyici
-test19_passage1|department|bölüm (department store: büyük mağaza)
-test19_passage1|domestic|ev içi (domestic servant: hizmetçi)
-test19_passage1|driven|çalıştırılan
-test19_passage1|employed|kullanılan
-test19_passage1|fair|fuar
-test19_passage1|fixed|sabitlenmiş
-test19_passage1|floor|kat; zemin
-test19_passage1|floors|katlar
-test19_passage1|following|sonraki
-test19_passage1|found|bulunan
-test19_passage1|group|gruplamak
-test19_passage1|held|tutulan
-test19_passage1|led|yönlendirdi, sevk etti
-test19_passage1|left|bıraktı
-test19_passage1|level|aynı hizada
-test19_passage1|lift|asansör
-test19_passage1|lifts|asansörler
-test19_passage1|made|kıldı
-test19_passage1|matter|mesele
-test19_passage1|minute|dakika
-test19_passage1|move|hareket etmek
-test19_passage1|need|gerekmek
-test19_passage1|off|çıkararak (take off)
-test19_passage1|open|açık
-test19_passage1|operator|görevli, operatör
-test19_passage1|operators|görevliler, operatörler
-test19_passage1|ordered|emretti
-test19_passage1|orders|siparişler
-test19_passage1|pressed|bastı
-test19_passage1|pressure|basınç
-test19_passage1|raised|kaldırılan, yükseltilen
-test19_passage1|rise|yükselmek
-test19_passage1|scale|ölçek
-test19_passage1|shaft|asansör boşluğu
-test19_passage1|space|yer
-test19_passage1|spring|yay
-test19_passage1|state|eyalet
-test19_passage1|stops|duruşlar
-test19_passage1|store|mağaza
-test19_passage1|story|öykü
-test19_passage1|strike|grev
-test19_passage1|top|üst
-test19_passage1|trapped|mahsur kalan
-test19_passage1|turned|döndürülen
-test19_passage1|used|kullanılan
-test19_passage1|valued|değerlendirilen
-test19_passage1|views|manzaralar
-test19_passage1|working|çalışan
-test19_passage2|back|sırt
-test19_passage2|carried|taşınan
-test19_passage2|catch|yakalamak
+test19_passage1|accident|tesadüf; kaza
+test19_passage1|back|arka yüz
+test19_passage1|blow|üflemek
+test19_passage1|clear|berrak
+test19_passage1|cook|aşçı
+test19_passage1|cover|kaplamak
+test19_passage1|deposit|ince tabaka hâlinde kaplamak
+test19_passage1|dim|loş, donuk
+test19_passage1|direct|yönlendirmek
+test19_passage1|drawn|hazırlanmış
+test19_passage1|face|yüz
+test19_passage1|ground|öğütmek, zımparalamak; öğütülmüş
+test19_passage1|lead|kurşun
+test19_passage1|lean|eğilmek
+test19_passage1|letters|mektuplar
+test19_passage1|light|ışık
+test19_passage1|panels|paneller, levhalar
+test19_passage1|point|işaret etmek (point out: belirtmek)
+test19_passage1|power|güç
+test19_passage1|satisfactory|yeterince iyi
+test19_passage1|solution|çözelti; çözüm
+test19_passage1|value|değer
+test19_passage2|capable|yapabilecek durumda
+test19_passage2|charged|elektrik yüklü
 test19_passage2|charge|ücret
-test19_passage2|cling|tutunmak
-test19_passage2|condense|yoğunlaşmak
-test19_passage2|condition|durum
-test19_passage2|crest|tepe, sırt
-test19_passage2|drops|damlalar
-test19_passage2|facing|dönük
-test19_passage2|fetched|getiren, taşıyan
-test19_passage2|few|birkaç; az
-test19_passage2|fine|ince
-test19_passage2|flows|akar
-test19_passage2|gathered|birikti
-test19_passage2|generation|nesil
-test19_passage2|grow|yetiştirmek
-test19_passage2|gutter|oluk
-test19_passage2|intercept|kesmek, yakalamak
-test19_passage2|last|son
-test19_passage2|leaves|yapraklar
-test19_passage2|living|yaşayan
-test19_passage2|maintained|bakımı yapılan
-test19_passage2|model|model, örnek
-test19_passage2|modelled|örnek alınan
-test19_passage2|mount|dağ (Mount)
-test19_passage2|need|ihtiyaç
-test19_passage2|net|ağ
-test19_passage2|once|bir zamanlar
-test19_passage2|paid|ödenen
-test19_passage2|piped|borularla taşınan
-test19_passage2|pointed|gösterdi (yolu)
-test19_passage2|posts|direkler
-test19_passage2|practice|uygulama
-test19_passage2|prepared|hazır, istekli
-test19_passage2|ranges|sıralar (mountain ranges: sıradağlar)
+test19_passage2|crew|mürettebat
+test19_passage2|favour|tercih etmek
+test19_passage2|fine|para cezası
+test19_passage2|flight|uçuş
+test19_passage2|fragment|parça
+test19_passage2|left|bırakmış
+test19_passage2|living|çalışır durumda; yaşayan
+test19_passage2|low|alçak
+test19_passage2|marble|misket
+test19_passage2|mission|görev
+test19_passage2|objects|nesneler
+test19_passage2|object|nesne
+test19_passage2|passed|geçti
+test19_passage2|point|nokta
 test19_passage2|rest|geri kalan
-test19_passage2|right|dik (right angle: dik açı)
-test19_passage2|roll|yuvarlanmak
-test19_passage2|run|akmak; yürütmek
-test19_passage2|runs|yürütür
-test19_passage2|saving|kurtarma, tasarruf ettirme
-test19_passage2|scheme|proje
-test19_passage2|shade|gölgelemek
-test19_passage2|sheet|tabaka, örtü
-test19_passage2|since|çünkü
-test19_passage2|square|kare
-test19_passage2|standing|durma
-test19_passage2|strike|çarpmak
-test19_passage2|supply|kaynak, şebeke
-test19_passage2|times|kat; kez
-test19_passage2|trained|eğitilen
-test19_passage2|treatment|arıtma
-test19_passage2|value|değer; değer vermek
-test19_passage2|way|yol
-test19_passage2|work|çalışmak, işe yaramak
-test19_passage2|works|çalışır, işe yarar
-test19_passage3|absence|yokluk
-test19_passage3|aim|amaç
-test19_passage3|answer|cevap
-test19_passage3|argument|gerekçe, sav
-test19_passage3|badges|yaka kartları
-test19_passage3|booths|kabinler
-test19_passage3|building|bina
-test19_passage3|calls|aramalar
-test19_passage3|case|durum
-test19_passage3|certain|emin
-test19_passage3|change|değiştirmek
-test19_passage3|clerks|memurlar
-test19_passage3|course|kurs (of course: elbette)
-test19_passage3|deal|miktar (a great deal: çok); uğraşmak
-test19_passage3|either|iki ... da
-test19_passage3|entitled|hakkı olan
-test19_passage3|experienced|deneyimli
-test19_passage3|far|çok
-test19_passage3|fitting|sığdırma
-test19_passage3|fixed|sabit
-test19_passage3|floor|zemin (factory floor: üretim alanı)
-test19_passage3|flow|akış
+test19_passage2|space|uzay
+test19_passage2|stages|kademeler (roket)
+test19_passage2|state|devlet
+test19_passage2|still|hareketsiz; hâlâ
+test19_passage2|trace|az miktar, iz
+test19_passage2|wood|ahşap, odun
+test19_passage3|absent|işte olmayan
+test19_passage3|bargain|alışveriş, pazarlık
+test19_passage3|care|bakmak (care for)
+test19_passage3|direct|yönetmek
+test19_passage3|firm|şirket
 test19_passage3|form|biçim
-test19_passage3|free|boş
-test19_passage3|grounds|gerekçeler
-test19_passage3|harder|daha zor
-test19_passage3|heart|öz, kalp
-test19_passage3|identical|tıpatıp aynı
-test19_passage3|individual|bireysel
-test19_passage3|landscape|manzara (office landscape: ofis peyzajı)
-test19_passage3|layout|yerleşim düzeni
-test19_passage3|like|istemek
-test19_passage3|little|biraz; az
-test19_passage3|managed|yönetilen
-test19_passage3|matter|mesele; önemli olmak
-test19_passage3|missed|gözden kaçırdı
-test19_passage3|move|taşınma
-test19_passage3|need|ihtiyaç
-test19_passage3|observed|gözlemlenen
-test19_passage3|office|ofis
-test19_passage3|once|bir zamanlar
-test19_passage3|open|açık
-test19_passage3|opposite|tersi
-test19_passage3|order|sıra
-test19_passage3|packed|sıkıştırılmış
-test19_passage3|person|kişi (in person: yüz yüze)
-test19_passage3|plan|plan (open plan: açık ofis düzeni)
-test19_passage3|promise|umut, potansiyel
-test19_passage3|record|kaydetmek
-test19_passage3|reduced|indirgendi; azalttı
+test19_passage3|lift|kaldırmak
+test19_passage3|maintained|sürdürüldü; savundu
+test19_passage3|margins|kenar, kıyı
+test19_passage3|output|üretim, verim
+test19_passage3|poor|kötü (a poor bargain: kârsız iş)
+test19_passage3|present|şimdiki
+test19_passage3|records|kayıtlar
 test19_passage3|report|rapor
-test19_passage3|return|dönmek
-test19_passage3|save|tasarruf etmek
-test19_passage3|savings|tasarruflar
-test19_passage3|say|söz hakkı; söylemek
-test19_passage3|scene|manzara, görüntü
-test19_passage3|school|okul, fakülte
-test19_passage3|screens|paravanlar
-test19_passage3|sense|anlam; duygu
-test19_passage3|share|paylaşmak
-test19_passage3|since|çünkü
-test19_passage3|space|alan, yer
-test19_passage3|spoke|konuştu
-test19_passage3|spread|yayıldı
-test19_passage3|stated|belirtilen
-test19_passage3|suits|uyar
-test19_passage3|table|masa
-test19_passage3|vision|vizyon, görüş
-test19_passage3|wish|istemek
-test19_passage3|withdraw|içine çekilmek
-test19_passage3|work|iş; çalışmak
-test19_passage3|working|çalışma
+test19_passage3|right|haklı
+test19_passage3|rigid|katı
+test19_passage3|saved|kazanılabilir, tasarruf edilir
+test19_passage3|services|hizmetler
+test19_passage3|set|ayrılmış (set aside: ayrılmış)
+test19_passage3|shells|top mermileri
+test19_passage3|supposed|varsaydı
+test19_passage3|volunteered|gönüllü oldu
+test19_passage3|ward|koğuş
 test20_passage1|accounts|oluşturur
 test20_passage1|applications|kullanım alanları
 test20_passage1|bark|ağaç kabuğu
@@ -2998,6 +2947,7 @@ test25_passage1|case|durum (in any case: her hâlükârda)
 test25_passage1|point|konu (beside the point: konu dışı)
 test25_passage1|spring|ilkbahar
 test25_passage1|ran|ran out of: tükendi
+test25_passage1|lay|duruyordu, yer alıyordu
 test25_passage2|run|koşmak
 test25_passage2|second|saniye
 test25_passage2|head|baş
@@ -3314,7 +3264,6 @@ test27_passage3|pieces|parçalar
 test27_passage3|return|dönmek
 test27_passage3|poor|yoksul
 test27_passage3|end|bitmek
-test25_passage1|lay|duruyordu, yer alıyordu
 test28_passage1|times|kez
 test28_passage1|move|hareket etmek
 test28_passage1|yet|yine de

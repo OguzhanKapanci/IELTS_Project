@@ -8,280 +8,257 @@
   },
   "passage": {
     "order": 2,
-    "title": "Why Teenagers Sleep Late",
+    "title": "The Psychology of Queues",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
         "label": "A",
-        "text": "Parents have traditionally complained that teenagers stay up late at night and are almost impossible to wake in the morning. For many years this was considered a matter of bad habits, or even laziness. Research conducted over the past three decades, however, suggests that the pattern has a biological basis, and that it is shared by adolescents in virtually every culture that has been investigated. Surveys in many countries show that a majority of secondary school students sleep less than the amount recommended for their age, and that the shortfall tends to grow as they move through their teenage years. Similar patterns have been reported among adolescents in rural as well as urban areas, which suggests that the habit cannot be explained simply by the distractions of modern city life.",
+        "text": "Every day, millions of people spend part of their lives standing in line: at supermarket checkouts, in airports, outside popular restaurants and on the telephone, listening to recorded music while they wait for an operator. Estimates of the total time involved vary enormously, but surveys in several countries suggest that the average adult spends the equivalent of several days a year waiting in one kind of queue or another. For businesses, this matters considerably. A customer who leaves a shop because the line is too long represents a lost sale, and one who has endured a frustrating wait may decide not to return at all. It is hardly surprising, then, that the study of queues has become a serious field of research, drawing on mathematics, economics and, increasingly, psychology.",
         "answers": [
           {
-            "q": [14]
+            "q": [17],
+            "s": "Estimates of the total time involved vary enormously, but surveys in several countries suggest that the average adult spends the equivalent of several days a year waiting in one kind of queue or another."
           }
         ]
       },
       {
         "label": "B",
-        "text": "The timing of sleep is controlled partly by the body's internal clock, which follows a cycle of approximately twenty-four hours. In the evening, the brain releases the hormone melatonin, which makes us feel sleepy. During puberty, this release happens later, in some teenagers by as much as two hours, so that they simply do not feel tired at the time when younger children and most adults are ready for bed. The shift appears to begin around the onset of puberty and to reverse gradually in the early twenties, which is one reason why researchers regard it as biological rather than cultural. Researchers measure this change by collecting saliva samples at regular intervals in dim light during the evening and recording the time at which melatonin levels begin to rise. Younger children, by contrast, tend to wake early and are frequently most alert in the morning.",
+        "text": "The mathematical study of queues began in the early twentieth century, when the Danish engineer Agner Krarup Erlang investigated how many lines a telephone exchange needed in order to handle calls without excessive delays. His work laid the foundations of what is now known as queueing theory, which is used to design everything from call centres to computer networks. One of its most practical findings concerns the arrangement of lines. When customers form separate queues in front of several counters, a single slow transaction can hold up everyone behind it while other counters stand idle. A single line that feeds all the counters, by contrast, makes far more efficient use of the staff available. It is for this reason that banks and post offices in many countries have adopted the familiar winding queue.",
         "answers": [
           {
-            "q": [15]
+            "q": [14],
+            "s": "The mathematical study of queues began in the early twentieth century, when the Danish engineer Agner Krarup Erlang investigated how many lines a telephone exchange needed in order to handle calls without excessive delays."
           },
           {
-            "q": [20],
-            "s": "In the evening, the brain releases the hormone melatonin, which makes us feel sleepy."
+            "q": [21, 22],
+            "s": "A single line that feeds all the counters, by contrast, makes far more efficient use of the staff available."
           }
         ]
       },
       {
         "label": "C",
-        "text": "A second process aggravates the situation. The longer we stay awake, the more 'sleep pressure' builds up in the brain. Studies by the sleep scientist Mary Carskadon found that in adolescents this pressure builds up more slowly than in children, so that teenagers can remain alert late into the evening without any difficulty. Evening use of phones and other screens, whose light delays the release of melatonin even further, adds to the effect. Weekend lie-ins, which many parents interpret as laziness, are often an attempt by the body to compensate for the sleep lost during the week, although they can push the internal clock even later. Social activities in the evening, and the homework that many students leave until late, can extend the day still further.",
+        "text": "Efficiency, however, is only part of the story. In an influential article published in 1985, the business consultant David Maister argued that the experience of waiting depends less on its actual length than on how it is perceived. Among his observations was that unoccupied time feels longer than occupied time, which is why restaurants hand menus to customers who are waiting for a table and why lifts in many buildings are surrounded by mirrors. Maister also noted that waits feel longer when people are anxious, when they do not know how long the wait will last, and when no explanation is given for a delay. A passenger who is told that a train will be twenty minutes late because of a signal failure is generally calmer than one who is simply left standing on the platform.",
         "answers": [
           {
-            "q": [16]
+            "q": [19, 20],
+            "s": "Among his observations was that unoccupied time feels longer than occupied time, which is why restaurants hand menus to customers who are waiting for a table and why lifts in many buildings are surrounded by mirrors."
           },
           {
-            "q": [21],
-            "s": "The longer we stay awake, the more 'sleep pressure' builds up in the brain."
-          },
-          {
-            "q": [22],
-            "s": "Evening use of phones and other screens, whose light delays the release of melatonin even further, adds to the effect."
+            "q": [19, 20, 23, 24],
+            "s": "Maister also noted that waits feel longer when people are anxious, when they do not know how long the wait will last, and when no explanation is given for a delay."
           }
         ]
       },
       {
         "label": "D",
-        "text": "Teenagers still need between eight and ten hours of sleep a night, but school timetables rarely take this into consideration. If a sixteen-year-old cannot fall asleep before midnight but must get up at half past six, the result is a persistent shortage of sleep. Some researchers have compared the situation to permanent jet lag, since many teenagers are required to function at a time when their bodies are effectively still in the middle of the night. Sleep loss has also been linked with weakened immunity, making students more vulnerable to common infections. Lack of sleep has been associated with poorer concentration, lower exam results and low mood, and, among older teenagers who drive, with a higher risk of road accidents. Sleep-deprived teenagers are also more likely to report difficulty controlling their emotions, which can contribute to conflict at home and at school.",
+        "text": "A frequently quoted example of these principles comes from an airport in the United States. Passengers had complained persistently about the time they spent waiting for their luggage, even though the airport had hired additional staff and reduced the average wait to around eight minutes, well within industry standards. Closer analysis showed that passengers walked for only about a minute from their gate to the baggage hall and then spent the remaining seven minutes standing still. The solution was to move the arrival gates further from the baggage hall, so that passengers spent most of the time walking. The total time was unchanged, but complaints fell almost to zero.",
         "answers": [
           {
-            "q": [17]
+            "q": [25],
+            "s": "Closer analysis showed that passengers walked for only about a minute from their gate to the baggage hall and then spent the remaining seven minutes standing still."
           },
           {
-            "q": [23],
-            "s": "Lack of sleep has been associated with poorer concentration, lower exam results and low mood, and, among older teenagers who drive, with a higher risk of road accidents."
+            "q": [15, 26],
+            "s": "The solution was to move the arrival gates further from the baggage hall, so that passengers spent most of the time walking."
+          },
+          {
+            "q": [15, 26],
+            "s": "The total time was unchanged, but complaints fell almost to zero."
           }
         ]
       },
       {
         "label": "E",
-        "text": "Some schools have responded by starting the day later. When a group of secondary schools in the US state of Minnesota moved their start time from 7.15 to 8.40 a.m., researchers found that attendance improved and fewer students reported falling asleep in class. A subsequent study in Seattle found that, after a similar change, students slept on average thirty-four minutes longer, and their grades in one subject rose by four and a half per cent. Teachers in several of the schools involved also reported that students were noticeably more alert and engaged during the first lessons of the day. Other studies have reported a reduction in the number of car accidents involving teenage drivers after schools adopted later start times, although such findings depend on numerous local circumstances.",
+        "text": "Perhaps the strongest emotion associated with queuing is a sense of fairness. Richard Larson, a professor at the Massachusetts Institute of Technology who has studied queues for several decades, has argued that people are often more upset by someone pushing in ahead of them than by the length of the wait itself. Research has found that customers in systems with several lines frequently feel aggrieved when a neighbouring line moves faster, even if their own wait is no longer than average. The single winding queue has the advantage of guaranteeing that people are served in the order in which they arrived, which removes this source of frustration entirely. Social norms reinforce the principle. In many cultures, queue-jumping is regarded as a serious breach of good manners, and people who attempt it are likely to be challenged.",
         "answers": [
           {
-            "q": [18]
+            "q": [18],
+            "s": "Richard Larson, a professor at the Massachusetts Institute of Technology who has studied queues for several decades, has argued that people are often more upset by someone pushing in ahead of them than by the length of the wait itself."
           },
           {
-            "q": [24],
-            "s": "When a group of secondary schools in the US state of Minnesota moved their start time from 7.15 to 8.40 a.m., researchers found that attendance improved and fewer students reported falling asleep in class."
-          },
-          {
-            "q": [25],
-            "s": "A subsequent study in Seattle found that, after a similar change, students slept on average thirty-four minutes longer, and their grades in one subject rose by four and a half per cent."
+            "q": [21, 22],
+            "s": "The single winding queue has the advantage of guaranteeing that people are served in the order in which they arrived, which removes this source of frustration entirely."
           }
         ]
       },
       {
         "label": "F",
-        "text": "Such changes are not always popular. Later start times can make it more difficult to organise school buses, after-school sports and part-time jobs, and some parents need their children to leave home early. In some districts, bus timetables have been reorganised so that the same vehicles can serve several schools at staggered times, reducing the cost of the change considerably. Critics also argue that teenagers would simply go to bed even later. So far, however, the available evidence does not support this concern: in most studies, bedtimes stayed roughly the same, while waking times moved later. Researchers also point out that a delay of even thirty minutes can produce measurable benefits, so schools that are unable to make large changes may still achieve worthwhile improvements.",
+        "text": "Technology is now reshaping the nature of waiting. Theme parks, restaurants and even hospitals increasingly use virtual queues, in which customers receive a time slot or a message on their phone telling them when to return. This allows people to spend the waiting time doing something else, which, in Maister's terms, turns unoccupied time into occupied time. Some theme parks have also been reported to display waiting times that are slightly longer than the real ones, so that visitors are pleasantly surprised when they reach the front sooner than expected. Critics point out, however, that systems which allow customers to pay for priority access may undermine the sense of fairness on which successful queues depend.",
         "answers": [
           {
-            "q": [19]
-          },
-          {
-            "q": [26],
-            "s": "Critics also argue that teenagers would simply go to bed even later."
-          },
-          {
-            "q": [26],
-            "s": "So far, however, the available evidence does not support this concern: in most studies, bedtimes stayed roughly the same, while waking times moved later."
+            "q": [16],
+            "s": "Some theme parks have also been reported to display waiting times that are slightly longer than the real ones, so that visitors are pleasantly surprised when they reach the front sooner than expected."
           }
         ]
+      },
+      {
+        "label": "G",
+        "text": "Ultimately, specialists argue, the aim should not simply be to eliminate queues, which is rarely possible or affordable, but to manage the experience of waiting. Simple measures, such as displaying accurate information about expected delays, explaining the reasons for them and giving customers something to occupy their attention, cost relatively little. Yet they can transform how a wait is remembered, and for many businesses it is this memory, rather than the precise number of minutes involved, that determines whether a customer will come back."
       }
     ]
   },
   "questionGroups": [
     {
       "order": 1,
-      "type": "MATCHING_HEADINGS",
+      "type": "MATCHING_INFORMATION",
       "startNumber": 14,
-      "endNumber": 19,
-      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii. There are more headings than paragraphs.",
-      "optionList": [
-        {
-          "key": "i",
-          "text": "How a hormone affects the timing of sleep"
-        },
-        {
-          "key": "ii",
-          "text": "The effects of a clash with daily routines"
-        },
-        {
-          "key": "iii",
-          "text": "The role of diet in teenage sleep"
-        },
-        {
-          "key": "iv",
-          "text": "A widespread pattern with a natural cause"
-        },
-        {
-          "key": "v",
-          "text": "How sleep needs change in adulthood"
-        },
-        {
-          "key": "vi",
-          "text": "Practical objections and an unfounded fear"
-        },
-        {
-          "key": "vii",
-          "text": "Measurable benefits of a timetable change"
-        },
-        {
-          "key": "viii",
-          "text": "Why teenagers find it easy to stay awake"
-        }
+      "endNumber": 18,
+      "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. NB You may use any letter more than once.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 14,
-          "text": "Paragraph A",
-          "answer": "iv"
+          "text": "the origins of a mathematical approach to waiting",
+          "answer": "B"
         },
         {
           "number": 15,
-          "text": "Paragraph B",
-          "answer": "i"
+          "text": "an example of a complaint that was solved without shortening a wait",
+          "answer": "D"
         },
         {
           "number": 16,
-          "text": "Paragraph C",
-          "answer": "viii"
+          "text": "a claim that some organisations deliberately give inaccurate information",
+          "answer": "F"
         },
         {
           "number": 17,
-          "text": "Paragraph D",
-          "answer": "ii"
+          "text": "a reference to the amount of time people spend waiting each year",
+          "answer": "A"
         },
         {
           "number": 18,
-          "text": "Paragraph E",
-          "answer": "vii"
-        },
-        {
-          "number": 19,
-          "text": "Paragraph F",
-          "answer": "vi"
+          "text": "a comparison between reactions to unfairness and reactions to long waits",
+          "answer": "E"
         }
       ]
     },
     {
       "order": 2,
-      "type": "SUMMARY_COMPLETION",
-      "startNumber": 20,
-      "endNumber": 23,
-      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
-      "options": null,
-      "wordLimit": 1,
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 19,
+      "endNumber": 20,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "playing background music"
+        },
+        {
+          "key": "B",
+          "text": "placing mirrors around lifts"
+        },
+        {
+          "key": "C",
+          "text": "providing comfortable seats"
+        },
+        {
+          "key": "D",
+          "text": "explaining the reason for a delay"
+        },
+        {
+          "key": "E",
+          "text": "offering customers discounts"
+        }
+      ],
+      "wordLimit": null,
       "questions": [
         {
+          "number": 19,
+          "text": "Which TWO ways of making a wait feel shorter are mentioned in the passage?",
+          "answer": "B"
+        },
+        {
           "number": 20,
-          "text": "In the evening, the brain releases ________, which makes people feel sleepy.",
-          "answer": "melatonin"
-        },
-        {
-          "number": 21,
-          "text": "The longer people stay awake, the more sleep ________ builds up.",
-          "answer": "pressure"
-        },
-        {
-          "number": 22,
-          "text": "The light from phones and other ________ delays this hormone further.",
-          "answer": "screens"
-        },
-        {
-          "number": 23,
-          "text": "Among older teenagers who drive, lack of sleep increases the risk of road ________.",
-          "answer": "accidents"
+          "text": "Which TWO ways of making a wait feel shorter are mentioned in the passage?",
+          "answer": "D"
         }
       ]
     },
     {
       "order": 3,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 24,
-      "endNumber": 26,
-      "instructions": "Choose the correct letter, A, B, C or D.",
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 21,
+      "endNumber": 22,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "It makes better use of staff."
+        },
+        {
+          "key": "B",
+          "text": "It takes up less floor space."
+        },
+        {
+          "key": "C",
+          "text": "It ensures people are served in order of arrival."
+        },
+        {
+          "key": "D",
+          "text": "It requires fewer counters."
+        },
+        {
+          "key": "E",
+          "text": "It is easier for elderly customers."
+        }
+      ],
       "wordLimit": null,
       "questions": [
         {
+          "number": 21,
+          "text": "Which TWO advantages of a single winding queue are mentioned in the passage?",
+          "answer": "A"
+        },
+        {
+          "number": 22,
+          "text": "Which TWO advantages of a single winding queue are mentioned in the passage?",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "SUMMARY_COMPLETION",
+      "startNumber": 23,
+      "endNumber": 26,
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "questions": [
+        {
+          "number": 23,
+          "text": "Maister argued that waits feel longer when people are ________,",
+          "answer": "anxious"
+        },
+        {
           "number": 24,
-          "text": "What happened after the schools in Minnesota changed their start time?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "Exam results rose by four and a half per cent."
-            },
-            {
-              "key": "B",
-              "text": "More students came to school."
-            },
-            {
-              "key": "C",
-              "text": "Students went to bed earlier."
-            },
-            {
-              "key": "D",
-              "text": "More students took part-time jobs."
-            }
-          ]
+          "text": "when they do not know how long they will wait, and when they are given no ________ for a delay.",
+          "answer": "explanation"
         },
         {
           "number": 25,
-          "text": "What did the study in Seattle find?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "Students got more sleep."
-            },
-            {
-              "key": "B",
-              "text": "Students' bedtimes became earlier."
-            },
-            {
-              "key": "C",
-              "text": "The cost of school buses fell."
-            },
-            {
-              "key": "D",
-              "text": "Attendance did not change."
-            }
-          ]
+          "text": "At one airport in the United States, passengers spent most of their wait for luggage standing ________.",
+          "answer": "still"
         },
         {
           "number": 26,
-          "text": "According to the writer, the fear that teenagers would go to bed later",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "has been proved correct in Seattle."
-            },
-            {
-              "key": "B",
-              "text": "is shared by most parents."
-            },
-            {
-              "key": "C",
-              "text": "is not supported by research."
-            },
-            {
-              "key": "D",
-              "text": "has not yet been investigated."
-            }
+          "text": "Complaints almost stopped after the arrival ________ were moved further from the baggage hall.",
+          "answer": "gates",
+          "acceptedAnswers": [
+            "gates",
+            "gate"
           ]
         }
       ]

@@ -8,86 +8,98 @@
   },
   "passage": {
     "order": 1,
-    "title": "The Return of the River Engineer",
+    "title": "Going Up: The Story of the Lift",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
-        "label": "A",
-        "text": "The Eurasian beaver was once distributed across almost the whole of Europe and northern Asia. Hunted for its thick fur, for its meat and for castoreum, a substance produced by glands near its tail that was used in both medicine and perfume, it had disappeared from Britain by the sixteenth century. By 1900, only approximately 1,200 animals were thought to survive in the whole of Europe and Asia, living in a handful of isolated populations, mainly in Norway, France and parts of Russia. In North America, the closely related American beaver was hunted on an even larger scale, and the trade in its pelts drove much of the early European exploration of the continent while bringing the species close to extinction in many areas. Castoreum was even used as a food flavouring during the twentieth century, although it is rarely used for this purpose today.",
+        "label": "",
+        "text": "For most of recorded history, residential and commercial buildings of more than five or six storeys were rare, and the explanation was not simply a matter of engineering. Walls could certainly be built higher, as the magnificent cathedrals of medieval Europe demonstrated, but few occupants were willing to climb dozens of stairs repeatedly every day. In most cities the upper floors of a building were consequently the least desirable, and rooms near the top were usually rented to domestic servants, impoverished students and others who could not afford anything better. The innovation that eventually transformed this pattern was not a new construction material but a safe and dependable method of transporting people vertically: the passenger lift, or elevator, as it is known in North America.",
         "answers": [
           {
-            "q": [1]
-          }
-        ]
-      },
-      {
-        "label": "B",
-        "text": "During the twentieth century, legal protection and reintroduction programmes allowed numbers to recover, and today there are believed to be more than a million Eurasian beavers. In Britain, the first official release took place in 2009, when a small group of animals from Norway was set free in a forest in Argyll, in the west of Scotland. Simultaneously, however, beavers were discovered living wild on the River Tay. Nobody is sure where they came from, although most experts believe they escaped from private collections. Since then, the Scottish population has increased to well over a thousand animals, and beavers have spread to many river systems far beyond their original release sites. In England, too, a number of licensed releases have taken place, initially within fenced enclosures where their effects could be monitored.",
-        "answers": [
-          {
-            "q": [2]
-          }
-        ]
-      },
-      {
-        "label": "C",
-        "text": "Beavers are frequently described as 'ecosystem engineers', because few other animals transform their surroundings so dramatically. By building dams of branches, mud and stones across small streams, they create ponds deep enough to keep the underwater entrances to their homes, known as lodges, safe from predators. These ponds slow the flow of water and trap sediment, and the shallow wetlands that form around them soon become home to insects, amphibians and fish. At one site in south-west England, the number of clumps of frog spawn rose from ten to almost six hundred in six years. Because beavers repeatedly fell trees close to the water's edge, they also open up clearings in which sunlight reaches the ground, allowing a greater variety of plants to establish themselves. Dead trees standing in beaver ponds provide food and shelter for insects, while fallen branches create cover for young fish.",
-        "answers": [
-          {
-            "q": [3]
+            "q": [1],
+            "s": "For most of recorded history, residential and commercial buildings of more than five or six storeys were rare, and the explanation was not simply a matter of engineering."
           },
+          {
+            "q": [1],
+            "s": "Walls could certainly be built higher, as the magnificent cathedrals of medieval Europe demonstrated, but few occupants were willing to climb dozens of stairs repeatedly every day."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "Mechanical devices for raising heavy loads have an extremely long history. The Roman architect Vitruvius described a lifting platform operated by ropes and pulleys, and he credited the Greek mathematician Archimedes with building one in about 236 BC. In the Colosseum in Rome, wild animals were raised from cages beneath the arena floor by teams of workers turning large wooden wheels. Comparable machines were employed for centuries in mines, warehouses and monasteries. One of the more remarkable examples was built in 1743 at the palace of Versailles for King Louis XV, who wanted to visit a private apartment on an upper floor without being noticed by his courtiers. His so-called 'flying chair' was moved up and down by servants pulling on ropes inside the walls, and it was balanced by heavy weights so that comparatively little effort was required.",
+        "answers": [
+          {
+            "q": [2],
+            "s": "The Roman architect Vitruvius described a lifting platform operated by ropes and pulleys, and he credited the Greek mathematician Archimedes with building one in about 236 BC."
+          },
+          {
+            "q": [3],
+            "s": "In the Colosseum in Rome, wild animals were raised from cages beneath the arena floor by teams of workers turning large wooden wheels."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "These early lifts shared a fundamental weakness: if the rope broke, the platform simply fell. This risk was considered acceptable for merchandise, but it made the idea of regularly carrying passengers extremely dangerous. The difficulty was eventually overcome by an American mechanic, Elisha Otis, who in 1852 was working in a bed factory in New York State. Asked to design a hoist capable of carrying heavy machinery to an upper floor, he incorporated a powerful spring attached to the top of the platform. As long as the rope was under tension, the spring was held back, but if the rope suddenly went slack, the spring forced two metal arms outwards into toothed rails fixed to the sides of the shaft, stopping the platform almost immediately.",
+        "answers": [
+          {
+            "q": [5],
+            "s": "The difficulty was eventually overcome by an American mechanic, Elisha Otis, who in 1852 was working in a bed factory in New York State."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "Otis recognised that the public would need to be persuaded. In 1854, at an exhibition in New York, he stood on an open platform raised high above the crowd and ordered an assistant to cut the only rope holding it. The platform dropped a few centimetres and then stopped, and Otis is said to have taken off his hat and announced to the audience that everything was safe. Orders followed only slowly at first, but in 1857 the first passenger lift using his safety device was installed in a five-storey department store in New York. It was powered by a steam engine in the basement and travelled at a speed of roughly twelve metres per minute, which would seem extraordinarily slow today.",
+        "answers": [
           {
             "q": [7],
-            "s": "By building dams of branches, mud and stones across small streams, they create ponds deep enough to keep the underwater entrances to their homes, known as lodges, safe from predators."
-          },
-          {
-            "q": [8],
-            "s": "These ponds slow the flow of water and trap sediment, and the shallow wetlands that form around them soon become home to insects, amphibians and fish."
+            "s": "It was powered by a steam engine in the basement and travelled at a speed of roughly twelve metres per minute, which would seem extraordinarily slow today."
           }
         ]
       },
       {
-        "label": "D",
-        "text": "The dams can also benefit communities living downstream. During heavy rain, a series of beaver ponds acts rather like a sponge, holding back water and releasing it gradually. In a long-running trial in Devon, researchers found that peak flows during storms were on average thirty per cent lower below the beaver site than above it. In dry periods, the opposite happens: water stored in the wetland continues to feed the stream, which is therefore less likely to dry out completely. Beaver wetlands may also improve water quality, because the slow-moving water allows soil particles and some agricultural pollutants to settle before they reach larger rivers.",
+        "label": "",
+        "text": "Steam lifts were noisy and required a considerable amount of space, and over the following decades many were replaced by hydraulic systems, in which water under pressure pushed a long piston up beneath the car. These were smoother and could travel considerably faster, but the piston had to be buried in the ground to a depth equal to the height the car rose, which restricted their usefulness in tall buildings. The decisive breakthrough came with electricity. The German engineer Werner von Siemens demonstrated an electric lift at a trade fair in Mannheim in 1880, and within twenty years electric motors had become the standard method of raising lifts. Combined with the steel frames which allowed buildings to rise much higher than before, they made the modern skyscraper possible.",
         "answers": [
           {
-            "q": [4]
+            "q": [8],
+            "s": "Steam lifts were noisy and required a considerable amount of space, and over the following decades many were replaced by hydraulic systems, in which water under pressure pushed a long piston up beneath the car."
           },
           {
             "q": [9],
-            "s": "During heavy rain, a series of beaver ponds acts rather like a sponge, holding back water and releasing it gradually."
+            "s": "These were smoother and could travel considerably faster, but the piston had to be buried in the ground to a depth equal to the height the car rose, which restricted their usefulness in tall buildings."
           },
           {
             "q": [10],
-            "s": "In dry periods, the opposite happens: water stored in the wetland continues to feed the stream, which is therefore less likely to dry out completely."
+            "s": "Combined with the steel frames which allowed buildings to rise much higher than before, they made the modern skyscraper possible."
           }
         ]
       },
       {
-        "label": "E",
-        "text": "Not everyone welcomes the beaver's return. Farmers complain that dams can flood productive fields, and that beavers dig burrows into river banks, which may later collapse under the weight of tractors or livestock. Trees in orchards and gardens can be cut down overnight. In Scotland, where the beaver was given protected status in 2019, landowners may apply for a licence to remove dams or, as a last resort, to kill animals that are causing serious damage. Farmers' organisations have also called for compensation when crops are damaged, arguing that the cost of living alongside a protected species should not fall entirely on individual landowners. Conflicts are most frequent on low-lying agricultural land, where even a small rise in the water level can interfere with drainage.",
+        "label": "",
+        "text": "For many years every passenger lift had its own operator, who opened and closed the doors, controlled the speed and tried to stop the car level with each floor. Automatic lifts, in which passengers simply pressed a button for the floor they wanted, were commercially available by the early twentieth century, but many people remained suspicious of them. Only after a strike by lift operators in New York in 1945, which left thousands of office employees obliged to climb the stairs, did building owners begin to replace operators on a large scale. To reassure nervous passengers, manufacturers added features such as emergency telephones, so that anyone trapped between floors could call for help, and recorded voices announcing each floor.",
         "answers": [
-          {
-            "q": [5]
-          },
           {
             "q": [11],
-            "s": "Farmers complain that dams can flood productive fields, and that beavers dig burrows into river banks, which may later collapse under the weight of tractors or livestock."
+            "s": "Only after a strike by lift operators in New York in 1945, which left thousands of office employees obliged to climb the stairs, did building owners begin to replace operators on a large scale."
+          },
+          {
+            "q": [12],
+            "s": "To reassure nervous passengers, manufacturers added features such as emergency telephones, so that anyone trapped between floors could call for help, and recorded voices announcing each floor."
           }
         ]
       },
       {
-        "label": "F",
-        "text": "Supporters of reintroduction argue that most problems can be managed without such measures. Pipes laid through a dam can control the water level in a pond without destroying the dam itself, while wire mesh wrapped around the base of valuable trees stops beavers from gnawing through them. Some ecologists believe that, in the long term, the most significant challenge will not be practical but social. People in Britain have lived without beavers for four hundred years, and many have simply forgotten what it means to share a landscape with them. Experience from other European countries, where beavers were reintroduced decades earlier, suggests that most conflicts can be resolved locally, provided that advice and practical support are made available immediately. Specialist advisers in several countries now visit affected landowners and recommend solutions suited to each site. Public attitudes also appear to be changing: surveys suggest that a majority of people in Britain support the return of the beaver, although support is noticeably lower among those who own or manage land.",
+        "label": "",
+        "text": "The lift has also transformed the way buildings are valued commercially. Before it was invented, the lower floors were the most desirable part of a building; today the most expensive apartments in a residential tower are often found at the top, where the views are most impressive and the noise of the street is furthest away. Lift technology continues to develop. Modern systems in large office towers ask passengers to choose their destination before they enter, and then group together people travelling to similar floors, which considerably reduces the number of stops. Some engineers are also experimenting with cars that can move sideways as well as up and down, which could one day allow architects to design buildings of entirely unprecedented shapes.",
         "answers": [
           {
-            "q": [6]
-          },
-          {
-            "q": [12, 13],
-            "s": "Pipes laid through a dam can control the water level in a pond without destroying the dam itself, while wire mesh wrapped around the base of valuable trees stops beavers from gnawing through them."
+            "q": [13],
+            "s": "Before it was invented, the lower floors were the most desirable part of a building; today the most expensive apartments in a residential tower are often found at the top, where the views are most impressive and the noise of the street is furthest away."
           }
         ]
       }
@@ -96,121 +108,111 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "MATCHING_HEADINGS",
+      "type": "TRUE_FALSE_NOT_GIVEN",
       "startNumber": 1,
       "endNumber": 6,
-      "instructions": "Reading Passage 1 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix. There are more headings than paragraphs.",
-      "optionList": [
-        {
-          "key": "i",
-          "text": "Benefits for people living further downstream"
-        },
-        {
-          "key": "ii",
-          "text": "The differences between two closely related species"
-        },
-        {
-          "key": "iii",
-          "text": "An animal valued for several of its products"
-        },
-        {
-          "key": "iv",
-          "text": "Changes that support a wider range of wildlife"
-        },
-        {
-          "key": "v",
-          "text": "The cost of reintroduction programmes"
-        },
-        {
-          "key": "vi",
-          "text": "A recovery that was partly unplanned"
-        },
-        {
-          "key": "vii",
-          "text": "The concerns of those who work the land"
-        },
-        {
-          "key": "viii",
-          "text": "How beavers choose where to build their dams"
-        },
-        {
-          "key": "ix",
-          "text": "Practical answers and changing attitudes"
-        }
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 1,
-          "text": "Paragraph A",
-          "answer": "iii"
+          "text": "Before lifts were invented, the height of buildings was limited mainly by the weakness of building materials.",
+          "answer": "FALSE"
         },
         {
           "number": 2,
-          "text": "Paragraph B",
-          "answer": "vi"
+          "text": "Vitruvius believed that Archimedes had built a lifting platform.",
+          "answer": "TRUE"
         },
         {
           "number": 3,
-          "text": "Paragraph C",
-          "answer": "iv"
+          "text": "The animals in the Colosseum were raised by machines turned by other animals.",
+          "answer": "FALSE"
         },
         {
           "number": 4,
-          "text": "Paragraph D",
-          "answer": "i"
+          "text": "Louis XV's flying chair was also used by other members of the royal family.",
+          "answer": "NOT GIVEN"
         },
         {
           "number": 5,
-          "text": "Paragraph E",
-          "answer": "vii"
+          "text": "Otis designed his safety device while working for a company that made beds.",
+          "answer": "TRUE"
         },
         {
           "number": 6,
-          "text": "Paragraph F",
-          "answer": "ix"
+          "text": "Otis's demonstration in 1854 was watched by several thousand people.",
+          "answer": "NOT GIVEN"
         }
       ]
     },
     {
       "order": 2,
-      "type": "SUMMARY_COMPLETION",
+      "type": "SENTENCE_COMPLETION",
       "startNumber": 7,
       "endNumber": 10,
-      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
       "options": null,
       "wordLimit": 1,
       "questions": [
         {
           "number": 7,
-          "text": "Beavers build dams so that their ponds keep the entrances to their ________ safe from predators.",
-          "answer": "lodges",
-          "acceptedAnswers": [
-            "lodges",
-            "lodge",
-            "homes"
-          ]
+          "text": "the first passenger lift was driven by a steam engine in the ________",
+          "answer": "basement"
         },
         {
           "number": 8,
-          "text": "The ponds slow the flow of water and trap ________.",
-          "answer": "sediment"
+          "text": "________ under pressure pushed a piston up beneath the car",
+          "answer": "water"
         },
         {
           "number": 9,
-          "text": "During heavy rain, a series of beaver ponds behaves like a ________.",
-          "answer": "sponge"
+          "text": "the piston had to be buried in the ________, so these lifts were unsuitable for tall buildings",
+          "answer": "ground"
         },
         {
           "number": 10,
-          "text": "In dry periods, water stored in the ________ continues to feed the stream.",
-          "answer": "wetland",
-          "acceptedAnswers": [
-            "wetland",
-            "wetlands"
-          ]
+          "text": "together with frames made of ________, electric lifts made skyscrapers possible",
+          "answer": "steel"
         }
-      ]
+      ],
+      "layout": {
+        "title": "Powering the lift",
+        "lines": [
+          {
+            "h": "Steam lifts (1857)"
+          },
+          {
+            "q": 7
+          },
+          {
+            "t": "noisy and needed a lot of space"
+          },
+          {
+            "h": "Hydraulic lifts"
+          },
+          {
+            "q": 8
+          },
+          {
+            "q": 9
+          },
+          {
+            "h": "Electric lifts"
+          },
+          {
+            "t": "first shown by Siemens at a trade fair in 1880"
+          },
+          {
+            "q": 10
+          }
+        ]
+      }
     },
     {
       "order": 3,
@@ -223,21 +225,29 @@
       "questions": [
         {
           "number": 11,
-          "text": "What do beavers dig into river banks?",
-          "answer": "burrows"
+          "text": "What event in 1945 led building owners to replace lift operators?",
+          "answer": "strike",
+          "acceptedAnswers": [
+            "strike",
+            "a strike"
+          ]
         },
         {
           "number": 12,
-          "text": "What can be laid through a dam to control the water level?",
-          "answer": "pipes"
+          "text": "What did manufacturers add so that trapped passengers could call for help?",
+          "answer": "emergency telephones",
+          "acceptedAnswers": [
+            "emergency telephones",
+            "telephones"
+          ]
         },
         {
           "number": 13,
-          "text": "What can be wrapped around trees to protect them from beavers?",
-          "answer": "wire mesh",
+          "text": "In which part of a residential tower are the most expensive apartments often found today?",
+          "answer": "top",
           "acceptedAnswers": [
-            "wire mesh",
-            "mesh"
+            "top",
+            "the top"
           ]
         }
       ]

@@ -8,98 +8,94 @@
   },
   "passage": {
     "order": 1,
-    "title": "The Tea Clippers",
+    "title": "Measuring Warmth: The Story of the Thermometer",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
         "label": "",
-        "text": "In the middle of the nineteenth century, the arrival of the first tea of the season was one of the most eagerly anticipated events of the London commercial calendar. Tea had become the national beverage of Britain, and virtually all of it was imported from China, where it was harvested in the spring and then transported by sea on a voyage of approximately sixteen thousand miles. Because tea was thought to lose some of its flavour during prolonged periods in the hold of a ship, the first cargo to reach London could be sold at a considerably higher price than those that followed. This straightforward commercial reality gave rise to a remarkable period in maritime history, in which specially constructed ships competed annually to be the first home.",
-        "answers": [
-          {
-            "q": [8],
-            "s": "Because tea was thought to lose some of its flavour during prolonged periods in the hold of a ship, the first cargo to reach London could be sold at a considerably higher price than those that followed."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "The ships that participated were known as clippers, a name generally explained by the fact that they could 'clip' days off the time taken by ordinary merchant vessels. The earliest clippers originated in the United States in the 1840s. They were exceptionally long and narrow, with sharp bows designed to cut through the waves rather than push against them, and they carried an extraordinary area of sail. Contemporary observers frequently described them as the most beautiful vessels ever constructed. What they gained in speed, however, they lost in cargo space. They were consequently expensive to operate, and they were economically viable only for valuable commodities that needed to be delivered rapidly. Tea, together with passengers and correspondence, was ideally suited to them.",
-        "answers": [
-          {
-            "q": [10],
-            "s": "What they gained in speed, however, they lost in cargo space."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "Until 1849, foreign ships were prevented from carrying goods between China and Britain by a series of regulations known as the Navigation Acts, which had been introduced to protect British shipping from foreign competition. When these regulations were abolished, American clippers immediately entered the trade. In 1850, the American ship Oriental arrived in London ninety-seven days after leaving Hong Kong with a cargo of tea, a voyage considerably faster than any British vessel could manage at the time. Her arrival caused considerable alarm among British shipowners, and the Admiralty was even given permission to make drawings of her hull while she was being repaired in London. Within a few years, shipyards in Britain, particularly in Scotland, were constructing clippers of their own.",
-        "answers": [
-          {
-            "q": [11],
-            "s": "Until 1849, foreign ships were prevented from carrying goods between China and Britain by a series of regulations known as the Navigation Acts, which had been introduced to protect British shipping from foreign competition."
-          },
-          {
-            "q": [13],
-            "s": "Her arrival caused considerable alarm among British shipowners, and the Admiralty was even given permission to make drawings of her hull while she was being repaired in London."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "British clippers soon developed a distinctive character. Many were built using a method known as composite construction, in which a frame of iron was covered with planks of wood. The iron frame was stronger than a wooden equivalent and occupied less space, leaving additional room for cargo. The wooden planks, meanwhile, could be covered with copper sheets, which protected the hull from the marine organisms that would otherwise attach themselves to it and slow the ship down. Captains were deliberately selected for their daring as much as for their skill, and a successful captain could earn a substantial financial reward. The crews, by contrast, worked in exhausting conditions, and on a fast passage they might have little opportunity to rest for weeks at a time.",
+        "text": "For most of human history, heat was something that people could feel but not measure. Blacksmiths judged their metal by its colour, bakers put a hand into the oven, and physicians laid a palm on the forehead of a patient and relied on experience. None of these methods was entirely useless, but none of them allowed one person's observations to be compared with another's. The first attempts to do better were made in Italy in the closing years of the sixteenth century, when several scholars, Galileo among them, experimented with an instrument now known as the thermoscope. It consisted of a glass bulb with a long, narrow neck, which was placed upside down in a container of water. As the air in the bulb grew warmer or cooler, it expanded or contracted, and the water in the neck fell or rose accordingly.",
         "answers": [
           {
             "q": [1],
-            "s": "Many were built using a method known as composite construction, in which a frame of iron was covered with planks of wood."
-          },
-          {
-            "q": [2],
-            "s": "The wooden planks, meanwhile, could be covered with copper sheets, which protected the hull from the marine organisms that would otherwise attach themselves to it and slow the ship down."
-          },
-          {
-            "q": [3],
-            "s": "Captains were deliberately selected for their daring as much as for their skill, and a successful captain could earn a substantial financial reward."
+            "s": "The first attempts to do better were made in Italy in the closing years of the sixteenth century, when several scholars, Galileo among them, experimented with an instrument now known as the thermoscope."
           }
         ]
       },
       {
         "label": "",
-        "text": "The most celebrated contest took place in 1866. At the end of May, a group of ships loaded with the new season's tea left the Chinese port of Fuzhou within a few days of one another. After crossing the Indian Ocean and rounding the Cape of Good Hope, three of them were still close together as they approached the English Channel in early September. Two, the Taeping and the Ariel, sailed up the Channel almost side by side, and both docked in London on the same day, ninety-nine days after setting out, with the Serica arriving only a few hours later. Because the result was so close, the proprietors of the two leading ships agreed to share the premium that had been offered to the winner. The race was followed with enormous interest in the national newspapers, and significant sums of money were wagered on its outcome. Historians have since suggested that the excitement owed as much to this coverage as to the race itself.",
+        "text": "The thermoscope showed that the temperature had changed, but not by how much. It was a Venetian physician, Santorio Santorio, who is usually credited with adding a row of marks to the tube, and he used the resulting device to follow the progress of fevers. There remained a more fundamental weakness. Because the water was open to the air, the instrument responded to atmospheric pressure as well as to heat, and a reading could alter noticeably simply because a storm was approaching. The solution came in about 1654 from Ferdinando II, the Grand Duke of Tuscany, whose enthusiasm for scientific experiments was exceptional among the rulers of the period. He had a tube filled with coloured alcohol and then melted the end of the glass so that it was completely sealed. His glass-blowers, who were extraordinarily skilful, produced dozens of these instruments, and some of them were distributed to observers in other cities, who recorded the weather for him several times a day.",
+        "answers": [
+          {
+            "q": [2],
+            "s": "Because the water was open to the air, the instrument responded to atmospheric pressure as well as to heat, and a reading could alter noticeably simply because a storm was approaching."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "Unfortunately, each maker still used a scale of his own. By the beginning of the eighteenth century at least thirty-five different systems are said to have been in existence, and a gentleman who owned two thermometers often had no means of knowing whether they agreed. The person who did most to bring order was Daniel Gabriel Fahrenheit, born in Danzig in 1686. He was apprenticed to a merchant in Amsterdam after both his parents died, having apparently eaten poisonous mushrooms, on a single day, but he abandoned commerce in favour of instrument-making. His reputation was established by the discovery that mercury was preferable to alcohol. It expands at a remarkably regular rate, it remains liquid over a wide range of temperatures, and, once it had been carefully cleaned, it did not stick to the inside of the glass.",
         "answers": [
           {
             "q": [4],
-            "s": "At the end of May, a group of ships loaded with the new season's tea left the Chinese port of Fuzhou within a few days of one another."
-          },
+            "s": "He was apprenticed to a merchant in Amsterdam after both his parents died, having apparently eaten poisonous mushrooms, on a single day, but he abandoned commerce in favour of instrument-making."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "Fahrenheit's scale, published in 1724, looks peculiar today, but there was a logic behind it. He wanted to avoid negative numbers in everyday use, and therefore took as his zero the lowest temperature he could obtain in his workshop, using a mixture of ice, water and a particular kind of salt. Ordinary ice melted at 32 degrees, and the temperature of the human body was fixed at 96, a number that can conveniently be divided by two again and again. Thermometers constructed in his workshop agreed with one another so precisely that a professor who had been given two of them published an article expressing his astonishment. The scale was widely adopted in the Netherlands and in Britain, and subsequently throughout the British Empire; it survives principally in the United States.",
+        "answers": [
           {
             "q": [5],
-            "s": "Because the result was so close, the proprietors of the two leading ships agreed to share the premium that had been offered to the winner."
+            "s": "Thermometers constructed in his workshop agreed with one another so precisely that a professor who had been given two of them published an article expressing his astonishment."
           }
         ]
       },
       {
         "label": "",
-        "text": "Ironically, the clippers reached the peak of their development just as their usefulness was coming to an end. Steamships had existed for several decades, but early engines consumed so much coal that long voyages were uneconomical. By the 1860s, however, substantially more efficient engines had been developed, and in 1869 the opening of the Suez Canal shortened the route between Europe and China by thousands of miles. Steamships could navigate the canal without difficulty, but sailing ships could not, because the winds in the Red Sea were unreliable and the cost of being towed was prohibitive. Within a few years, steamships had taken over the overwhelming majority of the tea trade, and the price advantage enjoyed by the first cargo of the season disappeared.",
-        "answers": [
-          {
-            "q": [6],
-            "s": "Steamships could navigate the canal without difficulty, but sailing ships could not, because the winds in the Red Sea were unreliable and the cost of being towed was prohibitive."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "Many clippers found employment in alternative trades, most notably carrying wool from Australia, where speed continued to bring a commercial advantage. The best known of them, the Cutty Sark, was launched in Scotland in 1869, the same year in which the canal opened. She made only eight voyages in the tea trade before being transferred to the wool route, on which she established several records. After passing through the hands of numerous successive owners, she was eventually preserved in a dry dock at Greenwich, in London, where she has been accessible to the public since 1957. Severely damaged by fire in 2007 during restoration work, she was painstakingly repaired and reopened in 2012, and she is now the last surviving example of the tea clippers.",
+        "text": "The alternative was proposed in 1742 by the Swedish astronomer Anders Celsius, who suggested a hundred steps between the points at which water freezes and boils. What is frequently forgotten is that he numbered them in the opposite direction from the one we are accustomed to: boiling water was zero and ice was a hundred. The arrangement had one attraction, since in a Swedish winter it made minus signs unnecessary, but scientists found it awkward, and the order was reversed shortly after his death two years later. Several people have been given the credit for this, including the botanist Carl Linnaeus, who wanted a dependable thermometer for his greenhouses, and the question has never been satisfactorily settled. When France introduced the metric system in the 1790s, the hundred-degree scale fitted it naturally, and its international success was assured.",
         "answers": [
           {
             "q": [7],
-            "s": "Many clippers found employment in alternative trades, most notably carrying wool from Australia, where speed continued to bring a commercial advantage."
+            "s": "What is frequently forgotten is that he numbered them in the opposite direction from the one we are accustomed to: boiling water was zero and ice was a hundred."
           },
           {
-            "q": [7],
-            "s": "She made only eight voyages in the tea trade before being transferred to the wool route, on which she established several records."
+            "q": [8],
+            "s": "Several people have been given the credit for this, including the botanist Carl Linnaeus, who wanted a dependable thermometer for his greenhouses, and the question has never been satisfactorily settled."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "Doctors, surprisingly, were among the last to be persuaded. As late as the middle of the nineteenth century few hospitals possessed a thermometer, and it is easy to understand why. The typical medical instrument was about thirty centimetres long, and it had to be held under the patient's arm for as long as 20 minutes. The German physician Carl Wunderlich was undiscouraged. Over a period of some fifteen years he and his assistants at the hospital in Leipzig collected over a million readings from approximately 25,000 patients, and in 1868 he published a book demonstrating that particular illnesses produced characteristic patterns of temperature. Fever, he concluded, was not a disease in itself but a symptom. The practical obstacle was removed at about the same time by an English doctor, Thomas Clifford Allbutt, whose thermometer was short enough to be carried in a pocket and gave a result in five minutes.",
+        "answers": [
+          {
+            "q": [9],
+            "s": "The typical medical instrument was about thirty centimetres long, and it had to be held under the patient's arm for as long as 20 minutes."
+          },
+          {
+            "q": [10],
+            "s": "Fever, he concluded, was not a disease in itself but a symptom."
+          },
+          {
+            "q": [11],
+            "s": "The practical obstacle was removed at about the same time by an English doctor, Thomas Clifford Allbutt, whose thermometer was short enough to be carried in a pocket and gave a result in five minutes."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "Mercury itself has since fallen from favour. It is highly poisonous, and a broken thermometer is difficult to clean up safely, so numerous countries have prohibited its sale for domestic purposes. Electronic sensors and infrared devices, which do not even need to touch the skin, have taken its place. Wunderlich's most celebrated figure has not escaped revision either. He gave 37 degrees as the normal temperature of a healthy adult, but recent investigations suggest that the average is now slightly lower, possibly because people today suffer from fewer long-lasting infections. After four centuries of increasingly accurate measurement, it seems, what has changed is not only the instrument but also the body that it was designed to examine.",
+        "answers": [
+          {
+            "q": [12],
+            "s": "It is highly poisonous, and a broken thermometer is difficult to clean up safely, so numerous countries have prohibited its sale for domestic purposes."
+          },
+          {
+            "q": [13],
+            "s": "He gave 37 degrees as the normal temperature of a healthy adult, but recent investigations suggest that the average is now slightly lower, possibly because people today suffer from fewer long-lasting infections."
           }
         ]
       }
@@ -108,94 +104,9 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 1,
-      "endNumber": 7,
-      "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
-      "options": null,
-      "wordLimit": 1,
-      "layout": {
-        "title": "British tea clippers",
-        "table": {
-          "columns": [
-            "Topic",
-            "Details"
-          ],
-          "rows": [
-            [
-              "Construction",
-              "a frame of {1} covered with planks of wood"
-            ],
-            [
-              "Protecting the hull",
-              "{2} sheets prevented marine organisms from slowing the ship"
-            ],
-            [
-              "Captains",
-              "chosen for their {3} as well as their skill"
-            ],
-            [
-              "The race of 1866",
-              "ships left the port of {4}; two arrived on the same day and their owners shared the {5}"
-            ],
-            [
-              "Decline",
-              "efficient steam engines; Suez Canal opened; sailing ships troubled by unreliable {6} in the Red Sea"
-            ],
-            [
-              "The Cutty Sark",
-              "later carried {7} from Australia; now open to the public at Greenwich"
-            ]
-          ]
-        }
-      },
-      "questions": [
-        {
-          "number": 1,
-          "text": "Construction: a frame of ________ covered with planks of wood",
-          "answer": "iron"
-        },
-        {
-          "number": 2,
-          "text": "Protecting the hull: ________ sheets",
-          "answer": "copper"
-        },
-        {
-          "number": 3,
-          "text": "Captains: chosen for their ________ as well as their skill",
-          "answer": "daring"
-        },
-        {
-          "number": 4,
-          "text": "The race of 1866: ships left the port of ________",
-          "answer": "Fuzhou"
-        },
-        {
-          "number": 5,
-          "text": "The race of 1866: the owners shared the ________",
-          "answer": "premium"
-        },
-        {
-          "number": 6,
-          "text": "Decline: unreliable ________ in the Red Sea",
-          "answer": "winds",
-          "acceptedAnswers": [
-            "winds",
-            "wind"
-          ]
-        },
-        {
-          "number": 7,
-          "text": "The Cutty Sark: later carried ________ from Australia",
-          "answer": "wool"
-        }
-      ]
-    },
-    {
-      "order": 2,
       "type": "TRUE_FALSE_NOT_GIVEN",
-      "startNumber": 8,
-      "endNumber": 13,
+      "startNumber": 1,
+      "endNumber": 6,
       "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
       "options": [
         "TRUE",
@@ -205,34 +116,127 @@
       "wordLimit": null,
       "questions": [
         {
-          "number": 8,
-          "text": "Tea was believed to taste better if it reached Britain quickly.",
+          "number": 1,
+          "text": "Galileo was the only person in Italy who worked on the thermoscope.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 2,
+          "text": "Changes in the weather could affect the results given by early instruments.",
           "answer": "TRUE"
+        },
+        {
+          "number": 3,
+          "text": "The glass-blowers employed by Ferdinando II had been trained in Venice.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "number": 4,
+          "text": "As a young man, Fahrenheit was prepared for a career in trade.",
+          "answer": "TRUE"
+        },
+        {
+          "number": 5,
+          "text": "A professor noticed small differences between two of Fahrenheit's thermometers.",
+          "answer": "FALSE"
+        },
+        {
+          "number": 6,
+          "text": "Celsius tested his scale in several different countries.",
+          "answer": "NOT GIVEN"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
+      "endNumber": 13,
+      "instructions": "Complete the notes below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "The thermometer after Fahrenheit",
+        "lines": [
+          {
+            "h": "The Celsius scale"
+          },
+          {
+            "q": 7
+          },
+          {
+            "q": 8
+          },
+          {
+            "h": "Thermometers in medicine"
+          },
+          {
+            "q": 9
+          },
+          {
+            "q": 10
+          },
+          {
+            "q": 11
+          },
+          {
+            "h": "Recent changes"
+          },
+          {
+            "q": 12
+          },
+          {
+            "q": 13
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 7,
+          "text": "at first, 0 degrees was the temperature of ________ water",
+          "answer": "boiling"
+        },
+        {
+          "number": 8,
+          "text": "Linnaeus needed a reliable instrument for his ________",
+          "answer": "greenhouses",
+          "acceptedAnswers": [
+            "greenhouses",
+            "greenhouse"
+          ]
         },
         {
           "number": 9,
-          "text": "The name 'clipper' was first used in a British newspaper.",
-          "answer": "NOT GIVEN"
+          "text": "early instruments: a single measurement could take up to ________ minutes",
+          "answer": "20",
+          "acceptedAnswers": [
+            "20",
+            "twenty"
+          ]
         },
         {
           "number": 10,
-          "text": "Clippers could carry more cargo than ordinary merchant ships.",
-          "answer": "FALSE"
+          "text": "Wunderlich showed that fever is a ________ of illness",
+          "answer": "symptom"
         },
         {
           "number": 11,
-          "text": "The Navigation Acts were intended to support British shipping.",
-          "answer": "TRUE"
+          "text": "Allbutt designed an instrument that a doctor could keep in a ________",
+          "answer": "pocket"
         },
         {
           "number": 12,
-          "text": "The Oriental's voyage to London was the fastest ever made by an American ship.",
-          "answer": "NOT GIVEN"
+          "text": "mercury is no longer sold for use at home in many countries because it is ________",
+          "answer": "poisonous"
         },
         {
           "number": 13,
-          "text": "The British authorities were not allowed to examine the Oriental while she was in London.",
-          "answer": "FALSE"
+          "text": "the human body may be cooler than in the past because there are fewer ________",
+          "answer": "infections",
+          "acceptedAnswers": [
+            "infections",
+            "infection"
+          ]
         }
       ]
     }

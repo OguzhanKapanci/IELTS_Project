@@ -8,100 +8,96 @@
   },
   "passage": {
     "order": 1,
-    "title": "The Frozen Water Trade",
+    "title": "A Fruit Fit for a King: The Story of the Pineapple",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
-        "label": "",
-        "text": "Today ice is so inexpensive and so easy to produce that it is difficult to imagine it was once a luxury shipped across oceans. Yet for most of the nineteenth century, natural ice cut from frozen lakes in New England was one of the more unexpected exports of the United States, carried in sailing ships to the Caribbean, South America and even India. The trade that made this possible was built almost entirely by one obstinate businessman from Boston, whose early efforts were widely regarded as ridiculous."
-      },
-      {
-        "label": "",
-        "text": "Frederic Tudor came from a wealthy family, but he chose not to follow his father and brothers to university. In 1805, at a family gathering, it was suggested half as a joke that the ice which covered the ponds around Boston every winter could be sold in hot countries, where cold drinks were virtually unknown. Tudor took the idea seriously. The following year he purchased a ship and dispatched approximately 130 tons of ice to the island of Martinique in the Caribbean. Remarkably, much of the cargo survived the three-week voyage, but the venture still lost money. There was nowhere on the island to store the ice, and local people had no idea what to do with it, so most of it melted within days of its arrival.",
+        "label": "A",
+        "text": "When Christopher Columbus and his crew went ashore on the Caribbean island of Guadeloupe in November 1493, they came across a deserted village and, among the provisions its inhabitants had abandoned, an unfamiliar fruit. It had a hard, spiky skin like that of a pine cone, which is how it came by its Spanish name, piña, but the flesh inside was astonishingly sweet. Nobody in Europe had tasted anything comparable. The plant had in fact been cultivated for many centuries by the indigenous peoples of South America, who had gradually transported it from the interior to the coast and from island to island. Of the fruit that Columbus loaded for the voyage home, practically all was rotten on arrival. A solitary specimen survived, and King Ferdinand of Spain is said to have declared that he preferred it to all others.",
         "answers": [
           {
-            "q": [8],
-            "s": "Frederic Tudor came from a wealthy family, but he chose not to follow his father and brothers to university."
-          },
-          {
-            "q": [9],
-            "s": "Remarkably, much of the cargo survived the three-week voyage, but the venture still lost money."
-          },
-          {
-            "q": [9],
-            "s": "There was nowhere on the island to store the ice, and local people had no idea what to do with it, so most of it melted within days of its arrival."
+            "q": [1]
           }
         ]
       },
       {
-        "label": "",
-        "text": "Over the following years, Tudor came to understand that the problem was not transportation but storage and demand. He began building insulated ice houses at the ports where he traded, the first of them in Havana, and he experimented with different techniques for reducing melting. He also set about creating a market. According to one account, he persuaded bar owners to serve drinks with ice at the same price as warm ones, reasoning that customers who became used to cold drinks would never want to go back. He demonstrated to hospitals how ice could cool patients suffering from fever and taught cooks how to make ice cream. These efforts were expensive, and for more than a decade the business made substantial losses. Tudor was imprisoned for debt on more than one occasion, but he refused to give up.",
+        "label": "B",
+        "text": "His subjects were obliged to take his word for it. A pineapple does not continue to ripen once it has been cut, and few ships could cross the Atlantic before their cargo deteriorated, so for the next two centuries the fruit was known in northern Europe chiefly from descriptions. Travellers complained that language was inadequate to describe its extraordinary flavour. Growing it locally appeared equally hopeless. The plant is killed by frost, it requires considerable warmth throughout the year, and it takes at least two years to produce a single fruit. An ordinary greenhouse of the period, heated by an open fire, either filled with smoke or became too cold during the night.",
         "answers": [
           {
-            "q": [10],
-            "s": "He began building insulated ice houses at the ports where he traded, the first of them in Havana, and he experimented with different techniques for reducing melting."
-          },
-          {
-            "q": [12],
-            "s": "Tudor was imprisoned for debt on more than one occasion, but he refused to give up."
+            "q": [2]
           }
         ]
       },
       {
-        "label": "",
-        "text": "Two technical developments eventually transformed his fortunes. The first concerned insulation. After evaluating many materials, including straw and wood shavings, Tudor found that sawdust gave the best protection, and it had the considerable advantage of costing almost nothing, since it was a waste product of the sawmills of Maine. Packed tightly around blocks of ice in the hold of a ship, it reduced losses on long voyages dramatically. The second development was the work of Nathaniel Wyeth, one of Tudor's suppliers, who in 1825 introduced a horse-drawn cutter that marked out the surface of a frozen pond in a regular grid. Before this, ice had been broken up with axes and saws into irregular lumps that were difficult to stack. The new method produced uniform blocks which could be packed together closely, leaving little air between them, and it significantly reduced the cost of harvesting.",
+        "label": "C",
+        "text": "The solution was discovered in the Netherlands, whose merchants had access to young plants from the colonies and whose professional gardeners were the most accomplished in Europe. In the 1680s they succeeded in persuading the plant to fruit, and the secret lay beneath it. The pots were buried in a deep bed of bark that had previously been used by leather-makers. As this material slowly decomposed, it generated a gentle and remarkably consistent heat for months. The technique was introduced into England in the following generation, when Sir Matthew Decker, a merchant of Dutch origin, was so delighted with the first pineapple grown on his estate near London that he commissioned its portrait.",
         "answers": [
           {
-            "q": [1],
-            "s": "After evaluating many materials, including straw and wood shavings, Tudor found that sawdust gave the best protection, and it had the considerable advantage of costing almost nothing, since it was a waste product of the sawmills of Maine."
-          },
-          {
-            "q": [2],
-            "s": "The second development was the work of Nathaniel Wyeth, one of Tudor's suppliers, who in 1825 introduced a horse-drawn cutter that marked out the surface of a frozen pond in a regular grid."
-          },
-          {
-            "q": [2],
-            "s": "The new method produced uniform blocks which could be packed together closely, leaving little air between them, and it significantly reduced the cost of harvesting."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "With these improvements, Tudor attempted his most ambitious voyage. In 1833 a ship called the Tuscany left Boston for Calcutta, a journey of around four months that took it twice across the equator. Of the 180 tons of ice loaded at the start, roughly 100 tons arrived. The British residents of the city were astonished, and a special ice house was built by public subscription to receive future cargoes. For the next few decades, ice was a profitable export to India, and by the time of his death in 1864 Tudor had become one of the wealthiest men in Boston. His success also attracted competitors, and the business that he had started alone became a substantial industry.",
-        "answers": [
-          {
-            "q": [3],
-            "s": "The British residents of the city were astonished, and a special ice house was built by public subscription to receive future cargoes."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "At its height, in the second half of the century, the trade employed thousands of workers during the winter harvest, many of them farmers who had little alternative employment at that time of year. Ponds near Boston, including Walden Pond, where the writer Henry David Thoreau watched teams of ice cutters at work, were harvested on an industrial scale. Ice was stored in huge wooden warehouses beside the water and later carried by rail to the ports. Within the United States, too, demand increased rapidly. City households bought ice for their kitchens, and the meat and dairy industries used it to keep their products fresh while they were transported over long distances.",
-        "answers": [
-          {
-            "q": [4],
-            "s": "At its height, in the second half of the century, the trade employed thousands of workers during the winter harvest, many of them farmers who had little alternative employment at that time of year."
-          },
-          {
-            "q": [5],
-            "s": "Ice was stored in huge wooden warehouses beside the water and later carried by rail to the ports."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "The decline of the natural ice trade was gradual rather than sudden. Machines that could make ice artificially had been developed by the middle of the nineteenth century, but for many years they were expensive to run and the ice they produced was considered inferior. Natural ice, on the other hand, became increasingly difficult to obtain in a pure state, because many lakes near growing cities were polluted by sewage and industrial waste. Health authorities began to warn against using it, and manufactured ice, made from clean water, gained a reputation for being safer. Warm winters, which occasionally destroyed the harvest altogether, added to the uncertainty. By the 1920s, electric refrigerators were beginning to appear in households, and the trade that Tudor had established disappeared within a generation.",
-        "answers": [
-          {
-            "q": [6],
-            "s": "Natural ice, on the other hand, became increasingly difficult to obtain in a pure state, because many lakes near growing cities were polluted by sewage and industrial waste."
+            "q": [3]
           },
           {
             "q": [7],
-            "s": "Warm winters, which occasionally destroyed the harvest altogether, added to the uncertainty."
+            "s": "In the 1680s they succeeded in persuading the plant to fruit, and the secret lay beneath it. The pots were buried in a deep bed of bark that had previously been used by leather-makers. As this material slowly decomposed, it generated a gentle and remarkably consistent heat for months."
+          },
+          {
+            "q": [8],
+            "s": "The technique was introduced into England in the following generation, when Sir Matthew Decker, a merchant of Dutch origin, was so delighted with the first pineapple grown on his estate near London that he commissioned its portrait."
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "text": "The expense was extraordinary. When the construction of the building, the fuel and the gardeners' wages had been taken into consideration, a single fruit has been estimated to have cost as much as a new carriage. It would have been a waste simply to eat it. A pineapple was placed in the centre of the dinner table to be admired, and it might make an appearance at several parties in succession before it began to smell. Families who could not afford to buy one could rent one for the evening from a shop, on the understanding that it would be returned intact and subsequently sold to somebody richer. Servants who carried the fruit through the streets were considered to be in particular danger from thieves.",
+        "answers": [
+          {
+            "q": [4]
+          },
+          {
+            "q": [9],
+            "s": "It would have been a waste simply to eat it. A pineapple was placed in the centre of the dinner table to be admired, and it might make an appearance at several parties in succession before it began to smell."
+          },
+          {
+            "q": [10],
+            "s": "Families who could not afford to buy one could rent one for the evening from a shop, on the understanding that it would be returned intact and subsequently sold to somebody richer."
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "text": "An object so desirable was inevitably imitated. Manufacturers of pottery produced teapots, jugs and dishes in the form of pineapples, and stone ones were set on gateposts all over Britain and its American colonies, where in later times they were interpreted as a symbol of welcome. Undoubtedly the most remarkable example is a summer house in Scotland, constructed for the Earl of Dunmore in the eighteenth century, which is crowned by a stone pineapple fourteen metres high. It is so ingeniously carved that rainwater drains away from every one of its leaves and cannot freeze there and crack the stone.",
+        "answers": [
+          {
+            "q": [5]
+          },
+          {
+            "q": [11],
+            "s": "It is so ingeniously carved that rainwater drains away from every one of its leaves and cannot freeze there and crack the stone."
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "text": "It was technology that brought the reign of the pineapple to an end. During the nineteenth century steamships began to deliver them in enormous quantities, first from the West Indies and subsequently from the Azores, and a luxury once reserved for dukes was soon being sold by the slice from barrows in the street. The fashionable classes promptly lost interest, and hostesses looked elsewhere for something sufficiently impressive to display. The final step was taken in Hawaii, where a young American, James Dole, established a plantation in 1901. Since the fresh fruit could not survive the journey to the cities of the east coast, he put it in cans. The bottleneck was the preparation, which was done by hand, until Henry Ginaca, an engineer whom Dole employed, designed a machine in 1911 that could remove the skin and the core of a hundred fruits a minute. Within two decades Hawaii was supplying the greater part of the world's canned pineapple.",
+        "answers": [
+          {
+            "q": [6]
+          },
+          {
+            "q": [12],
+            "s": "The bottleneck was the preparation, which was done by hand, until Henry Ginaca, an engineer whom Dole employed, designed a machine in 1911 that could remove the skin and the core of a hundred fruits a minute."
+          }
+        ]
+      },
+      {
+        "label": "G",
+        "text": "Increasingly expensive labour eventually drove the industry out of Hawaii, and the leading producers nowadays include Costa Rica, Indonesia and the Philippines. Refrigerated ships have restored the fresh fruit to favour, and commercial varieties have been developed that are noticeably sweeter and less acidic than their predecessors. Even the waste has found a purpose: a designer working in the Philippines has developed a material resembling leather from the fibres of the leaves, which used to be burned after the harvest. The pineapple is no longer a symbol of anything in particular. It is available in supermarkets practically everywhere for less than the price of a cup of coffee, and hardly anybody would think of having one painted.",
+        "answers": [
+          {
+            "q": [13],
+            "s": "Even the waste has found a purpose: a designer working in the Philippines has developed a material resembling leather from the fibres of the leaves, which used to be burned after the harvest."
           }
         ]
       }
@@ -110,149 +106,160 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "SENTENCE_COMPLETION",
+      "type": "MATCHING_HEADINGS",
       "startNumber": 1,
-      "endNumber": 7,
-      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
-      "options": null,
-      "wordLimit": 1,
-      "layout": {
-        "title": "The natural ice trade",
-        "lines": [
-          {
-            "h": "Improvements"
-          },
-          {
-            "q": 1
-          },
-          {
-            "q": 2
-          },
-          {
-            "h": "The voyage to India"
-          },
-          {
-            "t": "1833: about 100 of 180 tons of ice reached Calcutta"
-          },
-          {
-            "q": 3
-          },
-          {
-            "h": "The industry at its height"
-          },
-          {
-            "q": 4
-          },
-          {
-            "q": 5
-          },
-          {
-            "h": "Reasons for decline"
-          },
-          {
-            "q": 6
-          },
-          {
-            "q": 7
-          },
-          {
-            "t": "home refrigerators from the 1920s"
-          }
-        ]
-      },
+      "endNumber": 6,
+      "instructions": "Reading Passage 1 has seven paragraphs, A–G. Choose the correct heading for paragraphs A–F from the list of headings below. Write the correct number, i–viii. There are more headings than you need.",
+      "optionList": [
+        {
+          "key": "i",
+          "text": "Decoration in many forms"
+        },
+        {
+          "key": "ii",
+          "text": "An unsuccessful attempt to steal a plant"
+        },
+        {
+          "key": "iii",
+          "text": "The price of showing off"
+        },
+        {
+          "key": "iv",
+          "text": "How the fruit lost its special status"
+        },
+        {
+          "key": "v",
+          "text": "A discovery made by chance"
+        },
+        {
+          "key": "vi",
+          "text": "Heat from an unlikely source"
+        },
+        {
+          "key": "vii",
+          "text": "Arguments over the origin of a name"
+        },
+        {
+          "key": "viii",
+          "text": "Obstacles to enjoying the fruit in northern countries"
+        }
+      ],
+      "wordLimit": null,
       "questions": [
         {
           "number": 1,
-          "text": "ice packed in ________, a cheap waste product",
-          "answer": "sawdust"
+          "text": "Paragraph A",
+          "answer": "v"
         },
         {
           "number": 2,
-          "text": "a horse-drawn cutter produced ________ blocks that could be stacked closely",
-          "answer": "uniform"
+          "text": "Paragraph B",
+          "answer": "viii"
         },
         {
           "number": 3,
-          "text": "an ice house in Calcutta was paid for by public ________",
-          "answer": "subscription"
+          "text": "Paragraph C",
+          "answer": "vi"
         },
         {
           "number": 4,
-          "text": "many winter workers were ________",
-          "answer": "farmers",
-          "acceptedAnswers": [
-            "farmers",
-            "farmer"
-          ]
+          "text": "Paragraph D",
+          "answer": "iii"
         },
         {
           "number": 5,
-          "text": "ice was taken from storage to the ports by ________",
-          "answer": "rail",
-          "acceptedAnswers": [
-            "rail",
-            "railway",
-            "train"
-          ]
+          "text": "Paragraph E",
+          "answer": "i"
         },
         {
           "number": 6,
-          "text": "lakes near cities became ________",
-          "answer": "polluted"
-        },
-        {
-          "number": 7,
-          "text": "harvests were sometimes lost because of warm ________",
-          "answer": "winters",
-          "acceptedAnswers": [
-            "winters",
-            "winter"
-          ]
+          "text": "Paragraph F",
+          "answer": "iv"
         }
       ]
     },
     {
       "order": 2,
-      "type": "TRUE_FALSE_NOT_GIVEN",
-      "startNumber": 8,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 7,
       "endNumber": 13,
-      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
-      "options": [
-        "TRUE",
-        "FALSE",
-        "NOT GIVEN"
-      ],
-      "wordLimit": null,
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "The pineapple in Europe and beyond",
+        "lines": [
+          {
+            "h": "Growing the fruit"
+          },
+          {
+            "q": 7
+          },
+          {
+            "q": 8
+          },
+          {
+            "h": "A sign of wealth"
+          },
+          {
+            "q": 9
+          },
+          {
+            "q": 10
+          },
+          {
+            "q": 11
+          },
+          {
+            "h": "Modern times"
+          },
+          {
+            "q": 12
+          },
+          {
+            "q": 13
+          }
+        ]
+      },
       "questions": [
         {
+          "number": 7,
+          "text": "Dutch gardeners kept the plants warm by using old ________",
+          "answer": "bark"
+        },
+        {
           "number": 8,
-          "text": "Tudor studied at university before starting his business.",
-          "answer": "FALSE"
+          "text": "an artist was paid to produce a ________ of Matthew Decker's first fruit",
+          "answer": "portrait"
         },
         {
           "number": 9,
-          "text": "Most of the ice sent to Martinique melted during the voyage.",
-          "answer": "FALSE"
+          "text": "the same pineapple could be displayed at a number of ________",
+          "answer": "parties"
         },
         {
           "number": 10,
-          "text": "Tudor's first ice house was built in Havana.",
-          "answer": "TRUE"
+          "text": "less wealthy people could ________ a pineapple for a short time",
+          "answer": "rent"
         },
         {
           "number": 11,
-          "text": "Bar owners in the Caribbean were reluctant to accept Tudor's offer.",
-          "answer": "NOT GIVEN"
+          "text": "Dunmore's building: a special design protects the ________ of the stone fruit from damage by ice",
+          "answer": "leaves",
+          "acceptedAnswers": [
+            "leaves",
+            "leaf"
+          ]
         },
         {
           "number": 12,
-          "text": "Tudor continued his business despite being sent to prison.",
-          "answer": "TRUE"
+          "text": "Ginaca's machine took away the outside and the ________ of each fruit",
+          "answer": "core"
         },
         {
           "number": 13,
-          "text": "Nathaniel Wyeth later became a business rival of Tudor.",
-          "answer": "NOT GIVEN"
+          "text": "a new product similar to ________ is now made from parts of the plant that were once destroyed",
+          "answer": "leather"
         }
       ]
     }

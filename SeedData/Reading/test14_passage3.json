@@ -8,115 +8,211 @@
   },
   "passage": {
     "order": 3,
-    "title": "The Myth of Multitasking",
+    "title": "Do Novels Make Us Kinder?",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
         "label": "",
-        "text": "Few habits are as characteristic of modern life as the attempt to do several things at once. We answer emails during meetings, listen to podcasts while cooking and check our phones while watching television, and many of us take some pride in our ability to keep so many activities going at the same time. Job advertisements regularly ask for candidates who can multitask, as though it were a skill like any other. Yet the psychological research on the subject paints a rather different picture, and it suggests that much of what we call multitasking is not what we imagine it to be.",
+        "text": "In the eighteenth and nineteenth centuries respectable people worried about novels in much the same way that their descendants worry about video games. Fiction, it was said, inflamed the imagination, encouraged idleness, and gave young women in particular unrealistic expectations of marriage. Clergymen preached against it. Today the accusation has been turned on its head. Reading novels, we are frequently informed, is not merely harmless but morally improving: by allowing us to inhabit the minds of other people, it makes us more sensitive to their feelings and consequently kinder. The claim appears in newspaper articles, in speeches by politicians and in the publicity of libraries. As somebody who has spent a considerable part of my life reading fiction, and has been paid for some of it, I would naturally like to believe this. That is precisely why I think it deserves to be treated with suspicion.",
         "answers": [
-          {
-            "q": [27],
-            "s": "We answer emails during meetings, listen to podcasts while cooking and check our phones while watching television, and many of us take some pride in our ability to keep so many activities going at the same time."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "The central finding is that, for most tasks that require conscious attention, the brain does not genuinely perform two activities simultaneously. Instead, it switches rapidly between them, and each switch carries a cost. In a series of experiments published in 2001, Joshua Rubinstein, David Meyer and Jeffrey Evans asked participants to alternate between different kinds of task, such as solving mathematical problems and classifying geometric shapes. Every time participants changed from one task to another, they lost time, and the loss was greater when the tasks were more complex or less familiar. Individually, these delays amounted to only fractions of a second. Nevertheless, the researchers estimated that frequent switching could substantially reduce productivity over the course of a working day.",
-        "answers": [
-          {
-            "q": [28, 32],
-            "s": "Every time participants changed from one task to another, they lost time, and the loss was greater when the tasks were more complex or less familiar."
-          },
           {
             "q": [36],
-            "s": "Nevertheless, the researchers estimated that frequent switching could substantially reduce productivity over the course of a working day."
+            "s": "In the eighteenth and nineteenth centuries respectable people worried about novels in much the same way that their descendants worry about video games. Fiction, it was said, inflamed the imagination, encouraged idleness, and gave young women in particular unrealistic expectations of marriage."
+          },
+          {
+            "q": [27],
+            "s": "As somebody who has spent a considerable part of my life reading fiction, and has been paid for some of it, I would naturally like to believe this. That is precisely why I think it deserves to be treated with suspicion."
           }
         ]
       },
       {
         "label": "",
-        "text": "This does not mean that we can never do two things at once. Activities that have become automatic through long practice, such as walking or, for an experienced driver, changing gear, demand little attention and can be combined with other tasks fairly easily. The difficulty arises when two activities compete for the same mental resources. Listening to music while running causes few problems, whereas holding a conversation while writing an email, both of which involve language, is a very different matter. This explains why a driver who talks on a phone is more likely to miss important events on the road even when the phone is hands-free. The problem lies not in the hands but in the attention that the conversation requires.",
+        "text": "The scientific evidence is not imaginary. In 2013 two psychologists in New York, David Kidd and Emanuele Castano, published an experiment that was reported around the world. Participants were asked to read a short extract, and then to look at photographs showing only the eyes of a number of actors and identify the emotion being expressed. Those who had been given literary fiction performed slightly better than those who had read popular thrillers, non-fiction or nothing at all. The explanation, the authors proposed, was that literary writers leave a great deal unsaid. Their characters are complicated and sometimes contradictory, and readers must work out for themselves what is going on inside them, exercising the same ability that they need in ordinary social life.",
         "answers": [
           {
-            "q": [33],
-            "s": "The difficulty arises when two activities compete for the same mental resources."
+            "q": [28, 37],
+            "s": "The explanation, the authors proposed, was that literary writers leave a great deal unsaid. Their characters are complicated and sometimes contradictory, and readers must work out for themselves what is going on inside them, exercising the same ability that they need in ordinary social life."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "Unfortunately, the finding has not proved robust. Several groups of researchers have repeated the procedure with far larger numbers of participants, and most have been unable to reproduce the effect. This should not astonish anyone. It would be remarkable if a few pages, read in a laboratory by a person who had not chosen them, could transform a skill that has been developing since infancy. Studies of lifelong habits look more promising: people who recognise the names of many novelists do tend to score higher on tests of social understanding. But here we encounter a familiar difficulty. Perhaps fiction makes its readers perceptive; perhaps perceptive people are attracted to fiction. The figures alone cannot tell us which.",
+        "answers": [
+          {
+            "q": [31],
+            "s": "Several groups of researchers have repeated the procedure with far larger numbers of participants, and most have been unable to reproduce the effect. This should not astonish anyone."
           },
+          {
+            "q": [29],
+            "s": "But here we encounter a familiar difficulty. Perhaps fiction makes its readers perceptive; perhaps perceptive people are attracted to fiction. The figures alone cannot tell us which."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "Suppose, however, that the connection is genuine, and that habitual readers really are more skilled at knowing what others feel. It still does not follow that they are kinder. Understanding a person and caring about that person are entirely different matters. A successful swindler must have an excellent idea of what is passing through the mind of his victim, and so must anyone who is truly accomplished at cruelty. History offers little reassurance. Some of the most brutal regimes of the twentieth century were administered by men with impressive private libraries, who could weep over the misfortunes of an invented heroine in the evening and sign orders for executions the following morning. Fiction may have sharpened their perceptions. It evidently did nothing to redirect them.",
+        "answers": [
           {
             "q": [30],
-            "s": "This explains why a driver who talks on a phone is more likely to miss important events on the road even when the phone is hands-free."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "A related question is whether people who multitask frequently become better at it. In 2009, a team at Stanford University led by Eyal Ophir, Clifford Nass and Anthony Wagner compared people who reported heavy use of several types of media at the same time with those who rarely did so. Contrary to the researchers' expectations, the heavy multitaskers performed worse on a range of tests, including one that measured how efficiently they could switch between tasks. They also appeared to be more easily distracted by irrelevant information. The study attracted a great deal of public attention, but it is important to recognise that it showed only an association. It could not establish whether multitasking had caused the difficulties, or whether people who are easily distracted are simply more inclined to multitask in the first place.",
-        "answers": [
-          {
-            "q": [37],
-            "s": "They also appeared to be more easily distracted by irrelevant information."
-          },
-          {
-            "q": [34],
-            "s": "The study attracted a great deal of public attention, but it is important to recognise that it showed only an association."
-          },
-          {
-            "q": [34],
-            "s": "It could not establish whether multitasking had caused the difficulties, or whether people who are easily distracted are simply more inclined to multitask in the first place."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "There is also evidence that a small minority of people are genuinely good at doing two demanding things at once. In a driving simulator study, Jason Watson and David Strayer found that around two and a half per cent of participants showed no decline in performance when they drove while carrying out a difficult memory task. These so-called supertaskers have attracted considerable interest from researchers, but their rarity is perhaps the most significant finding. For the overwhelming majority of people, the belief that they belong to this group is almost certainly mistaken. Indeed, several studies have found that those who rate their own multitasking ability most highly tend to perform no better, and sometimes worse, than others.",
-        "answers": [
-          {
-            "q": [35],
-            "s": "For the overwhelming majority of people, the belief that they belong to this group is almost certainly mistaken."
+            "s": "A successful swindler must have an excellent idea of what is passing through the mind of his victim, and so must anyone who is truly accomplished at cruelty."
           },
           {
             "q": [38],
-            "s": "Indeed, several studies have found that those who rate their own multitasking ability most highly tend to perform no better, and sometimes worse, than others."
+            "s": "Some of the most brutal regimes of the twentieth century were administered by men with impressive private libraries, who could weep over the misfortunes of an invented heroine in the evening and sign orders for executions the following morning."
           }
         ]
       },
       {
         "label": "",
-        "text": "What, then, should we conclude? I do not believe that the research justifies the more alarmist claims that are sometimes made, for example that digital devices are permanently damaging our capacity to concentrate. The evidence for long-term effects remains limited and inconsistent. However, the immediate costs of switching between tasks are well established, and they are large enough to matter. Organisations that expect employees to respond instantly to messages may be reducing the quality of the work they care about most, and individuals who wish to work efficiently would do well to set aside periods during which notifications are switched off. In education, too, there is a strong case for discouraging students from using their phones during lectures, not least because the distraction affects those sitting nearby as well as the user.",
+        "text": "There is a further objection, which I find more troubling. The sympathy that we feel for fictional characters is remarkably inexpensive. They never ask us for money, they do not telephone at inconvenient moments, and when we are tired of them we can close the book. The philosopher Jean-Jacques Rousseau complained of something similar in 1758, although his target was the theatre: audiences who had shed tears over imaginary sufferings, he suggested, went home with the agreeable impression that they had already done their duty. I recognise the experience. I have finished more than one novel about poverty in a glow of compassion and then walked past a man sleeping in a doorway.",
         "answers": [
           {
-            "q": [31],
-            "s": "I do not believe that the research justifies the more alarmist claims that are sometimes made, for example that digital devices are permanently damaging our capacity to concentrate."
-          },
-          {
-            "q": [31],
-            "s": "The evidence for long-term effects remains limited and inconsistent."
-          },
-          {
             "q": [39],
-            "s": "Organisations that expect employees to respond instantly to messages may be reducing the quality of the work they care about most, and individuals who wish to work efficiently would do well to set aside periods during which notifications are switched off."
+            "s": "The sympathy that we feel for fictional characters is remarkably inexpensive. They never ask us for money, they do not telephone at inconvenient moments, and when we are tired of them we can close the book."
           },
           {
-            "q": [40],
-            "s": "In education, too, there is a strong case for discouraging students from using their phones during lectures, not least because the distraction affects those sitting nearby as well as the user."
+            "q": [32],
+            "s": "audiences who had shed tears over imaginary sufferings, he suggested, went home with the agreeable impression that they had already done their duty. I recognise the experience. I have finished more than one novel about poverty in a glow of compassion and then walked past a man sleeping in a doorway."
           }
         ]
       },
       {
         "label": "",
-        "text": "Perhaps the most useful lesson of the research is a modest one. Multitasking feels productive because it keeps us busy and gives us a constant sense of activity. But being busy is not the same as making progress, and the impression of efficiency that comes from juggling several tasks is, for most of us, largely an illusion. None of this requires us to abandon technology; it simply requires us to use it deliberately, deciding when we wish to be available rather than allowing every message to interrupt whatever we happen to be doing. Concentrating on one thing at a time may seem old-fashioned, yet it remains the most reliable way of doing things well."
+        "text": "None of this means that novels are of no moral significance. Harriet Beecher Stowe's Uncle Tom's Cabin, published in 1852, persuaded countless readers in the northern United States to regard slavery as an outrage rather than a distant political question, and Charles Dickens did a great deal to make the British public notice the children in its workhouses. But it is worth considering what those books had in common. They arrived when campaigns for reform were already under way, and they gave their readers something definite to be angry about and something to do. The novel supplied the faces; the movement supplied the direction. Separated from any such movement, a powerful story may produce nothing except a powerful mood.",
+        "answers": [
+          {
+            "q": [40],
+            "s": "They arrived when campaigns for reform were already under way, and they gave their readers something definite to be angry about and something to do."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "My real quarrel is with the assumption that reading requires a justification of this kind. Nobody demands that football should make its supporters more generous, or that a walk in the mountains should improve their character. To recommend novels as a species of moral exercise is to make them sound like medicine, and I suspect that it discourages more children than it converts. We should read fiction because it is absorbing, because it is frequently funny, and because a life contains room for only a limited number of experiences and novels offer us some of the others. If we occasionally emerge from them a little less certain that everybody thinks as we do, that is a welcome bonus. It is not the reason for opening the book.",
+        "answers": [
+          {
+            "q": [34],
+            "s": "Nobody demands that football should make its supporters more generous, or that a walk in the mountains should improve their character."
+          },
+          {
+            "q": [35],
+            "s": "To recommend novels as a species of moral exercise is to make them sound like medicine, and I suspect that it discourages more children than it converts."
+          }
+        ]
       }
     ]
   },
   "questionGroups": [
     {
       "order": 1,
-      "type": "YES_NO_NOT_GIVEN",
+      "type": "MULTIPLE_CHOICE",
       "startNumber": 27,
-      "endNumber": 31,
+      "endNumber": 30,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 27,
+          "text": "Why does the writer have doubts about the modern claim that novels improve people?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has never been studied scientifically."
+            },
+            {
+              "key": "B",
+              "text": "It is made mainly by people who seldom read."
+            },
+            {
+              "key": "C",
+              "text": "It is something that the writer would be pleased to accept."
+            },
+            {
+              "key": "D",
+              "text": "It is based on old-fashioned ideas about women."
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "According to Kidd and Castano, literary fiction had an effect because it",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "forced readers to think about what characters were feeling."
+            },
+            {
+              "key": "B",
+              "text": "contained detailed descriptions of people's faces."
+            },
+            {
+              "key": "C",
+              "text": "was more enjoyable than the other texts."
+            },
+            {
+              "key": "D",
+              "text": "described situations that readers had experienced themselves."
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "What does the writer suggest about people who know the names of many novelists?",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "They have usually read fiction since early childhood."
+            },
+            {
+              "key": "B",
+              "text": "Their answers in tests cannot be trusted."
+            },
+            {
+              "key": "C",
+              "text": "They are less perceptive than they think they are."
+            },
+            {
+              "key": "D",
+              "text": "Their social skills may not be a result of their reading."
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "The writer mentions a swindler in order to show that",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "criminals often have little education."
+            },
+            {
+              "key": "B",
+              "text": "understanding other people can be used for bad purposes."
+            },
+            {
+              "key": "C",
+              "text": "it is difficult to know what others are thinking."
+            },
+            {
+              "key": "D",
+              "text": "people who read are easily deceived."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "YES_NO_NOT_GIVEN",
+      "startNumber": 31,
+      "endNumber": 35,
       "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
       "options": [
         "YES",
@@ -126,131 +222,29 @@
       "wordLimit": null,
       "questions": [
         {
-          "number": 27,
-          "text": "Many people are proud of being able to do several things at the same time.",
-          "answer": "YES"
-        },
-        {
-          "number": 28,
-          "text": "The time lost in switching between tasks increases when the tasks are more difficult.",
-          "answer": "YES"
-        },
-        {
-          "number": 29,
-          "text": "Listening to music helps runners to perform better.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 30,
-          "text": "Using a hands-free phone while driving is as safe as not talking at all.",
-          "answer": "NO"
-        },
-        {
           "number": 31,
-          "text": "It has been proved that digital devices cause lasting damage to concentration.",
+          "text": "It is surprising that other researchers did not get the same result as Kidd and Castano.",
           "answer": "NO"
-        }
-      ]
-    },
-    {
-      "order": 2,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 32,
-      "endNumber": 35,
-      "instructions": "Choose the correct letter, A, B, C or D.",
-      "wordLimit": null,
-      "questions": [
+        },
         {
           "number": 32,
-          "text": "What did the experiments by Rubinstein, Meyer and Evans show?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "The delays caused by switching were too small to be important."
-            },
-            {
-              "key": "B",
-              "text": "Switching took longer when the tasks were less familiar."
-            },
-            {
-              "key": "C",
-              "text": "Participants preferred to complete one task before starting another."
-            },
-            {
-              "key": "D",
-              "text": "Mathematical problems caused longer delays than other tasks."
-            }
-          ]
+          "text": "Stories about suffering can leave people feeling wrongly satisfied with themselves.",
+          "answer": "YES"
         },
         {
           "number": 33,
-          "text": "According to the third paragraph, two activities are difficult to combine when they",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "both involve physical movement."
-            },
-            {
-              "key": "B",
-              "text": "continue for a long period of time."
-            },
-            {
-              "key": "C",
-              "text": "make demands on the same mental resources."
-            },
-            {
-              "key": "D",
-              "text": "both involve the use of electronic devices."
-            }
-          ]
+          "text": "Plays have a stronger effect on people's emotions than novels do.",
+          "answer": "NOT GIVEN"
         },
         {
           "number": 34,
-          "text": "What does the writer say about the study at Stanford University?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "It did not show that multitasking was the cause of the problems."
-            },
-            {
-              "key": "B",
-              "text": "Its results confirmed what the researchers had predicted."
-            },
-            {
-              "key": "C",
-              "text": "It received less attention than it deserved."
-            },
-            {
-              "key": "D",
-              "text": "Its participants were all heavy users of media."
-            }
-          ]
+          "text": "People expect sport to have a good influence on those who watch it.",
+          "answer": "NO"
         },
         {
           "number": 35,
-          "text": "What is the writer's main point about supertaskers?",
-          "answer": "D",
-          "options": [
-            {
-              "key": "A",
-              "text": "They deserve more attention from researchers."
-            },
-            {
-              "key": "B",
-              "text": "Most of them are experienced drivers."
-            },
-            {
-              "key": "C",
-              "text": "Their ability can be developed through practice."
-            },
-            {
-              "key": "D",
-              "text": "Few people who think they are supertaskers really are."
-            }
-          ]
+          "text": "Telling children that fiction is good for them may put them off reading.",
+          "answer": "YES"
         }
       ]
     },
@@ -263,59 +257,59 @@
       "optionList": [
         {
           "key": "A",
-          "text": "may be harming the quality of important work."
+          "text": "make no demands on the people who feel sorry for them."
         },
         {
           "key": "B",
-          "text": "were more easily distracted by information that did not matter."
+          "text": "were based on the personal experience of their authors."
         },
         {
           "key": "C",
-          "text": "are more likely to have accidents on the road."
+          "text": "expect readers to discover certain things for themselves."
         },
         {
           "key": "D",
-          "text": "could greatly reduce the amount of work done in a day."
+          "text": "appeared at a time when other people were already working for change."
         },
         {
           "key": "E",
-          "text": "may disturb the people around them."
+          "text": "were believed to have a bad influence on readers."
         },
         {
           "key": "F",
-          "text": "should be given training in managing their time."
+          "text": "enjoyed literature without becoming less cruel."
         },
         {
           "key": "G",
-          "text": "are not usually better at it than other people."
+          "text": "are always described in great detail."
         }
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 36,
-          "text": "Rubinstein, Meyer and Evans believed that frequent switching",
-          "answer": "D"
+          "text": "In earlier centuries, novels",
+          "answer": "E"
         },
         {
           "number": 37,
-          "text": "In the Stanford study, people who often used several media at once",
-          "answer": "B"
+          "text": "Writers of literary fiction",
+          "answer": "C"
         },
         {
           "number": 38,
-          "text": "People who believe they are very good at multitasking",
-          "answer": "G"
+          "text": "The officials of some violent governments",
+          "answer": "F"
         },
         {
           "number": 39,
-          "text": "Organisations that expect immediate replies to messages",
+          "text": "The characters in a novel",
           "answer": "A"
         },
         {
           "number": 40,
-          "text": "Students who use their phones during lectures",
-          "answer": "E"
+          "text": "The books by Stowe and Dickens",
+          "answer": "D"
         }
       ]
     }

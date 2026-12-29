@@ -8,106 +8,106 @@
   },
   "passage": {
     "order": 3,
-    "title": "Rethinking the Open-Plan Office",
+    "title": "The Shorter Week",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
         "label": "",
-        "text": "Walk into almost any new office building today and you are likely to find the same scene: long rows of desks without walls between them, a few glass-fronted meeting rooms, perhaps a kitchen area with sofas and a table-tennis table. The open-plan office has become so familiar that it is easy to forget it was once a radical idea. Its supporters have always claimed that removing walls encourages employees to talk to one another, share ideas and work as a team. Its critics have argued, with increasing confidence in recent years, that it achieves almost exactly the opposite. Having spent much of my career studying the way people use workplaces, I have come to believe that both sides have overlooked something important.",
+        "text": "In 1930, in the middle of an economic catastrophe, the economist John Maynard Keynes published an essay about the lives his grandchildren would lead. Technical progress, he calculated, would make society so productive that by 2030 nobody would need to work for more than about fifteen hours a week, and the great difficulty would be to know what to do with the remainder. He was right about the progress and hopelessly wrong about the hours. The majority of full-time employees in prosperous countries still work for around forty, distributed over five days, exactly as their grandparents did. Recently, however, the idea that one of those days might simply be abolished, without any reduction in pay, has moved from the margins of political debate towards the centre.",
         "answers": [
           {
             "q": [32],
-            "s": "Having spent much of my career studying the way people use workplaces, I have come to believe that both sides have overlooked something important."
+            "s": "In 1930, in the middle of an economic catastrophe, the economist John Maynard Keynes published an essay about the lives his grandchildren would lead. Technical progress, he calculated, would make society so productive that by 2030 nobody would need to work for more than about fifteen hours a week"
           }
         ]
       },
       {
         "label": "",
-        "text": "The idea is older than many people realise. In the early twentieth century, large companies arranged their clerks in rows of identical desks, closely supervised by managers who sat at the front, in an arrangement deliberately modelled on the factory floor. The aim was efficiency and control, not creativity. A very different vision emerged in Germany in the late 1950s, when a team of consultants proposed the 'office landscape', in which desks were grouped irregularly according to which employees needed to communicate with each other, separated by plants and low screens. This approach was intended to reflect the actual flow of work in an organisation rather than its hierarchy, and it was widely admired. Yet as the idea spread, it was frequently reduced to its cheapest form: rows of desks packed as closely together as possible.",
+        "text": "The five-day week, we should remember, is not a law of nature. It was itself originally regarded as a dangerous experiment. When Henry Ford closed his car factories on Saturdays in 1926, many of his fellow industrialists confidently predicted disaster. Ford was no sentimentalist. Workers with leisure, he argued, would want clothes, food and transport, and people who had no time to use a motor car would never buy one. He also expected his men to accomplish as much in five days as they formerly had in six, and subsequent experience suggests that this expectation was broadly justified. Those who assure us that business could not possibly survive a further reduction are repeating, almost word for word, the arguments of a century ago.",
         "answers": [
           {
             "q": [27],
-            "s": "In the early twentieth century, large companies arranged their clerks in rows of identical desks, closely supervised by managers who sat at the front, in an arrangement deliberately modelled on the factory floor."
+            "s": "The five-day week, we should remember, is not a law of nature. It was itself originally regarded as a dangerous experiment."
           },
           {
             "q": [33],
-            "s": "A very different vision emerged in Germany in the late 1950s, when a team of consultants proposed the 'office landscape', in which desks were grouped irregularly according to which employees needed to communicate with each other, separated by plants and low screens."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "That, I believe, is the heart of the matter. Whatever the stated reasons for adopting an open plan, the most persuasive argument for many organisations has been financial. Fitting more people into less space reduces the cost of rent, heating and lighting, and in cities where office space is expensive, the savings can be considerable. There is nothing wrong with saving money, of course, but it is worth being transparent about the motive. When a company announces that it is removing private offices in order to improve collaboration, employees are entitled to be a little sceptical.",
-        "answers": [
-          {
-            "q": [34],
-            "s": "Whatever the stated reasons for adopting an open plan, the most persuasive argument for many organisations has been financial."
-          },
-          {
-            "q": [36],
-            "s": "There is nothing wrong with saving money, of course, but it is worth being transparent about the motive."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "The research evidence certainly gives them substantial grounds for doubt. In one widely reported study, researchers at Harvard Business School used electronic badges to record the interactions of employees at two companies before and after they moved from individual workspaces to an open plan. Contrary to what management had expected, face-to-face conversation fell by around seventy per cent, while the use of email and instant messaging increased. The researchers suggested that when people feel constantly observed, they withdraw into their own work, often wearing headphones as a signal that they do not wish to be disturbed. Other studies have found that noise, particularly overheard conversation, is the most common complaint in open-plan offices, and that it is especially harmful to tasks requiring concentration, such as writing or calculation.",
-        "answers": [
-          {
-            "q": [35],
-            "s": "Contrary to what management had expected, face-to-face conversation fell by around seventy per cent, while the use of email and instant messaging increased."
+            "s": "Ford was no sentimentalist. Workers with leisure, he argued, would want clothes, food and transport, and people who had no time to use a motor car would never buy one."
           },
           {
             "q": [28],
-            "s": "Other studies have found that noise, particularly overheard conversation, is the most common complaint in open-plan offices, and that it is especially harmful to tasks requiring concentration, such as writing or calculation."
+            "s": "Those who assure us that business could not possibly survive a further reduction are repeating, almost word for word, the arguments of a century ago."
           }
         ]
       },
       {
         "label": "",
-        "text": "It would be easy to conclude from this that the open-plan office has simply failed, and that we should return to the corridors of closed rooms that were common in the middle of the twentieth century. I do not accept this conclusion. Private offices have their own disadvantages: they are expensive, they tend to reflect status rather than need, and they can isolate people from their colleagues to an unhealthy degree. Newcomers, in particular, often learn a great deal simply by overhearing how experienced colleagues deal with difficult problems, an advantage that largely disappears behind closed doors.",
+        "text": "There is, furthermore, respectable evidence that excessive hours are a poor bargain. John Pencavel, an economist at Stanford, examined records of British women who manufactured ammunition during the First World War, and discovered that beyond approximately fifty hours a week each additional hour yielded less and less, until those who worked seventy produced scarcely more than those who worked fifty-six. They were completely exhausted, and exhausted people inevitably make mistakes. Office workers do not lift shells, but anybody who has attempted to write a report at eight o'clock in the evening will immediately recognise the pattern. In 1955 the historian Cyril Northcote Parkinson observed, only half in jest, that a task expands to fill whatever time has been set aside for it.",
         "answers": [
           {
-            "q": [38],
-            "s": "It would be easy to conclude from this that the open-plan office has simply failed, and that we should return to the corridors of closed rooms that were common in the middle of the twentieth century."
+            "q": [34],
+            "s": "John Pencavel, an economist at Stanford, examined records of British women who manufactured ammunition during the First World War, and discovered that beyond approximately fifty hours a week each additional hour yielded less and less, until those who worked seventy produced scarcely more than those who worked fifty-six."
+          },
+          {
+            "q": [36],
+            "s": "In 1955 the historian Cyril Northcote Parkinson observed, only half in jest, that a task expands to fill whatever time has been set aside for it."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "Recent experiments apparently support the reformers. In Iceland some 2,500 public employees reduced their hours between 2015 and 2019, and services were maintained or improved. In Britain sixty-one companies, with about 2,900 employees, tested a four-day week for six months in 2022. Participants reported that they slept better and felt calmer, resignations fell dramatically, and the overwhelming majority of the companies decided to continue. Juliet Schor, an American sociologist who helped to direct the research, had maintained since the early 1990s that modern societies have taken the rewards of rising productivity in the form of goods rather than time, and that they were never really consulted about the choice.",
+        "answers": [
+          {
+            "q": [35],
+            "s": "Juliet Schor, an American sociologist who helped to direct the research, had maintained since the early 1990s that modern societies have taken the rewards of rising productivity in the form of goods rather than time, and that they were never really consulted about the choice."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "I find these results encouraging, but they should be interpreted with caution. The companies had volunteered. A firm whose director is enthusiastic, and whose staff know that a valued privilege will be withdrawn if output falls, is hardly typical of the economy as a whole. Most were relatively small, and a considerable proportion specialised in activities such as marketing or consultancy, in which a day can be saved by cancelling unnecessary meetings. There are no unnecessary meetings on a hospital ward at three in the morning. A nurse cannot care for five days' worth of patients in four, nor can a bus driver complete the route in less time by concentrating harder. In such occupations a shorter week means more staff, and somebody must pay for them.",
+        "answers": [
+          {
+            "q": [37],
+            "s": "The companies had volunteered. A firm whose director is enthusiastic, and whose staff know that a valued privilege will be withdrawn if output falls, is hardly typical of the economy as a whole."
           },
           {
             "q": [38],
-            "s": "I do not accept this conclusion."
-          },
+            "s": "There are no unnecessary meetings on a hospital ward at three in the morning. A nurse cannot care for five days' worth of patients in four, nor can a bus driver complete the route in less time by concentrating harder. In such occupations a shorter week means more staff, and somebody must pay for them."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "This does not seem to me a reason for abandoning the idea, but it does oblige us to be honest about it. What is frequently presented as a gift that costs nothing is, for a substantial proportion of the workforce, a political decision about government expenditure. If we make it only where it is free, we shall create a society in which consultants enjoy long weekends while those who clean their offices do not. That division already exists to some extent, since the freedom to work from home has been distributed in exactly the same unequal fashion. I would be sorry to see it become wider in the name of progress.",
+        "answers": [
           {
             "q": [39],
-            "s": "Newcomers, in particular, often learn a great deal simply by overhearing how experienced colleagues deal with difficult problems, an advantage that largely disappears behind closed doors."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "The more useful lesson from the research, in my view, is that no single type of space suits every kind of work. Writing a report, negotiating with a client and discussing ideas with colleagues are very different activities, and it makes little sense to expect people to do all of them at the same desk. Some organisations have responded by introducing what is sometimes called 'activity-based' working, in which employees have no fixed desk but choose from a range of spaces, including quiet rooms, small booths for telephone calls and larger areas for group work, depending on what they need to do at a particular moment."
-      },
-      {
-        "label": "",
-        "text": "This approach has real promise, but it is not without problems of its own. Studies of activity-based offices have found that many employees continue to sit in the same place every day, partly from habit and partly because searching for a free desk each morning is tiresome. Others complain that they lose the sense of belonging that comes from having a place of one's own, however small. And if the number of quiet spaces is insufficient, as is often the case when such schemes are introduced primarily to reduce costs, the result is simply an open-plan office with fewer desks than employees.",
-        "answers": [
-          {
-            "q": [29],
-            "s": "Studies of activity-based offices have found that many employees continue to sit in the same place every day, partly from habit and partly because searching for a free desk each morning is tiresome."
+            "s": "If we make it only where it is free, we shall create a society in which consultants enjoy long weekends while those who clean their offices do not."
           },
           {
             "q": [30],
-            "s": "And if the number of quiet spaces is insufficient, as is often the case when such schemes are introduced primarily to reduce costs, the result is simply an open-plan office with fewer desks than employees."
+            "s": "That division already exists to some extent, since the freedom to work from home has been distributed in exactly the same unequal fashion."
+          },
+          {
+            "q": [39],
+            "s": "I would be sorry to see it become wider in the name of progress."
           }
         ]
       },
       {
         "label": "",
-        "text": "What, then, should organisations do? The answer is less dramatic than either side of the debate would like. Before designing a workplace, managers should find out what their employees actually spend their time doing, and provide different spaces in proportion to those needs. They should also give staff a genuine say in how the space is used, since people tolerate a great deal more when they feel they have some control over their environment. Above all, they should stop expecting the layout of an office to transform the culture of an organisation on its own. Walls, or the absence of them, certainly matter; but they matter far less than the way people are managed and the trust that exists between them.",
+        "text": "Perhaps the mistake lies in our obsession with the day as a unit. A parent of young children might prefer five short days that end when school does; somebody responsible for an elderly relative in another city might prefer to work intensively for three weeks and be absent for the fourth. What people chiefly complain of, when they are asked, is not the number of hours but the lack of any control over them. If the present enthusiasm for a four-day week merely replaces one rigid timetable with another, an opportunity will have been wasted. Keynes supposed that the question of how to spend our additional freedom would arise automatically once we had become sufficiently rich. We are considerably wealthier than his contemporaries could have imagined, and we have scarcely begun to ask it.",
         "answers": [
           {
+            "q": [40],
+            "s": "What people chiefly complain of, when they are asked, is not the number of hours but the lack of any control over them."
+          },
+          {
             "q": [31],
-            "s": "They should also give staff a genuine say in how the space is used, since people tolerate a great deal more when they feel they have some control over their environment."
+            "s": "If the present enthusiasm for a four-day week merely replaces one rigid timetable with another, an opportunity will have been wasted."
           }
         ]
       }
@@ -116,176 +116,9 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "MATCHING_INFORMATION",
+      "type": "YES_NO_NOT_GIVEN",
       "startNumber": 27,
       "endNumber": 31,
-      "instructions": "Complete each sentence with the correct ending, A–G, below. Write the correct letter, A–G.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "may not provide enough quiet places to work."
-        },
-        {
-          "key": "B",
-          "text": "is a particular problem for tasks that need concentration."
-        },
-        {
-          "key": "C",
-          "text": "are more willing to accept the disadvantages of their workplace."
-        },
-        {
-          "key": "D",
-          "text": "were arranged in a similar way to factories."
-        },
-        {
-          "key": "E",
-          "text": "can change the culture of an organisation by itself."
-        },
-        {
-          "key": "F",
-          "text": "often choose to sit in the same place each day."
-        },
-        {
-          "key": "G",
-          "text": "are less likely to communicate by email."
-        }
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 27,
-          "text": "Offices in the early twentieth century",
-          "answer": "D"
-        },
-        {
-          "number": 28,
-          "text": "Overheard conversation",
-          "answer": "B"
-        },
-        {
-          "number": 29,
-          "text": "Employees in activity-based offices",
-          "answer": "F"
-        },
-        {
-          "number": 30,
-          "text": "Schemes introduced mainly to save money",
-          "answer": "A"
-        },
-        {
-          "number": 31,
-          "text": "Staff who feel they have some control over their surroundings",
-          "answer": "C"
-        }
-      ]
-    },
-    {
-      "order": 2,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 32,
-      "endNumber": 35,
-      "instructions": "Choose the correct letter, A, B, C or D.",
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 32,
-          "text": "In the first paragraph, the writer suggests that",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "open-plan offices have only recently been introduced."
-            },
-            {
-              "key": "B",
-              "text": "the debate about open-plan offices has missed an important point."
-            },
-            {
-              "key": "C",
-              "text": "most employees now prefer to work in open-plan offices."
-            },
-            {
-              "key": "D",
-              "text": "critics of open-plan offices have become less certain of their views."
-            }
-          ]
-        },
-        {
-          "number": 33,
-          "text": "What does the writer say about the 'office landscape'?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "It was designed to show which employees were most senior."
-            },
-            {
-              "key": "B",
-              "text": "It was based on the ways in which people needed to communicate."
-            },
-            {
-              "key": "C",
-              "text": "It was rejected by most companies when it was first proposed."
-            },
-            {
-              "key": "D",
-              "text": "It was inspired by the layout of factories."
-            }
-          ]
-        },
-        {
-          "number": 34,
-          "text": "According to the writer, many organisations have chosen open-plan offices mainly in order to",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "improve teamwork."
-            },
-            {
-              "key": "B",
-              "text": "supervise staff more closely."
-            },
-            {
-              "key": "C",
-              "text": "reduce their costs."
-            },
-            {
-              "key": "D",
-              "text": "attract younger employees."
-            }
-          ]
-        },
-        {
-          "number": 35,
-          "text": "What did the Harvard study find?",
-          "answer": "A",
-          "options": [
-            {
-              "key": "A",
-              "text": "Employees spoke to each other in person less after the move."
-            },
-            {
-              "key": "B",
-              "text": "Noise made it harder for employees to concentrate."
-            },
-            {
-              "key": "C",
-              "text": "Employees sent fewer emails than before."
-            },
-            {
-              "key": "D",
-              "text": "Managers had correctly predicted the results of the move."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "order": 3,
-      "type": "YES_NO_NOT_GIVEN",
-      "startNumber": 36,
-      "endNumber": 40,
       "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
       "options": [
         "YES",
@@ -295,29 +128,191 @@
       "wordLimit": null,
       "questions": [
         {
-          "number": 36,
-          "text": "Companies should be open about their reasons for choosing an open-plan layout.",
-          "answer": "YES"
-        },
-        {
-          "number": 37,
-          "text": "Wearing headphones is an effective way of reducing the effects of office noise.",
-          "answer": "NOT GIVEN"
-        },
-        {
-          "number": 38,
-          "text": "Private offices are a better solution than open-plan offices.",
+          "number": 27,
+          "text": "The five-day week was accepted without difficulty when it was first introduced.",
           "answer": "NO"
         },
         {
-          "number": 39,
-          "text": "People who are new to a job can benefit from hearing colleagues at work.",
+          "number": 28,
+          "text": "Present-day objections to shorter hours are similar to those heard in the past.",
           "answer": "YES"
         },
         {
-          "number": 40,
-          "text": "Activity-based working is most successful in small companies.",
+          "number": 29,
+          "text": "The British trial ought to have continued for longer than six months.",
           "answer": "NOT GIVEN"
+        },
+        {
+          "number": 30,
+          "text": "Some types of worker already enjoy an advantage that is not available to others.",
+          "answer": "YES"
+        },
+        {
+          "number": 31,
+          "text": "Changing from five fixed days to four fixed days would be enough to satisfy the writer.",
+          "answer": "NO"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "type": "MATCHING_INFORMATION",
+      "startNumber": 32,
+      "endNumber": 36,
+      "instructions": "Look at the following statements (Questions 32–36) and the list of people below. Match each statement with the correct person or people, A–E. NB You may use any letter more than once.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "Henry Ford"
+        },
+        {
+          "key": "B",
+          "text": "Cyril Northcote Parkinson"
+        },
+        {
+          "key": "C",
+          "text": "Juliet Schor"
+        },
+        {
+          "key": "D",
+          "text": "John Maynard Keynes"
+        },
+        {
+          "key": "E",
+          "text": "John Pencavel"
+        }
+      ],
+      "wordLimit": null,
+      "layout": {
+        "boxTitle": "List of People"
+      },
+      "questions": [
+        {
+          "number": 32,
+          "text": "Machines and new methods would greatly reduce the need for human labour.",
+          "answer": "D"
+        },
+        {
+          "number": 33,
+          "text": "Free time is good for business because it creates customers.",
+          "answer": "A"
+        },
+        {
+          "number": 34,
+          "text": "After a certain point, extra time at work adds very little.",
+          "answer": "E"
+        },
+        {
+          "number": 35,
+          "text": "People have received more things when they could have had more leisure.",
+          "answer": "C"
+        },
+        {
+          "number": 36,
+          "text": "Work takes longer when more time is available.",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "MULTIPLE_CHOICE",
+      "startNumber": 37,
+      "endNumber": 40,
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 37,
+          "text": "What does the writer suggest about the staff in the British trial?",
+          "answer": "B",
+          "options": [
+            {
+              "key": "A",
+              "text": "They did not understand the purpose of the research."
+            },
+            {
+              "key": "B",
+              "text": "They had a special reason for making the trial succeed."
+            },
+            {
+              "key": "C",
+              "text": "They were better paid than workers elsewhere."
+            },
+            {
+              "key": "D",
+              "text": "They had asked their employers to take part."
+            }
+          ]
+        },
+        {
+          "number": 38,
+          "text": "The writer refers to nurses and bus drivers as examples of workers who",
+          "answer": "D",
+          "options": [
+            {
+              "key": "A",
+              "text": "are too tired to do their jobs well."
+            },
+            {
+              "key": "B",
+              "text": "have fewer meetings than they need."
+            },
+            {
+              "key": "C",
+              "text": "would prefer to keep their present hours."
+            },
+            {
+              "key": "D",
+              "text": "cannot do the same work in a shorter time."
+            }
+          ]
+        },
+        {
+          "number": 39,
+          "text": "What worries the writer about the four-day week?",
+          "answer": "A",
+          "options": [
+            {
+              "key": "A",
+              "text": "It could increase the difference between groups of workers."
+            },
+            {
+              "key": "B",
+              "text": "It might encourage people to change jobs more often."
+            },
+            {
+              "key": "C",
+              "text": "It would be impossible to introduce in small companies."
+            },
+            {
+              "key": "D",
+              "text": "It may make public services less efficient."
+            }
+          ]
+        },
+        {
+          "number": 40,
+          "text": "According to the writer, what do workers most want?",
+          "answer": "C",
+          "options": [
+            {
+              "key": "A",
+              "text": "longer holidays"
+            },
+            {
+              "key": "B",
+              "text": "a shorter journey to work"
+            },
+            {
+              "key": "C",
+              "text": "more say in when they work"
+            },
+            {
+              "key": "D",
+              "text": "more interesting tasks"
+            }
+          ]
         }
       ]
     }

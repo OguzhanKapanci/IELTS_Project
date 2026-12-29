@@ -8,98 +8,98 @@
   },
   "passage": {
     "order": 1,
-    "title": "Going Up: The Story of the Lift",
+    "title": "Face to Face: The Story of the Mirror",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
-        "label": "",
-        "text": "For most of recorded history, residential and commercial buildings of more than five or six storeys were rare, and the explanation was not simply a matter of engineering. Walls could certainly be built higher, as the magnificent cathedrals of medieval Europe demonstrated, but few occupants were willing to climb dozens of stairs repeatedly every day. In most cities the upper floors of a building were consequently the least desirable, and rooms near the top were usually rented to domestic servants, impoverished students and others who could not afford anything better. The innovation that eventually transformed this pattern was not a new construction material but a safe and dependable method of transporting people vertically: the passenger lift, or elevator, as it is known in North America.",
+        "label": "A",
+        "text": "For most of our existence as a species, the only way to see one's own face was to lean over a pool of still water. The oldest artificial mirrors that archaeologists have identified come from Anatolia, in what is now Turkey, and are approximately eight thousand years old. They were made of obsidian, a black glass produced by volcanoes, which somebody had ground and polished with extraordinary patience until it reflected. Later civilisations preferred metal. Egyptian craftsmen used copper, the Chinese developed magnificent mirrors of bronze, and wealthy Romans possessed examples in silver. All of these had to be cleaned continually, since the surface darkened on contact with the air, and even the finest gave an image that was dim by modern standards.",
         "answers": [
           {
-            "q": [1],
-            "s": "For most of recorded history, residential and commercial buildings of more than five or six storeys were rare, and the explanation was not simply a matter of engineering."
-          },
-          {
-            "q": [1],
-            "s": "Walls could certainly be built higher, as the magnificent cathedrals of medieval Europe demonstrated, but few occupants were willing to climb dozens of stairs repeatedly every day."
+            "q": [10],
+            "s": "They were made of obsidian, a black glass produced by volcanoes, which somebody had ground and polished with extraordinary patience until it reflected."
           }
         ]
       },
       {
-        "label": "",
-        "text": "Mechanical devices for raising heavy loads have an extremely long history. The Roman architect Vitruvius described a lifting platform operated by ropes and pulleys, and he credited the Greek mathematician Archimedes with building one in about 236 BC. In the Colosseum in Rome, wild animals were raised from cages beneath the arena floor by teams of workers turning large wooden wheels. Comparable machines were employed for centuries in mines, warehouses and monasteries. One of the more remarkable examples was built in 1743 at the palace of Versailles for King Louis XV, who wanted to visit a private apartment on an upper floor without being noticed by his courtiers. His so-called 'flying chair' was moved up and down by servants pulling on ropes inside the walls, and it was balanced by heavy weights so that comparatively little effort was required.",
+        "label": "B",
+        "text": "Glass was the obvious alternative, but it presented formidable technical difficulties. Roman workshops produced small glass mirrors backed with lead, and medieval craftsmen in Germany developed the technique further. However, the only way of obtaining a thin sheet was to blow a bubble and cut pieces from it, with the result that the mirror was always curved, and the face that looked back from it was comically distorted. Moreover, pouring hot metal onto cold glass frequently caused it to shatter. A satisfactory mirror required glass that was flat, colourless and free of bubbles, together with a method of attaching metal to the back without heat.",
         "answers": [
           {
             "q": [2],
-            "s": "The Roman architect Vitruvius described a lifting platform operated by ropes and pulleys, and he credited the Greek mathematician Archimedes with building one in about 236 BC."
+            "s": "However, the only way of obtaining a thin sheet was to blow a bubble and cut pieces from it, with the result that the mirror was always curved, and the face that looked back from it was comically distorted."
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "text": "Both problems were solved on Murano, a small island in the lagoon of Venice. The city's glass furnaces had been concentrated there since 1291, officially because of the danger of fire, although the arrangement also made it easier to keep an eye on the workers. During the sixteenth century the island's craftsmen perfected a brilliantly clear glass and learned to cover the back of it with a layer of tin and mercury, which stuck to the surface at an ordinary temperature. The republic understood the value of what it possessed. Mirror-makers enjoyed considerable privileges, but they were prohibited from practising their trade abroad, and those who disobeyed could expect their relatives to be imprisoned.",
+        "answers": [
+          {
+            "q": [6],
+            "s": "During the sixteenth century the island's craftsmen perfected a brilliantly clear glass and learned to cover the back of it with a layer of tin and mercury, which stuck to the surface at an ordinary temperature."
           },
           {
-            "q": [3],
-            "s": "In the Colosseum in Rome, wild animals were raised from cages beneath the arena floor by teams of workers turning large wooden wheels."
+            "q": [4],
+            "s": "The republic understood the value of what it possessed. Mirror-makers enjoyed considerable privileges, but they were prohibited from practising their trade abroad, and those who disobeyed could expect their relatives to be imprisoned."
           }
         ]
       },
       {
-        "label": "",
-        "text": "These early lifts shared a fundamental weakness: if the rope broke, the platform simply fell. This risk was considered acceptable for merchandise, but it made the idea of regularly carrying passengers extremely dangerous. The difficulty was eventually overcome by an American mechanic, Elisha Otis, who in 1852 was working in a bed factory in New York State. Asked to design a hoist capable of carrying heavy machinery to an upper floor, he incorporated a powerful spring attached to the top of the platform. As long as the rope was under tension, the spring was held back, but if the rope suddenly went slack, the spring forced two metal arms outwards into toothed rails fixed to the sides of the shaft, stopping the platform almost immediately.",
+        "label": "D",
+        "text": "For well over a century Venice had practically no competitors, and its prices reflected the fact. One inventory drawn up in seventeenth-century France valued a large Venetian mirror in a silver frame at almost three times as much as a painting by Raphael. Jean-Baptiste Colbert, the powerful finance minister of Louis XIV, was dismayed by the quantity of money that was leaving the country as a consequence, and in 1665 his agents secretly persuaded a number of Murano craftsmen to move to Paris. The Venetian ambassador did everything possible to bring them home. Letters were sent, threats were made, and when two of the most skilful workers died suddenly within a few weeks of each other, there were rumours of poison, although nothing was ever proved. By that time, however, the French had learned enough to continue without them.",
         "answers": [
           {
-            "q": [5],
-            "s": "The difficulty was eventually overcome by an American mechanic, Elisha Otis, who in 1852 was working in a bed factory in New York State."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "Otis recognised that the public would need to be persuaded. In 1854, at an exhibition in New York, he stood on an open platform raised high above the crowd and ordered an assistant to cut the only rope holding it. The platform dropped a few centimetres and then stopped, and Otis is said to have taken off his hat and announced to the audience that everything was safe. Orders followed only slowly at first, but in 1857 the first passenger lift using his safety device was installed in a five-storey department store in New York. It was powered by a steam engine in the basement and travelled at a speed of roughly twelve metres per minute, which would seem extraordinarily slow today.",
-        "answers": [
+            "q": [3],
+            "s": "One inventory drawn up in seventeenth-century France valued a large Venetian mirror in a silver frame at almost three times as much as a painting by Raphael."
+          },
           {
             "q": [7],
-            "s": "It was powered by a steam engine in the basement and travelled at a speed of roughly twelve metres per minute, which would seem extraordinarily slow today."
+            "s": "Jean-Baptiste Colbert, the powerful finance minister of Louis XIV, was dismayed by the quantity of money that was leaving the country as a consequence, and in 1665 his agents secretly persuaded a number of Murano craftsmen to move to Paris."
           }
         ]
       },
       {
-        "label": "",
-        "text": "Steam lifts were noisy and required a considerable amount of space, and over the following decades many were replaced by hydraulic systems, in which water under pressure pushed a long piston up beneath the car. These were smoother and could travel considerably faster, but the piston had to be buried in the ground to a depth equal to the height the car rose, which restricted their usefulness in tall buildings. The decisive breakthrough came with electricity. The German engineer Werner von Siemens demonstrated an electric lift at a trade fair in Mannheim in 1880, and within twenty years electric motors had become the standard method of raising lifts. Combined with the steel frames which allowed buildings to rise much higher than before, they made the modern skyscraper possible.",
+        "label": "E",
+        "text": "The results may still be admired at the palace of Versailles, where the celebrated Hall of Mirrors, completed in 1684, contains 357 of them, every one manufactured in France. Even these are assembled from relatively small panels, because blown glass could be made only up to a certain size. A few years later a French company introduced a different procedure, in which the liquid glass was poured onto a metal table and flattened with a heavy roller, much as a cook prepares pastry. It then had to be ground and polished for days, but a single sheet could now be taller than a man. Mirrors began to appear above fireplaces and between windows, where they had the additional advantage of doubling the light from the candles.",
         "answers": [
           {
-            "q": [8],
-            "s": "Steam lifts were noisy and required a considerable amount of space, and over the following decades many were replaced by hydraulic systems, in which water under pressure pushed a long piston up beneath the car."
+            "q": [8, 11],
+            "s": "A few years later a French company introduced a different procedure, in which the liquid glass was poured onto a metal table and flattened with a heavy roller, much as a cook prepares pastry."
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "text": "What had not changed was the cost to the people who made them. Mercury gives off a poisonous vapour, and workers who breathed it for years suffered from trembling hands, loss of teeth and, eventually, damage to the mind. The remedy came from chemistry. In 1835 Justus von Liebig, a German professor, discovered how to deposit an extremely thin layer of pure silver on glass by means of a liquid solution. His process was not immediately adopted by manufacturers, who found it expensive, but legislation gradually restricted the use of mercury, and by the end of the century the older technique had virtually disappeared. For the first time an ordinary family could afford a clear and accurate reflection.",
+        "answers": [
+          {
+            "q": [1],
+            "s": "What had not changed was the cost to the people who made them. Mercury gives off a poisonous vapour, and workers who breathed it for years suffered from trembling hands, loss of teeth and, eventually, damage to the mind."
           },
           {
             "q": [9],
-            "s": "These were smoother and could travel considerably faster, but the piston had to be buried in the ground to a depth equal to the height the car rose, which restricted their usefulness in tall buildings."
-          },
-          {
-            "q": [10],
-            "s": "Combined with the steel frames which allowed buildings to rise much higher than before, they made the modern skyscraper possible."
+            "s": "The remedy came from chemistry. In 1835 Justus von Liebig, a German professor, discovered how to deposit an extremely thin layer of pure silver on glass by means of a liquid solution."
           }
         ]
       },
       {
-        "label": "",
-        "text": "For many years every passenger lift had its own operator, who opened and closed the doors, controlled the speed and tried to stop the car level with each floor. Automatic lifts, in which passengers simply pressed a button for the floor they wanted, were commercially available by the early twentieth century, but many people remained suspicious of them. Only after a strike by lift operators in New York in 1945, which left thousands of office employees obliged to climb the stairs, did building owners begin to replace operators on a large scale. To reassure nervous passengers, manufacturers added features such as emergency telephones, so that anyone trapped between floors could call for help, and recorded voices announcing each floor.",
+        "label": "G",
+        "text": "Today the reflecting layer is generally aluminium, which is turned into vapour inside a vacuum chamber and allowed to settle evenly on the glass. The method was developed in the 1930s for the benefit of astronomers, whose silver-coated telescopes lost their brightness within months. Mirrors now direct laser beams, concentrate sunlight in power stations and allow dentists to inspect the back of a tooth. Yet some historians maintain that their most profound influence was on the way we regard ourselves. It can hardly be an accident, they argue, that artists began to paint self-portraits in large numbers at precisely the period when good mirrors became available, although others point out that the growing wealth of the merchants who commissioned pictures may have been equally important.",
         "answers": [
-          {
-            "q": [11],
-            "s": "Only after a strike by lift operators in New York in 1945, which left thousands of office employees obliged to climb the stairs, did building owners begin to replace operators on a large scale."
-          },
           {
             "q": [12],
-            "s": "To reassure nervous passengers, manufacturers added features such as emergency telephones, so that anyone trapped between floors could call for help, and recorded voices announcing each floor."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "The lift has also transformed the way buildings are valued commercially. Before it was invented, the lower floors were the most desirable part of a building; today the most expensive apartments in a residential tower are often found at the top, where the views are most impressive and the noise of the street is furthest away. Lift technology continues to develop. Modern systems in large office towers ask passengers to choose their destination before they enter, and then group together people travelling to similar floors, which considerably reduces the number of stops. Some engineers are also experimenting with cars that can move sideways as well as up and down, which could one day allow architects to design buildings of entirely unprecedented shapes.",
-        "answers": [
+            "s": "The method was developed in the 1930s for the benefit of astronomers, whose silver-coated telescopes lost their brightness within months."
+          },
+          {
+            "q": [5],
+            "s": "Yet some historians maintain that their most profound influence was on the way we regard ourselves. It can hardly be an accident, they argue, that artists began to paint self-portraits in large numbers at precisely the period when good mirrors became available"
+          },
           {
             "q": [13],
-            "s": "Before it was invented, the lower floors were the most desirable part of a building; today the most expensive apartments in a residential tower are often found at the top, where the views are most impressive and the noise of the street is furthest away."
+            "s": "the growing wealth of the merchants who commissioned pictures may have been equally important."
           }
         ]
       }
@@ -108,146 +108,152 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "TRUE_FALSE_NOT_GIVEN",
+      "type": "MATCHING_INFORMATION",
       "startNumber": 1,
-      "endNumber": 6,
-      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "endNumber": 5,
+      "instructions": "Reading Passage 1 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G.",
       "options": [
-        "TRUE",
-        "FALSE",
-        "NOT GIVEN"
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 1,
-          "text": "Before lifts were invented, the height of buildings was limited mainly by the weakness of building materials.",
-          "answer": "FALSE"
+          "text": "a description of the effects of a dangerous material on health",
+          "answer": "F"
         },
         {
           "number": 2,
-          "text": "Vitruvius believed that Archimedes had built a lifting platform.",
-          "answer": "TRUE"
+          "text": "a reason why early glass mirrors did not show a true image",
+          "answer": "B"
         },
         {
           "number": 3,
-          "text": "The animals in the Colosseum were raised by machines turned by other animals.",
-          "answer": "FALSE"
+          "text": "a comparison between the price of a mirror and that of a work of art",
+          "answer": "D"
         },
         {
           "number": 4,
-          "text": "Louis XV's flying chair was also used by other members of the royal family.",
-          "answer": "NOT GIVEN"
+          "text": "a reference to families being punished for the actions of a worker",
+          "answer": "C"
         },
         {
           "number": 5,
-          "text": "Otis designed his safety device while working for a company that made beds.",
-          "answer": "TRUE"
-        },
-        {
-          "number": 6,
-          "text": "Otis's demonstration in 1854 was watched by several thousand people.",
-          "answer": "NOT GIVEN"
+          "text": "a possible link between mirrors and a development in art",
+          "answer": "G"
         }
       ]
     },
     {
       "order": 2,
       "type": "SENTENCE_COMPLETION",
-      "startNumber": 7,
-      "endNumber": 10,
-      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "startNumber": 6,
+      "endNumber": 9,
+      "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
       "options": null,
       "wordLimit": 1,
+      "layout": {
+        "title": "Improvements in the making of mirrors",
+        "table": {
+          "columns": [
+            "Period",
+            "Place",
+            "Development"
+          ],
+          "rows": [
+            [
+              "1500s",
+              "Murano",
+              "a mixture of tin and {6} was attached to clear glass"
+            ],
+            [
+              "1665",
+              "Paris",
+              "craftsmen from Murano were brought to France to stop the loss of {7}"
+            ],
+            [
+              "late 1600s",
+              "France",
+              "glass was made flat with a {8} so that larger sheets could be produced"
+            ],
+            [
+              "1835",
+              "Germany",
+              "Liebig found a way to cover glass with {9}"
+            ]
+          ]
+        }
+      },
       "questions": [
         {
+          "number": 6,
+          "text": "1500s, Murano: a mixture of tin and ________ was attached to clear glass",
+          "answer": "mercury"
+        },
+        {
           "number": 7,
-          "text": "the first passenger lift was driven by a steam engine in the ________",
-          "answer": "basement"
+          "text": "1665, Paris: craftsmen from Murano were brought to France to stop the loss of ________",
+          "answer": "money"
         },
         {
           "number": 8,
-          "text": "________ under pressure pushed a piston up beneath the car",
-          "answer": "water"
+          "text": "late 1600s, France: glass was made flat with a ________ so that larger sheets could be produced",
+          "answer": "roller"
         },
         {
           "number": 9,
-          "text": "the piston had to be buried in the ________, so these lifts were unsuitable for tall buildings",
-          "answer": "ground"
-        },
-        {
-          "number": 10,
-          "text": "together with frames made of ________, electric lifts made skyscrapers possible",
-          "answer": "steel"
+          "text": "1835, Germany: Liebig found a way to cover glass with ________",
+          "answer": "silver"
         }
-      ],
-      "layout": {
-        "title": "Powering the lift",
-        "lines": [
-          {
-            "h": "Steam lifts (1857)"
-          },
-          {
-            "q": 7
-          },
-          {
-            "t": "noisy and needed a lot of space"
-          },
-          {
-            "h": "Hydraulic lifts"
-          },
-          {
-            "q": 8
-          },
-          {
-            "q": 9
-          },
-          {
-            "h": "Electric lifts"
-          },
-          {
-            "t": "first shown by Siemens at a trade fair in 1880"
-          },
-          {
-            "q": 10
-          }
-        ]
-      }
+      ]
     },
     {
       "order": 3,
       "type": "SHORT_ANSWER",
-      "startNumber": 11,
+      "startNumber": 10,
       "endNumber": 13,
       "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
       "options": null,
       "wordLimit": 2,
       "questions": [
         {
-          "number": 11,
-          "text": "What event in 1945 led building owners to replace lift operators?",
-          "answer": "strike",
+          "number": 10,
+          "text": "What were the first known mirrors made of?",
+          "answer": "obsidian",
           "acceptedAnswers": [
-            "strike",
-            "a strike"
+            "obsidian",
+            "black glass"
+          ]
+        },
+        {
+          "number": 11,
+          "text": "Onto what was hot glass poured in the new French process?",
+          "answer": "metal table",
+          "acceptedAnswers": [
+            "metal table",
+            "a metal table",
+            "table",
+            "a table"
           ]
         },
         {
           "number": 12,
-          "text": "What did manufacturers add so that trapped passengers could call for help?",
-          "answer": "emergency telephones",
-          "acceptedAnswers": [
-            "emergency telephones",
-            "telephones"
-          ]
+          "text": "For which group of people was the aluminium method first developed?",
+          "answer": "astronomers"
         },
         {
           "number": 13,
-          "text": "In which part of a residential tower are the most expensive apartments often found today?",
-          "answer": "top",
+          "text": "Which group's increasing wealth may also explain a change in painting?",
+          "answer": "merchants",
           "acceptedAnswers": [
-            "top",
-            "the top"
+            "merchants",
+            "the merchants"
           ]
         }
       ]

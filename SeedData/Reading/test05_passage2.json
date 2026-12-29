@@ -8,95 +8,90 @@
   },
   "passage": {
     "order": 2,
-    "title": "Science for Everyone",
+    "title": "Walls That Grow",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
         "label": "A",
-        "text": "In 1900, the American ornithologist Frank Chapman proposed an alternative to a holiday tradition in which hunters competed to shoot as many birds as possible on Christmas Day. Instead, he suggested, people should count them. Twenty-seven volunteers took part in that first Christmas Bird Count. Early participants submitted their results by post, and compiling them could take months. Today, tens of thousands of people join in every year, and the data they have collected over more than a century forms one of the longest records of wildlife populations in the world. The count has since spread to more than twenty countries, and its records have helped scientists to show how the winter ranges of many bird species have shifted northwards as the climate has warmed.",
+        "text": "Plants have been grown on the walls of buildings for thousands of years, from the vines trained across the houses of ancient Rome to the ivy that still covers many old university buildings. The modern living wall, however, is a considerably more recent invention. Its best-known pioneer, the French botanist Patrick Blanc, was fascinated by the way that plants in tropical forests grow on rock faces and tree trunks with virtually no soil at all. In the 1980s he began to develop a system in which plants grew in layers of synthetic felt fixed to a vertical surface, receiving water and nutrients through a network of pipes. The technique attracted international attention in the early 2000s, when he covered the exterior of a new museum in Paris with thousands of plants. His walls, which cover the outside of museums, hotels and shopping centres around the world, transformed an old idea into a striking feature of contemporary architecture.",
         "answers": [
           {
             "q": [14]
-          },
-          {
-            "q": [24],
-            "s": "Twenty-seven volunteers took part in that first Christmas Bird Count."
           }
         ]
       },
       {
         "label": "B",
-        "text": "Projects like this are now known as 'citizen science': research in which members of the public, most of whom have no formal scientific training, help to collect or analyse data. The idea is not new, since many early naturalists were amateurs, but the internet and smartphones have transformed its scale. In the eighteenth and nineteenth centuries, for example, many important discoveries in natural history were made by clergymen, doctors and other enthusiasts who studied science in their spare time. A volunteer can now photograph a plant, record its location automatically and upload the information in seconds. Some projects ask volunteers to record observations at the same location over many years, while others rely on large numbers of people making single contributions, and each approach suits different kinds of research question.",
+        "text": "Today, the term green wall is used for two fundamentally different kinds of structure. The simpler of the two, usually called a green facade, consists of climbing plants that are rooted in the ground or in large containers at the base of a building and that grow upwards, either directly on the wall or on a framework of wires or mesh. Green facades are relatively inexpensive to install. However, they may take several years to cover a substantial surface. A living wall, by contrast, is made up of panels or modules attached to the wall itself, each containing plants in a growing medium. Because the plants have no access to the ground, they depend entirely on an irrigation system. On the other hand, the wall can be planted with a wide variety of species and appears complete immediately after installation.",
         "answers": [
           {
             "q": [15]
+          },
+          {
+            "q": [20, 21],
+            "s": "A living wall, by contrast, is made up of panels or modules attached to the wall itself, each containing plants in a growing medium."
+          },
+          {
+            "q": [20, 21],
+            "s": "On the other hand, the wall can be planted with a wide variety of species and appears complete immediately after installation."
           }
         ]
       },
       {
         "label": "C",
-        "text": "Some projects ask volunteers to analyse data rather than collect it. In 2007, astronomers at Oxford University faced a problem: they had images of around a million galaxies and needed to classify them by shape, a task that computers at the time performed poorly. They launched a website called Galaxy Zoo, expecting a modest response. Within twenty-four hours, volunteers were classifying 70,000 galaxies an hour. Some even made discoveries of their own, including a previously unknown type of small, bright green galaxy. The project's success led to the creation of an online platform that now hosts hundreds of similar projects, covering subjects as varied as ancient manuscripts, animal behaviour and weather records copied from old ships' logbooks.",
+        "text": "The most thoroughly studied benefit of green walls is their influence on temperature. In summer, a layer of vegetation shades the surface of a building. Plants also release water vapour through their leaves, a process known as evapotranspiration, which cools the surrounding air. Measurements have demonstrated that the surface of a wall covered by plants can be more than ten degrees cooler on a hot day than an exposed wall nearby, and that the temperature inside the building may also fall slightly. This can reduce the energy needed for air conditioning, which in turn reduces both operating costs and emissions. The effect is greatest in hot, dry climates and on walls that face the sun for considerable periods of the day; in cooler, cloudier regions, by contrast, the savings are considerably more modest.",
         "answers": [
           {
             "q": [16]
           },
           {
-            "q": [21],
-            "s": "In 2007, astronomers at Oxford University faced a problem: they had images of around a million galaxies and needed to classify them by shape, a task that computers at the time performed poorly."
-          },
-          {
-            "q": [25],
-            "s": "Some even made discoveries of their own, including a previously unknown type of small, bright green galaxy."
+            "q": [24],
+            "s": "Plants also release water vapour through their leaves, a process known as evapotranspiration, which cools the surrounding air."
           }
         ]
       },
       {
         "label": "D",
-        "text": "Citizen science can also reach places that professional researchers cannot. A small team of scientists could never monitor every garden in a country, but thousands of volunteers can. When an invasive species, such as a new insect pest, first arrives, it is often members of the public who spot it first, allowing the authorities to act before it spreads. Volunteers have also helped to track the spread of diseases affecting trees and amphibians, providing early warnings that allowed control measures to be introduced. In some countries, volunteers also measure water quality in local rivers, producing far more data than official monitoring programmes could collect on their own.",
+        "text": "Green walls are also frequently promoted as a way of cleaning the air and reducing noise, but here the evidence is less impressive. It is true that leaves capture tiny particles of pollution, and that the growing medium of a living wall absorbs some sound, particularly at higher frequencies. However, the area covered by green walls in most cities is so small in relation to the volume of polluted air that their effect on air quality across a whole street is generally negligible. Even the most optimistic estimates suggest that an exceptionally large area of planting would be needed to make a noticeable difference. Researchers have warned that exaggerated claims of this kind may lead city authorities to treat green walls as a substitute for measures that would be far more effective, such as reducing the number of vehicles in city centres. Some manufacturers have nevertheless continued to emphasise these benefits in their advertising.",
         "answers": [
           {
             "q": [17]
           },
           {
+            "q": [25],
+            "s": "It is true that leaves capture tiny particles of pollution, and that the growing medium of a living wall absorbs some sound, particularly at higher frequencies."
+          },
+          {
             "q": [26],
-            "s": "When an invasive species, such as a new insect pest, first arrives, it is often members of the public who spot it first, allowing the authorities to act before it spreads."
+            "s": "Researchers have warned that exaggerated claims of this kind may lead city authorities to treat green walls as a substitute for measures that would be far more effective, such as reducing the number of vehicles in city centres."
           }
         ]
       },
       {
         "label": "E",
-        "text": "Not all scientists were convinced at first. The most common concern was data quality: could untrained volunteers be trusted to identify species correctly or to follow research methods carefully? Studies comparing volunteer and professional data have produced mixed results. Accuracy tends to be high for simple tasks, such as counting common birds, but lower when identification is difficult. Many projects now deal with this by asking several volunteers to examine the same item, by providing training, or by having experts check unusual records. Statistical techniques can also help, for example by identifying participants whose records consistently differ from those of others and giving their observations less weight.",
+        "text": "Other benefits are more difficult to quantify but no less genuine. A well-designed wall can provide food and shelter for insects, including bees and butterflies, and nesting sites for small birds, thereby creating patches of habitat in areas where there would otherwise be almost none. There is also evidence that people respond positively to the sight of plants. Office workers with a view of vegetation report lower levels of stress, and some hospitals have installed green walls in waiting areas in the belief that they help to create a calmer atmosphere. Some schools have also installed them, and teachers report that pupils enthusiastically help to care for the plants. Such findings are difficult to distinguish from other influences, but they are consistent with a large body of research on the psychological value of contact with nature.",
         "answers": [
           {
             "q": [18]
-          },
-          {
-            "q": [22],
-            "s": "Accuracy tends to be high for simple tasks, such as counting common birds, but lower when identification is difficult."
           }
         ]
       },
       {
         "label": "F",
-        "text": "Taking part also brings benefits for the volunteers themselves. Surveys suggest that people who join citizen science projects learn more about the subject and become more interested in protecting the environment, and some go on to study science formally. However, researchers note that volunteers tend to be older, wealthier and better educated than the general population, and organisers are now working to involve a wider range of people. Many participants describe the social side of the activity, such as meeting others with similar interests, as one of the main reasons they continue to take part. Some projects have been designed specifically for schools, allowing pupils to contribute genuine data while learning about scientific methods.",
+        "text": "For all their advantages, living walls are not without drawbacks. They are expensive to install, often costing several times as much per square metre as a green facade. They also require regular maintenance, including pruning, replacing dead plants and checking the irrigation system. If the water supply fails during a hot spell, an entire wall can die within a few days, and several well-known installations have had to be replanted after just such a failure. Living walls also consume significant quantities of water, which is a serious concern in drought-prone regions. Designers are attempting to address these problems by choosing plants that are native to the local area, which tend to be more resistant to local conditions, and by supplying the walls with rainwater collected from the roof.",
         "answers": [
           {
             "q": [19]
           },
           {
-            "q": [23],
-            "s": "However, researchers note that volunteers tend to be older, wealthier and better educated than the general population, and organisers are now working to involve a wider range of people."
-          }
-        ]
-      },
-      {
-        "label": "G",
-        "text": "As technology develops, the role of volunteers is changing. Artificial intelligence can now classify many images faster than humans, and some fear that citizen scientists will no longer be needed. Others argue the opposite: computer programs must be trained using large sets of data labelled by humans, and volunteers are well placed to provide them. In this view, citizen science and artificial intelligence are partners rather than competitors. Some researchers also see a role for volunteers in checking the output of automated systems, since computers can make errors that are obvious to a human observer. How this partnership develops will depend largely on whether projects can continue to offer volunteers tasks that they find meaningful.",
-        "answers": [
+            "q": [22, 23],
+            "s": "If the water supply fails during a hot spell, an entire wall can die within a few days, and several well-known installations have had to be replanted after just such a failure."
+          },
           {
-            "q": [20]
+            "q": [22, 23],
+            "s": "Living walls also consume significant quantities of water, which is a serious concern in drought-prone regions."
           }
         ]
       }
@@ -107,48 +102,40 @@
       "order": 1,
       "type": "MATCHING_HEADINGS",
       "startNumber": 14,
-      "endNumber": 20,
-      "instructions": "Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–x. There are more headings than paragraphs.",
+      "endNumber": 19,
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii. There are more headings than paragraphs.",
       "optionList": [
         {
           "key": "i",
-          "text": "Government funding for public research"
+          "text": "Benefits for wildlife and for people"
         },
         {
           "key": "ii",
-          "text": "What participants gain"
+          "text": "Rules introduced by city governments"
         },
         {
           "key": "iii",
-          "text": "An old practice transformed by technology"
+          "text": "An old idea given a new form"
         },
         {
           "key": "iv",
-          "text": "The high cost of training volunteers"
+          "text": "Practical problems and possible solutions"
         },
         {
           "key": "v",
-          "text": "Why amateurs disappeared from science"
+          "text": "Plants that survive without water"
         },
         {
           "key": "vi",
-          "text": "Covering ground that experts cannot"
+          "text": "A measurable reduction in heat"
         },
         {
           "key": "vii",
-          "text": "A future partnership with machines"
+          "text": "Two different methods of construction"
         },
         {
           "key": "viii",
-          "text": "An alternative to a destructive custom"
-        },
-        {
-          "key": "ix",
-          "text": "Doubts about reliability and how they are handled"
-        },
-        {
-          "key": "x",
-          "text": "A surprisingly enthusiastic public response"
+          "text": "Benefits that are often overstated"
         }
       ],
       "wordLimit": null,
@@ -156,155 +143,146 @@
         {
           "number": 14,
           "text": "Paragraph A",
-          "answer": "viii"
+          "answer": "iii"
         },
         {
           "number": 15,
           "text": "Paragraph B",
-          "answer": "iii"
+          "answer": "vii"
         },
         {
           "number": 16,
           "text": "Paragraph C",
-          "answer": "x"
+          "answer": "vi"
         },
         {
           "number": 17,
           "text": "Paragraph D",
-          "answer": "vi"
+          "answer": "viii"
         },
         {
           "number": 18,
           "text": "Paragraph E",
-          "answer": "ix"
+          "answer": "i"
         },
         {
           "number": 19,
           "text": "Paragraph F",
-          "answer": "ii"
-        },
-        {
-          "number": 20,
-          "text": "Paragraph G",
-          "answer": "vii"
+          "answer": "iv"
         }
       ]
     },
     {
       "order": 2,
-      "type": "MULTIPLE_CHOICE",
-      "startNumber": 21,
-      "endNumber": 23,
-      "instructions": "Choose the correct letter, A, B, C or D.",
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 20,
+      "endNumber": 21,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "They are cheaper to install than other kinds of green wall."
+        },
+        {
+          "key": "B",
+          "text": "The plants are held in units fixed to the wall."
+        },
+        {
+          "key": "C",
+          "text": "They take several years to cover a large area."
+        },
+        {
+          "key": "D",
+          "text": "The plants grow from the ground at the base of the building."
+        },
+        {
+          "key": "E",
+          "text": "They can contain many different kinds of plant."
+        }
+      ],
       "wordLimit": null,
       "questions": [
         {
+          "number": 20,
+          "text": "Which TWO statements about living walls, as opposed to green facades, are made in the passage?",
+          "answer": "B"
+        },
+        {
           "number": 21,
-          "text": "Why was the Galaxy Zoo website created?",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "Astronomers did not have enough telescopes."
-            },
-            {
-              "key": "B",
-              "text": "Computers could not classify galaxies well."
-            },
-            {
-              "key": "C",
-              "text": "Members of the public had asked to help."
-            },
-            {
-              "key": "D",
-              "text": "A new type of galaxy had been discovered."
-            }
-          ]
-        },
-        {
-          "number": 22,
-          "text": "According to paragraph E, data collected by volunteers is most accurate when",
-          "answer": "B",
-          "options": [
-            {
-              "key": "A",
-              "text": "the volunteers are paid."
-            },
-            {
-              "key": "B",
-              "text": "the task is simple."
-            },
-            {
-              "key": "C",
-              "text": "experts are present."
-            },
-            {
-              "key": "D",
-              "text": "the species are rare."
-            }
-          ]
-        },
-        {
-          "number": 23,
-          "text": "Which problem are the organisers of projects trying to solve?",
-          "answer": "C",
-          "options": [
-            {
-              "key": "A",
-              "text": "There are too few volunteers."
-            },
-            {
-              "key": "B",
-              "text": "Volunteers quickly lose interest."
-            },
-            {
-              "key": "C",
-              "text": "Volunteers are not typical of the wider population."
-            },
-            {
-              "key": "D",
-              "text": "Most volunteers are too young."
-            }
-          ]
+          "text": "Which TWO statements about living walls, as opposed to green facades, are made in the passage?",
+          "answer": "E"
         }
       ]
     },
     {
       "order": 3,
-      "type": "SHORT_ANSWER",
+      "type": "CHOOSE_MULTIPLE",
+      "startNumber": 22,
+      "endNumber": 23,
+      "instructions": "Choose TWO letters, A–E.",
+      "optionList": [
+        {
+          "key": "A",
+          "text": "They may damage the structure of the building."
+        },
+        {
+          "key": "B",
+          "text": "They attract insects that are harmful to people."
+        },
+        {
+          "key": "C",
+          "text": "They can be lost quickly if watering stops."
+        },
+        {
+          "key": "D",
+          "text": "They block natural light from entering the building."
+        },
+        {
+          "key": "E",
+          "text": "They need large quantities of water."
+        }
+      ],
+      "wordLimit": null,
+      "questions": [
+        {
+          "number": 22,
+          "text": "Which TWO disadvantages of living walls are mentioned in the passage?",
+          "answer": "C"
+        },
+        {
+          "number": 23,
+          "text": "Which TWO disadvantages of living walls are mentioned in the passage?",
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "type": "SUMMARY_COMPLETION",
       "startNumber": 24,
       "endNumber": 26,
-      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
       "options": null,
-      "wordLimit": 2,
+      "wordLimit": 1,
       "questions": [
         {
           "number": 24,
-          "text": "How many people took part in the first Christmas Bird Count?",
-          "answer": "27",
+          "text": "Green walls cool the air around them because their leaves release water ________.",
+          "answer": "vapour",
           "acceptedAnswers": [
-            "27",
-            "twenty-seven",
-            "twenty seven"
+            "vapour",
+            "vapor"
           ]
         },
         {
           "number": 25,
-          "text": "What colour was the new type of galaxy found by volunteers?",
-          "answer": "green",
-          "acceptedAnswers": [
-            "green",
-            "bright green"
-          ]
+          "text": "Leaves can trap small ________ of pollution ...",
+          "answer": "particles"
         },
         {
           "number": 26,
-          "text": "What kind of species are members of the public often the first to notice?",
-          "answer": "invasive",
-          "acceptedAnswers": [
-            "invasive",
-            "invasive species"
-          ]
+          "text": "... but researchers fear that authorities may see green walls as a ________ for more effective measures.",
+          "answer": "substitute"
         }
       ]
     }

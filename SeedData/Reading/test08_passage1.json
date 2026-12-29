@@ -8,102 +8,96 @@
   },
   "passage": {
     "order": 1,
-    "title": "The Bark That Grows Back",
+    "title": "The Carpenter Who Found Longitude",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
         "label": "",
-        "text": "Few natural materials have proved as versatile as cork. It floats, it resists water and fire, it can be compressed and then return almost exactly to its original shape, and it is remarkably light. For centuries these characteristics have made it the material of choice for sealing bottles of wine, but cork is also used in flooring, insulation, shoe soles and even in the heat shields of spacecraft. What makes the material particularly distinctive, however, is the way in which it is obtained. Unlike timber, cork is harvested without cutting down a single tree.",
-        "answers": [
-          {
-            "q": [7],
-            "s": "Unlike timber, cork is harvested without cutting down a single tree."
-          }
-        ]
+        "text": "On a foggy night in October 1707 four ships of the British navy, returning from the Mediterranean, struck the rocks of the Isles of Scilly and sank, with the loss of well over a thousand lives. Their commanders had confidently believed themselves to be in deep water. A disaster on this scale was exceptional, but the ignorance that contributed to it was not. Sailors had known for centuries how to determine their latitude, their distance north or south of the equator, from the height of the sun or of particular stars. Longitude, their position east or west, was another matter entirely, and captains generally depended on approximate calculations of their speed and direction, which became increasingly untrustworthy with every passing day."
       },
       {
         "label": "",
-        "text": "Cork is the outer bark of the cork oak, an evergreen tree that grows in the western Mediterranean, mainly in Portugal, Spain, Morocco, Algeria, Tunisia, Italy and France. Portugal alone accounts for approximately half of the world's production. The country has also protected the tree through legislation for centuries; even today, a landowner who wishes to fell a cork oak must normally obtain official permission first. The bark develops as a protective layer that shields the living tissue of the tree from heat and drought, conditions that are prevalent in the long, dry summers of the region. Because the tree is able to regenerate this layer, the bark can be removed repeatedly over the course of a life that may last two hundred years or more.",
-        "answers": [
-          {
-            "q": [8],
-            "s": "The country has also protected the tree through legislation for centuries; even today, a landowner who wishes to fell a cork oak must normally obtain official permission first."
-          },
-          {
-            "q": [9],
-            "s": "The bark develops as a protective layer that shields the living tissue of the tree from heat and drought, conditions that are prevalent in the long, dry summers of the region."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "The first harvest cannot take place until a tree is about twenty-five years old, when its trunk has reached a circumference of around seventy centimetres. This first cork, known as virgin cork, is hard and irregular. It is unsuitable for making bottle stoppers and is instead ground up and used for products such as insulation boards. The second harvest, nine years later, produces a material with a more consistent texture, but it is only from the third harvest onwards, when a tree is over forty years old, that cork of sufficient quality for stoppers is obtained. In Portugal, the law stipulates that at least nine years must pass between harvests. To make this regulation easier to enforce, harvesters paint the last digit of the year on the trunk of every tree they strip.",
+        "text": "Theoretically the solution was straightforward. Because the Earth turns through fifteen degrees every hour, a navigator who knew the time at his home port, and could compare it with the local time as shown by the sun, would be able to calculate how far he had travelled. What he needed was a clock that remained accurate throughout the voyage, and no such clock existed. The best timekeepers of the age were regulated by a pendulum, which was hopelessly disturbed by the rolling of a ship. Changes of temperature made the metal parts expand and contract, and damp air caused them to rust. Even Isaac Newton expressed considerable doubt that these technical difficulties could ever be overcome.",
         "answers": [
           {
             "q": [1],
-            "s": "It is unsuitable for making bottle stoppers and is instead ground up and used for products such as insulation boards."
-          },
-          {
-            "q": [10],
-            "s": "The second harvest, nine years later, produces a material with a more consistent texture, but it is only from the third harvest onwards, when a tree is over forty years old, that cork of sufficient quality for stoppers is obtained."
+            "s": "Because the Earth turns through fifteen degrees every hour, a navigator who knew the time at his home port, and could compare it with the local time as shown by the sun, would be able to calculate how far he had travelled."
           },
           {
             "q": [2],
-            "s": "To make this regulation easier to enforce, harvesters paint the last digit of the year on the trunk of every tree they strip."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "Stripping the bark is a skilled task that is still performed entirely by hand. Working in pairs, harvesters make vertical and horizontal cuts in the bark with a specially shaped axe and then lever off large curved sheets, taking great care not to damage the inner layer from which the new bark will grow. A careless cut can leave a permanent scar and compromise the quality of every future harvest. The work can only be done between late spring and the end of summer, when the tree is actively growing and the bark separates relatively easily from the trunk. Because of the expertise involved, cork harvesters are among the best-paid agricultural workers in southern Europe.",
-        "answers": [
-          {
-            "q": [11],
-            "s": "The work can only be done between late spring and the end of summer, when the tree is actively growing and the bark separates relatively easily from the trunk."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "Once removed, the sheets are left outside to dry for several months before being boiled in water, a process that cleans them, kills insects and makes the material softer and more manageable. Stoppers are then punched out of the boiled sheets, and the remaining material is granulated and mixed with a binding agent to make agglomerated cork, which is used for less expensive stoppers as well as for an extensive range of other products. Very little of the raw material is therefore wasted.",
-        "answers": [
+            "s": "The best timekeepers of the age were regulated by a pendulum, which was hopelessly disturbed by the rolling of a ship."
+          },
           {
             "q": [3],
-            "s": "Once removed, the sheets are left outside to dry for several months before being boiled in water, a process that cleans them, kills insects and makes the material softer and more manageable."
-          },
+            "s": "Changes of temperature made the metal parts expand and contract, and damp air caused them to rust."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "Parliament responded in 1714 by offering a prize of up to £20,000, equivalent to several million pounds today, for a method that would fix a ship's longitude to within half a degree. Innumerable proposals were submitted, many of them completely absurd. The person who eventually succeeded was an unlikely candidate. John Harrison, born in 1693, was a village carpenter from the north of England who had taught himself to make clocks, constructing the earliest of them almost entirely from wood. He discovered that certain tropical timbers release a natural oil, so that his machines ran for years without the lubrication that made others unreliable. To deal with the effects of heat, he combined strips of brass and steel in such a way that the expansion of the one was cancelled out by that of the other.",
+        "answers": [
           {
             "q": [4],
-            "s": "Stoppers are then punched out of the boiled sheets, and the remaining material is granulated and mixed with a binding agent to make agglomerated cork, which is used for less expensive stoppers as well as for an extensive range of other products."
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "The remarkable properties of cork stem from its microscopic structure. In 1665, the English scientist Robert Hooke examined a thin slice of cork under a microscope and observed that it consisted of tiny compartments, which he called 'cells', thereby introducing a term that is now fundamental to biology. We now know that each cubic centimetre of cork contains tens of millions of these cells, which are filled with a gas similar to air and enclosed by walls containing a waxy substance called suberin. It is this substance that makes cork impermeable to liquids, while the gas trapped inside the cells explains both its lightness and its ability to recover its shape after being compressed.",
-        "answers": [
-          {
-            "q": [5],
-            "s": "We now know that each cubic centimetre of cork contains tens of millions of these cells, which are filled with a gas similar to air and enclosed by walls containing a waxy substance called suberin."
+            "s": "John Harrison, born in 1693, was a village carpenter from the north of England who had taught himself to make clocks, constructing the earliest of them almost entirely from wood."
           },
           {
             "q": [5],
-            "s": "It is this substance that makes cork impermeable to liquids, while the gas trapped inside the cells explains both its lightness and its ability to recover its shape after being compressed."
+            "s": "To deal with the effects of heat, he combined strips of brass and steel in such a way that the expansion of the one was cancelled out by that of the other."
           }
         ]
       },
       {
         "label": "",
-        "text": "During the 1990s, the cork industry faced a considerable challenge. An increasing number of wine producers complained of 'cork taint', an unpleasant musty smell caused by a chemical compound that can form when certain fungi come into contact with chlorine-based products used for cleaning. Many producers switched to plastic stoppers or aluminium screw caps, and by the early 2000s some observers were predicting the disappearance of the cork stopper altogether. The industry responded by investing heavily in research and by abandoning chlorine-based cleaning methods, and it has subsequently recovered much of the ground it lost, particularly among producers of more expensive wines."
+        "text": "His first marine clock, now called H1, was completed in 1735. It weighed thirty-four kilograms and occupied a substantial part of a cabin. During a trial voyage to Lisbon the following year it performed so impressively that, on the way back, Harrison was able to inform the ship's officers that the land they had just sighted was not the place they supposed, but another nearly a hundred kilometres to the west. He might have claimed the prize there and then. Instead he told the authorities that he could do better, and requested only a modest sum to continue. A second machine was abandoned when he detected a fault in its design, and the third consumed nineteen years of his life without producing an entirely satisfactory instrument.",
+        "answers": [
+          {
+            "q": [7],
+            "s": "He might have claimed the prize there and then. Instead he told the authorities that he could do better, and requested only a modest sum to continue."
+          }
+        ]
       },
       {
         "label": "",
-        "text": "Supporters of cork argue that its survival matters for reasons that go well beyond the wine industry. The cork oak woodlands of Portugal and Spain are among the most biodiverse habitats in Europe, supporting rare species such as the Iberian lynx and the Spanish imperial eagle. Because the trees are only valuable while they are alive, cork production gives landowners a strong economic reason to maintain the woodlands rather than replace them with more profitable crops. If demand for cork were to collapse, conservationists warn, many of these landscapes could be abandoned or cleared, with serious consequences for the wildlife that depends on them.",
+        "text": "The breakthrough involved a complete change of direction. Harrison had ordered a pocket watch, made to his own specifications by a London craftsman, and noticed to his surprise that it kept time almost as well as his enormous machines. He concluded that something small, with a rapidly beating balance, would be less affected by the motion of a ship than something large. The outcome was H4, finished in 1759, which resembled an oversized pocket watch, about thirteen centimetres across, and ran on tiny bearings made of diamond and ruby. In 1761 his son William took it to Jamaica. After eighty-one days at sea it was found to have lost just five seconds.",
         "answers": [
           {
+            "q": [8],
+            "s": "Harrison had ordered a pocket watch, made to his own specifications by a London craftsman, and noticed to his surprise that it kept time almost as well as his enormous machines."
+          },
+          {
             "q": [6],
-            "s": "The cork oak woodlands of Portugal and Spain are among the most biodiverse habitats in Europe, supporting rare species such as the Iberian lynx and the Spanish imperial eagle."
+            "s": "The outcome was H4, finished in 1759, which resembled an oversized pocket watch, about thirteen centimetres across, and ran on tiny bearings made of diamond and ruby."
+          },
+          {
+            "q": [11],
+            "s": "After eighty-one days at sea it was found to have lost just five seconds."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "Harrison assumed that his struggle was over. In reality it was approaching its most frustrating stage. The committee responsible for the prize, on which astronomers were strongly represented, suspected that the performance had been a matter of luck and insisted on a second trial. One of its members, Nevil Maskelyne, was himself the champion of a rival method, which depended on measuring the position of the moon and required hours of calculation. Even after the watch had performed magnificently again, Harrison was given only half of the money, and he was ordered to take the instrument to pieces in front of a group of specialists and to surrender his technical drawings. Finally, in his late seventies, he appealed to King George III, who tested one of the watches in his private observatory and is reported to have exclaimed that Harrison had been cruelly wronged. Parliament granted him a further £8,750 in 1773. He died three years later.",
+        "answers": [
+          {
+            "q": [10],
+            "s": "One of its members, Nevil Maskelyne, was himself the champion of a rival method, which depended on measuring the position of the moon and required hours of calculation."
+          },
+          {
+            "q": [12],
+            "s": "Finally, in his late seventies, he appealed to King George III, who tested one of the watches in his private observatory and is reported to have exclaimed that Harrison had been cruelly wronged."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "His design had already demonstrated its practical importance. Captain James Cook, who carried a copy of H4 on his second great voyage, described it as his faithful guide and used it to draw remarkably accurate charts of the southern Pacific. The copy had cost £500, a substantial proportion of the price of a ship, and it was left to a later generation of London makers to simplify the mechanism so that it could be manufactured in reasonable quantities. By the middle of the nineteenth century practically every ocean-going vessel had a chronometer on board. Harrison's own machines were neglected and were in a deplorable condition when they were rediscovered in the 1920s by a retired naval officer, who devoted years to their restoration. They may be seen today at Greenwich, and three of the four are still running.",
+        "answers": [
+          {
+            "q": [13],
+            "s": "Captain James Cook, who carried a copy of H4 on his second great voyage, described it as his faithful guide and used it to draw remarkably accurate charts of the southern Pacific."
           }
         ]
       }
@@ -119,40 +113,31 @@
       "options": null,
       "wordLimit": 1,
       "layout": {
-        "title": "Cork production",
+        "title": "The problem of longitude and Harrison's solutions",
         "lines": [
           {
-            "h": "Harvesting"
-          },
-          {
-            "t": "first harvest at about 25 years"
+            "h": "Finding longitude at sea"
           },
           {
             "q": 1
           },
           {
-            "q": 2
+            "h": "Why ordinary clocks failed on ships"
           },
           {
-            "h": "Processing"
+            "q": 2
           },
           {
             "q": 3
           },
           {
+            "h": "Harrison's work"
+          },
+          {
             "q": 4
           },
           {
-            "h": "Structure"
-          },
-          {
-            "t": "tens of millions of gas-filled cells per cubic centimetre"
-          },
-          {
             "q": 5
-          },
-          {
-            "h": "Environmental value"
           },
           {
             "q": 6
@@ -162,33 +147,38 @@
       "questions": [
         {
           "number": 1,
-          "text": "Virgin cork is ground up and used to make ________ boards",
-          "answer": "insulation"
+          "text": "a clock was needed so that sailors could compare the ________ in two places",
+          "answer": "time"
         },
         {
           "number": 2,
-          "text": "Each stripped tree is marked with the last digit of the ________",
-          "answer": "year"
+          "text": "movement of the ship affected the ________",
+          "answer": "pendulum"
         },
         {
           "number": 3,
-          "text": "After drying, the sheets are ________ to clean and soften them",
-          "answer": "boiled"
+          "text": "parts were damaged by ________ because of the damp",
+          "answer": "rust"
         },
         {
           "number": 4,
-          "text": "Leftover material is mixed with a binding agent to make ________ cork",
-          "answer": "agglomerated"
+          "text": "his first clocks were made mainly of ________",
+          "answer": "wood"
         },
         {
           "number": 5,
-          "text": "Cell walls contain ________, which stops liquids passing through",
-          "answer": "suberin"
+          "text": "he used two metals together to solve the problem of ________",
+          "answer": "heat",
+          "acceptedAnswers": [
+            "heat",
+            "expansion",
+            "temperature"
+          ]
         },
         {
           "number": 6,
-          "text": "Cork oak woodlands are home to rare animals such as the Iberian ________",
-          "answer": "lynx"
+          "text": "H4 was small, and some of its parts were made of ruby and ________",
+          "answer": "diamond"
         }
       ]
     },
@@ -196,7 +186,7 @@
       "order": 2,
       "type": "TRUE_FALSE_NOT_GIVEN",
       "startNumber": 7,
-      "endNumber": 13,
+      "endNumber": 10,
       "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
       "options": [
         "TRUE",
@@ -207,38 +197,65 @@
       "questions": [
         {
           "number": 7,
-          "text": "Cork oak trees have to be cut down before their cork can be used.",
+          "text": "After the voyage to Lisbon, Harrison immediately asked to be given the prize.",
           "answer": "FALSE"
         },
         {
           "number": 8,
-          "text": "In Portugal, permission is usually needed to cut down a cork oak.",
+          "text": "A watch made by another person influenced the design of H4.",
           "answer": "TRUE"
         },
         {
           "number": 9,
-          "text": "The bark of the cork oak helps the tree to survive hot, dry conditions.",
-          "answer": "TRUE"
+          "text": "William Harrison received part of the prize money for his work in Jamaica.",
+          "answer": "NOT GIVEN"
         },
         {
           "number": 10,
-          "text": "Cork from a tree's second harvest is used to make high-quality bottle stoppers.",
+          "text": "Every member of the prize committee judged Harrison's work without a personal interest in the result.",
           "answer": "FALSE"
-        },
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "type": "SHORT_ANSWER",
+      "startNumber": 11,
+      "endNumber": 13,
+      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "options": null,
+      "wordLimit": 2,
+      "questions": [
         {
           "number": 11,
-          "text": "Cork can be harvested at any time of the year.",
-          "answer": "FALSE"
+          "text": "How much time did H4 lose on the voyage to Jamaica?",
+          "answer": "five seconds",
+          "acceptedAnswers": [
+            "five seconds",
+            "5 seconds",
+            "just five seconds"
+          ]
         },
         {
           "number": 12,
-          "text": "Cork harvesters are paid according to the amount of bark they remove.",
-          "answer": "NOT GIVEN"
+          "text": "In what place did George III examine one of Harrison's watches?",
+          "answer": "private observatory",
+          "acceptedAnswers": [
+            "private observatory",
+            "observatory",
+            "his observatory",
+            "an observatory",
+            "his private observatory"
+          ]
         },
         {
           "number": 13,
-          "text": "Robert Hooke was the first scientist to study plants under a microscope.",
-          "answer": "NOT GIVEN"
+          "text": "Which documents did an explorer produce with the help of a copy of H4?",
+          "answer": "accurate charts",
+          "acceptedAnswers": [
+            "accurate charts",
+            "charts"
+          ]
         }
       ]
     }

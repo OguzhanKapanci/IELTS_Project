@@ -8,88 +8,102 @@
   },
   "passage": {
     "order": 1,
-    "title": "The Humble Pencil",
+    "title": "The Bark That Grows Back",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
-        "label": "A",
-        "text": "The modern pencil owes its existence to a discovery made in the 1560s at Borrowdale, in the north of England, where a large deposit of unusually pure graphite was found. Local shepherds were the first to make use of it, marking their sheep with the dark, shiny substance, but it soon became clear that it was ideal for writing and drawing. Because graphite is soft and breaks easily, early users wrapped sticks of it in string or sheepskin so that they could hold them without getting their fingers dirty. Borrowdale graphite was exceptionally solid, which meant that it could be sawn into thin sticks; most other deposits discovered later in Europe were powdery and impure, and therefore considerably less useful. Mining the deposit was nonetheless challenging, because the graphite occurred in irregular pockets rather than in continuous seams, and miners sometimes worked for months without finding a significant quantity.",
+        "label": "",
+        "text": "Few natural materials have proved as versatile as cork. It floats, it resists water and fire, it can be compressed and then return almost exactly to its original shape, and it is remarkably light. For centuries these characteristics have made it the material of choice for sealing bottles of wine, but cork is also used in flooring, insulation, shoe soles and even in the heat shields of spacecraft. What makes the material particularly distinctive, however, is the way in which it is obtained. Unlike timber, cork is harvested without cutting down a single tree.",
         "answers": [
           {
-            "q": [5],
-            "s": "Local shepherds were the first to make use of it, marking their sheep with the dark, shiny substance, but it soon became clear that it was ideal for writing and drawing."
+            "q": [7],
+            "s": "Unlike timber, cork is harvested without cutting down a single tree."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "Cork is the outer bark of the cork oak, an evergreen tree that grows in the western Mediterranean, mainly in Portugal, Spain, Morocco, Algeria, Tunisia, Italy and France. Portugal alone accounts for approximately half of the world's production. The country has also protected the tree through legislation for centuries; even today, a landowner who wishes to fell a cork oak must normally obtain official permission first. The bark develops as a protective layer that shields the living tissue of the tree from heat and drought, conditions that are prevalent in the long, dry summers of the region. Because the tree is able to regenerate this layer, the bark can be removed repeatedly over the course of a life that may last two hundred years or more.",
+        "answers": [
+          {
+            "q": [8],
+            "s": "The country has also protected the tree through legislation for centuries; even today, a landowner who wishes to fell a cork oak must normally obtain official permission first."
+          },
+          {
+            "q": [9],
+            "s": "The bark develops as a protective layer that shields the living tissue of the tree from heat and drought, conditions that are prevalent in the long, dry summers of the region."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "The first harvest cannot take place until a tree is about twenty-five years old, when its trunk has reached a circumference of around seventy centimetres. This first cork, known as virgin cork, is hard and irregular. It is unsuitable for making bottle stoppers and is instead ground up and used for products such as insulation boards. The second harvest, nine years later, produces a material with a more consistent texture, but it is only from the third harvest onwards, when a tree is over forty years old, that cork of sufficient quality for stoppers is obtained. In Portugal, the law stipulates that at least nine years must pass between harvests. To make this regulation easier to enforce, harvesters paint the last digit of the year on the trunk of every tree they strip.",
+        "answers": [
+          {
+            "q": [1],
+            "s": "It is unsuitable for making bottle stoppers and is instead ground up and used for products such as insulation boards."
           },
           {
             "q": [10],
-            "s": "Because graphite is soft and breaks easily, early users wrapped sticks of it in string or sheepskin so that they could hold them without getting their fingers dirty."
+            "s": "The second harvest, nine years later, produces a material with a more consistent texture, but it is only from the third harvest onwards, when a tree is over forty years old, that cork of sufficient quality for stoppers is obtained."
           },
+          {
+            "q": [2],
+            "s": "To make this regulation easier to enforce, harvesters paint the last digit of the year on the trunk of every tree they strip."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "Stripping the bark is a skilled task that is still performed entirely by hand. Working in pairs, harvesters make vertical and horizontal cuts in the bark with a specially shaped axe and then lever off large curved sheets, taking great care not to damage the inner layer from which the new bark will grow. A careless cut can leave a permanent scar and compromise the quality of every future harvest. The work can only be done between late spring and the end of summer, when the tree is actively growing and the bark separates relatively easily from the trunk. Because of the expertise involved, cork harvesters are among the best-paid agricultural workers in southern Europe.",
+        "answers": [
           {
             "q": [11],
-            "s": "Borrowdale graphite was exceptionally solid, which meant that it could be sawn into thin sticks; most other deposits discovered later in Europe were powdery and impure, and therefore considerably less useful."
+            "s": "The work can only be done between late spring and the end of summer, when the tree is actively growing and the bark separates relatively easily from the trunk."
           }
         ]
       },
       {
-        "label": "B",
-        "text": "Initially, people believed that the substance was a form of lead, and it was known as 'plumbago', from the Latin word for that metal. The misunderstanding has never been corrected in everyday language. The core of a pencil is still commonly called its 'lead', even though pencils have never contained any lead at all. The confusion is understandable, since graphite leaves a grey mark similar to that of lead, which had been used to draw lines on papyrus and paper since Roman times. Because of this confusion, people occasionally worried that pencils might be poisonous, although graphite itself is completely harmless.",
+        "label": "",
+        "text": "Once removed, the sheets are left outside to dry for several months before being boiled in water, a process that cleans them, kills insects and makes the material softer and more manageable. Stoppers are then punched out of the boiled sheets, and the remaining material is granulated and mixed with a binding agent to make agglomerated cork, which is used for less expensive stoppers as well as for an extensive range of other products. Very little of the raw material is therefore wasted.",
         "answers": [
           {
-            "q": [2],
-            "s": "Initially, people believed that the substance was a form of lead, and it was known as 'plumbago', from the Latin word for that metal."
-          },
-          {
-            "q": [2],
-            "s": "The core of a pencil is still commonly called its 'lead', even though pencils have never contained any lead at all."
-          }
-        ]
-      },
-      {
-        "label": "C",
-        "text": "The Borrowdale graphite was so valuable that the mine was guarded by armed men, and when it was not being worked it was sometimes deliberately flooded to prevent theft. The English government also restricted the quantity that could be extracted each year in order to keep prices high. Despite these measures, smuggling was widespread, and stolen graphite was sold in secret markets in nearby towns. Some miners concealed pieces of graphite in their clothing, and an Act of Parliament passed in 1752 made the theft of graphite a serious crime, punishable by imprisonment or transportation to the colonies. Graphite was also valued for purposes other than writing: it was used to line the moulds in which cannonballs were cast, which partly explains why the government took such interest in protecting the supply.",
-        "answers": [
-          {
-            "q": [3, 6],
-            "s": "The Borrowdale graphite was so valuable that the mine was guarded by armed men, and when it was not being worked it was sometimes deliberately flooded to prevent theft."
-          }
-        ]
-      },
-      {
-        "label": "D",
-        "text": "Other countries had no such supply and had to find an alternative solution. In 1795, during a war that cut France off from English graphite, the French engineer Nicolas-Jacques Conté developed a method of mixing powdered graphite with clay and baking the mixture in a kiln. By changing the proportion of clay, manufacturers could make pencils that were harder or softer, and essentially the same technique is still used today. Conté's method had the further advantage of making efficient use of lower-grade graphite, which could be purified and mixed rather than having to be found in large, solid pieces. The grading system that developed from this method, using letters such as H for hard and B for black, is still used to describe pencils today.",
-        "answers": [
-          {
-            "q": [7, 12],
-            "s": "In 1795, during a war that cut France off from English graphite, the French engineer Nicolas-Jacques Conté developed a method of mixing powdered graphite with clay and baking the mixture in a kiln."
-          }
-        ]
-      },
-      {
-        "label": "E",
-        "text": "The wooden case also took time to develop. Early pencils were constructed by cutting a groove in a strip of wood, inserting the graphite and gluing a second strip on top. In the nineteenth century, factories in Germany and the United States began to mass-produce pencils, and cedar became the most popular wood because it is soft enough to sharpen easily and does not split. The yellow paint found on many pencils was introduced in the 1890s, when the finest graphite came from China and the colour was associated with Chinese royalty. Production was gradually mechanised, and by the end of the century a single factory could manufacture millions of pencils a year. Some manufacturers also began attaching erasers to the end of the pencil, an addition first patented in the United States in 1858. Most pencils are still made by placing the cores between two grooved slats of wood, which are glued together and then cut into individual pencils, a process that has changed surprisingly little in principle.",
-        "answers": [
-          {
-            "q": [9],
-            "s": "In the nineteenth century, factories in Germany and the United States began to mass-produce pencils, and cedar became the most popular wood because it is soft enough to sharpen easily and does not split."
-          },
-          {
-            "q": [1],
-            "s": "The yellow paint found on many pencils was introduced in the 1890s, when the finest graphite came from China and the colour was associated with Chinese royalty."
-          }
-        ]
-      },
-      {
-        "label": "F",
-        "text": "Despite the spread of computers, approximately fourteen billion pencils are still made every year. They are inexpensive, they work in extreme cold and even in space, and, unlike pens, they never leak. Many artists and architects continue to prefer them for preliminary sketches, because a pencil line can be rubbed out and the drawing changed as ideas develop. Pencils also remain commonplace in schools, partly because mistakes can be corrected easily, and in situations where ink might smudge or freeze. Mechanical pencils, which hold a thin replaceable core, have been popular since the early twentieth century, yet they have not displaced the traditional wooden version. Some writers also prefer pencils because, unlike a screen, they seem to encourage slow and deliberate thought.",
-        "answers": [
-          {
-            "q": [13],
-            "s": "They are inexpensive, they work in extreme cold and even in space, and, unlike pens, they never leak."
+            "q": [3],
+            "s": "Once removed, the sheets are left outside to dry for several months before being boiled in water, a process that cleans them, kills insects and makes the material softer and more manageable."
           },
           {
             "q": [4],
-            "s": "Many artists and architects continue to prefer them for preliminary sketches, because a pencil line can be rubbed out and the drawing changed as ideas develop."
+            "s": "Stoppers are then punched out of the boiled sheets, and the remaining material is granulated and mixed with a binding agent to make agglomerated cork, which is used for less expensive stoppers as well as for an extensive range of other products."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "The remarkable properties of cork stem from its microscopic structure. In 1665, the English scientist Robert Hooke examined a thin slice of cork under a microscope and observed that it consisted of tiny compartments, which he called 'cells', thereby introducing a term that is now fundamental to biology. We now know that each cubic centimetre of cork contains tens of millions of these cells, which are filled with a gas similar to air and enclosed by walls containing a waxy substance called suberin. It is this substance that makes cork impermeable to liquids, while the gas trapped inside the cells explains both its lightness and its ability to recover its shape after being compressed.",
+        "answers": [
+          {
+            "q": [5],
+            "s": "We now know that each cubic centimetre of cork contains tens of millions of these cells, which are filled with a gas similar to air and enclosed by walls containing a waxy substance called suberin."
+          },
+          {
+            "q": [5],
+            "s": "It is this substance that makes cork impermeable to liquids, while the gas trapped inside the cells explains both its lightness and its ability to recover its shape after being compressed."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "During the 1990s, the cork industry faced a considerable challenge. An increasing number of wine producers complained of 'cork taint', an unpleasant musty smell caused by a chemical compound that can form when certain fungi come into contact with chlorine-based products used for cleaning. Many producers switched to plastic stoppers or aluminium screw caps, and by the early 2000s some observers were predicting the disappearance of the cork stopper altogether. The industry responded by investing heavily in research and by abandoning chlorine-based cleaning methods, and it has subsequently recovered much of the ground it lost, particularly among producers of more expensive wines."
+      },
+      {
+        "label": "",
+        "text": "Supporters of cork argue that its survival matters for reasons that go well beyond the wine industry. The cork oak woodlands of Portugal and Spain are among the most biodiverse habitats in Europe, supporting rare species such as the Iberian lynx and the Spanish imperial eagle. Because the trees are only valuable while they are alive, cork production gives landowners a strong economic reason to maintain the woodlands rather than replace them with more profitable crops. If demand for cork were to collapse, conservationists warn, many of these landscapes could be abandoned or cleared, with serious consequences for the wildlife that depends on them.",
+        "answers": [
+          {
+            "q": [6],
+            "s": "The cork oak woodlands of Portugal and Spain are among the most biodiverse habitats in Europe, supporting rare species such as the Iberian lynx and the Spanish imperial eagle."
           }
         ]
       }
@@ -98,47 +112,91 @@
   "questionGroups": [
     {
       "order": 1,
-      "type": "MATCHING_INFORMATION",
+      "type": "SENTENCE_COMPLETION",
       "startNumber": 1,
-      "endNumber": 4,
-      "instructions": "Reading Passage 1 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D",
-        "E",
-        "F"
-      ],
-      "wordLimit": null,
+      "endNumber": 6,
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
+      "layout": {
+        "title": "Cork production",
+        "lines": [
+          {
+            "h": "Harvesting"
+          },
+          {
+            "t": "first harvest at about 25 years"
+          },
+          {
+            "q": 1
+          },
+          {
+            "q": 2
+          },
+          {
+            "h": "Processing"
+          },
+          {
+            "q": 3
+          },
+          {
+            "q": 4
+          },
+          {
+            "h": "Structure"
+          },
+          {
+            "t": "tens of millions of gas-filled cells per cubic centimetre"
+          },
+          {
+            "q": 5
+          },
+          {
+            "h": "Environmental value"
+          },
+          {
+            "q": 6
+          }
+        ]
+      },
       "questions": [
         {
           "number": 1,
-          "text": "the reason why a particular colour was chosen",
-          "answer": "E"
+          "text": "Virgin cork is ground up and used to make ________ boards",
+          "answer": "insulation"
         },
         {
           "number": 2,
-          "text": "an explanation of a name that is inaccurate",
-          "answer": "B"
+          "text": "Each stripped tree is marked with the last digit of the ________",
+          "answer": "year"
         },
         {
           "number": 3,
-          "text": "measures taken to protect a valuable resource",
-          "answer": "C"
+          "text": "After drying, the sheets are ________ to clean and soften them",
+          "answer": "boiled"
         },
         {
           "number": 4,
-          "text": "a reason why some professionals still use pencils",
-          "answer": "F"
+          "text": "Leftover material is mixed with a binding agent to make ________ cork",
+          "answer": "agglomerated"
+        },
+        {
+          "number": 5,
+          "text": "Cell walls contain ________, which stops liquids passing through",
+          "answer": "suberin"
+        },
+        {
+          "number": 6,
+          "text": "Cork oak woodlands are home to rare animals such as the Iberian ________",
+          "answer": "lynx"
         }
       ]
     },
     {
       "order": 2,
       "type": "TRUE_FALSE_NOT_GIVEN",
-      "startNumber": 5,
-      "endNumber": 9,
+      "startNumber": 7,
+      "endNumber": 13,
       "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
       "options": [
         "TRUE",
@@ -148,60 +206,39 @@
       "wordLimit": null,
       "questions": [
         {
-          "number": 5,
-          "text": "The first people to use Borrowdale graphite used it to write letters.",
+          "number": 7,
+          "text": "Cork oak trees have to be cut down before their cork can be used.",
           "answer": "FALSE"
         },
         {
-          "number": 6,
-          "text": "The Borrowdale mine was sometimes filled with water on purpose.",
-          "answer": "TRUE"
-        },
-        {
-          "number": 7,
-          "text": "Conté developed his method because France could not obtain English graphite.",
-          "answer": "TRUE"
-        },
-        {
           "number": 8,
-          "text": "Conté became wealthy as a result of his invention.",
-          "answer": "NOT GIVEN"
+          "text": "In Portugal, permission is usually needed to cut down a cork oak.",
+          "answer": "TRUE"
         },
         {
           "number": 9,
-          "text": "Cedar became popular partly because it is easy to sharpen.",
+          "text": "The bark of the cork oak helps the tree to survive hot, dry conditions.",
           "answer": "TRUE"
-        }
-      ]
-    },
-    {
-      "order": 3,
-      "type": "SENTENCE_COMPLETION",
-      "startNumber": 10,
-      "endNumber": 13,
-      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
-      "options": null,
-      "wordLimit": 1,
-      "questions": [
+        },
         {
           "number": 10,
-          "text": "Early users wrapped sticks of graphite in string or ________ to keep their fingers clean.",
-          "answer": "sheepskin"
+          "text": "Cork from a tree's second harvest is used to make high-quality bottle stoppers.",
+          "answer": "FALSE"
         },
         {
           "number": 11,
-          "text": "Borrowdale graphite was solid enough to be ________ into thin sticks.",
-          "answer": "sawn"
+          "text": "Cork can be harvested at any time of the year.",
+          "answer": "FALSE"
         },
         {
           "number": 12,
-          "text": "Conté made pencil cores by mixing powdered graphite with ________.",
-          "answer": "clay"
+          "text": "Cork harvesters are paid according to the amount of bark they remove.",
+          "answer": "NOT GIVEN"
         },
         {
           "number": 13,
-          "text": "Unlike pens, pencils work in extreme cold and never ________.",
-          "answer": "leak"
+          "text": "Robert Hooke was the first scientist to study plants under a microscope.",
+          "answer": "NOT GIVEN"
         }
       ]
     }

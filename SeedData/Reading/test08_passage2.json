@@ -8,258 +8,245 @@
   },
   "passage": {
     "order": 2,
-    "title": "The Psychology of Queues",
+    "title": "The Noisy Ocean",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
         "label": "A",
-        "text": "Every day, millions of people spend part of their lives standing in line: at supermarket checkouts, in airports, outside popular restaurants and on the telephone, listening to recorded music while they wait for an operator. Estimates of the total time involved vary enormously, but surveys in several countries suggest that the average adult spends the equivalent of several days a year waiting in one kind of queue or another. For businesses, this matters considerably. A customer who leaves a shop because the line is too long represents a lost sale, and one who has endured a frustrating wait may decide not to return at all. It is hardly surprising, then, that the study of queues has become a serious field of research, drawing on mathematics, economics and, increasingly, psychology.",
+        "text": "In 1956 the French explorer Jacques Cousteau released a celebrated film about the life of the oceans and called it The Silent World. No title could have been less appropriate. Water transmits sound more than four times as fast as air, and over far greater distances, while light fades away within a couple of hundred metres. For an animal that needs to locate a partner, avoid an enemy or recognise its own young in the darkness, hearing is therefore the most dependable of the senses. Fish grunt and drum, shrimps snap their claws with a noise like frying bacon, and the deep call of a blue whale can be detected by another several hundred kilometres away. The sea has always been full of voices. What has changed is the background against which they must be heard.",
         "answers": [
           {
-            "q": [17],
-            "s": "Estimates of the total time involved vary enormously, but surveys in several countries suggest that the average adult spends the equivalent of several days a year waiting in one kind of queue or another."
+            "q": [14]
+          },
+          {
+            "q": [20],
+            "s": "Water transmits sound more than four times as fast as air, and over far greater distances, while light fades away within a couple of hundred metres."
           }
         ]
       },
       {
         "label": "B",
-        "text": "The mathematical study of queues began in the early twentieth century, when the Danish engineer Agner Krarup Erlang investigated how many lines a telephone exchange needed in order to handle calls without excessive delays. His work laid the foundations of what is now known as queueing theory, which is used to design everything from call centres to computer networks. One of its most practical findings concerns the arrangement of lines. When customers form separate queues in front of several counters, a single slow transaction can hold up everyone behind it while other counters stand idle. A single line that feeds all the counters, by contrast, makes far more efficient use of the staff available. It is for this reason that banks and post offices in many countries have adopted the familiar winding queue.",
+        "text": "The principal source of this additional noise is international commerce. Around ninety per cent of the goods traded internationally travel by sea, and the ships that carry them are extraordinarily loud, although hardly anybody on board is aware of it. Their engines contribute, but the greater part of the noise comes from the propellers. As these turn, they generate countless microscopic bubbles that immediately collapse, producing a continuous roar at precisely the low frequencies used by the largest whales. Measurements made off the coast of California indicate that background noise in this range approximately doubled in intensity every ten years between the 1960s and the end of the century. More violent, though less constant, are the airguns used in the search for oil and gas, which may be fired every ten or fifteen seconds for weeks on end.",
         "answers": [
           {
-            "q": [14],
-            "s": "The mathematical study of queues began in the early twentieth century, when the Danish engineer Agner Krarup Erlang investigated how many lines a telephone exchange needed in order to handle calls without excessive delays."
-          },
-          {
-            "q": [21, 22],
-            "s": "A single line that feeds all the counters, by contrast, makes far more efficient use of the staff available."
+            "q": [15]
           }
         ]
       },
       {
         "label": "C",
-        "text": "Efficiency, however, is only part of the story. In an influential article published in 1985, the business consultant David Maister argued that the experience of waiting depends less on its actual length than on how it is perceived. Among his observations was that unoccupied time feels longer than occupied time, which is why restaurants hand menus to customers who are waiting for a table and why lifts in many buildings are surrounded by mirrors. Maister also noted that waits feel longer when people are anxious, when they do not know how long the wait will last, and when no explanation is given for a delay. A passenger who is told that a train will be twenty minutes late because of a signal failure is generally calmer than one who is simply left standing on the platform.",
+        "text": "It was a tragedy on land that first revealed what this means for the animals. In September 2001, after the terrorist attacks on the United States, shipping along the Atlantic coast came almost to a standstill. In the Bay of Fundy, in Canada, scientists happened to be engaged in two unrelated studies of the endangered right whale. One team was recording underwater sound; the other, with the assistance of a trained dog, was collecting the whales' floating droppings in order to measure their hormones. When the results were subsequently compared, it emerged that during those few quiet days the level of chemicals associated with stress had fallen sharply. Nothing similar occurred in the same season of any other year. The whales had been living under permanent strain, and nobody had previously suspected it.",
         "answers": [
           {
-            "q": [19, 20],
-            "s": "Among his observations was that unoccupied time feels longer than occupied time, which is why restaurants hand menus to customers who are waiting for a table and why lifts in many buildings are surrounded by mirrors."
+            "q": [16]
           },
           {
-            "q": [19, 20, 23, 24],
-            "s": "Maister also noted that waits feel longer when people are anxious, when they do not know how long the wait will last, and when no explanation is given for a delay."
+            "q": [21],
+            "s": "When the results were subsequently compared, it emerged that during those few quiet days the level of chemicals associated with stress had fallen sharply. Nothing similar occurred in the same season of any other year."
           }
         ]
       },
       {
         "label": "D",
-        "text": "A frequently quoted example of these principles comes from an airport in the United States. Passengers had complained persistently about the time they spent waiting for their luggage, even though the airport had hired additional staff and reduced the average wait to around eight minutes, well within industry standards. Closer analysis showed that passengers walked for only about a minute from their gate to the baggage hall and then spent the remaining seven minutes standing still. The solution was to move the arrival gates further from the baggage hall, so that passengers spent most of the time walking. The total time was unchanged, but complaints fell almost to zero.",
+        "text": "Stress is not the only consequence. Whales and dolphins have been observed to call more loudly, to repeat themselves or simply to fall silent when vessels approach, and some abandon feeding grounds that they have used for generations. Nor are the victims exclusively large. The young of many fish and corals drift in the open sea before settling, and they find a suitable home by swimming towards the crackling sound of a healthy reef. If that sound is hidden by engines, they may never arrive. In an Australian experiment in 2017 a single airgun was found to have killed a large proportion of the tiny floating creatures known as plankton, on which practically everything else in the ocean ultimately depends, more than a kilometre away.",
         "answers": [
           {
-            "q": [25],
-            "s": "Closer analysis showed that passengers walked for only about a minute from their gate to the baggage hall and then spent the remaining seven minutes standing still."
+            "q": [17]
           },
           {
-            "q": [15, 26],
-            "s": "The solution was to move the arrival gates further from the baggage hall, so that passengers spent most of the time walking."
+            "q": [22],
+            "s": "The young of many fish and corals drift in the open sea before settling, and they find a suitable home by swimming towards the crackling sound of a healthy reef. If that sound is hidden by engines, they may never arrive."
           },
           {
-            "q": [15, 26],
-            "s": "The total time was unchanged, but complaints fell almost to zero."
+            "q": [23],
+            "s": "In an Australian experiment in 2017 a single airgun was found to have killed a large proportion of the tiny floating creatures known as plankton, on which practically everything else in the ocean ultimately depends, more than a kilometre away."
           }
         ]
       },
       {
         "label": "E",
-        "text": "Perhaps the strongest emotion associated with queuing is a sense of fairness. Richard Larson, a professor at the Massachusetts Institute of Technology who has studied queues for several decades, has argued that people are often more upset by someone pushing in ahead of them than by the length of the wait itself. Research has found that customers in systems with several lines frequently feel aggrieved when a neighbouring line moves faster, even if their own wait is no longer than average. The single winding queue has the advantage of guaranteeing that people are served in the order in which they arrived, which removes this source of frustration entirely. Social norms reinforce the principle. In many cultures, queue-jumping is regarded as a serious breach of good manners, and people who attempt it are likely to be challenged.",
+        "text": "Fortunately, there is no shortage of remedies. The simplest is to slow down. When ships approaching the Canadian port of Vancouver were invited to reduce their speed in an area frequented by killer whales, most of them did so voluntarily, and the noise fell by almost half at a cost of less than half an hour per journey. Propellers can be redesigned to produce fewer bubbles, a modification that frequently saves fuel as well. In Germany, where strict limits apply to the construction of wind farms at sea, engineers surround the site with a perforated hose from which compressed air is released; the resulting curtain of bubbles absorbs much of the sound of the hammering. Quieter alternatives to the airgun have also been developed, although petroleum companies have been noticeably reluctant to introduce them.",
         "answers": [
           {
-            "q": [18],
-            "s": "Richard Larson, a professor at the Massachusetts Institute of Technology who has studied queues for several decades, has argued that people are often more upset by someone pushing in ahead of them than by the length of the wait itself."
+            "q": [18]
           },
           {
-            "q": [21, 22],
-            "s": "The single winding queue has the advantage of guaranteeing that people are served in the order in which they arrived, which removes this source of frustration entirely."
+            "q": [24],
+            "s": "The simplest is to slow down. When ships approaching the Canadian port of Vancouver were invited to reduce their speed in an area frequented by killer whales, most of them did so voluntarily, and the noise fell by almost half at a cost of less than half an hour per journey."
+          },
+          {
+            "q": [25],
+            "s": "In Germany, where strict limits apply to the construction of wind farms at sea, engineers surround the site with a perforated hose from which compressed air is released; the resulting curtain of bubbles absorbs much of the sound of the hammering."
           }
         ]
       },
       {
         "label": "F",
-        "text": "Technology is now reshaping the nature of waiting. Theme parks, restaurants and even hospitals increasingly use virtual queues, in which customers receive a time slot or a message on their phone telling them when to return. This allows people to spend the waiting time doing something else, which, in Maister's terms, turns unoccupied time into occupied time. Some theme parks have also been reported to display waiting times that are slightly longer than the real ones, so that visitors are pleasantly surprised when they reach the front sooner than expected. Critics point out, however, that systems which allow customers to pay for priority access may undermine the sense of fairness on which successful queues depend.",
+        "text": "What is missing is not technology but obligation. The International Maritime Organization published guidelines on quieter ships in 2014 and has revised them since, but compliance remains voluntary, and an owner who pays for a silent propeller gains no advantage over a competitor who does not. Nevertheless, those who study the subject are more optimistic than most environmental scientists. Oil that has been spilled will contaminate a beach for years, and plastic will circulate for centuries. Noise is unique among the pollutants of the sea in that it leaves nothing behind. On the day that it stops, it is gone. The spring of 2020, when a pandemic interrupted trade and travel around the world, provided a brief demonstration, and hydrophones from Vancouver to New Zealand recorded a stillness that no living scientist had heard before.",
         "answers": [
           {
-            "q": [16],
-            "s": "Some theme parks have also been reported to display waiting times that are slightly longer than the real ones, so that visitors are pleasantly surprised when they reach the front sooner than expected."
+            "q": [19]
+          },
+          {
+            "q": [26],
+            "s": "Oil that has been spilled will contaminate a beach for years, and plastic will circulate for centuries. Noise is unique among the pollutants of the sea in that it leaves nothing behind."
           }
         ]
-      },
-      {
-        "label": "G",
-        "text": "Ultimately, specialists argue, the aim should not simply be to eliminate queues, which is rarely possible or affordable, but to manage the experience of waiting. Simple measures, such as displaying accurate information about expected delays, explaining the reasons for them and giving customers something to occupy their attention, cost relatively little. Yet they can transform how a wait is remembered, and for many businesses it is this memory, rather than the precise number of minutes involved, that determines whether a customer will come back."
       }
     ]
   },
   "questionGroups": [
     {
       "order": 1,
-      "type": "MATCHING_INFORMATION",
+      "type": "MATCHING_HEADINGS",
       "startNumber": 14,
-      "endNumber": 18,
-      "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. NB You may use any letter more than once.",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D",
-        "E",
-        "F",
-        "G"
+      "endNumber": 19,
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii. There are more headings than you need.",
+      "optionList": [
+        {
+          "key": "i",
+          "text": "Practical ways to reduce the problem"
+        },
+        {
+          "key": "ii",
+          "text": "A new method of counting whales"
+        },
+        {
+          "key": "iii",
+          "text": "Why the future may be brighter in spite of weak rules"
+        },
+        {
+          "key": "iv",
+          "text": "An unexpected opportunity to compare two sets of data"
+        },
+        {
+          "key": "v",
+          "text": "A misleading description of the sea"
+        },
+        {
+          "key": "vi",
+          "text": "Disagreement about the results of an experiment"
+        },
+        {
+          "key": "vii",
+          "text": "The causes of a growing disturbance"
+        },
+        {
+          "key": "viii",
+          "text": "Effects on creatures both great and small"
+        }
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 14,
-          "text": "the origins of a mathematical approach to waiting",
-          "answer": "B"
+          "text": "Paragraph A",
+          "answer": "v"
         },
         {
           "number": 15,
-          "text": "an example of a complaint that was solved without shortening a wait",
-          "answer": "D"
+          "text": "Paragraph B",
+          "answer": "vii"
         },
         {
           "number": 16,
-          "text": "a claim that some organisations deliberately give inaccurate information",
-          "answer": "F"
+          "text": "Paragraph C",
+          "answer": "iv"
         },
         {
           "number": 17,
-          "text": "a reference to the amount of time people spend waiting each year",
-          "answer": "A"
+          "text": "Paragraph D",
+          "answer": "viii"
         },
         {
           "number": 18,
-          "text": "a comparison between reactions to unfairness and reactions to long waits",
-          "answer": "E"
+          "text": "Paragraph E",
+          "answer": "i"
+        },
+        {
+          "number": 19,
+          "text": "Paragraph F",
+          "answer": "iii"
         }
       ]
     },
     {
       "order": 2,
       "type": "CHOOSE_MULTIPLE",
-      "startNumber": 19,
-      "endNumber": 20,
+      "startNumber": 20,
+      "endNumber": 21,
       "instructions": "Choose TWO letters, A–E.",
       "optionList": [
         {
           "key": "A",
-          "text": "playing background music"
+          "text": "Shrimps are the noisiest animals in the ocean."
         },
         {
           "key": "B",
-          "text": "placing mirrors around lifts"
+          "text": "Sound is more useful than light over long distances under water."
         },
         {
           "key": "C",
-          "text": "providing comfortable seats"
+          "text": "Crews of large ships often complain about engine noise."
         },
         {
           "key": "D",
-          "text": "explaining the reason for a delay"
+          "text": "Low sounds are less harmful to whales than high ones."
         },
         {
           "key": "E",
-          "text": "offering customers discounts"
+          "text": "A reduction in noise made one kind of whale less anxious."
         }
       ],
       "wordLimit": null,
       "questions": [
         {
-          "number": 19,
-          "text": "Which TWO ways of making a wait feel shorter are mentioned in the passage?",
+          "number": 20,
+          "text": "Which TWO of the following statements does the writer make about sound in the sea?",
           "answer": "B"
         },
         {
-          "number": 20,
-          "text": "Which TWO ways of making a wait feel shorter are mentioned in the passage?",
-          "answer": "D"
+          "number": 21,
+          "text": "Which TWO of the following statements does the writer make about sound in the sea?",
+          "answer": "E"
         }
       ]
     },
     {
       "order": 3,
-      "type": "CHOOSE_MULTIPLE",
-      "startNumber": 21,
-      "endNumber": 22,
-      "instructions": "Choose TWO letters, A–E.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "It makes better use of staff."
-        },
-        {
-          "key": "B",
-          "text": "It takes up less floor space."
-        },
-        {
-          "key": "C",
-          "text": "It ensures people are served in order of arrival."
-        },
-        {
-          "key": "D",
-          "text": "It requires fewer counters."
-        },
-        {
-          "key": "E",
-          "text": "It is easier for elderly customers."
-        }
-      ],
-      "wordLimit": null,
-      "questions": [
-        {
-          "number": 21,
-          "text": "Which TWO advantages of a single winding queue are mentioned in the passage?",
-          "answer": "A"
-        },
-        {
-          "number": 22,
-          "text": "Which TWO advantages of a single winding queue are mentioned in the passage?",
-          "answer": "C"
-        }
-      ]
-    },
-    {
-      "order": 4,
       "type": "SUMMARY_COMPLETION",
-      "startNumber": 23,
+      "startNumber": 22,
       "endNumber": 26,
       "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
       "options": null,
       "wordLimit": 1,
       "questions": [
         {
+          "number": 22,
+          "text": "Noise affects many forms of sea life. Young fish and corals may not reach a ________ because they cannot hear it,",
+          "answer": "reef"
+        },
+        {
           "number": 23,
-          "text": "Maister argued that waits feel longer when people are ________,",
-          "answer": "anxious"
+          "text": "and airguns can destroy ________, the basic food supply of the ocean.",
+          "answer": "plankton"
         },
         {
           "number": 24,
-          "text": "when they do not know how long they will wait, and when they are given no ________ for a delay.",
-          "answer": "explanation"
+          "text": "However, solutions exist. Near Vancouver, most ships agreed to lower their ________ to help killer whales.",
+          "answer": "speed"
         },
         {
           "number": 25,
-          "text": "At one airport in the United States, passengers spent most of their wait for luggage standing ________.",
-          "answer": "still"
+          "text": "Builders of wind farms in Germany reduce the noise of their work by using a ________ of bubbles.",
+          "answer": "curtain"
         },
         {
           "number": 26,
-          "text": "Complaints almost stopped after the arrival ________ were moved further from the baggage hall.",
-          "answer": "gates",
-          "acceptedAnswers": [
-            "gates",
-            "gate"
-          ]
+          "text": "There is one hopeful fact: unlike oil or ________, noise disappears as soon as its source is removed.",
+          "answer": "plastic"
         }
       ]
     }

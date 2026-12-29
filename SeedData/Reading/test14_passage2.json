@@ -8,90 +8,90 @@
   },
   "passage": {
     "order": 2,
-    "title": "Walls That Grow",
+    "title": "Meadows Beneath the Waves",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
         "label": "A",
-        "text": "Plants have been grown on the walls of buildings for thousands of years, from the vines trained across the houses of ancient Rome to the ivy that still covers many old university buildings. The modern living wall, however, is a considerably more recent invention. Its best-known pioneer, the French botanist Patrick Blanc, was fascinated by the way that plants in tropical forests grow on rock faces and tree trunks with virtually no soil at all. In the 1980s he began to develop a system in which plants grew in layers of synthetic felt fixed to a vertical surface, receiving water and nutrients through a network of pipes. The technique attracted international attention in the early 2000s, when he covered the exterior of a new museum in Paris with thousands of plants. His walls, which cover the outside of museums, hotels and shopping centres around the world, transformed an old idea into a striking feature of contemporary architecture.",
+        "text": "Swimmers who brush against long green leaves in shallow water generally assume that they have touched seaweed. Frequently they are wrong. Seaweeds are algae, simple organisms without true roots, whereas seagrasses are flowering plants, more closely related to lilies than to anything else in the sea. Their ancestors lived on dry land and returned to salt water up to a hundred million years ago, taking their roots, veins and flowers with them. The transition from land to water required some extraordinary adaptations. The pollen of certain species, for example, is carried from flower to flower by the current, since neither wind nor bees are available to transport it. Approximately seventy species are recognised today, and they grow along the coasts of every continent except Antarctica, forming meadows so extensive in some places that they are visible from space.",
         "answers": [
           {
             "q": [14]
+          },
+          {
+            "q": [21],
+            "s": "Swimmers who brush against long green leaves in shallow water generally assume that they have touched seaweed. Frequently they are wrong. Seaweeds are algae, simple organisms without true roots, whereas seagrasses are flowering plants, more closely related to lilies than to anything else in the sea."
           }
         ]
       },
       {
         "label": "B",
-        "text": "Today, the term green wall is used for two fundamentally different kinds of structure. The simpler of the two, usually called a green facade, consists of climbing plants that are rooted in the ground or in large containers at the base of a building and that grow upwards, either directly on the wall or on a framework of wires or mesh. Green facades are relatively inexpensive to install. However, they may take several years to cover a substantial surface. A living wall, by contrast, is made up of panels or modules attached to the wall itself, each containing plants in a growing medium. Because the plants have no access to the ground, they depend entirely on an irrigation system. On the other hand, the wall can be planted with a wide variety of species and appears complete immediately after installation.",
+        "text": "What these meadows accomplish is out of all proportion to their size. They occupy perhaps 0.1 per cent of the ocean floor, yet they are thought to be responsible for around ten per cent of the carbon buried there each year. The leaves slow the movement of the water, so that particles of organic material sink and are trapped, and because there is very little oxygen in the mud beneath, what is buried does not decay. Some deposits in the Mediterranean have been accumulating for several thousand years. The same leaves provide food for turtles and a hiding place for young fish, including commercially important species such as cod, and by weakening the force of the waves they protect beaches from erosion. Coastal communities benefit enormously from these environmental services without paying anything, and generally without noticing.",
         "answers": [
           {
             "q": [15]
           },
           {
-            "q": [20, 21],
-            "s": "A living wall, by contrast, is made up of panels or modules attached to the wall itself, each containing plants in a growing medium."
-          },
-          {
-            "q": [20, 21],
-            "s": "On the other hand, the wall can be planted with a wide variety of species and appears complete immediately after installation."
+            "q": [20],
+            "s": "The leaves slow the movement of the water, so that particles of organic material sink and are trapped, and because there is very little oxygen in the mud beneath, what is buried does not decay."
           }
         ]
       },
       {
         "label": "C",
-        "text": "The most thoroughly studied benefit of green walls is their influence on temperature. In summer, a layer of vegetation shades the surface of a building. Plants also release water vapour through their leaves, a process known as evapotranspiration, which cools the surrounding air. Measurements have demonstrated that the surface of a wall covered by plants can be more than ten degrees cooler on a hot day than an exposed wall nearby, and that the temperature inside the building may also fall slightly. This can reduce the energy needed for air conditioning, which in turn reduces both operating costs and emissions. The effect is greatest in hot, dry climates and on walls that face the sun for considerable periods of the day; in cooler, cloudier regions, by contrast, the savings are considerably more modest.",
+        "text": "Perhaps that is why the disappearance of seagrass has attracted so little attention. It is estimated that nearly a third of the world's known meadows have been lost since the late nineteenth century. Certain meadows have been torn up by anchors or buried during the construction of harbours, but the most widespread cause is considerably less dramatic. Seagrass depends on sunlight. When fertiliser from farms and waste from towns are washed into an estuary, they provide nourishment for microscopic algae, which multiply until the water resembles green soup, and the plants on the bottom are left in darkness. The process can be astonishingly rapid, and it tends to reinforce itself: once the roots have gone there is nothing to hold the mud in place, the water becomes cloudier, and conditions for any remaining plants deteriorate further.",
         "answers": [
           {
             "q": [16]
-          },
-          {
-            "q": [24],
-            "s": "Plants also release water vapour through their leaves, a process known as evapotranspiration, which cools the surrounding air."
           }
         ]
       },
       {
         "label": "D",
-        "text": "Green walls are also frequently promoted as a way of cleaning the air and reducing noise, but here the evidence is less impressive. It is true that leaves capture tiny particles of pollution, and that the growing medium of a living wall absorbs some sound, particularly at higher frequencies. However, the area covered by green walls in most cities is so small in relation to the volume of polluted air that their effect on air quality across a whole street is generally negligible. Even the most optimistic estimates suggest that an exceptionally large area of planting would be needed to make a noticeable difference. Researchers have warned that exaggerated claims of this kind may lead city authorities to treat green walls as a substitute for measures that would be far more effective, such as reducing the number of vehicles in city centres. Some manufacturers have nevertheless continued to emphasise these benefits in their advertising.",
+        "text": "The bays on the Atlantic side of Virginia, in the United States, demonstrate how complete such a loss can be. In the early 1930s a mysterious disease swept through the eelgrass there, and in 1933 a powerful hurricane destroyed whatever had survived. With the meadows went the bay scallop, a shellfish on which hundreds of local jobs depended. For more than sixty years it was assumed that the plants could not return because the environment had become unsuitable. Then, in the late 1990s, a small natural patch was reported, and researchers led by Robert Orth began to suspect a considerably simpler explanation. Eelgrass seeds rarely travel far from the parent plant, and there were no parents within reach. The water was perfectly good. What was missing was seed.",
         "answers": [
           {
             "q": [17]
-          },
-          {
-            "q": [25],
-            "s": "It is true that leaves capture tiny particles of pollution, and that the growing medium of a living wall absorbs some sound, particularly at higher frequencies."
-          },
-          {
-            "q": [26],
-            "s": "Researchers have warned that exaggerated claims of this kind may lead city authorities to treat green walls as a substitute for measures that would be far more effective, such as reducing the number of vehicles in city centres."
           }
         ]
       },
       {
         "label": "E",
-        "text": "Other benefits are more difficult to quantify but no less genuine. A well-designed wall can provide food and shelter for insects, including bees and butterflies, and nesting sites for small birds, thereby creating patches of habitat in areas where there would otherwise be almost none. There is also evidence that people respond positively to the sight of plants. Office workers with a view of vegetation report lower levels of stress, and some hospitals have installed green walls in waiting areas in the belief that they help to create a calmer atmosphere. Some schools have also installed them, and teachers report that pupils enthusiastically help to care for the plants. Such findings are difficult to distinguish from other influences, but they are consistent with a large body of research on the psychological value of contact with nature.",
+        "text": "Previous attempts at restoration had usually involved moving adult plants by hand, which was slow, expensive and often unsuccessful. Orth's team decided instead to collect seeds, and to scatter them from boats as a farmer might scatter wheat. Beginning in 1999, volunteers and scientists gathered the seeds every spring, stored them in tanks through the summer, and sowed them in the autumn, when they naturally germinate. Over the following two decades more than seventy million were distributed. From about 200 hectares of planted ground, the meadows have expanded by themselves to more than 3,600, and this is generally regarded as the most successful project of its kind in the world. The water has become noticeably clearer, fish populations have multiplied, and young scallops, bred in captivity, have been released among the leaves.",
         "answers": [
           {
             "q": [18]
+          },
+          {
+            "q": [22],
+            "s": "Beginning in 1999, volunteers and scientists gathered the seeds every spring, stored them in tanks through the summer, and sowed them in the autumn, when they naturally germinate."
+          },
+          {
+            "q": [23],
+            "s": "From about 200 hectares of planted ground, the meadows have expanded by themselves to more than 3,600, and this is generally regarded as the most successful project of its kind in the world."
           }
         ]
       },
       {
         "label": "F",
-        "text": "For all their advantages, living walls are not without drawbacks. They are expensive to install, often costing several times as much per square metre as a green facade. They also require regular maintenance, including pruning, replacing dead plants and checking the irrigation system. If the water supply fails during a hot spell, an entire wall can die within a few days, and several well-known installations have had to be replanted after just such a failure. Living walls also consume significant quantities of water, which is a serious concern in drought-prone regions. Designers are attempting to address these problems by choosing plants that are native to the local area, which tend to be more resistant to local conditions, and by supplying the walls with rainwater collected from the roof.",
+        "text": "Conservation organisations in other countries have been encouraged to follow this example, though not always with equivalent results. In west Wales, a project that began in 2020 planted three-quarters of a million seeds in small sacks made of natural fibre, which rot away once the roots are established. Its organisers also had to win over residents who kept boats in the bay and feared that they would no longer be permitted to anchor there. Elsewhere, seeds have been eaten by crabs or washed away before they could germinate. Specialists consistently emphasise that restoration is pointless wherever the surrounding water remains polluted, because the environmental conditions that destroyed the original meadow will inevitably destroy its replacement. Virginia was fortunate: its bays were clean, shallow and relatively undisturbed. The lesson is not that such damage can always be repaired, but that it is far simpler to look after a meadow than to create one.",
         "answers": [
           {
             "q": [19]
           },
           {
-            "q": [22, 23],
-            "s": "If the water supply fails during a hot spell, an entire wall can die within a few days, and several well-known installations have had to be replanted after just such a failure."
+            "q": [24],
+            "s": "In west Wales, a project that began in 2020 planted three-quarters of a million seeds in small sacks made of natural fibre, which rot away once the roots are established."
           },
           {
-            "q": [22, 23],
-            "s": "Living walls also consume significant quantities of water, which is a serious concern in drought-prone regions."
+            "q": [25],
+            "s": "Its organisers also had to win over residents who kept boats in the bay and feared that they would no longer be permitted to anchor there."
+          },
+          {
+            "q": [26],
+            "s": "Elsewhere, seeds have been eaten by crabs or washed away before they could germinate."
           }
         ]
       }
@@ -103,39 +103,39 @@
       "type": "MATCHING_HEADINGS",
       "startNumber": 14,
       "endNumber": 19,
-      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii. There are more headings than paragraphs.",
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii. There are more headings than you need.",
       "optionList": [
         {
           "key": "i",
-          "text": "Benefits for wildlife and for people"
+          "text": "Success with a technique borrowed from agriculture"
         },
         {
           "key": "ii",
-          "text": "Rules introduced by city governments"
+          "text": "A disagreement between scientists about the evidence"
         },
         {
           "key": "iii",
-          "text": "An old idea given a new form"
+          "text": "Valuable services that few people are aware of"
         },
         {
           "key": "iv",
-          "text": "Practical problems and possible solutions"
+          "text": "Why a good result in one place may not be repeated"
         },
         {
           "key": "v",
-          "text": "Plants that survive without water"
+          "text": "An unusual history for a marine plant"
         },
         {
           "key": "vi",
-          "text": "A measurable reduction in heat"
+          "text": "The discovery of a previously unknown species"
         },
         {
           "key": "vii",
-          "text": "Two different methods of construction"
+          "text": "The real reason why the plants had not come back"
         },
         {
           "key": "viii",
-          "text": "Benefits that are often overstated"
+          "text": "How one kind of damage leads to another"
         }
       ],
       "wordLimit": null,
@@ -143,22 +143,22 @@
         {
           "number": 14,
           "text": "Paragraph A",
-          "answer": "iii"
+          "answer": "v"
         },
         {
           "number": 15,
           "text": "Paragraph B",
-          "answer": "vii"
+          "answer": "iii"
         },
         {
           "number": 16,
           "text": "Paragraph C",
-          "answer": "vi"
+          "answer": "viii"
         },
         {
           "number": 17,
           "text": "Paragraph D",
-          "answer": "viii"
+          "answer": "vii"
         },
         {
           "number": 18,
@@ -181,36 +181,36 @@
       "optionList": [
         {
           "key": "A",
-          "text": "They are cheaper to install than other kinds of green wall."
+          "text": "They rely on small sea creatures to carry their pollen."
         },
         {
           "key": "B",
-          "text": "The plants are held in units fixed to the wall."
+          "text": "They help to store material that cannot break down."
         },
         {
           "key": "C",
-          "text": "They take several years to cover a large area."
+          "text": "They grow fastest in deep water."
         },
         {
           "key": "D",
-          "text": "The plants grow from the ground at the base of the building."
+          "text": "They belong to a different group of living things from seaweeds."
         },
         {
           "key": "E",
-          "text": "They can contain many different kinds of plant."
+          "text": "They are found on the coasts of every continent."
         }
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 20,
-          "text": "Which TWO statements about living walls, as opposed to green facades, are made in the passage?",
+          "text": "Which TWO of the following statements about seagrasses does the writer make?",
           "answer": "B"
         },
         {
           "number": 21,
-          "text": "Which TWO statements about living walls, as opposed to green facades, are made in the passage?",
-          "answer": "E"
+          "text": "Which TWO of the following statements about seagrasses does the writer make?",
+          "answer": "D"
         }
       ]
     },
@@ -223,66 +223,74 @@
       "optionList": [
         {
           "key": "A",
-          "text": "They may damage the structure of the building."
+          "text": "Adult plants were brought from another part of the country."
         },
         {
           "key": "B",
-          "text": "They attract insects that are harmful to people."
+          "text": "It was paid for by the owners of local fishing businesses."
         },
         {
           "key": "C",
-          "text": "They can be lost quickly if watering stops."
+          "text": "The seeds were kept for some time before they were used."
         },
         {
           "key": "D",
-          "text": "They block natural light from entering the building."
+          "text": "The water in the bays had to be cleaned before the work could begin."
         },
         {
           "key": "E",
-          "text": "They need large quantities of water."
+          "text": "The plants now cover much more ground than was originally planted."
         }
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 22,
-          "text": "Which TWO disadvantages of living walls are mentioned in the passage?",
+          "text": "Which TWO of the following statements are true of the project in Virginia?",
           "answer": "C"
         },
         {
           "number": 23,
-          "text": "Which TWO disadvantages of living walls are mentioned in the passage?",
+          "text": "Which TWO of the following statements are true of the project in Virginia?",
           "answer": "E"
         }
       ]
     },
     {
       "order": 4,
-      "type": "SUMMARY_COMPLETION",
+      "type": "SENTENCE_COMPLETION",
       "startNumber": 24,
       "endNumber": 26,
-      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
       "options": null,
       "wordLimit": 1,
       "questions": [
         {
           "number": 24,
-          "text": "Green walls cool the air around them because their leaves release water ________.",
-          "answer": "vapour",
+          "text": "In Wales, seeds were planted in small ________ that gradually break down in the sea.",
+          "answer": "sacks",
           "acceptedAnswers": [
-            "vapour",
-            "vapor"
+            "sacks",
+            "sack"
           ]
         },
         {
           "number": 25,
-          "text": "Leaves can trap small ________ of pollution ...",
-          "answer": "particles"
+          "text": "The people running the project first had to persuade local people who owned ________ that their freedom would not be restricted.",
+          "answer": "boats",
+          "acceptedAnswers": [
+            "boats",
+            "boat"
+          ]
         },
         {
           "number": 26,
-          "text": "... but researchers fear that authorities may see green walls as a ________ for more effective measures.",
-          "answer": "substitute"
+          "text": "In other places, the seeds have been carried off by the water or consumed by ________.",
+          "answer": "crabs",
+          "acceptedAnswers": [
+            "crabs",
+            "crab"
+          ]
         }
       ]
     }

@@ -8,104 +8,88 @@
   },
   "passage": {
     "order": 2,
-    "title": "A Safe for the World's Seeds",
+    "title": "Why Does the Zebra Have Stripes?",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
         "label": "A",
-        "text": "On a remote island in the Arctic Ocean, approximately halfway between mainland Norway and the North Pole, a narrow concrete entrance projects from the side of a snow-covered mountain. Behind it, a tunnel more than a hundred metres long leads to three chambers cut deep into the rock. Together they form the Svalbard Global Seed Vault, which opened in 2008 and now holds well over a million samples of seeds from almost every country in the world. Its purpose is straightforward: to keep a back-up copy of the world's crop diversity, so that varieties lost elsewhere can be recovered."
+        "text": "Children ask the question at every zoo, and for approximately a century and a half biologists have been unable to provide them with a convincing explanation. Charles Darwin and Alfred Russel Wallace, who agreed about so much else, disagreed about this. Wallace believed that in the poor light of dawn and dusk, when lions are most active, the stripes would make a zebra extremely difficult to distinguish from the surrounding vegetation. Darwin objected that zebras generally prefer short, open grassland, where nothing could be more conspicuous. Since then at least eighteen separate explanations have been proposed. Producing such an elaborate pattern involves a certain biological expense, and evolution does not usually tolerate an expense without a corresponding advantage. Other members of the horse family, moreover, manage perfectly well without anything of the kind.",
+        "answers": [
+          {
+            "q": [14],
+            "s": "Charles Darwin and Alfred Russel Wallace, who agreed about so much else, disagreed about this."
+          },
+          {
+            "q": [14],
+            "s": "Darwin objected that zebras generally prefer short, open grassland, where nothing could be more conspicuous."
+          }
+        ]
       },
       {
         "label": "B",
-        "text": "The idea of collecting and storing seeds is far older than the vault itself. In the early twentieth century, the Russian scientist Nikolai Vavilov travelled across five continents gathering the seeds of cultivated plants and their wild relatives, assembling what was then the largest collection in the world at his institute in Leningrad. During the long siege of the city in the Second World War, the scientists responsible for the collection protected it from both soldiers and starving residents. Several of them died of hunger while surrounded by packets of rice, wheat and potatoes that they refused to eat. Their sacrifice is frequently recalled as an early example of the belief that seed collections are worth protecting whatever the cost.",
+        "text": "Wallace's theory of camouflage was the first to be examined properly. In 2016 a team in North America took digital photographs of zebras and passed them through filters designed to reproduce the eyesight of lions and hyenas. The results were distinctly discouraging for supporters of the theory. In daylight a lion cannot make out the stripes at all from more than about fifty metres, and at twilight the distance falls to thirty; beyond that the zebra is simply a grey horse. By the time a lion is near enough to be deceived by the pattern, it will almost certainly have detected its prey already by hearing or smell. A related suggestion, that a galloping herd becomes a confusing mass of lines from which no individual can be selected, is frequently repeated in television documentaries, but lions actually kill zebras in larger numbers than their abundance would lead one to expect.",
         "answers": [
           {
-            "q": [15],
-            "s": "During the long siege of the city in the Second World War, the scientists responsible for the collection protected it from both soldiers and starving residents."
+            "q": [16, 21],
+            "s": "In 2016 a team in North America took digital photographs of zebras and passed them through filters designed to reproduce the eyesight of lions and hyenas."
           },
           {
-            "q": [15],
-            "s": "Several of them died of hunger while surrounded by packets of rice, wheat and potatoes that they refused to eat."
+            "q": [19],
+            "s": "but lions actually kill zebras in larger numbers than their abundance would lead one to expect."
           }
         ]
       },
       {
         "label": "C",
-        "text": "Today there are around 1,700 seed banks around the world, run by governments, universities and research organisations. Many of them, however, are vulnerable. Some have lost material through equipment failure, inadequate funding or simple mismanagement, while others have been damaged by floods, fires or armed conflict. Svalbard was designed to be the last line of defence against such losses. Its location was selected with exceptional care. The surrounding rock is permanently frozen, so that even if the electricity supply failed, the temperature inside would rise only slowly and would remain below freezing for many years. The vault is also built around 130 metres above sea level, high enough to stay dry even in the most extreme predictions of rising seas.",
+        "text": "An alternative school of thought concentrates on temperature. Black surfaces absorb more heat than white ones, so microscopic currents of air might conceivably circulate where the two meet and cool the skin underneath. It is an attractive hypothesis, and there is a certain amount of circumstantial support for it, since zebras in the hottest regions tend to have the boldest markings. Unfortunately, direct measurements have been considerably less encouraging. Researchers in Hungary filled metal barrels with water, covered them with the hides of different animals, including zebras, and left them in the sun for several months. The barrels dressed in stripes ended up no cooler than those covered in plain grey.",
         "answers": [
           {
-            "q": [18, 19],
-            "s": "The surrounding rock is permanently frozen, so that even if the electricity supply failed, the temperature inside would rise only slowly and would remain below freezing for many years."
-          },
-          {
-            "q": [18, 19],
-            "s": "The vault is also built around 130 metres above sea level, high enough to stay dry even in the most extreme predictions of rising seas."
+            "q": [18],
+            "s": "Researchers in Hungary filled metal barrels with water, covered them with the hides of different animals, including zebras, and left them in the sun for several months. The barrels dressed in stripes ended up no cooler than those covered in plain grey."
           }
         ]
       },
       {
         "label": "D",
-        "text": "Before seeds arrive at the vault, they must be prepared by the institutions that contribute them. Most are dried until they contain only a small percentage of water, then sealed in airtight foil packets and packed in boxes. Inside the vault, cooling equipment keeps the chambers at around minus eighteen degrees Celsius, a temperature at which the activity inside a seed slows down almost completely. Under these conditions, the seeds of many crops can remain capable of growing for decades, and some, it is estimated, for centuries. The boxes are never opened by staff at Svalbard. The institutions that deposit them keep ownership of their seeds, and only they can ask for them to be returned. Each sample is a duplicate of material held in the depositor's own collection, and storage is provided free of charge.",
+        "text": "The explanation that has gained most ground in recent years concerns a considerably smaller enemy. Tim Caro, a biologist who has devoted much of his career to the problem, compared the distribution of all the wild members of the horse family with detailed maps of climate, vegetation and predators. Only one factor matched. Wherever horseflies and tsetse flies are active for much of the year, the local animals are striped; where they are not, the coat is plain. There is a good reason why African zebras in particular should need protection. Their hair is unusually short, so that the mouthparts of a fly can easily reach the skin, and the diseases that these insects carry are often fatal to horses.",
         "answers": [
           {
-            "q": [17],
-            "s": "Most are dried until they contain only a small percentage of water, then sealed in airtight foil packets and packed in boxes."
+            "q": [15],
+            "s": "Only one factor matched. Wherever horseflies and tsetse flies are active for much of the year, the local animals are striped; where they are not, the coat is plain."
           },
           {
-            "q": [20, 21],
-            "s": "The institutions that deposit them keep ownership of their seeds, and only they can ask for them to be returned."
-          },
-          {
-            "q": [20, 21],
-            "s": "Each sample is a duplicate of material held in the depositor's own collection, and storage is provided free of charge."
+            "q": [22],
+            "s": "There is a good reason why African zebras in particular should need protection. Their hair is unusually short, so that the mouthparts of a fly can easily reach the skin, and the diseases that these insects carry are often fatal to horses."
           }
         ]
       },
       {
         "label": "E",
-        "text": "Not every important plant can be protected in this way. The seeds of some species, including cocoa, coconut and many tropical fruit trees, are damaged by drying and die if they are frozen, so they cannot be stored in a conventional seed bank. Other crops, such as bananas and many varieties of potato, are generally propagated from cuttings or tubers rather than seeds, because seeds would not reproduce the characteristics of the parent plant. These crops have to be conserved in other ways: as living plants in collections known as field gene banks, or as small pieces of tissue stored in liquid nitrogen, a technique that is effective but expensive and technically demanding.",
+        "text": "To discover how stripes might discourage a fly, Caro and his colleague Martin How went not to Africa but to a stable in the west of England, where a few captive zebras lived beside ordinary horses. They filmed the insects at close quarters. Flies circled both kinds of animal in similar numbers, but they landed on the zebras only about a quarter as often. From the video the reason became apparent. When approaching a horse, a fly reduces its speed before touching the surface; when approaching a zebra, it fails to do so, and either flies straight past or bumps into the animal and bounces off. To eliminate the possibility that zebras merely smell different, the researchers dressed the same horses in coats that were black, white or striped. The striped coats received far fewer landings, although the flies continued to settle on the horses' unprotected heads.",
         "answers": [
           {
-            "q": [14],
-            "s": "The seeds of some species, including cocoa, coconut and many tropical fruit trees, are damaged by drying and die if they are frozen, so they cannot be stored in a conventional seed bank."
+            "q": [24],
+            "s": "Flies circled both kinds of animal in similar numbers, but they landed on the zebras only about a quarter as often."
+          },
+          {
+            "q": [23],
+            "s": "From the video the reason became apparent. When approaching a horse, a fly reduces its speed before touching the surface; when approaching a zebra, it fails to do so, and either flies straight past or bumps into the animal and bounces off."
+          },
+          {
+            "q": [17, 25],
+            "s": "To eliminate the possibility that zebras merely smell different, the researchers dressed the same horses in coats that were black, white or striped. The striped coats received far fewer landings, although the flies continued to settle on the horses' unprotected heads."
           }
         ]
       },
       {
         "label": "F",
-        "text": "The vault has not been entirely free of problems. In the winter of 2016 to 2017, unusually high temperatures caused permafrost near the entrance to melt, and water flowed into the start of the access tunnel, where it froze. None of the seeds was affected, as the water did not come close to the storage chambers, but the incident attracted considerable attention, since a facility intended to survive a changing climate had itself been affected by warming. The Norwegian government responded by investing millions in improvements, including a new waterproof entrance tunnel and a separate building for the equipment that had previously been housed inside.",
+        "text": "What exactly goes wrong in the brain of the fly remains uncertain. The pattern may interfere with its ability to judge distance, much as a striped staircase can confuse a person who is walking down it. Not every specialist is entirely satisfied with the explanation, and some researchers suspect that stripes serve several purposes simultaneously, helping zebras, for example, to recognise one another. The discovery has nevertheless attracted considerable attention outside zoology. Japanese scientists who painted white stripes on black cows reported that the animals suffered approximately half as many bites, a result of particular interest to farmers, who at present depend on expensive chemicals. Riders can already purchase zebra-patterned coats for their horses. It is a curious conclusion to the story: a pattern that we had always assumed was intended to defeat the lion seems to have been directed all along at something the size of a fingernail.",
         "answers": [
           {
-            "q": [16],
-            "s": "In the winter of 2016 to 2017, unusually high temperatures caused permafrost near the entrance to melt, and water flowed into the start of the access tunnel, where it froze."
-          }
-        ]
-      },
-      {
-        "label": "G",
-        "text": "The value of the vault was demonstrated in 2015, when it received its first request for a withdrawal. It came from an international agricultural research centre whose gene bank had been located near Aleppo in Syria, where the civil war had made it impossible to continue its work. Using the duplicates stored in the Arctic, the centre planted the seeds at new sites in Morocco and Lebanon, harvested fresh seeds and later sent new copies back to Svalbard. For supporters, this was confirmation that the vault works as a kind of insurance policy. Critics acknowledge its usefulness but point out that seeds in a freezer cannot adapt to new pests and changing conditions in the way that crops grown by farmers do. Conserving diversity in fields, they argue, is just as important as keeping it frozen in a mountain.",
-        "answers": [
-          {
-            "q": [22],
-            "s": "It came from an international agricultural research centre whose gene bank had been located near Aleppo in Syria, where the civil war had made it impossible to continue its work."
-          },
-          {
-            "q": [23],
-            "s": "Using the duplicates stored in the Arctic, the centre planted the seeds at new sites in Morocco and Lebanon, harvested fresh seeds and later sent new copies back to Svalbard."
-          },
-          {
-            "q": [24],
-            "s": "For supporters, this was confirmation that the vault works as a kind of insurance policy."
-          },
-          {
-            "q": [25],
-            "s": "Critics acknowledge its usefulness but point out that seeds in a freezer cannot adapt to new pests and changing conditions in the way that crops grown by farmers do."
-          },
-          {
-            "q": [26],
-            "s": "Conserving diversity in fields, they argue, is just as important as keeping it frozen in a mountain."
+            "q": [20],
+            "s": "What exactly goes wrong in the brain of the fly remains uncertain."
           }
         ]
       }
@@ -116,165 +100,140 @@
       "order": 1,
       "type": "MATCHING_INFORMATION",
       "startNumber": 14,
-      "endNumber": 17,
-      "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. NB You may use any letter more than once.",
+      "endNumber": 18,
+      "instructions": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F.",
       "options": [
         "A",
         "B",
         "C",
         "D",
         "E",
-        "F",
-        "G"
+        "F"
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 14,
-          "text": "an explanation of why certain plants cannot be kept as frozen seeds",
-          "answer": "E"
+          "text": "a reference to a difference of opinion between two famous scientists",
+          "answer": "A"
         },
         {
           "number": 15,
-          "text": "an example of people protecting a seed collection at great personal cost",
-          "answer": "B"
+          "text": "a connection between where certain insects live and the appearance of animals",
+          "answer": "D"
         },
         {
           "number": 16,
-          "text": "a reference to damage to a facility caused by unusual weather",
-          "answer": "F"
+          "text": "a description of technology used to imitate the sight of animals",
+          "answer": "B"
         },
         {
           "number": 17,
-          "text": "a description of how seeds are prepared before being stored",
-          "answer": "D"
+          "text": "an experiment in which clothing was put on animals",
+          "answer": "E"
+        },
+        {
+          "number": 18,
+          "text": "an experiment in which animals' skins were used without the animals themselves",
+          "answer": "C"
         }
       ]
     },
     {
       "order": 2,
       "type": "CHOOSE_MULTIPLE",
-      "startNumber": 18,
-      "endNumber": 19,
+      "startNumber": 19,
+      "endNumber": 20,
       "instructions": "Choose TWO letters, A–E.",
       "optionList": [
         {
           "key": "A",
-          "text": "The surrounding ground stays frozen all year."
+          "text": "Lions attack zebras less often than other animals."
         },
         {
           "key": "B",
-          "text": "It is close to major research institutions."
+          "text": "Scientists do not fully understand how the stripes affect flies."
         },
         {
           "key": "C",
-          "text": "It is unlikely to be affected by rising sea levels."
+          "text": "Zebras are killed by lions more often than would be expected from their numbers."
         },
         {
           "key": "D",
-          "text": "Building costs on the island were low."
+          "text": "Zebras with the clearest stripes are found in cooler areas."
         },
         {
           "key": "E",
-          "text": "It is easy for depositors to reach."
+          "text": "Most experts now agree that the stripes have only one function."
         }
       ],
       "wordLimit": null,
       "questions": [
         {
-          "number": 18,
-          "text": "Which TWO advantages of the vault's location are mentioned in the passage?",
-          "answer": "A"
+          "number": 19,
+          "text": "Which TWO of the following statements about zebras and their stripes does the writer make?",
+          "answer": "C"
         },
         {
-          "number": 19,
-          "text": "Which TWO advantages of the vault's location are mentioned in the passage?",
-          "answer": "C"
+          "number": 20,
+          "text": "Which TWO of the following statements about zebras and their stripes does the writer make?",
+          "answer": "B"
         }
       ]
     },
     {
       "order": 3,
-      "type": "CHOOSE_MULTIPLE",
-      "startNumber": 20,
-      "endNumber": 21,
-      "instructions": "Choose TWO letters, A–E.",
-      "optionList": [
-        {
-          "key": "A",
-          "text": "Depositors remain the owners of their seeds."
-        },
-        {
-          "key": "B",
-          "text": "Staff at the vault test the seeds regularly."
-        },
-        {
-          "key": "C",
-          "text": "Each sample is a copy of seeds kept elsewhere."
-        },
-        {
-          "key": "D",
-          "text": "Seeds may be given to any country that requests them."
-        },
-        {
-          "key": "E",
-          "text": "Depositors pay an annual fee for storage."
-        }
-      ],
-      "wordLimit": null,
+      "type": "SENTENCE_COMPLETION",
+      "startNumber": 21,
+      "endNumber": 23,
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "options": null,
+      "wordLimit": 1,
       "questions": [
         {
-          "number": 20,
-          "text": "Which TWO statements about the seeds stored in the vault are true?",
-          "answer": "A"
+          "number": 21,
+          "text": "In 2016 researchers used special ________ to change photographs of zebras.",
+          "answer": "filters"
         },
         {
-          "number": 21,
-          "text": "Which TWO statements about the seeds stored in the vault are true?",
-          "answer": "C"
+          "number": 22,
+          "text": "African zebras are in particular danger from insects because their ________ does not cover them well.",
+          "answer": "hair"
+        },
+        {
+          "number": 23,
+          "text": "Flies often hit a zebra because they do not lower their ________ in time.",
+          "answer": "speed"
         }
       ]
     },
     {
       "order": 4,
-      "type": "SUMMARY_COMPLETION",
-      "startNumber": 22,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "startNumber": 24,
       "endNumber": 26,
-      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
-      "options": null,
-      "wordLimit": 1,
+      "instructions": "Do the following statements agree with the information given in Reading Passage 2? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ],
+      "wordLimit": null,
       "questions": [
         {
-          "number": 22,
-          "text": "In 2015, a research centre that had been forced to stop its work by the ________ in Syria asked for its seeds to be returned.",
-          "answer": "war",
-          "acceptedAnswers": [
-            "war"
-          ]
-        },
-        {
-          "number": 23,
-          "text": "The seeds were planted in Morocco and ________, and new copies were later sent back to the vault.",
-          "answer": "Lebanon"
-        },
-        {
           "number": 24,
-          "text": "Supporters saw the episode as evidence that the vault acts like an ________ policy.",
-          "answer": "insurance"
+          "text": "In the English stable, fewer flies flew around the zebras than around the horses.",
+          "answer": "FALSE"
         },
         {
           "number": 25,
-          "text": "Critics, however, note that frozen seeds cannot ________ to new pests or conditions ...",
-          "answer": "adapt"
+          "text": "Some flies landed on horses that were wearing striped coats.",
+          "answer": "TRUE"
         },
         {
           "number": 26,
-          "text": "... and believe that protecting diversity in farmers' ________ matters just as much.",
-          "answer": "fields",
-          "acceptedAnswers": [
-            "fields",
-            "field"
-          ]
+          "text": "The Japanese scientists intend to repeat their experiment with other farm animals.",
+          "answer": "NOT GIVEN"
         }
       ]
     }

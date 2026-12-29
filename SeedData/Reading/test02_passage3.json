@@ -8,106 +8,98 @@
   },
   "passage": {
     "order": 3,
-    "title": "In Praise of Boredom",
+    "title": "Is Handwriting Still Worth Teaching?",
     "estimatedMinutes": 20,
     "isApproved": true,
     "audioPath": null,
     "paragraphs": [
       {
         "label": "",
-        "text": "Boredom has a poor reputation. It is associated with laziness and restlessness and, in children, with bad behaviour. Many adults now go to considerable lengths to avoid it, filling every spare moment with phones, podcasts and messages. Surveys suggest that many people check their phones dozens of times a day, often within seconds of having nothing else to do, and that a surprising number find even a few minutes alone with their thoughts uncomfortable. Yet a growing body of research suggests that this unpleasant state may serve a useful purpose, and that by escaping it so efficiently we may be losing something of value.",
+        "text": "For most of the last two centuries, learning to write by hand was considered one of the essential foundations of education. Children spent many hours copying letters, practising joined-up writing and being judged on the neatness of their work. Over the last twenty years, however, that consensus has weakened. Much of the writing that adults now do is typed on keyboards or tapped on screens, and in a growing number of countries, schools have reduced the time devoted to handwriting in order to make room for other skills. Finland, for example, decided in 2016 that pupils would no longer be required to learn joined-up writing, and that the time saved would be used to teach typing instead.",
         "answers": [
           {
             "q": [27],
-            "s": "Many adults now go to considerable lengths to avoid it, filling every spare moment with phones, podcasts and messages."
-          },
-          {
-            "q": [31],
-            "s": "Yet a growing body of research suggests that this unpleasant state may serve a useful purpose, and that by escaping it so efficiently we may be losing something of value."
+            "s": "Finland, for example, decided in 2016 that pupils would no longer be required to learn joined-up writing, and that the time saved would be used to teach typing instead."
           }
         ]
       },
       {
         "label": "",
-        "text": "Psychologists have long found it difficult to define boredom precisely. One widely used definition describes it as the uncomfortable experience of wanting to be engaged in a satisfying activity but being unable to do so. On this view, boredom is not simply a matter of having nothing to do. A person can be bored while busy, for example when performing a repetitive task at work, and perfectly content while doing nothing at all. Psychologists also distinguish between boredom as a passing state and boredom proneness, a more persistent tendency to become bored, which varies considerably between individuals and is usually measured with standard questionnaires. Some researchers distinguish several types of boredom, ranging from a mild, almost pleasant state of calm to an intense restlessness that people find very difficult to bear.",
+        "text": "Supporters of such changes argue, reasonably enough, that schools should prepare children for the world they will actually live in. A pupil who can type quickly and accurately will be at an advantage in later education and at work, and the hours once spent perfecting elegant loops could arguably be used more productively. There is also a question of fairness. Children whose handwriting is slow or difficult to read, sometimes because of conditions affecting their coordination, have often been penalised for the appearance of their work rather than for its content, and typing can remove that disadvantage.",
         "answers": [
           {
-            "q": [32],
-            "s": "Psychologists have long found it difficult to define boredom precisely."
+            "q": [31],
+            "s": "Supporters of such changes argue, reasonably enough, that schools should prepare children for the world they will actually live in."
           },
           {
             "q": [28],
-            "s": "A person can be bored while busy, for example when performing a repetitive task at work, and perfectly content while doing nothing at all."
+            "s": "Children whose handwriting is slow or difficult to read, sometimes because of conditions affecting their coordination, have often been penalised for the appearance of their work rather than for its content, and typing can remove that disadvantage."
           }
         ]
       },
       {
         "label": "",
-        "text": "Why should such a feeling exist? According to the psychologist Dr Ruth Okafor, boredom works in a similar way to hunger or pain. 'It is a signal,' she explains, 'telling us that what we are doing is no longer worth our attention and that we should look for something else.' Without it, Okafor argues, people might continue with unrewarding activities for far too long. Seen in this way, boredom resembles other unpleasant emotions, such as frustration or disappointment, which may be uncomfortable but nevertheless help people to adjust their behaviour.",
-        "answers": [
-          {
-            "q": [36],
-            "s": "'It is a signal,' she explains, 'telling us that what we are doing is no longer worth our attention and that we should look for something else.'"
-          }
-        ]
-      },
-      {
-        "label": "",
-        "text": "Some researchers go further and claim that boredom can make people more creative. In one frequently cited experiment led by Dr Martin Hale, a group of volunteers was asked to copy numbers from a telephone directory for fifteen minutes, while a second group went straight to the main task: thinking of as many uses as possible for a pair of plastic cups. Those who had first done the dull copying task produced more ideas, and more unusual ones. Hale's explanation is that when the mind is under-stimulated, it begins to wander, and this daydreaming allows unexpected connections between ideas to be made. Similar observations have been reported by writers and designers, who often describe routine activities such as walking or washing up as moments when ideas arrive unexpectedly. The experiment has since been widely cited in discussions about creativity at work.",
+        "text": "Nevertheless, a considerable body of research suggests that something valuable may be lost if handwriting is abandoned too early. One frequently cited line of evidence concerns how young children learn to recognise letters. In a series of experiments carried out in the United States, researchers taught pre-school children letters either by writing them by hand, by tracing them or by typing them, and then observed the children's brain activity as they looked at letters. Only the children who had written the letters freehand showed strong activation in the areas of the brain associated with reading in adults. The explanation proposed by the researchers is that producing a letter by hand forces the child to make many slightly imperfect versions of it, and that comparing these variations helps the brain to understand what makes a letter recognisable.",
         "answers": [
           {
             "q": [29],
-            "s": "In one frequently cited experiment led by Dr Martin Hale, a group of volunteers was asked to copy numbers from a telephone directory for fifteen minutes, while a second group went straight to the main task: thinking of as many uses as possible for a pair of plastic cups."
-          },
-          {
-            "q": [37],
-            "s": "Hale's explanation is that when the mind is under-stimulated, it begins to wander, and this daydreaming allows unexpected connections between ideas to be made."
+            "s": "The explanation proposed by the researchers is that producing a letter by hand forces the child to make many slightly imperfect versions of it, and that comparing these variations helps the brain to understand what makes a letter recognisable."
           }
         ]
       },
       {
         "label": "",
-        "text": "Not everyone is convinced. Dr Sofia Lindqvist, who has tried to repeat several of these studies, points out that the effects are often small and do not always appear when the experiments are carried out again with larger groups. She also warns that the people who are most likely to feel bored are not usually the most creative; in fact, frequent boredom has been linked with anxiety, overeating and risk-taking. 'Boredom may sometimes push us towards something better,' she says, 'but just as often it pushes us towards something worse.' Lindqvist also notes that much of the research has been carried out with university students, who may not respond to boredom in the same way as older adults.",
+        "text": "A second, more controversial argument concerns note-taking by older students. In a widely reported study published in 2014, university students who took notes on laptops during lectures performed worse on questions requiring an understanding of ideas than those who wrote their notes by hand. The authors suggested that because typing is faster, students using laptops tended to record lectures almost word for word, whereas those writing by hand were forced to select and summarise, which made them think more deeply about the content. The finding attracted enormous attention, but later attempts to repeat the study have produced mixed results, and several found little or no difference between the two groups. It seems likely that what matters is not the tool itself but the way it is used, and a student who types selective notes may gain the same benefit.",
         "answers": [
           {
             "q": [30],
-            "s": "Dr Sofia Lindqvist, who has tried to repeat several of these studies, points out that the effects are often small and do not always appear when the experiments are carried out again with larger groups."
-          },
-          {
-            "q": [38],
-            "s": "She also warns that the people who are most likely to feel bored are not usually the most creative; in fact, frequent boredom has been linked with anxiety, overeating and risk-taking."
+            "s": "It seems likely that what matters is not the tool itself but the way it is used, and a student who types selective notes may gain the same benefit."
           }
         ]
       },
       {
         "label": "",
-        "text": "What seems clearer is that the way people respond to boredom matters more than the feeling itself. Dr Okafor distinguishes between reaching for an instant distraction, such as a phone, and using the moment to reflect or to begin something new. The first removes the discomfort quickly but leaves the underlying problem unchanged; the second takes more effort but is more likely to lead to a genuinely satisfying activity. She suggests that a useful first step is simply to notice the feeling, rather than reacting to it automatically.",
+        "text": "It would be a mistake, therefore, to treat the debate as a simple choice between the pen and the keyboard. The evidence for the importance of handwriting is strongest in the early years, when children are learning to read and to form letters, and considerably weaker for older students. This suggests that schools should continue to teach handwriting carefully to young children, while introducing typing well before pupils reach the stage at which they need to produce long pieces of work. What seems much harder to justify is the traditional emphasis on a particular joined-up style. Many adults with perfectly adequate handwriting use a mixture of joined and separate letters, and there is little evidence that any one style brings benefits for learning.",
         "answers": [
           {
-            "q": [40],
-            "s": "What seems clearer is that the way people respond to boredom matters more than the feeling itself."
+            "q": [32],
+            "s": "The evidence for the importance of handwriting is strongest in the early years, when children are learning to read and to form letters, and considerably weaker for older students."
           },
           {
-            "q": [40],
-            "s": "Dr Okafor distinguishes between reaching for an instant distraction, such as a phone, and using the moment to reflect or to begin something new."
+            "q": [36, 37],
+            "s": "This suggests that schools should continue to teach handwriting carefully to young children, while introducing typing well before pupils reach the stage at which they need to produce long pieces of work."
+          },
+          {
+            "q": [33],
+            "s": "What seems much harder to justify is the traditional emphasis on a particular joined-up style."
+          },
+          {
+            "q": [33],
+            "s": "Many adults with perfectly adequate handwriting use a mixture of joined and separate letters, and there is little evidence that any one style brings benefits for learning."
           }
         ]
       },
       {
         "label": "",
-        "text": "For parents, the research offers some reassurance. The educational researcher Dr Paul Barnes, who has interviewed hundreds of families, believes that children who are allowed to experience some boredom learn to entertain themselves and to develop their own interests. He does not suggest that children should be left with nothing to do for long periods, but he argues that adults do not need to fill every free hour with organised activities. Barnes also points out that unstructured time gives children the opportunity to develop skills, such as planning their own activities, that are difficult to teach directly. In my view, the same is probably true for adults. A few minutes of boredom on a train or in a queue is unlikely to do us any harm, and it may occasionally lead somewhere interesting.",
+        "text": "There is also a practical reason for not abandoning handwriting entirely: examinations. In many countries, important national examinations are still taken with pen and paper, and pupils who rarely write by hand may struggle to produce long answers within the time allowed. Some education systems are moving their examinations online, but the transition is slow and expensive, and until it is complete, schools that neglect handwriting risk disadvantaging their own pupils. Even after it is complete, there will be many situations in which a pen is quicker and more convenient than a device, from filling in forms to leaving a note for a neighbour.",
+        "answers": [
+          {
+            "q": [38],
+            "s": "In many countries, important national examinations are still taken with pen and paper, and pupils who rarely write by hand may struggle to produce long answers within the time allowed."
+          }
+        ]
+      },
+      {
+        "label": "",
+        "text": "Perhaps the most persuasive argument, however, is that the choice is unnecessary. Teaching children to write by hand and teaching them to type are not in competition, and both can be achieved within a reasonable amount of classroom time. The real danger is not that schools will teach too much handwriting, but that decisions about the curriculum will be made on the basis of fashion rather than evidence. As with many debates in education, the most sensible answer lies somewhere in the middle, and it is unlikely to satisfy those on either side who would prefer a simple solution.",
         "answers": [
           {
             "q": [39],
-            "s": "The educational researcher Dr Paul Barnes, who has interviewed hundreds of families, believes that children who are allowed to experience some boredom learn to entertain themselves and to develop their own interests."
+            "s": "Teaching children to write by hand and teaching them to type are not in competition, and both can be achieved within a reasonable amount of classroom time."
           },
           {
-            "q": [34],
-            "s": "In my view, the same is probably true for adults."
-          },
-          {
-            "q": [34],
-            "s": "A few minutes of boredom on a train or in a queue is unlikely to do us any harm, and it may occasionally lead somewhere interesting."
+            "q": [40],
+            "s": "The real danger is not that schools will teach too much handwriting, but that decisions about the curriculum will be made on the basis of fashion rather than evidence."
           }
         ]
       }
@@ -124,93 +116,93 @@
       "questions": [
         {
           "number": 27,
-          "text": "In the first paragraph, the writer suggests that many adults",
-          "answer": "B",
+          "text": "What does the writer say about the decision taken in Finland in 2016?",
+          "answer": "C",
           "options": [
             {
               "key": "A",
-              "text": "do not have enough free time."
+              "text": "It removed handwriting from the curriculum altogether."
             },
             {
               "key": "B",
-              "text": "make a great effort to avoid being bored."
+              "text": "It was introduced after complaints from teachers."
             },
             {
               "key": "C",
-              "text": "are more easily bored than children."
+              "text": "It replaced one skill with another."
             },
             {
               "key": "D",
-              "text": "use technology in creative ways."
+              "text": "It was soon copied by other countries."
             }
           ]
         },
         {
           "number": 28,
-          "text": "According to the definition in the second paragraph, boredom",
-          "answer": "C",
+          "text": "According to the second paragraph, one benefit of typing is that it",
+          "answer": "B",
           "options": [
             {
               "key": "A",
-              "text": "only happens when people have nothing to do."
+              "text": "helps children to develop better coordination."
             },
             {
               "key": "B",
-              "text": "is most common in the workplace."
+              "text": "allows work to be judged on what it says."
             },
             {
               "key": "C",
-              "text": "can be experienced while a person is busy."
+              "text": "is enjoyed by most children."
             },
             {
               "key": "D",
-              "text": "is a sign of laziness."
+              "text": "requires less time to learn than handwriting."
             }
           ]
         },
         {
           "number": 29,
-          "text": "What was different about the first group of volunteers in Hale's experiment?",
-          "answer": "B",
+          "text": "What explanation did the researchers give for the results of their experiments with pre-school children?",
+          "answer": "D",
           "options": [
             {
               "key": "A",
-              "text": "They had more time to complete the main task."
+              "text": "Tracing letters is too easy to require concentration."
             },
             {
               "key": "B",
-              "text": "They did a dull activity before the main task."
+              "text": "Children who type learn letters more quickly but forget them."
             },
             {
               "key": "C",
-              "text": "They were told to let their minds wander."
+              "text": "Writing by hand is a more enjoyable activity for young children."
             },
             {
               "key": "D",
-              "text": "They worked in pairs rather than alone."
+              "text": "Producing imperfect letters helps children understand their shapes."
             }
           ]
         },
         {
           "number": 30,
-          "text": "What is Lindqvist's main criticism of research into boredom and creativity?",
-          "answer": "D",
+          "text": "What does the writer conclude about the 2014 study of note-taking?",
+          "answer": "A",
           "options": [
             {
               "key": "A",
-              "text": "It has mainly been carried out with children."
+              "text": "The method of note-taking may matter more than the tool used."
             },
             {
               "key": "B",
-              "text": "It uses tasks that are not boring enough."
+              "text": "Its results have been confirmed by most later studies."
             },
             {
               "key": "C",
-              "text": "It was paid for by technology companies."
+              "text": "It was badly designed from the beginning."
             },
             {
               "key": "D",
-              "text": "Its results are not always repeated in larger studies."
+              "text": "It proves that laptops should not be used in lectures."
             }
           ]
         }
@@ -221,7 +213,7 @@
       "type": "YES_NO_NOT_GIVEN",
       "startNumber": 31,
       "endNumber": 35,
-      "instructions": "Do the following statements agree with the views of the writer in Reading Passage 3? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
       "options": [
         "YES",
         "NO",
@@ -231,27 +223,27 @@
       "questions": [
         {
           "number": 31,
-          "text": "By avoiding boredom so successfully, people may be missing out on something useful.",
+          "text": "The argument that schools should prepare children for the modern world is a sensible one.",
           "answer": "YES"
         },
         {
           "number": 32,
-          "text": "Boredom is a simple feeling that psychologists can define easily.",
+          "text": "The evidence for the value of handwriting is equally strong at every age.",
           "answer": "NO"
         },
         {
           "number": 33,
-          "text": "Mobile phones are the main reason why people feel bored today.",
-          "answer": "NOT GIVEN"
+          "text": "Schools should require pupils to use a single joined-up style of writing.",
+          "answer": "NO"
         },
         {
           "number": 34,
-          "text": "Adults could also benefit from short periods of boredom.",
-          "answer": "YES"
+          "text": "Moving national examinations online will improve pupils' results.",
+          "answer": "NOT GIVEN"
         },
         {
           "number": 35,
-          "text": "Schools should include periods without activities in the timetable.",
+          "text": "Most teachers would prefer to spend less time teaching handwriting.",
           "answer": "NOT GIVEN"
         }
       ]
@@ -261,51 +253,71 @@
       "type": "MATCHING_INFORMATION",
       "startNumber": 36,
       "endNumber": 40,
-      "instructions": "Look at the following statements (Questions 36–40) and the list of researchers below. Match each statement with the correct researcher, A–D. You may use any letter more than once.",
+      "instructions": "Complete the summary using the list of words, A–I, below. Write the correct letter, A–I.",
       "optionList": [
         {
           "key": "A",
-          "text": "Paul Barnes"
+          "text": "typing"
         },
         {
           "key": "B",
-          "text": "Martin Hale"
+          "text": "cost"
         },
         {
           "key": "C",
-          "text": "Ruth Okafor"
+          "text": "competition"
         },
         {
           "key": "D",
-          "text": "Sofia Lindqvist"
+          "text": "examinations"
+        },
+        {
+          "key": "E",
+          "text": "older"
+        },
+        {
+          "key": "F",
+          "text": "evidence"
+        },
+        {
+          "key": "G",
+          "text": "neatness"
+        },
+        {
+          "key": "H",
+          "text": "young"
+        },
+        {
+          "key": "I",
+          "text": "fashion"
         }
       ],
       "wordLimit": null,
       "questions": [
         {
           "number": 36,
-          "text": "Boredom tells us that we should change what we are doing.",
-          "answer": "C"
+          "text": "The writer believes that handwriting should still be taught carefully to ________ children ...",
+          "answer": "H"
         },
         {
           "number": 37,
-          "text": "A wandering mind can produce new combinations of ideas.",
-          "answer": "B"
+          "text": "... and that ________ should be introduced before pupils need to write long pieces of work.",
+          "answer": "A"
         },
         {
           "number": 38,
-          "text": "Being bored often is connected with harmful behaviour.",
+          "text": "Handwriting also remains necessary because many ________ are still taken on paper.",
           "answer": "D"
         },
         {
           "number": 39,
-          "text": "Children who are sometimes bored learn to amuse themselves.",
-          "answer": "A"
+          "text": "In the writer's view, the two skills are not in ________ with each other ...",
+          "answer": "C"
         },
         {
           "number": 40,
-          "text": "How people react to boredom is more important than the feeling itself.",
-          "answer": "C"
+          "text": "... and the greatest risk is that schools will base their decisions on ________.",
+          "answer": "I"
         }
       ]
     }
