@@ -1,0 +1,21 @@
+@model List<SiteAnnouncement>
+@{
+    ViewData["Title"] = "Duyurular";
+}
+<div class="container py-5 fb-page">
+    <header class="fb-head">
+        <h1>Duyurular</h1>
+    </header>
+
+    @if (Model.Count == 0)
+    {
+        <p class="muted">Şu an duyuru yok.</p>
+    }
+    @foreach (var a in Model)
+    {
+        <article class="fb-item fb-card">
+            <p class="fb-meta"><time datetime="@a.CreatedAt.ToString("yyyy-MM-ddTHH:mmZ")">@a.CreatedAt.AddHours(3).ToString("d MMMM yyyy")</time></p>
+            <p class="fb-message">@a.Text</p>
+        </article>
+    }
+</div>

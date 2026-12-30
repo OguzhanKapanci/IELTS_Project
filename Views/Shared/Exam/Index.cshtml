@@ -27,6 +27,11 @@
         <p class="plan-alert" role="alert">@planError <a asp-controller="Plans" asp-action="Index">Planları gör</a></p>
     }
 
+    @if (TempData["TestNotice"] is string testNotice)
+    {
+        <p class="plan-alert" role="status">@testNotice</p>
+    }
+
     @if (ViewData["AiNotice"] is string aiNotice)
     {
         <p class="plan-alert" role="status">@aiNotice</p>
@@ -41,7 +46,7 @@
         <ul class="rd-list">
             @foreach (var t in Model.Tests)
             {
-                <li class="rd-item@(signedIn && t.Locked ? " is-locked" : "")">
+                <li class="rd-item@(signedIn && (t.Locked || t.Hidden) ? " is-locked" : "")">
                     <div class="rd-item-main">
                         <h2>@t.Title</h2>
                         <p class="rd-meta">
@@ -59,7 +64,7 @@
                         {
                             <span class="rd-muted">Henüz çözülmedi</span>
                         }
-                        @if (signedIn && t.RunsLeft is int left && !t.Locked)
+                        @if (signedIn && t.RunsLeft is int left && !t.Locked && !t.Hidden)
                         {
                             <span class="rd-runs">@left çözme hakkın kaldı</span>
                         }
@@ -74,7 +79,7 @@
                                 <form asp-action="Start" asp-route-id="@t.TestId" method="post">
                                     <button type="submit" class="btn-ink">Kaldığın yerden devam et</button>
                                 </form>
-                                @if (!t.Locked)
+                                @if (!t.Locked && !t.Hidden)
                                 {
                                     <form asp-action="Start" asp-route-id="@t.TestId" method="post"
                                           onsubmit="return confirm('Yarım kalan denemedeki cevapların silinecek ve test en baştan, tam süreyle başlayacak. Bu bir çözme hakkı kullanır. Emin misin?')">
@@ -82,6 +87,10 @@
                                         <button type="submit" class="btn-line">Baştan başla</button>
                                     </form>
                                 }
+                            }
+                            else if (t.Hidden)
+                            {
+                                <span class="plan-lock">@IELTS_Project.Services.PublishedTests.HiddenText</span>
                             }
                             else if (t.Locked)
                             {

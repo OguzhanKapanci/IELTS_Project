@@ -38,13 +38,22 @@
 
     @foreach (var f in Model.Items)
     {
-        <article class="fb-item">
+        var (title, body) = FeedbackService.Split(f);
+        <article class="fb-item fb-card">
             <p class="fb-meta">
-                <strong>@FeedbackService.KindName(f.Kind)</strong>
+                <span class="fb-kind">@FeedbackService.KindName(f.Kind)</span>
                 <span>@f.CreatedAt.ToLocalTime().ToString("d MMMM yyyy HH:mm")</span>
                 <span>@f.User.FullName · @f.User.Email</span>
             </p>
-            <p class="fb-message">@f.Message</p>
+            @if (title != null)
+            {
+                <h2>@title</h2>
+            }
+            <p class="fb-message">@body</p>
+            @if (title != null)
+            {
+                <p class="ad-open"><a asp-controller="AdminContent" asp-action="Find" asp-route-konu="@title">Testi düzeltme sayfasında aç</a></p>
+            }
 
             <form asp-action="Handle" method="post">
                 <input type="hidden" name="id" value="@f.Id" />

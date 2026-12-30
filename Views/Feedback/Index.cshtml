@@ -81,12 +81,17 @@
             <h2 id="h-mine">Gönderdiklerin</h2>
             @foreach (var f in Model.Mine)
             {
-                <article class="fb-item">
+                var (title, body) = FeedbackService.Split(f);
+                <article class="fb-item fb-card">
                     <p class="fb-meta">
-                        <strong>@FeedbackService.KindName(f.Kind)</strong>
+                        <span class="fb-kind">@FeedbackService.KindName(f.Kind)</span>
                         <span>@f.CreatedAt.ToLocalTime().ToString("d MMMM yyyy")</span>
                     </p>
-                    <p class="fb-message">@f.Message</p>
+                    @if (title != null)
+                    {
+                        <h3>@title</h3>
+                    }
+                    <p class="fb-message">@body</p>
                     @if (f.Reply != null)
                     {
                         <div class="fb-reply">

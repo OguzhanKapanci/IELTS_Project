@@ -30,6 +30,7 @@ namespace IELTS_Project.Services
         // - EF: aynı hata isteğin hatası olarak zaten gelir; ayrıca yazıcının kendi hatası sonsuz döngü kurmasın
         // - Antiforgery: süresi geçmiş formlar ve botlar, sitenin hatası değil
         // - ErrorLogWriter: kendi hatasını kendine yazamaz
+        // - BrowserToolsForwarder: Visual Studio'nun sayfa yenileme aracı, yayındaki sitede yok
         private static readonly string[] Ignored =
         {
             "Microsoft.EntityFrameworkCore", "Microsoft.AspNetCore.Antiforgery", typeof(ErrorLogWriter).FullName!
@@ -49,7 +50,7 @@ namespace IELTS_Project.Services
 
         public ILogger CreateLogger(string category)
         {
-            if (Ignored.Any(category.StartsWith)) return Microsoft.Extensions.Logging.Abstractions.NullLogger.Instance;
+            if (Ignored.Any(category.StartsWith) || category.EndsWith("BrowserToolsForwarder")) return Microsoft.Extensions.Logging.Abstractions.NullLogger.Instance;
             var ownCode = category.StartsWith("IELTS_Project.") && category != EmailCategory;
             return new Logger(this, category, ownCode ? LogLevel.Warning : LogLevel.Error);
         }

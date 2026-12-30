@@ -151,6 +151,10 @@ namespace IELTS_Project.Controllers
             if (fresh && StepAttempts(mock, step.Value) >= MembershipService.MaxAttemptsPerMockStep)
                 return RedirectToAction(nameof(Continue), new { id });
 
+            // Yerine açılacak test yoksa (ör. test gizlendi) yarım kalan bölüm bırakılmaz
+            if (fresh && await PickTestAsync(step.Value) == null)
+                return RedirectToAction(nameof(Continue), new { id });
+
             if (fresh)
             {
                 var open = OpenAttempt(mock, step.Value);
@@ -242,8 +246,10 @@ namespace IELTS_Project.Controllers
 
             if (await PickTestAsync(skill) != null) return (true, null);
 
-            var published = await _db.ExamTests.AnyAsync(t => t.Skill == skill && t.Passages.Any() && t.Passages.All(p => p.IsApproved));
-            return published
+            var published = await _db.ExamTests.Published().Where(t => t.Skill == skill).ToListAsync();
+            if (published.Count > 0 && !await _membership.PlanOpensAnyAsync(UserId, published))
+                return (true, MembershipService.FixingText(skill)); // planın açtığı test yönetici tarafından gizlenmiş
+            return published.Count > 0
                 ? (true, $"{skill} bölümündeki bütün testlerde çözme hakkın bitti (tam denemede çözdüklerin de hakka sayılır), bu yüzden deneme devam edemiyor.")
                 : (false, null);
         }
@@ -293,8 +299,8 @@ namespace IELTS_Project.Controllers
         {
             var userId = UserId;
 
-            var tests = await _db.ExamTests
-                .Where(t => t.Skill == skill && t.Passages.Any() && t.Passages.All(p => p.IsApproved))
+            var tests = await _db.ExamTests.Published()
+                .Where(t => t.Skill == skill)
                 .ToListAsync();
             // Sadece planın açtığı ve hakkı kalan testler
             tests = await _membership.MockEligibleAsync(userId, tests);

@@ -33,6 +33,9 @@ namespace IELTS_Project.ViewModels
         // Üyelik planı: test kilitli mi, kaç hak kaldı (null = sınırsız)
         public bool Locked { get; set; }
         public string? LockReason { get; set; }
+
+        // Yönetici testi gizledi: yalnızca bu testi çözmüş ya da yarım bırakmış kullanıcı görür, yeni deneme açılmaz
+        public bool Hidden { get; set; }
         public int? RunsLeft { get; set; }
     }
 

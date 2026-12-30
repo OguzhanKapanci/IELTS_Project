@@ -1,4 +1,5 @@
-﻿using System.Text.Json;
+﻿using System.Collections.Concurrent;
+using System.Text.Json;
 using System.Text.Json.Nodes;
 using IELTS_Project.Data;
 using IELTS_Project.Models;
@@ -52,11 +53,17 @@ namespace IELTS_Project.Services
                 return;
             }
 
+            // Yönetim panelinden yapılan düzeltmeler dosyaların üstüne uygulanır
+            var fixes = (await _db.ContentFixes.AsNoTracking()
+                    .Select(f => new { Fix = f, f.ExamPassage.ExamTest.Title, f.ExamPassage.Order })
+                    .ToListAsync())
+                .ToLookup(x => (x.Title, x.Order), x => x.Fix);
+
             foreach (var file in Directory.GetFiles(folder, "*.json").OrderBy(f => f))
             {
                 try
                 {
-                    var imported = await ImportFileAsync(file);
+                    var imported = (await ImportFileAsync(file, (title, order) => fixes[(title, order)])).Changed;
                     _logger.LogInformation("{File}: {Result}", Path.GetFileName(file),
                         imported ? "içe aktarıldı" : "zaten var, atlandı");
                 }
@@ -67,12 +74,32 @@ namespace IELTS_Project.Services
             }
         }
 
-        // true: yeni eklendi, false: zaten vardı
-        public async Task<bool> ImportFileAsync(string path)
+        // Hangi bölüm hangi dosyadan geldi (açılışta dolar; yönetim paneli dosyayı buradan bulur)
+        private static readonly ConcurrentDictionary<(string Title, int Order), string> Files = new();
+
+        public static string? FileOf(string testTitle, int passageOrder) => Files.GetValueOrDefault((testTitle, passageOrder));
+
+        // Changed: bir şey eklendi ya da güncellendi. Raised: cevap düzeltmesiyle puanı yükselen deneme sayısı.
+        public record ImportResult(bool Changed, int Raised = 0);
+
+        // fromPanel: değişiklik yönetim panelinden geliyor. Panelde yalnızca düzeltme yapılabildiği için
+        // bölüm "yeniden yazılmış" sayılmaz (eski sonuçlar görünmeye devam eder), değişen cevaplar yeniden puanlanır.
+        public async Task<ImportResult> ImportFileAsync(string path, Func<string, int, IEnumerable<ContentFix>> fixesFor, bool fromPanel = false)
         {
             var json = await File.ReadAllTextAsync(path);
             var dto = JsonSerializer.Deserialize<ImportFileDto>(json, JsonOptions)
                       ?? throw new InvalidDataException("JSON okunamadı.");
+            Files[(dto.Test.Title, dto.Passage.Order)] = path;
+
+            var fixes = fixesFor(dto.Test.Title, dto.Passage.Order).ToList();
+            if (fixes.Count > 0)
+            {
+                var root = JsonNode.Parse(json)!;
+                foreach (var stale in ContentPatcher.Apply(root, fixes))
+                    _logger.LogWarning("{Title} / bölüm {Order}: paneldeki düzeltme uygulanmadı, dosya sonradan değişmiş ({Path})",
+                        dto.Test.Title, dto.Passage.Order, stale.Path);
+                dto = JsonSerializer.Deserialize<ImportFileDto>(root.ToJsonString(ContentPatcher.Json), JsonOptions)!;
+            }
 
             Validate(dto);
 
@@ -105,11 +132,14 @@ namespace IELTS_Project.Services
                 if (existing.ContentJson != content)
                 {
                     existing.ContentJson = content;
+                    changed = true;
+                }
+                var sameText = !changed || PlainText(oldContent) == PlainText(content);
+                if (existing.Title != dto.Passage.Title)
+                {
                     existing.Title = dto.Passage.Title;
                     changed = true;
                 }
-                var contentChanged = changed;
-                var sameText = !contentChanged || PlainText(oldContent) == PlainText(content);
 
                 if (existing.AudioPath != dto.Passage.AudioPath || existing.EstimatedMinutes != dto.Passage.EstimatedMinutes)
                 {
@@ -135,14 +165,14 @@ namespace IELTS_Project.Services
                     existing.QuestionsRevisedAt = DateTime.UtcNow;
                     await _db.SaveChangesAsync();
                     _logger.LogInformation("{Title} / bölüm {Order}: soru grupları yeniden kuruldu", dto.Test.Title, dto.Passage.Order);
-                    return true;
+                    return new(true);
                 }
 
                 // Cevap anahtarı değiştiyse ya da hem metin hem sorular değiştiyse bölüm yeniden yazılmış sayılır:
                 // eski denemelerin cevapları artık bu sorulara ait değildir (bkz. ExamPassage.QuestionsRevisedAt)
                 // Yalnızca birkaç cevap düzeltildiyse eski denemeler görünmeye devam eder ve yeniden puanlanır.
-                var correction = sameText && IsCorrection(groups, dto.QuestionGroups);
-                if (!correction && IsRevision(groups, dto.QuestionGroups, contentChanged))
+                var correction = fromPanel || (sameText && IsCorrection(groups, dto.QuestionGroups));
+                if (!correction && IsRevision(groups, dto.QuestionGroups, !sameText))
                     existing.QuestionsRevisedAt = DateTime.UtcNow;
                 var corrected = correction ? CorrectedNumbers(groups, dto.QuestionGroups) : new();
 
@@ -156,16 +186,17 @@ namespace IELTS_Project.Services
                         _logger.LogWarning("{Title} / grup {Order}: soru numaraları değişmiş, grup güncellenmedi", dto.Test.Title, g.Order);
                 }
 
+                var raised = 0;
                 if (corrected.Count > 0)
                 {
-                    var raised = await RemarkAsync(existing, groups, corrected);
+                    raised = await RemarkAsync(existing, groups, corrected);
                     _logger.LogInformation("{Title} / bölüm {Order}: {Numbers}. soruların cevabı düzeltildi, {Count} denemenin puanı yükseldi",
                         dto.Test.Title, dto.Passage.Order, string.Join(", ", corrected.Order()), raised);
                 }
 
                 // Düzeltme ve yeni puanlar birlikte kaydedilir
                 if (changed) await _db.SaveChangesAsync();
-                return changed;
+                return new(changed, raised);
             }
 
             var passage = new ExamPassage
@@ -195,7 +226,7 @@ namespace IELTS_Project.Services
 
             test.Passages.Add(passage);
             await _db.SaveChangesAsync();
-            return true;
+            return new(true);
         }
 
         // Bundan fazla sorunun cevabı değiştiyse düzeltme değil, yeniden yazma sayılır
@@ -297,7 +328,7 @@ namespace IELTS_Project.Services
                 : string.Join("|", item.EnumerateObject().Where(p => p.Name is not ("answers" or "q")).Select(p => p.Name + "=" + p.Value.ToString()))));
         }
 
-        private static bool IsRevision(List<QuestionGroup> stored, List<GroupDto> groups, bool contentChanged)
+        private static bool IsRevision(List<QuestionGroup> stored, List<GroupDto> groups, bool passageTextChanged)
         {
             var byNumber = stored.SelectMany(s => s.Questions).ToDictionary(q => q.Number);
             var keyChanged = false;
@@ -310,7 +341,7 @@ namespace IELTS_Project.Services
                 if (sq.Answer != fresh.Answer || sq.OptionsJson != fresh.OptionsJson) keyChanged = true;
                 if (sq.Text != fresh.Text) textChanged = true;
             }
-            return keyChanged || (contentChanged && textChanged);
+            return keyChanged || (passageTextChanged && textChanged);
         }
 
         // Her grubun (sırasına göre) soru numaraları dosyadakiyle aynı mı

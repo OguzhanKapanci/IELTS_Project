@@ -104,6 +104,8 @@ builder.Services.AddSingleton<AdminAccess>();      // hangi hesap yönetici (Adm
 builder.Services.AddScoped<FreeRightsMemory>();    // silinen hesapta kullanılmış ücretsiz haklar
 builder.Services.AddScoped<AccountDeletion>();     // hesap silme (kullanıcı ve yönetici)
 builder.Services.AddScoped<AdminService>();        // yönetim sayfası
+builder.Services.AddScoped<ContentFixService>();   // yönetim: test düzeltme ve gizleme
+builder.Services.AddScoped<AnnouncementService>(); // site duyuruları
 builder.Services.AddSingleton<GradingQueue>();
 builder.Services.AddHostedService<GradingWorker>();
 

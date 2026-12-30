@@ -1,0 +1,161 @@
+@model AdminPartVm
+@{
+    ViewData["Title"] = Model.Test.Title;
+    string PartName(int n) => Model.Skill switch
+    {
+        ExamSkill.Listening => $"Part {n}",
+        ExamSkill.Reading => $"Passage {n}",
+        ExamSkill.Writing => $"Task {n}",
+        _ => "Sorular"
+    };
+    var savedItem = TempData["AdminItem"] as string;
+    if (!Model.Sections.Any(s => s.Items.Any(i => i.Key == savedItem))) savedItem = null; // mesaj üstte gösterilsin
+    var ok = TempData["AdminOk"] as string;
+    var error = TempData["AdminError"] as string;
+    int Rows(string text) => Math.Clamp(text.Length / 70 + 1, 1, 12);
+}
+<div class="container py-5 ad-page">
+    <header class="fb-head">
+        <p class="kicker"><a asp-action="Tests" asp-route-bolum="@Model.Skill">Bütün @Model.Skill testleri</a></p>
+        <h1>@Model.Test.Title</h1>
+        @if (Model.Test.HiddenAt != null)
+        {
+            <p><span class="ad-badge is-off">Bu test şu an gizli</span></p>
+        }
+        @if (Model.Test.Parts.Count > 1)
+        {
+            <nav class="lg-tabs" aria-label="Bölüm">
+                @foreach (var n in Model.Test.Parts)
+                {
+                    <a asp-action="Part" asp-route-id="@Model.Test.Id" asp-route-bolum="@n" class="@(n == Model.Part ? "is-active" : "")">@PartName(n)</a>
+                }
+            </nav>
+        }
+    </header>
+
+    @if (savedItem == null && error != null)
+    {
+        <p class="field-error" role="alert">@error</p>
+    }
+    @if (Model.Problem != null)
+    {
+        <p class="plan-alert" role="alert">@Model.Problem</p>
+    }
+    else
+    {
+        <p class="muted">Düzeltmek istediğin satıra tıkla. Kaydettiğin değişiklik hemen yayına girer.</p>
+    }
+
+    @foreach (var block in Model.Sections)
+    {
+        <section class="ad-section">
+            @if (block.Closed)
+            {
+                <details class="ad-closed" data-holder>
+                    <summary><h2>@block.Title</h2></summary>
+                    @{ await Body(block); }
+                </details>
+            }
+            else
+            {
+                <h2>@block.Title</h2>
+                await Body(block);
+            }
+        </section>
+    }
+</div>
+
+@{
+    async Task Body(AdminSectionVm block)
+    {
+        if (block.Note != null)
+        {
+            <p class="muted ad-hint">@block.Note</p>
+        }
+        foreach (var item in block.Items)
+        {
+            var saved = item.Key == savedItem;
+            <details class="ad-item" id="@item.Key" open="@saved">
+                <summary>
+                    <span class="ad-item-name">@item.Heading</span>
+                    <span class="ad-item-text">@item.Summary</span>
+                    @if (item.Answer != null)
+                    {
+                        <span class="ad-item-answer">@string.Join(", ", item.Answer.Current)</span>
+                    }
+                    @if (item.IsFixed)
+                    {
+                        <span class="ad-badge">düzeltildi</span>
+                    }
+                </summary>
+                @if (saved && ok != null)
+                {
+                    <p class="fb-ok" role="status">@ok</p>
+                }
+                @if (saved && error != null)
+                {
+                    <p class="field-error" role="alert">@error</p>
+                }
+                <form asp-action="Save" method="post" data-fix>
+                    <input type="hidden" name="PassageId" value="@Model.PassageId" />
+                    <input type="hidden" name="Key" value="@item.Key" />
+                    <input type="hidden" name="testId" value="@Model.Test.Id" />
+                    <input type="hidden" name="part" value="@Model.Part" />
+                    @foreach (var f in item.Fields)
+                    {
+                        <div class="field">
+                            <label for="f-@f.Path">@f.Label</label>
+                            <textarea id="f-@f.Path" name="Fields[@f.Path]" class="fb-text" rows="@Rows(f.Value)" lang="en" required>@f.Value</textarea>
+                        </div>
+                    }
+                    @if (item.Answer is { } a)
+                    {
+                        <div class="ad-answer" data-answer>
+                            @if (a.Count > 1)
+                            {
+                                <fieldset class="fb-set">
+                                    <legend>Doğru şıklar (@a.Count tane)</legend>
+                                    <div class="fb-options">
+                                        @foreach (var c in a.Choices)
+                                        {
+                                            <label class="fb-option"><input type="checkbox" name="Answer" value="@c" checked="@a.Current.Contains(c)" /><span>@c</span></label>
+                                        }
+                                    </div>
+                                </fieldset>
+                            }
+                            else if (a.Choices.Count > 0)
+                            {
+                                <div class="field">
+                                    <label for="a-@item.Key">Doğru cevap</label>
+                                    <select id="a-@item.Key" name="Answer" class="ad-select">
+                                        @foreach (var c in a.Choices)
+                                        {
+                                            <option value="@c" selected="@(string.Equals(c, a.Current[0], StringComparison.OrdinalIgnoreCase))">@c</option>
+                                        }
+                                    </select>
+                                </div>
+                            }
+                            else
+                            {
+                                <div class="field">
+                                    <label for="a-@item.Key">Doğru cevap</label>
+                                    <input type="text" id="a-@item.Key" name="Answer" value="@a.Current[0]" maxlength="60" lang="en" autocomplete="off" required />
+                                </div>
+                                <div class="field">
+                                    <label for="o-@item.Key">Kabul edilen başka yazımlar</label>
+                                    <textarea id="o-@item.Key" name="Others" class="fb-text" rows="@Math.Max(2, a.Others.Count + 1)" lang="en" aria-describedby="h-@item.Key">@string.Join("\n", a.Others)</textarea>
+                                    <p class="field-hint" id="h-@item.Key">Her satıra bir tane, örneğin color ve colour. Büyük küçük harf fark etmez.</p>
+                                </div>
+                            }
+                        </div>
+                    }
+                    <button type="submit" class="btn-ink btn-sm">Kaydet</button>
+                </form>
+            </details>
+        }
+        await Task.CompletedTask;
+    }
+}
+@section Scripts {
+    <script src="~/js/admin-content.js" asp-append-version="true"></script>
+}

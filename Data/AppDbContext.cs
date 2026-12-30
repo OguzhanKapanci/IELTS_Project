@@ -28,6 +28,8 @@ namespace IELTS_Project.Data
         public DbSet<Feedback> Feedbacks => Set<Feedback>();
         public DbSet<AiUsage> AiUsages => Set<AiUsage>();
         public DbSet<ErrorLog> ErrorLogs => Set<ErrorLog>();
+        public DbSet<ContentFix> ContentFixes => Set<ContentFix>();
+        public DbSet<SiteAnnouncement> SiteAnnouncements => Set<SiteAnnouncement>();
         public DbSet<PendingRegistration> PendingRegistrations => Set<PendingRegistration>();
         public DbSet<UsedFreeRight> UsedFreeRights => Set<UsedFreeRight>();
 
@@ -94,6 +96,11 @@ namespace IELTS_Project.Data
                 e.Property(x => x.Message).HasMaxLength(ErrorLog.MaxMessage);
                 e.Property(x => x.Path).HasMaxLength(ErrorLog.MaxPath);
             });
+
+            // Yönetim panelinden yapılan düzeltmeler: bir bölümün aynı yeri için tek kayıt
+            builder.Entity<ContentFix>().Property(f => f.Path).HasMaxLength(ContentFix.MaxPath);
+            builder.Entity<ContentFix>().HasIndex(f => new { f.ExamPassageId, f.Path }).IsUnique();
+            builder.Entity<SiteAnnouncement>().Property(a => a.Text).HasMaxLength(SiteAnnouncement.MaxText);
 
             // Tam deneme: kullanıcı silinince denemeleri zaten siliniyor; ikinci bir silme yolu açmamak için Restrict
             builder.Entity<TestAttempt>()

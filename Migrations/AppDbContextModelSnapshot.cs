@@ -113,6 +113,9 @@ namespace IELTS_Project.Migrations
                     b.Property<string>("SecurityStamp")
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<int>("SeenAnnouncementId")
+                        .HasColumnType("int");
+
                     b.Property<double?>("TargetBand")
                         .HasColumnType("float");
 
@@ -175,6 +178,44 @@ namespace IELTS_Project.Migrations
                         .IsUnique();
 
                     b.ToTable("AttemptAnswers");
+                });
+
+            modelBuilder.Entity("IELTS_Project.Models.ContentFix", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Context")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("ExamPassageId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("NewJson")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("OldJson")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Path")
+                        .IsRequired()
+                        .HasMaxLength(120)
+                        .HasColumnType("nvarchar(120)");
+
+                    b.Property<DateTime>("UpdatedAt")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ExamPassageId", "Path")
+                        .IsUnique();
+
+                    b.ToTable("ContentFixes");
                 });
 
             modelBuilder.Entity("IELTS_Project.Models.ErrorLog", b =>
@@ -280,6 +321,9 @@ namespace IELTS_Project.Migrations
                         .HasColumnType("int");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime?>("HiddenAt")
+                        .HasColumnType("datetime2");
 
                     b.Property<string>("Module")
                         .IsRequired()
@@ -549,6 +593,30 @@ namespace IELTS_Project.Migrations
                     b.HasIndex("ExamPassageId");
 
                     b.ToTable("QuestionGroups");
+                });
+
+            modelBuilder.Entity("IELTS_Project.Models.SiteAnnouncement", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime?>("EndsAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Text")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("nvarchar(200)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("SiteAnnouncements");
                 });
 
             modelBuilder.Entity("IELTS_Project.Models.SpeakingSubmission", b =>
@@ -1165,6 +1233,17 @@ namespace IELTS_Project.Migrations
                     b.Navigation("Question");
 
                     b.Navigation("TestAttempt");
+                });
+
+            modelBuilder.Entity("IELTS_Project.Models.ContentFix", b =>
+                {
+                    b.HasOne("IELTS_Project.Models.ExamPassage", "ExamPassage")
+                        .WithMany()
+                        .HasForeignKey("ExamPassageId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("ExamPassage");
                 });
 
             modelBuilder.Entity("IELTS_Project.Models.ExamPassage", b =>

@@ -50,6 +50,13 @@ namespace IELTS_Project.Services
             return $"{test.Title}{question}\n{message}";
         }
 
+        // Gösterirken: "Hata bildir" mesajının ilk satırı (test ve soru) başlık, gerisi mesajın kendisi
+        public static (string? Title, string Body) Split(Feedback f)
+        {
+            var cut = f.Kind == FeedbackKind.TestError ? f.Message.IndexOf('\n') : -1;
+            return cut < 0 ? (null, f.Message) : (f.Message[..cut].Trim(), f.Message[(cut + 1)..]);
+        }
+
         // Son 24 saatte sınır dolduysa kaydetmez, false döner
         public async Task<bool> AddAsync(string userId, FeedbackInput input, ReportedTest? test = null)
         {

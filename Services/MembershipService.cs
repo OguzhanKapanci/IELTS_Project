@@ -183,6 +183,16 @@ namespace IELTS_Project.Services
             return open.Where(t => used[t.Id].Total < max).ToList();
         }
 
+        // Planın açtığı en az bir test var mı (hak bitmiş olabilir). Yoksa o testler geçici olarak gizlenmiştir.
+        public async Task<bool> PlanOpensAnyAsync(string userId, IEnumerable<ExamTest> tests)
+        {
+            var rules = (await GetAsync(userId)).Rules;
+            return tests.Any(t => NumberLock(rules, t.Title) == null);
+        }
+
+        public static string FixingText(ExamSkill skill) =>
+            $"{skill} bölümünde planının açtığı test şu an düzeltiliyor. Biraz sonra tekrar dene.";
+
         // Yeni tam deneme açılabilir mi; açılamıyorsa nedeni
         public async Task<string?> MockBlockedReasonAsync(string userId)
         {
@@ -200,11 +210,12 @@ namespace IELTS_Project.Services
 
             foreach (var skill in MockSteps.Order)
             {
-                var tests = await _db.ExamTests
-                    .Where(t => t.Skill == skill && t.Passages.Any() && t.Passages.All(p => p.IsApproved))
+                var tests = await _db.ExamTests.Published()
+                    .Where(t => t.Skill == skill)
                     .ToListAsync();
                 if ((await MockEligibleAsync(userId, tests)).Count == 0)
-                    return plan.Rules.MaxRunsPerTest is int runs
+                    return tests.All(t => NumberLock(plan.Rules, t.Title) != null) ? FixingText(skill)
+                        : plan.Rules.MaxRunsPerTest is int runs
                         ? $"{skill} bölümündeki bütün testlerde çözme hakkın bitti. Her testi en fazla {runs} kez çözebilirsin; tam denemede çözdüklerin de bu hakka sayılır. Bu yüzden yeni tam deneme açılamıyor."
                         : $"Tam deneme için her bölümde çözme hakkın olan bir test gerekiyor; {skill} bölümünde kalmadı.";
             }

@@ -22,5 +22,8 @@ namespace IELTS_Project.Models
         // Kelime defterine bugün kaç kelime eklendi (günlük sınır; silinen kelime hakkı geri vermez)
         public DateTime? VocabAddDay { get; set; }
         public int VocabAddCount { get; set; }
+
+        // Duyurular sayfasında gördüğü son duyuru; bundan sonrakiler menüde "yeni" sayılır
+        public int SeenAnnouncementId { get; set; }
     }
 }

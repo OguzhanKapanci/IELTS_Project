@@ -383,8 +383,7 @@ namespace IELTS_Project.Services
             var solved = await _db.TestAttempts.Where(a => a.UserId == userId && a.SubmittedAt != null)
                 .Select(a => a.ExamTestId).Distinct().ToListAsync();
             // Numara sırası (alfabetik sıra "Test 10"u "Test 2"den önce koyar ve model listenin başından seçer)
-            var tests = (await _db.ExamTests
-                .Where(t => t.Passages.Any() && t.Passages.All(p => p.IsApproved))
+            var tests = (await _db.ExamTests.Published()
                 .Select(t => new { t.Id, t.Title, t.Skill })
                 .ToListAsync())
                 .OrderBy(t => t.Skill).ThenBy(t => TestTitleOrder.Number(t.Title)).ToList();

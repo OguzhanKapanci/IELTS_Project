@@ -1,0 +1,105 @@
+@model AdminTestsVm
+@{
+    ViewData["Title"] = "Testler";
+    var skills = new[] { ExamSkill.Listening, ExamSkill.Reading, ExamSkill.Writing, ExamSkill.Speaking };
+    // Listening'de "Part", Reading'de "Passage", Writing'de "Task": sınavdaki adlarıyla
+    string PartName(int n) => Model.Skill switch
+    {
+        ExamSkill.Listening => $"Part {n}",
+        ExamSkill.Reading => $"Passage {n}",
+        ExamSkill.Writing => $"Task {n}",
+        _ => "Sorular"
+    };
+}
+<div class="container py-5 ad-page">
+    <header class="fb-head">
+        <p class="kicker">Yönetim</p>
+        <h1>Testler</h1>
+        <p class="muted">Cevap ve yazım hatasını düzeltmek için bölümü aç. Hatası büyük olan testi gizleyebilirsin.</p>
+        <partial name="_AdminTabs" model="@("testler")" />
+    </header>
+
+    @if (TempData["AdminOk"] is string ok)
+    {
+        <p class="fb-ok" role="status">@ok</p>
+    }
+    @if (TempData["AdminError"] is string error)
+    {
+        <p class="field-error" role="alert">@error</p>
+    }
+
+    <nav class="lg-tabs fb-kinds" aria-label="Bölüm">
+        @foreach (var s in skills)
+        {
+            <a asp-action="Tests" asp-route-bolum="@s" class="@(s == Model.Skill ? "is-active" : "")">@s</a>
+        }
+    </nav>
+
+    <ul class="ad-tests">
+        @foreach (var t in Model.Tests)
+        {
+            <li>
+                <div class="ad-test-name">
+                    <h2>@t.Title</h2>
+                    @if (t.HiddenAt is DateTime since)
+                    {
+                        <span class="ad-badge is-off">Gizli (@since.AddHours(3).ToString("d MMM"))</span>
+                    }
+                    @if (t.FixCount > 0)
+                    {
+                        <span class="ad-badge">@t.FixCount düzeltme</span>
+                    }
+                </div>
+                <nav class="ad-parts" aria-label="@t.Title bölümleri">
+                    @foreach (var n in t.Parts)
+                    {
+                        <a asp-action="Part" asp-route-id="@t.Id" asp-route-bolum="@n">@PartName(n)</a>
+                    }
+                </nav>
+                <form asp-action="Hide" method="post"
+                      data-confirm="@(t.HiddenAt != null ? null : t.IsFreeTest
+                        ? $"{t.Title} gizlensin mi? Ücretsiz hesaplar bu bölümde yalnızca bu testi çözebiliyor; açana kadar çözecek testleri kalmaz."
+                        : $"{t.Title} gizlensin mi? Sen açana kadar kimse yeni deneme başlatamaz.")">
+                    <input type="hidden" name="id" value="@t.Id" />
+                    <input type="hidden" name="bolum" value="@Model.Skill" />
+                    <input type="hidden" name="hidden" value="@(t.HiddenAt == null ? "true" : "false")" />
+                    <button type="submit" class="@(t.HiddenAt == null ? "btn-line" : "btn-ink") btn-sm" aria-label="@t.Title testini @(t.HiddenAt == null ? "gizle" : "yayına al")">@(t.HiddenAt == null ? "Gizle" : "Yayına al")</button>
+                </form>
+            </li>
+        }
+    </ul>
+
+    <section aria-labelledby="h-fixes">
+        <h2 id="h-fixes">Yapılan düzeltmeler</h2>
+        @if (Model.Fixes.Count == 0)
+        {
+            <p class="muted">@Model.Skill testlerinde düzeltme yok.</p>
+        }
+        @foreach (var f in Model.Fixes)
+        {
+            <article class="fb-item ad-fix">
+                <p class="fb-meta">
+                    <a asp-action="Part" asp-route-id="@f.TestId" asp-route-bolum="@f.Part">@f.TestTitle@(Model.Skill == ExamSkill.Speaking ? "" : $", {PartName(f.Part)}")</a>
+                    <span>@f.Where</span>
+                    <span>@f.UpdatedAt.AddHours(3).ToString("d MMMM yyyy HH:mm")</span>
+                </p>
+                <dl class="ad-change">
+                    <div><dt>Önce</dt><dd>@f.Old</dd></div>
+                    <div><dt>Şimdi</dt><dd>@f.New</dd></div>
+                </dl>
+                @if (!f.Applied)
+                {
+                    <p class="muted ad-hint">Testin dosyası sonradan değişti, bu düzeltme artık kullanılmıyor. Listeden kaldırabilirsin.</p>
+                }
+                <form asp-action="Undo" method="post" class="fb-actions" data-confirm="@(f.Applied ? "Eski hali yeniden yayınlansın mı? Bu düzeltmeyle yükselmiş puanlar düşmez." : null)">
+                    <input type="hidden" name="id" value="@f.Id" />
+                    <input type="hidden" name="bolum" value="@Model.Skill" />
+                    <button type="submit" class="btn-line btn-sm">@(f.Applied ? "Geri al" : "Listeden kaldır")</button>
+                </form>
+            </article>
+        }
+    </section>
+</div>
+@section Scripts {
+    <script src="~/js/admin-content.js" asp-append-version="true"></script>
+}

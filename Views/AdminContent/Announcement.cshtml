@@ -1,0 +1,61 @@
+@model List<SiteAnnouncement>
+@{
+    ViewData["Title"] = "Duyurular";
+}
+<div class="container py-5 ad-page">
+    <header class="fb-head">
+        <p class="kicker">Yönetim</p>
+        <h1>Duyurular</h1>
+        <p class="muted">Üyeler yeni duyuruyu profil menüsündeki sayıdan görür, <a asp-controller="Announcements" asp-action="Index">Duyurular sayfasında</a> okur.</p>
+        <partial name="_AdminTabs" model="@("duyuru")" />
+    </header>
+
+    @if (TempData["AdminOk"] is string ok)
+    {
+        <p class="fb-ok" role="status">@ok</p>
+    }
+    @if (TempData["AdminError"] is string error)
+    {
+        <p class="field-error" role="alert">@error</p>
+    }
+
+    <form asp-action="Announcement" method="post" class="ad-narrow">
+        <div class="field">
+            <label for="text">Yeni duyuru</label>
+            <textarea id="text" name="text" class="fb-text" rows="3" maxlength="@SiteAnnouncement.MaxText" required aria-describedby="text-hint"></textarea>
+            <p class="field-hint" id="text-hint">En fazla @SiteAnnouncement.MaxText karakter. Örneğin: Bu gece 02.00 ile 03.00 arasında site kısa süre kapalı olacak.</p>
+        </div>
+        <div class="field">
+            <label for="days">Ne kadar kalsın</label>
+            <select id="days" name="days" class="ad-select">
+                <option value="">Ben kaldırana kadar</option>
+                <option value="1">1 gün</option>
+                <option value="3">3 gün</option>
+                <option value="7">1 hafta</option>
+            </select>
+        </div>
+        <button type="submit" class="btn-ink">Yayınla</button>
+    </form>
+
+    <section aria-labelledby="h-live">
+        <h2 id="h-live">Yayındaki duyurular</h2>
+        @if (Model.Count == 0)
+        {
+            <p class="muted">Şu an yayında duyuru yok.</p>
+        }
+        @foreach (var a in Model)
+        {
+            <article class="fb-item">
+                <p class="fb-meta">
+                    <span>@a.CreatedAt.AddHours(3).ToString("d MMMM yyyy HH:mm")</span>
+                    <span>@(a.EndsAt is DateTime e ? $"{e.AddHours(3):d MMMM HH:mm} saatinde kalkar" : "sen kaldırana kadar durur")</span>
+                </p>
+                <p class="fb-message">@a.Text</p>
+                <form asp-action="RemoveAnnouncement" method="post" class="fb-actions">
+                    <input type="hidden" name="id" value="@a.Id" />
+                    <button type="submit" class="btn-line btn-sm">Kaldır</button>
+                </form>
+            </article>
+        }
+    </section>
+</div>

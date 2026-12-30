@@ -7,9 +7,27 @@ using Microsoft.AspNetCore.Mvc.Filters;
 
 namespace IELTS_Project.Controllers
 {
-    // Yönetim: genel durum, kullanıcılar ve elle plan verme. Yönetici olmayana sayfa yokmuş gibi davranır.
+    // Yönetim sayfalarının ortak kontrolü. Yönetici olmayana sayfa yokmuş gibi davranır.
     [Authorize]
-    public class AdminController : Controller
+    public abstract class AdminControllerBase : Controller
+    {
+        // Bu denetleyicilerdeki her istekten önce çalışır; yeni bir sayfa eklenince kontrol unutulmaz
+        public override async Task OnActionExecutionAsync(ActionExecutingContext context, ActionExecutionDelegate next)
+        {
+            var services = context.HttpContext.RequestServices;
+            var user = await services.GetRequiredService<UserManager<ApplicationUser>>().GetUserAsync(User);
+            if (!services.GetRequiredService<AdminAccess>().CanManage(user, User))
+            {
+                context.Result = NotFound();
+                return;
+            }
+            Response.Headers.CacheControl = "no-store"; // kullanıcı bilgileri tarayıcıda ya da arada saklanmasın
+            await next();
+        }
+    }
+
+    // Yönetim: genel durum, kullanıcılar ve elle plan verme
+    public class AdminController : AdminControllerBase
     {
         private readonly AdminService _admin;
         private readonly AdminAccess _access;
@@ -20,18 +38,6 @@ namespace IELTS_Project.Controllers
             _admin = admin;
             _access = access;
             _users = users;
-        }
-
-        // Bu denetleyicideki her istekten önce çalışır; yeni bir sayfa eklenince kontrol unutulmaz
-        public override async Task OnActionExecutionAsync(ActionExecutingContext context, ActionExecutionDelegate next)
-        {
-            if (!_access.CanManage(await _users.GetUserAsync(User), User))
-            {
-                context.Result = NotFound();
-                return;
-            }
-            Response.Headers.CacheControl = "no-store"; // kullanıcı bilgileri tarayıcıda ya da arada saklanmasın
-            await next();
         }
 
         // GET /Yonetim

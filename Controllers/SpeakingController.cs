@@ -56,12 +56,13 @@ namespace IELTS_Project.Controllers
         [AllowAnonymous]
         public async Task<IActionResult> Index()
         {
-            var tests = await _db.ExamTests
-                .Where(t => t.Skill == ExamSkill.Speaking && t.Passages.Any() && t.Passages.All(p => p.IsApproved))
+            var tests = await _db.ExamTests.ListedFor(_db, User.FindFirstValue(ClaimTypes.NameIdentifier))
+                .Where(t => t.Skill == ExamSkill.Speaking)
                 .Select(t => new TestListItemVm
                 {
                     TestId = t.Id,
                     Title = t.Title,
+                    Hidden = t.HiddenAt != null,
                     Module = t.Module,
                     TotalMinutes = 14,
                     TotalQuestions = 3,
@@ -90,6 +91,7 @@ namespace IELTS_Project.Controllers
                 }
 
                 await _membership.DecorateAsync(UserId, tests);
+                tests = tests.WithoutUnusedHidden();
             }
 
             var vm = new SkillIndexVm
@@ -134,6 +136,12 @@ namespace IELTS_Project.Controllers
                 .OrderByDescending(a => a.StartedAt)
                 .FirstOrDefaultAsync();
             if (unused != null) return RedirectToAction(nameof(Take), new { id = unused.Id });
+
+            if (test.HiddenAt != null)
+            {
+                TempData["TestNotice"] = PublishedTests.HiddenText;
+                return RedirectToAction(nameof(Index));
+            }
 
             var access = await _membership.TestAccessAsync(UserId, test);
             if (!access.Allowed)

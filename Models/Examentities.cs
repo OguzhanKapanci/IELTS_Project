@@ -40,6 +40,9 @@ namespace IELTS_Project.Models
         public int TotalMinutes { get; set; }
         public int TotalQuestions { get; set; }
 
+        // Yönetici testi gizlediyse dolar: listelerde ve yeni denemelerde çıkmaz, başlanmış denemeler ve sonuçlar açılır
+        public DateTime? HiddenAt { get; set; }
+
         public List<ExamPassage> Passages { get; set; } = new();
     }
 
