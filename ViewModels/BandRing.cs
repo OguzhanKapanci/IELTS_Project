@@ -9,7 +9,10 @@ namespace IELTS_Project.ViewModels
     /// </summary>
     public static class BandRing
     {
-        private const string Arc = "M25.7 82.4A41 41 0 1 1 70.3 82.4";
+        // 96x96 alanda, altı açık halka: ince çerçeveli kanal, puan kadar içi renkle dolar
+        private const double Center = 48, Radius = 41.3, HalfWidth = 5.35;
+        private const double Start = 123, Sweep = 294; // derece; başlangıç sol alt
+        private static readonly string Frame = FramePath();
 
         private static readonly (double At, int R, int G, int B)[] Stops =
         {
@@ -41,11 +44,29 @@ namespace IELTS_Project.ViewModels
         {
             var us = CultureInfo.InvariantCulture;
             var fill = band is double v && v > 0
-                ? $"<path d=\"{Arc}\" pathLength=\"9\" stroke=\"{Color(v)}\" stroke-dasharray=\"{Math.Min(v, 9).ToString("0.##", us)} 20\" />"
+                ? $"<path class=\"band-ring-fill\" d=\"M{Point(Radius, 0)}{ArcTo(Radius, 0, Math.Min(v, 9) / 9)}\" stroke=\"{Color(v)}\" />"
                 : "";
             return new HtmlString(
-                $"<span class=\"band-ring {size}\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\"><path class=\"band-ring-track\" d=\"{Arc}\" />{fill}</svg>" +
+                $"<span class=\"band-ring {size}\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\">{fill}<path class=\"band-ring-frame\" d=\"{Frame}\" /></svg>" +
                 $"<b>{(band is double b ? b.ToString("0.0", us) : "–")}</b></span>");
+        }
+
+        // Halkanın üzerinde bir nokta: at = 0 başlangıç, 1 bitiş
+        private static string Point(double r, double at)
+        {
+            var a = (Start + Sweep * at) * Math.PI / 180;
+            return FormattableString.Invariant($"{Center + r * Math.Cos(a):0.##} {Center + r * Math.Sin(a):0.##}");
+        }
+
+        private static string ArcTo(double r, double from, double to) =>
+            FormattableString.Invariant($"A{r:0.##} {r:0.##} 0 {(Sweep * Math.Abs(to - from) > 180 ? 1 : 0)} {(to > from ? 1 : 0)} {Point(r, to)}");
+
+        // Kanalın dış ve iç kenarı, uçları yuvarlak
+        private static string FramePath()
+        {
+            double outer = Radius + HalfWidth, inner = Radius - HalfWidth;
+            var cap = FormattableString.Invariant($"A{HalfWidth} {HalfWidth} 0 0 1 ");
+            return $"M{Point(outer, 0)}{ArcTo(outer, 0, 1)}{cap}{Point(inner, 1)}{ArcTo(inner, 1, 0)}{cap}{Point(outer, 0)}Z";
         }
 
         private static string Hex(int r, int g, int b) => $"#{r:x2}{g:x2}{b:x2}";

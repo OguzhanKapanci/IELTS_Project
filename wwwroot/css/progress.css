@@ -192,15 +192,97 @@
     margin-top: auto;
 }
 
-.pg-spark {
-    width: 100%;
-    height: 44px;
-    margin-top: auto;
+/* Dört kart yan yana ama dar: hedef etiketi başlığın altına iner */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .pg-skill header { flex-wrap: wrap; }
 }
 
-.pg-spark-line { fill: none; stroke: var(--clay); stroke-width: 2; stroke-linejoin: round; }
-.pg-spark-dot { fill: var(--clay-deep); }
-.pg-spark-target { stroke: var(--ink-soft); stroke-width: 1; stroke-dasharray: 4 4; opacity: .6; }
+/* Son 5 testin grafiği: her noktanın üstünde puanı, altta test numarası */
+.pg-chart {
+    margin-top: auto;
+    padding-top: 1.5rem;
+    container-type: inline-size;
+}
+
+.pg-chart-plot {
+    position: relative;
+    height: 4.5rem;
+}
+
+.pg-chart-plot svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+.pg-chart-line,
+.pg-chart-target {
+    fill: none;
+    vector-effect: non-scaling-stroke;
+}
+
+.pg-chart-line { stroke: var(--clay); stroke-width: 2; stroke-linejoin: round; }
+.pg-chart-target { stroke: var(--ink-soft); stroke-width: 1; stroke-dasharray: 4 4; opacity: .6; }
+
+.pg-chart-plot a {
+    position: absolute;
+    width: 1.5rem;
+    height: 1.5rem;
+    margin: -.75rem 0 0 -.75rem;
+    color: var(--ink);
+    text-decoration: none;
+}
+
+.pg-chart-plot a::before {
+    content: "";
+    position: absolute;
+    inset: .5rem;
+    border-radius: 50%;
+    background: var(--clay-deep);
+}
+
+.pg-chart-plot b {
+    position: absolute;
+    left: 50%;
+    bottom: 1.125rem;
+    transform: translateX(-50%);
+    padding: 0 .125rem;
+    border-radius: 3px;
+    background: var(--surface);
+    font-size: .75rem;
+    font-weight: 600;
+    line-height: 1.1;
+}
+
+.pg-chart-plot a:hover b {
+    text-decoration: underline;
+}
+
+.pg-chart-tests {
+    position: relative;
+    height: 1rem;
+    margin-top: .625rem;
+    font-size: .6875rem;
+    line-height: 1rem;
+    color: var(--ink-soft);
+}
+
+.pg-chart-tests span {
+    position: absolute;
+    transform: translateX(-50%);
+    white-space: nowrap;
+}
+
+.pg-chart-tests i {
+    font-style: normal;
+}
+
+/* Dar kartta yalnızca numara */
+@container (max-width: 210px) {
+    .pg-chart-tests i { display: none; }
+}
 
 /* Bölüm başlıkları */
 .pg-section-head {

@@ -83,6 +83,17 @@ namespace IELTS_Project.Services
             return accepted.Any(a => Normalize(a) == user);
         }
 
+        // Bir soru grubunun cevaplarını işaretler (sorularla aynı sırada doğru/yanlış).
+        // Choose TWO letters: cevapların sırası önemsiz, doğru harflerin her biri bir puan.
+        public static List<bool> MarkGroup(QuestionType type, IReadOnlyList<Question> questions, IReadOnlyList<string?> given)
+        {
+            if (type != QuestionType.ChooseMultiple)
+                return questions.Select((q, i) => IsCorrect(given[i], q.Answer, q.AcceptedAnswersJson)).ToList();
+
+            var unused = questions.Select(q => q.Answer.Trim().ToUpperInvariant()).ToList();
+            return given.Select(g => !string.IsNullOrWhiteSpace(g) && unused.Remove(g.Trim().ToUpperInvariant())).ToList();
+        }
+
         private static string Normalize(string? value)
         {
             var s = (value ?? string.Empty).Trim().ToLowerInvariant();

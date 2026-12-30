@@ -1,14 +1,22 @@
 @using IELTS_Project.Services
 @model FeedbackPageVm
 @{
-    ViewData["Title"] = "Soru ve görüşler";
+    ViewData["Title"] = Model.Test == null ? "Soru ve görüşler" : "Hata bildir";
     var kinds = Enum.GetValues<FeedbackKind>();
 }
 <div class="container py-5 fb-page">
     <header class="fb-head">
         <p class="kicker">İletişim</p>
-        <h1>Soru ve görüşler</h1>
-        <p class="muted">Aklına takılanı sor, beğendiğini ya da eksik bulduğunu yaz. Mesajını biz okuruz; yanıtımızı bu sayfada görürsün.</p>
+        @if (Model.Test != null)
+        {
+            <h1>Hata bildir</h1>
+            <p class="muted"><strong>@Model.Test.Title</strong> testinde yanlış ya da eksik bulduğun şeyi yaz. Kontrol edip düzeltiriz; yanıtımızı bu sayfada görürsün.</p>
+        }
+        else
+        {
+            <h1>Soru ve görüşler</h1>
+            <p class="muted">Aklına takılanı sor, beğendiğini ya da eksik bulduğunu yaz. Mesajını biz okuruz; yanıtımızı bu sayfada görürsün.</p>
+        }
     </header>
 
     @if (TempData["FeedbackSent"] != null)
@@ -19,26 +27,50 @@
     <form asp-action="Index" method="post" class="fb-form" novalidate>
         <div asp-validation-summary="ModelOnly" class="field-error"></div>
 
-        <fieldset class="fb-set">
-            <legend>Ne yazmak istiyorsun?</legend>
-            <div class="fb-options">
-                @foreach (var k in kinds)
-                {
-                    <label class="fb-option">
-                        <input type="radio" name="Input.Kind" value="@k" checked="@(Model.Input.Kind == k)" />
-                        <span>@FeedbackService.KindName(k)</span>
-                    </label>
-                }
-            </div>
-            <span asp-validation-for="Input.Kind" class="field-error"></span>
-        </fieldset>
+        @if (Model.Test != null)
+        {
+            <input type="hidden" name="Input.Kind" value="@FeedbackKind.TestError" />
+            <input type="hidden" name="Input.AttemptId" value="@Model.Input.AttemptId" />
+            @if (Model.Test.QuestionCount > 0)
+            {
+                <div class="field">
+                    <label for="fb-question">Hangi soru?</label>
+                    <select id="fb-question" name="Input.Question" class="fb-select">
+                        <option value="">Belirli bir soru değil</option>
+                        @for (var n = 1; n <= Model.Test.QuestionCount; n++)
+                        {
+                            <option value="@n" selected="@(Model.Input.Question == n)">Soru @n</option>
+                        }
+                    </select>
+                </div>
+            }
+        }
+        else
+        {
+            <fieldset class="fb-set">
+                <legend>Ne yazmak istiyorsun?</legend>
+                <div class="fb-options">
+                    @foreach (var k in kinds)
+                    {
+                        <label class="fb-option">
+                            <input type="radio" name="Input.Kind" value="@k" checked="@(Model.Input.Kind == k)" />
+                            <span>@FeedbackService.KindName(k)</span>
+                        </label>
+                    }
+                </div>
+                <span asp-validation-for="Input.Kind" class="field-error"></span>
+            </fieldset>
+        }
 
         <div class="field">
-            <label asp-for="Input.Message">Mesajın</label>
+            <label asp-for="Input.Message">@(Model.Test == null ? "Mesajın" : "Hata ne?")</label>
             <textarea asp-for="Input.Message" class="fb-text" rows="6" maxlength="@Feedback.MaxMessage"></textarea>
             <span asp-validation-for="Input.Message" class="field-error"></span>
         </div>
-        <p class="field-hint">Bir testle ilgiliyse testin adını ve soru numarasını da yaz. Şifre gibi özel bilgiler paylaşma.</p>
+        @if (Model.Test == null)
+        {
+            <p class="field-hint">Bir testle ilgiliyse testin adını ve soru numarasını da yaz. Şifre gibi özel bilgiler paylaşma.</p>
+        }
 
         <button type="submit" class="btn-ink">Gönder</button>
     </form>

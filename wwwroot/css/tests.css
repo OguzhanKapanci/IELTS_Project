@@ -287,6 +287,11 @@
     line-height: 1.5;
 }
 
+.rd-kept {
+    display: block;
+    font-size: .8125rem;
+}
+
 .rd-table tr.is-wrong td {
     background: var(--wrong-bg);
 }
@@ -358,6 +363,16 @@
 .rd-actions .btn-line {
     font-size: 1.125rem;
     padding: .95rem 2rem;
+}
+
+.rd-report {
+    margin: 1.5rem 0 0;
+    font-size: .9375rem;
+    color: var(--ink-soft);
+}
+
+.rd-report a {
+    color: var(--clay-deep);
 }
 
 /* ---- Listening sonuç: konuşma metni ---- */

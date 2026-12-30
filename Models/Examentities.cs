@@ -69,6 +69,7 @@ namespace IELTS_Project.Models
 
         // Bölüm yeniden yazılıp soruları değiştiğinde dolar. Bu tarihten önce çözülmüş denemelerin cevapları
         // eski sorulara aittir: sonuç sayfasında yeni sorularla yan yana gösterilmez, istatistiklere katılmaz.
+        // Birkaç cevabın düzeltilmesi yeniden yazma sayılmaz (ExamImportService.IsCorrection).
         public DateTime? QuestionsRevisedAt { get; set; }
 
         public List<QuestionGroup> QuestionGroups { get; set; } = new();

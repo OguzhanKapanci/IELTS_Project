@@ -243,28 +243,22 @@ namespace IELTS_Project.Controllers
             foreach (var group in questions.GroupBy(q => q.QuestionGroupId))
             {
                 var groupQuestions = group.OrderBy(q => q.Number).ToList();
-
-                // Choose TWO letters: cevapların sırası önemsiz, doğru harflerin her biri bir puan
-                var unusedLetters = groupQuestions[0].QuestionGroup.Type == QuestionType.ChooseMultiple
-                    ? groupQuestions.Select(q => q.Answer.Trim().ToUpperInvariant()).ToList()
-                    : null;
-
-                foreach (var q in groupQuestions)
+                var givens = groupQuestions.Select(q =>
                 {
-                    answers.TryGetValue(q.Id, out var given);
-                    given = given?.Trim();
+                    var given = answers.GetValueOrDefault(q.Id)?.Trim();
                     if (given?.Length > 500) given = given[..500];
+                    return string.IsNullOrEmpty(given) ? null : given;
+                }).ToList();
+                var marks = BandScoring.MarkGroup(groupQuestions[0].QuestionGroup.Type, groupQuestions, givens);
 
-                    var correct = unusedLetters != null
-                        ? !string.IsNullOrEmpty(given) && unusedLetters.Remove(given.ToUpperInvariant())
-                        : BandScoring.IsCorrect(given, q.Answer, q.AcceptedAnswersJson);
-                    if (correct) score++;
-
+                for (var i = 0; i < groupQuestions.Count; i++)
+                {
+                    if (marks[i]) score++;
                     attempt.Answers.Add(new AttemptAnswer
                     {
-                        QuestionId = q.Id,
-                        UserAnswer = string.IsNullOrEmpty(given) ? null : given,
-                        IsCorrect = correct
+                        QuestionId = groupQuestions[i].Id,
+                        UserAnswer = givens[i],
+                        IsCorrect = marks[i]
                     });
                 }
             }
@@ -330,7 +324,11 @@ namespace IELTS_Project.Controllers
                             var correctText = x.Group.Type == QuestionType.ChooseMultiple
                                 ? string.Join(", ", x.Group.Questions.Select(n => n.Answer).OrderBy(n => n)) + " (sıra önemsiz)"
                                 : CorrectAnswerText(x.Question);
-                            return new ResultRowVm(x.Question.Number, x.Question.Text, a?.UserAnswer, correctText, a?.IsCorrect ?? false);
+                            return new ResultRowVm(x.Question.Number, x.Question.Text, a?.UserAnswer, correctText, a?.IsCorrect ?? false,
+                                // Cevap sonradan düzeltildi ama bu kişinin puanı düşürülmedi
+                                KeptPoint: a?.IsCorrect == true && !(x.Group.Type == QuestionType.ChooseMultiple
+                                    ? x.Group.Questions.Any(n => string.Equals(n.Answer, a.UserAnswer, StringComparison.OrdinalIgnoreCase))
+                                    : BandScoring.IsCorrect(a.UserAnswer, x.Question.Answer, x.Question.AcceptedAnswersJson)));
                         })
                         .ToList()
                 }).ToList()

@@ -1,4 +1,5 @@
 ﻿using System.Text.Json;
+using System.Text.Json.Nodes;
 using IELTS_Project.Data;
 using IELTS_Project.Models;
 using Microsoft.EntityFrameworkCore;
@@ -100,6 +101,7 @@ namespace IELTS_Project.Services
                 // Soru numaraları değiştiyse grup güncellenmez (eski cevaplar yanlış soruya bağlanmasın).
                 var changed = false;
                 var content = BuildContentJson(dto);
+                var oldContent = existing.ContentJson;
                 if (existing.ContentJson != content)
                 {
                     existing.ContentJson = content;
@@ -107,6 +109,7 @@ namespace IELTS_Project.Services
                     changed = true;
                 }
                 var contentChanged = changed;
+                var sameText = !contentChanged || PlainText(oldContent) == PlainText(content);
 
                 if (existing.AudioPath != dto.Passage.AudioPath || existing.EstimatedMinutes != dto.Passage.EstimatedMinutes)
                 {
@@ -137,8 +140,11 @@ namespace IELTS_Project.Services
 
                 // Cevap anahtarı değiştiyse ya da hem metin hem sorular değiştiyse bölüm yeniden yazılmış sayılır:
                 // eski denemelerin cevapları artık bu sorulara ait değildir (bkz. ExamPassage.QuestionsRevisedAt)
-                if (IsRevision(groups, dto.QuestionGroups, contentChanged))
+                // Yalnızca birkaç cevap düzeltildiyse eski denemeler görünmeye devam eder ve yeniden puanlanır.
+                var correction = sameText && IsCorrection(groups, dto.QuestionGroups);
+                if (!correction && IsRevision(groups, dto.QuestionGroups, contentChanged))
                     existing.QuestionsRevisedAt = DateTime.UtcNow;
+                var corrected = correction ? CorrectedNumbers(groups, dto.QuestionGroups) : new();
 
                 foreach (var g in dto.QuestionGroups)
                 {
@@ -150,6 +156,14 @@ namespace IELTS_Project.Services
                         _logger.LogWarning("{Title} / grup {Order}: soru numaraları değişmiş, grup güncellenmedi", dto.Test.Title, g.Order);
                 }
 
+                if (corrected.Count > 0)
+                {
+                    var raised = await RemarkAsync(existing, groups, corrected);
+                    _logger.LogInformation("{Title} / bölüm {Order}: {Numbers}. soruların cevabı düzeltildi, {Count} denemenin puanı yükseldi",
+                        dto.Test.Title, dto.Passage.Order, string.Join(", ", corrected.Order()), raised);
+                }
+
+                // Düzeltme ve yeni puanlar birlikte kaydedilir
                 if (changed) await _db.SaveChangesAsync();
                 return changed;
             }
@@ -182,6 +196,105 @@ namespace IELTS_Project.Services
             test.Passages.Add(passage);
             await _db.SaveChangesAsync();
             return true;
+        }
+
+        // Bundan fazla sorunun cevabı değiştiyse düzeltme değil, yeniden yazma sayılır
+        private const int MaxCorrectedAnswers = 3;
+
+        // Yalnızca cevap düzeltmesi mi: sorular, şıklar ve düzen aynı, en fazla birkaç sorunun cevabı farklı.
+        // (Kabul edilen yazımların eklenmesi sınırsız: "colour" yanına "color" gibi.)
+        private static bool IsCorrection(List<QuestionGroup> stored, List<GroupDto> groups)
+        {
+            var answersChanged = 0;
+            foreach (var g in groups)
+            {
+                var sg = stored.FirstOrDefault(s => s.Order == g.Order);
+                if (sg == null) return false;
+                var fresh = new QuestionGroup();
+                ApplyGroup(fresh, g);
+                if (sg.Type != fresh.Type || sg.OptionsJson != fresh.OptionsJson || sg.OptionListJson != fresh.OptionListJson
+                    || !SameJson(sg.LayoutJson, fresh.LayoutJson))
+                    return false;
+
+                foreach (var q in g.Questions)
+                {
+                    var sq = sg.Questions.FirstOrDefault(x => x.Number == q.Number);
+                    if (sq == null) return false;
+                    var fq = new Question();
+                    ApplyQuestion(fq, q);
+                    if (sq.Text != fq.Text || sq.OptionsJson != fq.OptionsJson) return false;
+                    if (sq.Answer != fq.Answer) answersChanged++;
+                }
+            }
+            return answersChanged <= MaxCorrectedAnswers;
+        }
+
+        // Boşluk ve girinti farkı değişiklik sayılmaz
+        private static bool SameJson(string? a, string? b) =>
+            a == b || (a != null && b != null && JsonNode.DeepEquals(JsonNode.Parse(a), JsonNode.Parse(b)));
+
+        // Cevabı ya da kabul edilen yazımları değişen soruların numaraları
+        private static HashSet<int> CorrectedNumbers(List<QuestionGroup> stored, List<GroupDto> groups)
+        {
+            var byNumber = stored.SelectMany(s => s.Questions).ToDictionary(q => q.Number);
+            return groups.SelectMany(g => g.Questions).Where(q =>
+            {
+                var fresh = new Question();
+                ApplyQuestion(fresh, q);
+                return byNumber[q.Number].Answer != fresh.Answer || byNumber[q.Number].AcceptedAnswersJson != fresh.AcceptedAnswersJson;
+            }).Select(q => q.Number).ToHashSet();
+        }
+
+        // Düzeltilen soruların eski cevaplarını yeni anahtarla işaretler; puanı yükselen deneme sayısını döner.
+        // Kimsenin puanı düşmez: eski anahtara göre doğru sayılan cevap doğru kalır.
+        // Bölüm daha önce yeniden yazıldıysa ondan önceki denemelere dokunulmaz (cevapları başka sorulara ait).
+        private async Task<int> RemarkAsync(ExamPassage passage, List<QuestionGroup> groups, HashSet<int> corrected)
+        {
+            var raised = new HashSet<int>();
+            var since = passage.QuestionsRevisedAt;
+
+            foreach (var group in groups.Where(g => g.Questions.Any(q => corrected.Contains(q.Number))))
+            {
+                // Choose TWO letters birlikte puanlanır, diğer türlerde yalnızca düzeltilen soru
+                var sets = group.Type == QuestionType.ChooseMultiple
+                    ? new List<List<Question>> { group.Questions.OrderBy(q => q.Number).ToList() }
+                    : group.Questions.Where(q => corrected.Contains(q.Number)).Select(q => new List<Question> { q }).ToList();
+
+                foreach (var questions in sets)
+                {
+                    var ids = questions.Select(q => q.Id).ToList();
+                    var answers = await _db.AttemptAnswers.Include(a => a.TestAttempt)
+                        .Where(a => ids.Contains(a.QuestionId) && a.TestAttempt.SubmittedAt != null
+                                    && (since == null || a.TestAttempt.SubmittedAt > since))
+                        .ToListAsync();
+
+                    foreach (var byAttempt in answers.GroupBy(a => a.TestAttemptId))
+                    {
+                        var rows = questions.Select(q => byAttempt.FirstOrDefault(a => a.QuestionId == q.Id)).ToList();
+                        var marks = BandScoring.MarkGroup(group.Type, questions, rows.Select(r => r?.UserAnswer).ToList());
+                        var gain = marks.Count(m => m) - rows.Count(r => r?.IsCorrect == true);
+                        if (gain <= 0) continue;
+
+                        for (var i = 0; i < rows.Count; i++)
+                            if (rows[i] != null) rows[i]!.IsCorrect = marks[i];
+                        var attempt = byAttempt.First().TestAttempt;
+                        attempt.Score = (attempt.Score ?? 0) + gain;
+                        raised.Add(attempt.Id);
+                    }
+                }
+            }
+            return raised.Count;
+        }
+
+        // Metnin kendisi: Reading'de cevap işaretleri, Listening'de satırların soru numaraları sayılmaz.
+        // Cevap düzeltilirken bu işaretler de değişir, metin ise aynı kalır.
+        private static string PlainText(string contentJson)
+        {
+            using var doc = JsonDocument.Parse(contentJson);
+            if (doc.RootElement.ValueKind != JsonValueKind.Array) return contentJson;
+            return string.Join("\n", doc.RootElement.EnumerateArray().Select(item =>
+                item.ValueKind != JsonValueKind.Object ? item.GetRawText()
+                : string.Join("|", item.EnumerateObject().Where(p => p.Name is not ("answers" or "q")).Select(p => p.Name + "=" + p.Value.ToString()))));
         }
 
         private static bool IsRevision(List<QuestionGroup> stored, List<GroupDto> groups, bool contentChanged)

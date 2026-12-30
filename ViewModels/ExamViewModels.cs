@@ -134,7 +134,7 @@ namespace IELTS_Project.ViewModels
         public bool Revised { get; set; }
     }
 
-    public record ResultRowVm(int Number, string Question, string? UserAnswer, string CorrectAnswer, bool IsCorrect);
+    public record ResultRowVm(int Number, string Question, string? UserAnswer, string CorrectAnswer, bool IsCorrect, bool KeptPoint = false);
 
     public record TranscriptLineVm(string Speaker, string Text, List<int>? Q);
 

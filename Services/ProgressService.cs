@@ -65,11 +65,14 @@ namespace IELTS_Project.Services
             // Her denemenin bandı: Reading/Listening doğru sayısından, Writing/Speaking yapay zekâ puanından
             foreach (var skill in Skills)
             {
-                var bands = attempts.Where(a => a.Skill == skill)
-                    .Select(a => a.Skill is ExamSkill.Listening or ExamSkill.Reading
+                var points = attempts.Where(a => a.Skill == skill)
+                    .Select(a => (Attempt: a, Band: a.Skill is ExamSkill.Listening or ExamSkill.Reading
                         ? BandScoring.ToBand(skill, a.Score ?? 0, a.TotalQuestions)
-                        : a.Band)
-                    .Where(b => b != null).Select(b => b!.Value).ToList();
+                        : a.Band))
+                    .Where(x => x.Band != null)
+                    .Select(x => new SkillPointVm(x.Band!.Value, x.Attempt.Title, x.Attempt.SubmittedAt!.Value, x.Attempt.Id))
+                    .ToList();
+                var bands = points.Select(p => p.Band).ToList();
 
                 vm.Skills.Add(new SkillProgressVm
                 {
@@ -77,7 +80,8 @@ namespace IELTS_Project.Services
                     Count = attempts.Count(a => a.Skill == skill),
                     Latest = bands.Count > 0 ? bands[^1] : null,
                     Best = bands.Count > 0 ? bands.Max() : null,
-                    History = bands.TakeLast(10).ToList()
+                    History = bands.TakeLast(10).ToList(),
+                    Points = points.TakeLast(5).ToList()
                 });
             }
 

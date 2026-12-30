@@ -14,23 +14,9 @@
         return d <= 0 ? ("Hedefte", "is-ok") : ($"Hedefe {B(d)} kaldı", d >= 1 ? "is-far" : "is-near");
     }
 
-    // Küçük gelişim çizgisi (0–9 ölçeği, varsa hedef kesikli çizgi)
-    Microsoft.AspNetCore.Html.IHtmlContent Spark(List<double> values)
-    {
-        const double W = 160, H = 44;
-        double X(int i) => values.Count == 1 ? W / 2 : 4 + i * (W - 8) / (values.Count - 1);
-        double Y(double b) => H - 4 - b / 9 * (H - 8);
-        string F(double v) => v.ToString("0.#", CultureInfo.InvariantCulture);
-        var sb = new System.Text.StringBuilder($"<svg class=\"pg-spark\" preserveAspectRatio=\"xMinYMid meet\" viewBox=\"0 0 {F(W)} {F(H)}\" aria-hidden=\"true\">");
-        if (Model.TargetBand is double t)
-            sb.Append($"<line class=\"pg-spark-target\" x1=\"0\" x2=\"{F(W)}\" y1=\"{F(Y(t))}\" y2=\"{F(Y(t))}\" />");
-        if (values.Count > 1)
-            sb.Append($"<polyline class=\"pg-spark-line\" points=\"{string.Join(" ", values.Select((v, i) => F(X(i)) + "," + F(Y(v))))}\" />");
-        if (values.Count > 0)
-            sb.Append($"<circle class=\"pg-spark-dot\" cx=\"{F(X(values.Count - 1))}\" cy=\"{F(Y(values[^1]))}\" r=\"3.5\" />");
-        sb.Append("</svg>");
-        return Html.Raw(sb.ToString());
-    }
+    // Son 5 testin grafiği: noktaların yeri yüzde olarak (0–9 ölçeği)
+    double PointX(int i, int count) => count == 1 ? 50 : 10 + i * 80.0 / (count - 1);
+    double PointY(double band) => 100 - band / 9 * 100;
 }
 
 <div class="container py-5 pg-page">
@@ -126,12 +112,36 @@
                                 <div><dt>Çözdüğün test</dt><dd>@s.Count</dd></div>
                             </dl>
                         </div>
-                        @Spark(s.History)
+                        <div class="pg-chart">
+                            <div class="pg-chart-plot">
+                                <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                                    @if (Model.TargetBand is double target)
+                                    {
+                                        <line class="pg-chart-target" x1="0" x2="100" y1="@Pct(PointY(target))" y2="@Pct(PointY(target))" />
+                                    }
+                                    <polyline class="pg-chart-line" points="@string.Join(" ", s.Points.Select((p, i) => Pct(PointX(i, s.Points.Count)) + "," + Pct(PointY(p.Band))))" />
+                                </svg>
+                                @for (var i = 0; i < s.Points.Count; i++)
+                                {
+                                    var p = s.Points[i];
+                                    <a asp-controller="@s.Skill.ToString()" asp-action="Result" asp-route-id="@p.AttemptId"
+                                       style="left:@Pct(PointX(i, s.Points.Count))%;top:@Pct(PointY(p.Band))%"
+                                       title="@s.Skill @p.TestName: @B(p.Band) (@p.SubmittedAt.ToLocalTime().ToString("d MMMM yyyy"))"><b>@B(p.Band)</b></a>
+                                }
+                            </div>
+                            <div class="pg-chart-tests" aria-hidden="true">
+                                @for (var i = 0; i < s.Points.Count; i++)
+                                {
+                                    var name = s.Points[i].TestName;
+                                    <span style="left:@Pct(PointX(i, s.Points.Count))%">@if (name.StartsWith("Test ")) {<i>Test </i>@name[5..]} else {@name}</span>
+                                }
+                            </div>
+                        </div>
                     }
                 </article>
             }
         </section>
-        <p class="pg-note pg-skills-note">Halka, son çözdüğün testin puanıdır. Altındaki çizgi son testlerindeki gidişatı gösterir@(Model.TargetBand != null ? "; kesikli çizgi hedefindir" : "").</p>
+        <p class="pg-note pg-skills-note">Halka, son çözdüğün testin puanıdır. Grafik son 5 testinin puanlarını gösterir, altında test numaraları yazar@(Model.TargetBand != null ? "; kesikli çizgi hedefindir" : "").</p>
 
         @if (Model.Mocks.Count > 0)
         {

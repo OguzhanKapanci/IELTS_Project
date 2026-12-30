@@ -105,7 +105,13 @@
                                     }
                                     <span class="rd-mark" aria-label="@(r.IsCorrect ? "Doğru" : "Yanlış")">@(r.IsCorrect ? "✓" : "✗")</span>
                                 </td>
-                                <td>@r.CorrectAnswer</td>
+                                <td>
+                                    @r.CorrectAnswer
+                                    @if (r.KeptPoint)
+                                    {
+                                        <span class="rd-muted rd-kept">Doğru cevap sonradan düzeltildi, puanın korundu.</span>
+                                    }
+                                </td>
                             </tr>
                         }
                     </tbody>
@@ -204,6 +210,7 @@
         }
         <a asp-action="Index" class="btn-line">Diğer testler</a>
     </div>
+    <p class="rd-report">Testte bir yanlış mı gördün? <a asp-controller="Feedback" asp-action="Index" asp-route-deneme="@Model.AttemptId">Hata bildir</a></p>
 </div>
 
 @section Styles {

@@ -704,7 +704,8 @@ a:hover {
     border-color: var(--clay);
 }
 
-.fb-text {
+.fb-text,
+.fb-select {
     box-sizing: border-box;
     display: block;
     width: 100%;
@@ -717,7 +718,8 @@ a:hover {
     resize: vertical;
 }
 
-.fb-text:focus {
+.fb-text:focus,
+.fb-select:focus {
     outline: none;
     border-color: var(--clay);
     box-shadow: 0 0 0 3px var(--focus-ring);

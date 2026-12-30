@@ -4,7 +4,7 @@
     --logo-paper: #fbf4e0;
     --logo-on: #bd8274;
     --logo-off: #dfbd9c;
-    --ring-track: #dcc7a8;
+    --ring-frame: #c9ab85;
 }
 
 [data-theme="dark"] {
@@ -12,7 +12,7 @@
     --logo-paper: #1e180d;
     --logo-on: #c98f80;
     --logo-off: #5e5245;
-    --ring-track: #4d473d;
+    --ring-frame: #756a58;
 }
 
 /* ---------- Logo (boyutu yazı boyutundan gelir) ---------- */
@@ -72,15 +72,21 @@
 
 .band-ring path {
     fill: none;
-    stroke-width: 10;
+}
+
+.band-ring-fill {
+    stroke-width: 9.4;
     stroke-linecap: round;
 }
 
-/* Boş kısım ince bir çizgi: dolan renk net ayrılsın */
-.band-ring .band-ring-track {
-    stroke: var(--ring-track);
-    stroke-width: 3;
+/* Kanalın ince çerçevesi (küçük halkada da 1 piksel görünsün) */
+.band-ring-frame {
+    stroke: var(--ring-frame);
+    stroke-width: 2;
 }
+
+.band-ring.is-md .band-ring-frame,
+.band-ring.is-lg .band-ring-frame { stroke-width: 1.5; }
 
 .band-ring > b {
     font-family: 'Fraunces', Georgia, serif;

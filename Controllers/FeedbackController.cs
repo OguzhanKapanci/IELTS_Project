@@ -21,13 +21,16 @@ namespace IELTS_Project.Controllers
             _users = users;
         }
 
-        // GET /GeriBildirim
+        // GET /GeriBildirim  (?deneme=12: sonuç sayfasındaki "Hata bildir")
         [HttpGet("GeriBildirim")]
-        public async Task<IActionResult> Index()
+        public async Task<IActionResult> Index(int? deneme = null)
         {
             var userId = _users.GetUserId(User)!;
             var vm = new FeedbackPageVm { Mine = await _feedback.MineAsync(userId) };
             await _feedback.MarkRepliesSeenAsync(userId);
+
+            vm.Test = await _feedback.ReportedTestAsync(userId, deneme);
+            if (vm.Test != null) vm.Input = new FeedbackInput { Kind = FeedbackKind.TestError, AttemptId = deneme };
             return View(vm);
         }
 
@@ -38,9 +41,13 @@ namespace IELTS_Project.Controllers
         {
             var userId = _users.GetUserId(User)!;
 
+            var test = await _feedback.ReportedTestAsync(userId, input.AttemptId);
+            if (FeedbackService.MessageText(input, test).Length > Feedback.MaxMessage)
+                ModelState.TryAddModelError("Input.Message", "Mesajın biraz uzun, kısaltıp tekrar gönder.");
+
             if (ModelState.IsValid)
             {
-                if (await _feedback.AddAsync(userId, input))
+                if (await _feedback.AddAsync(userId, input, test))
                 {
                     TempData["FeedbackSent"] = true;
                     return RedirectToAction(nameof(Index));
@@ -49,7 +56,7 @@ namespace IELTS_Project.Controllers
                     $"Bir günde en fazla {FeedbackService.DailyLimit} mesaj gönderebilirsin. Yarın tekrar yazabilirsin.");
             }
 
-            return View(new FeedbackPageVm { Input = input, Mine = await _feedback.MineAsync(userId) });
+            return View(new FeedbackPageVm { Input = input, Test = test, Mine = await _feedback.MineAsync(userId) });
         }
 
         // GET /GeriBildirim/Yonetim  (yönetici değilse sayfa yokmuş gibi davranır)

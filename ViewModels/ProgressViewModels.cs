@@ -57,7 +57,13 @@ namespace IELTS_Project.ViewModels
         public double? Latest { get; set; }
         public double? Best { get; set; }
         public int Count { get; set; }
-        public List<double> History { get; set; } = new();   // eskiden yeniye, en fazla son 10
+        public List<double> History { get; set; } = new();   // eskiden yeniye, en fazla son 10 (çalışma planı için)
+        public List<SkillPointVm> Points { get; set; } = new();   // karttaki grafik: eskiden yeniye son 5 test
+    }
+
+    public record SkillPointVm(double Band, string Title, DateTime SubmittedAt, int AttemptId)
+    {
+        public string TestName => Services.TestTitleOrder.ShortName(Title);
     }
 
     // Reading/Listening'de bir soru türündeki başarı

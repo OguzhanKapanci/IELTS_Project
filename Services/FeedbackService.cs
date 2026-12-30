@@ -17,7 +17,12 @@ namespace IELTS_Project.Services
             _db = db;
         }
 
-        public static string KindName(FeedbackKind kind) => kind == FeedbackKind.Question ? "Soru" : "Görüş";
+        public static string KindName(FeedbackKind kind) => kind switch
+        {
+            FeedbackKind.Question => "Soru",
+            FeedbackKind.TestError => "Test hatası",
+            _ => "Görüş"
+        };
 
         // ---------------- Kullanıcı ----------------
 
@@ -25,8 +30,28 @@ namespace IELTS_Project.Services
             => _db.Feedbacks.AsNoTracking().Where(f => f.UserId == userId)
                 .OrderByDescending(f => f.CreatedAt).Take(50).ToListAsync();
 
+        // "Hata bildir": deneme kullanıcının kendisininse hangi test olduğu
+        public async Task<ReportedTest?> ReportedTestAsync(string userId, int? attemptId)
+        {
+            if (attemptId == null) return null;
+            var a = await _db.TestAttempts.AsNoTracking()
+                .Where(x => x.Id == attemptId && x.UserId == userId && x.SubmittedAt != null)
+                .Select(x => new { x.ExamTest.Title, x.ExamTest.Skill, x.TotalQuestions })
+                .FirstOrDefaultAsync();
+            return a == null ? null : new ReportedTest(a.Title, a.Skill is ExamSkill.Listening or ExamSkill.Reading ? a.TotalQuestions : 0);
+        }
+
+        // Mesajın başına test ve soru yazılır ki yönetici hangi soru olduğunu hemen görsün
+        public static string MessageText(FeedbackInput input, ReportedTest? test)
+        {
+            var message = (input.Message ?? "").Trim();
+            if (test == null) return message;
+            var question = input.Question >= 1 && input.Question <= test.QuestionCount ? $" · Soru {input.Question}" : "";
+            return $"{test.Title}{question}\n{message}";
+        }
+
         // Son 24 saatte sınır dolduysa kaydetmez, false döner
-        public async Task<bool> AddAsync(string userId, FeedbackInput input)
+        public async Task<bool> AddAsync(string userId, FeedbackInput input, ReportedTest? test = null)
         {
             var since = DateTime.UtcNow.AddDays(-1);
             if (await _db.Feedbacks.CountAsync(f => f.UserId == userId && f.CreatedAt > since) >= DailyLimit) return false;
@@ -35,7 +60,7 @@ namespace IELTS_Project.Services
             {
                 UserId = userId,
                 Kind = input.Kind!.Value,
-                Message = input.Message.Trim()
+                Message = MessageText(input, test)
             });
             await _db.SaveChangesAsync();
             return true;
