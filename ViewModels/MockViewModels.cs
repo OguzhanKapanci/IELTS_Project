@@ -61,7 +61,9 @@ namespace IELTS_Project.ViewModels
     {
         public int Id { get; set; }
         public DateTime CompletedAt { get; set; }
-        public double? Overall { get; set; }
+        public List<MockSectionVm> Sections { get; set; } = new();
+        public double? Overall => MockResultVm.OverallOf(Sections);
+        public bool IsPending => Sections.Any(s => s.Status == GradingStatus.Pending);
     }
 
     // GET /Mock/Continue/5  -> bölüm arası sayfa
@@ -93,8 +95,10 @@ namespace IELTS_Project.ViewModels
         public bool AnyFailed => Sections.Any(s => s.Status == GradingStatus.Failed);
 
         // Genel band: dört bölümün ortalaması, IELTS kuralıyla en yakın yarım banda yuvarlanır
-        public double? Overall => Sections.Count == 4 && Sections.All(s => s.Band != null)
-            ? Services.BandScoring.RoundHalf(Sections.Average(s => s.Band!.Value))
+        public double? Overall => OverallOf(Sections);
+
+        public static double? OverallOf(List<MockSectionVm> sections) => sections.Count == 4 && sections.All(s => s.Band != null)
+            ? Services.BandScoring.RoundHalf(sections.Average(s => s.Band!.Value))
             : null;
     }
 
@@ -103,6 +107,9 @@ namespace IELTS_Project.ViewModels
         public ExamSkill Skill { get; set; }
         public int AttemptId { get; set; }
         public string TestTitle { get; set; } = string.Empty;
+
+        // "Academic Reading Test 4" -> "Test 4" (bölümün adı zaten yanında yazar)
+        public string TestName => Services.TestTitleOrder.ShortName(TestTitle);
         public double? Band { get; set; }
         public GradingStatus Status { get; set; }
         public string? Detail { get; set; }   // örn. "31 / 40 doğru"

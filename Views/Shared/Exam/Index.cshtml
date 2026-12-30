@@ -52,7 +52,7 @@
                     <div class="rd-item-stats">
                         @if (t.BestBand != null)
                         {
-                            <span class="rd-band">En iyi: <strong>@t.BestBand.Value.ToString("0.0", System.Globalization.CultureInfo.InvariantCulture)</strong></span>
+                            <span class="rd-band">En iyi @BandRing.Of(t.BestBand)</span>
                             <a asp-action="Result" asp-route-id="@t.LastAttemptId" class="rd-link">Son sonuç</a>
                         }
                         else if (signedIn)

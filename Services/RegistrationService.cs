@@ -179,7 +179,7 @@ namespace IELTS_Project.Services
             try
             {
                 var (html, text) = CodeEmail(fullName, code);
-                await _email.SendAsync(to, "IELTS Practice: kayıt kodun", html, text);
+                await _email.SendAsync(to, "BandSkor: kayıt kodun", html, text);
                 return true;
             }
             catch (Exception ex)
@@ -194,7 +194,7 @@ namespace IELTS_Project.Services
             var text = $"""
                 Merhaba {fullName},
 
-                IELTS Practice hesabını açmak için kodun: {code}
+                BandSkor hesabını açmak için kodun: {code}
 
                 Kod {CodeMinutes} dakika geçerlidir. Kodu kimseyle paylaşma.
                 Bu kaydı sen başlatmadıysan bu e-postayı görmezden gelebilirsin; hesap açılmaz.
@@ -202,7 +202,7 @@ namespace IELTS_Project.Services
 
             var html = $"""
                 <div style="font-family:Georgia,serif;max-width:520px;margin:0 auto;padding:24px;color:#1e180d;background:#fffcf8;border:1px solid #eadcc6;border-radius:10px">
-                  <p style="font-size:20px;margin:0 0 16px"><strong>IELTS</strong> <em style="color:#8f5a4c">Practice</em></p>
+                  <p style="font-size:20px;margin:0 0 16px"><strong>BandSk<span style="color:#bd8274">o</span>r</strong></p>
                   <p style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6">Merhaba {WebUtility.HtmlEncode(fullName)},</p>
                   <p style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6">Hesabını açmak için bu kodu sitedeki kutuya yaz:</p>
                   <p style="margin:24px 0;font-family:Arial,sans-serif;font-size:30px;font-weight:bold;letter-spacing:6px">{code}</p>

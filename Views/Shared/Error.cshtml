@@ -7,18 +7,20 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bir şeyler ters gitti · IELTS Practice</title>
+    <title>Bir şeyler ters gitti · BandSkor</title>
     <partial name="_AppIcons" />
     <script>
         try { if (localStorage.getItem('site-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) { }
     </script>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/brand.css" asp-append-version="true" />
 </head>
 <body>
     <main class="site-main">
         <div class="auth">
             <div class="auth-card">
+                <a class="brand auth-brand" href="/"><partial name="_Logo" /></a>
                 <p class="kicker">Hata</p>
                 <h1>Bir şeyler ters gitti</h1>
                 <p class="muted auth-lead">Sorun bizden kaynaklandı ve kaydedildi. Biraz sonra tekrar dene. Sınavdaysan geri dönüp sayfayı yenile; kaydedilen cevapların duruyor.</p>

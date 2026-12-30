@@ -35,7 +35,7 @@
         <dl class="rd-score">
             <div>
                 <dt>Speaking band</dt>
-                <dd class="rd-score-band">@B(Model.Band)</dd>
+                <dd class="rd-score-band">@BandRing.Of(Model.Band, "is-lg")</dd>
             </div>
         </dl>
     </header>
@@ -106,7 +106,7 @@
                     <article class="w-criterion">
                         <header>
                             <h3>@en <span class="muted" style="font-family: var(--font-body); font-size: .8125rem;">(@tr)</span></h3>
-                            <span class="w-criterion-band">@B(c.Band)</span>
+                            @BandRing.Of(c.Band)
                         </header>
                         <p>@c.Comment</p>
                     </article>
@@ -123,7 +123,7 @@
                         <article class="w-criterion sp-part">
                             <header>
                                 <h3>Part @n <span class="muted" style="font-family: var(--font-body); font-size: .8125rem;">(@partNames[n])</span></h3>
-                                <span class="w-criterion-band" title="Bu bölümdeki bütün soruların ortalaması (cevapsız soru 0)">@B(pf?.Band ?? 0)</span>
+                                <span class="w-criterion-band" title="Bu bölümdeki bütün soruların ortalaması (cevapsız soru 0)">@BandRing.Of(pf?.Band ?? 0)</span>
                             </header>
                             @if (pf == null)
                             {

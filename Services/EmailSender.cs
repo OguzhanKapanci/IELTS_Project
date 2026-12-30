@@ -40,7 +40,7 @@ namespace IELTS_Project.Services
             var host = _config["Email:Host"] ?? "smtp.gmail.com";
             var port = int.TryParse(_config["Email:Port"], out var p) ? p : 587;
             // Gmail, gönderen adresin giriş yapılan hesapla aynı olmasını ister
-            var from = new MailAddress(_config["Email:FromAddress"] ?? user, _config["Email:FromName"] ?? "IELTS Practice");
+            var from = new MailAddress(_config["Email:FromAddress"] ?? user, _config["Email:FromName"] ?? "BandSkor");
 
             using var message = new MailMessage { From = from, Subject = subject, Body = textBody, IsBodyHtml = false };
             message.To.Add(to);

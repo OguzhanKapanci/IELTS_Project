@@ -23,13 +23,13 @@
         <dl class="rd-score">
             <div>
                 <dt>Writing band</dt>
-                <dd class="rd-score-band">@B(Model.Band)</dd>
+                <dd class="rd-score-band">@BandRing.Of(Model.Band, "is-lg")</dd>
             </div>
             @foreach (var t in Model.Tasks)
             {
                 <div>
                     <dt>Task @t.Order</dt>
-                    <dd>@B(t.Band)</dd>
+                    <dd>@BandRing.Of(t.Band, "is-md")</dd>
                 </div>
             }
         </dl>
@@ -115,7 +115,7 @@
                         <article class="w-criterion">
                             <header>
                                 <h3>@name</h3>
-                                <span class="w-criterion-band">@B(c.Band)</span>
+                                @BandRing.Of(c.Band)
                             </header>
                             <p>@c.Comment</p>
                         </article>

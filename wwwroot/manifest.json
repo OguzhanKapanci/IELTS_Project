@@ -1,6 +1,6 @@
 {
-  "name": "IELTS Practice",
-  "short_name": "IELTS Practice",
+  "name": "BandSkor: IELTS'e hazırlık",
+  "short_name": "BandSkor",
   "description": "IELTS Academic Reading, Listening, Writing ve Speaking denemeleri",
   "lang": "tr",
   "start_url": "/",

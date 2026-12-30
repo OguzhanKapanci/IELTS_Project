@@ -1,0 +1,39 @@
+@model List<MockHistoryItemVm>
+@* Tam deneme sonuçları: hangi testler çözüldü ve kaç alındı (Tam deneme ve İlerlemem sayfaları) *@
+<ul class="mock-list">
+    @foreach (var h in Model)
+    {
+        <li>
+            <div class="mock-list-main">
+                @if (h.Overall != null || !h.IsPending)
+                {
+                    @BandRing.Of(h.Overall, "is-md")
+                }
+                else
+                {
+                    <span class="w-spinner" aria-hidden="true"></span>
+                }
+                <div>
+                    <h3>Genel band</h3>
+                    <p>@h.CompletedAt.ToLocalTime().ToString("d MMMM yyyy")</p>
+                    @if (h.Overall == null)
+                    {
+                        <p>@(h.IsPending ? "Değerlendirme sürüyor" : "Bir bölüm değerlendirilemedi")</p>
+                    }
+                    <a asp-controller="Mock" asp-action="Result" asp-route-id="@h.Id">Sonucu gör</a>
+                </div>
+            </div>
+            <ul class="mock-list-sections">
+                @foreach (var s in h.Sections)
+                {
+                    <li>
+                        <a asp-controller="@s.Skill.ToString()" asp-action="Result" asp-route-id="@s.AttemptId">
+                            @BandRing.Of(s.Band)
+                            <span><strong>@s.Skill</strong> @s.TestName</span>
+                        </a>
+                    </li>
+                }
+            </ul>
+        </li>
+    }
+</ul>

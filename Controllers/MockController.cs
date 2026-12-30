@@ -51,14 +51,13 @@ namespace IELTS_Project.Controllers
             }
             vm.BlockedReason = await _membership.MockBlockedReasonAsync(UserId);
 
-            foreach (var m in mocks.Where(m => m.CompletedAt != null))
+            foreach (var m in mocks.Where(m => m.CompletedAt != null).OrderByDescending(m => m.CompletedAt))
             {
-                var sections = await SectionsAsync(m);
                 vm.History.Add(new MockHistoryItemVm
                 {
                     Id = m.Id,
                     CompletedAt = m.CompletedAt!.Value,
-                    Overall = new MockResultVm { Sections = sections }.Overall
+                    Sections = await SectionsAsync(m)
                 });
             }
 

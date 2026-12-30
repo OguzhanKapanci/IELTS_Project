@@ -1,4 +1,4 @@
-# IELTS Practice
+# BandSkor
 
 A full IELTS Academic practice platform: all four sections of the exam in the real test format and timing, with AI examiners that grade Writing and run a live, spoken Speaking test.
 

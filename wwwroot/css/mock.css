@@ -122,11 +122,6 @@
     margin-bottom: 1rem;
 }
 
-.mk-history .rd-item h3 {
-    font-size: 1.25rem;
-    margin: 0 0 .25rem;
-}
-
 /* ---- Bölüm arası: ilerleme ---- */
 .mk-steps {
     list-style: none;
@@ -232,6 +227,14 @@
 .mk-section h2 {
     font-size: 1.5rem;
     margin: 0 0 .75rem;
+}
+
+.mk-section h2 span {
+    display: block;
+    font-family: var(--font-body);
+    font-size: .9375rem;
+    font-weight: 500;
+    color: var(--ink-soft);
 }
 
 .mk-section-band {

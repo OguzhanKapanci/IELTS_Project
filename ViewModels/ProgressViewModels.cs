@@ -18,6 +18,10 @@ namespace IELTS_Project.ViewModels
         public List<CriterionStatVm> SpeakingCriteria { get; set; } = new();
         public List<RecentAttemptVm> Recent { get; set; } = new();
 
+        // Son tam denemeler (en fazla 5); MockCount hepsinin sayısı
+        public List<MockHistoryItemVm> Mocks { get; set; } = new();
+        public int MockCount { get; set; }
+
         // Yapay zekâ çalışma planı
         public StudyPlanContent? Plan { get; set; }
         public DateTime? PlanCreatedAt { get; set; }
@@ -65,7 +69,11 @@ namespace IELTS_Project.ViewModels
     // Writing/Speaking'de bir kriterin son değerlendirmelerdeki ortalaması
     public record CriterionStatVm(string English, string Turkish, double Average, int Count);
 
-    public record RecentAttemptVm(ExamSkill Skill, string Title, DateTime SubmittedAt, double? Band, bool Pending, int AttemptId, bool InMock, string? Detail);
+    public record RecentAttemptVm(ExamSkill Skill, string Title, DateTime SubmittedAt, double? Band, bool Pending, int AttemptId, bool InMock, string? Detail)
+    {
+        // Telefonda test sütunu gizli; numara bölüm adının altında kısa yazılır
+        public string TestName => Services.TestTitleOrder.ShortName(Title);
+    }
 
     // ---- Yapay zekâ çalışma planı (JSON şemasıyla aynı yapı) ----
     public record StudyPlanContent(string Summary, List<StudyPriority> Priorities, List<StudyDay> Week, string Encouragement);

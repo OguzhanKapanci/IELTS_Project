@@ -1,5 +1,4 @@
 ﻿@model MockIndexVm
-@using System.Globalization
 @{
     ViewData["Title"] = "Tam deneme sınavı";
     var signedIn = User.Identity?.IsAuthenticated == true;
@@ -82,30 +81,7 @@
     {
         <section class="mk-history">
             <h2>Önceki denemelerin</h2>
-            <ul class="rd-list">
-                @foreach (var h in Model.History)
-                {
-                    <li class="rd-item">
-                        <div class="rd-item-main">
-                            <h3>Tam deneme</h3>
-                            <p class="rd-meta">@h.CompletedAt.ToLocalTime().ToString("d MMMM yyyy, HH:mm")</p>
-                        </div>
-                        <div class="rd-item-stats">
-                            @if (h.Overall != null)
-                            {
-                                <span class="rd-band">Genel band: <strong>@h.Overall.Value.ToString("0.0", CultureInfo.InvariantCulture)</strong></span>
-                            }
-                            else
-                            {
-                                <span class="rd-muted">Değerlendirme sürüyor</span>
-                            }
-                        </div>
-                        <div class="rd-item-action">
-                            <a asp-action="Result" asp-route-id="@h.Id" class="btn-line">Sonucu gör</a>
-                        </div>
-                    </li>
-                }
-            </ul>
+            <partial name="_MockHistory" model="Model.History" />
         </section>
     }
 </div>

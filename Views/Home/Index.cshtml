@@ -1,8 +1,8 @@
 ﻿@model ProgressVm?
-@using System.Globalization
 @{
     ViewData["Title"] = "Ana Sayfa";
-    string B(double? b) => b == null ? "–" : b.Value.ToString("0.0", CultureInfo.InvariantCulture);
+    ViewData["FullTitle"] = "BandSkor | IELTS'e hazırlık ve deneme sınavları";
+    ViewData["Description"] = "IELTS Listening, Reading, Writing ve Speaking denemelerini gerçek sınav süresiyle çöz, tahmini band puanını ve ayrıntılı analizini gör.";
 }
 
 <!-- Giriş -->
@@ -92,17 +92,17 @@
                 <dl class="dash-stats">
                     <div>
                         <dt>Hedef</dt>
-                        <dd>@B(Model.TargetBand)</dd>
+                        <dd>@BandRing.Of(Model.TargetBand, "is-md")</dd>
                     </div>
                     <div>
                         <dt>Tahmini genel</dt>
-                        <dd>@B(Model.EstimatedOverall)</dd>
+                        <dd>@BandRing.Of(Model.EstimatedOverall, "is-md")</dd>
                     </div>
                     @foreach (var s in Model.Skills)
                     {
                         <div>
                             <dt>@s.Skill</dt>
-                            <dd>@B(s.Latest)</dd>
+                            <dd>@BandRing.Of(s.Latest, "is-md")</dd>
                         </div>
                     }
                 </dl>
@@ -144,6 +144,20 @@
                     }
                 </div>
             </div>
+        </div>
+    </section>
+}
+
+@if (Model == null)
+{
+    <!-- Puan ölçeği: ziyaretçi, sitedeki halkaların ne anlattığını ilk burada görür -->
+    <section class="band-intro" aria-labelledby="bandTitle">
+        <div class="container">
+            <header class="section-head">
+                <h2 id="bandTitle">BandSkorun kaç?</h2>
+                <p class="muted">IELTS'te her bölüm 0 ile 9 arasında puanlanır. Bu sitede puanın yükseldikçe halkan dolar ve yeşilden kırmızıya döner.</p>
+            </header>
+            <partial name="_BandScale" />
         </div>
     </section>
 }

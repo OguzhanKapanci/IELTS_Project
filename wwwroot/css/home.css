@@ -749,3 +749,14 @@
     align-self: flex-start;
     padding: .65rem 1.35rem;
 }
+
+/* ---------- Puan ölçeği ---------- */
+.band-intro {
+    padding: 4.5rem 0 1rem;
+}
+
+@media (max-width: 640px) {
+    .band-intro {
+        padding: 3rem 0 0;
+    }
+}

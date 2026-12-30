@@ -1,0 +1,22 @@
+@* Puan ölçeği: 4-9 arası bandlar, her biri kendi doluluğu ve rengiyle *@
+@{
+    var levels = new (int Band, string Name, string Text)[]
+    {
+        (4, "Sınırlı", "Yalnızca bildiği konularda idare eder"),
+        (5, "Orta", "Genel anlamı yakalar, hatası çoktur"),
+        (6, "Yeterli", "Hataları olsa da derdini anlatır"),
+        (7, "İyi", "Rahat kullanır, ara sıra hata yapar"),
+        (8, "Çok iyi", "Nadiren hata yapar"),
+        (9, "Uzman", "Her konuda akıcı ve doğru")
+    };
+}
+<ol class="band-scale">
+    @foreach (var l in levels)
+    {
+        <li>
+            @BandRing.Of(l.Band, "is-md")
+            <strong>@l.Name</strong>
+            <span>@l.Text</span>
+        </li>
+    }
+</ol>

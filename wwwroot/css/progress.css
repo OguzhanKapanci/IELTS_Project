@@ -115,7 +115,7 @@
 
 .pg-chip.is-ok { background: color-mix(in srgb, var(--ok) 15%, transparent); color: var(--ok); }
 .pg-chip.is-near { background: color-mix(in srgb, var(--clay) 18%, transparent); color: var(--clay-deep); }
-.pg-chip.is-far { background: color-mix(in srgb, var(--bad) 12%, transparent); color: var(--bad); }
+.pg-chip.is-far { background: color-mix(in srgb, var(--sand) 40%, transparent); color: var(--ink-soft); }
 
 /* Dört bölüm kartı */
 .pg-skills {
@@ -154,8 +154,38 @@
     margin: .25rem 0 .375rem;
 }
 
-.pg-skill-band.is-empty {
+/* Son puanın halkası, yanında en iyi puan ve test sayısı */
+.pg-skill-score {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: .5rem 0 .75rem;
+}
+
+.pg-skill-score dl {
+    margin: 0;
+    display: grid;
+    gap: .375rem;
+}
+
+.pg-skill-score dt {
+    font-size: .8125rem;
+    line-height: 1.25;
     color: var(--ink-soft);
+}
+
+.pg-skill-score dd {
+    margin: 0;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.pg-skills-note {
+    margin: -2.75rem 0 3.5rem;
+}
+
+.pg-mocks {
+    margin-bottom: 3.5rem;
 }
 
 .pg-skill .rd-link {
@@ -443,9 +473,6 @@
     border-radius: 999px;
 }
 
-.pg-bar .is-low { background: var(--bad); }
-.pg-bar .is-mid { background: var(--clay); }
-.pg-bar .is-high { background: var(--ok); }
 
 .pg-tag {
     display: inline-block;
@@ -475,14 +502,50 @@
     .pg-summary dt { font-size: .75rem; }
     .pg-big { font-size: 2rem; }
     .pg-summary .pg-note { font-size: .75rem; }
+    .pg-summary .pg-chip { font-size: .6875rem; padding: .15rem .4rem; }
     .pg-skills { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .625rem; }
     .pg-skill { padding: .875rem .875rem .75rem; }
     .pg-skill header { flex-wrap: wrap; }
     .pg-skill h2 { font-size: 1.0625rem; }
     .pg-skill-band { font-size: 1.875rem; }
+    .pg-skill-score { gap: .625rem; }
+    .pg-skill-score dt { font-size: .75rem; }
     .pg-checklist { gap: .5rem; }
     .pg-plan { padding: 1.5rem 1.25rem; }
     .pg-week li { grid-template-columns: 1fr; gap: .25rem; }
+}
+
+/* Son denemeler: puan halkası ve doğru sayısı */
+.pg-recent .rd-table td {
+    vertical-align: middle;
+}
+
+.pg-recent-band {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .125rem .75rem;
+}
+
+.pg-recent-test {
+    display: none;
+}
+
+@media (max-width: 640px) {
+    .pg-recent .rd-table th,
+    .pg-recent .rd-table td {
+        padding-inline: 0 .5rem;
+    }
+
+    .pg-recent-test {
+        display: block;
+        font-size: .8125rem;
+        color: var(--ink-soft);
+    }
+
+    .pg-recent .muted {
+        font-size: .8125rem;
+    }
 }
 
 /* Test hakkı bitince üst paket önerisi */

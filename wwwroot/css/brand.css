@@ -1,0 +1,135 @@
+/* BandSkor logosu ve puan halkası: site, sınav ve hata sayfalarında ortak */
+:root {
+    --logo-ink: #1e180d;
+    --logo-paper: #fbf4e0;
+    --logo-on: #bd8274;
+    --logo-off: #dfbd9c;
+    --ring-track: #dcc7a8;
+}
+
+[data-theme="dark"] {
+    --logo-ink: #fbf4e0;
+    --logo-paper: #1e180d;
+    --logo-on: #c98f80;
+    --logo-off: #5e5245;
+    --ring-track: #4d473d;
+}
+
+/* ---------- Logo (boyutu yazı boyutundan gelir) ---------- */
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: .35em;
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -.02em;
+    white-space: nowrap;
+    color: var(--logo-ink);
+}
+
+.logo-icon {
+    width: 1.45em;
+    height: 1.45em;
+    flex: none;
+}
+
+.logo-o {
+    width: .56em;
+    height: .56em;
+    margin: 0 .04em;
+    vertical-align: -.035em;
+    overflow: visible;
+}
+
+.logo-tile { fill: var(--logo-ink); }
+.logo-b { stroke: var(--logo-paper); }
+.logo-on { stroke: var(--logo-on); }
+.logo-off { stroke: var(--logo-off); }
+
+/* ---------- Puan halkası ---------- */
+.band-ring {
+    --s: 3rem;
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    width: var(--s);
+    height: var(--s);
+}
+
+.band-ring.is-md { --s: 4.5rem; }
+.band-ring.is-lg { --s: 6rem; }
+
+.band-ring > svg,
+.band-ring > b {
+    grid-area: 1 / 1;
+}
+
+.band-ring > svg {
+    width: 100%;
+    height: 100%;
+}
+
+.band-ring path {
+    fill: none;
+    stroke-width: 10;
+    stroke-linecap: round;
+}
+
+/* Boş kısım ince bir çizgi: dolan renk net ayrılsın */
+.band-ring .band-ring-track {
+    stroke: var(--ring-track);
+    stroke-width: 3;
+}
+
+.band-ring > b {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: calc(var(--s) * .32);
+    font-weight: 600;
+    line-height: 1;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 640px) {
+    .band-ring.is-md { --s: 4rem; }
+    .band-ring.is-lg { --s: 5.25rem; }
+}
+
+/* ---------- Puan ölçeği (4-9) ---------- */
+.g-section .band-scale {
+    margin: 1.5rem 0 2rem;
+}
+
+.band-scale {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 1.5rem 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.band-scale li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.band-scale strong {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin: .5rem 0 .125rem;
+}
+
+.band-scale li > span:last-child {
+    font-size: .875rem;
+    line-height: 1.45;
+    color: var(--ink-soft);
+}
+
+@media (max-width: 991.98px) {
+    .band-scale { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

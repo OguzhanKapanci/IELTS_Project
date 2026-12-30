@@ -346,7 +346,7 @@ namespace IELTS_Project.Controllers
                 try
                 {
                     var (html, text) = ResetEmail(user.FullName, link);
-                    await email.SendAsync(user.Email!, "IELTS Practice: şifreni sıfırla", html, text, HttpContext.RequestAborted);
+                    await email.SendAsync(user.Email!, "BandSkor: şifreni sıfırla", html, text, HttpContext.RequestAborted);
                 }
                 catch (Exception ex)
                 {
@@ -410,7 +410,7 @@ namespace IELTS_Project.Controllers
             var text = $"""
                 {name},
 
-                IELTS Practice hesabın için şifre sıfırlama isteği aldık. Yeni şifreni belirlemek için bu bağlantıyı aç:
+                BandSkor hesabın için şifre sıfırlama isteği aldık. Yeni şifreni belirlemek için bu bağlantıyı aç:
                 {link}
 
                 Bağlantı 1 saat geçerlidir ve yalnızca bir kez kullanılabilir.
@@ -419,7 +419,7 @@ namespace IELTS_Project.Controllers
 
             var html = $"""
                 <div style="font-family:Georgia,serif;max-width:520px;margin:0 auto;padding:24px;color:#1e180d;background:#fffcf8;border:1px solid #eadcc6;border-radius:10px">
-                  <p style="font-size:20px;margin:0 0 16px"><strong>IELTS</strong> <em style="color:#8f5a4c">Practice</em></p>
+                  <p style="font-size:20px;margin:0 0 16px"><strong>BandSk<span style="color:#bd8274">o</span>r</strong></p>
                   <p style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6">{safeName},</p>
                   <p style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6">Hesabın için şifre sıfırlama isteği aldık. Yeni şifreni belirlemek için aşağıdaki düğmeye tıkla.</p>
                   <p style="margin:24px 0"><a href="{safeLink}" style="display:inline-block;background:#1e180d;color:#fffcf8;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;padding:12px 22px;border-radius:999px">Yeni şifre belirle</a></p>

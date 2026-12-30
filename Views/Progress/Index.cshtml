@@ -21,7 +21,7 @@
         double X(int i) => values.Count == 1 ? W / 2 : 4 + i * (W - 8) / (values.Count - 1);
         double Y(double b) => H - 4 - b / 9 * (H - 8);
         string F(double v) => v.ToString("0.#", CultureInfo.InvariantCulture);
-        var sb = new System.Text.StringBuilder($"<svg class=\"pg-spark\" viewBox=\"0 0 {F(W)} {F(H)}\" aria-hidden=\"true\">");
+        var sb = new System.Text.StringBuilder($"<svg class=\"pg-spark\" preserveAspectRatio=\"xMinYMid meet\" viewBox=\"0 0 {F(W)} {F(H)}\" aria-hidden=\"true\">");
         if (Model.TargetBand is double t)
             sb.Append($"<line class=\"pg-spark-target\" x1=\"0\" x2=\"{F(W)}\" y1=\"{F(Y(t))}\" y2=\"{F(Y(t))}\" />");
         if (values.Count > 1)
@@ -31,9 +31,6 @@
         sb.Append("</svg>");
         return Html.Raw(sb.ToString());
     }
-
-    string BarCls(int pct) => pct < 50 ? "is-low" : pct < 70 ? "is-mid" : "is-high";
-    string BandBarCls(double band) => Model.TargetBand is double t && band >= t ? "is-high" : band < 5.5 ? "is-low" : "is-mid";
 }
 
 <div class="container py-5 pg-page">
@@ -77,7 +74,7 @@
         <dl class="pg-summary">
             <div>
                 <dt>Tahmini genel band</dt>
-                <dd class="pg-big">@B(Model.EstimatedOverall)</dd>
+                <dd class="pg-big">@BandRing.Of(Model.EstimatedOverall, "is-lg")</dd>
                 @if (Model.EstimatedOverall == null)
                 {
                     <p class="pg-note">Dört bölümü de çözünce hesaplanır.</p>
@@ -89,7 +86,7 @@
             </div>
             <div>
                 <dt>Hedef</dt>
-                <dd class="pg-big">@B(Model.TargetBand)</dd>
+                <dd class="pg-big">@BandRing.Of(Model.TargetBand, "is-lg")</dd>
                 @if (Model.TargetBand == null)
                 {
                     <p class="pg-note">Yukarıdan hedef puanını seç.</p>
@@ -116,19 +113,42 @@
 
                     @if (s.Latest == null)
                     {
-                        <p class="pg-skill-band is-empty">–</p>
+                        <p class="pg-skill-band">@BandRing.Of(null, "is-md")</p>
                         <p class="pg-note">@(s.Count > 0 ? "Değerlendirme bekleniyor." : "Henüz çözülmedi.")</p>
                         <a asp-controller="@s.Skill.ToString()" asp-action="Index" class="rd-link">Teste başla &rarr;</a>
                     }
                     else
                     {
-                        <p class="pg-skill-band">@B(s.Latest)</p>
-                        <p class="pg-note">Son puan · En iyi @B(s.Best) · @s.Count test</p>
+                        <div class="pg-skill-score">
+                            @BandRing.Of(s.Latest, "is-md")
+                            <dl>
+                                <div><dt>En iyi puanın</dt><dd>@B(s.Best)</dd></div>
+                                <div><dt>Çözdüğün test</dt><dd>@s.Count</dd></div>
+                            </dl>
+                        </div>
                         @Spark(s.History)
                     }
                 </article>
             }
         </section>
+        <p class="pg-note pg-skills-note">Halka, son çözdüğün testin puanıdır. Altındaki çizgi son testlerindeki gidişatı gösterir@(Model.TargetBand != null ? "; kesikli çizgi hedefindir" : "").</p>
+
+        @if (Model.Mocks.Count > 0)
+        {
+            <!-- Tam denemeler -->
+            <section class="pg-mocks">
+                <header class="pg-section-head">
+                    <div>
+                        <h2>Tam denemelerin</h2>
+                    </div>
+                    @if (Model.MockCount > Model.Mocks.Count)
+                    {
+                        <a asp-controller="Mock" asp-action="Index" class="rd-link">Hepsini gör (@Model.MockCount) &rarr;</a>
+                    }
+                </header>
+                <partial name="_MockHistory" model="Model.Mocks" />
+            </section>
+        }
 
         <partial name="~/Views/Vocabulary/_VocabStrip.cshtml" model="Model" />
 
@@ -275,7 +295,7 @@
                                                     <span>@t.Name</span>
                                                     <span class="pg-bar-value">%@t.Percent <span class="muted">(@t.Correct/@t.Total)</span></span>
                                                 </div>
-                                                <div class="pg-bar"><span class="@BarCls(t.Percent)" style="width:@(t.Percent)%"></span></div>
+                                                <div class="pg-bar"><span style="width:@(t.Percent)%;background:@BandRing.Color(t.Percent * 9 / 100.0)"></span></div>
                                             </li>
                                         }
                                     </ul>
@@ -301,7 +321,7 @@
                                                 <span>@c.English <span class="muted">· @c.Turkish</span></span>
                                                 <span class="pg-bar-value">@B(c.Average)</span>
                                             </div>
-                                            <div class="pg-bar"><span class="@BandBarCls(c.Average)" style="width:@Pct(c.Average / 9 * 100)%"></span></div>
+                                            <div class="pg-bar"><span style="width:@Pct(c.Average / 9 * 100)%;background:@BandRing.Color(c.Average)"></span></div>
                                         </li>
                                     }
                                 </ul>
@@ -333,7 +353,7 @@
                     @foreach (var r in Model.Recent)
                     {
                         <tr>
-                            <td>@r.Skill</td>
+                            <td>@r.Skill <span class="pg-recent-test">@r.TestName</span></td>
                             <td>@r.Title @if (r.InMock) {<span class="pg-tag">Tam deneme</span>}</td>
                             <td>@r.SubmittedAt.ToLocalTime().ToString("d MMM yyyy")</td>
                             <td>
@@ -343,11 +363,13 @@
                                 }
                                 else
                                 {
-                                    <strong>@B(r.Band)</strong>
-                                    @if (r.Detail != null)
-                                    {
-                                        <span class="muted"> · @r.Detail</span>
-                                    }
+                                    <span class="pg-recent-band">
+                                        @BandRing.Of(r.Band)
+                                        @if (r.Detail != null)
+                                        {
+                                            <span class="muted">@r.Detail</span>
+                                        }
+                                    </span>
                                 }
                             </td>
                             <td><a asp-controller="@r.Skill.ToString()" asp-action="Result" asp-route-id="@r.AttemptId" class="rd-link">Sonuç</a></td>

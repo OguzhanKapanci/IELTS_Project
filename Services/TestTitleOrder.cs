@@ -14,6 +14,9 @@ namespace IELTS_Project.Services
             return m.Success ? int.Parse(m.Groups[1].Value) : int.MaxValue;
         }
 
+        // "Academic Reading Practice Test 4" -> "Test 4"
+        public static string ShortName(string title) => Number(title) is var n && n != int.MaxValue ? $"Test {n}" : title;
+
         public static List<T> ByTestNumber<T>(this IEnumerable<T> items, Func<T, string> title) =>
             items.OrderBy(x => Number(title(x))).ThenBy(title).ToList();
     }

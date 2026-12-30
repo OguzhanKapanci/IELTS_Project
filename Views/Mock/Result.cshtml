@@ -2,7 +2,6 @@
 @using System.Globalization
 @{
     ViewData["Title"] = "Tam deneme sonucu";
-    string B(double? b) => b == null ? "–" : b.Value.ToString("0.0", CultureInfo.InvariantCulture);
     var hours = (Model.CompletedAt - Model.StartedAt);
     var duration = hours.TotalHours >= 1 ? $"{(int)hours.TotalHours} sa {hours.Minutes} dk" : $"{(int)hours.TotalMinutes} dk";
 }
@@ -22,7 +21,7 @@
         <dl class="rd-score">
             <div>
                 <dt>Genel band</dt>
-                <dd class="rd-score-band">@B(Model.Overall)</dd>
+                <dd class="rd-score-band">@BandRing.Of(Model.Overall, "is-lg")</dd>
             </div>
         </dl>
     </header>
@@ -61,7 +60,7 @@
         {
             <li class="mk-section">
                 <p class="mk-section-num">Bölüm @MockSteps.StepOf(s.Skill)</p>
-                <h2>@s.Skill</h2>
+                <h2>@s.Skill <span>@s.TestName</span></h2>
 
                 @if (s.Status == GradingStatus.Pending)
                 {
@@ -73,7 +72,7 @@
                 }
                 else
                 {
-                    <p class="mk-section-band">@B(s.Band)</p>
+                    <p class="mk-section-band">@BandRing.Of(s.Band, "is-md")</p>
                 }
 
                 <p class="mk-section-detail">@s.Detail</p>

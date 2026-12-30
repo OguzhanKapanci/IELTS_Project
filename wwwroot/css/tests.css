@@ -125,10 +125,10 @@
     font-size: .9375rem;
 }
 
-.rd-band strong {
-    font-family: var(--font-display);
-    font-size: 1.25rem;
-    font-weight: 500;
+.rd-band {
+    display: inline-flex;
+    align-items: center;
+    gap: .625rem;
 }
 
 .rd-link,
@@ -184,6 +184,13 @@
     padding: 1rem 1.5rem;
     min-width: 8.5rem;
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.rd-score dd {
+    margin: auto 0;
 }
 
 .rd-score dt {
@@ -197,16 +204,11 @@
     font-family: var(--font-display);
     font-size: 2.75rem;
     font-weight: 500;
-    margin: 0;
     line-height: 1;
     font-variant-numeric: tabular-nums;
 }
 
-.rd-score .rd-score-band {
-    color: var(--clay-deep);
-}
-
-.rd-score dd span {
+.rd-score dd > span:not(.band-ring) {
     font-size: 1.25rem;
     color: var(--ink-soft);
 }
@@ -232,7 +234,7 @@
         font-size: 2rem;
     }
 
-    .rd-score dd span {
+    .rd-score dd > span:not(.band-ring) {
         font-size: 1rem;
     }
 }
@@ -582,7 +584,7 @@
 .w-criterion header {
     display: flex;
     justify-content: space-between;
-    align-items: baseline;
+    align-items: center;
     gap: 1rem;
     margin-bottom: .5rem;
 }
@@ -593,10 +595,7 @@
 }
 
 .w-criterion-band {
-    font-family: var(--font-display);
-    font-size: 1.625rem;
-    color: var(--clay-deep);
-    font-variant-numeric: tabular-nums;
+    display: inline-flex;
 }
 
 .w-criterion p {
@@ -862,4 +861,86 @@
     display: flex;
     flex-wrap: wrap;
     gap: .75rem;
+}
+
+/* ---- Tam deneme sonuçları: genel band ve dört testin puanı ---- */
+.mock-list,
+.mock-list-sections {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.mock-list {
+    border-top: 1px solid var(--ink);
+}
+
+.mock-list > li {
+    display: grid;
+    grid-template-columns: 15rem minmax(0, 1fr);
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.mock-list-main {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.mock-list-main h3 {
+    font-size: 1.125rem;
+    margin: 0;
+}
+
+.mock-list-main p {
+    margin: 0;
+    font-size: .875rem;
+    color: var(--ink-soft);
+}
+
+.mock-list-main a {
+    font-size: .875rem;
+    color: var(--clay-deep);
+}
+
+.mock-list-sections {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: .75rem;
+}
+
+.mock-list-sections a {
+    display: flex;
+    align-items: center;
+    gap: .625rem;
+    color: var(--ink-soft);
+    font-size: .875rem;
+    line-height: 1.35;
+    text-decoration: none;
+}
+
+.mock-list-sections strong {
+    display: block;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.mock-list-sections a:hover strong {
+    text-decoration: underline;
+}
+
+@media (max-width: 991.98px) {
+    .mock-list > li {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .mock-list-sections {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }

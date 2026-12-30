@@ -126,14 +126,10 @@ button {
 }
 
 .exam-brand {
+    display: flex;
     font-family: var(--ex-display);
     font-size: 1.25rem;
     font-weight: 600;
-}
-
-.exam-brand em {
-    font-weight: 400;
-    color: var(--ex-accent-text);
 }
 
 .exam-test {

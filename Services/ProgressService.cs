@@ -214,6 +214,38 @@ namespace IELTS_Project.Services
             vm.VocabRecent = await _db.VocabularyEntries.Where(v => v.UserId == userId)
                 .OrderByDescending(v => v.CreatedAt).Take(6).Select(v => v.Term).ToListAsync();
 
+            // ---- Tam denemeler: her bölümün son gönderilen testi ve puanı ----
+            var mocks = await _db.MockExams.AsNoTracking()
+                .Where(m => m.UserId == userId && m.CompletedAt != null)
+                .OrderByDescending(m => m.CompletedAt)
+                .Select(m => new { m.Id, m.CompletedAt })
+                .ToListAsync();
+            vm.MockCount = mocks.Count;
+            vm.Mocks = mocks.Take(5).Select(m => new MockHistoryItemVm
+            {
+                Id = m.Id,
+                CompletedAt = m.CompletedAt!.Value,
+                Sections = MockSteps.Order
+                    .Select(skill => attempts.LastOrDefault(a => a.MockExamId == m.Id && a.Skill == skill))
+                    .Where(a => a != null)
+                    .Select(a =>
+                    {
+                        var pending = a!.Skill == ExamSkill.Writing ? a.WritingPending : a.Skill == ExamSkill.Speaking && a.SpeakingPending;
+                        var band = a.Skill is ExamSkill.Listening or ExamSkill.Reading
+                            ? BandScoring.ToBand(a.Skill, a.Score ?? 0, a.TotalQuestions)
+                            : pending ? null : a.Band;
+                        return new MockSectionVm
+                        {
+                            Skill = a.Skill,
+                            AttemptId = a.Id,
+                            TestTitle = a.Title,
+                            Band = band,
+                            Status = pending ? GradingStatus.Pending : band == null ? GradingStatus.Failed : GradingStatus.Graded
+                        };
+                    })
+                    .ToList()
+            }).ToList();
+
             // ---- Son denemeler ----
             vm.Recent = attempts
                 .OrderByDescending(a => a.SubmittedAt)
