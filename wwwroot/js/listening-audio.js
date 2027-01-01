@@ -52,8 +52,9 @@
     }
 
     // ---------- Ses seviyesi ----------
-    const savedVolume = Number(localStorage.getItem('listening-volume'));
-    if (!Number.isNaN(savedVolume) && localStorage.getItem('listening-volume') !== null) volume.value = String(savedVolume);
+    let savedVolume = null;
+    try { savedVolume = localStorage.getItem('listening-volume'); } catch { /* depolama kapalı */ }
+    if (savedVolume !== null && !Number.isNaN(Number(savedVolume))) volume.value = savedVolume;
 
     function applyVolume() {
         for (const a of audios) a.volume = Number(volume.value);

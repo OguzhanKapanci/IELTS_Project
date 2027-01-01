@@ -15,6 +15,8 @@ window.ExamSync = function (form, options) {
 
     let lastAck = performance.now();   // sunucunun en son süre bildirimini aldığı an
     let dirty = false;                 // sunucuya gönderilmemiş değişiklik var mı
+    let latest = null;                 // en güncel taslak (JSON); sunucuya hep bu gönderilir
+    let storedHere = true;             // son taslak bu tarayıcıya da yazılabildi mi (depolama dolu ya da kapalı olabilir)
     let inFlight = false;
     let stopped = false;
     let editTimer = 0;
@@ -26,8 +28,11 @@ window.ExamSync = function (form, options) {
     banner.hidden = true;
     document.body.appendChild(banner);
 
-    function setOffline(message) {
-        banner.textContent = message || 'Bağlantı yok. Cevapların bu cihazda saklanıyor; bağlantı gelince kaydedilecek.';
+    // cause: ne oldu, next: ne olacak / ne yapmalı.
+    // Tarayıcıya yazılamadıysa cevaplar yalnızca açık sayfadadır: "saklanıyor" denmez, sayfanın kapatılmaması istenir.
+    function setOffline(cause = 'Bağlantı yok.', next = 'bağlantı gelince kaydedilecek.') {
+        const where = storedHere ? 'Cevapların bu cihazda saklanıyor; ' : 'Cevapların yalnızca bu sayfada duruyor, sayfayı kapatma ve yenileme; ';
+        banner.textContent = cause + ' ' + where + next;
         banner.hidden = false;
     }
 
@@ -41,9 +46,13 @@ window.ExamSync = function (form, options) {
         try { return JSON.parse(json); } catch { return null; }
     }
 
+    function readLocal() {
+        try { return parse(localStorage.getItem(storageKey)); } catch { return null; } // depolama kapalı
+    }
+
     // Tarayıcıdaki ve sunucudaki taslaktan daha yeni olanı
     function load() {
-        const local = parse(localStorage.getItem(storageKey));
+        const local = readLocal();
         const server = parse(form.dataset.draft);
         if (!server) return local;
         if (!local) return server;
@@ -54,7 +63,13 @@ window.ExamSync = function (form, options) {
     function save() {
         const draft = options.getDraft();
         draft.savedAt = Date.now();
-        try { localStorage.setItem(storageKey, JSON.stringify(draft)); } catch { /* depolama dolu/kapalı */ }
+        latest = JSON.stringify(draft);
+        try {
+            localStorage.setItem(storageKey, latest);
+            storedHere = true;
+        } catch {
+            storedHere = false; // depolama dolu/kapalı: tarayıcıda eski taslak kalmış olabilir, sunucuya yine de güncel olan gider
+        }
         dirty = true;
         clearTimeout(editTimer);
         editTimer = setTimeout(push, PUSH_AFTER_EDIT_MS);
@@ -70,7 +85,7 @@ window.ExamSync = function (form, options) {
         if (tokenInput) body.append('__RequestVerificationToken', tokenInput.value);
         body.append('elapsed', String(elapsed));
         const sendDraft = dirty;
-        if (sendDraft) body.append('draft', localStorage.getItem(storageKey) || JSON.stringify(options.getDraft()));
+        if (sendDraft) body.append('draft', latest);
         return { body, elapsed, sendDraft };
     }
 
@@ -90,7 +105,7 @@ window.ExamSync = function (form, options) {
                 stopped = true; // deneme başka bir sekmede gönderilmiş ya da bırakılmış
             } else {
                 if (sendDraft) dirty = true;
-                if (!isJson && res.ok) setOffline('Oturumun kapanmış olabilir. Cevapların bu cihazda saklanıyor; tekrar giriş yapıp teste dönebilirsin.');
+                if (!isJson && res.ok) setOffline('Oturumun kapanmış olabilir.', storedHere ? 'tekrar giriş yapıp teste dönebilirsin.' : 'başka bir sekmede tekrar giriş yap.');
             }
         } catch {
             if (sendDraft) dirty = true;
@@ -127,7 +142,7 @@ window.ExamSync = function (form, options) {
     function beforeSubmit(e) {
         if (!navigator.onLine) {
             e.preventDefault();
-            setOffline('Bağlantı yok, cevapların gönderilemedi. Cevapların saklanıyor; bağlantı gelince tekrar "Gönder"e bas.');
+            setOffline('Bağlantı yok, cevapların gönderilemedi.', 'bağlantı gelince tekrar "Gönder"e bas.');
             return false;
         }
         stopped = true;
@@ -146,7 +161,7 @@ window.ExamSync = function (form, options) {
             go();
             return;
         }
-        setOffline('Süre doldu. Bağlantı yok; cevapların saklanıyor ve bağlantı gelince otomatik gönderilecek.');
+        setOffline('Süre doldu, bağlantı yok.', 'bağlantı gelince otomatik gönderilecek.');
         window.addEventListener('online', go, { once: true });
     }
 

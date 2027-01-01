@@ -10,6 +10,13 @@
     const sections = Array.from(form.querySelectorAll('.exam-part'));
     const navParts = Array.from(form.querySelectorAll('.nav-part'));
     let submitting = false;
+    let saveTimer = 0;
+
+    // Son yazılanlar kaydı beklerken sayfa kapanırsa önce kaydedilir.
+    // ExamSync'ten önce eklenir: onun kapanıştaki gönderimi bu kaydı da içersin.
+    window.addEventListener('pagehide', () => {
+        if (saveTimer) save();
+    });
 
     const sync = window.ExamSync(form, {
         storageKey: 'writing-' + form.dataset.attempt,
@@ -53,6 +60,8 @@
 
     // ---------- Otomatik kayıt ----------
     function save() {
+        clearTimeout(saveTimer);
+        saveTimer = 0;
         sync.save();
     }
 
@@ -65,7 +74,6 @@
         }
     }
 
-    let saveTimer = 0;
     for (const e of editors) {
         e.addEventListener('input', () => {
             refresh(e);

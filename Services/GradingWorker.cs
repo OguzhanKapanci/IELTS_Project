@@ -37,6 +37,7 @@ namespace IELTS_Project.Services
         private const int MaxTries = 3;
         private const int MaxRateLimitTries = 8;  // OpenAI "çok sık istek" derse daha uzun süre beklenir
         private static readonly TimeSpan BudgetRetryDelay = TimeSpan.FromMinutes(10);
+        private static readonly TimeSpan FinishRetryDelay = TimeSpan.FromMinutes(1);
         private static readonly TimeSpan DuplicateRetryDelay = TimeSpan.FromSeconds(5);
         public const int MinWritingWords = 20;   // bundan kısa yazılar için API'ye para harcama
         public const int MinSpeakingWords = 30;  // aday neredeyse hiç konuşmadıysa da
@@ -78,11 +79,17 @@ namespace IELTS_Project.Services
                 var writing = await db.WritingSubmissions.Where(w => w.Status == GradingStatus.Pending).Select(w => w.Id).ToListAsync(stoppingToken);
                 var speaking = await db.SpeakingSubmissions.Where(s => s.Status == GradingStatus.Pending).Select(s => s.Id).ToListAsync(stoppingToken);
                 var overall = await db.TestAttempts
-                    .Where(a => a.WritingOverallStatus == GradingStatus.Pending && a.WritingSubmissions.All(w => w.Status == GradingStatus.Graded))
+                    .Where(a => a.WritingOverallStatus == GradingStatus.Pending && a.Band != null && a.WritingSubmissions.All(w => w.Status == GradingStatus.Graded))
                     .Select(a => a.Id).ToListAsync(stoppingToken);
                 writing.ForEach(id => _queue.Enqueue(GradingJob.Writing(id)));
                 speaking.ForEach(id => _queue.Enqueue(GradingJob.Speaking(id)));
                 overall.ForEach(id => _queue.Enqueue(GradingJob.WritingOverall(id)));
+
+                // İki görev puanlandıktan hemen sonra, genel band yazılamadan kapanmış olabilir: band şimdi hesaplanır
+                var withoutBand = await db.TestAttempts
+                    .Where(a => a.Band == null && a.WritingSubmissions.Any() && a.WritingSubmissions.All(w => w.Status == GradingStatus.Graded))
+                    .Select(a => a.Id).ToListAsync(stoppingToken);
+                foreach (var id in withoutBand) await FinishWritingAsync(db, id, stoppingToken);
             }
             catch (Exception ex) when (!stoppingToken.IsCancellationRequested)
             {
@@ -177,8 +184,25 @@ namespace IELTS_Project.Services
             var grader = scope.ServiceProvider.GetRequiredService<WritingGrader>();
 
             var sub = await db.WritingSubmissions.Include(w => w.ExamPassage).FirstOrDefaultAsync(w => w.Id == submissionId, ct);
-            if (sub == null || sub.Status != GradingStatus.Pending) return;
+            if (sub == null || sub.Status == GradingStatus.Failed) return;
 
+            // Görev zaten puanlanmışsa yapay zekâya yeniden gidilmez, yalnızca eksik kalan genel band tamamlanır
+            if (sub.Status == GradingStatus.Pending) await GradeTaskAsync(db, grader, sub, ct);
+
+            await _finishLock.WaitAsync(ct);
+            try { await FinishWritingAsync(db, sub.TestAttemptId, ct); }
+            catch (Exception ex) when (!ct.IsCancellationRequested)
+            {
+                // Puan kayıtlı ama genel band yazılamadı (ör. veritabanı bağlantısı koptu): biraz sonra yeniden denenir
+                _logger.LogWarning(ex, "Writing {Id}: genel band hesaplanamadı, yeniden denenecek", submissionId);
+                _ = RequeueLaterAsync(GradingJob.Writing(submissionId), FinishRetryDelay, ct);
+            }
+            finally { _finishLock.Release(); }
+        }
+
+        // Tek bir görevi puanlar ve kaydeder
+        private async Task GradeTaskAsync(AppDbContext db, WritingGrader grader, WritingSubmission sub, CancellationToken ct)
+        {
             var def = JsonSerializer.Deserialize<WritingTaskDef>(sub.ExamPassage.ContentJson, JsonOptions)!;
 
             if (sub.WordCount < MinWritingWords)
@@ -200,10 +224,6 @@ namespace IELTS_Project.Services
             }
 
             await db.SaveChangesAsync(ct);
-
-            await _finishLock.WaitAsync(ct);
-            try { await FinishWritingAsync(db, sub.TestAttemptId, ct); }
-            finally { _finishLock.Release(); }
         }
 
         // İki görev de değerlendirildiyse denemenin genel bandını hesapla (Task 2 iki kat) ve ortak değerlendirmeyi sıraya al.
@@ -220,9 +240,10 @@ namespace IELTS_Project.Services
                 var t1 = attempt.WritingSubmissions.FirstOrDefault(s => s.ExamPassage.Order == 1)?.Band ?? 0;
                 var t2 = attempt.WritingSubmissions.FirstOrDefault(s => s.ExamPassage.Order == 2)?.Band ?? 0;
                 attempt.Band = BandScoring.WritingOverall(t1, t2);
-                attempt.WritingOverallStatus = GradingStatus.Pending;
+                var needsOverall = attempt.WritingOverallStatus != GradingStatus.Graded; // hazırsa yeniden yazdırılmaz
+                if (needsOverall) attempt.WritingOverallStatus = GradingStatus.Pending;
                 await db.SaveChangesAsync(ct);
-                _queue.Enqueue(GradingJob.WritingOverall(attempt.Id));
+                if (needsOverall) _queue.Enqueue(GradingJob.WritingOverall(attempt.Id));
             }
         }
 
