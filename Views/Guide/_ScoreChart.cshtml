@@ -1,0 +1,39 @@
+@using IELTS_Project.Services
+@using System.Globalization
+@{
+    // Test sonuçlarıyla aynı dönüşümü kullan. Her bandın alt ve üst sınırını birlikte göster.
+    var marks = Enumerable.Range(0, 41).Reverse().ToArray();
+    var listening = marks.ToLookup(n => BandScoring.ToBand(ExamSkill.Listening, n, 40));
+    var reading = marks.ToLookup(n => BandScoring.ToBand(ExamSkill.Reading, n, 40));
+    var bands = listening.Select(g => g.Key).Union(reading.Select(g => g.Key)).OrderDescending();
+    string RangeText(int[] values) => values.Length switch
+    {
+        0 => "—",
+        1 => values[0].ToString(),
+        _ => $"{values[^1]}–{values[0]}"
+    };
+}
+<figure class="g-conversion" id="dogru-sayisi">
+    <figcaption>
+        <h3>Kaç doğru, kaç band?</h3>
+        <p>Her iki bölümde de 40 soru var. Her doğru cevap 1 puan kazandırır. Yanlışlar doğruları götürmez.</p>
+    </figcaption>
+    <table aria-label="BandSkor denemelerinde 40 soruda doğru sayısı ve band karşılığı">
+        <thead>
+            <tr><th scope="col">Listening</th><th scope="col">Band</th><th scope="col">Academic Reading</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var band in bands)
+            {
+                var l = listening[band].ToArray();
+                var r = reading[band].ToArray();
+                <tr>
+                    <td><span>@RangeText(l)</span><i aria-hidden="true" style="--count:@l.LastOrDefault()"></i></td>
+                    <th scope="row">@band.ToString("0.0", CultureInfo.InvariantCulture)</th>
+                    <td><i aria-hidden="true" style="--count:@r.LastOrDefault()"></i><span>@RangeText(r)</span></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <p class="g-small">Çubuklar, BandSkor denemelerinde her band için gereken en az doğru sayısını gösterir.</p>
+</figure>

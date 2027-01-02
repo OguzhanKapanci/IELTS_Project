@@ -581,3 +581,163 @@ Work-life Balance|peace of mind|isim|C1|iç huzuru|Having a stable routine gives
 Work-life Balance|long working hours|isim|B2|uzun çalışma saatleri|Long working hours leave little time for family.|Uzun çalışma saatleri aileye çok az zaman bırakıyor.
 Work-life Balance|under pressure|kalıp|B2|baskı altında|Some people work better under pressure.|Bazı insanlar baskı altında daha iyi çalışır.
 Work-life Balance|juggle|fiil|C1|(birden çok işi) aynı anda idare etmek|Many students juggle part-time jobs and their studies.|Birçok öğrenci yarı zamanlı işleri ve derslerini aynı anda idare ediyor.
+Money & Personal Finance|budget|isim|B1|bütçe|My food budget is higher in winter.|Kışın yemek bütçem daha yüksek.
+Money & Personal Finance|save up for|kalıp|B1|bir şey için para biriktirmek|I'm saving up for a new bike.|Yeni bir bisiklet için para biriktiriyorum.
+Money & Personal Finance|bank balance|isim|B1|hesap bakiyesi|I check my bank balance before a big purchase.|Büyük bir alışverişten önce hesap bakiyemi kontrol ederim.
+Money & Personal Finance|split the bill|kalıp|B1|hesabı paylaşmak|We usually split the bill after dinner.|Akşam yemeğinden sonra hesabı genellikle paylaşırız.
+Money & Personal Finance|pay in cash|kalıp|B1|nakit ödemek|I still pay in cash at the market.|Pazarda hâlâ nakit ödüyorum.
+Money & Personal Finance|monthly income|isim|B2|aylık gelir|Rent takes up half my monthly income.|Aylık gelirimin yarısı kiraya gidiyor.
+Money & Personal Finance|living expenses|isim|B2|geçim giderleri|I share a flat to keep my living expenses down.|Geçim giderlerimi düşük tutmak için evimi paylaşıyorum.
+Money & Personal Finance|set money aside|kalıp|B2|kenara para koymak|I set money aside for repairs every month.|Her ay tamirat için kenara para koyarım.
+Money & Personal Finance|stick to a budget|kalıp|B2|bütçeye bağlı kalmak|Cooking at home helps me stick to a budget.|Evde yemek yapmak bütçeme bağlı kalmama yardımcı oluyor.
+Money & Personal Finance|pay off a loan|kalıp|B2|kredi borcunu kapatmak|It took me two years to pay off a loan.|Kredi borcumu kapatmam iki yıl sürdü.
+Money & Personal Finance|interest rate|isim|B2|faiz oranı|I compared interest rates at three banks.|Üç bankanın faiz oranlarını karşılaştırdım.
+Money & Personal Finance|in instalments|kalıp|B2|taksitle|I paid for my laptop in instalments.|Dizüstü bilgisayarımı taksitle aldım.
+Money & Personal Finance|emergency fund|isim|B2|acil durum birikimi|Our emergency fund covered the car repairs.|Arabanın tamir masrafını acil durum birikimimiz karşıladı.
+Money & Personal Finance|make ends meet|deyim|B2|geçimini sağlamak|It was hard to make ends meet as a student.|Öğrenciyken geçinmek zordu.
+Money & Personal Finance|cut back on|kalıp|B2|kısmak, azaltmak|I've cut back on takeaway meals.|Dışarıdan yemek siparişini azalttım.
+Money & Personal Finance|financially independent|kalıp|C1|maddi açıdan bağımsız|I became financially independent at twenty-four.|Yirmi dört yaşında maddi bağımsızlığımı kazandım.
+Money & Personal Finance|disposable income|isim|C1|vergi sonrası kullanılabilir gelir|Higher taxes reduced our disposable income.|Vergilerin artması kullanılabilir gelirimizi azalttı.
+Money & Personal Finance|live within your means|deyim|C1|gelirine göre yaşamak|My parents taught me to live within my means.|Ailem bana gelirime göre yaşamayı öğretti.
+Money & Personal Finance|frugal|sıfat|C1|tutumlu|I'm quite frugal when it comes to clothes.|Giyim konusunda oldukça tutumluyum.
+Money & Personal Finance|financial literacy|isim|C1|finansal okuryazarlık|I wish we'd studied financial literacy at school.|Keşke okulda finansal okuryazarlık dersi alsaydık.
+Science & Innovation|experiment|isim|B1|deney|Our first experiment involved growing beans.|İlk deneyimizde fasulye yetiştirdik.
+Science & Innovation|invention|isim|B1|icat|I think the fridge is an underrated invention.|Bence buzdolabı değeri yeterince bilinmeyen bir icat.
+Science & Innovation|discovery|isim|B1|keşif|That discovery changed how we see the ocean.|O keşif okyanusa bakışımızı değiştirdi.
+Science & Innovation|laboratory|isim|B1|laboratuvar|Our school had a tiny science laboratory.|Okulumuzun küçücük bir fen laboratuvarı vardı.
+Science & Innovation|carry out research|kalıp|B2|araştırma yürütmek|My sister carries out research on sleep.|Ablam uyku üzerine araştırma yürütüyor.
+Science & Innovation|scientific evidence|isim|B2|bilimsel kanıt|I'd like to see more scientific evidence for that claim.|O iddiayı destekleyen daha fazla bilimsel kanıt görmek isterim.
+Science & Innovation|test a theory|kalıp|B2|bir kuramı sınamak|We built a model to test our theory.|Kuramımızı sınamak için bir model yaptık.
+Science & Innovation|collect data|kalıp|B2|veri toplamak|We collected data on local air quality.|Bölgemizdeki hava kalitesiyle ilgili veri topladık.
+Science & Innovation|findings|isim|B2|bulgular|The team shared its findings online.|Ekip bulgularını internette paylaştı.
+Science & Innovation|breakthrough|isim|B2|çığır açan gelişme|Cheap energy storage would be a major breakthrough.|Ucuz enerji depolama büyük bir atılım olurdu.
+Science & Innovation|rule out|fiil|B2|bir ihtimali elemek|We repeated the test to rule out human error.|İnsan hatası ihtimalini elemek için testi tekrarladık.
+Science & Innovation|prototype|isim|C1|ilk örnek, prototip|Our first prototype was made of cardboard.|İlk prototipimiz kartondandı.
+Science & Innovation|practical application|isim|B2|pratik kullanım alanı|Water purification is one practical application of this research.|Suyun arıtılması bu araştırmanın pratik kullanım alanlarından biri.
+Science & Innovation|research funding|isim|C1|araştırma finansmanı|Small labs often struggle to secure research funding.|Küçük laboratuvarlar araştırma için kaynak bulmakta sıkça zorlanıyor.
+Science & Innovation|hypothesis|isim|C1|hipotez, sınanabilir varsayım|The results didn't support our original hypothesis.|Sonuçlar ilk hipotezimizi desteklemedi.
+Science & Innovation|peer review|isim|C1|akran değerlendirmesi, bilimsel hakemlik|The paper is still under peer review.|Makale hâlâ hakem değerlendirmesinde.
+Science & Innovation|replicate|fiil|C1|aynı sonucu yeniden elde etmek|Another team managed to replicate the results.|Başka bir ekip aynı sonuçları elde etmeyi başardı.
+Science & Innovation|pave the way for|deyim|C1|önünü açmak|This discovery could pave the way for cleaner fuels.|Bu keşif daha temiz yakıtların önünü açabilir.
+Science & Innovation|ethical concerns|isim|C1|etik kaygılar|Animal testing raises ethical concerns for me.|Hayvan deneyleri bende etik kaygılar uyandırıyor.
+Science & Innovation|commercially viable|kalıp|C1|ticari açıdan uygulanabilir|The idea works, but is it commercially viable?|Fikir işe yarıyor ama ticari açıdan uygulanabilir mi?
+Traditions & Culture|custom|isim|B1|âdet|It's a local custom to offer guests tea.|Misafirlere çay ikram etmek yerel bir âdet.
+Traditions & Culture|celebrate|fiil|B1|kutlamak|We celebrate the start of spring outdoors.|Baharın gelişini açık havada kutlarız.
+Traditions & Culture|traditional dress|isim|B1|geleneksel kıyafet|The dancers wore traditional dress.|Dansçılar geleneksel kıyafetler giymişti.
+Traditions & Culture|folk dance|isim|B1|halk oyunu|I learnt a folk dance at school.|Okulda bir halk oyunu öğrendim.
+Traditions & Culture|festive meal|isim|B2|kutlama yemeği|We prepare a festive meal together every spring.|Her bahar birlikte bir kutlama yemeği hazırlarız.
+Traditions & Culture|pass down|fiil|B2|kuşaktan kuşağa aktarmak|My grandmother passed down her recipes to us.|Büyükannem tariflerini bize aktardı.
+Traditions & Culture|keep a tradition alive|kalıp|B2|bir geleneği yaşatmak|We still make our own bread to keep the tradition alive.|Geleneği yaşatmak için hâlâ kendi ekmeğimizi yapıyoruz.
+Traditions & Culture|traditional craftsmanship|isim|C1|geleneksel zanaatkârlık|These rugs are fine examples of traditional craftsmanship.|Bu halılar geleneksel zanaatkârlığın güzel örnekleri.
+Traditions & Culture|sense of belonging|isim|B2|aidiyet duygusu|Local festivals give me a sense of belonging.|Yerel festivaller bana aidiyet duygusu veriyor.
+Traditions & Culture|hospitality|isim|B2|misafirperverlik|Visitors often mention the hospitality of the locals.|Ziyaretçiler sık sık yöre halkının misafirperverliğinden söz eder.
+Traditions & Culture|mark an occasion|kalıp|B2|özel bir günü kutlamak|We planted a tree to mark the occasion.|Bu özel günü kutlamak için bir ağaç diktik.
+Traditions & Culture|ceremony|isim|B2|tören|The ceremony lasted less than an hour.|Tören bir saatten kısa sürdü.
+Traditions & Culture|cultural exchange|isim|B2|kültürel alışveriş|Food is a great starting point for cultural exchange.|Yemek kültürel alışveriş için harika bir başlangıç noktası.
+Traditions & Culture|local cuisine|isim|B2|yöresel mutfak|Trying the local cuisine is my favourite part of travelling.|Seyahatte en sevdiğim şey yöresel yemekleri denemek.
+Traditions & Culture|superstition|isim|B2|batıl inanç|I grew up hearing all sorts of superstitions.|Türlü batıl inançlar duyarak büyüdüm.
+Traditions & Culture|oral tradition|isim|C1|sözlü gelenek|These stories survived through oral tradition.|Bu hikâyeler sözlü gelenek sayesinde günümüze ulaştı.
+Traditions & Culture|cultural identity|isim|C1|kültürel kimlik|Language shapes our cultural identity.|Dil kültürel kimliğimizi şekillendirir.
+Traditions & Culture|deeply rooted|kalıp|C1|köklü, yerleşmiş|This custom is deeply rooted in village life.|Bu âdet köy yaşamında derin köklere sahip.
+Traditions & Culture|die out|fiil|B2|zamanla yok olmak|Some local dialects are dying out.|Bazı yerel lehçeler zamanla yok oluyor.
+Traditions & Culture|trace your roots|kalıp|B2|aile kökenlerinin izini sürmek|I traced my roots back to a village near İzmir.|Ailemin köklerini araştırıp İzmir yakınlarında bir köye kadar ulaştım.
+Public Services|public library|isim|B1|halk kütüphanesi|I study at the public library on Saturdays.|Cumartesileri halk kütüphanesinde ders çalışırım.
+Public Services|local council|isim|B2|yerel yönetim|Our local council built a new playground.|Yerel yönetimimiz yeni bir oyun alanı yaptı.
+Public Services|public transport|isim|B1|toplu taşıma|I use public transport to get to work.|İşe gitmek için toplu taşımayı kullanıyorum.
+Public Services|rubbish collection|isim|B1|çöp toplama|Rubbish collection is twice a week here.|Burada çöpler haftada iki kez toplanıyor.
+Public Services|street lighting|isim|B1|sokak aydınlatması|Our street lighting needs improving.|Sokağımızın aydınlatmasının iyileştirilmesi gerekiyor.
+Public Services|free of charge|kalıp|B1|ücretsiz|Residents can use the pool free of charge.|Mahalle sakinleri havuzu ücretsiz kullanabiliyor.
+Public Services|waiting list|isim|B2|bekleme listesi|I've been on the waiting list for a month.|Bir aydır bekleme listesindeyim.
+Public Services|access to healthcare|kalıp|B2|sağlık hizmetlerine erişim|Rural areas need better access to healthcare.|Kırsal bölgelerde sağlık hizmetlerine erişim iyileştirilmeli.
+Public Services|emergency services|isim|B2|acil yardım hizmetleri|The emergency services arrived within minutes.|Acil yardım ekipleri birkaç dakika içinde geldi.
+Public Services|community centre|isim|B1|toplum merkezi|Our community centre offers free language classes.|Toplum merkezimiz ücretsiz dil dersleri veriyor.
+Public Services|taxpayer|isim|B2|vergi mükellefi|Taxpayers deserve to know where the money goes.|Vergi verenler paranın nereye gittiğini bilmeyi hak ediyor.
+Public Services|social housing|isim|B2|sosyal konut|The council plans to build more social housing.|Belediye daha fazla sosyal konut yapmayı planlıyor.
+Public Services|wheelchair access|isim|B2|tekerlekli sandalye erişimi|Both entrances have wheelchair access.|Her iki giriş de tekerlekli sandalyeye uygun.
+Public Services|road maintenance|isim|B2|yol bakımı|Winter weather makes road maintenance difficult.|Kış koşulları yol bakımını zorlaştırıyor.
+Public Services|public spending|isim|B2|kamu harcamaları|I'd like to see more public spending on libraries.|Kütüphanelere daha fazla kamu kaynağı ayrılmasını isterim.
+Public Services|understaffed|sıfat|C1|personel sayısı yetersiz|The local clinic is often understaffed.|Mahalledeki klinikte sık sık personel eksikliği yaşanıyor.
+Public Services|water supply|isim|B2|su temini|Our village needs a reliable water supply.|Köyümüzün düzenli su teminine ihtiyacı var.
+Public Services|welfare system|isim|C1|sosyal yardım sistemi|A good welfare system supports families in crisis.|İyi bir sosyal yardım sistemi zor durumdaki ailelere destek olur.
+Public Services|bureaucracy|isim|C1|bürokrasi|Too much bureaucracy slows things down.|Aşırı bürokrasi işleri yavaşlatıyor.
+Public Services|meet local needs|kalıp|B2|yerel ihtiyaçları karşılamak|Bus routes should change to meet local needs.|Otobüs güzergâhları yerel ihtiyaçları karşılayacak şekilde değişmeli.
+Time Management|daily routine|isim|B1|günlük rutin|A short walk is part of my daily routine.|Kısa bir yürüyüş günlük rutinimin bir parçası.
+Time Management|make time for|kalıp|B1|zaman ayırmak|I always make time for breakfast.|Kahvaltıya her zaman zaman ayırırım.
+Time Management|run late|kalıp|B1|gecikmek|I usually call if I'm running late.|Gecikiyorsam genellikle telefon ederim.
+Time Management|set a reminder|kalıp|B1|hatırlatıcı kurmak|I set a reminder for my appointment.|Randevum için hatırlatıcı kurdum.
+Time Management|plan ahead|kalıp|B1|önceden plan yapmak|I plan ahead when I have a busy week.|Yoğun bir haftam varsa önceden plan yaparım.
+Time Management|to-do list|isim|B1|yapılacaklar listesi|I write a to-do list every morning.|Her sabah yapılacaklar listesi hazırlarım.
+Time Management|put off|fiil|B1|ertelemek|I tend to put off difficult tasks.|Zor işleri erteleme eğilimindeyim.
+Time Management|run out of time|kalıp|B1|zamanı tükenmek|I ran out of time during the writing test.|Yazma sınavında sürem yetmedi.
+Time Management|ahead of schedule|kalıp|B2|planlanandan erken|We finished the project ahead of schedule.|Projeyi planlanandan erken bitirdik.
+Time Management|fall behind schedule|kalıp|B2|takvimin gerisinde kalmak|We fell behind schedule after the first week.|İlk haftadan sonra takvimin gerisinde kaldık.
+Time Management|tight schedule|isim|B2|sıkışık program|I'm on a tight schedule this week.|Bu hafta programım çok sıkışık.
+Time Management|last-minute|sıfat|B2|son anda yapılan|I try to avoid last-minute changes.|Son dakika değişikliklerinden kaçınmaya çalışırım.
+Time Management|lose track of time|deyim|B2|zamanın nasıl geçtiğini fark etmemek|I lose track of time when I draw.|Resim yaparken zamanın nasıl geçtiğini anlamam.
+Time Management|free up time|kalıp|B2|zaman yaratmak|Planning meals helps me free up time in the evenings.|Yemekleri planlamak akşamları zaman yaratmama yardımcı oluyor.
+Time Management|fit something in|kalıp|B2|programında bir şeye yer açmak|I can fit a short walk in before lunch.|Öğle yemeğinden önce kısa bir yürüyüşe zaman ayırabilirim.
+Time Management|allow extra time|kalıp|B2|fazladan süre ayırmak|I allow extra time for traffic.|Trafik için fazladan süre ayırırım.
+Time Management|procrastinate|fiil|C1|yapılacak işi sürekli ertelemek|I procrastinate when I don't know where to start.|Nereden başlayacağımı bilmediğimde işi sürekli erteliyorum.
+Time Management|delegate|fiil|C1|görev devretmek|I'm learning to delegate routine tasks.|Rutin işleri başkalarına devretmeyi öğreniyorum.
+Time Management|allocate time|kalıp|C1|zaman tahsis etmek|I allocate time for revision each Friday.|Her cuma tekrara zaman ayırıyorum.
+Time Management|on the spur of the moment|deyim|C1|önceden planlamadan, anlık kararla|We booked the trip on the spur of the moment.|Geziyi anlık bir kararla ayırttık.
+Personal Development|learn from mistakes|kalıp|B1|hatalardan ders çıkarmak|I try to learn from my mistakes.|Hatalarımdan ders çıkarmaya çalışırım.
+Personal Development|make progress|kalıp|B1|ilerleme kaydetmek|I make more progress when I practise daily.|Her gün pratik yaptığımda daha çok ilerliyorum.
+Personal Development|build confidence|kalıp|B2|özgüven geliştirmek|Giving short talks helped me build confidence.|Kısa konuşmalar yapmak özgüvenimi artırdı.
+Personal Development|break a bad habit|kalıp|B2|kötü bir alışkanlığı bırakmak|It's easier to break a bad habit with support.|Destekle kötü bir alışkanlığı bırakmak daha kolay.
+Personal Development|take on a challenge|kalıp|B2|bir zorluğu üstlenmek|I'm ready to take on a new challenge.|Yeni bir zorluğu üstlenmeye hazırım.
+Personal Development|step out of your comfort zone|deyim|B2|konfor alanından çıkmak|Moving abroad forced me to step out of my comfort zone.|Yurt dışına taşınmak beni konfor alanımdan çıkmaya zorladı.
+Personal Development|constructive feedback|isim|B2|yapıcı geri bildirim|My tutor gives me constructive feedback on my essays.|Öğretmenim yazılarımla ilgili yapıcı geri bildirim veriyor.
+Personal Development|take criticism|kalıp|B2|eleştiriyi kabul etmek|I find it easier to take criticism in private.|Eleştiriyi baş başayken kabul etmek bana daha kolay geliyor.
+Personal Development|strengths and weaknesses|kalıp|B2|güçlü ve zayıf yönler|Team sports taught me a lot about my strengths and weaknesses.|Takım sporları bana güçlü ve zayıf yönlerim hakkında çok şey öğretti.
+Personal Development|self-discipline|isim|B2|öz disiplin|Studying alone takes self-discipline.|Tek başına ders çalışmak öz disiplin gerektirir.
+Personal Development|keep an open mind|deyim|B2|farklı fikirlere açık olmak|I try to keep an open mind when someone disagrees with me.|Biri bana katılmadığında farklı fikirlere açık olmaya çalışıyorum.
+Personal Development|setback|isim|C1|ilerlemeyi aksatan engel|Failing my driving test was a temporary setback.|Direksiyon sınavında kalmak beni geçici olarak geriletti.
+Personal Development|bounce back|fiil|B2|yeniden toparlanmak|I bounced back quickly after a disappointing result.|Hayal kırıklığı yaratan bir sonuçtan sonra çabuk toparlandım.
+Personal Development|resilience|isim|C1|zorluklar karşısında toparlanma gücü|Playing competitive sport helped me develop resilience.|Yarışmalara katıldığım spor dalı bana zorluklar karşısında toparlanmayı öğretti.
+Personal Development|self-awareness|isim|C1|öz farkındalık|Keeping a journal has improved my self-awareness.|Günlük tutmak öz farkındalığımı artırdı.
+Personal Development|reflect on|fiil|B2|üzerine düşünmek|I reflect on what went well after each lesson.|Her dersten sonra nelerin iyi gittiğini düşünürüm.
+Personal Development|adaptable|sıfat|B2|kolay uyum sağlayan|Changing schools made me more adaptable.|Okul değiştirmek uyum sağlama becerimi geliştirdi.
+Personal Development|pick up a skill|kalıp|B2|bir beceri edinmek|I picked up a few useful skills by watching my dad.|Babamı izleyerek birkaç yararlı beceri edindim.
+Personal Development|perseverance|isim|C1|azim, sebat|Learning the violin takes patience and perseverance.|Keman öğrenmek sabır ve azim gerektiriyor.
+Personal Development|hold yourself accountable|kalıp|C1|kendi eylemlerinin sorumluluğunu üstlenmek|I track my habits to hold myself accountable.|Kendi sorumluluğumu üstlenmek için alışkanlıklarımı takip ediyorum.
+Social Relationships|keep in touch|kalıp|B1|iletişimi sürdürmek|We keep in touch through voice messages.|Sesli mesajlarla iletişimimizi sürdürüyoruz.
+Social Relationships|stay connected|kalıp|B1|bağlantıyı sürdürmek|Video calls help us stay connected.|Görüntülü görüşmeler iletişimimizi sürdürmemize yardımcı oluyor.
+Social Relationships|spend quality time|kalıp|B1|birlikte verimli ve keyifli zaman geçirmek|We spend quality time together on Sundays.|Pazar günleri birlikte keyifli zaman geçiriyoruz.
+Social Relationships|count on someone|kalıp|B1|birine güvenebilmek|I can count on my brother when I need help.|Yardıma ihtiyacım olduğunda kardeşime güvenebilirim.
+Social Relationships|find common ground|kalıp|B2|ortak bir nokta bulmak|Talking about music helped us find common ground.|Müzik hakkında konuşmak ortak bir nokta bulmamıza yardımcı oldu.
+Social Relationships|strike up a conversation|kalıp|B2|sohbet başlatmak|I struck up a conversation with the passenger next to me.|Yanımdaki yolcuyla sohbete başladım.
+Social Relationships|feel left out|kalıp|B2|kendini dışlanmış hissetmek|I felt left out when everyone switched languages.|Herkes başka bir dile geçince kendimi dışlanmış hissettim.
+Social Relationships|social circle|isim|B2|sosyal çevre|My social circle grew when I joined a choir.|Koroya katılınca sosyal çevrem genişledi.
+Social Relationships|mutual respect|isim|B2|karşılıklı saygı|Good teamwork depends on mutual respect.|İyi bir ekip çalışması karşılıklı saygıya bağlıdır.
+Social Relationships|clear up a misunderstanding|kalıp|B2|yanlış anlaşılmayı gidermek|A quick call cleared up the misunderstanding.|Kısa bir telefon görüşmesi yanlış anlaşılmayı giderdi.
+Social Relationships|reach a compromise|kalıp|B2|uzlaşmaya varmak|We reached a compromise about the housework.|Ev işleri konusunda uzlaşmaya vardık.
+Social Relationships|fall out with|fiil|B2|biriyle arası bozulmak|I fell out with my flatmate over the bills.|Faturalar yüzünden ev arkadaşımla aram bozuldu.
+Social Relationships|make up with|fiil|B2|biriyle barışmak|I made up with my sister the next day.|Ertesi gün kız kardeşimle barıştım.
+Social Relationships|put yourself in someone else's shoes|deyim|B2|kendini başkasının yerine koymak|I tried to put myself in her shoes before replying.|Cevap vermeden önce kendimi onun yerine koymaya çalıştım.
+Social Relationships|take someone for granted|deyim|B2|birinin değerini yeterince bilmemek|It's easy to take the people closest to us for granted.|En yakınlarımızın değerini kolayca gözden kaçırabiliyoruz.
+Social Relationships|confide in|fiil|C1|birine içini açmak|I tend to confide in my older sister.|Genellikle ablama içimi açarım.
+Social Relationships|build rapport|kalıp|C1|samimi bir iletişim kurmak|Shared interests help people build rapport.|Ortak ilgi alanları insanların samimi bir iletişim kurmasını kolaylaştırır.
+Social Relationships|a good listener|kalıp|B1|iyi bir dinleyici|My best friend is a good listener.|En yakın arkadaşım iyi bir dinleyicidir.
+Social Relationships|form a bond|kalıp|B2|bağ kurmak|We formed a strong bond during the trip.|Yolculuk sırasında aramızda güçlü bir bağ oluştu.
+Social Relationships|reciprocal|sıfat|C1|karşılıklı|I think support in a friendship should be reciprocal.|Bence arkadaşlıkta destek karşılıklı olmalı.
+Dreams & Ambitions|dream job|isim|B1|hayalindeki iş|My dream job is to work as a wildlife photographer.|Hayalimdeki iş yaban hayatı fotoğrafçılığı.
+Dreams & Ambitions|childhood dream|isim|B1|çocukluk hayali|Visiting Japan was a childhood dream of mine.|Japonya’yı ziyaret etmek çocukluk hayalimdi.
+Dreams & Ambitions|set a goal|kalıp|B1|hedef belirlemek|I set myself a small goal every week.|Her hafta kendime küçük bir hedef belirlerim.
+Dreams & Ambitions|give up on|fiil|B1|bir şeyden umudunu kesmek|I haven't given up on my dream of studying abroad.|Yurt dışında okuma hayalimden vazgeçmedim.
+Dreams & Ambitions|come true|kalıp|B1|gerçekleşmek|Seeing my book in a shop was a dream come true.|Kitabımı bir dükkânda görmek hayalimin gerçekleşmesiydi.
+Dreams & Ambitions|long-term goal|isim|B2|uzun vadeli hedef|My long-term goal is to open a bakery.|Uzun vadeli hedefim bir fırın açmak.
+Dreams & Ambitions|work towards|fiil|B2|bir hedef için çalışmak|I'm working towards a degree in engineering.|Mühendislik diploması almak için çalışıyorum.
+Dreams & Ambitions|aim high|kalıp|B2|hedefini yüksek tutmak|My coach always encouraged me to aim high.|Antrenörüm beni hep hedefimi yüksek tutmaya teşvik etti.
+Dreams & Ambitions|pursue a career|kalıp|B2|bir meslek yolunda ilerlemek|I'd love to pursue a career in journalism.|Gazetecilik alanında kariyer yapmak isterim.
+Dreams & Ambitions|follow in someone's footsteps|deyim|B2|birinin izinden gitmek|I followed in my father's footsteps and became a teacher.|Babamın izinden gidip öğretmen oldum.
+Dreams & Ambitions|take a chance|kalıp|B2|şansını denemek|I took a chance and applied for the scholarship.|Şansımı deneyip bursa başvurdum.
+Dreams & Ambitions|realistic expectations|isim|B2|gerçekçi beklentiler|Talking to a pilot gave me more realistic expectations.|Bir pilotla konuşmak daha gerçekçi beklentiler edinmemi sağladı.
+Dreams & Ambitions|milestone|isim|C1|dönüm noktası|My first exhibition was a major milestone for me.|İlk sergim benim için önemli bir dönüm noktasıydı.
+Dreams & Ambitions|a sense of achievement|kalıp|B2|başarmış olma duygusu|Finishing the race gave me a real sense of achievement.|Yarışı bitirmek bana gerçekten başarmış olma duygusu verdi.
+Dreams & Ambitions|aspire to|fiil|C1|yapmayı arzulamak|I aspire to lead my own research team one day.|Bir gün kendi araştırma ekibime liderlik etmeyi arzuluyorum.
+Dreams & Ambitions|ambitious|sıfat|B2|iddialı, yüksek hedefleri olan|It's an ambitious plan, but we have time.|İddialı bir plan ama vaktimiz var.
+Dreams & Ambitions|be determined to|kalıp|B2|bir şeyi yapmaya kararlı olmak|I'm determined to finish my first marathon.|İlk maratonumu bitirmeye kararlıyım.
+Dreams & Ambitions|turn a dream into reality|kalıp|B2|bir hayali gerçeğe dönüştürmek|A small grant helped us turn our dream into reality.|Küçük bir hibe hayalimizi gerçeğe dönüştürmemize yardımcı oldu.
+Dreams & Ambitions|within reach|kalıp|B2|ulaşılabilir|With a little more practice, my target score is within reach.|Biraz daha pratikle hedef puanıma ulaşabilirim.
+Dreams & Ambitions|fulfil an ambition|kalıp|C1|bir hedefini gerçekleştirmek|Last year I fulfilled my ambition of running a café.|Geçen yıl bir kafe işletme hedefimi gerçekleştirdim.
